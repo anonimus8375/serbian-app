@@ -1,0 +1,1513 @@
+{
+ "id": "a2-47",
+ "level": "a2",
+ "section": 8,
+ "title": "Na stanici",
+ "titleEn": "Tickets and stations",
+ "situation": "You and Una take the bus to Novi Sad for a weekend: buying tickets, finding the platform, a delay, and a nosy passenger.",
+ "reviewed": false,
+ "glossary": {
+  "autobuska stanica": {
+   "en": "bus station"
+  },
+  "na autobuskoj stanici": {
+   "en": "at the bus station"
+  },
+  "železnička stanica": {
+   "en": "train station"
+  },
+  "jednu kartu za novi sad": {
+   "en": "one ticket to Novi Sad"
+  },
+  "povratnu": {
+   "en": "return (ticket, as object)"
+  },
+  "povratna karta": {
+   "en": "return ticket"
+  },
+  "u jednom pravcu": {
+   "en": "one way"
+  },
+  "u koliko sati polazi": {
+   "en": "what time does it leave?"
+  },
+  "polazi": {
+   "en": "(it) leaves, departs",
+   "vocab": "polaziti"
+  },
+  "polazak": {
+   "en": "departure",
+   "vocab": "polazak"
+  },
+  "dolazak": {
+   "en": "arrival",
+   "vocab": "dolazak"
+  },
+  "peron": {
+   "en": "platform (bus or train)",
+   "vocab": "peron"
+  },
+  "sa kog perona": {
+   "en": "from which platform?"
+  },
+  "sa trećeg perona": {
+   "en": "from platform three"
+  },
+  "kasni pola sata": {
+   "en": "it's half an hour late"
+  },
+  "sedište": {
+   "en": "seat",
+   "vocab": "sediste"
+  },
+  "prtljag": {
+   "en": "luggage",
+   "vocab": "prtljag"
+  },
+  "direktan": {
+   "en": "direct (masculine)",
+   "vocab": "direktan"
+  },
+  "presedanje": {
+   "en": "change (of bus or train)",
+   "vocab": "presedanje"
+  },
+  "povratne": {
+   "en": "return (plural tickets)"
+  },
+  "povratna": {
+   "en": "return (feminine)"
+  },
+  "stigli": {
+   "en": "arrived (plural)"
+  },
+  "trećeg": {
+   "en": "third (after sa, od: sa trećeg perona)"
+  },
+  "na trećem peronu": {
+   "en": "at platform three"
+  },
+  "bez presedanja": {
+   "en": "without changing, direct"
+  },
+  "direktno": {
+   "en": "directly, direct",
+   "vocab": "direktno"
+  },
+  "putovali": {
+   "en": "travelled (plural)",
+   "vocab": "putovati"
+  },
+  "na stanicu": {
+   "en": "to the station"
+  },
+  "na železničkoj stanici": {
+   "en": "at the train station"
+  },
+  "hiljadu šesto": {
+   "en": "one thousand six hundred"
+  },
+  "za niš": {
+   "en": "to Niš"
+  }
+ },
+ "glossaryEn": {
+  "bus station": "autobuska stanica",
+  "at the bus station": "na autobuskoj stanici",
+  "train station": "železnička stanica",
+  "one ticket to novi sad": "jednu kartu za Novi Sad",
+  "return ticket": "povratna karta",
+  "one way": "u jednom pravcu",
+  "what time does it leave": "u koliko sati polazi",
+  "departure": "polazak",
+  "arrival": "dolazak",
+  "platform": "peron",
+  "from which platform": "sa kog perona",
+  "it's half an hour late": "kasni pola sata",
+  "seat": "sedište",
+  "luggage": "prtljag",
+  "direct": "direktan",
+  "change (of bus)": "presedanje"
+ },
+ "grammar": [
+  {
+   "id": "tickets",
+   "title": "Jednu kartu za Novi Sad",
+   "summary": "Buying tickets",
+   "reviewed": false,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "You",
+      "The ticket office"
+     ],
+     "rows": [
+      [
+       "*Jednu kartu za Novi Sad, molim.*",
+       "*U jednom pravcu ili povratnu?*"
+      ],
+      [
+       "*Povratnu, molim.*",
+       "*To je osamsto dinara.*"
+      ],
+      [
+       "*U koliko sati polazi?*",
+       "*U deset i petnaest.*"
+      ],
+      [
+       "*Sa kog perona?*",
+       "*Sa trećeg.*"
+      ],
+      [
+       "*Da li je direktan?*",
+       "*Jeste, bez presedanja.*"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "*Karta* is feminine: *jedna karta*, object *jednu kartu*, *dve karte*."
+    }
+   ]
+  },
+  {
+   "id": "delays",
+   "title": "Kasni pola sata",
+   "summary": "Delays and seats",
+   "reviewed": false,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "",
+      ""
+     ],
+     "rows": [
+      [
+       "*Autobus kasni pola sata.*",
+       "The bus is half an hour late."
+      ],
+      [
+       "*Polazak je u deset.*",
+       "Departure is at ten."
+      ],
+      [
+       "*Dolazak u Novi Sad u dvanaest.*",
+       "Arrival in Novi Sad at twelve."
+      ],
+      [
+       "*Da li je ovo mesto slobodno?*",
+       "Is this seat free?"
+      ],
+      [
+       "*Ovo je moje sedište.*",
+       "This is my seat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "a2-47-l1",
+   "title": "At the bus station",
+   "kind": "conversation",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "conversation",
+     "lines": [
+      {
+       "speaker": "you",
+       "text": "Dobar dan. Dve karte za Novi Sad, molim.",
+       "translation": "Good afternoon. Two tickets to Novi Sad, please."
+      },
+      {
+       "speaker": "prodavacica",
+       "text": "U jednom pravcu ili povratne?",
+       "translation": "One way or return?"
+      },
+      {
+       "speaker": "you",
+       "text": "Povratne. U koliko sati polazi sledeći?",
+       "translation": "Return. What time does the next one leave?"
+      },
+      {
+       "speaker": "prodavacica",
+       "text": "U deset i petnaest, sa trećeg perona.",
+       "translation": "At a quarter past ten, from platform three."
+      },
+      {
+       "speaker": "una",
+       "text": "Da li je direktan?",
+       "translation": "Is it direct?"
+      },
+      {
+       "speaker": "prodavacica",
+       "text": "Jeste. Dolazak u Novi Sad oko podne.",
+       "translation": "Yes. Arrival in Novi Sad around noon."
+      },
+      {
+       "speaker": "you",
+       "text": "Hvala. Koliko košta?",
+       "translation": "Thanks. How much is it?"
+      },
+      {
+       "speaker": "prodavacica",
+       "text": "Hiljadu šesto dinara za oboje.",
+       "translation": "One thousand six hundred dinars for both."
+      },
+      {
+       "speaker": "una",
+       "text": "Alberto, vidi, autobus kasni pola sata!",
+       "translation": "Alberto, look, the bus is half an hour late!"
+      },
+      {
+       "speaker": "you",
+       "text": "Onda imamo vremena za kafu.",
+       "translation": "Then we have time for a coffee."
+      }
+     ],
+     "instruction": "Buying tickets at the bus station"
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "choice",
+     "question": "Where are they going?",
+     "optionsLang": "en",
+     "options": [
+      "Novi Sad",
+      "Niš",
+      "Zlatibor"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "choice",
+     "question": "Which platform?",
+     "optionsLang": "en",
+     "options": [
+      "Three",
+      "Ten",
+      "One"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "dialogue",
+     "speaker": "prodavacica",
+     "line": "U jednom pravcu ili povratne?",
+     "translation": "One way or return?",
+     "options": [
+      "Povratne je.",
+      "Povratne, molim.",
+      "Povratna, molim."
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "Sa kog perona?",
+     "translation": "From which platform?",
+     "options": [
+      "Peron je.",
+      "Sa treći.",
+      "Sa trećeg."
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "choice",
+     "question": "“It's half an hour late”:",
+     "optionsLang": "sr",
+     "options": [
+      "Kasno pola sata.",
+      "Kasni pola sata.",
+      "Kasni pola sat."
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "polazak",
+       "departure"
+      ],
+      [
+       "dolazak",
+       "arrival"
+      ],
+      [
+       "peron",
+       "platform"
+      ],
+      [
+       "sedište",
+       "seat"
+      ],
+      [
+       "prtljag",
+       "luggage"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-47-l2",
+   "title": "Buying tickets",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "One ticket to Novi Sad, please.",
+     "accepted": [
+      "Jednu kartu za Novi Sad, molim."
+     ],
+     "distractors": [
+      "užasno",
+      "grada"
+     ],
+     "grammar": "tickets"
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Povratnu, molim.",
+     "translation": "Return, please.",
+     "answer": "type"
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U jednom pravcu.",
+     "translation": "One way.",
+     "answer": "pick",
+     "options": [
+      "Zašto kasni? Niko ne zna.",
+      "Jednu kartu za Novi Sad.",
+      "U jednom pravcu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "fill",
+     "text": "___ kartu za Beograd, molim.",
+     "translation": "One ticket to Belgrade, please.",
+     "accepted": [
+      "Jednu"
+     ],
+     "options": [
+      "Jedna",
+      "Jednu"
+     ],
+     "grammar": "tickets"
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Two tickets to Novi Sad.",
+     "accepted": [
+      "Dve karte za Novi Sad."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Povratna karta je jeftinija.",
+     "accepted": [
+      "A return ticket is cheaper."
+     ],
+     "distractors": [
+      "have",
+      "by"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koliko košta karta u jednom pravcu?",
+     "translation": "How much is a one-way ticket?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-en",
+     "prompt": "Povratnu, molim.",
+     "accepted": [
+      "Return, please",
+      "A return, please"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "jednu kartu za Novi Sad",
+       "one ticket to Novi Sad"
+      ],
+      [
+       "povratnu",
+       "return (object)"
+      ],
+      [
+       "povratna karta",
+       "return ticket"
+      ],
+      [
+       "u jednom pravcu",
+       "one way"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-47-l3",
+   "title": "Timetables",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What time does it leave?",
+     "accepted": [
+      "U koliko sati polazi?"
+     ],
+     "distractors": [
+      "išla",
+      "vi"
+     ],
+     "grammar": "delays"
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Polazi u deset i petnaest.",
+     "translation": "It leaves at a quarter past ten.",
+     "answer": "type"
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Polazak je u osam, dolazak u deset.",
+     "translation": "Departure at eight, arrival at ten.",
+     "answer": "pick",
+     "options": [
+      "Polazak je u osam, dolazak u deset.",
+      "Jednu kartu za Novi Sad.",
+      "Povratnu, molim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "When's the next departure?",
+     "accepted": [
+      "Kada je sledeći polazak?"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Autobus polazi svaki sat.",
+     "accepted": [
+      "The bus leaves every hour."
+     ],
+     "distractors": [
+      "going",
+      "you"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "Kada polazi voz?",
+     "translation": "When does the train leave?",
+     "options": [
+      "Polazak je.",
+      "U devet je.",
+      "U devet."
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dolazak u Beograd je u šest.",
+     "translation": "Arrival in Belgrade is at six.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-en",
+     "prompt": "U koliko sati polazi?",
+     "accepted": [
+      "What time does it leave?",
+      "When does it leave?"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "u koliko sati polazi",
+       "what time does it leave?"
+      ],
+      [
+       "polazi",
+       "leaves"
+      ],
+      [
+       "polazak",
+       "departure"
+      ],
+      [
+       "dolazak",
+       "arrival"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-47-l4",
+   "title": "Platforms",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "From which platform?",
+     "accepted": [
+      "Sa kog perona?"
+     ],
+     "distractors": [
+      "njega",
+      "mnogi"
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sa trećeg perona.",
+     "translation": "From platform three.",
+     "answer": "type"
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Autobus za Novi Sad je na trećem peronu.",
+     "translation": "The bus to Novi Sad is at platform three.",
+     "answer": "pick",
+     "options": [
+      "Autobus za Novi Sad je na trećem peronu.",
+      "Gde je peron tri?",
+      "Karta je hiljadu šesto dinara."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Where's platform three?",
+     "accepted": [
+      "Gde je peron tri?"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Peron je tamo, levo.",
+     "accepted": [
+      "The platform is over there, on the left."
+     ],
+     "distractors": [
+      "going",
+      "without"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "dialogue",
+     "speaker": "vesna",
+     "line": "Izvinite, sa kog perona polazi za Niš?",
+     "translation": "Excuse me, which platform for Niš?",
+     "options": [
+      "Peron.",
+      "Sa trećeg, mislim.",
+      "Sa tri peron."
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na autobuskoj stanici je gužva.",
+     "translation": "It's crowded at the bus station.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-en",
+     "prompt": "Sa kog perona?",
+     "accepted": [
+      "From which platform?",
+      "Which platform?"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "sa kog perona",
+       "from which platform?"
+      ],
+      [
+       "sa trećeg perona",
+       "from platform three"
+      ],
+      [
+       "peron",
+       "platform"
+      ],
+      [
+       "autobuska stanica",
+       "bus station"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-47-l5",
+   "title": "Delays",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The bus is half an hour late.",
+     "accepted": [
+      "Autobus kasni pola sata."
+     ],
+     "distractors": [
+      "moram",
+      "drugačije"
+     ],
+     "grammar": "delays"
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Voz kasni deset minuta.",
+     "translation": "The train is ten minutes late.",
+     "answer": "type"
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zašto kasni? Niko ne zna.",
+     "translation": "Why is it late? Nobody knows.",
+     "answer": "pick",
+     "options": [
+      "Presedanje je u Novom Sadu.",
+      "Imate li povratnu kartu? Povratna karta, molim.",
+      "Zašto kasni? Niko ne zna."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "It's half an hour late.",
+     "accepted": [
+      "Kasni pola sata."
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imamo vremena za kafu.",
+     "accepted": [
+      "We have time for a coffee."
+     ],
+     "distractors": [
+      "it",
+      "quarter"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "Autobus kasni!",
+     "translation": "The bus is late!",
+     "options": [
+      "Onda kafa!",
+      "Kasni je.",
+      "Onda kafu!"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na železničkoj stanici je gužva.",
+     "translation": "It's crowded at the train station.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-en",
+     "prompt": "Kasni pola sata.",
+     "accepted": [
+      "It's half an hour late",
+      "It's running half an hour late"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kasni pola sata",
+       "it's half an hour late"
+      ],
+      [
+       "železnička stanica",
+       "train station"
+      ],
+      [
+       "direktan",
+       "direct"
+      ],
+      [
+       "presedanje",
+       "change"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-47-l6",
+   "title": "On the bus",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Is this seat free?",
+     "accepted": [
+      "Da li je ovo mesto slobodno?"
+     ],
+     "distractors": [
+      "izašao",
+      "dodajte"
+     ],
+     "grammar": "delays"
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je moje sedište.",
+     "translation": "This is my seat.",
+     "answer": "type"
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde da stavim prtljag?",
+     "translation": "Where should I put the luggage?",
+     "answer": "pick",
+     "options": [
+      "Gde da stavim prtljag?",
+      "Idem na stanicu po Luku.",
+      "Voz je bez presedanja."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "I only have small luggage.",
+     "accepted": [
+      "Imam samo mali prtljag."
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sedište broj dvadeset.",
+     "accepted": [
+      "Seat number twenty."
+     ],
+     "distractors": [
+      "waiting",
+      "you"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "dialogue",
+     "speaker": "vesna",
+     "line": "Izvinite, ovo je moje sedište.",
+     "translation": "Excuse me, this is my seat.",
+     "options": [
+      "Izvinite, nisam znao!",
+      "Sedište.",
+      "Izvinite, nisam znao je!"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prtljag je težak!",
+     "translation": "The luggage is heavy!",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-en",
+     "prompt": "Ovo je moje sedište.",
+     "accepted": [
+      "This is my seat"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "sedište",
+       "seat"
+      ],
+      [
+       "prtljag",
+       "luggage"
+      ],
+      [
+       "na autobuskoj stanici",
+       "at the bus station"
+      ],
+      [
+       "povratnu",
+       "return (object)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-47-l7",
+   "title": "Arriving",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We've arrived in Novi Sad!",
+     "accepted": [
+      "Stigli smo u Novi Sad!"
+     ],
+     "distractors": [
+      "vrata",
+      "televizor"
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li je direktan ili ima presedanje?",
+     "translation": "Is it direct or is there a change?",
+     "answer": "type"
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Direktan je, bez presedanja.",
+     "translation": "It's direct, no change.",
+     "answer": "pick",
+     "options": [
+      "Direktan je, bez presedanja.",
+      "Stigli smo u Novi Sad!",
+      "Sa kog perona?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Arrival is at noon.",
+     "accepted": [
+      "Dolazak je u podne."
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Javiću ti kad stignemo.",
+     "accepted": [
+      "I'll let you know when we arrive."
+     ],
+     "distractors": [
+      "bus",
+      "the"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "dialogue",
+     "speaker": "jelena",
+     "line": "Gde ste?",
+     "translation": "Where are you?",
+     "options": [
+      "Stigli smo na stanica!",
+      "Stanica.",
+      "Stigli smo na stanicu!"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Presedanje je u Novom Sadu.",
+     "translation": "The change is in Novi Sad.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-en",
+     "prompt": "Stigli smo!",
+     "accepted": [
+      "We've arrived!",
+      "We're here!"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "direktan",
+       "direct"
+      ],
+      [
+       "presedanje",
+       "change"
+      ],
+      [
+       "dolazak",
+       "arrival"
+      ],
+      [
+       "polazak",
+       "departure"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-47-l8",
+   "title": "Your turn: buying tickets",
+   "kind": "your-turn",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "roleplay",
+     "start": "n1",
+     "nodes": {
+      "n1": {
+       "speaker": "prodavacica",
+       "line": "Izvolite?",
+       "translation": "Yes, please?",
+       "replies": [
+        {
+         "text": "Dve karte za Novi Sad, molim.",
+         "next": "n2"
+        },
+        {
+         "text": "Dobar dan, dve karte za Novi Sad.",
+         "next": "n2"
+        },
+        {
+         "text": "Dve karta za Novi Sad.",
+         "next": null,
+         "wrong": "After *dve*: *dve karte*."
+        }
+       ]
+      },
+      "n2": {
+       "speaker": "prodavacica",
+       "line": "U jednom pravcu ili povratne?",
+       "translation": "One way or return?",
+       "replies": [
+        {
+         "text": "Povratne, molim.",
+         "next": "n3"
+        },
+        {
+         "text": "Povratne. Koliko koštaju?",
+         "next": "n3"
+        },
+        {
+         "text": "Povratna.",
+         "next": null,
+         "wrong": "Two tickets: *povratne*."
+        }
+       ]
+      },
+      "n3": {
+       "speaker": "prodavacica",
+       "line": "Hiljadu šesto dinara.",
+       "translation": "One thousand six hundred dinars.",
+       "replies": [
+        {
+         "text": "Izvolite. U koliko sati polazi?",
+         "next": "n4"
+        },
+        {
+         "text": "Hvala. Sa kog perona?",
+         "next": "n4"
+        },
+        {
+         "text": "Polazi.",
+         "next": null,
+         "wrong": "Ask *U koliko sati polazi?*"
+        }
+       ]
+      },
+      "n4": {
+       "speaker": "prodavacica",
+       "line": "U deset i petnaest, sa trećeg perona.",
+       "translation": "At a quarter past ten, from platform three.",
+       "replies": [
+        {
+         "text": "Hvala, doviđenja!",
+         "next": null
+        },
+        {
+         "text": "Sa trećeg, hvala.",
+         "next": null
+        },
+        {
+         "text": "Sa treći.",
+         "next": null,
+         "wrong": "*Sa trećeg (perona)*."
+        }
+       ]
+      }
+     },
+     "instruction": "Your turn: at the ticket office"
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "dialogue",
+     "speaker": "marko",
+     "line": "Kako ste putovali?",
+     "translation": "How did you travel?",
+     "options": [
+      "Autobusom, direktno.",
+      "Autobus, direktno.",
+      "Putovali."
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "When does the last bus leave?",
+     "accepted": [
+      "Kada polazi poslednji autobus?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I bought a return ticket.",
+     "accepted": [
+      "Kupio sam povratnu kartu."
+     ],
+     "distractors": [
+      "pomozi",
+      "sestra"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Polazak za deset minuta!",
+     "translation": "Departure in ten minutes!",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-en",
+     "prompt": "Jednu kartu za Novi Sad.",
+     "accepted": [
+      "One ticket to Novi Sad"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Autobuska stanica je u centru.",
+     "translation": "The bus station is in the centre.",
+     "answer": "pick",
+     "options": [
+      "Autobuska stanica je u centru.",
+      "Zašto kasni? Niko ne zna.",
+      "Kasni pola sata."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Voz je direktan do Novog Sada.",
+     "translation": "The train is direct to Novi Sad.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dolazak kasni?",
+     "translation": "Is the arrival late?",
+     "answer": "pick",
+     "options": [
+      "Ovo je moje sedište.",
+      "Dolazak kasni?",
+      "Gde da stavim prtljag?"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Autobuska stanica je blizu.",
+     "translation": "The bus station is close.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čekam te na autobuskoj stanici.",
+     "translation": "I'll wait for you at the bus station.",
+     "answer": "pick",
+     "options": [
+      "Na autobuskoj stanici je gužva.",
+      "Čekam te na autobuskoj stanici.",
+      "Kada polazi poslednji autobus?"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imate li povratnu kartu? Povratna karta, molim.",
+     "translation": "A return ticket, please.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Železnička stanica je nova.",
+     "translation": "The train station is new.",
+     "answer": "pick",
+     "options": [
+      "Železnička stanica je nova.",
+      "Kako ste putovali? Dobro!",
+      "Idemo za Niš u petak."
+     ]
+    },
+    {
+     "id": "e14",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je železnička stanica?",
+     "translation": "Where's the train station?",
+     "answer": "type"
+    },
+    {
+     "id": "e15",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idemo za Niš u petak.",
+     "translation": "We're going to Niš on Friday.",
+     "answer": "pick",
+     "options": [
+      "Sa kog perona?",
+      "Idemo za Niš u petak.",
+      "Polazak za deset minuta!"
+     ]
+    },
+    {
+     "id": "e16",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Putovali smo vozom.",
+     "translation": "We travelled by train.",
+     "answer": "type"
+    },
+    {
+     "id": "e17",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idem na stanicu po Luku.",
+     "translation": "I'm going to the station to pick up Luka.",
+     "answer": "pick",
+     "options": [
+      "Idem na stanicu po Luku.",
+      "Imam samo mali prtljag.",
+      "Kada polazi poslednji autobus?"
+     ]
+    },
+    {
+     "id": "e18",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stigli smo kasno.",
+     "translation": "We arrived late.",
+     "answer": "type"
+    },
+    {
+     "id": "e19",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Voz je bez presedanja.",
+     "translation": "The train has no change.",
+     "answer": "pick",
+     "options": [
+      "Imate li povratnu kartu? Povratna karta, molim.",
+      "Peron je tamo, levo.",
+      "Voz je bez presedanja."
+     ]
+    },
+    {
+     "id": "e20",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idemo bez presedanja do Novog Sada.",
+     "translation": "We go without changing to Novi Sad.",
+     "answer": "type"
+    },
+    {
+     "id": "e21",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idemo direktno kući.",
+     "translation": "We're going straight home.",
+     "answer": "pick",
+     "options": [
+      "Idemo direktno kući.",
+      "Autobus kasni pola sata.",
+      "Autobus ide direktno? Ide."
+     ]
+    },
+    {
+     "id": "e22",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Autobus ide direktno? Ide.",
+     "translation": "Does the bus go direct? It does.",
+     "answer": "type"
+    },
+    {
+     "id": "e23",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Karta je hiljadu šesto dinara.",
+     "translation": "The ticket is one thousand six hundred dinars.",
+     "answer": "pick",
+     "options": [
+      "U koliko sati polazi?",
+      "Dolazak je u podne.",
+      "Karta je hiljadu šesto dinara."
+     ]
+    },
+    {
+     "id": "e24",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Autobus čeka na trećem peronu.",
+     "translation": "The bus is waiting at platform three.",
+     "answer": "type"
+    },
+    {
+     "id": "e25",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne, nije na trećem peronu.",
+     "translation": "No, it's not at platform three.",
+     "answer": "pick",
+     "options": [
+      "Ne, nije na trećem peronu.",
+      "Presedanje je u Novom Sadu.",
+      "Prtljag je težak!"
+     ]
+    },
+    {
+     "id": "e26",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čekam te na železničkoj stanici.",
+     "translation": "I'll wait for you at the train station.",
+     "answer": "type"
+    },
+    {
+     "id": "e27",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bili smo na železničkoj stanici.",
+     "translation": "We were at the train station.",
+     "answer": "pick",
+     "options": [
+      "Bili smo na železničkoj stanici.",
+      "Karta je hiljadu šesto dinara.",
+      "U jednom pravcu."
+     ]
+    },
+    {
+     "id": "e28",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kako ste putovali? Dobro!",
+     "translation": "How was your journey? Good!",
+     "answer": "type"
+    },
+    {
+     "id": "e29",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Autobus za Niš je pun.",
+     "translation": "The bus to Niš is full.",
+     "answer": "pick",
+     "options": [
+      "Čekam te na autobuskoj stanici.",
+      "Karta je hiljadu šesto dinara.",
+      "Autobus za Niš je pun."
+     ]
+    }
+   ]
+  }
+ ]
+}
