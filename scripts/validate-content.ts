@@ -4,8 +4,9 @@ import { validateContent } from '../src/content/validate.ts';
 import { JsonError, loadContent } from './content-files.ts';
 
 try {
-  const { vocab, units } = loadContent();
-  const errors = validateContent(vocab, units);
+  const files = loadContent();
+  const { vocab, units } = files;
+  const errors = validateContent(files);
   if (errors.length > 0) {
     console.error(`Content validation failed with ${errors.length} error(s):`);
     for (const e of errors) console.error(`  - ${e}`);

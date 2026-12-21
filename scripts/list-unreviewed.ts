@@ -3,10 +3,10 @@
 import { findUnreviewed } from '../src/content/validate.ts';
 import { loadContent } from './content-files.ts';
 
-const { vocab, units } = loadContent();
+const { vocab, characters, units } = loadContent();
 let total = 0;
 
-for (const file of [...units, vocab]) {
+for (const file of [...units, vocab, characters]) {
   const items = findUnreviewed(file);
   if (items.length === 0) continue;
   total += items.length;

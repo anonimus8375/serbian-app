@@ -1,10 +1,18 @@
 // Content validation shared by the CLI script and the tests.
-import { Unit, Vocab } from './schema.ts';
+import { glossKey, segment } from '../engine/gloss.ts';
+import { Characters, Unit, Vocab, type Exercise, type Unit as UnitT } from './schema.ts';
+import { serbianTexts, tileWords } from './texts.ts';
 
 export interface ContentFile {
   /** Path shown in error messages, e.g. "content/units/a1-01.json". */
   path: string;
   data: unknown;
+}
+
+export interface ContentFiles {
+  vocab: ContentFile;
+  characters: ContentFile;
+  units: ContentFile[];
 }
 
 const CYRILLIC = /[Ѐ-ӿԀ-ԯ]/;
@@ -25,53 +33,155 @@ function* strings(value: unknown, at = '$'): Generator<[string, string]> {
   }
 }
 
-/** Checks all unit files plus the vocabulary list. Returns human-readable errors. */
-export function validateContent(vocabFile: ContentFile, unitFiles: ContentFile[]): string[] {
+/** Checks that make sense only for one exercise type (indexes, references, graph). */
+function checkExercise(ex: Exercise, where: string, speakers: Set<string>, cards: Set<string>): string[] {
   const errors: string[] = [];
-  const unitIds = new Set<string>();
-  const seenIds = new Map<string, string>(); // id -> where it was first seen
-
-  const claimId = (id: string, where: string) => {
-    const first = seenIds.get(id);
-    if (first) errors.push(`${where}: duplicate id "${id}" (first used in ${first})`);
-    else seenIds.set(id, where);
+  const speaker = (id: string) => {
+    if (!speakers.has(id)) errors.push(`${where}: unknown speaker "${id}" (add it to content/characters.json)`);
   };
+  const index = (i: number, list: unknown[], name: string) => {
+    if (i >= list.length) errors.push(`${where}: ${name} ${i} is out of range`);
+  };
+  if (ex.grammar && !cards.has(ex.grammar)) {
+    errors.push(`${where}: grammar card "${ex.grammar}" is not defined in this or an earlier unit`);
+  }
+  switch (ex.type) {
+    case 'conversation':
+      ex.lines.forEach((l) => speaker(l.speaker));
+      break;
+    case 'dialogue':
+      speaker(ex.speaker);
+      index(ex.correct, ex.options, 'correct');
+      ex.alsoCorrect?.forEach((i) => index(i, ex.options, 'alsoCorrect'));
+      break;
+    case 'tiles': {
+      const words = new Set(tileWords(ex.accepted[0]).map(glossKey));
+      for (const d of ex.distractors) {
+        if (words.has(glossKey(d))) errors.push(`${where}: distractor "${d}" is part of the answer`);
+      }
+      break;
+    }
+    case 'listen':
+      if (ex.answer === 'pick' && !ex.options?.includes(ex.text)) {
+        errors.push(`${where}: "pick" needs options that include the text`);
+      }
+      break;
+    case 'fill':
+      if (ex.options && !ex.options.includes(ex.accepted[0])) {
+        errors.push(`${where}: options must include the first accepted answer`);
+      }
+      break;
+    case 'choice':
+      index(ex.correct, ex.options, 'correct');
+      break;
+    case 'roleplay': {
+      if (!ex.nodes[ex.start]) errors.push(`${where}: start node "${ex.start}" does not exist`);
+      for (const [id, node] of Object.entries(ex.nodes)) {
+        speaker(node.speaker);
+        if (!node.replies.some((r) => !r.wrong)) errors.push(`${where}: node "${id}" has no right reply`);
+        for (const r of node.replies) {
+          if (r.next !== null && !ex.nodes[r.next]) errors.push(`${where}: node "${id}" leads to missing "${r.next}"`);
+        }
+      }
+      break;
+    }
+  }
+  return errors;
+}
 
-  for (const file of [vocabFile, ...unitFiles]) {
+/**
+ * Validates all content. Besides the schema: ids, file names, references between
+ * files, and that every Serbian word has a hint (in this unit's glossary or an
+ * earlier one), so tap-for-meaning always works.
+ */
+export function validateContent(files: ContentFiles): string[] {
+  const errors: string[] = [];
+  const { vocab: vocabFile, characters: charFile, units: unitFiles } = files;
+
+  for (const file of [vocabFile, charFile, ...unitFiles]) {
     for (const [at, s] of strings(file.data)) {
       if (CYRILLIC.test(s)) errors.push(`${file.path} ${at}: Cyrillic text is not allowed (use latinica): "${s}"`);
     }
   }
 
+  const speakers = new Set<string>();
+  const chars = Characters.safeParse(charFile.data);
+  if (!chars.success) {
+    for (const issue of chars.error.issues) errors.push(`${charFile.path} ${formatPath(issue.path)}: ${issue.message}`);
+  } else {
+    for (const c of chars.data) {
+      if (speakers.has(c.id)) errors.push(`${charFile.path}: duplicate character "${c.id}"`);
+      speakers.add(c.id);
+    }
+  }
+  // Proper names need no hint ("Una", "Baka Desa" → "baka" is a word, though).
+  const names = chars.success
+    ? chars.data.filter((c) => !c.role && c.id !== 'you').flatMap((c) => glossKey(c.name).split(' ').slice(-1))
+    : [];
+
+  const units: { file: ContentFile; unit: UnitT }[] = [];
   for (const file of unitFiles) {
     const parsed = Unit.safeParse(file.data);
     if (!parsed.success) {
-      for (const issue of parsed.error.issues) {
-        errors.push(`${file.path} ${formatPath(issue.path)}: ${issue.message}`);
-      }
+      for (const issue of parsed.error.issues) errors.push(`${file.path} ${formatPath(issue.path)}: ${issue.message}`);
       continue;
     }
-    const unit = parsed.data;
-    const expectedName = `${unit.id}.json`;
-    if (!file.path.replaceAll('\\', '/').endsWith(`/${expectedName}`)) {
-      errors.push(`${file.path}: file name must be ${expectedName} to match the unit id`);
+    units.push({ file, unit: parsed.data });
+  }
+  units.sort((a, b) => a.unit.id.localeCompare(b.unit.id));
+
+  const unitIds = new Set<string>();
+  const ids = new Map<string, string>(); // unit, lesson and card ids -> first place
+  const claim = (id: string, where: string) => {
+    const first = ids.get(id);
+    if (first) errors.push(`${where}: duplicate id "${id}" (first used in ${first})`);
+    else ids.set(id, where);
+  };
+  const glossary = new Set<string>(names);
+  const cards = new Set<string>();
+
+  for (const { file, unit } of units) {
+    if (!file.path.replaceAll('\\', '/').endsWith(`/${unit.id}.json`)) {
+      errors.push(`${file.path}: file name must be ${unit.id}.json to match the unit id`);
     }
-    if (!unit.id.startsWith(unit.level)) {
-      errors.push(`${file.path}: unit id ${unit.id} does not match level ${unit.level}`);
-    }
+    if (!unit.id.startsWith(unit.level)) errors.push(`${file.path}: unit id ${unit.id} does not match level ${unit.level}`);
     unitIds.add(unit.id);
-    claimId(unit.id, file.path);
+    claim(unit.id, file.path);
+
+    for (const key of Object.keys(unit.glossary)) {
+      if (key !== glossKey(key)) errors.push(`${file.path}: glossary key "${key}" should be written "${glossKey(key)}"`);
+      glossary.add(glossKey(key));
+    }
+    for (const card of unit.grammar) {
+      claim(card.id, `${file.path} grammar`);
+      cards.add(card.id);
+    }
+
+    const has = (k: string) => glossary.has(k);
     for (const lesson of unit.lessons) {
-      claimId(lesson.id, `${file.path} lesson ${lesson.id}`);
-      for (const ex of lesson.exercises) claimId(ex.id, `${file.path} exercise ${ex.id}`);
+      claim(lesson.id, `${file.path} lesson`);
+      if (!lesson.id.startsWith(`${unit.id}-`)) errors.push(`${file.path}: lesson id "${lesson.id}" must start with ${unit.id}-`);
+      const exIds = new Set<string>();
+      for (const ex of lesson.exercises) {
+        const where = `${file.path} ${lesson.id}/${ex.id}`;
+        if (exIds.has(ex.id)) errors.push(`${where}: duplicate exercise id in this lesson`);
+        exIds.add(ex.id);
+        errors.push(...checkExercise(ex, where, speakers, cards));
+        for (const text of serbianTexts(ex)) {
+          const missing = segment(text, has)
+            .filter((s) => !s.key)
+            .flatMap((s) => s.text.match(/\p{L}+(?:['’]\p{L}+)*/gu) ?? []);
+          for (const word of new Set(missing)) {
+            errors.push(`${where}: no hint for "${word}" (in "${text}"): add it to the glossary`);
+          }
+        }
+      }
     }
   }
 
   const vocab = Vocab.safeParse(vocabFile.data);
   if (!vocab.success) {
-    for (const issue of vocab.error.issues) {
-      errors.push(`${vocabFile.path} ${formatPath(issue.path)}: ${issue.message}`);
-    }
+    for (const issue of vocab.error.issues) errors.push(`${vocabFile.path} ${formatPath(issue.path)}: ${issue.message}`);
   } else {
     const vocabIds = new Set<string>();
     for (const entry of vocab.data) {
@@ -79,6 +189,11 @@ export function validateContent(vocabFile: ContentFile, unitFiles: ContentFile[]
       vocabIds.add(entry.id);
       if (!unitIds.has(entry.unit)) {
         errors.push(`${vocabFile.path}: "${entry.id}" is introduced in unit ${entry.unit}, which does not exist`);
+      }
+    }
+    for (const { file, unit } of units) {
+      for (const [key, g] of Object.entries(unit.glossary)) {
+        if (g.vocab && !vocabIds.has(g.vocab)) errors.push(`${file.path}: glossary "${key}" points to unknown vocab "${g.vocab}"`);
       }
     }
   }

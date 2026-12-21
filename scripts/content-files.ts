@@ -1,7 +1,7 @@
 // Loads content JSON from disk for the CLI scripts.
 import { readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import type { ContentFile } from '../src/content/validate.ts';
+import type { ContentFile, ContentFiles } from '../src/content/validate.ts';
 
 export const ROOT = join(import.meta.dirname, '..');
 const CONTENT = join(ROOT, 'content');
@@ -19,13 +19,14 @@ function load(path: string): ContentFile {
   }
 }
 
-export function loadContent(): { vocab: ContentFile; units: ContentFile[] } {
+export function loadContent(): ContentFiles {
   const unitDir = join(CONTENT, 'units');
   const unitNames = readdirSync(unitDir)
     .filter((n) => n.endsWith('.json'))
     .sort();
   return {
     vocab: load(join(CONTENT, 'vocab.json')),
+    characters: load(join(CONTENT, 'characters.json')),
     units: unitNames.map((n) => load(join(unitDir, n))),
   };
 }
