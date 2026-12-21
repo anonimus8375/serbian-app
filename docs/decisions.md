@@ -224,3 +224,5 @@ until workbox updates.
 ## Open questions
 - **For Una:** A2-08 uses the spoken *pola kile* (half a kilo) and *dva kila*. Confirm
   they're the normal everyday forms (rather than *pola kilograma*).
+- **For Una:** A2-26 teaches *Brate!* as friendly male-to-male address (Luka to Alberto,
+  Marko to Alberto). Is it natural, and is it fine between adult friends?

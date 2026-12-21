@@ -16,10 +16,13 @@ contradict them. Add a line here whenever a unit states a new fact.
 - Moved into the current flat with Una recently (the new neighbour in A1-12).
 - Works for a company, in an office in the centre (A1-11), usually in the office, from
   home on Fridays and some other days (A1-12, A1-37). Works nine to five.
-- Goes to the gym after work. Goes to bed late.
+- Goes to the gym after work. Likes hiking. Supports no football team (A2-25). Goes to bed late.
 - Lives with Una in a new, small flat in the centre of Belgrade (A1-34, A1-39); the
-  kitchen is old and ugly. Neighbour: Vesna.
-- Brother Luka, 24, a university student in Italy (A1-13, A1-15).
+  kitchen is old and ugly. Fifth floor (A2-23). Neighbour: Vesna, who lives above them.
+- Brother Luka, 24, a university student in Italy (A1-13, A1-15); plays basketball.
+  Visits in summer, arriving by plane; comes to Greece with them (A2-15 to A2-24).
+- Birthday: 20 March. Una's birthday: 12 October. Anniversary: July. Una's family slava:
+  Sveti Nikola, 19 December. Granny Desa's birthday: 5 August (A2-23).
 - Bought a blue jacket (A1-36). Loses his wallet and keys (A2-03).
 - Has drunk rakija (A1-44, A1-45) and eaten burek, sarma, ćevapi. Had never been skiing
   before Zlatibor (A2-07), and has skied only that once.
@@ -34,12 +37,16 @@ contradict them. Add a line here whenever a unit states a new fact.
 ## Family and friends
 - **Gordana** (Una's mother): said *Vi* to Alberto when they first met (A1-02), *ti* since; he says *Vi*.
   Her birthday: Alberto gives her a red scarf (A2-13, A2-14 story).
-- **Dragan** (Una's father): talks fast. Alberto says *Vi*.
-- **Nikola** (Una's brother): 20, student. Looks like Dragan.
+- **Dragan** (Una's father): talks fast, supports Red Star (Zvezda), likes history. Alberto says *Vi*.
+- **Nikola** (Una's brother): 20, student, has a car, plays the guitar, into
+  photography, supports Partizan (A2-25). Looks like Dragan. For his birthday Alberto and Una
+  gave him a ticket for a match (A2-21).
 - **Baka Desa**: 85, in the village, cooks all day. Says *ti* to Alberto.
 - **Mira and Zoran**: first visited in A1-43. Alberto says *Vi*.
+- **Čika Bora**: Dragan's kum, his best man (A2-27).
+- **New neighbours** downstairs, from Novi Sad, with a dog (A2-27).
 - **Marko**: friend, programmer, works from home, short with short hair, funny.
-  Girlfriend Ana.
+  Girlfriend Ana; they live together.
 - **Ana**: Una's friend, a doctor (*lekarka*), works in the centre, blonde, has a red
   jacket and two brothers.
 - **Summer holiday** (A2-17): a week in Greece in July, by car, in an apartment near the
