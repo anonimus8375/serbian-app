@@ -11,7 +11,7 @@
 
 import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, renameSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { clipKey } from '../src/audio/clipKey.ts';
 import { allSpokenTexts } from '../src/audio/texts.ts';
@@ -31,13 +31,19 @@ const PYTHON =
 const hashOf = (key: string) => createHash('sha1').update(key).digest('hex').slice(0, 16);
 
 function record(voice: string, text: string, file: string): Promise<void> {
-  return new Promise((resolve, reject) => {
-    const args = ['-m', 'edge_tts', '--voice', voice, '--text', toCyrillic(text), '--write-media', file];
+  // Write to a temporary file and rename when complete, so an interrupted run never
+  // leaves a half-written clip that later runs would skip.
+  const partial = `${file}.part`;
+  return new Promise<void>((resolve, reject) => {
+    const args = ['-m', 'edge_tts', '--voice', voice, '--text', toCyrillic(text), '--write-media', partial];
     const child = spawn(PYTHON, args, { stdio: ['ignore', 'ignore', 'pipe'] });
     let err = '';
     child.stderr.on('data', (d) => (err += d));
     child.on('error', reject);
     child.on('close', (code) => (code === 0 ? resolve() : reject(new Error(`edge-tts failed for "${text}": ${err}`))));
+  }).then(() => {
+    if (statSync(partial).size < 1000) throw new Error(`clip for "${text}" is suspiciously small`);
+    renameSync(partial, file);
   });
 }
 
@@ -94,7 +100,7 @@ async function main() {
     for (const name of Object.keys(VOICES) as (keyof typeof VOICES)[]) {
       const used = new Set(keys.filter((k) => wanted.get(k)!.has(name)).map((k) => `${hashOf(k)}.mp3`));
       for (const f of readdirSync(join(OUT, name))) {
-        if (!used.has(f)) {
+        if (!used.has(f) || f.endsWith('.part')) {
           unlinkSync(join(OUT, name, f));
           pruned++;
         }
