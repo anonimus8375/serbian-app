@@ -2,6 +2,33 @@
 
 Newest first. Each entry: what was decided, why, and whether it is open.
 
+## 2026-12-21: Phase 3, core engine and A1 Unit 1
+- **Content schema.** Ten exercise types (conversation, dialogue reply with pick or
+  build, tiles, typing, listening, matching, fill the gap, aspect choice, multiple
+  choice, branching roleplay), grammar cards with text, tables, spoken examples and
+  tips, and `content/characters.json` (name, gender for the voice, avatar). Exercise ids
+  are unique within their lesson (`e1`, `e2`…). The validator now requires a hint for
+  every Serbian word (from this unit's glossary or an earlier one), so tap-for-meaning
+  always works.
+- **Spaced repetition: simplified SM-2**, not FSRS: answers are right or wrong (no
+  self-rating), which SM-2 handles well, and it is easy to test and explain. Every word,
+  chunk and grammar card is a card. A first-try mistake in a lesson makes the item due
+  the same day; extra practice before the due date never pushes the date further.
+- **Progress in localStorage**, one JSON object (small: well under 1 MB even at B2).
+  An unreadable save is kept aside, never thrown away. Export and import as a JSON file
+  through the share sheet ("Save to Files" on iPhone).
+- **XP:** lesson 10 (+5 perfect), repeated lesson 5, unit review 15 (+5), review 10 (+5),
+  test-out 20. **Streak:** local calendar days with a lesson or review; yesterday's streak
+  stands until today ends.
+- **Unit review and test-out pass at 80%** right at the first try. Testing out completes
+  every unit up to the chosen one; its items start with a 4-day interval.
+- **Voices by speaker:** women's lines use Sophie, men's Nicholas; everything else uses
+  the voice chosen in Device check (Nicholas for the owner).
+- A1 Unit 1 uses every exercise type except aspect choice, which first makes sense in
+  A2 (the engine and tests already cover it).
+- Content is bundled into the app (Vite glob). Fine for now; when there are dozens of
+  units, load units on demand.
+
 ## 2026-12-21: Pre-recorded natural voices
 The owner wanted the voice as close to human as possible, tool left to us. Every phrase the
 app speaks is now recorded ahead of time with Microsoft's neural Serbian voices

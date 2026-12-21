@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { sfx } from '../audio/sfx.ts';
 import { useCharacter } from '../ui/CourseContext.tsx';
 import { GlossText } from '../ui/GlossText.tsx';
+import { RichText } from '../ui/GrammarCardView.tsx';
 import { Icon } from '../ui/Icon.tsx';
 import { ChatLine } from './ChatLine.tsx';
 import { say } from './SpeakButton.tsx';
@@ -84,7 +85,10 @@ export function RoleplayEx({ ex, onComplete }: ExerciseProps<'roleplay'>) {
       )}
       {why && (
         <p className="why-tip">
-          <Icon name="bulb" size={18} /> {why.text} Try again.
+          <Icon name="bulb" size={18} />
+          <span>
+            <RichText text={why.text} /> Try again.
+          </span>
         </p>
       )}
       <div ref={end} />

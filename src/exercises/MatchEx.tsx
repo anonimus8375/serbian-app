@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { sfx } from '../audio/sfx.ts';
+import { glossKey } from '../engine/gloss.ts';
 import { shuffle } from '../engine/random.ts';
+import { useGloss } from '../ui/GlossText.tsx';
 import { say } from './SpeakButton.tsx';
 import type { ExerciseProps } from './types.ts';
 
@@ -12,6 +14,7 @@ export function MatchEx({ ex, onComplete }: ExerciseProps<'match'>) {
   const [matched, setMatched] = useState<Set<number>>(new Set());
   const [wrong, setWrong] = useState<string | null>(null);
   const [mistakes, setMistakes] = useState(0);
+  const { isNew } = useGloss();
 
   const tap = (side: 'l' | 'r', pair: number, index: number, text: string) => {
     if (matched.has(pair)) return;
@@ -39,7 +42,7 @@ export function MatchEx({ ex, onComplete }: ExerciseProps<'match'>) {
     if (matched.has(pair)) return 'match-item done';
     if (wrong?.split(' ').includes(`${side}${index}`)) return 'match-item wrong';
     if (sel?.side === side && sel.index === index) return 'match-item selected';
-    return 'match-item';
+    return side === 'l' && isNew(glossKey(left[index].text)) ? 'match-item is-new' : 'match-item';
   };
 
   return (

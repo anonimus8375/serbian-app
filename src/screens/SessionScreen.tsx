@@ -294,7 +294,7 @@ export function SessionScreen({ session, onClose }: Props) {
           )}
         </header>
 
-        <main key={step.key + pos} className="lesson-body">
+        <main key={step.key + pos} className="lesson-body" data-step={step.key}>
           <h2 className="instruction">{ex.instruction ?? defaultInstruction(ex, course.characters[speakerOf(ex) ?? '']?.name)}</h2>
           {exHasNew && (
             <p className="new-tag">

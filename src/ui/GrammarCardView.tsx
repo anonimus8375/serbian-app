@@ -32,7 +32,10 @@ export function GrammarCardView({ card }: { card: GrammarCard }) {
           case 'tip':
             return (
               <p key={i} className="tip">
-                <Icon name="bulb" size={18} /> <RichText text={b.text} />
+                <Icon name="bulb" size={18} />
+                <span>
+                  <RichText text={b.text} />
+                </span>
               </p>
             );
           case 'table':

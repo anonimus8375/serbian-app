@@ -151,6 +151,10 @@
   box-shadow: 0 0 0 var(--b);
 }
 
+.match-item.is-new {
+  background: var(--gold-soft);
+}
+
 .match-item.selected {
   --b: var(--blue);
   background: var(--blue-soft);
@@ -195,6 +199,12 @@
   margin-top: 8px;
 }
 
+.grammar-card .tip svg,
+.why-tip svg {
+  flex: none;
+  margin-top: 2px;
+}
+
 .why-tip {
   display: flex;
   align-items: flex-start;
@@ -236,6 +246,7 @@
 
 .grammar-card .tip {
   display: flex;
+  align-items: flex-start;
   gap: 8px;
   padding: 10px 12px;
   border-radius: var(--radius);
