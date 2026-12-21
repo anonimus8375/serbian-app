@@ -384,11 +384,11 @@
      "question": "In the morning, Vesna the neighbour says:",
      "optionsLang": "sr",
      "options": [
-      "Dobro jutro!",
       "Laku noć!",
-      "Dobro veče!"
+      "Dobro veče!",
+      "Dobro jutro!"
      ],
-     "correct": 0
+     "correct": 2
     },
     {
      "id": "e3",
@@ -398,10 +398,10 @@
      "optionsLang": "sr",
      "options": [
       "Dobar dan!",
-      "Ćao, vidimo se sutra!",
-      "Dobro jutro!"
+      "Dobro jutro!",
+      "Ćao, vidimo se sutra!"
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e4",
@@ -411,10 +411,10 @@
      "optionsLang": "en",
      "options": [
       "Arriving at a café",
-      "At bedtime",
-      "In the morning"
+      "In the morning",
+      "At bedtime"
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e5",
@@ -424,11 +424,11 @@
      "line": "Dobar dan!",
      "translation": "Hello! (Good day!)",
      "options": [
-      "Dobar dan!",
+      "Dobro jutro!",
       "Laku noć!",
-      "Dobro jutro!"
+      "Dobar dan!"
      ],
-     "correct": 0,
+     "correct": 2,
      "note": "*Dobar dan* is the polite hello for most of the day."
     },
     {
@@ -440,10 +440,10 @@
      "translation": "Good night!",
      "options": [
       "Dobar dan!",
-      "Zdravo!",
-      "Laku noć!"
+      "Laku noć!",
+      "Zdravo!"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e7",
@@ -484,8 +484,8 @@
      "translation": "Hi!",
      "answer": "pick",
      "options": [
-      "Laku noć!",
-      "Pica",
+      "Laku noć, Una!",
+      "Hvala, laku noć!",
       "Zdravo!"
      ],
      "grammar": "pronunciation-vowels-r"
@@ -498,9 +498,9 @@
      "translation": "Morning",
      "answer": "pick",
      "options": [
-      "Zdravo!",
       "Jutro",
-      "Pica"
+      "Ćao!",
+      "Dobro veče!"
      ]
     },
     {
@@ -548,8 +548,8 @@
       "Dobro jutro!"
      ],
      "distractors": [
-      "doviđenja",
-      "zdravo"
+      "ne",
+      "hvala"
      ]
     },
     {
@@ -561,10 +561,10 @@
      "translation": "Hi!",
      "options": [
       "Sutra!",
-      "Zdravo!",
-      "Jutro!"
+      "Jutro!",
+      "Zdravo!"
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e7",
@@ -595,8 +595,8 @@
       "Good morning, Ana!"
      ],
      "distractors": [
-      "later",
-      "(good"
+      "afternoon)",
+      "thanks"
      ]
     }
    ]
@@ -615,10 +615,10 @@
      "optionsLang": "sr",
      "options": [
       "Laku noć!",
-      "Ćao!",
-      "Doviđenja!"
+      "Doviđenja!",
+      "Ćao!"
      ],
-     "correct": 1,
+     "correct": 2,
      "grammar": "hi-and-bye",
      "note": "With people your age: *Ćao!* or *Zdravo!*"
     },
@@ -690,8 +690,8 @@
       "Pozdrav, vidimo se!"
      ],
      "distractors": [
-      "pozdrav",
-      "hvala"
+      "kasnije",
+      "pica"
      ]
     },
     {
@@ -702,9 +702,9 @@
      "translation": "Goodbye!",
      "answer": "pick",
      "options": [
-      "Laku noć, Una!",
-      "Vidimo se sutra!",
-      "Doviđenja!"
+      "Doviđenja!",
+      "Dobro veče!",
+      "Laku noć, Una!"
      ]
     },
     {
@@ -739,9 +739,9 @@
      "line": "Pozdrav!",
      "translation": "Bye!",
      "options": [
-      "Dobro jutro!",
+      "Dobar dan!",
       "Ćao!",
-      "Dobar dan!"
+      "Dobro jutro!"
      ],
      "correct": 1,
      "instruction": "Una is leaving for work. Say bye."
@@ -764,8 +764,8 @@
       "Dobar"
      ],
      "options": [
-      "Dobar",
-      "Dobro"
+      "Dobro",
+      "Dobar"
      ],
      "grammar": "greetings-time",
      "hint": "Dan is a masculine word."
@@ -780,8 +780,8 @@
       "Dobro"
      ],
      "options": [
-      "Dobro",
-      "Dobar"
+      "Dobar",
+      "Dobro"
      ],
      "grammar": "greetings-time",
      "hint": "Jutro is neuter: it ends in -o."
@@ -796,9 +796,9 @@
       "veče"
      ],
      "options": [
+      "veče",
       "noć",
-      "dan",
-      "veče"
+      "dan"
      ]
     },
     {
@@ -822,10 +822,10 @@
      "optionsLang": "sr",
      "options": [
       "Laku noć!",
-      "Dobro jutro!",
-      "Dobar dan!"
+      "Dobar dan!",
+      "Dobro jutro!"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e6",
@@ -834,9 +834,9 @@
      "question": "8 pm. You arrive at Una's parents'. You say:",
      "optionsLang": "sr",
      "options": [
-      "Dobro jutro!",
+      "Laku noć!",
       "Dobro veče!",
-      "Laku noć!"
+      "Dobro jutro!"
      ],
      "correct": 1,
      "note": "*Laku noć* is for leaving or going to bed, not for arriving."
@@ -860,7 +860,7 @@
      ],
      "distractors": [
       "sutra",
-      "zdravo"
+      "noć"
      ]
     },
     {
@@ -871,11 +871,11 @@
      "line": "Dobro veče!",
      "translation": "Good evening!",
      "options": [
+      "Ćao!",
       "Dobro jutro!",
-      "Dobro veče!",
-      "Ćao!"
+      "Dobro veče!"
      ],
-     "correct": 1,
+     "correct": 2,
      "note": "With Una's parents, the polite greeting."
     },
     {
@@ -917,10 +917,10 @@
      "optionsLang": "sr",
      "options": [
       "Dobar dan!",
-      "Dobro veče!",
-      "Laku noć!"
+      "Laku noć!",
+      "Dobro veče!"
      ],
-     "correct": 2,
+     "correct": 1,
      "grammar": "greetings-time",
      "note": "Arriving: *Dobro veče*. Leaving late: *Laku noć*."
     },
@@ -932,8 +932,8 @@
      "translation": "Good night!",
      "answer": "pick",
      "options": [
-      "Hvala, laku noć!",
-      "Pica",
+      "Dobro veče!",
+      "Laku noć, Una!",
       "Laku noć!"
      ]
     },
@@ -947,8 +947,8 @@
       "Laku noć, Una!"
      ],
      "distractors": [
-      "dobar",
-      "sutra"
+      "doviđenja",
+      "hvala"
      ]
     },
     {
@@ -964,9 +964,9 @@
      ],
      "correct": 0,
      "buildWith": [
+      "doviđenja",
       "hvala",
-      "pozdrav",
-      "ćao"
+      "da"
      ],
      "instruction": "Una says good night. Build your reply."
     },
@@ -1000,8 +1000,8 @@
       "noć"
      ],
      "options": [
-      "dan",
       "veče",
+      "dan",
       "noć"
      ]
     },
@@ -1073,11 +1073,11 @@
      "line": "Vidimo se sutra?",
      "translation": "See you tomorrow?",
      "options": [
+      "Dobro jutro!",
       "Laku noć!",
-      "Da, vidimo se!",
-      "Dobro jutro!"
+      "Da, vidimo se!"
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e3",
@@ -1089,8 +1089,8 @@
       "Vidimo se kasnije!"
      ],
      "distractors": [
-      "hvala",
-      "doviđenja"
+      "dobro",
+      "zdravo"
      ]
     },
     {
@@ -1103,8 +1103,8 @@
       "Bye, see you tomorrow!"
      ],
      "distractors": [
-      "afternoon)",
-      "una"
+      "no",
+      "pizza"
      ]
     },
     {
@@ -1114,8 +1114,8 @@
      "question": "In a shop, the cashier says “Prijatno!”. What does it mean here?",
      "optionsLang": "en",
      "options": [
-      "See you tomorrow",
       "Good morning",
+      "See you tomorrow",
       "Goodbye, have a nice day"
      ],
      "correct": 2,
@@ -1129,11 +1129,11 @@
      "line": "Prijatno!",
      "translation": "Goodbye, have a nice day!",
      "options": [
-      "Laku noć!",
       "Dobro jutro!",
-      "Hvala, doviđenja!"
+      "Hvala, doviđenja!",
+      "Laku noć!"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e7",
@@ -1143,9 +1143,9 @@
      "translation": "See you tomorrow!",
      "answer": "pick",
      "options": [
-      "Vidimo se sutra!",
-      "Dobro veče!",
-      "Doviđenja!"
+      "Laku noć!",
+      "Pica",
+      "Vidimo se sutra!"
      ]
     },
     {
@@ -1166,9 +1166,9 @@
      "line": "Vidimo se kasnije?",
      "translation": "See you later?",
      "options": [
-      "Dobar dan!",
+      "Da, kasnije!",
       "Ne, sutra!",
-      "Da, kasnije!"
+      "Dobar dan!"
      ],
      "correct": 1,
      "instruction": "Marko asks if you'll meet later. Say no: tomorrow."
@@ -1181,11 +1181,11 @@
      "line": "Pica?",
      "translation": "Pizza?",
      "options": [
-      "Ne, hvala.",
       "Vidimo se!",
+      "Ne, hvala.",
       "Dobro veče!"
      ],
-     "correct": 0,
+     "correct": 1,
      "instruction": "The waiter offers pizza, but you're not hungry. Say no, thanks."
     },
     {
@@ -1211,8 +1211,8 @@
      "question": "Pizza is “pica” in Serbian. How do you say the c?",
      "optionsLang": "en",
      "options": [
-      "Like the c in “cat”",
       "Like the ch in “church”",
+      "Like the c in “cat”",
       "Like the z in Italian “pizza”"
      ],
      "correct": 2,
@@ -1233,11 +1233,11 @@
      "question": "How do you say the j in “jutro”?",
      "optionsLang": "en",
      "options": [
-      "Like the i in Italian “ieri”",
       "Like the h in “hat”",
+      "Like the i in Italian “ieri”",
       "Like the j in “jam”"
      ],
-     "correct": 0,
+     "correct": 1,
      "grammar": "sounds-c-j-h"
     },
     {
@@ -1317,7 +1317,7 @@
      ],
      "distractors": [
       "ne",
-      "doviđenja"
+      "prijatno"
      ]
     },
     {
@@ -1329,10 +1329,10 @@
      "translation": "Pizza?",
      "options": [
       "Doviđenja!",
-      "Da, hvala!",
-      "Laku noć!"
+      "Laku noć!",
+      "Da, hvala!"
      ],
-     "correct": 1,
+     "correct": 2,
      "instruction": "Una asks if you want pizza. Say yes, thanks."
     }
    ]
@@ -1539,11 +1539,11 @@
      "line": "Ćao! Vidimo se kasnije?",
      "translation": "Hi! See you later?",
      "options": [
-      "Dobro jutro!",
       "Da! Ćao!",
-      "Doviđenja!"
+      "Doviđenja!",
+      "Dobro jutro!"
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e3",
@@ -1566,8 +1566,8 @@
       "Ćao, Una! Dobro jutro!"
      ],
      "distractors": [
-      "pica",
-      "hvala"
+      "veče",
+      "sutra"
      ]
     },
     {
@@ -1587,8 +1587,8 @@
      "translation": "Goodbye!",
      "options": [
       "Doviđenja!",
-      "Dobar dan!",
-      "Dobro jutro!"
+      "Dobro jutro!",
+      "Dobar dan!"
      ],
      "correct": 0,
      "instruction": "Gordana says goodbye after lunch. Reply politely."

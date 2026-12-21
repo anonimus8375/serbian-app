@@ -378,11 +378,11 @@
      "question": "Where does Alberto live?",
      "optionsLang": "en",
      "options": [
+      "In a village",
       "In a house",
-      "In a flat in the centre",
-      "In a village"
+      "In a flat in the centre"
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e3",
@@ -391,11 +391,11 @@
      "question": "Where do Una's parents live?",
      "optionsLang": "en",
      "options": [
-      "In Italy",
       "In a big house, far away",
-      "In the centre"
+      "In the centre",
+      "In Italy"
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e4",
@@ -406,10 +406,10 @@
      "translation": "Where do you live?",
      "options": [
       "Zovem se Alberto.",
-      "Živim u Beogradu.",
-      "Iz Italije sam."
+      "Iz Italije sam.",
+      "Živim u Beogradu."
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e5",
@@ -419,11 +419,11 @@
      "line": "Da li je stan daleko?",
      "translation": "Is the flat far?",
      "options": [
+      "Jeste, blizu je.",
       "Nije, blizu je.",
-      "Mali je.",
-      "Jeste, blizu je."
+      "Mali je."
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e6",
@@ -432,11 +432,11 @@
      "question": "“We live together” is:",
      "optionsLang": "sr",
      "options": [
-      "Mi živimo zajedno.",
       "Mi smo zajedno.",
+      "Mi živimo zajedno.",
       "Oni žive zajedno."
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e7",
@@ -483,8 +483,8 @@
       "Živim u Beogradu."
      ],
      "distractors": [
-      "to",
-      "jutro"
+      "srpkinja",
+      "tamo"
      ],
      "grammar": "u-places"
     },
@@ -520,8 +520,8 @@
      "answer": "pick",
      "options": [
       "Živim u stanu.",
-      "Oni žive zajedno u kući.",
-      "Stan je mali, ali je super."
+      "Una i ja živimo zajedno.",
+      "Grad ili selo?"
      ]
     },
     {
@@ -544,8 +544,8 @@
       "Una lives in Belgrade."
      ],
      "distractors": [
-      "marko",
-      "my"
+      "this",
+      "far"
      ]
     },
     {
@@ -607,8 +607,8 @@
       "Gde živiš?"
      ],
      "distractors": [
-      "malo",
-      "ova"
+      "italija",
+      "ovo"
      ],
      "grammar": "im-verbs"
     },
@@ -630,9 +630,9 @@
       "živiš"
      ],
      "options": [
+      "žive",
       "živim",
-      "živiš",
-      "žive"
+      "živiš"
      ],
      "grammar": "im-verbs"
     },
@@ -645,10 +645,10 @@
      "translation": "Where do you live?",
      "options": [
       "Dobro sam.",
-      "U Beogradu, u centru.",
-      "Iz Italije."
+      "Iz Italije.",
+      "U Beogradu, u centru."
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e5",
@@ -658,9 +658,9 @@
      "translation": "Where does Marko live?",
      "answer": "pick",
      "options": [
-      "Gde živiš?",
-      "Gde živi Marko?",
-      "Centar nije daleko."
+      "Stan je mali, ali je super.",
+      "Tvoja kuća je velika!",
+      "Gde živi Marko?"
      ]
     },
     {
@@ -683,8 +683,8 @@
       "Where do Una and Nikola live?"
      ],
      "distractors": [
-      "village",
-      "you"
+      "in",
+      "here"
      ]
     },
     {
@@ -738,8 +738,8 @@
       "Beograd je veliki grad."
      ],
      "distractors": [
-      "italijan",
-      "centar"
+      "zovem",
+      "učim"
      ],
      "grammar": "veliki-mali"
     },
@@ -759,9 +759,9 @@
      "translation": "They live in the country.",
      "answer": "pick",
      "options": [
-      "Stan je blizu.",
-      "Živimo zajedno u stanu.",
-      "Oni žive na selu."
+      "Ne živim u centru.",
+      "Oni žive na selu.",
+      "Stan je blizu."
      ]
     },
     {
@@ -798,8 +798,8 @@
       "Does Gordana live in the country? No, in town."
      ],
      "distractors": [
-      "flat",
-      "this"
+      "centre",
+      "away"
      ]
     },
     {
@@ -892,8 +892,8 @@
       "Moj stan je mali."
      ],
      "distractors": [
-      "loše",
-      "stranci"
+      "nije",
+      "kuća"
      ]
     },
     {
@@ -912,8 +912,8 @@
      "translation": "A small house, a big city.",
      "answer": "pick",
      "options": [
-      "Živim u stanu.",
-      "Tvoja kuća je velika!",
+      "Živim ovde.",
+      "Gde živite?",
       "Mala kuća, veliki grad."
      ]
     },
@@ -937,8 +937,8 @@
       "The house is small, but it's close."
      ],
      "distractors": [
-      "live",
-      "near"
+      "nikola",
+      "my"
      ]
     },
     {
@@ -992,8 +992,8 @@
       "Stan je blizu."
      ],
      "distractors": [
-      "ništa",
-      "prijatelj"
+      "italija",
+      "važi"
      ]
     },
     {
@@ -1012,11 +1012,11 @@
      "line": "Da li je daleko?",
      "translation": "Is it far?",
      "options": [
-      "Nije, blizu je.",
+      "Jeste, blizu.",
       "Mali je.",
-      "Jeste, blizu."
+      "Nije, blizu je."
      ],
-     "correct": 0
+     "correct": 2
     },
     {
      "id": "e4",
@@ -1026,9 +1026,9 @@
      "translation": "It's here, close by.",
      "answer": "pick",
      "options": [
-      "Tu je, blizu.",
-      "Blizu ili daleko?",
-      "Gde žive Una i Nikola?"
+      "Živim u centru, blizu.",
+      "Selo je daleko.",
+      "Tu je, blizu."
      ]
     },
     {
@@ -1051,8 +1051,8 @@
       "The centre isn't far."
      ],
      "distractors": [
-      "una",
-      "mum"
+      "and",
+      "where"
      ]
     },
     {
@@ -1071,9 +1071,9 @@
      "translation": "City or village?",
      "answer": "pick",
      "options": [
+      "Stan je mali, ali je u centru.",
       "Grad ili selo?",
-      "Centar nije daleko.",
-      "Stan je mali, ali je u centru."
+      "Ja živim u centru."
      ]
     },
     {
@@ -1086,8 +1086,8 @@
       "Blizu ili daleko?"
      ],
      "distractors": [
-      "markova",
-      "zovete"
+      "ne",
+      "pozdrav"
      ]
     },
     {
@@ -1142,8 +1142,8 @@
       "Mi živimo zajedno."
      ],
      "distractors": [
-      "tvoja",
-      "žena"
+      "razumete",
+      "umorna"
      ],
      "grammar": "im-verbs"
     },
@@ -1165,8 +1165,8 @@
       "živimo"
      ],
      "options": [
-      "živimo",
       "živim",
+      "živimo",
       "živite"
      ],
      "grammar": "im-verbs"
@@ -1179,9 +1179,9 @@
      "translation": "Do you live together?",
      "answer": "pick",
      "options": [
-      "Kuća je daleko.",
       "Vi živite zajedno?",
-      "Kuća je mala, ali je blizu."
+      "Blizu ili daleko?",
+      "Gde živite?"
      ]
     },
     {
@@ -1192,11 +1192,11 @@
      "line": "Vi živite zajedno?",
      "translation": "Do you live together?",
      "options": [
-      "Ne, mi smo iz Italije.",
       "Da, mi živimo zajedno.",
-      "Zovem se Una."
+      "Zovem se Una.",
+      "Ne, mi smo iz Italije."
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e6",
@@ -1218,8 +1218,8 @@
       "They live together in a house."
      ],
      "distractors": [
-      "city",
-      "country"
+      "isn't",
+      "big"
      ]
     },
     {
@@ -1358,11 +1358,11 @@
      "line": "Gde živi Una?",
      "translation": "Where does Una live?",
      "options": [
+      "Iz Srbije.",
       "U Beogradu, u centru.",
-      "Nema problema.",
-      "Iz Srbije."
+      "Nema problema."
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e3",
@@ -1384,8 +1384,8 @@
       "Gde žive tvoja mama i Nikola?"
      ],
      "distractors": [
-      "oni",
-      "markova"
+      "centar",
+      "niste"
      ]
     },
     {
@@ -1415,9 +1415,9 @@
      "translation": "Is the centre far?",
      "answer": "pick",
      "options": [
-      "Da li je kuća blizu?",
-      "Kuća je daleko.",
-      "Centar je daleko?"
+      "Una i ja živimo zajedno.",
+      "Centar je daleko?",
+      "Tvoja kuća je velika!"
      ]
     }
    ]

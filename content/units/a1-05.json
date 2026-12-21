@@ -362,8 +362,8 @@
      "question": "Why does Alberto say “Ne razumem”?",
      "optionsLang": "en",
      "options": [
-      "He's tired",
       "He doesn't like Dragan",
+      "He's tired",
       "Dragan speaks too fast"
      ],
      "correct": 2
@@ -375,11 +375,11 @@
      "question": "How do you ask someone to slow down?",
      "optionsLang": "sr",
      "options": [
-      "Hvala lepo.",
       "Brzo, molim vas.",
-      "Polako, molim vas."
+      "Polako, molim vas.",
+      "Hvala lepo."
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e4",
@@ -389,11 +389,11 @@
      "line": "Ti učiš srpski?",
      "translation": "You're learning Serbian?",
      "options": [
-      "Ne razumem srpski.",
       "Da, učim srpski.",
+      "Ne razumem srpski.",
       "Zovem se Alberto."
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e5",
@@ -403,8 +403,8 @@
      "line": "Kako si? Šta ima?",
      "translation": "How are you? What's up?",
      "options": [
-      "Nema na čemu.",
       "Doviđenja.",
+      "Nema na čemu.",
       "Izvinite, ne razumem."
      ],
      "correct": 2,
@@ -417,11 +417,11 @@
      "question": "“Malo” means:",
      "optionsLang": "en",
      "options": [
-      "a lot",
       "a little",
+      "a lot",
       "slowly"
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e7",
@@ -468,8 +468,8 @@
       "Ne razumem."
      ],
      "distractors": [
-      "drugarica",
-      "zovete"
+      "prijatno",
+      "možda"
      ],
      "grammar": "ne-razumem"
     },
@@ -504,9 +504,9 @@
      "translation": "I don't know.",
      "answer": "pick",
      "options": [
-      "Ti učiš italijanski?",
       "Ne znam.",
-      "Brzo!"
+      "Engleski? Malo.",
+      "Ne znaš?"
      ]
     },
     {
@@ -527,9 +527,9 @@
      "line": "Razumeš?",
      "translation": "Do you understand?",
      "options": [
-      "Zovem se Alberto.",
+      "Ne, hvala.",
       "Da, razumem.",
-      "Ne, hvala."
+      "Zovem se Alberto."
      ],
      "correct": 1
     },
@@ -543,8 +543,8 @@
       "I don't understand Serbian."
      ],
      "distractors": [
-      "quickly",
-      "but"
+      "polako",
+      "mean"
      ]
     },
     {
@@ -599,8 +599,8 @@
       "Polako, molim te."
      ],
      "distractors": [
-      "se",
-      "izvinite"
+      "zauzet",
+      "razumeš"
      ],
      "grammar": "molim-te"
     },
@@ -619,10 +619,10 @@
      "question": "To Una's father:",
      "optionsLang": "sr",
      "options": [
-      "Polako, molim vas.",
-      "Polako, molim te."
+      "Polako, molim te.",
+      "Polako, molim vas."
      ],
-     "correct": 0,
+     "correct": 1,
      "grammar": "molim-te"
     },
     {
@@ -633,8 +633,8 @@
      "translation": "Quickly!",
      "answer": "pick",
      "options": [
-      "Izvinite, ne razumem.",
-      "Ne znam šta znači.",
+      "Učim srpski.",
+      "Ne znam ovu reč na engleskom.",
       "Brzo!"
      ]
     },
@@ -647,10 +647,10 @@
      "translation": "What's up? How are you? How's Una?",
      "options": [
       "Brzo, molim vas.",
-      "Polako, molim vas.",
-      "Nema problema."
+      "Nema problema.",
+      "Polako, molim vas."
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e6",
@@ -672,8 +672,8 @@
       "A bit slower, please."
      ],
      "distractors": [
-      "and",
-      "brzo"
+      "spell",
+      "(to"
      ]
     },
     {
@@ -686,8 +686,8 @@
       "te"
      ],
      "options": [
-      "vas",
-      "te"
+      "te",
+      "vas"
      ]
     },
     {
@@ -743,8 +743,8 @@
       "Ponovi, molim te."
      ],
      "distractors": [
-      "drug",
-      "sigurno"
+      "ćao",
+      "prijatno"
      ]
     },
     {
@@ -763,9 +763,9 @@
      "translation": "Once more, please.",
      "answer": "pick",
      "options": [
-      "Još jednom, molim.",
-      "Ponovi, molim te.",
-      "Znaš?"
+      "Ne znam šta znači.",
+      "Kako se piše?",
+      "Još jednom, molim."
      ]
     },
     {
@@ -776,11 +776,11 @@
      "line": "Kako se zoveš?",
      "translation": "What's your name?",
      "options": [
-      "Molim? Ponovi, molim te.",
       "Nema na čemu.",
+      "Molim? Ponovi, molim te.",
       "Doviđenja."
      ],
-     "correct": 0,
+     "correct": 1,
      "instruction": "You didn't hear Una. Ask her to repeat."
     },
     {
@@ -803,8 +803,8 @@
       "Ponovite"
      ],
      "options": [
-      "Ponovi",
-      "Ponovite"
+      "Ponovite",
+      "Ponovi"
      ],
      "grammar": "molim-te"
     },
@@ -818,8 +818,8 @@
       "Sorry, say it again once more."
      ],
      "distractors": [
-      "you",
-      "(polite)"
+      "alberto",
+      "and"
      ]
     },
     {
@@ -875,8 +875,8 @@
       "Kako se kaže “thank you” na srpskom?"
      ],
      "distractors": [
-      "zoveš",
-      "drug"
+      "a",
+      "razumete"
      ]
     },
     {
@@ -896,10 +896,10 @@
      "translation": "How do you say “hvala” in Italian?",
      "options": [
       "Ne razumem.",
-      "“Grazie.”",
-      "Molim."
+      "Molim.",
+      "“Grazie.”"
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e4",
@@ -910,8 +910,8 @@
      "answer": "pick",
      "options": [
       "Učim srpski.",
-      "Bravo, Alberto!",
-      "Kako se piše na engleskom?"
+      "“Polako” znači “slowly”.",
+      "Šta znači?"
      ]
     },
     {
@@ -934,8 +934,8 @@
       "You're learning Italian?"
      ],
      "distractors": [
-      "much",
-      "understand"
+      "fast",
+      "and"
      ]
     },
     {
@@ -1016,8 +1016,8 @@
       "Šta znači “polako”?"
      ],
      "distractors": [
-      "sigurno",
-      "je"
+      "posebno",
+      "ništa"
      ]
     },
     {
@@ -1036,11 +1036,11 @@
      "line": "Polako!",
      "translation": "Slowly!",
      "options": [
-      "Zovem se Alberto.",
+      "Šta znači “polako”?",
       "Hvala lepo.",
-      "Šta znači “polako”?"
+      "Zovem se Alberto."
      ],
-     "correct": 2,
+     "correct": 0,
      "instruction": "You don't know the word. Ask what it means."
     },
     {
@@ -1051,8 +1051,8 @@
      "translation": "I don't know what it means.",
      "answer": "pick",
      "options": [
-      "Doviđenja, hvala.",
-      "Polako, molim vas.",
+      "Ponovi, molim te.",
+      "Ne znam, izvinite.",
       "Ne znam šta znači."
      ]
     },
@@ -1089,8 +1089,8 @@
       "“Polako” means “slowly”."
      ],
      "distractors": [
-      "(to",
-      "you're"
+      "the",
+      "in"
      ]
     },
     {
@@ -1157,8 +1157,8 @@
      "optionsLang": "en",
      "options": [
       "Like gn in Italian “gnocchi”",
-      "Like ng in “sing”",
-      "Like n + y, two sounds"
+      "Like n + y, two sounds",
+      "Like ng in “sing”"
      ],
      "correct": 0,
      "grammar": "sounds-lj-nj"
@@ -1179,9 +1179,9 @@
      "translation": "Slowly, please.",
      "answer": "pick",
      "options": [
-      "Ne razumem ovu reč.",
+      "Ponovite, molim vas.",
       "Polako, molim vas.",
-      "Ponovite, molim vas."
+      "Razumete?"
      ]
     },
     {
@@ -1200,9 +1200,9 @@
      "translation": "Say it again, please.",
      "answer": "pick",
      "options": [
-      "Učim srpski, ali malo.",
       "Ne znam ovu reč na engleskom.",
-      "Ponovite, molim vas."
+      "Ponovite, molim vas.",
+      "Još jednom, molim."
      ]
     },
     {
@@ -1215,8 +1215,8 @@
       "Razumem, hvala."
      ],
      "distractors": [
-      "razumete",
-      "te"
+      "lepo",
+      "dan"
      ]
     },
     {
@@ -1246,11 +1246,11 @@
      "line": "Razumete?",
      "translation": "Do you understand?",
      "options": [
+      "Da, razumem.",
       "Molim te.",
-      "Laku noć.",
-      "Da, razumem."
+      "Laku noć."
      ],
-     "correct": 2
+     "correct": 0
     },
     {
      "id": "e11",
@@ -1262,8 +1262,8 @@
       "Ne znaš?"
      ],
      "distractors": [
-      "pica",
-      "može"
+      "nije",
+      "ponovi"
      ]
     },
     {
@@ -1274,11 +1274,11 @@
      "line": "Znaš?",
      "translation": "Do you know?",
      "options": [
+      "Važi.",
       "Ne znam.",
-      "Ne razumeš.",
-      "Važi."
+      "Ne razumeš."
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e13",
@@ -1288,9 +1288,9 @@
      "translation": "I'm learning English and Serbian.",
      "answer": "pick",
      "options": [
-      "Izvini, ponovi još jednom.",
-      "Učim engleski i srpski.",
-      "Kako se kaže na srpskom?"
+      "Ponovi, molim te.",
+      "Ti učiš italijanski?",
+      "Učim engleski i srpski."
      ]
     },
     {
@@ -1311,8 +1311,8 @@
       "How do you say it in Italian?"
      ],
      "distractors": [
-      "this",
-      "again"
+      "quickly",
+      "little"
      ]
     },
     {
@@ -1341,9 +1341,9 @@
      "translation": "In English, please.",
      "answer": "pick",
      "options": [
+      "Izvini, ponovi još jednom.",
       "Na engleskom, molim.",
-      "Šta znači reč “brzo”?",
-      "Bravo, Alberto!"
+      "Ponovite, molim vas."
      ]
     },
     {
@@ -1374,8 +1374,8 @@
       "Učim italijanski? Ne, srpski!"
      ],
      "distractors": [
-      "ali",
-      "prijateljica"
+      "srpskom",
+      "ovu"
      ]
     },
     {
@@ -1387,8 +1387,8 @@
      "answer": "pick",
      "options": [
       "Znam italijanski i engleski.",
-      "“Polako” znači “slowly”.",
-      "Kako se piše?"
+      "Razumete?",
+      "Kako se piše na engleskom?"
      ]
     }
    ]
@@ -1514,8 +1514,8 @@
       "Kako se kaže na srpskom?"
      ],
      "distractors": [
-      "si",
-      "a"
+      "loše",
+      "dobar"
      ]
     },
     {

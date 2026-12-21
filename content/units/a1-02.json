@@ -391,8 +391,8 @@
      "optionsLang": "en",
      "options": [
       "So-so, and tired",
-      "Busy",
-      "Great"
+      "Great",
+      "Busy"
      ],
      "correct": 0
     },
@@ -403,11 +403,11 @@
      "question": "How do you ask Una's mother how she is?",
      "optionsLang": "sr",
      "options": [
-      "Kako ste?",
+      "Kako si?",
       "Šta ima?",
-      "Kako si?"
+      "Kako ste?"
      ],
-     "correct": 0
+     "correct": 2
     },
     {
      "id": "e4",
@@ -417,11 +417,11 @@
      "line": "Zdravo! Kako si?",
      "translation": "Hi! How are you?",
      "options": [
-      "Dobro sam, hvala. A ti?",
+      "Laku noć.",
       "Doviđenja.",
-      "Laku noć."
+      "Dobro sam, hvala. A ti?"
      ],
-     "correct": 0
+     "correct": 2
     },
     {
      "id": "e5",
@@ -431,13 +431,13 @@
      "line": "Dobro, hvala. A Vi?",
      "translation": "Fine, thanks. And you?",
      "options": [
+      "Dobro sam, hvala.",
       "Odlično, hvala!",
-      "Ćao!",
-      "Dobro sam, hvala."
+      "Ćao!"
      ],
-     "correct": 0,
+     "correct": 1,
      "alsoCorrect": [
-      2
+      0
      ]
     },
     {
@@ -447,11 +447,11 @@
      "question": "Who is tired?",
      "optionsLang": "en",
      "options": [
-      "Una's mother",
       "You",
-      "Ana and Una"
+      "Ana and Una",
+      "Una's mother"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e7",
@@ -496,9 +496,9 @@
      "translation": "How are you?",
      "answer": "pick",
      "options": [
+      "Kako si, Ana?",
       "Kako si?",
-      "Ništa posebno, hvala.",
-      "Umoran sam."
+      "Dobro sam, hvala."
      ],
      "grammar": "biti-short"
     },
@@ -512,8 +512,8 @@
       "Kako si, Ana?"
      ],
      "distractors": [
-      "hvala",
-      "je"
+      "umorna",
+      "odlično"
      ]
     },
     {
@@ -536,8 +536,8 @@
      "line": "Zdravo! Kako si?",
      "translation": "Hi! How are you?",
      "options": [
-      "Dobro veče.",
       "Laku noć.",
+      "Dobro veče.",
       "Dobro sam, hvala."
      ],
      "correct": 2
@@ -560,8 +560,8 @@
       "Dobro"
      ],
      "options": [
-      "Dobar",
-      "Dobro"
+      "Dobro",
+      "Dobar"
      ],
      "grammar": "biti-short",
      "hint": "You need “well”, not “good”."
@@ -576,8 +576,8 @@
       "How is Una?"
      ],
      "distractors": [
-      "thanks",
-      "not"
+      "bye",
+      "i'm"
      ]
     },
     {
@@ -657,8 +657,8 @@
       "Nije loše."
      ],
      "distractors": [
-      "dan",
-      "ćao"
+      "odlično",
+      "prijatno"
      ]
     },
     {
@@ -669,9 +669,9 @@
      "translation": "So-so.",
      "answer": "pick",
      "options": [
-      "Dobro sam, hvala. A ti?",
-      "Zauzet sam.",
-      "Onako."
+      "Onako.",
+      "Una je dobro.",
+      "Super, hvala!"
      ]
     },
     {
@@ -681,11 +681,11 @@
      "question": "Ana says “Onako”. She means:",
      "optionsLang": "en",
      "options": [
-      "so-so",
+      "very bad",
       "great",
-      "very bad"
+      "so-so"
      ],
-     "correct": 0
+     "correct": 2
     },
     {
      "id": "e5",
@@ -695,11 +695,11 @@
      "line": "Kako si?",
      "translation": "How are you?",
      "options": [
-      "Dobar dan.",
       "Nije loše.",
-      "Laku noć."
+      "Laku noć.",
+      "Dobar dan."
      ],
-     "correct": 1,
+     "correct": 0,
      "instruction": "Say you're not bad."
     },
     {
@@ -792,8 +792,8 @@
       "Umoran sam."
      ],
      "distractors": [
-      "si",
-      "da"
+      "sutra",
+      "noć"
      ],
      "grammar": "umoran-umorna"
     },
@@ -831,8 +831,8 @@
       "Ana is busy."
      ],
      "distractors": [
-      "how",
-      "i'm"
+      "not",
+      "so-so"
      ]
     },
     {
@@ -842,10 +842,10 @@
      "question": "Una is tired. She says:",
      "optionsLang": "sr",
      "options": [
-      "Umorna sam.",
-      "Umoran sam."
+      "Umoran sam.",
+      "Umorna sam."
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e6",
@@ -855,11 +855,11 @@
      "line": "Kako si?",
      "translation": "How are you?",
      "options": [
-      "Laku noć.",
       "Umoran sam.",
-      "Umorna sam."
+      "Umorna sam.",
+      "Laku noć."
      ],
-     "correct": 1,
+     "correct": 0,
      "instruction": "You're tired. Tell Una.",
      "note": "A man says *umoran*."
     },
@@ -881,9 +881,9 @@
      "translation": "Una is tired.",
      "answer": "pick",
      "options": [
-      "Nije loše.",
+      "Nije loše, hvala.",
       "Una je umorna.",
-      "Loše sam."
+      "Umoran sam."
      ]
     },
     {
@@ -938,8 +938,8 @@
       "Dobro sam, hvala. A ti?"
      ],
      "distractors": [
-      "noć",
-      "i"
+      "umoran",
+      "pica"
      ]
     },
     {
@@ -951,10 +951,10 @@
      "translation": "I'm fine. And you?",
      "options": [
       "Kako ste?",
-      "Laku noć.",
-      "I ja."
+      "I ja.",
+      "Laku noć."
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e3",
@@ -972,9 +972,9 @@
      "translation": "What's up?",
      "answer": "pick",
      "options": [
-      "Dobar dan! Kako ste?",
-      "Šta ima?",
-      "Dobro sam."
+      "Kako je Una?",
+      "Kako ste?",
+      "Šta ima?"
      ]
     },
     {
@@ -985,9 +985,9 @@
      "line": "Šta ima?",
      "translation": "What's up?",
      "options": [
-      "Doviđenja.",
+      "Dobro jutro.",
       "Ništa posebno. A ti?",
-      "Dobro jutro."
+      "Doviđenja."
      ],
      "correct": 1
     },
@@ -1011,8 +1011,8 @@
       "Everything is fine."
      ],
      "distractors": [
-      "ana",
-      "too"
+      "are",
+      "so-so"
      ]
     },
     {
@@ -1033,8 +1033,8 @@
       "posebno"
      ],
      "options": [
-      "posebno",
-      "dobro"
+      "dobro",
+      "posebno"
      ]
     },
     {
@@ -1108,8 +1108,8 @@
       "Kako ste?"
      ],
      "distractors": [
-      "a",
-      "doviđenja"
+      "dobar",
+      "sve"
      ]
     },
     {
@@ -1128,9 +1128,9 @@
      "line": "Dobar dan! Kako ste?",
      "translation": "Hello! How are you?",
      "options": [
-      "Ćao!",
+      "Dobro sam, hvala. A ti?",
       "Dobro sam, hvala. A Vi?",
-      "Dobro sam, hvala. A ti?"
+      "Ćao!"
      ],
      "correct": 1,
      "note": "With Una's mother, *A Vi?*"
@@ -1174,8 +1174,8 @@
       "si"
      ],
      "options": [
-      "si",
-      "ste"
+      "ste",
+      "si"
      ]
     },
     {
@@ -1235,9 +1235,9 @@
      "translation": "Nothing special, thanks.",
      "answer": "pick",
      "options": [
-      "Šta ima, Ana?",
-      "Kako si?",
-      "Ništa posebno, hvala."
+      "Zauzet sam, ćao!",
+      "Ništa posebno, hvala.",
+      "Loše sam."
      ]
     },
     {
@@ -1257,8 +1257,8 @@
      "answer": "pick",
      "options": [
       "Umoran sam.",
-      "Ana je umorna.",
-      "Kako si, Ana?"
+      "Ništa posebno, hvala.",
+      "Ana je umorna."
      ]
     },
     {
@@ -1269,11 +1269,11 @@
      "line": "Šta ima?",
      "translation": "What's up?",
      "options": [
-      "Sve je u redu.",
       "Dobro jutro.",
+      "Sve je u redu.",
       "Doviđenja."
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e6",
@@ -1300,11 +1300,11 @@
      "question": "Which one is polite?",
      "optionsLang": "sr",
      "options": [
-      "Kako si?",
       "Šta ima?",
-      "Kako ste?"
+      "Kako ste?",
+      "Kako si?"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e9",
@@ -1316,8 +1316,8 @@
       "Zauzet sam, ćao!"
      ],
      "distractors": [
-      "da",
-      "si"
+      "onako",
+      "ništa"
      ]
     }
    ]
@@ -1442,11 +1442,11 @@
      "line": "Kako si?",
      "translation": "How are you?",
      "options": [
+      "Doviđenja.",
       "Super! A ti?",
-      "Kako ste?",
-      "Doviđenja."
+      "Kako ste?"
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e3",
@@ -1468,8 +1468,8 @@
       "Kako je Una?"
      ],
      "distractors": [
-      "super",
-      "ćao"
+      "kasnije",
+      "noć"
      ]
     },
     {
@@ -1492,9 +1492,9 @@
      "line": "Umorna sam.",
      "translation": "I'm tired.",
      "options": [
-      "Kako ste?",
+      "Dobar dan!",
       "I ja!",
-      "Dobar dan!"
+      "Kako ste?"
      ],
      "correct": 1
     }

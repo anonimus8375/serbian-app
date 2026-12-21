@@ -33,6 +33,18 @@ function* strings(value: unknown, at = '$'): Generator<[string, string]> {
   }
 }
 
+const NAME_ENDINGS = new Set(['', 'a', 'e', 'i', 'o', 'u', 'om', 'oj', 'em', 'in', 'ina', 'ine', 'ino', 'inu', 'ov', 'ova', 'ove', 'ovo', 'ovu']);
+
+/** A character's name in another case: Ana → Anu, Ani, Anom; Marko → Marka, Markom. */
+function isNameForm(word: string, names: string[]): boolean {
+  if (word[0] !== word[0].toUpperCase()) return false;
+  const w = glossKey(word);
+  return names.some((n) => {
+    const stem = /[aeiou]$/.test(n) ? n.slice(0, -1) : n;
+    return w.startsWith(stem) && NAME_ENDINGS.has(w.slice(stem.length));
+  });
+}
+
 /** Checks that make sense only for one exercise type (indexes, references, graph). */
 function checkExercise(ex: Exercise, where: string, speakers: Set<string>, cards: Set<string>): string[] {
   const errors: string[] = [];
@@ -181,7 +193,8 @@ export function validateContent(files: ContentFiles, opts: { minUses?: number } 
           const text = full.replace(/“[^”]*”/g, ' ');
           const missing = segment(text, has)
             .filter((s) => !s.key)
-            .flatMap((s) => s.text.match(/\p{L}+(?:['’]\p{L}+)*/gu) ?? []);
+            .flatMap((s) => s.text.match(/\p{L}+(?:['’]\p{L}+)*/gu) ?? [])
+            .filter((w) => !isNameForm(w, names));
           for (const word of new Set(missing)) {
             errors.push(`${where}: no hint for "${word}" (in "${full}"): add it to the glossary`);
           }

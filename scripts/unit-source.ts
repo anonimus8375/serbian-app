@@ -98,7 +98,6 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
   const lessons: Lesson[] = [];
   const vocab: VocabEntry[] = [];
   const sentences: Sentence[] = []; // all of the unit, for listening distractors
-  const rng = seeded(id);
   let section = 'meta';
   let autoIndex = 0;
 
@@ -120,6 +119,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
 
   const unitWords = () => Object.keys(glossary).filter((k) => !k.includes(' '));
   const pickDistractors = (answerWords: string[], n: number, lang: 'sr' | 'en'): string[] => {
+    const rng = seeded(id + answerWords.join(' ') + lang);
     const avoid = new Set(answerWords.map(glossKey));
     const pool =
       lang === 'sr'
@@ -138,6 +138,8 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
   const base = () => ({ id: nextId(), reviewed: reviewed() });
 
   const sentenceExercise = (s: Sentence, mode: SentenceMode): Exercise => {
+    // Seeded by the sentence itself, so editing one line never reshuffles the others.
+    const rng = seeded(id + s.sr[0] + mode);
     switch (mode) {
       case 'tiles':
         return { ...base(), type: 'tiles', direction: 'to-sr', prompt: s.en[0], accepted: s.sr, distractors: pickDistractors(tileWords(s.sr[0]), 2, 'sr') };
@@ -162,6 +164,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
 
   /** Options "right | wrong | +also-right": right first in the source, shuffled here. */
   const options = (spec: string) => {
+    const rng = seeded(id + spec);
     const raw = split(spec, '|');
     const entries = raw.map((o, i) => ({ text: o.replace(/^\+/, ''), right: i === 0 || o.startsWith('+') }));
     const mixed = shuffle(entries, rng);
@@ -365,7 +368,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
           add({ ...base(), type: 'fill', text, translation, accepted: split(answers, '/') });
         } else {
           const raw = split(answers, '|');
-          add({ ...base(), type: 'fill', text, translation, accepted: [raw[0]], options: shuffle(raw, rng) });
+          add({ ...base(), type: 'fill', text, translation, accepted: [raw[0]], options: shuffle(raw, seeded(id + text)) });
         }
         return;
       }
@@ -382,7 +385,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
         let pairs: [string, string][];
         if (rest.trim() === 'auto') {
           const words = Object.entries(glossary).filter(([k]) => !k.includes(' '));
-          pairs = shuffle(words, rng)
+          pairs = shuffle(words, seeded(id + (lesson?.id ?? '')))
             .slice(0, 5)
             .map(([k, g]) => [k, g.en.replace(/\s*\(.*?\)/g, '').split(/[;,]/)[0].trim()]);
         } else {
