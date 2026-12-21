@@ -30,6 +30,8 @@ export const ProgressSchema = z.object({
   xp: z.number(),
   lessons: z.record(z.string(), z.object({ first: z.string(), last: z.string(), times: z.number(), best: z.number() })),
   units: z.record(z.string(), z.object({ done: z.string(), testedOut: z.boolean().optional() })),
+  /** Section checkpoints passed, by the unit that closes the section. */
+  checkpoints: z.record(z.string(), z.string()).default({}),
   days: z.record(z.string(), z.object({ xp: z.number(), lessons: z.number(), reviews: z.number() })),
   /** Spaced-repetition cards: "w:<word or chunk>" and "g:<grammar card id>". */
   cards: z.record(z.string(), CardSchema),
@@ -53,6 +55,7 @@ export function emptyProgress(today: string): Progress {
     xp: 0,
     lessons: {},
     units: {},
+    checkpoints: {},
     days: {},
     cards: {},
     grammarSeen: [],
@@ -144,6 +147,10 @@ export function completeUnit(
     lessons,
     units: { ...p.units, [u.unitId]: p.units[u.unitId] ?? { done: today, testedOut: u.testedOut || undefined } },
   };
+}
+
+export function passCheckpoint(p: Progress, unitId: string, today: string): Progress {
+  return p.checkpoints[unitId] ? p : { ...p, checkpoints: { ...p.checkpoints, [unitId]: today } };
 }
 
 export function markGrammarSeen(p: Progress, id: string): Progress {

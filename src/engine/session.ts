@@ -22,7 +22,7 @@ export interface SessionStep {
   recycled?: boolean;
 }
 
-export type SessionKind = 'lesson' | 'unit-review' | 'test-out' | 'review' | 'weak' | 'listening';
+export type SessionKind = 'lesson' | 'unit-review' | 'test-out' | 'checkpoint' | 'review' | 'weak' | 'listening';
 
 export interface Session {
   kind: SessionKind;
@@ -140,6 +140,20 @@ export function testOutSession(course: Course, unit: Unit, rng: Rng = Math.rando
     unit,
     steps: all.map((p, i) => step(p.ex, p.unit, p.lesson, p.items, i)),
   };
+}
+
+/** End of a section: the story with its questions, then a test over the section. */
+export function checkpointSession(course: Course, unit: Unit, rng: Rng = Math.random): Session {
+  const glossary = glossaryUpTo(course, unit.id);
+  const story = (unit.checkpoint?.exercises ?? []).map((ex, i) => ({
+    ...step(ex, unit, undefined, itemsIn(ex, glossary), i),
+    key: `${unit.id}-checkpoint/${ex.id}/${i}`,
+  }));
+  const sectionUnits = course.units.filter((u) => u.level === unit.level && u.section === unit.section);
+  const test = shuffle(pool(course, sectionUnits), rng)
+    .slice(0, 12)
+    .map((p, i) => step(p.ex, p.unit, p.lesson, p.items, 200 + i));
+  return { kind: 'checkpoint', title: unit.checkpoint?.title ?? 'Checkpoint', unit, steps: [...story, ...test] };
 }
 
 /** Pass mark for unit reviews and test-outs: right at the first attempt. */
@@ -264,6 +278,7 @@ export function sessionXp(kind: SessionKind, opts: { perfect: boolean; repeat?: 
     case 'unit-review':
       return 15 + bonus;
     case 'test-out':
+    case 'checkpoint':
       return 20;
     default:
       return 10 + bonus;

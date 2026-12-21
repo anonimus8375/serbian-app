@@ -81,6 +81,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
               {unitNodes.map(({ node, i }) => {
                 const { state } = node;
                 const isTrophy = node.kind === 'review';
+                const isCheckpoint = node.kind === 'checkpoint';
                 const x = WAVE[(i + u * 2) % WAVE.length];
                 const lessons = unit.lessons.length;
                 return (
@@ -92,25 +93,33 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                   >
                     {state === 'current' && open !== i && <div className="node-start">Start</div>}
                     <button
-                      className={`node ${state}${isTrophy ? ' trophy' : ''}`}
-                      aria-label={`${unit.title}, ${isTrophy ? 'unit review' : `lesson ${node.index + 1}`}, ${state}`}
+                      className={`node ${state}${isTrophy ? ' trophy' : ''}${isCheckpoint ? ' checkpoint' : ''}`}
+                      aria-label={`${unit.title}, ${isCheckpoint ? 'section checkpoint' : isTrophy ? 'unit review' : `lesson ${node.index + 1}`}, ${state}`}
                       onClick={(e) => {
                         e.stopPropagation();
                         setOpen(open === i ? null : i);
                       }}
                     >
                       <Icon
-                        name={state === 'locked' ? 'lock' : isTrophy ? 'trophy' : state === 'done' ? 'check' : 'star'}
+                        name={state === 'locked' ? 'lock' : isCheckpoint ? 'flag' : isTrophy ? 'trophy' : state === 'done' ? 'check' : 'star'}
                         size={state === 'locked' ? 28 : 34}
                       />
                     </button>
                     {open === i && (
                       <div className={`node-pop ${state}`} onClick={(e) => e.stopPropagation()}>
-                        <h3>{node.kind === 'lesson' ? node.lesson.title : 'Unit review'}</h3>
+                        <h3>
+                          {node.kind === 'lesson'
+                            ? node.lesson.title
+                            : node.kind === 'checkpoint'
+                              ? `Checkpoint: ${unit.checkpoint?.title ?? ''}`
+                              : 'Unit review'}
+                        </h3>
                         <p>
                           {state === 'locked'
                             ? 'Complete the lessons above to unlock this one.'
-                            : node.kind === 'review'
+                            : node.kind === 'checkpoint'
+                              ? `A story, then a test on all of section ${unit.section}. Get 80% to move on.`
+                              : node.kind === 'review'
                               ? 'The whole unit, mixed. Get 80% right to complete it.'
                               : `Lesson ${node.index + 1} of ${lessons}`}
                         </p>
@@ -123,7 +132,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                               onStart(node);
                             }}
                           >
-                            {state === 'done' ? 'Practise again +5 XP' : isTrophy ? 'Start +15 XP' : 'Start +10 XP'}
+                            {state === 'done' ? 'Practise again +5 XP' : isCheckpoint ? 'Start +20 XP' : isTrophy ? 'Start +15 XP' : 'Start +10 XP'}
                           </Button>
                         )}
                       </div>

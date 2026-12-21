@@ -276,6 +276,13 @@ export const Unit = z.strictObject({
   glossaryEn: z.record(z.string(), Text),
   grammar: z.array(GrammarCard),
   lessons: z.array(Lesson).min(1),
+  /** On the last unit of a section: a longer story and questions, then a section test. */
+  checkpoint: z
+    .strictObject({
+      title: Text,
+      exercises: z.array(Exercise).min(2),
+    })
+    .optional(),
 });
 
 export type VocabEntry = z.infer<typeof VocabEntry>;

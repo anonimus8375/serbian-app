@@ -372,3 +372,11 @@
   background: var(--blue-soft);
   color: var(--blue);
 }
+
+.node.checkpoint:not(.locked) {
+  width: 84px;
+  height: 76px;
+  background: var(--purple);
+  color: #fff;
+  box-shadow: 0 var(--depth) 0 color-mix(in srgb, var(--purple) 65%, #000);
+}

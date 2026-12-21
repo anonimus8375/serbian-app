@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import type { Exercise } from '../src/content/schema.ts';
 import { tileWords } from '../src/content/texts.ts';
 import { evaluate } from '../src/engine/evaluate.ts';
-import { lessonSession, unitReviewSession } from '../src/engine/session.ts';
+import { checkpointSession, lessonSession, unitReviewSession } from '../src/engine/session.ts';
 import { seeded } from '../src/engine/random.ts';
 import { loadCourseFromDisk } from './load-course.ts';
 
@@ -45,7 +45,8 @@ function canBuild(answer: string, bank: string[]): boolean {
 describe.each(course.units.map((u) => [u.id, u] as const))('unit %s', (_, unit) => {
   it('every exercise accepts its right answer', () => {
     const failures: string[] = [];
-    for (const lesson of unit.lessons) {
+    const checkpoint = unit.checkpoint ? [{ id: `${unit.id}-checkpoint`, exercises: unit.checkpoint.exercises }] : [];
+    for (const lesson of [...unit.lessons, ...checkpoint]) {
       for (const ex of lesson.exercises) {
         const where = `${lesson.id}/${ex.id}`;
         const answer = rightAnswer(ex);
@@ -87,6 +88,13 @@ describe.each(course.units.map((u) => [u.id, u] as const))('unit %s', (_, unit) 
     expect(unit.lessons[0].kind).toBe('conversation');
     expect(unit.lessons.at(-1)!.kind).toBe('your-turn');
     for (const l of unit.lessons) expect(l.exercises.length, l.id).toBeGreaterThanOrEqual(6);
+  });
+
+  it('a section checkpoint opens with its story', () => {
+    if (!unit.checkpoint) return;
+    const s = checkpointSession(course, unit, seeded(2));
+    expect(s.steps[0].ex.type).toBe('conversation');
+    expect(s.steps.length).toBeGreaterThan(unit.checkpoint.exercises.length);
   });
 
   it('builds lessons and a unit review', () => {

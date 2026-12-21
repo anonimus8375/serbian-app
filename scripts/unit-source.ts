@@ -112,6 +112,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
   }
 
   let card: GrammarCard | null = null;
+  let story: Lesson | null = null;
   let lesson: Lesson | null = null;
   let last: Exercise | null = null;
   let block: { kind: 'talk' | 'roleplay'; ex: Exercise; node?: string } | null = null;
@@ -190,6 +191,10 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
         const [cid, ctitle, summary] = split(head.slice(8), '|');
         card = { id: cid, title: ctitle, summary: summary ?? ctitle, reviewed: reviewed(), blocks: [] };
         grammar.push(card);
+      } else if (head.startsWith('story ')) {
+        section = 'lesson';
+        story = { id: `${id}-story`, title: head.slice(6).trim(), kind: 'parts', reviewed: reviewed(), exercises: [] };
+        lesson = story;
       } else if (head.startsWith('lesson ')) {
         section = 'lesson';
         const m = head.slice(7).match(/^(.*?)\s*\[(conversation|parts|your-turn)\]$/);
@@ -407,5 +412,6 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
     grammar,
     lessons,
   };
+  if (story) unit.checkpoint = { title: (story as Lesson).title, exercises: (story as Lesson).exercises };
   return { unit, vocab };
 }

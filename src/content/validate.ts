@@ -117,7 +117,7 @@ export function validateContent(files: ContentFiles, opts: { minUses?: number } 
   }
   // Proper names need no hint ("Una", "Baka Desa" → "baka" is a word, though).
   const names = chars.success
-    ? chars.data.filter((c) => !c.role && c.id !== 'you').flatMap((c) => glossKey(c.name).split(' ').slice(-1))
+    ? chars.data.filter((c) => !c.role).flatMap((c) => glossKey(c.name).split(' ').slice(-1))
     : [];
 
   const units: { file: ContentFile; unit: UnitT }[] = [];
@@ -161,7 +161,10 @@ export function validateContent(files: ContentFiles, opts: { minUses?: number } 
 
     const has = (k: string) => glossary.has(k);
     const uses = new Map<string, number>(); // glossary key -> exercises using it in this unit
-    for (const lesson of unit.lessons) {
+    const checkpoint = unit.checkpoint
+      ? [{ id: `${unit.id}-checkpoint`, title: unit.checkpoint.title, kind: 'parts' as const, reviewed: false, exercises: unit.checkpoint.exercises }]
+      : [];
+    for (const lesson of [...unit.lessons, ...checkpoint]) {
       claim(lesson.id, `${file.path} lesson`);
       if (!lesson.id.startsWith(`${unit.id}-`)) errors.push(`${file.path}: lesson id "${lesson.id}" must start with ${unit.id}-`);
       const exIds = new Set<string>();
@@ -173,12 +176,14 @@ export function validateContent(files: ContentFiles, opts: { minUses?: number } 
         // A word inside a chunk counts too: "dobro" is practised in "dobro jutro".
         const seen = new Set(serbianTexts(ex).flatMap((t) => keysIn(t, has)).flatMap((k) => [k, ...k.split(' ').filter(has)]));
         for (const k of seen) uses.set(k, (uses.get(k) ?? 0) + 1);
-        for (const text of serbianTexts(ex)) {
+        for (const full of serbianTexts(ex)) {
+          // Words quoted from another language (Kako se kaže “thank you”?) need no hint.
+          const text = full.replace(/“[^”]*”/g, ' ');
           const missing = segment(text, has)
             .filter((s) => !s.key)
             .flatMap((s) => s.text.match(/\p{L}+(?:['’]\p{L}+)*/gu) ?? []);
           for (const word of new Set(missing)) {
-            errors.push(`${where}: no hint for "${word}" (in "${text}"): add it to the glossary`);
+            errors.push(`${where}: no hint for "${word}" (in "${full}"): add it to the glossary`);
           }
         }
       }

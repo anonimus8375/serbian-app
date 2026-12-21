@@ -4,6 +4,7 @@ import { loadCourse } from './content/bundled.ts';
 import type { Unit } from './content/schema.ts';
 import { currentUnit, pathNodes, reachedUnits, type PathNode } from './engine/path.ts';
 import {
+  checkpointSession,
   lessonSession,
   listeningSession,
   reviewSession,
@@ -54,7 +55,9 @@ export function App() {
     setSession(
       node.kind === 'lesson'
         ? lessonSession(course, node.unit, node.lesson, getProgress(), dayKey())
-        : unitReviewSession(course, node.unit),
+        : node.kind === 'checkpoint'
+          ? checkpointSession(course, node.unit)
+          : unitReviewSession(course, node.unit),
     );
 
   const startReview = (mode: 'review' | 'weak' | 'listening') =>

@@ -27,6 +27,7 @@ import {
   isWordItem,
   itemKey,
   markGrammarSeen,
+  passCheckpoint,
   type ItemResult,
 } from '../progress/progress.ts';
 import { getProgress, updateProgress } from '../progress/store.ts';
@@ -200,6 +201,10 @@ export function SessionScreen({ session, onClose }: Props) {
           }, p),
         );
       }
+      if (session.kind === 'checkpoint' && passed && session.unit) {
+        const unitId = session.unit.id;
+        updateProgress((p, today) => passCheckpoint(p, unitId, today));
+      }
       updateProgress((p, today) => finishReview(p, xp, today));
     }
     sfx.complete();
@@ -222,15 +227,17 @@ export function SessionScreen({ session, onClose }: Props) {
         ? perfect
           ? 'Perfect lesson!'
           : 'Lesson complete!'
-        : kind === 'unit-review' || kind === 'test-out'
+        : kind === 'unit-review' || kind === 'test-out' || kind === 'checkpoint'
           ? passed
             ? kind === 'test-out'
               ? 'You jumped ahead!'
-              : 'Unit complete!'
+              : kind === 'checkpoint'
+                ? 'Section complete!'
+                : 'Unit complete!'
             : 'Almost there'
           : 'Review done!';
     const message =
-      (kind === 'unit-review' || kind === 'test-out') && !passed
+      (kind === 'unit-review' || kind === 'test-out' || kind === 'checkpoint') && !passed
         ? `You need ${PASS_ACCURACY}% right at the first try. Practise a little and try again.`
         : perfect
           ? 'No mistakes. Bravo!'
