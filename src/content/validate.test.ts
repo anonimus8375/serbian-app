@@ -78,6 +78,12 @@ describe('validateContent', () => {
     expect(errors.some((e) => e.includes('Cyrillic'))).toBe(true);
   });
 
+  it('rejects Croatian and ijekavian forms, but not words that merely contain them', () => {
+    expect(run([file(unit({ title: 'Jučer' }))]).some((e) => e.includes('not standard Serbian'))).toBe(true);
+    expect(run([file(unit({ title: 'Lijepo je' }))]).some((e) => e.includes('not standard Serbian'))).toBe(true);
+    expect(run([file(unit({ title: 'Kinoteka' }))]).some((e) => e.includes('not standard Serbian'))).toBe(false);
+  });
+
   it('reports schema errors with a readable path', () => {
     const errors = run([file(unit({}, [dialogue({ options: [] })]))]);
     expect(errors.some((e) => e.includes('$.lessons[0].exercises[0].options'))).toBe(true);

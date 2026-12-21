@@ -42,6 +42,8 @@ contradict them. Add a line here whenever a unit states a new fact.
   Girlfriend Ana.
 - **Ana**: Una's friend, a doctor (*lekarka*), works in the centre, blonde, has a red
   jacket and two brothers.
+- **Summer holiday** (A2-17): a week in Greece in July, by car, in an apartment near the
+  beach that Una booked; Luka comes too. Last year they were in Greece too (A2-02).
 - **Zlatibor weekend** (A2 section 1 story): Alberto, Una, Marko and Ana went skiing;
   Alberto fell many times, Marko broke his arm.
 - **Jelena**: Una's friend from Novi Sad; tall, long black hair, blue eyes (A1-40).

@@ -17,6 +17,18 @@ export interface ContentFiles {
 
 const CYRILLIC = /[Ѐ-ӿԀ-ԯ]/;
 
+/** Croatian or ijekavian words that slip in easily; the course is ekavian Serbian. */
+const NOT_SERBIAN_WORDS = [
+  'jučer', 'tjedan', 'tjedna', 'tjedno', 'kruh', 'kruha', 'kava', 'kavu', 'kave', 'tisuća', 'tisuću',
+  'vlak', 'vlakom', 'kazalište', 'glazba', 'glazbu', 'sveučilište', 'obitelj', 'kuhati', 'kuham', 'kuhaš',
+  'mlijeko', 'mlijeka', 'lijepo', 'lijep', 'lijepa', 'htio', 'htjela', 'sretan', 'sretna', 'točno', 'tko',
+  'mjesec', 'mjesta', 'vrijeme', 'uvijek', 'dijete', 'nogomet', 'kino', 'dućan', 'rajčica', 'krumpir',
+  'mrkva', 'zrakoplov', 'ljeto', 'bijel', 'bijela', 'bijeli', 'cijena', 'lijevo', 'pjesma', 'vjerojatno',
+  'kolodvor', 'španjolska', 'njemačka', 'španjolka', 'talijan', 'talijanski', 'siječanj', 'veljača',
+  'ožujak', 'travanj', 'svibanj', 'lipanj', 'srpanj', 'kolovoz', 'rujan', 'listopad', 'prosinac',
+];
+const NOT_SERBIAN = new RegExp(`(?<!\\p{L})(${NOT_SERBIAN_WORDS.join('|')})(?!\\p{L})`, 'iu');
+
 /** Formats a zod issue path as $.lessons[0].title */
 function formatPath(path: readonly PropertyKey[]): string {
   return '$' + path.map((p) => (typeof p === 'number' ? `[${p}]` : `.${String(p)}`)).join('');
@@ -115,6 +127,8 @@ export function validateContent(files: ContentFiles, opts: { minUses?: number } 
     for (const [at, s] of strings(file.data)) {
       if (CYRILLIC.test(s)) errors.push(`${file.path} ${at}: Cyrillic text is not allowed (use latinica): "${s}"`);
       if (/^\s*(\.\.\.|…|TODO|XXX)\s*$/.test(s)) errors.push(`${file.path} ${at}: placeholder text "${s}"`);
+      const foreign = NOT_SERBIAN.exec(s);
+      if (foreign) errors.push(`${file.path} ${at}: "${foreign[1]}" is Croatian or ijekavian, not standard Serbian: "${s}"`);
     }
   }
 

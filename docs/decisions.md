@@ -2,6 +2,12 @@
 
 Newest first. Each entry: what was decided, why, and whether it is open.
 
+## 2026-12-21: Safety nets for content quality
+- `docs/story.md` lists every fact the course states about the characters (ages, jobs,
+  where they've been, what they've eaten). New units are checked against it.
+- The validator rejects common Croatian and ijekavian words (*jučer, tjedan, kruh,
+  lijepo, tko…*), which can slip into Serbian text.
+
 ## 2026-12-21: Story continuity in A1 section 6
 - **A1-43 is the first visit to Una's aunt and uncle** (*tetka Mira* and *teča Zoran*,
   Gordana's sister and her husband) instead of to Gordana and Dragan: the story had
