@@ -114,6 +114,7 @@ export function validateContent(files: ContentFiles, opts: { minUses?: number } 
   for (const file of [vocabFile, charFile, ...unitFiles]) {
     for (const [at, s] of strings(file.data)) {
       if (CYRILLIC.test(s)) errors.push(`${file.path} ${at}: Cyrillic text is not allowed (use latinica): "${s}"`);
+      if (/^\s*(\.\.\.|…|TODO|XXX)\s*$/.test(s)) errors.push(`${file.path} ${at}: placeholder text "${s}"`);
     }
   }
 
