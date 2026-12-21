@@ -1,6 +1,8 @@
 // Small user settings kept in localStorage.
 export interface Settings {
   sound: boolean;
+  /** Voice chosen in Device check; undefined = pick the best one automatically. */
+  voiceURI?: string;
 }
 
 const KEY = 'srpski.settings';

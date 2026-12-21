@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { currentVoice, loadVoices } from '../audio/voices.ts';
+import { chooseVoice, currentVoice, isNaturalVoice, loadVoices, serbianVoices } from '../audio/voices.ts';
 import { say } from '../exercises/SpeakButton.tsx';
 import { Button } from '../ui/Button.tsx';
 import { Icon } from '../ui/Icon.tsx';
@@ -35,6 +35,15 @@ export function DeviceCheck() {
   }, []);
 
   const noVoice = voices !== null && !voice;
+  const candidates = voices ? serbianVoices(voices) : [];
+  const hasNatural = candidates.some(isNaturalVoice);
+
+  // Selecting a voice plays the sample at once (inside the tap, as iOS requires).
+  const pick = (v: SpeechSynthesisVoice) => {
+    chooseVoice(v.voiceURI);
+    setVoice(currentVoice());
+    say(SAMPLE);
+  };
 
   return (
     <div className="card device-check">
@@ -68,6 +77,35 @@ export function DeviceCheck() {
               Speech.
             </li>
           </ul>
+        </div>
+      )}
+
+      {candidates.length > 1 && (
+        <div className="voice-choice">
+          <p className="small faint">Tap a voice to hear it and use it:</p>
+          {candidates.map((v) => (
+            <button
+              key={v.voiceURI}
+              className={`voice-option${v.voiceURI === voice?.voiceURI ? ' is-on' : ''}`}
+              onClick={() => pick(v)}
+            >
+              <Icon name="speaker" size={18} />
+              <span>
+                {v.name} <span className="faint">({v.lang})</span>
+              </span>
+              {isNaturalVoice(v) && <span className="voice-tag">natural</span>}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {voice && !hasNatural && (
+        <div className="voice-help">
+          <p>
+            <strong>Want a less robotic voice?</strong> On iPhone: Settings → Accessibility → Read
+            &amp; Speak (Spoken Content) → Voices → Croatian. If a voice is listed as{' '}
+            <em>Enhanced</em> or <em>Premium</em>, download it, then close and reopen the app.
+          </p>
         </div>
       )}
 

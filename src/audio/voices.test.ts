@@ -33,6 +33,29 @@ describe('pickSerbianVoice', () => {
     expect(pickSerbianVoice([v('en-GB'), v('en-US'), v('it-IT')])).toBeUndefined();
   });
 
+  it('prefers an Enhanced or Natural voice over a compact one', () => {
+    const picked = pickSerbianVoice([
+      { lang: 'hr-HR', name: 'Lana', voiceURI: 'com.apple.voice.compact.hr-HR.Lana', localService: true },
+      { lang: 'hr-HR', name: 'Lana', voiceURI: 'com.apple.voice.enhanced.hr-HR.Lana', localService: true },
+    ]);
+    expect(picked?.voiceURI).toContain('enhanced');
+    const edge = pickSerbianVoice([
+      v('sr-Latn-RS', 'Microsoft Nicholas Online (Natural) - Serbian (Latin, Serbia)', false),
+      v('sr-Latn-RS', 'Some Local Voice', true),
+    ]);
+    expect(edge?.name).toMatch(/Natural/);
+  });
+
+  it('uses the voice the learner chose, if it is still installed', () => {
+    const voices = [
+      { lang: 'hr-HR', name: 'Lana', voiceURI: 'lana' },
+      { lang: 'hr-HR', name: 'Matej', voiceURI: 'matej' },
+    ];
+    expect(pickSerbianVoice(voices, 'matej')?.name).toBe('Matej');
+    expect(pickSerbianVoice(voices, 'gone')?.name).toBe('Lana');
+    expect(pickSerbianVoice([v('en-US', 'English', true)], 'English')).toBeUndefined();
+  });
+
   it('returns undefined when nothing suitable exists', () => {
     expect(pickSerbianVoice([v('en-US'), v('ru-RU')])).toBeUndefined();
   });

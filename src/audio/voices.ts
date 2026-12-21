@@ -14,9 +14,12 @@
 // Later, recorded MP3s by the native speaker can take over: `speakNow` is the single
 // entry point, so a recording lookup can go in front of the TTS call.
 
+import { getSettings, saveSettings } from '../settings.ts';
+
 export interface VoiceLike {
   lang: string;
   name: string;
+  voiceURI?: string;
   localService?: boolean;
 }
 
@@ -29,18 +32,41 @@ function langPrefix(lang: string): string {
 const isLatinVariant = (v: VoiceLike) => /latn|latin/i.test(`${v.lang} ${v.name}`);
 
 /**
- * Picks the best voice for Serbian: sr-* first (Latin variant preferred), then
- * hr-*, then bs-*. Within a language, on-device voices win (they work offline).
+ * High-quality voices sound far less robotic: iOS "Enhanced" / "Premium" downloads
+ * (voiceURI com.apple.voice.enhanced.* / .premium.*) and Edge's online "Natural" voices.
+ */
+export const isNaturalVoice = (v: VoiceLike) =>
+  /enhanced|premium|natural|neural/i.test(`${v.name} ${v.voiceURI ?? ''}`);
+
+const isSerbianFamily = (v: VoiceLike) =>
+  (PREFERENCE as readonly string[]).includes(langPrefix(v.lang));
+
+/** All voices that may read Serbian (sr, hr, bs), best first. */
+export function serbianVoices<V extends VoiceLike>(voices: readonly V[]): V[] {
+  const rank = (v: V) => PREFERENCE.indexOf(langPrefix(v.lang) as (typeof PREFERENCE)[number]);
+  const score = (v: V) =>
+    (isNaturalVoice(v) ? 4 : 0) + (isLatinVariant(v) ? 2 : 0) + (v.localService ? 1 : 0);
+  return voices
+    .filter(isSerbianFamily)
+    .sort((a, b) => rank(a) - rank(b) || score(b) - score(a));
+}
+
+/**
+ * Picks the voice for Serbian. A voice the learner chose (by voiceURI) wins if it is
+ * still installed. Otherwise sr-* first, then hr-*, then bs-*; within a language a
+ * natural-sounding voice wins, then the Latin variant, then on-device voices.
  * Returns undefined when none exists: callers must not fall back to another language.
  */
-export function pickSerbianVoice<V extends VoiceLike>(voices: readonly V[]): V | undefined {
-  for (const prefix of PREFERENCE) {
-    const matches = voices.filter((v) => langPrefix(v.lang) === prefix);
-    if (matches.length === 0) continue;
-    const score = (v: V) => (isLatinVariant(v) ? 2 : 0) + (v.localService ? 1 : 0);
-    return [...matches].sort((a, b) => score(b) - score(a))[0];
+export function pickSerbianVoice<V extends VoiceLike>(
+  voices: readonly V[],
+  preferredURI?: string,
+): V | undefined {
+  const candidates = serbianVoices(voices);
+  if (preferredURI) {
+    const chosen = candidates.find((v) => (v.voiceURI ?? v.name) === preferredURI);
+    if (chosen) return chosen;
   }
-  return undefined;
+  return candidates[0];
 }
 
 const synth = (): SpeechSynthesis | undefined =>
@@ -53,7 +79,13 @@ let problemListener: ((message: string) => void) | undefined;
 
 function refreshVoice(): void {
   const s = synth();
-  if (s) voice = pickSerbianVoice(s.getVoices());
+  if (s) voice = pickSerbianVoice(s.getVoices(), getSettings().voiceURI);
+}
+
+/** Uses the given voice from now on (stored in settings); undefined = automatic. */
+export function chooseVoice(voiceURI: string | undefined): void {
+  saveSettings({ voiceURI });
+  refreshVoice();
 }
 
 /** Call once at start-up: voices load asynchronously on most browsers. */
@@ -111,7 +143,9 @@ export function speakNow(text: string, opts: { slow?: boolean } = {}): SpeakResu
   const u = new SpeechSynthesisUtterance(text);
   u.voice = v;
   u.lang = v.lang;
-  u.rate = opts.slow ? 0.6 : 0.9;
+  // Normal speed sounds most natural; slowed-down synthetic speech sounds robotic.
+  u.rate = opts.slow ? 0.7 : 1;
+  u.pitch = 1;
   u.onstart = () => {
     unlocked = true;
   };
