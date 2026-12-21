@@ -2,6 +2,17 @@
 
 Newest first. Each entry: what was decided, why, and whether it is open.
 
+## 2026-12-21: Story continuity in A1 section 6
+- **A1-43 is the first visit to Una's aunt and uncle** (*tetka Mira* and *teča Zoran*,
+  Gordana's sister and her husband) instead of to Gordana and Dragan: the story had
+  already taken Alberto to dinner at Una's parents' in section 4. Same grammar (*Vi*
+  and plural commands, guest phrases); A1-44 is lunch at their table, A1-45 the goodbye.
+  The A1 final story *Nedeljni ručak* is the whole family at Gordana and Dragan's.
+- **New friend Jelena** (Una's friend from Novi Sad) for A1-40, because Vesna is
+  already the neighbour Alberto knows.
+- **Fixed facts** so they stay the same everywhere: Alberto works in an office, from home
+  on Fridays; Una is short with blonde hair; Gordana says *ti* to Alberto, he says *Vi*.
+
 ## 2026-12-21: Repetition inside lessons, full course now, text sources
 - **Repetition.** The owner wants words to come back across lessons and units, not only
   in reviews. Each lesson now mixes in 3 exercises from lessons already done, chosen for
