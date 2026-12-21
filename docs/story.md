@@ -55,7 +55,8 @@ contradict them. Add a line here whenever a unit states a new fact.
   Alberto fell many times, Marko broke his arm.
 - **Jelena**: Una's friend from Novi Sad; tall, long black hair, blue eyes (A1-40).
 - **Stefan**: Alberto's colleague; worked all weekend (A2-01).
-- **Vesna**: the neighbour in Alberto's building; knows everything about everyone.
+- **Vesna**: the neighbour in Alberto's building; knows everything about everyone. Has a
+  daughter in Novi Sad; Alberto waters her plants (A2-29).
 
 ## How people address each other
 - Alberto uses *ti* with Una, friends, Nikola and Desa; *Vi* with Gordana, Dragan, Mira
