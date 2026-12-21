@@ -2,6 +2,32 @@
 
 Newest first. Each entry: what was decided, why, and whether it is open.
 
+## 2026-12-21: Visual design direction
+The owner asked for a playful, smooth, Duolingo-like feel. The app uses the genre's
+conventions with its own identity (no Duolingo assets, colours, font or mascot):
+- Nunito (rounded, OFL licence), self-hosted, Latin + Latin Extended only (č ć š ž đ).
+- Own palette: blue for actions, gold for XP, orange for the streak, green/red for
+  feedback, a colour per unit. Tokens live in `src/styles/tokens.css`; dark mode supported.
+- Chunky "3D" buttons, cards and path nodes that press down on tap.
+- Learning path: a winding column of lesson nodes under sticky unit banners.
+- Lessons: full-screen, progress bar, feedback panel that slides up (green/red) with a
+  synthesized sound (Web Audio, no files), wrong answers re-queued at the end of the
+  lesson, a "N in a row" combo, and a celebration screen with confetti.
+- Serbian praise words in feedback (Odlično!, Bravo!, Tačno!) so it teaches as it cheers.
+- Typing exercises have accent keys (č ć š ž đ dž): no long-press needed on iPhone.
+- Respects "reduce motion". Sound effects can be turned off in Me → Settings.
+- `src/demo/` holds sample data for this preview; it goes once real content arrives.
+
+## 2026-12-21: Never speak Serbian with a non-Serbian voice
+On a laptop with only English and Italian voices, the browser read Serbian with an
+English voice. The app now uses only sr, hr or bs voices; with none, audio stays off and
+the device check explains how to add one (iPhone: Croatian voice in Spoken Content
+settings; Windows: Microsoft Edge or a Croatian Windows voice). The device check lists
+every voice on the device.
+
+## 2026-12-21: Ekavian confirmed
+The owner confirmed standard ekavian Serbian (mleko, lepo, dete) for all content.
+
 ## 2026-12-21: Phase 1 setup
 
 ### Stack
@@ -54,4 +80,4 @@ has none. The suggested fix downgrades vite-plugin-pwa, so the advisories are ac
 until workbox updates.
 
 ## Open questions
-- **Ekavian:** confirm with the native reviewer before content production (CLAUDE.md).
+None right now.

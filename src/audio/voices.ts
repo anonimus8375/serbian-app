@@ -1,6 +1,7 @@
 // Voice selection for Web Speech API text-to-speech.
 // iOS ships no Serbian voice; Croatian reads Latin-script Serbian correctly
-// in almost all cases, so it is the fallback.
+// in almost all cases, so it is the fallback. Any other language is never used:
+// an English voice reading Serbian teaches wrong pronunciation.
 
 export interface VoiceLike {
   lang: string;
@@ -14,14 +15,19 @@ function langPrefix(lang: string): string {
   return lang.toLowerCase().replace('_', '-').split('-')[0];
 }
 
-/** Picks the best voice for Serbian: sr-* first, then hr-*, then bs-*. */
+const isLatinVariant = (v: VoiceLike) => /latn|latin/i.test(`${v.lang} ${v.name}`);
+
+/**
+ * Picks the best voice for Serbian: sr-* first (Latin variant preferred), then
+ * hr-*, then bs-*. Within a language, on-device voices win (they work offline).
+ * Returns undefined when none exists: callers must not fall back to another language.
+ */
 export function pickSerbianVoice<V extends VoiceLike>(voices: readonly V[]): V | undefined {
   for (const prefix of PREFERENCE) {
     const matches = voices.filter((v) => langPrefix(v.lang) === prefix);
-    if (matches.length > 0) {
-      // Prefer on-device voices: they work offline.
-      return matches.find((v) => v.localService) ?? matches[0];
-    }
+    if (matches.length === 0) continue;
+    const score = (v: V) => (isLatinVariant(v) ? 2 : 0) + (v.localService ? 1 : 0);
+    return [...matches].sort((a, b) => score(b) - score(a))[0];
   }
   return undefined;
 }
@@ -38,16 +44,26 @@ export function loadVoices(timeoutMs = 2000): Promise<SpeechSynthesisVoice[]> {
   });
 }
 
-export function speak(text: string, voice: SpeechSynthesisVoice | undefined): void {
-  if (typeof speechSynthesis === 'undefined') return;
+let cached: Promise<SpeechSynthesisVoice | undefined> | undefined;
+
+/** The Serbian-capable voice on this device, looked up once. */
+export function getSerbianVoice(): Promise<SpeechSynthesisVoice | undefined> {
+  cached ??= loadVoices().then(pickSerbianVoice);
+  return cached;
+}
+
+/**
+ * Speaks Serbian text. Returns false (and stays silent) when the device has no
+ * Serbian, Croatian or Bosnian voice.
+ */
+export async function speak(text: string, opts: { slow?: boolean } = {}): Promise<boolean> {
+  const voice = await getSerbianVoice();
+  if (!voice || typeof speechSynthesis === 'undefined') return false;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
-  if (voice) {
-    u.voice = voice;
-    u.lang = voice.lang;
-  } else {
-    u.lang = 'sr-RS';
-  }
-  u.rate = 0.9;
+  u.voice = voice;
+  u.lang = voice.lang;
+  u.rate = opts.slow ? 0.6 : 0.9;
   speechSynthesis.speak(u);
+  return true;
 }

@@ -21,6 +21,18 @@ describe('pickSerbianVoice', () => {
     expect(picked?.name).toBe('local');
   });
 
+  it('prefers the Latin-script Serbian voice over the Cyrillic one', () => {
+    const picked = pickSerbianVoice([
+      v('sr-RS', 'Nicholas (Cyrillic)'),
+      v('sr-Latn-RS', 'Nicholas (Latin)', false),
+    ]);
+    expect(picked?.lang).toBe('sr-Latn-RS');
+  });
+
+  it('never picks English or Italian, even if they are the only voices', () => {
+    expect(pickSerbianVoice([v('en-GB'), v('en-US'), v('it-IT')])).toBeUndefined();
+  });
+
   it('returns undefined when nothing suitable exists', () => {
     expect(pickSerbianVoice([v('en-US'), v('ru-RU')])).toBeUndefined();
   });

@@ -30,8 +30,8 @@ export default defineConfig({
         lang: 'en',
         display: 'standalone',
         orientation: 'portrait',
-        background_color: '#fbf8f3',
-        theme_color: '#c6363c',
+        background_color: '#ffffff',
+        theme_color: '#ffffff',
         start_url: base,
         scope: base,
         icons: [
@@ -42,7 +42,7 @@ export default defineConfig({
       },
       workbox: {
         // Cache everything the app needs to run offline, including content JSON.
-        globPatterns: ['**/*.{js,css,html,svg,png,json,mp3,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2,json,mp3,webmanifest}'],
       },
     }),
   ],
