@@ -1158,6 +1158,158 @@
    ]
   },
   {
+   "id": "a1-35-l9",
+   "title": "Extra practice",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vruće je danas.",
+     "translation": "It's hot today.",
+     "answer": "pick",
+     "options": [
+      "Mračno je u stanu?",
+      "Vruće je danas.",
+      "Kao uvek, ključevi su u ormaru."
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Is it dark in the flat?",
+     "accepted": [
+      "Mračno je u stanu?"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nema mleka, idem u market.",
+     "translation": "There's no milk, I'm going to the supermarket.",
+     "answer": "type"
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-en",
+     "prompt": "Frižider je u kuhinji.",
+     "accepted": [
+      "The fridge is in the kitchen"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vruće je, ugasi šporet.",
+     "translation": "It's hot, switch off the cooker.",
+     "answer": "pick",
+     "options": [
+      "Daljinski je na stolu.",
+      "Una pere sudove? Ne, ja.",
+      "Vruće je, ugasi šporet."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mračno je u kuhinji.",
+     "translation": "It's dark in the kitchen.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Evo ga, daljinski!",
+     "translation": "Here it is, the remote!",
+     "answer": "pick",
+     "options": [
+      "Nema mleka u frižideru.",
+      "Mačka je na krevetu.",
+      "Evo ga, daljinski!"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Is there no milk in the fridge?",
+     "accepted": [
+      "Nema mleka u frižideru?"
+     ],
+     "distractors": [
+      "jabuke",
+      "kuća"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Where are the keys? On the table?",
+     "accepted": [
+      "Gde su ključevi? Na stolu?"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Turn off the light and the TV.",
+     "accepted": [
+      "Ugasi svetlo i televizor."
+     ],
+     "distractors": [
+      "nije",
+      "govori"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Daljinski je u frižideru? Ozbiljno?",
+     "translation": "The remote is in the fridge? Seriously?",
+     "answer": "type"
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "type",
+     "direction": "to-en",
+     "prompt": "Ključ je u ormaru.",
+     "accepted": [
+      "The key is in the wardrobe"
+     ]
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stolica je na terasi.",
+     "translation": "The chair is on the balcony.",
+     "answer": "pick",
+     "options": [
+      "Ko pere sudove danas?",
+      "Stolica je na terasi.",
+      "Gde je moj ključ?"
+     ]
+    }
+   ]
+  },
+  {
    "id": "a1-35-l8",
    "title": "Your turn: an evening at home",
    "kind": "your-turn",
@@ -1353,150 +1505,6 @@
      "text": "Frižider? Ima pivo.",
      "translation": "The fridge? There's beer.",
      "answer": "type"
-    },
-    {
-     "id": "e11",
-     "reviewed": false,
-     "type": "listen",
-     "text": "Vruće je danas.",
-     "translation": "It's hot today.",
-     "answer": "pick",
-     "options": [
-      "Mračno je u stanu?",
-      "Vruće je danas.",
-      "Kao uvek, ključevi su u ormaru."
-     ]
-    },
-    {
-     "id": "e12",
-     "reviewed": false,
-     "type": "type",
-     "direction": "to-sr",
-     "prompt": "Is it dark in the flat?",
-     "accepted": [
-      "Mračno je u stanu?"
-     ]
-    },
-    {
-     "id": "e13",
-     "reviewed": false,
-     "type": "listen",
-     "text": "Nema mleka, idem u market.",
-     "translation": "There's no milk, I'm going to the supermarket.",
-     "answer": "type"
-    },
-    {
-     "id": "e14",
-     "reviewed": false,
-     "type": "type",
-     "direction": "to-en",
-     "prompt": "Frižider je u kuhinji.",
-     "accepted": [
-      "The fridge is in the kitchen"
-     ]
-    },
-    {
-     "id": "e15",
-     "reviewed": false,
-     "type": "listen",
-     "text": "Vruće je, ugasi šporet.",
-     "translation": "It's hot, switch off the cooker.",
-     "answer": "pick",
-     "options": [
-      "Daljinski je na stolu.",
-      "Una pere sudove? Ne, ja.",
-      "Vruće je, ugasi šporet."
-     ]
-    },
-    {
-     "id": "e16",
-     "reviewed": false,
-     "type": "listen",
-     "text": "Mračno je u kuhinji.",
-     "translation": "It's dark in the kitchen.",
-     "answer": "type"
-    },
-    {
-     "id": "e17",
-     "reviewed": false,
-     "type": "listen",
-     "text": "Evo ga, daljinski!",
-     "translation": "Here it is, the remote!",
-     "answer": "pick",
-     "options": [
-      "Nema mleka u frižideru.",
-      "Mačka je na krevetu.",
-      "Evo ga, daljinski!"
-     ]
-    },
-    {
-     "id": "e18",
-     "reviewed": false,
-     "type": "tiles",
-     "direction": "to-sr",
-     "prompt": "Is there no milk in the fridge?",
-     "accepted": [
-      "Nema mleka u frižideru?"
-     ],
-     "distractors": [
-      "jabuke",
-      "kuća"
-     ]
-    },
-    {
-     "id": "e19",
-     "reviewed": false,
-     "type": "type",
-     "direction": "to-sr",
-     "prompt": "Where are the keys? On the table?",
-     "accepted": [
-      "Gde su ključevi? Na stolu?"
-     ]
-    },
-    {
-     "id": "e20",
-     "reviewed": false,
-     "type": "tiles",
-     "direction": "to-sr",
-     "prompt": "Turn off the light and the TV.",
-     "accepted": [
-      "Ugasi svetlo i televizor."
-     ],
-     "distractors": [
-      "nije",
-      "govori"
-     ]
-    },
-    {
-     "id": "e21",
-     "reviewed": false,
-     "type": "listen",
-     "text": "Daljinski je u frižideru? Ozbiljno?",
-     "translation": "The remote is in the fridge? Seriously?",
-     "answer": "type"
-    },
-    {
-     "id": "e22",
-     "reviewed": false,
-     "type": "type",
-     "direction": "to-en",
-     "prompt": "Ključ je u ormaru.",
-     "accepted": [
-      "The key is in the wardrobe"
-     ]
-    },
-    {
-     "id": "e23",
-     "reviewed": false,
-     "type": "listen",
-     "text": "Stolica je na terasi.",
-     "translation": "The chair is on the balcony.",
-     "answer": "pick",
-     "options": [
-      "Ko pere sudove danas?",
-      "Stolica je na terasi.",
-      "Gde je moj ključ?"
-     ]
     }
    ]
   }

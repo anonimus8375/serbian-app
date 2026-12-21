@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { compileUnit, vocabId } from './unit-source.ts';
+import { compileUnit, splitLongLessons, vocabId } from './unit-source.ts';
+import type { Lesson } from '../src/content/schema.ts';
 
 const ctx = { earlierWords: ['kafa'], speakers: new Set(['ana', 'you']) };
 const src = `# a1-99 | Test | Test unit
@@ -73,5 +74,25 @@ describe('unit source compiler', () => {
   it('makes ascii vocabulary ids', () => {
     expect(vocabId('laku noć')).toBe('laku-noc');
     expect(vocabId('đak')).toBe('djak');
+  });
+});
+
+describe('splitLongLessons', () => {
+  const lesson = (n: number, count: number): Lesson =>
+    ({ id: `a1-99-l${n}`, title: `L${n}`, kind: 'parts', reviewed: false,
+       exercises: Array.from({ length: count }, (_, i) => ({ id: `e${i + 1}`, type: 'tiles' })) }) as unknown as Lesson;
+
+  it('splits a long last lesson into extra lessons placed before it, keeping old ids', () => {
+    const lessons = [lesson(1, 8), lesson(2, 35)];
+    splitLongLessons('a1-99', lessons);
+    expect(lessons.map((l) => l.id)).toEqual(['a1-99-l1', 'a1-99-l3', 'a1-99-l4', 'a1-99-l2']);
+    expect(lessons.map((l) => l.exercises.length)).toEqual([8, 10, 15, 10]);
+    expect(lessons[1].exercises[0].id).toBe('e1');
+  });
+
+  it('leaves short lessons alone', () => {
+    const lessons = [lesson(1, 12), lesson(2, 9)];
+    splitLongLessons('a1-99', lessons);
+    expect(lessons.map((l) => l.exercises.length)).toEqual([12, 9]);
   });
 });

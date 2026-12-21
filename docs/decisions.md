@@ -2,6 +2,13 @@
 
 Newest first. Each entry: what was decided, why, and whether it is open.
 
+## 2026-12-22: Lessons stay short
+- Extra practice lines had made some units' last lesson 25 to 97 exercises long. The
+  compiler now splits any lesson over 12 exercises: it keeps the first 10, and the rest
+  become *Extra practice* lessons of about 10, placed before *Your turn*. Existing lesson
+  ids are unchanged (new lessons take the next numbers), so saved progress stays valid.
+- The playthrough test fails if any lesson has more than 15 exercises.
+
 ## 2026-12-21: Safety nets for content quality
 - `docs/story.md` lists every fact the course states about the characters (ages, jobs,
   where they've been, what they've eaten). New units are checked against it.

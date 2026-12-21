@@ -88,6 +88,8 @@ describe.each(course.units.map((u) => [u.id, u] as const))('unit %s', (_, unit) 
     expect(unit.lessons[0].kind).toBe('conversation');
     expect(unit.lessons.at(-1)!.kind).toBe('your-turn');
     for (const l of unit.lessons) expect(l.exercises.length, l.id).toBeGreaterThanOrEqual(6);
+    // A lesson takes 3 to 5 minutes: never more than 15 exercises.
+    for (const l of unit.lessons) expect(l.exercises.length, l.id).toBeLessThanOrEqual(15);
   });
 
   it('a section checkpoint opens with its story', () => {

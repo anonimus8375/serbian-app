@@ -16,6 +16,8 @@ contradict them. Add a line here whenever a unit states a new fact.
 - Moved into the current flat with Una recently (the new neighbour in A1-12).
 - Works for a company, in an office in the centre (A1-11), usually in the office, from
   home on Fridays and some other days (A1-12, A1-37). Works nine to five.
+- Worked as a waiter when he was young (his worst job, A2-44). Favourite film: an old
+  Italian one. Most beautiful place: the beach where he met Una.
 - Goes to the gym after work. Likes hiking. Afraid of dogs (A2-39). Supports no football team (A2-25). Goes to bed late.
 - Lives with Una in a new, small flat in the centre of Belgrade (A1-34, A1-39); the
   kitchen is old and ugly. Fifth floor (A2-23). Neighbour: Vesna, who lives above them.
@@ -41,7 +43,8 @@ contradict them. Add a line here whenever a unit states a new fact.
 - **Nikola** (Una's brother): 20, student, has a car, plays the guitar, into
   photography, supports Partizan (A2-25). Looks like Dragan. For his birthday Alberto and Una
   gave him a ticket for a match (A2-21).
-- **Baka Desa**: 85, in the village, cooks all day. Says *ti* to Alberto.
+- **Baka Desa**: 85, in the village, cooks all day; has a garden, hens, a cow, plum trees
+  and makes šljivovica (A2-51). Alberto and she say *ti* to each other.
 - **Mira and Zoran**: first visited in A1-43. Alberto says *Vi*.
 - **Čika Bora**: Dragan's kum, his best man (A2-27).
 - **New neighbours** downstairs, from Novi Sad, with a dog (A2-27).

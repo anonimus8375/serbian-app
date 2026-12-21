@@ -86,6 +86,45 @@ function pair(s: string, line: number): [string, string] {
   return [s.slice(0, i).trim(), s.slice(i + 3).trim()];
 }
 
+/** A lesson should take 3 to 5 minutes. */
+export const LESSON_MAX = 12;
+const LESSON_CHUNK = 10;
+
+/**
+ * Splits any lesson longer than LESSON_MAX: it keeps its first LESSON_CHUNK exercises,
+ * and the rest become "Extra practice" lessons of about LESSON_CHUNK each. They go
+ * before the unit's last lesson (Your turn) or right after the lesson they came from.
+ * Existing lesson ids never change; the new lessons take the next free numbers.
+ */
+export function splitLongLessons(unitId: string, lessons: Lesson[]): void {
+  let next = lessons.length + 1;
+  for (let i = 0; i < lessons.length; i++) {
+    const lesson = lessons[i];
+    if (lesson.exercises.length <= LESSON_MAX) continue;
+    const rest = lesson.exercises.splice(LESSON_CHUNK);
+    const chunks: Exercise[][] = [];
+    for (let at = 0; at < rest.length; at += LESSON_CHUNK) chunks.push(rest.slice(at, at + LESSON_CHUNK));
+    if (chunks.length > 1 && chunks[chunks.length - 1].length < 6) {
+      const tail = chunks.pop()!;
+      chunks[chunks.length - 1].push(...tail);
+    }
+    if (chunks.length === 1 && chunks[0].length < 6) {
+      lesson.exercises.push(...chunks[0]);
+      continue;
+    }
+    const extras: Lesson[] = chunks.map((exercises, k) => ({
+      id: `${unitId}-l${next++}` as Lesson['id'],
+      title: k === 0 ? 'Extra practice' : `Extra practice ${k + 1}`,
+      kind: 'parts' as Lesson['kind'],
+      reviewed: lesson.reviewed,
+      exercises: exercises.map((ex, j) => ({ ...ex, id: `e${j + 1}` })),
+    }));
+    const isLast = i === lessons.length - 1;
+    lessons.splice(isLast ? i : i + 1, 0, ...extras);
+    i += isLast ? extras.length : extras.length;
+  }
+}
+
 export function compileUnit(source: string, ctx: CompileContext): Compiled {
   const lines = source.replace(/\r/g, '').split('\n');
   const header = lines.findIndex((l) => l.startsWith('# '));
@@ -413,6 +452,8 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
         throw new SourceError(`line ${n}: unknown tag "${tag}"`);
     }
   });
+
+  splitLongLessons(id, lessons);
 
   const unit: Unit = {
     id: id as Unit['id'],

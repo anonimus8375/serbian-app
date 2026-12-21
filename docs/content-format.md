@@ -62,6 +62,9 @@ Lines starting with `|` make a table (first one is the header), `- ` spoken exam
 ```
 
 Kinds: `[conversation]` (lesson 1), `[parts]`, `[your-turn]` (last lesson).
+A lesson longer than 12 exercises is split by the compiler: it keeps 10, and the rest
+become *Extra practice* lessons of about 10 (before *Your turn*). Write as many practice
+lines as you like at the end of a unit; they are spread into short lessons automatically.
 One exercise per line. In option lists the **first option is the right one** (the app
 shuffles them); `+` marks another right option.
 
