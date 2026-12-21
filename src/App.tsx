@@ -7,7 +7,9 @@ import { ReviewScreen } from './screens/ReviewScreen.tsx';
 import { GrammarScreen } from './screens/GrammarScreen.tsx';
 import { MeScreen } from './screens/MeScreen.tsx';
 import { LessonScreen } from './screens/LessonScreen.tsx';
-import { SAMPLE_LESSON, SAMPLE_PATH } from './demo/sample.ts';
+import { SAMPLE_GLOSSARY_EN, SAMPLE_GLOSSARY_SR, SAMPLE_LESSON, SAMPLE_PATH } from './demo/sample.ts';
+
+const GLOSSARY = { sr: SAMPLE_GLOSSARY_SR, en: SAMPLE_GLOSSARY_EN };
 
 type Tab = 'learn' | 'review' | 'grammar' | 'me';
 
@@ -68,7 +70,7 @@ export function App() {
       </nav>
 
       {lesson && (
-        <LessonScreen exercises={SAMPLE_LESSON} onClose={() => setLesson(null)} onFinish={finishLesson} />
+        <LessonScreen exercises={SAMPLE_LESSON} glossary={GLOSSARY} onClose={() => setLesson(null)} onFinish={finishLesson} />
       )}
     </div>
   );

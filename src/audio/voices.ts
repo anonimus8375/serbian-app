@@ -1,7 +1,18 @@
-// Voice selection for Web Speech API text-to-speech.
-// iOS ships no Serbian voice; Croatian reads Latin-script Serbian correctly
-// in almost all cases, so it is the fallback. Any other language is never used:
-// an English voice reading Serbian teaches wrong pronunciation.
+// Text-to-speech for Serbian (Web Speech API).
+//
+// Voice rule: only sr, hr or bs voices. iOS ships no Serbian voice; Croatian reads
+// Latin-script Serbian correctly in almost all cases. Any other language is never
+// used: an English voice reading Serbian teaches wrong pronunciation.
+//
+// iOS Safari rules this module follows:
+// - speech must start synchronously inside the tap handler (no await before speak),
+// - cancel() right before speak() can swallow the new utterance, so cancel only
+//   when something is actually playing,
+// - speech without a tap is blocked until one tap has "unlocked" audio,
+// - keep a reference to the playing utterance so it is not garbage-collected.
+//
+// Later, recorded MP3s by the native speaker can take over: `speakNow` is the single
+// entry point, so a recording lookup can go in front of the TTS call.
 
 export interface VoiceLike {
   lang: string;
@@ -32,38 +43,99 @@ export function pickSerbianVoice<V extends VoiceLike>(voices: readonly V[]): V |
   return undefined;
 }
 
-/** Resolves the voice list, waiting for the async 'voiceschanged' event if needed. */
+const synth = (): SpeechSynthesis | undefined =>
+  typeof speechSynthesis === 'undefined' ? undefined : speechSynthesis;
+
+let voice: SpeechSynthesisVoice | undefined;
+let unlocked = false;
+let current: SpeechSynthesisUtterance | undefined;
+let problemListener: ((message: string) => void) | undefined;
+
+function refreshVoice(): void {
+  const s = synth();
+  if (s) voice = pickSerbianVoice(s.getVoices());
+}
+
+/** Call once at start-up: voices load asynchronously on most browsers. */
+export function initSpeech(): void {
+  const s = synth();
+  if (!s) return;
+  refreshVoice();
+  s.addEventListener?.('voiceschanged', refreshVoice);
+  // Safari 16.4+: play through the media channel, so the silent switch doesn't mute lessons.
+  const audioSession = (navigator as Navigator & { audioSession?: { type: string } }).audioSession;
+  if (audioSession) audioSession.type = 'playback';
+}
+
+/** Gets told about speech errors, so the UI can show them. */
+export function onSpeechProblem(listener: (message: string) => void): () => void {
+  problemListener = listener;
+  return () => {
+    if (problemListener === listener) problemListener = undefined;
+  };
+}
+
+export function currentVoice(): SpeechSynthesisVoice | undefined {
+  if (!voice) refreshVoice();
+  return voice;
+}
+
+/** Resolves the full voice list, waiting for 'voiceschanged' if needed (diagnostics). */
 export function loadVoices(timeoutMs = 2000): Promise<SpeechSynthesisVoice[]> {
-  if (typeof speechSynthesis === 'undefined') return Promise.resolve([]);
-  const now = speechSynthesis.getVoices();
+  const s = synth();
+  if (!s) return Promise.resolve([]);
+  const now = s.getVoices();
   if (now.length > 0) return Promise.resolve(now);
   return new Promise((resolve) => {
-    const done = () => resolve(speechSynthesis.getVoices());
-    speechSynthesis.addEventListener('voiceschanged', done, { once: true });
+    const done = () => resolve(s.getVoices());
+    s.addEventListener('voiceschanged', done, { once: true });
     setTimeout(done, timeoutMs);
   });
 }
 
-let cached: Promise<SpeechSynthesisVoice | undefined> | undefined;
-
-/** The Serbian-capable voice on this device, looked up once. */
-export function getSerbianVoice(): Promise<SpeechSynthesisVoice | undefined> {
-  cached ??= loadVoices().then(pickSerbianVoice);
-  return cached;
-}
+export type SpeakResult = 'ok' | 'no-voice' | 'unsupported';
 
 /**
- * Speaks Serbian text. Returns false (and stays silent) when the device has no
- * Serbian, Croatian or Bosnian voice.
+ * Speaks Serbian text now. Call it directly from a tap handler.
+ * Stays silent (and says why) when no Serbian, Croatian or Bosnian voice exists.
  */
-export async function speak(text: string, opts: { slow?: boolean } = {}): Promise<boolean> {
-  const voice = await getSerbianVoice();
-  if (!voice || typeof speechSynthesis === 'undefined') return false;
-  speechSynthesis.cancel();
+export function speakNow(text: string, opts: { slow?: boolean } = {}): SpeakResult {
+  const s = synth();
+  if (!s || typeof SpeechSynthesisUtterance === 'undefined') return 'unsupported';
+  const v = currentVoice();
+  if (!v) return 'no-voice';
+
+  if (s.speaking || s.pending) s.cancel();
+  if (s.paused) s.resume();
+
   const u = new SpeechSynthesisUtterance(text);
-  u.voice = voice;
-  u.lang = voice.lang;
+  u.voice = v;
+  u.lang = v.lang;
   u.rate = opts.slow ? 0.6 : 0.9;
-  speechSynthesis.speak(u);
-  return true;
+  u.onstart = () => {
+    unlocked = true;
+  };
+  u.onerror = (e) => {
+    if (e.error !== 'interrupted' && e.error !== 'canceled') {
+      problemListener?.(`Audio error: ${e.error}. Check the volume and the silent switch.`);
+    }
+  };
+  u.onend = () => {
+    if (current === u) current = undefined;
+  };
+  current = u;
+  s.speak(u);
+  return 'ok';
+}
+
+/** Speaks without a tap (e.g. when a new exercise appears), once a tap has unlocked audio. */
+export function speakAuto(text: string): void {
+  if (unlocked) speakNow(text);
+}
+
+/** Message for the learner when speakNow could not play. */
+export function speakFailureMessage(result: SpeakResult): string | null {
+  if (result === 'no-voice') return 'No Serbian voice on this device. See Me → Device check.';
+  if (result === 'unsupported') return 'This browser cannot play speech.';
+  return null;
 }

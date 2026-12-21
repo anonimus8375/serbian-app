@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Icon } from '../ui/Icon.tsx';
-import { speak } from '../audio/voices.ts';
+import { say } from '../exercises/SpeakButton.tsx';
 import { toast } from '../ui/toast.tsx';
 
 const TOPICS = [
@@ -19,10 +19,6 @@ const BITI: [string, string, string][] = [
   ['vi', 'ste', 'niste'],
   ['oni / one / ona', 'su', 'nisu'],
 ];
-
-async function say(text: string) {
-  if (!(await speak(text))) toast('No Serbian voice on this device. See Me → Device check.');
-}
 
 export function GrammarScreen() {
   const [topic, setTopic] = useState<string | null>(null);

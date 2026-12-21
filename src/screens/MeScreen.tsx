@@ -4,6 +4,7 @@ import { Button } from '../ui/Button.tsx';
 import { toast } from '../ui/toast.tsx';
 import { getSettings, saveSettings } from '../settings.ts';
 import { DeviceCheck } from '../components/DeviceCheck.tsx';
+import { getSeen, resetSeen } from '../demo/seen.ts';
 
 interface Props {
   streak: number;
@@ -13,11 +14,12 @@ interface Props {
 
 export function MeScreen({ streak, xp, lessonsDone }: Props) {
   const [sound, setSound] = useState(getSettings().sound);
+  const [wordsSeen, setWordsSeen] = useState(() => getSeen().size);
 
   const stats: { icon: IconName; color: string; value: string; label: string }[] = [
     { icon: 'flame', color: 'var(--orange)', value: String(streak), label: 'Day streak' },
     { icon: 'bolt', color: 'var(--gold-edge)', value: String(xp), label: 'Total XP' },
-    { icon: 'book', color: 'var(--purple)', value: '0', label: 'Words learned' },
+    { icon: 'book', color: 'var(--purple)', value: String(wordsSeen), label: 'Words learned' },
     { icon: 'check', color: 'var(--green)', value: String(lessonsDone), label: 'Lessons done' },
   ];
 
@@ -58,6 +60,25 @@ export function MeScreen({ streak, xp, lessonsDone }: Props) {
           aria-label="Sound effects"
           onClick={() => setSound(saveSettings({ sound: !sound }).sound)}
         />
+      </div>
+
+      <div className="card setting-row">
+        <span>
+          Design preview
+          <br />
+          <span className="muted small">Show the sample words as new again</span>
+        </span>
+        <Button
+          size="s"
+          variant="outline"
+          onClick={() => {
+            resetSeen();
+            setWordsSeen(0);
+            toast('Sample words are new again.');
+          }}
+        >
+          Reset
+        </Button>
       </div>
 
       <h3 className="section-label">Backup</h3>

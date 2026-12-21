@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Avatar, type AvatarColor } from '../ui/Avatar.tsx';
 import { SpeakButton } from './SpeakButton.tsx';
-import { speak } from '../audio/voices.ts';
+import { speakAuto } from '../audio/voices.ts';
+import { GlossText } from '../ui/GlossText.tsx';
 
 interface Props {
   speaker: { name: string; color: AvatarColor; long?: boolean };
@@ -19,7 +20,7 @@ export function DialogueReply({ speaker, line, translation, options, correct, ch
   const [showTranslation, setShowTranslation] = useState(false);
 
   useEffect(() => {
-    void speak(line); // silent when no Serbian voice exists
+    speakAuto(line); // only after a tap has unlocked audio (iOS rule)
   }, [line]);
 
   return (
@@ -32,8 +33,8 @@ export function DialogueReply({ speaker, line, translation, options, correct, ch
         <div className="bubble">
           <div className="bubble-line">
             <SpeakButton text={line} small />
-            <span className="sr-text" lang="sr-Latn">
-              {line}
+            <span className="sr-text">
+              <GlossText text={line} />
             </span>
           </div>
           <button className="translate-btn" onClick={() => setShowTranslation(!showTranslation)}>
@@ -44,7 +45,7 @@ export function DialogueReply({ speaker, line, translation, options, correct, ch
 
       <div className="chat-row me">
         <div className={`bubble mine${picked === null ? ' empty' : ''}`} lang="sr-Latn">
-          {picked === null ? '…' : options[picked]}
+          {picked === null ? '…' : <GlossText text={options[picked]} />}
         </div>
       </div>
 
@@ -63,7 +64,9 @@ export function DialogueReply({ speaker, line, translation, options, correct, ch
               }}
             >
               <span className="choice-num">{i + 1}</span>
-              {o}
+              <span>
+                <GlossText text={o} interactive={false} />
+              </span>
             </button>
           );
         })}

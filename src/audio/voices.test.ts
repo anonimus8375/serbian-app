@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { pickSerbianVoice } from './voices.ts';
 
 const v = (lang: string, name = lang, localService = true) => ({ lang, name, localService });
@@ -35,5 +35,98 @@ describe('pickSerbianVoice', () => {
 
   it('returns undefined when nothing suitable exists', () => {
     expect(pickSerbianVoice([v('en-US'), v('ru-RU')])).toBeUndefined();
+  });
+});
+
+// A fake Web Speech API, to check the iOS-safe calling pattern.
+class FakeUtterance {
+  voice: unknown;
+  lang = '';
+  rate = 1;
+  onstart: (() => void) | null = null;
+  onerror: ((e: { error: string }) => void) | null = null;
+  onend: (() => void) | null = null;
+  text: string;
+  constructor(text: string) {
+    this.text = text;
+  }
+}
+
+function installFakeSpeech(voices: ReturnType<typeof v>[]) {
+  const fake = {
+    speaking: false,
+    pending: false,
+    paused: false,
+    getVoices: () => voices,
+    speak: vi.fn(),
+    cancel: vi.fn(),
+    resume: vi.fn(),
+    addEventListener: vi.fn(),
+  };
+  vi.stubGlobal('speechSynthesis', fake);
+  vi.stubGlobal('SpeechSynthesisUtterance', FakeUtterance);
+  vi.stubGlobal('navigator', {});
+  return fake;
+}
+
+describe('speakNow / speakAuto', () => {
+  beforeEach(() => vi.resetModules());
+  afterEach(() => vi.unstubAllGlobals());
+
+  it('speaks synchronously with the Croatian voice (no await before speak)', async () => {
+    const fake = installFakeSpeech([v('en-US'), v('hr-HR', 'Lana')]);
+    const { speakNow } = await import('./voices.ts');
+    expect(speakNow('Zdravo')).toBe('ok');
+    expect(fake.speak).toHaveBeenCalledTimes(1);
+    const u = fake.speak.mock.calls[0][0] as FakeUtterance;
+    expect(u.text).toBe('Zdravo');
+    expect(u.lang).toBe('hr-HR');
+  });
+
+  it('does not cancel when nothing is playing (Safari can swallow the next utterance)', async () => {
+    const fake = installFakeSpeech([v('hr-HR')]);
+    const { speakNow } = await import('./voices.ts');
+    speakNow('Zdravo');
+    expect(fake.cancel).not.toHaveBeenCalled();
+  });
+
+  it('cancels the previous utterance when one is still playing', async () => {
+    const fake = installFakeSpeech([v('hr-HR')]);
+    const { speakNow } = await import('./voices.ts');
+    fake.speaking = true;
+    speakNow('Zdravo');
+    expect(fake.cancel).toHaveBeenCalledTimes(1);
+  });
+
+  it('stays silent when only English and Italian voices exist', async () => {
+    const fake = installFakeSpeech([v('en-GB'), v('it-IT')]);
+    const { speakNow } = await import('./voices.ts');
+    expect(speakNow('Zdravo')).toBe('no-voice');
+    expect(fake.speak).not.toHaveBeenCalled();
+  });
+
+  it('auto-plays only after a tap has started speech once', async () => {
+    const fake = installFakeSpeech([v('hr-HR')]);
+    const { speakAuto, speakNow } = await import('./voices.ts');
+    speakAuto('Kako si?');
+    expect(fake.speak).not.toHaveBeenCalled();
+
+    speakNow('Zdravo');
+    (fake.speak.mock.calls[0][0] as FakeUtterance).onstart?.();
+    speakAuto('Kako si?');
+    expect(fake.speak).toHaveBeenCalledTimes(2);
+  });
+
+  it('reports real speech errors but not interruptions', async () => {
+    const fake = installFakeSpeech([v('hr-HR')]);
+    const { speakNow, onSpeechProblem } = await import('./voices.ts');
+    const messages: string[] = [];
+    onSpeechProblem((m) => messages.push(m));
+    speakNow('Zdravo');
+    const u = fake.speak.mock.calls[0][0] as FakeUtterance;
+    u.onerror?.({ error: 'interrupted' });
+    u.onerror?.({ error: 'not-allowed' });
+    expect(messages).toHaveLength(1);
+    expect(messages[0]).toMatch(/not-allowed/);
   });
 });

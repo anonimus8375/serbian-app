@@ -68,6 +68,35 @@ export const SAMPLE_LESSON: DemoExercise[] = [
   },
 ];
 
+/** Serbian → English hints for the sample lesson. Keys are lowercase; chunks allowed. */
+export const SAMPLE_GLOSSARY_SR: Record<string, string> = {
+  zdravo: 'hi, hello (informal)',
+  ćao: 'hi / bye (informal)',
+  'ja sam': 'I am',
+  sam: 'am (short form of biti)',
+  si: 'you are (short form, informal)',
+  je: 'is (short form)',
+  kako: 'how',
+  'kako se zoveš': 'what’s your name? (to a friend; lit. “how do you call yourself?”)',
+  'kako si': 'how are you? (to a friend)',
+  'zovem se': 'my name is (lit. “I call myself”)',
+  'drago mi je': 'nice to meet you (lit. “it’s dear to me”)',
+  hvala: 'thanks, thank you',
+  dobro: 'well, good',
+  'dobro sam': 'I’m fine',
+  'laku noć': 'good night',
+  'a ti': 'and you?',
+};
+
+/** English → Serbian hints for prompts written in English. */
+export const SAMPLE_GLOSSARY_EN: Record<string, string> = {
+  "i'm fine": 'dobro sam',
+  "i'm": '(ja) sam',
+  fine: 'dobro',
+  thanks: 'hvala',
+  'good night': 'laku noć',
+};
+
 export interface DemoUnit {
   title: string;
   subtitle: string;

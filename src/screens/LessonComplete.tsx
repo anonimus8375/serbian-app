@@ -1,6 +1,7 @@
 import { useEffect, useState, type CSSProperties } from 'react';
 import { Button } from '../ui/Button.tsx';
 import { Icon, type IconName } from '../ui/Icon.tsx';
+import { say } from '../exercises/SpeakButton.tsx';
 
 const CONFETTI_COLORS = ['#2f6bff', '#ee4b57', '#ffbf2e', '#21b86a', '#8b5cf6', '#ff8a1f'];
 
@@ -38,10 +39,11 @@ interface Props {
   accuracy: number;
   seconds: number;
   perfect: boolean;
+  newWords: { word: string; meaning: string }[];
   onContinue: () => void;
 }
 
-export function LessonComplete({ xp, accuracy, seconds, perfect, onContinue }: Props) {
+export function LessonComplete({ xp, accuracy, seconds, perfect, newWords, onContinue }: Props) {
   const xpShown = useCountUp(xp, 500);
   const accShown = useCountUp(accuracy, 650);
   const time = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
@@ -89,6 +91,26 @@ export function LessonComplete({ xp, accuracy, seconds, perfect, onContinue }: P
           <Tile icon="target" label={perfect ? 'Perfect' : 'Accuracy'} value={`${accShown}%`} color="var(--green)" delay={420} />
           <Tile icon="clock" label="Time" value={time} color="var(--blue)" delay={540} />
         </div>
+
+        {newWords.length > 0 && (
+          <section className="new-words">
+            <h3>
+              <span className="new-star">✦</span> {newWords.length} new {newWords.length === 1 ? 'word' : 'words'} to
+              remember
+            </h3>
+            <p className="muted">They will come back in your reviews. Tap one to hear it.</p>
+            <ul>
+              {newWords.map((w) => (
+                <li key={w.word}>
+                  <button className="new-word" onClick={() => say(w.word)}>
+                    <strong lang="sr-Latn">{w.word}</strong>
+                    <span>{w.meaning}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </div>
 
       <footer className="lesson-footer">

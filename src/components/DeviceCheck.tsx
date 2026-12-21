@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
-import { getSerbianVoice, loadVoices, speak } from '../audio/voices.ts';
+import { currentVoice, loadVoices } from '../audio/voices.ts';
+import { say } from '../exercises/SpeakButton.tsx';
 import { Button } from '../ui/Button.tsx';
 import { Icon } from '../ui/Icon.tsx';
 
-const SAMPLE = 'Zdravo! Kako si? Ja sam dobro, hvala.';
+const SAMPLE = 'Zdravo! Kako si? Dobro sam, hvala.';
 
 /**
  * Diagnostics: confirms on the real device that a usable voice exists and that
@@ -19,8 +20,10 @@ export function DeviceCheck() {
     (navigator as Navigator & { standalone?: boolean }).standalone === true;
 
   useEffect(() => {
-    loadVoices().then(setVoices);
-    getSerbianVoice().then(setVoice);
+    loadVoices().then((all) => {
+      setVoices(all);
+      setVoice(currentVoice());
+    });
     if (navigator.storage?.persist) {
       navigator.storage
         .persist()
@@ -68,7 +71,7 @@ export function DeviceCheck() {
         </div>
       )}
 
-      <Button block disabled={!voice} onClick={() => speak(SAMPLE)}>
+      <Button block disabled={!voice} onClick={() => say(SAMPLE)}>
         <Icon name="speaker" size={20} /> Play a sample
       </Button>
 

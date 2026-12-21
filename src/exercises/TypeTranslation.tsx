@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
 import { Avatar } from '../ui/Avatar.tsx';
+import { GlossText } from '../ui/GlossText.tsx';
 
 const ACCENTS = ['č', 'ć', 'š', 'ž', 'đ', 'dž'];
 
@@ -38,7 +39,9 @@ export function TypeTranslation({ prompt, checked, onChange, onSubmit }: Props) 
         <div className="chat-who">
           <Avatar color="teal" />
         </div>
-        <div className="bubble">{prompt}</div>
+        <div className="bubble">
+          <GlossText text={prompt} lang="en" />
+        </div>
       </div>
 
       <textarea

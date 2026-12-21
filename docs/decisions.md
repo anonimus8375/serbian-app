@@ -2,6 +2,28 @@
 
 Newest first. Each entry: what was decided, why, and whether it is open.
 
+## 2026-12-21: New words are marked; every word has a tap hint
+Asked by the owner (like Duolingo):
+- A word or chunk met for the first time gets a gold highlighter and a dotted underline
+  for the whole lesson, plus a "New words" tag on the exercise.
+- Tapping an underlined word shows its meaning (and speaks it). English prompts have
+  hints too (English → Serbian).
+- Chunks such as "kako se zoveš" or "drago mi je" count as one item: longest match wins,
+  never across punctuation (`src/engine/gloss.ts`).
+- The results screen lists the lesson's new words with meanings; they then count as seen
+  (and, in phase 3, enter spaced repetition).
+- In the preview, the glossary and the seen list are sample data (`src/demo/`). The real
+  version needs per-unit glossaries in the content: see "Schema additions" in
+  `docs/curriculum.md` (needs approval).
+
+## 2026-12-21: iOS-safe speech
+The listen button was silent on the owner's device. Changes, following iOS Safari's rules:
+speech starts synchronously inside the tap (no await first), cancel() only when something
+is playing (Safari can swallow the next utterance otherwise), automatic playback only
+after a tap has unlocked audio, the playing utterance is kept referenced, and the audio
+session is set to "playback" where supported so the silent switch does not mute it.
+Speech errors now show on screen. Tests cover the calling pattern with a fake engine.
+
 ## 2026-12-21: Visual design direction
 The owner asked for a playful, smooth, Duolingo-like feel. The app uses the genre's
 conventions with its own identity (no Duolingo assets, colours, font or mascot):

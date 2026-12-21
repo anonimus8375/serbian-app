@@ -9,6 +9,21 @@ import { LessonComplete } from './LessonComplete.tsx';
 import { checkAnswer } from '../engine/answer.ts';
 import { sfx } from '../audio/sfx.ts';
 import type { DemoExercise } from '../demo/sample.ts';
+import { keysIn } from '../engine/gloss.ts';
+import { getSeen, markSeen } from '../demo/seen.ts';
+import { GlossProvider } from '../ui/GlossText.tsx';
+
+/** All Serbian text an exercise shows or expects. */
+function serbianTexts(ex: DemoExercise): string[] {
+  if (ex.type === 'dialogue') return [ex.line, ...ex.options];
+  if (ex.type === 'tiles') return [...ex.tiles, ...ex.accepted];
+  return ex.accepted;
+}
+
+export interface Glossary {
+  sr: Record<string, string>;
+  en: Record<string, string>;
+}
 
 interface Feedback {
   correct: boolean;
@@ -29,11 +44,12 @@ function evaluate(ex: DemoExercise, answer: string): Feedback {
 
 interface Props {
   exercises: DemoExercise[];
+  glossary: Glossary;
   onClose: () => void;
   onFinish: (xp: number) => void;
 }
 
-export function LessonScreen({ exercises, onClose, onFinish }: Props) {
+export function LessonScreen({ exercises, glossary, onClose, onFinish }: Props) {
   // Exercises answered wrongly are queued again at the end, until all are right.
   const [queue, setQueue] = useState(exercises);
   const [pos, setPos] = useState(0);
@@ -45,6 +61,19 @@ export function LessonScreen({ exercises, onClose, onFinish }: Props) {
   const [quitAsk, setQuitAsk] = useState(false);
   const [done, setDone] = useState(false);
   const started = useRef(Date.now());
+
+  // Words and chunks met for the first time: highlighted all through this lesson,
+  // then listed on the results screen and counted as seen.
+  const has = (k: string) => k in glossary.sr;
+  const [newKeys] = useState(() => {
+    const seen = getSeen();
+    const keys = exercises.flatMap((e) => serbianTexts(e).flatMap((t) => keysIn(t, has)));
+    return [...new Set(keys)].filter((k) => !seen.has(k));
+  });
+  const gloss = useMemo(
+    () => ({ sr: glossary.sr, en: glossary.en, isNew: (k: string) => newKeys.includes(k) }),
+    [glossary, newKeys],
+  );
 
   const ex = queue[pos];
   const praise = useMemo(() => PRAISE[Math.floor(Math.random() * PRAISE.length)], [pos]);
@@ -67,6 +96,7 @@ export function LessonScreen({ exercises, onClose, onFinish }: Props) {
 
   const next = () => {
     if (pos + 1 >= queue.length) {
+      markSeen(newKeys);
       sfx.complete();
       setDone(true);
       return;
@@ -85,14 +115,17 @@ export function LessonScreen({ exercises, onClose, onFinish }: Props) {
         accuracy={Math.round(((exercises.length - missed.size) / exercises.length) * 100)}
         seconds={Math.round((Date.now() - started.current) / 1000)}
         perfect={perfect}
+        newWords={newKeys.map((k) => ({ word: k, meaning: glossary.sr[k] }))}
         onContinue={() => onFinish(xp)}
       />
     );
   }
 
   const tone = feedback ? (feedback.correct ? 'is-correct' : 'is-wrong') : '';
+  const exHasNew = serbianTexts(ex).some((t) => keysIn(t, has).some((k) => newKeys.includes(k)));
 
   return (
+    <GlossProvider value={gloss}>
     <div className="lesson">
       <header className="lesson-top">
         <button className="icon-btn" aria-label="Quit lesson" onClick={() => (solved > 0 ? setQuitAsk(true) : onClose())}>
@@ -108,6 +141,12 @@ export function LessonScreen({ exercises, onClose, onFinish }: Props) {
 
       <main key={pos} className="lesson-body">
         <h2 className="instruction">{ex.instruction}</h2>
+        {exHasNew && (
+          <p className="new-tag">
+            <span>✦ New words</span>
+            {ex.type === 'tiles' ? 'Highlighted in gold' : 'Tap a word to see what it means'}
+          </p>
+        )}
         {ex.type === 'dialogue' && (
           <DialogueReply
             speaker={ex.speaker}
@@ -173,5 +212,6 @@ export function LessonScreen({ exercises, onClose, onFinish }: Props) {
         </div>
       )}
     </div>
+    </GlossProvider>
   );
 }

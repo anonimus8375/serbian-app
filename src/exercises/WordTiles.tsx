@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { Avatar } from '../ui/Avatar.tsx';
 import { sfx } from '../audio/sfx.ts';
+import { GlossText, useGloss } from '../ui/GlossText.tsx';
+import { glossKey } from '../engine/gloss.ts';
 
 interface Props {
   prompt: string;
@@ -12,6 +14,8 @@ interface Props {
 /** Build a sentence by tapping tiles; tap a placed tile to send it back. */
 export function WordTiles({ prompt, tiles, checked, onChange }: Props) {
   const [picked, setPicked] = useState<number[]>([]);
+  const { isNew } = useGloss();
+  const tileClass = (t: string) => `tile${isNew(glossKey(t)) ? ' is-new' : ''}`;
 
   const update = (next: number[]) => {
     setPicked(next);
@@ -25,12 +29,14 @@ export function WordTiles({ prompt, tiles, checked, onChange }: Props) {
         <div className="chat-who">
           <Avatar color="orange" />
         </div>
-        <div className="bubble">{prompt}</div>
+        <div className="bubble">
+          <GlossText text={prompt} lang="en" />
+        </div>
       </div>
 
       <div className="answer-lines" lang="sr-Latn">
         {picked.map((i) => (
-          <button key={i} className="tile placed" disabled={checked} onClick={() => update(picked.filter((p) => p !== i))}>
+          <button key={i} className={`${tileClass(tiles[i])} placed`} disabled={checked} onClick={() => update(picked.filter((p) => p !== i))}>
             {tiles[i]}
           </button>
         ))}
@@ -42,7 +48,7 @@ export function WordTiles({ prompt, tiles, checked, onChange }: Props) {
             {picked.includes(i) ? (
               <span className="tile ghost">{t}</span>
             ) : (
-              <button className="tile" disabled={checked} onClick={() => update([...picked, i])}>
+              <button className={tileClass(t)} disabled={checked} onClick={() => update([...picked, i])}>
                 {t}
               </button>
             )}

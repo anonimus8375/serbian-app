@@ -1,6 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App.tsx';
+import { initSpeech, onSpeechProblem } from './audio/voices.ts';
+import { toast } from './ui/toast.tsx';
 import './styles/tokens.css';
 import './styles/base.css';
 import './styles/ui.css';
@@ -9,6 +11,9 @@ import './styles/lesson.css';
 
 // iOS Safari only applies :active styles (the button "press") when a touch listener exists.
 document.addEventListener('touchstart', () => {}, { passive: true });
+
+initSpeech();
+onSpeechProblem(toast);
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
