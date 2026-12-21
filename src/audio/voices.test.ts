@@ -153,3 +153,68 @@ describe('speakNow / speakAuto', () => {
     expect(messages[0]).toMatch(/not-allowed/);
   });
 });
+
+// A fake <audio> element, to check that recorded clips win over device speech.
+class FakeAudio {
+  static played: string[] = [];
+  src = '';
+  playbackRate = 1;
+  preservesPitch = true;
+  onplaying: (() => void) | null = null;
+  pause = vi.fn();
+  play() {
+    FakeAudio.played.push(this.src);
+    return Promise.resolve();
+  }
+}
+
+describe('recorded clips', () => {
+  beforeEach(() => {
+    vi.resetModules();
+    FakeAudio.played = [];
+  });
+  afterEach(() => vi.unstubAllGlobals());
+
+  async function setup(settings: Record<string, string> = {}) {
+    const fake = installFakeSpeech([v('hr-HR', 'Lana')]);
+    vi.stubGlobal('Audio', FakeAudio);
+    vi.stubGlobal('localStorage', { getItem: () => JSON.stringify(settings), setItem: vi.fn() });
+    const clips = await import('./clips.ts');
+    clips.setClipIndex({ version: 1, voices: ['sophie', 'nicholas'], items: { 'Kako si?': 'abc', kako: 'def' } });
+    const voices = await import('./voices.ts');
+    return { fake, voices };
+  }
+
+  it('plays the recorded Sophie clip instead of device speech', async () => {
+    const { fake, voices } = await setup();
+    expect(voices.speakNow('Kako si?')).toBe('ok');
+    expect(FakeAudio.played).toEqual(['/audio/sophie/abc.mp3']);
+    expect(fake.speak).not.toHaveBeenCalled();
+  });
+
+  it('finds a capitalised tapped word under its lowercase key', async () => {
+    const { voices } = await setup();
+    voices.speakNow('Kako');
+    expect(FakeAudio.played).toEqual(['/audio/sophie/def.mp3']);
+  });
+
+  it('uses the chosen recorded voice', async () => {
+    const { voices } = await setup({ voiceURI: 'neural:nicholas' });
+    voices.speakNow('Kako si?');
+    expect(FakeAudio.played).toEqual(['/audio/nicholas/abc.mp3']);
+  });
+
+  it('falls back to the device voice for a phrase with no recording', async () => {
+    const { fake, voices } = await setup();
+    expect(voices.speakNow('Laku noć!')).toBe('ok');
+    expect(FakeAudio.played).toEqual([]);
+    expect(fake.speak).toHaveBeenCalledTimes(1);
+  });
+
+  it('uses only the device voice when the learner picked one', async () => {
+    const { fake, voices } = await setup({ voiceURI: 'Lana' });
+    voices.speakNow('Kako si?');
+    expect(FakeAudio.played).toEqual([]);
+    expect(fake.speak).toHaveBeenCalledTimes(1);
+  });
+});

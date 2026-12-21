@@ -41,8 +41,23 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // Cache everything the app needs to run offline, including content JSON.
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2,json,mp3,webmanifest}'],
+        // Cache everything the app needs to run offline, including content JSON and the
+        // audio index. The clips themselves (thousands of MP3s) are not precached: each
+        // is cached when a lesson prefetches it or it is first played.
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2,json,webmanifest}'],
+        runtimeCaching: [
+          {
+            urlPattern: /\/audio\/.+\.mp3$/,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'audio-clips',
+              // Safari asks for audio in byte ranges; serve those from the cached file.
+              rangeRequests: true,
+              cacheableResponse: { statuses: [200] },
+              expiration: { maxEntries: 20000 },
+            },
+          },
+        ],
       },
     }),
   ],

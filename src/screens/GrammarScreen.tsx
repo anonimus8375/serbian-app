@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Icon } from '../ui/Icon.tsx';
 import { say } from '../exercises/SpeakButton.tsx';
 import { toast } from '../ui/toast.tsx';
+import { BITI, bitiPhrase } from '../demo/grammar.ts';
 
 const TOPICS = [
   { id: 'biti', title: 'Biti: to be', sub: 'ja sam, ti si, on je…', open: true },
@@ -9,15 +10,6 @@ const TOPICS = [
   { id: 'present', title: 'Present tense', sub: 'The -am, -im, -em verbs', open: false },
   { id: 'questions', title: 'Questions and “ne”', sub: 'Da li…? Ne znam.', open: false },
   { id: 'accusative', title: 'Accusative case', sub: 'Vidim kuću', open: false },
-];
-
-const BITI: [string, string, string][] = [
-  ['ja', 'sam', 'nisam'],
-  ['ti', 'si', 'nisi'],
-  ['on / ona / ono', 'je', 'nije'],
-  ['mi', 'smo', 'nismo'],
-  ['vi', 'ste', 'niste'],
-  ['oni / one / ona', 'su', 'nisu'],
 ];
 
 export function GrammarScreen() {
@@ -48,12 +40,12 @@ export function GrammarScreen() {
                 <tr key={who}>
                   <td className="faint">{who}</td>
                   <td>
-                    <button className="say" onClick={() => say(`${who.split(' ')[0]} ${yes}`)}>
+                    <button className="say" onClick={() => say(bitiPhrase(who, yes))}>
                       {yes}
                     </button>
                   </td>
                   <td>
-                    <button className="say neg" onClick={() => say(`${who.split(' ')[0]} ${no}`)}>
+                    <button className="say neg" onClick={() => say(bitiPhrase(who, no))}>
                       {no}
                     </button>
                   </td>

@@ -1,5 +1,7 @@
 // Simple illustrated faces for dialogue characters.
-export type AvatarColor = 'purple' | 'blue' | 'orange' | 'teal' | 'red';
+import type { AvatarColor } from './avatarColor.ts';
+
+export type { AvatarColor };
 
 const SKIN: Record<AvatarColor, { bg: string; hair: string; face: string }> = {
   purple: { bg: '#efe6ff', hair: '#5b3a29', face: '#f6c9a3' },

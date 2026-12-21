@@ -2,7 +2,29 @@
 
 Newest first. Each entry: what was decided, why, and whether it is open.
 
-## 2026-12-21: Curriculum second draft, four times bigger (awaiting review)
+## 2026-12-21: Pre-recorded natural voices
+The owner wanted the voice as close to human as possible, tool left to us. Every phrase the
+app speaks is now recorded ahead of time with Microsoft's neural Serbian voices
+(sr-RS Sophie, female, default; Nicholas, male), via the free `edge-tts` tool, and shipped
+as MP3s (`npm run audio`, `scripts/make-audio.ts`). Why: far more natural than any device
+voice, real Serbian (not Croatian), same on every device, works offline, no cost.
+- The text is sent to the service in Cyrillic, the voices' native script; the app never
+  shows it.
+- `edge-tts` uses Edge's read-aloud service without an official licence for this use; the
+  owner was told this and left the choice to us. If it stops working or becomes a problem,
+  the same script can switch to Azure's official free tier (same voices).
+- The app looks phrases up in `public/audio/index.json` (synchronously, so playback starts
+  inside the tap on iOS) and falls back to the device voice for anything not recorded.
+  Clips are not precached; a lesson prefetches its clips, which the service worker caches
+  (with byte-range support for Safari).
+- Later: male characters will speak with Nicholas, and Una's recordings can replace any
+  clip.
+
+## 2026-12-21: Curriculum approved
+The owner approved the second draft; the native reviewer (Una) checked it and confirmed.
+Family names stay as written, Una is from Belgrade. Build phase 2 is complete.
+
+## 2026-12-21: Curriculum second draft, four times bigger
 The owner found 47 units too few and asked for a Duolingo-sized course with more detailed
 lessons per topic ("no need to rush, I want to learn well"). The curriculum is now 198
 units in 33 sections (A1 45, A2 51, B1 54, B2 48), eight lessons per unit (1,584 lessons),

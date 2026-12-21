@@ -1,18 +1,35 @@
 import { useEffect, useState } from 'react';
-import { chooseVoice, currentVoice, isNaturalVoice, loadVoices, serbianVoices } from '../audio/voices.ts';
+import { hasClips, loadClips, NEURAL_VOICES, type NeuralVoice } from '../audio/clips.ts';
+import { VOICE_SAMPLE } from '../audio/texts.ts';
+import {
+  chooseVoice,
+  currentVoice,
+  isNaturalVoice,
+  loadVoices,
+  NEURAL_PREFIX,
+  serbianVoices,
+} from '../audio/voices.ts';
 import { say } from '../exercises/SpeakButton.tsx';
+import { getSettings } from '../settings.ts';
 import { Button } from '../ui/Button.tsx';
 import { Icon } from '../ui/Icon.tsx';
 
-const SAMPLE = 'Zdravo! Kako si? Dobro sam, hvala.';
+interface VoiceOption {
+  id: string;
+  label: string;
+  note: string;
+  natural: boolean;
+}
 
 /**
- * Diagnostics: confirms on the real device that a usable voice exists and that
- * local storage is persistent. Lists all voices so a missing one is easy to spot.
+ * Diagnostics and voice choice: the recorded natural voices first, then every
+ * Serbian, Croatian and Bosnian voice on the device. Also checks that local storage
+ * is persistent, and lists all device voices so a missing one is easy to spot.
  */
 export function DeviceCheck() {
-  const [voice, setVoice] = useState<SpeechSynthesisVoice | undefined>();
   const [voices, setVoices] = useState<SpeechSynthesisVoice[] | null>(null);
+  const [clipsLoaded, setClipsLoaded] = useState(false);
+  const [chosen, setChosen] = useState(() => getSettings().voiceURI ?? `${NEURAL_PREFIX}sophie`);
   const [showAll, setShowAll] = useState(false);
   const [persisted, setPersisted] = useState<string>('checking…');
   const standalone =
@@ -20,10 +37,8 @@ export function DeviceCheck() {
     (navigator as Navigator & { standalone?: boolean }).standalone === true;
 
   useEffect(() => {
-    loadVoices().then((all) => {
-      setVoices(all);
-      setVoice(currentVoice());
-    });
+    loadVoices().then(setVoices);
+    loadClips().then(() => setClipsLoaded(true));
     if (navigator.storage?.persist) {
       navigator.storage
         .persist()
@@ -34,23 +49,39 @@ export function DeviceCheck() {
     }
   }, []);
 
-  const noVoice = voices !== null && !voice;
-  const candidates = voices ? serbianVoices(voices) : [];
-  const hasNatural = candidates.some(isNaturalVoice);
+  const recorded: VoiceOption[] = clipsLoaded
+    ? (Object.keys(NEURAL_VOICES) as NeuralVoice[])
+        .filter(hasClips)
+        .map((v) => ({ id: `${NEURAL_PREFIX}${v}`, label: NEURAL_VOICES[v].label, note: NEURAL_VOICES[v].note, natural: true }))
+    : [];
+  const device: VoiceOption[] = (voices ? serbianVoices(voices) : []).map((v) => ({
+    id: v.voiceURI,
+    label: v.name,
+    note: `this device, ${v.lang}`,
+    natural: isNaturalVoice(v),
+  }));
+  const options = [...recorded, ...device];
+  const selected = options.find((o) => o.id === chosen) ?? options[0];
+  const fallback = currentVoice();
+  const noVoice = voices !== null && clipsLoaded && options.length === 0;
 
   // Selecting a voice plays the sample at once (inside the tap, as iOS requires).
-  const pick = (v: SpeechSynthesisVoice) => {
-    chooseVoice(v.voiceURI);
-    setVoice(currentVoice());
-    say(SAMPLE);
+  const pick = (o: VoiceOption) => {
+    chooseVoice(o.id);
+    setChosen(o.id);
+    say(VOICE_SAMPLE);
   };
 
   return (
     <div className="card device-check">
       <dl className="facts">
         <dt>Voice</dt>
-        <dd className={noVoice ? 'bad' : voice ? 'good' : undefined}>
-          {voices === null ? 'checking…' : voice ? `${voice.name} (${voice.lang})` : 'No Serbian or Croatian voice'}
+        <dd className={noVoice ? 'bad' : selected ? 'good' : undefined}>
+          {voices === null || !clipsLoaded
+            ? 'checking…'
+            : selected
+              ? `${selected.label} (${selected.note})`
+              : 'No Serbian or Croatian voice'}
         </dd>
         <dt>Installed</dt>
         <dd>{standalone ? 'Yes (Home Screen)' : 'No (browser tab)'}</dd>
@@ -72,44 +103,39 @@ export function DeviceCheck() {
               Voices → Croatian → download a voice.
             </li>
             <li>
-              <strong>Windows:</strong> open the app in Microsoft Edge, which has online Serbian
-              and Croatian voices, or add a Croatian voice in Settings → Time &amp; language →
-              Speech.
+              <strong>Windows:</strong> open the app in Microsoft Edge, or add a Croatian voice in
+              Settings → Time &amp; language → Speech.
             </li>
           </ul>
         </div>
       )}
 
-      {candidates.length > 1 && (
+      {options.length > 0 && (
         <div className="voice-choice">
           <p className="small faint">Tap a voice to hear it and use it:</p>
-          {candidates.map((v) => (
+          {options.map((o) => (
             <button
-              key={v.voiceURI}
-              className={`voice-option${v.voiceURI === voice?.voiceURI ? ' is-on' : ''}`}
-              onClick={() => pick(v)}
+              key={o.id}
+              className={`voice-option${o.id === selected?.id ? ' is-on' : ''}`}
+              onClick={() => pick(o)}
             >
               <Icon name="speaker" size={18} />
               <span>
-                {v.name} <span className="faint">({v.lang})</span>
+                {o.label} <span className="faint">({o.note})</span>
               </span>
-              {isNaturalVoice(v) && <span className="voice-tag">natural</span>}
+              {o.natural && <span className="voice-tag">natural</span>}
             </button>
           ))}
+          {recorded.length > 0 && (
+            <p className="small faint">
+              Sophie and Nicholas are recorded natural voices. A phrase without a recording uses
+              {fallback ? ` ${fallback.name}` : ' the device voice'}.
+            </p>
+          )}
         </div>
       )}
 
-      {voice && !hasNatural && (
-        <div className="voice-help">
-          <p>
-            <strong>Want a less robotic voice?</strong> On iPhone: Settings → Accessibility → Read
-            &amp; Speak (Spoken Content) → Voices → Croatian. If a voice is listed as{' '}
-            <em>Enhanced</em> or <em>Premium</em>, download it, then close and reopen the app.
-          </p>
-        </div>
-      )}
-
-      <Button block disabled={!voice} onClick={() => say(SAMPLE)}>
+      <Button block disabled={options.length === 0} onClick={() => say(VOICE_SAMPLE)}>
         <Icon name="speaker" size={20} /> Play a sample
       </Button>
 
@@ -121,7 +147,7 @@ export function DeviceCheck() {
           {showAll && (
             <ul className="voice-list">
               {voices.map((v) => (
-                <li key={v.voiceURI} className={v.voiceURI === voice?.voiceURI ? 'good' : undefined}>
+                <li key={v.voiceURI} className={v.voiceURI === fallback?.voiceURI ? 'good' : undefined}>
                   {v.name} <span className="faint">({v.lang})</span>
                 </li>
               ))}

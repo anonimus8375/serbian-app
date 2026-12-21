@@ -12,7 +12,8 @@
     "typecheck": "tsc -b",
     "validate": "node scripts/validate-content.ts",
     "unreviewed": "node scripts/list-unreviewed.ts",
-    "check": "npm run validate && npm run typecheck && npm test"
+    "check": "npm run validate && npm run typecheck && npm test",
+    "audio": "node scripts/make-audio.ts"
   },
   "dependencies": {
     "@fontsource-variable/nunito": "^5.3.1",

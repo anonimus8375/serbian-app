@@ -11,10 +11,14 @@
 // - speech without a tap is blocked until one tap has "unlocked" audio,
 // - keep a reference to the playing utterance so it is not garbage-collected.
 //
-// Later, recorded MP3s by the native speaker can take over: `speakNow` is the single
-// entry point, so a recording lookup can go in front of the TTS call.
+// Recorded clips come first: `speakNow` plays a pre-recorded natural voice (clips.ts)
+// when the phrase has one, and only falls back to device text-to-speech otherwise.
 
 import { getSettings, saveSettings } from '../settings.ts';
+import { clipFor, loadClips, playClip, stopClip, type NeuralVoice } from './clips.ts';
+
+/** Prefix for the recorded voices in the voice setting ("neural:sophie"). */
+export const NEURAL_PREFIX = 'neural:';
 
 export interface VoiceLike {
   lang: string;
@@ -82,14 +86,27 @@ function refreshVoice(): void {
   if (s) voice = pickSerbianVoice(s.getVoices(), getSettings().voiceURI);
 }
 
-/** Uses the given voice from now on (stored in settings); undefined = automatic. */
+/**
+ * Uses the given voice from now on (stored in settings): "neural:sophie" or
+ * "neural:nicholas" for the recorded voices, a device voiceURI, or undefined for the
+ * default (Sophie, with the best device voice for phrases that have no recording).
+ */
 export function chooseVoice(voiceURI: string | undefined): void {
   saveSettings({ voiceURI });
   refreshVoice();
 }
 
+/** The recorded voice in use, or undefined when the learner picked a device voice. */
+export function chosenNeuralVoice(): NeuralVoice | undefined {
+  const chosen = getSettings().voiceURI;
+  if (!chosen) return 'sophie';
+  if (chosen.startsWith(NEURAL_PREFIX)) return chosen.slice(NEURAL_PREFIX.length) as NeuralVoice;
+  return undefined;
+}
+
 /** Call once at start-up: voices load asynchronously on most browsers. */
 export function initSpeech(): void {
+  void loadClips();
   const s = synth();
   if (!s) return;
   refreshVoice();
@@ -129,9 +146,34 @@ export type SpeakResult = 'ok' | 'no-voice' | 'unsupported';
 
 /**
  * Speaks Serbian text now. Call it directly from a tap handler.
- * Stays silent (and says why) when no Serbian, Croatian or Bosnian voice exists.
+ * Plays the recorded clip when there is one; otherwise uses the device voice, and stays
+ * silent (saying why) when no Serbian, Croatian or Bosnian voice exists.
  */
 export function speakNow(text: string, opts: { slow?: boolean } = {}): SpeakResult {
+  const neural = chosenNeuralVoice();
+  const clip = neural && clipFor(text, neural);
+  if (clip) {
+    const s = synth();
+    if (s && (s.speaking || s.pending)) s.cancel();
+    playClip(clip, {
+      slow: opts.slow,
+      onStart: () => {
+        unlocked = true;
+      },
+      onFail: (e) => {
+        // Not allowed yet (no tap so far): stay silent. Anything else, e.g. offline and
+        // not cached: read it with the device voice instead.
+        if (e instanceof Error && e.name === 'NotAllowedError') return;
+        speakWithDevice(text, opts);
+      },
+    });
+    return 'ok';
+  }
+  return speakWithDevice(text, opts);
+}
+
+function speakWithDevice(text: string, opts: { slow?: boolean }): SpeakResult {
+  stopClip();
   const s = synth();
   if (!s || typeof SpeechSynthesisUtterance === 'undefined') return 'unsupported';
   const v = currentVoice();

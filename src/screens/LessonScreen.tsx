@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Button } from '../ui/Button.tsx';
 import { Icon } from '../ui/Icon.tsx';
 import { ProgressBar } from '../ui/ProgressBar.tsx';
@@ -12,13 +12,9 @@ import type { DemoExercise } from '../demo/sample.ts';
 import { keysIn } from '../engine/gloss.ts';
 import { getSeen, markSeen } from '../demo/seen.ts';
 import { GlossProvider } from '../ui/GlossText.tsx';
-
-/** All Serbian text an exercise shows or expects. */
-function serbianTexts(ex: DemoExercise): string[] {
-  if (ex.type === 'dialogue') return [ex.line, ...ex.options];
-  if (ex.type === 'tiles') return [...ex.tiles, ...ex.accepted];
-  return ex.accepted;
-}
+import { serbianTexts } from '../audio/texts.ts';
+import { prefetchClips } from '../audio/clips.ts';
+import { chosenNeuralVoice } from '../audio/voices.ts';
 
 export interface Glossary {
   sr: Record<string, string>;
@@ -74,6 +70,14 @@ export function LessonScreen({ exercises, glossary, onClose, onFinish }: Props) 
     () => ({ sr: glossary.sr, en: glossary.en, isNew: (k: string) => newKeys.includes(k) }),
     [glossary, newKeys],
   );
+
+  // Download the lesson's recorded audio up front: instant playback, and offline too.
+  useEffect(() => {
+    const voice = chosenNeuralVoice();
+    if (!voice) return;
+    const texts = exercises.flatMap(serbianTexts);
+    prefetchClips([...texts, ...texts.flatMap((t) => keysIn(t, (k) => k in glossary.sr))], voice);
+  }, [exercises, glossary]);
 
   const ex = queue[pos];
   const praise = useMemo(() => PRAISE[Math.floor(Math.random() * PRAISE.length)], [pos]);

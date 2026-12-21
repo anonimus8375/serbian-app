@@ -23,6 +23,21 @@ npm run unreviewed   # list content not yet checked by the native reviewer
 - Every item has `reviewed: false` until the native reviewer approves it.
 - `npm run validate` fails on malformed content, duplicate ids or any Cyrillic text.
 
+## Audio
+
+Every Serbian phrase is pre-recorded with natural Serbian neural voices (Sophie, Nicholas)
+and committed under `public/audio/`; the device's text-to-speech is only a fallback.
+After adding or changing content:
+
+```sh
+python -m venv .venv && .venv/Scripts/python -m pip install edge-tts   # once
+npm run audio            # records missing clips, updates public/audio/index.json
+npm run audio -- --prune # also deletes clips no longer used
+```
+
+`npm run check` fails if a spoken phrase has no clip. A recording by the native speaker
+can replace any clip: same file name, same folder (or a new voice folder).
+
 ## Deploy
 
 Every push to `main` builds and deploys to GitHub Pages via

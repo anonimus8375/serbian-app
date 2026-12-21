@@ -1,7 +1,7 @@
 // DESIGN PREVIEW ONLY. Sample path and lesson used to show the look and feel
 // before the curriculum (phase 2) and the real engine (phase 3) exist.
 // Delete this folder once real content is wired in.
-import type { AvatarColor } from '../ui/Avatar.tsx';
+import type { AvatarColor } from '../ui/avatarColor.ts';
 
 export type DemoExercise =
   | {
