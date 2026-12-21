@@ -18,6 +18,8 @@ export interface SessionStep {
   unitId: string;
   /** Items graded by this step's answer. */
   targets: string[];
+  /** Brought back from an earlier lesson to practise known words again. */
+  recycled?: boolean;
 }
 
 export type SessionKind = 'lesson' | 'unit-review' | 'test-out' | 'review' | 'weak' | 'listening';
@@ -47,15 +49,57 @@ const step = (ex: Exercise, unit: Unit, lesson: Lesson | undefined, targets: str
   targets,
 });
 
-export function lessonSession(course: Course, unit: Unit, lesson: Lesson): Session {
+/** Exercises from earlier lessons mixed into each lesson, like Duolingo does. */
+export const RECYCLED_PER_LESSON = 3;
+
+/**
+ * A lesson: its own exercises in order, plus a few from lessons already done, chosen
+ * for words that are due, weak or least recently practised. So words keep coming
+ * back inside lessons too, not only in the Review tab.
+ */
+export function lessonSession(
+  course: Course,
+  unit: Unit,
+  lesson: Lesson,
+  progress?: Progress,
+  today?: string,
+  rng: Rng = Math.random,
+): Session {
   const glossary = glossaryUpTo(course, unit.id);
-  return {
-    kind: 'lesson',
-    title: lesson.title,
-    lesson,
-    unit,
-    steps: lesson.exercises.map((ex, i) => step(ex, unit, lesson, itemsIn(ex, glossary), i)),
+  const steps = lesson.exercises.map((ex, i) => step(ex, unit, lesson, itemsIn(ex, glossary), i));
+  if (progress && today) {
+    const recycled = recycle(course, lesson, progress, dayNumber(today), rng);
+    // Spread them out: after the opening, in the middle, near the end.
+    const at = [2, Math.floor(steps.length / 2) + 1, steps.length].slice(0, recycled.length).reverse();
+    recycled.forEach((r, i) => steps.splice(Math.min(at[i] ?? steps.length, steps.length), 0, r));
+  }
+  return { kind: 'lesson', title: lesson.title, lesson, unit, steps };
+}
+
+function recycle(course: Course, lesson: Lesson, progress: Progress, t: number, rng: Rng): SessionStep[] {
+  const urgency = (id: string) => {
+    const c = progress.cards[id];
+    if (!c) return -Infinity;
+    if (c.due <= t) return 100 + (t - c.due); // due now: most urgent
+    return 50 - Math.min(49, c.due - t) - Math.min(10, c.reps); // soon due or rarely seen
   };
+  const candidates = pool(course, course.units)
+    .filter((p) => p.lesson.id !== lesson.id && progress.lessons[p.lesson.id] && p.ex.type !== 'match')
+    .map((p) => {
+      const known = p.items.filter((id) => progress.cards[id]);
+      return { ...p, known, score: Math.max(...known.map(urgency)) + rng() };
+    })
+    .filter((p) => p.known.length > 0)
+    .sort((a, b) => b.score - a.score);
+  const chosen: typeof candidates = [];
+  const covered = new Set<string>();
+  for (const c of candidates) {
+    if (chosen.length >= RECYCLED_PER_LESSON) break;
+    if (c.known.every((id) => covered.has(id))) continue; // brings nothing new back
+    chosen.push(c);
+    c.known.forEach((id) => covered.add(id));
+  }
+  return chosen.map((c, i) => ({ ...step(c.ex, c.unit, c.lesson, c.known, 100 + i), recycled: true }));
 }
 
 /** Exercises worth reusing outside their lesson (not the long conversation). */

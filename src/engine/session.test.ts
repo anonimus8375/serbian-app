@@ -76,6 +76,23 @@ describe('sessions', () => {
     expect(s.steps[1].targets).toEqual(['w:dobro jutro', 'g:greetings']);
   });
 
+  it('mixes exercises from finished lessons into a new lesson, due words first', () => {
+    let p = finishLesson(emptyProgress(D), { lessonId: 'a1-01-l1', xp: 10, accuracy: 50, items: [{ id: wordItem('zdravo'), correct: false }] }, D);
+    p = finishLesson(p, { lessonId: 'a1-01-l2', xp: 10, accuracy: 100, items: [{ id: wordItem('laku noć'), correct: true }] }, D);
+    const s = lessonSession(course, unit2, unit2.lessons[0], p, D, seeded(5));
+    const recycled = s.steps.filter((x) => x.recycled);
+    expect(recycled.length).toBeGreaterThan(0);
+    expect(recycled[0].targets).toContain('w:zdravo'); // the due one comes first
+    expect(recycled.every((r) => r.lessonId !== 'a1-02-l1')).toBe(true);
+    expect(s.steps.filter((x) => !x.recycled).map((x) => x.ex.id)).toEqual(['e1', 'e2']);
+    expect(new Set(s.steps.map((x) => x.key)).size).toBe(s.steps.length);
+  });
+
+  it('a first lesson has nothing to recycle', () => {
+    const s = lessonSession(course, unit1, unit1.lessons[0], emptyProgress(D), D);
+    expect(s.steps.some((x) => x.recycled)).toBe(false);
+  });
+
   it('finds chunks as one item', () => {
     expect(itemsIn(dlg('x', 'Dobro jutro!', ['Ćao!', 'Zdravo!']), course.glossary)).toContain('w:dobro jutro');
   });

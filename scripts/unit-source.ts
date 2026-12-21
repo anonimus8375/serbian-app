@@ -1,0 +1,411 @@
+// Compiles a unit written in the plain-text authoring format (content/source/*.txt,
+// described in docs/content-format.md) into the unit JSON the app reads, plus the
+// unit's vocabulary entries. Sentences marked `s:` become varied exercises
+// automatically (tiles, typing, listening, both directions), with distractors chosen
+// from the course's own words.
+import { glossKey } from '../src/engine/gloss.ts';
+import type { Exercise, GrammarBlock, GrammarCard, Lesson, Unit, VocabEntry } from '../src/content/schema.ts';
+import { tileWords } from '../src/content/texts.ts';
+
+export class SourceError extends Error {}
+
+type Rng = () => number;
+
+function seeded(text: string): Rng {
+  let a = 0;
+  for (const ch of text) a = (Math.imul(a, 31) + ch.codePointAt(0)!) >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function shuffle<T>(items: readonly T[], rng: Rng): T[] {
+  const out = [...items];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
+const POS: Record<string, VocabEntry['pos']> = {
+  n: 'noun',
+  v: 'verb',
+  adj: 'adjective',
+  adv: 'adverb',
+  pron: 'pronoun',
+  num: 'numeral',
+  prep: 'preposition',
+  conj: 'conjunction',
+  part: 'particle',
+  interj: 'interjection',
+  phr: 'phrase',
+};
+
+/** ASCII id for a vocabulary entry: "ćao" → "cao", "laku noć" → "laku-noc". */
+export function vocabId(lemma: string): string {
+  return lemma
+    .toLowerCase()
+    .replace(/đ/g, 'dj')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
+const AUTO = ['tiles', 'listen', 'tiles-en', 'type', 'pick', 'type-en'] as const;
+type SentenceMode = (typeof AUTO)[number];
+
+interface Sentence {
+  sr: string[];
+  en: string[];
+}
+
+export interface CompileContext {
+  /** Serbian words (single) known from earlier units, for distractors. */
+  earlierWords: string[];
+  /** Speaker ids that exist. */
+  speakers: Set<string>;
+}
+
+export interface Compiled {
+  unit: Unit;
+  vocab: VocabEntry[];
+}
+
+const split = (s: string, sep: string) => s.split(sep).map((x) => x.trim()).filter(Boolean);
+
+/** "Text = translation" → [text, translation]. */
+function pair(s: string, line: number): [string, string] {
+  const i = s.indexOf(' = ');
+  if (i < 0) throw new SourceError(`line ${line}: expected "Serbian = English"`);
+  return [s.slice(0, i).trim(), s.slice(i + 3).trim()];
+}
+
+export function compileUnit(source: string, ctx: CompileContext): Compiled {
+  const lines = source.replace(/\r/g, '').split('\n');
+  const header = lines.findIndex((l) => l.startsWith('# '));
+  if (header < 0) throw new SourceError('missing "# unit-id | Serbian title | English title" header');
+  const [id, title, titleEn] = split(lines[header].slice(2), '|');
+  const meta: Record<string, string> = {};
+  const glossary: Unit['glossary'] = {};
+  const glossaryEn: Unit['glossaryEn'] = {};
+  const grammar: GrammarCard[] = [];
+  const lessons: Lesson[] = [];
+  const vocab: VocabEntry[] = [];
+  const sentences: Sentence[] = []; // all of the unit, for listening distractors
+  const rng = seeded(id);
+  let section = 'meta';
+  let autoIndex = 0;
+
+  // First pass: collect sentences (for "pick" distractors).
+  for (const raw of lines) {
+    const m = raw.trim().match(/^s(?: [a-z-]+)?: (.*)$/);
+    if (m) {
+      const [sr, en] = pair(m[1], 0);
+      sentences.push({ sr: split(sr, '||'), en: split(en, ' / ') });
+    }
+  }
+
+  let card: GrammarCard | null = null;
+  let lesson: Lesson | null = null;
+  let last: Exercise | null = null;
+  let block: { kind: 'talk' | 'roleplay'; ex: Exercise; node?: string } | null = null;
+  const reviewed = () => meta.reviewed === 'yes';
+
+  const unitWords = () => Object.keys(glossary).filter((k) => !k.includes(' '));
+  const pickDistractors = (answerWords: string[], n: number, lang: 'sr' | 'en'): string[] => {
+    const avoid = new Set(answerWords.map(glossKey));
+    const pool =
+      lang === 'sr'
+        ? [...unitWords(), ...ctx.earlierWords]
+        : sentences.flatMap((s) => tileWords(s.en[0]));
+    const options = [...new Set(pool.map((w) => (lang === 'sr' ? w : w.toLowerCase())))].filter((w) => !avoid.has(glossKey(w)));
+    return shuffle(options, rng).slice(0, n);
+  };
+
+  const add = (ex: Exercise) => {
+    if (!lesson) throw new SourceError(`exercise before any "## lesson"`);
+    lesson.exercises.push(ex);
+    last = ex;
+  };
+  const nextId = () => `e${(lesson?.exercises.length ?? 0) + 1}`;
+  const base = () => ({ id: nextId(), reviewed: reviewed() });
+
+  const sentenceExercise = (s: Sentence, mode: SentenceMode): Exercise => {
+    switch (mode) {
+      case 'tiles':
+        return { ...base(), type: 'tiles', direction: 'to-sr', prompt: s.en[0], accepted: s.sr, distractors: pickDistractors(tileWords(s.sr[0]), 2, 'sr') };
+      case 'tiles-en':
+        return { ...base(), type: 'tiles', direction: 'to-en', prompt: s.sr[0], accepted: s.en, distractors: pickDistractors(tileWords(s.en[0]), 2, 'en') };
+      case 'type':
+        return { ...base(), type: 'type', direction: 'to-sr', prompt: s.en[0], accepted: s.sr };
+      case 'type-en':
+        return { ...base(), type: 'type', direction: 'to-en', prompt: s.sr[0], accepted: s.en };
+      case 'listen':
+        return { ...base(), type: 'listen', text: s.sr[0], translation: s.en[0], answer: 'type' };
+      case 'pick': {
+        const others = shuffle(
+          sentences.filter((o) => o.sr[0] !== s.sr[0]).map((o) => o.sr[0]),
+          rng,
+        ).slice(0, 2);
+        if (others.length < 2) return sentenceExercise(s, 'listen');
+        return { ...base(), type: 'listen', text: s.sr[0], translation: s.en[0], answer: 'pick', options: shuffle([s.sr[0], ...others], rng) };
+      }
+    }
+  };
+
+  /** Options "right | wrong | +also-right": right first in the source, shuffled here. */
+  const options = (spec: string) => {
+    const raw = split(spec, '|');
+    const entries = raw.map((o, i) => ({ text: o.replace(/^\+/, ''), right: i === 0 || o.startsWith('+') }));
+    const mixed = shuffle(entries, rng);
+    return {
+      options: mixed.map((e) => e.text),
+      correct: mixed.findIndex((e) => e.text === entries[0].text),
+      also: mixed.flatMap((e, i) => (e.right && e.text !== entries[0].text ? [i] : [])),
+    };
+  };
+
+  lines.forEach((raw, index) => {
+    const n = index + 1;
+    const line = raw.trim();
+    if (index <= header || line.startsWith('//')) return;
+    if (!line) {
+      block = null;
+      return;
+    }
+
+    if (line.startsWith('## ')) {
+      block = null;
+      const head = line.slice(3);
+      if (head === 'words' || head === 'english') {
+        section = head;
+      } else if (head.startsWith('grammar ')) {
+        section = 'grammar';
+        const [cid, ctitle, summary] = split(head.slice(8), '|');
+        card = { id: cid, title: ctitle, summary: summary ?? ctitle, reviewed: reviewed(), blocks: [] };
+        grammar.push(card);
+      } else if (head.startsWith('lesson ')) {
+        section = 'lesson';
+        const m = head.slice(7).match(/^(.*?)\s*\[(conversation|parts|your-turn)\]$/);
+        if (!m) throw new SourceError(`line ${n}: "## lesson Title [conversation|parts|your-turn]"`);
+        lesson = { id: `${id}-l${lessons.length + 1}`, title: m[1], kind: m[2] as Lesson['kind'], reviewed: reviewed(), exercises: [] };
+        lessons.push(lesson);
+      } else {
+        throw new SourceError(`line ${n}: unknown section "${head}"`);
+      }
+      return;
+    }
+
+    if (section === 'meta') {
+      const m = line.match(/^([a-z]+):\s*(.*)$/);
+      if (!m) throw new SourceError(`line ${n}: expected "key: value"`);
+      meta[m[1]] = m[2];
+      return;
+    }
+
+    if (section === 'words') {
+      const m = line.match(/^(.*?) = (.*?)(?:\s*\[([a-z]+)(?: ([a-z]+))?\])?$/);
+      if (!m) throw new SourceError(`line ${n}: expected "word = meaning [pos gender]"`);
+      const [, word, en, pos, extra] = m;
+      const key = glossKey(word);
+      const entry: Unit['glossary'][string] = { en };
+      if (pos) {
+        if (!POS[pos]) throw new SourceError(`line ${n}: unknown part of speech "${pos}"`);
+        const vid = vocabId(word);
+        entry.vocab = vid;
+        const v: VocabEntry = { id: vid, lemma: word, english: en.replace(/\s*\(.*?\)\s*/g, ' ').trim() || en, pos: POS[pos], unit: id as Unit['id'], reviewed: reviewed() };
+        if (extra && ['m', 'f', 'n'].includes(extra)) v.gender = extra as 'm' | 'f' | 'n';
+        if (extra === 'impf') v.aspect = 'imperfective';
+        if (extra === 'pf') v.aspect = 'perfective';
+        vocab.push(v);
+      }
+      glossary[key] = entry;
+      return;
+    }
+
+    if (section === 'english') {
+      const [en, sr] = pair(line, n);
+      glossaryEn[glossKey(en)] = sr;
+      return;
+    }
+
+    if (section === 'grammar' && card) {
+      const blocks = card.blocks;
+      const prev = blocks[blocks.length - 1] as GrammarBlock | undefined;
+      if (line.startsWith('|')) {
+        const cellsRaw = line.replace(/^\|/, '').replace(/\|$/, '').split('|').map((c) => c.trim());
+        if (prev?.type === 'table') prev.rows.push(cellsRaw);
+        else blocks.push({ type: 'table', head: cellsRaw, rows: [] });
+      } else if (line.startsWith('- ')) {
+        const [sr, en] = pair(line.slice(2), n);
+        if (prev?.type === 'examples') prev.items.push({ sr, en });
+        else blocks.push({ type: 'examples', items: [{ sr, en }] });
+      } else if (line.startsWith('! ')) {
+        blocks.push({ type: 'tip', text: line.slice(2) });
+      } else {
+        blocks.push({ type: 'text', text: line });
+      }
+      return;
+    }
+
+    // ---------- Lessons ----------
+    const b = block as { kind: 'talk' | 'roleplay'; ex: Exercise; node?: string } | null;
+    if (b?.kind === 'talk') {
+      const m = line.match(/^([a-z]+): (.*)$/);
+      if (m && ctx.speakers.has(m[1])) {
+        const [text, translation] = pair(m[2], n);
+        (b.ex as Extract<Exercise, { type: 'conversation' }>).lines.push({ speaker: m[1], text, translation });
+        return;
+      }
+    }
+    if (b?.kind === 'roleplay') {
+      const rp = b.ex as Extract<Exercise, { type: 'roleplay' }>;
+      const node = line.match(/^@([a-z0-9]+) ([a-z]+): (.*)$/);
+      if (node) {
+        const [text, translation] = pair(node[3], n);
+        rp.nodes[node[1]] = { speaker: node[2], line: text, translation, replies: [] };
+        if (!rp.start) rp.start = node[1];
+        b.node = node[1];
+        return;
+      }
+      const reply = line.match(/^([+-]) (.*)$/);
+      if (reply && b.node) {
+        const r = reply[2];
+        if (reply[1] === '+') {
+          const [text, next] = r.split(' -> ').map((x) => x.trim());
+          rp.nodes[b.node].replies.push({ text, next: !next || next === 'end' ? null : next });
+        } else {
+          const [text, why] = r.split(' :: ').map((x) => x.trim());
+          rp.nodes[b.node].replies.push({ text, next: null, wrong: why ?? 'Not quite.' });
+        }
+        return;
+      }
+    }
+
+    const m = line.match(/^([a-z-]+)(?: ([a-z-]+))?: (.*)$/);
+    if (!m) throw new SourceError(`line ${n}: cannot read "${line}"`);
+    const [, tag, arg, rest] = m;
+    switch (tag) {
+      case 'talk': {
+        const ex: Exercise = { ...base(), type: 'conversation', lines: [] };
+        if (rest) ex.instruction = rest;
+        add(ex);
+        block = { kind: 'talk', ex };
+        return;
+      }
+      case 'roleplay': {
+        const ex: Exercise = { ...base(), type: 'roleplay', start: '', nodes: {} };
+        if (rest) ex.instruction = rest;
+        add(ex);
+        block = { kind: 'roleplay', ex };
+        return;
+      }
+      case 's': {
+        const [sr, en] = pair(rest, n);
+        const s = { sr: split(sr, '||'), en: split(en, ' / ') };
+        const mode = (arg ?? AUTO[autoIndex++ % AUTO.length]) as SentenceMode;
+        if (!AUTO.includes(mode)) throw new SourceError(`line ${n}: unknown sentence mode "${arg}"`);
+        add(sentenceExercise(s, mode));
+        return;
+      }
+      case 'say':
+      case 'build': {
+        const sp = rest.match(/^([a-z]+): (.*)$/);
+        if (!arg && !sp) throw new SourceError(`line ${n}: "say speaker: line = translation -> right | wrong"`);
+        const speaker = arg ?? sp![1];
+        const body = arg ? rest : sp![2];
+        const [said, answers] = body.split(' -> ');
+        const [lineText, translation] = pair(said, n);
+        if (tag === 'build') {
+          const answer = answers.trim();
+          const decoy = sentences.find((s) => s.sr[0] !== answer)?.sr[0] ?? lineText;
+          add({ ...base(), type: 'dialogue', speaker, line: lineText, translation, options: [answer, decoy], correct: 0, buildWith: pickDistractors(tileWords(answer), 3, 'sr') });
+        } else {
+          const o = options(answers);
+          const ex: Exercise = { ...base(), type: 'dialogue', speaker, line: lineText, translation, options: o.options, correct: o.correct };
+          if (o.also.length) ex.alsoCorrect = o.also;
+          add(ex);
+        }
+        return;
+      }
+      case 'q':
+      case 'qe': {
+        const [question, answers] = rest.split(' -> ');
+        const o = options(answers);
+        add({ ...base(), type: 'choice', question: question.trim(), optionsLang: tag === 'q' ? 'sr' : 'en', options: o.options, correct: o.correct });
+        return;
+      }
+      case 'fill': {
+        const [sentence, answers] = rest.split(' -> ');
+        const [text, translation] = pair(sentence, n);
+        if (arg === 'type') {
+          add({ ...base(), type: 'fill', text, translation, accepted: split(answers, '/') });
+        } else {
+          const raw = split(answers, '|');
+          add({ ...base(), type: 'fill', text, translation, accepted: [raw[0]], options: shuffle(raw, rng) });
+        }
+        return;
+      }
+      case 'aspect': {
+        const [sentence, rest2] = rest.split(' -> ');
+        const [text, translation] = pair(sentence, n);
+        const [opts, why] = rest2.split(' :: ');
+        const [a, c] = split(opts, '|');
+        const correct = c.startsWith('*') ? 1 : 0;
+        add({ ...base(), type: 'aspect', text, translation, options: [a.replace(/^\*/, ''), c.replace(/^\*/, '')], correct, why: (why ?? '').trim() || 'See the grammar card.' });
+        return;
+      }
+      case 'match': {
+        let pairs: [string, string][];
+        if (rest.trim() === 'auto') {
+          const words = Object.entries(glossary).filter(([k]) => !k.includes(' '));
+          pairs = shuffle(words, rng)
+            .slice(0, 5)
+            .map(([k, g]) => [k, g.en.replace(/\s*\(.*?\)/g, '').split(/[;,]/)[0].trim()]);
+        } else {
+          pairs = split(rest, ';').map((p) => pair(p, n));
+        }
+        add({ ...base(), type: 'match', pairs });
+        return;
+      }
+      case 'note':
+      case 'hint':
+      case 'grammar':
+      case 'do': {
+        if (!last) throw new SourceError(`line ${n}: "${tag}:" must follow an exercise`);
+        const target = last as Exercise & Record<string, unknown>;
+        if (tag === 'note') target.note = rest;
+        if (tag === 'grammar') target.grammar = rest;
+        if (tag === 'do') target.instruction = rest;
+        if (tag === 'hint') {
+          if (target.type !== 'fill') throw new SourceError(`line ${n}: "hint:" only works on fill`);
+          target.hint = rest;
+        }
+        return;
+      }
+      default:
+        throw new SourceError(`line ${n}: unknown tag "${tag}"`);
+    }
+  });
+
+  const unit: Unit = {
+    id: id as Unit['id'],
+    level: (meta.level ?? id.slice(0, 2)) as Unit['level'],
+    section: Number(meta.section ?? 1),
+    title,
+    titleEn,
+    situation: meta.situation ?? '',
+    reviewed: reviewed(),
+    glossary,
+    glossaryEn,
+    grammar,
+    lessons,
+  };
+  return { unit, vocab };
+}

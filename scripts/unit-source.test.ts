@@ -1,0 +1,77 @@
+import { describe, expect, it } from 'vitest';
+import { compileUnit, vocabId } from './unit-source.ts';
+
+const ctx = { earlierWords: ['kafa'], speakers: new Set(['ana', 'you']) };
+const src = `# a1-99 | Test | Test unit
+section: 2
+situation: Testing.
+reviewed: no
+
+## words
+zdravo = hi [interj]
+kako si = how are you
+dobro = well [adv]
+sam = am
+noć = night [n f]
+
+## grammar g1 | Title | Summary
+Some *text*.
+| | A | B
+| x | *y* | z
+- Zdravo! = Hi!
+! A tip.
+
+## lesson Talk [conversation]
+talk: Listen
+ana: Zdravo! Kako si? = Hi! How are you?
+you: Dobro sam. = I'm fine.
+
+say ana: Kako si? = How are you? -> Dobro sam. | Zdravo! | +Dobro!
+note: A note.
+s: Dobro sam. = I'm fine. / I am fine.
+s: Zdravo! = Hi!
+fill: ___ sam. = I'm fine. -> Dobro | Noć
+grammar: g1
+roleplay: Go
+@n1 ana: Zdravo! = Hi!
++ Zdravo! -> n2
+- Noć! :: No.
+@n2 ana: Kako si? = How are you?
++ Dobro sam. -> end
+`;
+
+describe('unit source compiler', () => {
+  const { unit, vocab } = compileUnit(src, ctx);
+  const ex = unit.lessons[0].exercises;
+
+  it('reads the header, words and grammar', () => {
+    expect(unit).toMatchObject({ id: 'a1-99', level: 'a1', section: 2, title: 'Test', titleEn: 'Test unit', reviewed: false });
+    expect(Object.keys(unit.glossary)).toEqual(['zdravo', 'kako si', 'dobro', 'sam', 'noć']);
+    expect(vocab.map((v) => v.id)).toEqual(['zdravo', 'dobro', 'noc']);
+    expect(vocab[2]).toMatchObject({ pos: 'noun', gender: 'f' });
+    expect(unit.grammar[0].blocks.map((b) => b.type)).toEqual(['text', 'table', 'examples', 'tip']);
+  });
+
+  it('builds conversations, dialogues with shuffled options and notes', () => {
+    expect(ex[0]).toMatchObject({ type: 'conversation', lines: [{ speaker: 'ana' }, { speaker: 'you' }] });
+    const d = ex[1] as Extract<typeof ex[number], { type: 'dialogue' }>;
+    expect(d.options[d.correct]).toBe('Dobro sam.');
+    expect(d.alsoCorrect?.map((i) => d.options[i])).toEqual(['Dobro!']);
+    expect(d.note).toBe('A note.');
+  });
+
+  it('turns sentences into different exercise types in rotation', () => {
+    expect(ex[2]).toMatchObject({ type: 'tiles', direction: 'to-sr', accepted: ['Dobro sam.'] });
+    expect(ex[3]).toMatchObject({ type: 'listen', answer: 'type', text: 'Zdravo!' });
+  });
+
+  it('builds fill gaps and roleplays', () => {
+    expect(ex[4]).toMatchObject({ type: 'fill', accepted: ['Dobro'], grammar: 'g1' });
+    expect(ex[5]).toMatchObject({ type: 'roleplay', start: 'n1' });
+  });
+
+  it('makes ascii vocabulary ids', () => {
+    expect(vocabId('laku noć')).toBe('laku-noc');
+    expect(vocabId('đak')).toBe('djak');
+  });
+});

@@ -89,7 +89,7 @@ function refreshVoice(): void {
 /**
  * Uses the given voice from now on (stored in settings): "neural:sophie" or
  * "neural:nicholas" for the recorded voices, a device voiceURI, or undefined for the
- * default (Sophie, with the best device voice for phrases that have no recording).
+ * default (Nicholas, with the best device voice for phrases that have no recording).
  */
 export function chooseVoice(voiceURI: string | undefined): void {
   saveSettings({ voiceURI });
@@ -99,7 +99,7 @@ export function chooseVoice(voiceURI: string | undefined): void {
 /** The recorded voice in use, or undefined when the learner picked a device voice. */
 export function chosenNeuralVoice(): NeuralVoice | undefined {
   const chosen = getSettings().voiceURI;
-  if (!chosen) return 'sophie';
+  if (!chosen) return 'nicholas';
   if (chosen.startsWith(NEURAL_PREFIX)) return chosen.slice(NEURAL_PREFIX.length) as NeuralVoice;
   return undefined;
 }

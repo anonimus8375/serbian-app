@@ -180,28 +180,36 @@ describe('recorded clips', () => {
     vi.stubGlobal('Audio', FakeAudio);
     vi.stubGlobal('localStorage', { getItem: () => JSON.stringify(settings), setItem: vi.fn() });
     const clips = await import('./clips.ts');
-    clips.setClipIndex({ version: 1, voices: ['sophie', 'nicholas'], items: { 'Kako si?': 'abc', kako: 'def' } });
+    clips.setClipIndex({ version: 2, voices: ['sophie', 'nicholas'], items: { 'Kako si?': ['abc', 'ns'], kako: ['def', 'n'] } });
     const voices = await import('./voices.ts');
     return { fake, voices };
   }
 
-  it('plays the recorded Sophie clip instead of device speech', async () => {
+  it('plays the recorded Nicholas clip (the default) instead of device speech', async () => {
     const { fake, voices } = await setup();
     expect(voices.speakNow('Kako si?')).toBe('ok');
-    expect(FakeAudio.played).toEqual(['/audio/sophie/abc.mp3']);
+    expect(FakeAudio.played).toEqual(['/audio/nicholas/abc.mp3']);
     expect(fake.speak).not.toHaveBeenCalled();
   });
 
   it('finds a capitalised tapped word under its lowercase key', async () => {
     const { voices } = await setup();
     voices.speakNow('Kako');
-    expect(FakeAudio.played).toEqual(['/audio/sophie/def.mp3']);
+    expect(FakeAudio.played).toEqual(['/audio/nicholas/def.mp3']);
   });
 
-  it('uses the chosen recorded voice', async () => {
-    const { voices } = await setup({ voiceURI: 'neural:nicholas' });
+  it('uses the chosen recorded voice, or the other one if the phrase lacks it', async () => {
+    const { voices } = await setup({ voiceURI: 'neural:sophie' });
     voices.speakNow('Kako si?');
-    expect(FakeAudio.played).toEqual(['/audio/nicholas/abc.mp3']);
+    voices.speakNow('kako');
+    expect(FakeAudio.played).toEqual(['/audio/sophie/abc.mp3', '/audio/nicholas/def.mp3']);
+  });
+
+  it('reads a woman’s line with Sophie and a man’s with Nicholas', async () => {
+    const { voices } = await setup();
+    voices.speakNow('Kako si?', { gender: 'f' });
+    voices.speakNow('Kako si?', { gender: 'm' });
+    expect(FakeAudio.played).toEqual(['/audio/sophie/abc.mp3', '/audio/nicholas/abc.mp3']);
   });
 
   it('falls back to the device voice for a phrase with no recording', async () => {

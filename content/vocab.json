@@ -1,209 +1,152 @@
 [
-  {
-    "id": "zdravo",
-    "lemma": "zdravo",
-    "english": "hi, hello",
-    "pos": "interjection",
-    "unit": "a1-01",
-    "register": "informal",
-    "reviewed": false
-  },
-  {
-    "id": "cao",
-    "lemma": "ćao",
-    "english": "hi; bye",
-    "pos": "interjection",
-    "unit": "a1-01",
-    "register": "informal",
-    "reviewed": false
-  },
-  {
-    "id": "dobar",
-    "lemma": "dobar",
-    "english": "good",
-    "pos": "adjective",
-    "forms": {
-      "f": "dobra",
-      "n": "dobro"
-    },
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "dan",
-    "lemma": "dan",
-    "english": "day",
-    "pos": "noun",
-    "gender": "m",
-    "forms": {
-      "gen-sg": "dana",
-      "nom-pl": "dani"
-    },
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "jutro",
-    "lemma": "jutro",
-    "english": "morning",
-    "pos": "noun",
-    "gender": "n",
-    "forms": {
-      "gen-sg": "jutra",
-      "nom-pl": "jutra"
-    },
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "vece",
-    "lemma": "veče",
-    "english": "evening",
-    "pos": "noun",
-    "gender": "n",
-    "forms": {
-      "gen-sg": "večeri"
-    },
-    "unit": "a1-01",
-    "notes": "Also used as feminine (ta veče).",
-    "reviewed": false
-  },
-  {
-    "id": "noc",
-    "lemma": "noć",
-    "english": "night",
-    "pos": "noun",
-    "gender": "f",
-    "forms": {
-      "gen-sg": "noći",
-      "nom-pl": "noći"
-    },
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "laku-noc",
-    "lemma": "laku noć",
-    "english": "good night",
-    "pos": "phrase",
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "dovidjenja",
-    "lemma": "doviđenja",
-    "english": "goodbye",
-    "pos": "interjection",
-    "unit": "a1-01",
-    "register": "neutral",
-    "reviewed": false
-  },
-  {
-    "id": "vidimo-se",
-    "lemma": "vidimo se",
-    "english": "see you",
-    "pos": "phrase",
-    "forms": {
-      "verb": "videti se"
-    },
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "sutra",
-    "lemma": "sutra",
-    "english": "tomorrow",
-    "pos": "adverb",
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "kasnije",
-    "lemma": "kasnije",
-    "english": "later",
-    "pos": "adverb",
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "pozdrav",
-    "lemma": "pozdrav",
-    "english": "greeting; bye (casual)",
-    "pos": "noun",
-    "gender": "m",
-    "forms": {
-      "gen-sg": "pozdrava"
-    },
-    "unit": "a1-01",
-    "register": "informal",
-    "reviewed": false
-  },
-  {
-    "id": "prijatno",
-    "lemma": "prijatno",
-    "english": "have a nice day; enjoy your meal",
-    "pos": "interjection",
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "da",
-    "lemma": "da",
-    "english": "yes",
-    "pos": "particle",
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "ne",
-    "lemma": "ne",
-    "english": "no; not",
-    "pos": "particle",
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "hvala",
-    "lemma": "hvala",
-    "english": "thanks",
-    "pos": "interjection",
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "ja",
-    "lemma": "ja",
-    "english": "I",
-    "pos": "pronoun",
-    "forms": {
-      "acc": "mene, me",
-      "dat": "meni, mi"
-    },
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "pica",
-    "lemma": "pica",
-    "english": "pizza",
-    "pos": "noun",
-    "gender": "f",
-    "forms": {
-      "gen-sg": "pice"
-    },
-    "unit": "a1-01",
-    "reviewed": false
-  },
-  {
-    "id": "srbija",
-    "lemma": "Srbija",
-    "english": "Serbia",
-    "pos": "noun",
-    "gender": "f",
-    "forms": {
-      "gen-sg": "Srbije"
-    },
-    "unit": "a1-01",
-    "reviewed": false
-  }
+ {
+  "id": "zdravo",
+  "lemma": "zdravo",
+  "english": "hi, hello",
+  "pos": "interjection",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "cao",
+  "lemma": "ćao",
+  "english": "hi / bye",
+  "pos": "interjection",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "dobar",
+  "lemma": "dobar",
+  "english": "good",
+  "pos": "adjective",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "dan",
+  "lemma": "dan",
+  "english": "day",
+  "pos": "noun",
+  "unit": "a1-01",
+  "reviewed": false,
+  "gender": "m"
+ },
+ {
+  "id": "jutro",
+  "lemma": "jutro",
+  "english": "morning",
+  "pos": "noun",
+  "unit": "a1-01",
+  "reviewed": false,
+  "gender": "n"
+ },
+ {
+  "id": "vece",
+  "lemma": "veče",
+  "english": "evening",
+  "pos": "noun",
+  "unit": "a1-01",
+  "reviewed": false,
+  "gender": "n"
+ },
+ {
+  "id": "noc",
+  "lemma": "noć",
+  "english": "night",
+  "pos": "noun",
+  "unit": "a1-01",
+  "reviewed": false,
+  "gender": "f"
+ },
+ {
+  "id": "laku-noc",
+  "lemma": "laku noć",
+  "english": "good night",
+  "pos": "phrase",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "dovidjenja",
+  "lemma": "doviđenja",
+  "english": "goodbye",
+  "pos": "interjection",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "vidimo-se",
+  "lemma": "vidimo se",
+  "english": "see you",
+  "pos": "phrase",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "sutra",
+  "lemma": "sutra",
+  "english": "tomorrow",
+  "pos": "adverb",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "kasnije",
+  "lemma": "kasnije",
+  "english": "later",
+  "pos": "adverb",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "pozdrav",
+  "lemma": "pozdrav",
+  "english": "bye ; also: greetings",
+  "pos": "noun",
+  "unit": "a1-01",
+  "reviewed": false,
+  "gender": "m"
+ },
+ {
+  "id": "prijatno",
+  "lemma": "prijatno",
+  "english": "goodbye, have a nice day ; enjoy your meal",
+  "pos": "interjection",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "da",
+  "lemma": "da",
+  "english": "yes",
+  "pos": "particle",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "ne",
+  "lemma": "ne",
+  "english": "no; not",
+  "pos": "particle",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "hvala",
+  "lemma": "hvala",
+  "english": "thanks, thank you",
+  "pos": "interjection",
+  "unit": "a1-01",
+  "reviewed": false
+ },
+ {
+  "id": "pica",
+  "lemma": "pica",
+  "english": "pizza",
+  "pos": "noun",
+  "unit": "a1-01",
+  "reviewed": false,
+  "gender": "f"
+ }
 ]

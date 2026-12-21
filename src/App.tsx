@@ -51,7 +51,11 @@ export function App() {
   const weak = Object.values(progress.cards).filter(isWeak).length;
 
   const start = (node: PathNode) =>
-    setSession(node.kind === 'lesson' ? lessonSession(course, node.unit, node.lesson) : unitReviewSession(course, node.unit));
+    setSession(
+      node.kind === 'lesson'
+        ? lessonSession(course, node.unit, node.lesson, getProgress(), dayKey())
+        : unitReviewSession(course, node.unit),
+    );
 
   const startReview = (mode: 'review' | 'weak' | 'listening') =>
     setSession(

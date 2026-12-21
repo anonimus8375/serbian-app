@@ -5,19 +5,23 @@
 // is loaded at start-up) and one audio element is reused, which keeps it unlocked
 // for later automatic playback.
 
-import { clipKey } from './clipKey.ts';
+import { clipKey, type NeuralVoice } from './clipKey.ts';
 
-export type NeuralVoice = 'sophie' | 'nicholas';
+export type { NeuralVoice };
 
 export const NEURAL_VOICES: Record<NeuralVoice, { label: string; note: string }> = {
   sophie: { label: 'Sophie', note: 'female, Serbian' },
   nicholas: { label: 'Nicholas', note: 'male, Serbian' },
 };
 
+/** Which recorded voices a phrase has: "n" Nicholas, "s" Sophie. */
+const LETTER: Record<NeuralVoice, string> = { nicholas: 'n', sophie: 's' };
+
 interface ClipIndex {
-  version: 1;
+  version: 2;
   voices: NeuralVoice[];
-  items: Record<string, string>;
+  /** Phrase → [file hash, voices recorded ("n", "s" or "ns")]. */
+  items: Record<string, [string, string]>;
 }
 
 let index: ClipIndex | undefined;
@@ -46,13 +50,20 @@ export function hasClips(voice: NeuralVoice): boolean {
   return !!index?.voices.includes(voice);
 }
 
-/** URL of the recorded clip for this text, if there is one. */
+/**
+ * URL of the recorded clip for this text, in the wanted voice if it was recorded in
+ * it, otherwise in the other recorded voice (each phrase is recorded once, in the
+ * voice of whoever says it).
+ */
 export function clipFor(text: string, voice: NeuralVoice): string | undefined {
-  if (!hasClips(voice)) return undefined;
+  if (!index) return undefined;
   const key = clipKey(text);
   // A tapped word keeps its capital ("Kako"); glossary words are stored lowercase.
-  const hash = index!.items[key] ?? index!.items[key.toLowerCase()];
-  return hash ? `${base()}audio/${voice}/${hash}.mp3` : undefined;
+  const item = index.items[key] ?? index.items[key.toLowerCase()];
+  if (!item) return undefined;
+  const [hash, voices] = item;
+  const use = voices.includes(LETTER[voice]) ? voice : voices.includes('n') ? 'nicholas' : 'sophie';
+  return `${base()}audio/${use}/${hash}.mp3`;
 }
 
 export interface PlayOptions {

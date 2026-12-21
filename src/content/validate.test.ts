@@ -42,7 +42,7 @@ function dialogue(overrides: Obj = {}): Obj {
 
 const file = (data: unknown, path = 'content/units/a1-01.json'): ContentFile => ({ path, data });
 const vocab = (data: unknown[] = []): ContentFile => ({ path: 'content/vocab.json', data });
-const run = (units: ContentFile[], v = vocab()) => validateContent({ vocab: v, characters, units });
+const run = (units: ContentFile[], v = vocab(), minUses = 0) => validateContent({ vocab: v, characters, units }, { minUses });
 
 describe('validateContent', () => {
   it('accepts valid content', () => {
@@ -137,6 +137,11 @@ describe('validateContent', () => {
     );
     expect(errors.some((e) => e.includes('duplicate exercise id'))).toBe(true);
     expect(errors.some((e) => e.includes('unit a1-09, which does not exist'))).toBe(true);
+  });
+
+  it('requires each new word to be practised in several exercises', () => {
+    const errors = run([file(unit())], vocab(), 3);
+    expect(errors).toContain('content/units/a1-01.json: "zdravo" is practised in 1 exercise(s); new words need at least 3');
   });
 
   it('rejects glossary keys that are not normalised', () => {

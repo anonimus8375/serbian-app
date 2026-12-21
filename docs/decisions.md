@@ -2,6 +2,26 @@
 
 Newest first. Each entry: what was decided, why, and whether it is open.
 
+## 2026-12-21: Repetition inside lessons, full course now, text sources
+- **Repetition.** The owner wants words to come back across lessons and units, not only
+  in reviews. Each lesson now mixes in 3 exercises from lessons already done, chosen for
+  words that are due, weak or least practised (marked "Practice" in the lesson). The
+  validator requires every new word to appear in at least 3 exercises of its unit, and
+  unit sentences deliberately reuse earlier words.
+- **No test week.** The owner asked for the full A1–B2 course now, tested by us while
+  building it, instead of phase 4's test week and phase 5's unit-by-unit review. Una
+  reviews afterwards; everything stays `reviewed: false` until she has.
+- **Units are written as plain text** (`content/source/*.txt`, see
+  `docs/content-format.md`) and compiled to `content/units/*.json` and
+  `content/vocab.json`. Easier to write and far easier for the reviewer to read. The
+  compiler turns plain sentences into a rotation of exercise types with distractors from
+  the course's own words.
+- **Automatic playthrough test** answers every exercise of every unit, checks tiles can
+  build the answer and that roleplays can finish.
+- **Audio: one voice per phrase.** Recording 198 units in both voices would be ~600 MB.
+  Each phrase is now recorded in the voice that says it (women's lines Sophie, the rest
+  Nicholas, the owner's choice); the app uses the other recorded voice when needed.
+
 ## 2026-12-21: Phase 3, core engine and A1 Unit 1
 - **Content schema.** Ten exercise types (conversation, dialogue reply with pick or
   build, tiles, typing, listening, matching, fill the gap, aspect choice, multiple

@@ -1,5 +1,5 @@
 // Content validation shared by the CLI script and the tests.
-import { glossKey, segment } from '../engine/gloss.ts';
+import { glossKey, keysIn, segment } from '../engine/gloss.ts';
 import { Characters, Unit, Vocab, type Exercise, type Unit as UnitT } from './schema.ts';
 import { serbianTexts, tileWords } from './texts.ts';
 
@@ -94,7 +94,8 @@ function checkExercise(ex: Exercise, where: string, speakers: Set<string>, cards
  * files, and that every Serbian word has a hint (in this unit's glossary or an
  * earlier one), so tap-for-meaning always works.
  */
-export function validateContent(files: ContentFiles): string[] {
+export function validateContent(files: ContentFiles, opts: { minUses?: number } = {}): string[] {
+  const minUses = opts.minUses ?? MIN_USES;
   const errors: string[] = [];
   const { vocab: vocabFile, characters: charFile, units: unitFiles } = files;
 
@@ -150,6 +151,7 @@ export function validateContent(files: ContentFiles): string[] {
 
     for (const key of Object.keys(unit.glossary)) {
       if (key !== glossKey(key)) errors.push(`${file.path}: glossary key "${key}" should be written "${glossKey(key)}"`);
+      if (!/^[\p{L}' ]+$/u.test(key)) errors.push(`${file.path}: glossary key "${key}" can only contain letters and spaces (chunks never span punctuation)`);
       glossary.add(glossKey(key));
     }
     for (const card of unit.grammar) {
@@ -158,6 +160,7 @@ export function validateContent(files: ContentFiles): string[] {
     }
 
     const has = (k: string) => glossary.has(k);
+    const uses = new Map<string, number>(); // glossary key -> exercises using it in this unit
     for (const lesson of unit.lessons) {
       claim(lesson.id, `${file.path} lesson`);
       if (!lesson.id.startsWith(`${unit.id}-`)) errors.push(`${file.path}: lesson id "${lesson.id}" must start with ${unit.id}-`);
@@ -167,6 +170,9 @@ export function validateContent(files: ContentFiles): string[] {
         if (exIds.has(ex.id)) errors.push(`${where}: duplicate exercise id in this lesson`);
         exIds.add(ex.id);
         errors.push(...checkExercise(ex, where, speakers, cards));
+        // A word inside a chunk counts too: "dobro" is practised in "dobro jutro".
+        const seen = new Set(serbianTexts(ex).flatMap((t) => keysIn(t, has)).flatMap((k) => [k, ...k.split(' ').filter(has)]));
+        for (const k of seen) uses.set(k, (uses.get(k) ?? 0) + 1);
         for (const text of serbianTexts(ex)) {
           const missing = segment(text, has)
             .filter((s) => !s.key)
@@ -177,8 +183,20 @@ export function validateContent(files: ContentFiles): string[] {
         }
       }
     }
+    for (const key of Object.keys(unit.glossary)) {
+      const n = uses.get(glossKey(key)) ?? 0;
+      if (n < minUses) errors.push(`${file.path}: "${key}" is practised in ${n} exercise(s); new words need at least ${minUses}`);
+    }
   }
 
+  return errors.concat(vocabErrors(vocabFile, unitIds, units));
+}
+
+/** How often a new word must be practised in the unit that teaches it. */
+export const MIN_USES = 3;
+
+function vocabErrors(vocabFile: ContentFile, unitIds: Set<string>, units: { file: ContentFile; unit: UnitT }[]): string[] {
+  const errors: string[] = [];
   const vocab = Vocab.safeParse(vocabFile.data);
   if (!vocab.success) {
     for (const issue of vocab.error.issues) errors.push(`${vocabFile.path} ${formatPath(issue.path)}: ${issue.message}`);

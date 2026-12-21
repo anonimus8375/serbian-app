@@ -46,39 +46,53 @@ async function main() {
     console.error(`Python with edge-tts not found at ${PYTHON}. See the setup note in this script.`);
     process.exit(1);
   }
-  const keys = [...new Set(allSpokenTexts(loadCourseFromDisk()).map(clipKey))].filter(Boolean).sort();
-  const items: Record<string, string> = {};
+  // Each phrase is recorded once per voice that says it (not in every voice).
+  const wanted = new Map<string, Set<keyof typeof VOICES>>();
+  for (const { text, voice } of allSpokenTexts(loadCourseFromDisk())) {
+    const key = clipKey(text);
+    if (!key) continue;
+    if (!wanted.has(key)) wanted.set(key, new Set());
+    wanted.get(key)!.add(voice);
+  }
+  const keys = [...wanted.keys()].sort();
+  const items: Record<string, [string, string]> = {};
   const jobs: (() => Promise<void>)[] = [];
+  for (const name of Object.keys(VOICES)) mkdirSync(join(OUT, name), { recursive: true });
 
   for (const key of keys) {
     const hash = hashOf(key);
-    items[key] = hash;
-    for (const [name, voice] of Object.entries(VOICES)) {
-      const dir = join(OUT, name);
-      mkdirSync(dir, { recursive: true });
-      const file = join(dir, `${hash}.mp3`);
-      if (!existsSync(file)) jobs.push(() => record(voice, key, file));
+    const voices = [...wanted.get(key)!].sort();
+    items[key] = [hash, voices.map((v) => (v === 'nicholas' ? 'n' : 's')).join('')];
+    for (const name of voices) {
+      const file = join(OUT, name, `${hash}.mp3`);
+      if (!existsSync(file)) jobs.push(() => record(VOICES[name], key, file));
     }
   }
 
   let done = 0;
+  const total = jobs.length;
   const worker = async () => {
     for (let job = jobs.shift(); job; job = jobs.shift()) {
-      await job();
-      done++;
+      for (let attempt = 1; ; attempt++) {
+        try {
+          await job();
+          break;
+        } catch (e) {
+          if (attempt >= 4) throw e;
+          await new Promise((r) => setTimeout(r, 2000 * attempt)); // the service hiccups now and then
+        }
+      }
+      if (++done % 200 === 0) console.log(`  ${done}/${total} clips…`);
     }
   };
-  await Promise.all(Array.from({ length: 4 }, worker));
+  await Promise.all(Array.from({ length: 6 }, worker));
 
-  writeFileSync(
-    join(OUT, 'index.json'),
-    JSON.stringify({ version: 1, voices: Object.keys(VOICES), items }, null, 1) + '\n',
-  );
+  writeFileSync(join(OUT, 'index.json'), JSON.stringify({ version: 2, voices: Object.keys(VOICES), items }) + '\n');
 
   let pruned = 0;
   if (process.argv.includes('--prune')) {
-    const used = new Set(Object.values(items).map((h) => `${h}.mp3`));
-    for (const name of Object.keys(VOICES)) {
+    for (const name of Object.keys(VOICES) as (keyof typeof VOICES)[]) {
+      const used = new Set(keys.filter((k) => wanted.get(k)!.has(name)).map((k) => `${hashOf(k)}.mp3`));
       for (const f of readdirSync(join(OUT, name))) {
         if (!used.has(f)) {
           unlinkSync(join(OUT, name, f));

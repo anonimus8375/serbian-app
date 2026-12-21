@@ -1,0 +1,105 @@
+# Writing units: the source format
+
+Each unit is one plain-text file, `content/source/a1-02.txt`. It is written to be easy to
+read and correct, also for the native reviewer: Serbian on the left, English after ` = `.
+`npm run content` compiles every source into `content/units/*.json` (what the app reads)
+and `content/vocab.json`; `npm run check` also validates them and plays every exercise
+automatically. Never edit the JSON by hand.
+
+## Header
+
+```
+# a1-02 | Kako si? | How are you?
+section: 1
+situation: Ana asks how you are; then her mother arrives and you switch to Vi.
+reviewed: no
+```
+
+`reviewed: yes` once the native reviewer has checked the whole file.
+
+## Words
+
+```
+## words
+kako = how [adv]
+kako si = how are you? (informal)
+umoran = tired (m; f: umorna) [adj]
+majka = mother [n f]
+```
+
+Every Serbian word used anywhere in the unit needs a line here (or in an earlier unit):
+it is what the learner sees when tapping a word. Multi-word chunks are fine and count as
+one item. `[pos gender]` adds the word to the master vocabulary: pos is one of n, v, adj,
+adv, pron, num, prep, conj, part, interj, phr; then m / f / n for nouns, impf / pf for
+verbs. Each new word must appear in at least 3 exercises of its unit.
+
+```
+## english
+how are you = kako si
+```
+
+Hints for English prompts (English → Serbian).
+
+## Grammar cards
+
+```
+## grammar ti-vi | Ti or Vi? | Informal and polite "you"
+A paragraph of text. Serbian in *asterisks* shows in blue.
+| | Casual | Polite
+| Hello | *Zdravo!* | *Dobar dan!*
+- Kako si? = How are you? (informal)
+- Kako ste? = How are you? (polite)
+! A tip, shown in a yellow box.
+```
+
+Lines starting with `|` make a table (first one is the header), `- ` spoken examples,
+`! ` a tip; anything else is a paragraph.
+
+## Lessons and exercises
+
+```
+## lesson Fine, not bad, so-so [parts]
+```
+
+Kinds: `[conversation]` (lesson 1), `[parts]`, `[your-turn]` (last lesson).
+One exercise per line. In option lists the **first option is the right one** (the app
+shuffles them); `+` marks another right option.
+
+| Line | Exercise |
+| --- | --- |
+| `s: Dobro sam, hvala. = I'm fine, thanks.` | A sentence. Becomes, in rotation: tiles, listening (type), tiles into English, typing, listening (pick), typing into English. Alternatives: `sr1 \|\| sr2 = en1 / en2`. Force a type with `s tiles:`, `s tiles-en:`, `s type:`, `s type-en:`, `s listen:`, `s pick:`. |
+| `say ana: Kako si? = How are you? -> Dobro sam. \| Laku noć. \| +Odlično!` | Dialogue reply (pick). |
+| `build ana: Kako si? = How are you? -> Dobro sam, hvala.` | Dialogue reply built from tiles. |
+| `q: Which is polite? -> Kako ste? \| Kako si?` | Question, Serbian options. |
+| `qe: “Onako” means: -> so-so \| great \| bad` | Question, English options. |
+| `fill: ___ sam. = I'm fine. -> Dobro \| Dobar` | Fill the gap, pick. |
+| `fill type: Kako ___? = How are you? -> si` | Fill the gap, type (`/` separates accepted answers). |
+| `aspect: Juče sam ___ pismo. = I wrote a letter yesterday. -> pisao \| *napisao :: why` | Aspect choice: imperfective first, perfective second, `*` on the right one. |
+| `match: kako = how; dobro = well; loše = badly` | Match pairs (3–6), or `match: auto`. |
+
+After any exercise: `note: …` (shown after answering), `grammar: card-id` (opens the card
+the first time, links the pattern to review), `hint: …` (fill only), `do: …` (custom
+instruction).
+
+Conversation (read and listen, line by line):
+
+```
+talk: One day in Belgrade
+vesna: Dobro jutro! = Good morning!
+you: Dobro jutro! = Good morning!
+```
+
+Roleplay with branches (first node starts; `+` right reply → next node or `end`;
+`-` wrong reply :: why):
+
+```
+roleplay: Your turn
+@n1 vesna: Dobro jutro! = Good morning!
++ Dobro jutro! -> n2
+- Laku noć! :: It's morning: *Dobro jutro*.
+@n2 una: Laku noć! = Good night!
++ Laku noć! -> end
+```
+
+A blank line ends a conversation or roleplay. Lines starting with `//` are comments.
+Speakers are the ids in `content/characters.json`.

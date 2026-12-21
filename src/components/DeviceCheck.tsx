@@ -29,7 +29,7 @@ interface VoiceOption {
 export function DeviceCheck() {
   const [voices, setVoices] = useState<SpeechSynthesisVoice[] | null>(null);
   const [clipsLoaded, setClipsLoaded] = useState(false);
-  const [chosen, setChosen] = useState(() => getSettings().voiceURI ?? `${NEURAL_PREFIX}sophie`);
+  const [chosen, setChosen] = useState(() => getSettings().voiceURI ?? `${NEURAL_PREFIX}nicholas`);
   const [showAll, setShowAll] = useState(false);
   const [persisted, setPersisted] = useState<string>('checking…');
   const standalone =
@@ -128,7 +128,8 @@ export function DeviceCheck() {
           ))}
           {recorded.length > 0 && (
             <p className="small faint">
-              Sophie and Nicholas are recorded natural voices. A phrase without a recording uses
+              Sophie and Nicholas are recorded natural voices. In conversations, women speak with Sophie
+              and men with Nicholas; your choice reads everything else. A phrase without a recording uses
               {fallback ? ` ${fallback.name}` : ' the device voice'}.
             </p>
           )}

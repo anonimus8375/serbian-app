@@ -5,3 +5,6 @@
 export function clipKey(text: string): string {
   return text.normalize('NFC').replace(/’/g, "'").replace(/\s+/g, ' ').trim();
 }
+
+/** The two recorded voices. */
+export type NeuralVoice = 'sophie' | 'nicholas';

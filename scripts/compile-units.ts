@@ -1,0 +1,57 @@
+// Compiles content/source/*.txt (the authoring format, see docs/content-format.md)
+// into content/units/*.json and content/vocab.json. Run: npm run content
+// (validate and build run it first, so the JSON always matches the sources).
+import { readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import type { VocabEntry } from '../src/content/schema.ts';
+import { compileUnit, SourceError } from './unit-source.ts';
+
+const ROOT = join(import.meta.dirname, '..');
+const SOURCE = join(ROOT, 'content', 'source');
+const UNITS = join(ROOT, 'content', 'units');
+
+export function compileAll(): { units: number; words: number } {
+  const characters = JSON.parse(readFileSync(join(ROOT, 'content', 'characters.json'), 'utf8')) as { id: string }[];
+  const speakers = new Set(characters.map((c) => c.id));
+  const files = readdirSync(SOURCE).filter((f) => f.endsWith('.txt')).sort();
+  const earlierWords: string[] = [];
+  const vocab: VocabEntry[] = [];
+  const vocabIds = new Set<string>();
+  const written = new Set<string>();
+
+  for (const f of files) {
+    const text = readFileSync(join(SOURCE, f), 'utf8').replace(/^\uFEFF/, '');
+    let compiled;
+    try {
+      compiled = compileUnit(text, { earlierWords: [...earlierWords], speakers });
+    } catch (e) {
+      if (e instanceof SourceError) throw new SourceError(`content/source/${f}: ${e.message}`);
+      throw e;
+    }
+    const { unit } = compiled;
+    if (`${unit.id}.txt` !== f) throw new SourceError(`content/source/${f}: the header says ${unit.id}`);
+    writeFileSync(join(UNITS, `${unit.id}.json`), JSON.stringify(unit, null, 1) + '\n');
+    written.add(`${unit.id}.json`);
+    for (const v of compiled.vocab) {
+      if (vocabIds.has(v.id)) continue; // taught earlier: keep the first unit
+      vocabIds.add(v.id);
+      vocab.push(v);
+    }
+    earlierWords.push(...Object.keys(unit.glossary).filter((k) => !k.includes(' ')));
+  }
+
+  // Units are generated from sources only: drop JSON whose source is gone.
+  for (const f of readdirSync(UNITS)) if (f.endsWith('.json') && !written.has(f)) unlinkSync(join(UNITS, f));
+  writeFileSync(join(ROOT, 'content', 'vocab.json'), JSON.stringify(vocab, null, 1) + '\n');
+  return { units: files.length, words: vocab.length };
+}
+
+if (import.meta.main) {
+  try {
+    const r = compileAll();
+    console.log(`Compiled ${r.units} unit(s), ${r.words} vocabulary entries.`);
+  } catch (e) {
+    console.error(`Content compile failed:\n  - ${(e as Error).message}`);
+    process.exit(1);
+  }
+}

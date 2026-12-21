@@ -76,7 +76,7 @@ export function SessionScreen({ session, onClose }: Props) {
   const [newKeys] = useState(() => {
     if (!isLesson) return [];
     const cards = getProgress().cards;
-    const keys = session.steps.flatMap((s) => s.targets).filter((id) => isWordItem(id) && !cards[id]);
+    const keys = session.steps.filter((s) => !s.recycled).flatMap((s) => s.targets).filter((id) => isWordItem(id) && !cards[id]);
     return [...new Set(keys)].map(itemKey);
   });
   const glossValue = useMemo(
@@ -296,6 +296,12 @@ export function SessionScreen({ session, onClose }: Props) {
 
         <main key={step.key + pos} className="lesson-body" data-step={step.key}>
           <h2 className="instruction">{ex.instruction ?? defaultInstruction(ex, course.characters[speakerOf(ex) ?? '']?.name)}</h2>
+          {step.recycled && (
+            <p className="new-tag recycled-tag">
+              <span>↻ Practice</span>
+              From an earlier lesson
+            </p>
+          )}
           {exHasNew && (
             <p className="new-tag">
               <span>✦ New words</span>
