@@ -1,0 +1,15 @@
+# Dependencies and build output
+node_modules/
+dist/
+dev-dist/
+*.tsbuildinfo
+
+# Copyrighted course book: never commit
+reference/
+
+# Local settings and OS files
+*.local
+.env*
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
