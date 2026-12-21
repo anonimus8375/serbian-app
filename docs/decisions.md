@@ -216,4 +216,5 @@ has none. The suggested fix downgrades vite-plugin-pwa, so the advisories are ac
 until workbox updates.
 
 ## Open questions
-None right now.
+- **For Una:** A2-08 uses the spoken *pola kile* (half a kilo) and *dva kila*. Confirm
+  they're the normal everyday forms (rather than *pola kilograma*).
