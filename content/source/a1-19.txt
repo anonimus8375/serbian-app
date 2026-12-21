@@ -1,0 +1,228 @@
+# a1-19 | Šta ćeš da jedeš? | At the restaurant
+section: 3
+situation: Dinner at a kafana with Una: the menu, the waiter's recommendation, ordering, and “was everything OK?”.
+reviewed: no
+
+## words
+kafana = traditional Serbian restaurant-tavern [n f]
+jelovnik = menu [n m]
+predjelo = starter [n n]
+glavno jelo = main course
+dezert = dessert [n m]
+supa = soup (clear) [n f]
+supu = soup (as object)
+čorba = thick soup, stew-soup [n f]
+čorbu = thick soup (as object)
+sa krompirom = with potatoes
+sa pirinčem = with rice
+svinjetinu = pork (as object)
+preporučuješ = you recommend (informal)
+živeli = cheers!
+sit sam = I'm full
+odlična = excellent (feminine)
+salata = salad [n f]
+salatu = salad (as object)
+meso = meat [n n]
+piletina = chicken (meat) [n f]
+piletinu = chicken (as object)
+svinjetina = pork [n f]
+junetina = beef [n f]
+riba = fish [n f]
+ribu = fish (as object)
+krompir = potatoes [n m]
+pomfrit = chips, French fries [n m]
+pirinač = rice [n m]
+hleb = bread [n m]
+luk = onion [n m]
+bez luka = without onion
+jedem = I eat [v impf jesti]
+jedeš = you eat
+jede = (he, she) eats
+ne jedem meso = I don't eat meat
+šta ćeš da jedeš = what are you going to eat?
+šta preporučujete = what do you recommend?
+preporučujem = I recommend [v impf preporučivati]
+sve je bilo odlično = everything was excellent
+prijatno = enjoy your meal (also: goodbye in shops)
+
+## english
+menu = jelovnik
+starter = predjelo
+main course = glavno jelo
+dessert = dezert
+soup = supa / čorba
+salad = salata
+meat = meso
+chicken = piletina
+pork = svinjetina
+beef = junetina
+fish = riba
+potatoes = krompir
+chips = pomfrit
+rice = pirinač
+bread = hleb
+onion = luk
+i eat = jedem
+what do you recommend = šta preporučujete
+enjoy your meal = prijatno
+
+## grammar food-objects | Ja ću supu | Food as an object
+After *ja ću, hoću, jedem*, feminine foods change *-a* to *-u*; masculine and neuter foods stay the same:
+| Food | Ordering it
+| *supa* (f) | *Ja ću supu.*
+| *piletina* (f) | *Ja ću piletinu.*
+| *riba* (f) | *Jedem ribu.*
+| *krompir* (m) | *Ja ću krompir.*
+| *meso* (n) | *Ne jedem meso.*
+But with *Može…?* the food stays as it is: *Može jedna supa?*
+- Ja ću piletinu i salatu. = I'll have chicken and a salad.
+
+## grammar jesti | Jedem, jedeš | To eat
+*Jesti* is irregular but simple: *jedem, jedeš, jede, jedemo, jedete, jedu*. It is the *-em* group.
+- Šta ćeš da jedeš? = What are you going to eat?
+- Ne jedem meso. = I don't eat meat.
+! *Kafana* is the classic Serbian restaurant: grilled meat, big salads, live music some nights. Portions are large.
+
+## lesson At the kafana [conversation]
+talk: Dinner at a kafana
+konobar: Dobro veče! Izvolite jelovnik. = Good evening! Here's the menu.
+una: Hvala. Šta preporučujete? = Thanks. What do you recommend?
+konobar: Danas preporučujem čorbu i ribu. = Today I recommend the soup and the fish.
+una: Može. Ja ću čorbu i ribu. = OK. I'll have the soup and the fish.
+konobar: A Vi? = And you?
+you: Ja ću piletinu sa krompirom. I jednu salatu. = I'll have chicken with potatoes. And a salad.
+konobar: Hleb? = Bread?
+you: Može, hvala. = Yes, please.
+konobar: Prijatno! = Enjoy your meal!
+konobar: Da li je sve u redu? = Is everything OK?
+una: Sve je bilo odlično! = Everything was excellent!
+
+qe: What does Una order? -> Soup and fish | Chicken and potatoes | Just a salad
+qe: What does the waiter say when he brings the food? -> Prijatno! | Izvolite jelovnik. | Hleb?
+say konobar: Izvolite jelovnik. = Here's the menu. -> Hvala. Šta preporučujete? | Sve je bilo odlično. | Prijatno!
+say konobar: A Vi? = And you? -> Ja ću piletinu. | Ja ću piletina. | Jedem piletina.
+q: “Enjoy your meal!”: -> Prijatno! | Izvolite! | Živeli!
+match: jelovnik = menu; supa = soup; riba = fish; meso = meat; hleb = bread
+
+## lesson The menu [parts]
+s tiles: Izvolite jelovnik. = Here's the menu.
+s listen: Jelovnik, molim. = The menu, please.
+s pick: Imate li jelovnik na engleskom? = Do you have a menu in English?
+say konobar: Izvolite? = What can I get you? -> Jelovnik, molim. | Prijatno. | Sve je bilo odlično.
+s type: Šta je ovo? Supa? = What's this? Soup?
+s tiles-en: Ovo je dobra kafana. = This is a good kafana.
+s listen: Kafana je velika. = The kafana is big.
+s type-en: Kafana je u centru. = The kafana is in the centre
+match: kafana = kafana (tavern); jelovnik = menu; predjelo = starter; glavno jelo = main course; dezert = dessert
+
+## lesson Starters and mains [parts]
+s tiles: Ja ću supu. = I'll have the soup.
+grammar: food-objects
+s listen: Za predjelo čorba. = Soup for a starter.
+fill: Ja ću ___. = I'll have the salad. -> salatu | salata
+grammar: food-objects
+fill: Može jedna ___? = Can I have a soup? -> supa | supu
+grammar: food-objects
+s pick: Glavno jelo je riba. = The main course is fish.
+s type: Ja ću salatu i hleb. = I'll have a salad and bread.
+s tiles-en: Supa je dobra. = The soup is good.
+s listen: Ne volim čorbu. = I don't like the thick soup.
+s type-en: Šta je glavno jelo? = What is the main course? / What's the main course?
+match: supu = soup (object); salatu = salad (object); čorba = thick soup; salata = salad
+
+## lesson Meat or fish [parts]
+s tiles: Ja ću piletinu. = I'll have the chicken.
+grammar: food-objects
+s listen: Ja ću ribu. = I'll have the fish.
+s pick: Piletina sa krompirom. = Chicken with potatoes.
+fill: Una jede ___. = Una eats fish. -> ribu | riba
+grammar: food-objects
+s type: Meso ili riba? = Meat or fish?
+s tiles-en: Svinjetina, piletina ili junetina? = Pork, chicken or beef?
+s listen: Junetina je skupa. = Beef is expensive.
+s type-en: Ne volim svinjetinu. = I don't like pork
+match: piletina = chicken; svinjetina = pork; junetina = beef; ribu = fish (object); piletinu = chicken (object)
+
+## lesson I don't eat… [parts]
+s tiles: Ne jedem meso. = I don't eat meat.
+grammar: jesti
+s listen: Ne jedem ribu. = I don't eat fish.
+fill: Ja ne ___ meso. = I don't eat meat. -> jedem | jede | jedeš
+grammar: jesti
+s pick: Bez luka, molim. = Without onion, please.
+s type: Salata bez luka. = A salad without onion.
+say konobar: Meso? = Meat? -> Ne, hvala. Ne jedem meso. | Ne, hvala. Ne jedeš meso. | Ne, meso.
+s tiles-en: Šta jedeš? = What are you eating?
+s listen: Una ne jede luk. = Una doesn't eat onion.
+s type-en: Jedeš li ribu? = Do you eat fish?
+match: jedem = I eat; jedeš = you eat; jede = she eats; luk = onion; bez luka = without onion
+
+## lesson What do you recommend? [parts]
+s tiles: Šta preporučujete? = What do you recommend?
+s listen: Preporučujem ribu. = I recommend the fish.
+s pick: Danas preporučujem čorbu. = Today I recommend the soup.
+say una: Šta ćeš da jedeš? = What are you going to eat? -> Ne znam. Šta preporučuješ? | Ne znam. Šta preporučujete? | Jedeš ribu.
+note: Una is family: *preporučuješ* (ti).
+s type: Šta ćeš da jedeš? = What are you going to eat?
+s tiles-en: Pomfrit ili pirinač? = Chips or rice?
+s listen: Ja ću krompir, ne pomfrit. = I'll have potatoes, not chips.
+s type-en: Preporučujem pirinač. = I recommend the rice
+match: šta preporučujete = what do you recommend?; preporučujem = I recommend; krompir = potatoes; pomfrit = chips; pirinač = rice
+
+## lesson Is everything OK? [parts]
+s tiles: Da li je sve u redu? = Is everything OK?
+s listen: Sve je bilo odlično! = Everything was excellent!
+s pick: Prijatno! = Enjoy your meal!
+say konobar: Da li je sve u redu? = Is everything OK? -> Sve je bilo odlično, hvala! | Prijatno! | Ne jedem.
+s type: Hvala, sve je bilo odlično. = Thanks, everything was excellent.
+s tiles-en: Riba je odlična. = The fish is excellent.
+s listen: Dezert? Ne, hvala, sit sam. = Dessert? No thanks, I'm full.
+s type-en: Hleb je dobar. = The bread is good
+match: sve je bilo odlično = everything was excellent; prijatno = enjoy your meal; sit sam = I'm full; odlična = excellent (f)
+
+## lesson Your turn: dinner at the kafana [your-turn]
+roleplay: Your turn: order dinner
+@n1 konobar: Dobro veče! Izvolite jelovnik. = Good evening! Here's the menu.
++ Hvala. Šta preporučujete? -> n2
++ Hvala lepo. -> n2b
+- Prijatno! :: That's for when the food arrives. Here: *Hvala*.
+@n2 konobar: Preporučujem ribu. = I recommend the fish.
++ Može. Ja ću ribu. -> n3
++ Ne jedem ribu. Ja ću piletinu. -> n3
+- Ja ću riba. :: As an object: *ribu*.
+@n2b konobar: Šta ćete? = What will you have?
++ Ja ću piletinu i salatu. -> n3
++ Ja ću supu i ribu. -> n3
+- Ja ću piletina. :: As an object: *piletinu*.
+@n3 konobar: Hleb? = Bread?
++ Može, hvala. -> n4
++ Ne, hvala. -> n4
+- Prijatno. :: He offered bread: *Može, hvala* or *Ne, hvala*.
+@n4 konobar: Da li je sve u redu? = Is everything OK?
++ Sve je bilo odlično! -> end
++ Odlično, hvala! -> end
+- Izvolite jelovnik. :: That's the waiter's line. Tell him it was great!
+
+say una: Jedeš li meso? = Do you eat meat? -> Jedem. | Jede. | Jedeš.
+s type: Ja ću ribu sa pirinčem. = I'll have fish with rice.
+s tiles: Može hleb, molim? = Can I have some bread, please?
+s listen: Glavno jelo i dezert. = Main course and dessert.
+s type-en: Ne jedem svinjetinu. = I don't eat pork
+s pick: Junetina ili piletina? = Beef or chicken?
+s listen: Dezert je za Unu. = The dessert is for Una.
+s tiles: Predjelo je skupo. = The starter is expensive.
+s listen: Čorba je odlična! = The soup is excellent!
+s pick: Krompir ili pirinač? = Potatoes or rice?
+s type: Riba sa krompirom, molim. = Fish with potatoes, please.
+s listen: Piletina sa pirinčem. = Chicken with rice.
+s type-en: Sit sam, hvala. = I'm full, thanks
+s pick: Živeli! = Cheers!
+s listen: Salata je odlična. = The salad is excellent.
+s tiles-en: Krompir je dobar. = The potatoes are good.
+say marko: Živeli! = Cheers! -> Živeli! | Prijatno! | Sit sam.
+s tiles: Ja ću ribu sa pirinčem. = I'll have fish with rice.
+s listen: Šta preporučuješ, Una? = What do you recommend, Una?
+say una: Šta preporučuješ? = What do you recommend? -> Ribu. | Preporučuješ. | Sit sam.
+s pick: Svinjetina je dobra. = The pork is good.
+s listen: Luk? Ne, hvala. = Onion? No, thanks.
+s type-en: Šta ćeš da jedeš, Marko? = What are you going to eat, Marko?
