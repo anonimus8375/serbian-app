@@ -1,9 +1,10 @@
 # Curriculum: A1 to B2
 
-**Status: second draft, for review.** The first draft (47 units) was judged too thin; this
-version is about four times bigger, closer to the size of Duolingo's largest courses, with
-more and more detailed lessons per topic. No lesson content is produced until this plan is
-approved (build phase 2 in CLAUDE.md).
+**Status: approved (21 December 2026)** by the owner, and checked by the native reviewer
+(Una). This is the source of truth for content production. The first draft (47 units) was
+judged too thin; this version is about four times bigger, closer to the size of
+Duolingo's largest courses, with more and more detailed lessons per topic. Changes to the
+unit order still need the owner's approval.
 
 The plan is split into one file per level:
 
@@ -219,12 +220,12 @@ Added in this draft: aspect gets a whole section (B1 section 1), swearing gets i
    masculine, one answer list is enough.
 7. **Size:** about four times the first draft; more, more detailed lessons per topic.
 
-## 7. Open questions
+## 7. Settled after the second review
 
-1. **Una's family.** Her parents are Gordana and Dragan, her brother Nikola, her
-   grandmother Desa, all invented. Use their real names instead, or keep fictional ones?
-2. **Una's city.** The dialogues assume she is from Belgrade. Right?
-3. **Reviewer checks.** The **Check:** lines in the level files.
+- Una's family keeps the names used here (Gordana, Dragan, Nikola, baka Desa).
+- Una is from Belgrade.
+- Una checked the whole plan, including the **Check:** lines, and confirmed it. Each
+  phrase is checked again when its unit's content is written (the `reviewed` flag).
 
 ## 8. Content schema additions (approved)
 
