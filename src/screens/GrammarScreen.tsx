@@ -1,99 +1,59 @@
 import { useState } from 'react';
+import type { GrammarCard, Unit } from '../content/schema.ts';
+import { GrammarCardView } from '../ui/GrammarCardView.tsx';
 import { Icon } from '../ui/Icon.tsx';
-import { say } from '../exercises/SpeakButton.tsx';
-import { toast } from '../ui/toast.tsx';
-import { BITI, bitiPhrase } from '../demo/grammar.ts';
+import { useCourse } from '../ui/CourseContext.tsx';
 
-const TOPICS = [
-  { id: 'biti', title: 'Biti: to be', sub: 'ja sam, ti si, on je…', open: true },
-  { id: 'gender', title: 'Noun gender', sub: 'grad, kuća, selo', open: false },
-  { id: 'present', title: 'Present tense', sub: 'The -am, -im, -em verbs', open: false },
-  { id: 'questions', title: 'Questions and “ne”', sub: 'Da li…? Ne znam.', open: false },
-  { id: 'accusative', title: 'Accusative case', sub: 'Vidim kuću', open: false },
-];
+/** Every grammar card; those of units not reached yet are locked. */
+export function GrammarScreen({ reached }: { reached: Set<string> }) {
+  const course = useCourse();
+  const [open, setOpen] = useState<GrammarCard | null>(null);
 
-export function GrammarScreen() {
-  const [topic, setTopic] = useState<string | null>(null);
-
-  if (topic === 'biti') {
+  if (open) {
     return (
       <div className="screen">
-        <button className="back-link" onClick={() => setTopic(null)}>
+        <button className="back-link" onClick={() => setOpen(null)}>
           ‹ Grammar
         </button>
-        <h1 className="screen-title">Biti: to be</h1>
-        <p className="muted">
-          The most used verb in Serbian. The short forms below are what you hear in everyday talk.
-        </p>
-
-        <div className="table-card">
-          <table className="conj">
-            <thead>
-              <tr>
-                <th></th>
-                <th>is / am / are</th>
-                <th>is not</th>
-              </tr>
-            </thead>
-            <tbody>
-              {BITI.map(([who, yes, no]) => (
-                <tr key={who}>
-                  <td className="faint">{who}</td>
-                  <td>
-                    <button className="say" onClick={() => say(bitiPhrase(who, yes))}>
-                      {yes}
-                    </button>
-                  </td>
-                  <td>
-                    <button className="say neg" onClick={() => say(bitiPhrase(who, no))}>
-                      {no}
-                    </button>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-
-        <div className="tip">
-          <strong>Tip</strong>
-          <p>
-            Pronouns are usually dropped: <em>Dobro sam</em> (I’m fine), <em>Umorna si?</em> (Are you
-            tired?). The ending of <em>biti</em> already tells you who.
-          </p>
-        </div>
-        <div className="tip">
-          <strong>Word order</strong>
-          <p>
-            The short forms never start a sentence: <em>Ja sam Ana</em> or <em>Dobro sam</em>, but
-            never “Sam dobro”.
-          </p>
-        </div>
+        <GrammarCardView card={open} />
       </div>
     );
   }
 
+  const byUnit = new Map<Unit, GrammarCard[]>();
+  for (const { card, unit } of course.grammar.values()) byUnit.set(unit, [...(byUnit.get(unit) ?? []), card]);
+
   return (
     <div className="screen">
       <h1 className="screen-title">Grammar</h1>
-      <p className="muted">Short, clear notes. Open them any time.</p>
-      <h3 className="section-label">A1 · Beginner</h3>
-      {TOPICS.map((t, i) => (
-        <button
-          key={t.id}
-          className={`card row-card${t.open ? ' card-pressable' : ' locked'}`}
-          onClick={() => (t.open ? setTopic(t.id) : toast('Unlocks as you progress.'))}
-        >
-          <span className={`row-icon ${t.open ? 'c-purple' : 'c-gray'}`}>
-            {t.open ? <span className="row-num">{i + 1}</span> : <Icon name="lock" size={22} />}
-          </span>
-          <span className="row-text">
-            <h3>{t.title}</h3>
-            <span className="muted">{t.sub}</span>
-          </span>
-          {t.open && <Icon name="chevron" size={20} className="faint" />}
-        </button>
-      ))}
+      <p className="muted">Short notes with tables and examples. New ones unlock as you reach their unit.</p>
+      {[...byUnit].map(([unit, cards]) => {
+        const locked = !reached.has(unit.id);
+        return (
+          <section key={unit.id}>
+            <h3 className="section-label">
+              {unit.level.toUpperCase()} · Unit {Number(unit.id.slice(3))} · <span lang="sr-Latn">{unit.title}</span>
+            </h3>
+            {cards.map((card) => (
+              <button
+                key={card.id}
+                className="card card-pressable row-card"
+                disabled={locked}
+                onClick={() => setOpen(card)}
+              >
+                <span className="row-icon c-purple">
+                  <Icon name={locked ? 'lock' : 'book'} size={24} />
+                </span>
+                <span className="row-text">
+                  <h3>{card.title}</h3>
+                  <span className="muted">{card.summary}</span>
+                </span>
+                <Icon name="chevron" size={20} className="faint" />
+              </button>
+            ))}
+          </section>
+        );
+      })}
     </div>
   );
 }

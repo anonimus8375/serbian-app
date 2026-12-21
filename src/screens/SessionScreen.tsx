@@ -1,0 +1,488 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { prefetchClips, type NeuralVoice } from '../audio/clips.ts';
+import { sfx } from '../audio/sfx.ts';
+import { chosenNeuralVoice } from '../audio/voices.ts';
+import { glossaryUpTo } from '../content/course.ts';
+import type { Exercise, GrammarCard } from '../content/schema.ts';
+import { spokenLines } from '../content/texts.ts';
+import { evaluate, hasSingleAnswer, type Feedback } from '../engine/evaluate.ts';
+import { keysIn } from '../engine/gloss.ts';
+import { itemsIn, PASS_ACCURACY, sessionXp, type Session, type SessionStep } from '../engine/session.ts';
+import { AspectEx } from '../exercises/AspectEx.tsx';
+import { ChoiceEx } from '../exercises/ChoiceEx.tsx';
+import { ConversationEx } from '../exercises/ConversationEx.tsx';
+import { DialogueEx } from '../exercises/DialogueEx.tsx';
+import { FillEx } from '../exercises/FillEx.tsx';
+import { ListenEx } from '../exercises/ListenEx.tsx';
+import { MatchEx } from '../exercises/MatchEx.tsx';
+import { RoleplayEx } from '../exercises/RoleplayEx.tsx';
+import { TilesEx } from '../exercises/TilesEx.tsx';
+import { TypeEx } from '../exercises/TypeEx.tsx';
+import {
+  addReport,
+  answerReview,
+  completeUnit,
+  finishLesson,
+  finishReview,
+  isWordItem,
+  itemKey,
+  markGrammarSeen,
+  type ItemResult,
+} from '../progress/progress.ts';
+import { getProgress, updateProgress } from '../progress/store.ts';
+import { Button } from '../ui/Button.tsx';
+import { useCourse } from '../ui/CourseContext.tsx';
+import { GlossProvider } from '../ui/GlossText.tsx';
+import { GrammarCardView, RichText } from '../ui/GrammarCardView.tsx';
+import { Icon } from '../ui/Icon.tsx';
+import { ProgressBar } from '../ui/ProgressBar.tsx';
+import { toast } from '../ui/toast.tsx';
+import { LessonComplete } from './LessonComplete.tsx';
+
+// Serbian praise, so even the feedback teaches a word or two.
+const PRAISE = ['Odlično!', 'Bravo!', 'Super!', 'Tačno!', 'Svaka čast!'];
+
+interface Props {
+  session: Session;
+  onClose: () => void;
+}
+
+export function SessionScreen({ session, onClose }: Props) {
+  const course = useCourse();
+  const [queue, setQueue] = useState(session.steps);
+  const [pos, setPos] = useState(0);
+  const [answer, setAnswer] = useState<string | null>(null);
+  const [feedback, setFeedback] = useState<Feedback | null>(null);
+  const [first, setFirst] = useState<Map<string, boolean>>(new Map());
+  const [combo, setCombo] = useState(0);
+  const [solved, setSolved] = useState(0);
+  const [quitAsk, setQuitAsk] = useState(false);
+  const [reporting, setReporting] = useState(false);
+  const [card, setCard] = useState<GrammarCard | null>(null);
+  const [finished, setFinished] = useState<null | { xp: number; accuracy: number; passed: boolean }>(null);
+  const started = useRef(Date.now());
+  const step = queue[pos];
+  const ex = step?.ex;
+  const isLesson = session.kind === 'lesson';
+
+  // Hints: what is taught up to this unit (lessons) or everything reached (reviews).
+  const gloss = useMemo(() => {
+    const map = session.unit && isLesson ? glossaryUpTo(course, session.unit.id) : course.glossary;
+    return Object.fromEntries([...map].map(([k, g]) => [k, g.en]));
+  }, [course, session, isLesson]);
+
+  // Words and chunks met for the first time: highlighted all through the lesson,
+  // listed at the end, then in spaced repetition.
+  const [newKeys] = useState(() => {
+    if (!isLesson) return [];
+    const cards = getProgress().cards;
+    const keys = session.steps.flatMap((s) => s.targets).filter((id) => isWordItem(id) && !cards[id]);
+    return [...new Set(keys)].map(itemKey);
+  });
+  const glossValue = useMemo(
+    () => ({ sr: gloss, en: course.glossaryEn, isNew: (k: string) => newKeys.includes(k) }),
+    [gloss, course, newKeys],
+  );
+
+  // Download the session's recorded audio up front: instant playback, offline too.
+  useEffect(() => {
+    const chosen = chosenNeuralVoice();
+    if (!chosen) return;
+    const byVoice = new Map<NeuralVoice, string[]>();
+    const add = (v: NeuralVoice, t: string) => byVoice.set(v, [...(byVoice.get(v) ?? []), t]);
+    for (const s of session.steps) {
+      for (const line of spokenLines(s.ex)) {
+        const g = line.speaker ? course.characters[line.speaker]?.gender : undefined;
+        add(g === 'f' ? 'sophie' : g === 'm' ? 'nicholas' : chosen, line.text);
+        keysIn(line.text, (k) => k in gloss).forEach((k) => add(chosen, k));
+      }
+    }
+    byVoice.forEach((texts, v) => prefetchClips(texts, v));
+  }, [session, course, gloss]);
+
+  // A grammar card opens the first time its pattern appears in a lesson.
+  useEffect(() => {
+    if (!isLesson || !ex?.grammar) return;
+    if (getProgress().grammarSeen.includes(ex.grammar)) return;
+    const found = course.grammar.get(ex.grammar);
+    if (found) setCard(found.card);
+  }, [ex, isLesson, course]);
+
+  const closeCard = () => {
+    if (card && isLesson) updateProgress((p) => markGrammarSeen(p, card.id));
+    setCard(null);
+  };
+
+  const praise = useMemo(() => PRAISE[Math.floor(Math.random() * PRAISE.length)], [pos]);
+  const scored = (s: SessionStep) => s.ex.type !== 'conversation';
+
+  /** Records the first attempt at a step; reviews grade their items right away. */
+  const record = (s: SessionStep, correct: boolean) => {
+    if (first.has(s.key)) return;
+    setFirst((m) => new Map(m).set(s.key, correct));
+    if (!isLesson && scored(s) && s.targets.length) {
+      updateProgress((p, today) => answerReview(p, s.targets, correct, today));
+    }
+  };
+
+  const check = () => {
+    if (!step || answer === null || feedback) return;
+    const result = evaluate(step.ex, answer);
+    setFeedback(result);
+    record(step, result.correct);
+    if (result.correct) {
+      sfx.correct();
+      setSolved((n) => n + 1);
+      setCombo((c) => c + 1);
+    } else {
+      sfx.wrong();
+      setCombo(0);
+      setQueue((q) => [...q, step]); // comes back at the end
+    }
+  };
+
+  const complete = useCallback(
+    (correct: boolean) => {
+      if (!step) return;
+      record(step, correct);
+      setFeedback({ correct, accentsOff: false, expected: '' });
+      setSolved((n) => n + 1);
+      if (step.ex.type !== 'conversation') {
+        if (correct) {
+          sfx.correct();
+          setCombo((c) => c + 1);
+        } else setCombo(0);
+      }
+    },
+    [step], // record() only reads state that changes with the step
+
+  );
+
+  const finish = () => {
+    const scoredSteps = session.steps.filter(scored);
+    const right = scoredSteps.filter((s) => first.get(s.key)).length;
+    const accuracy = scoredSteps.length ? Math.round((right / scoredSteps.length) * 100) : 100;
+    const perfect = right === scoredSteps.length;
+    const progress = getProgress();
+    let passed = true;
+    let xp: number;
+
+    if (isLesson && session.lesson) {
+      const lessonId = session.lesson.id;
+      xp = sessionXp('lesson', { perfect, repeat: !!progress.lessons[lessonId] });
+      // An item counts as right only if every exercise with it was right first time.
+      const items = new Map<string, boolean>();
+      for (const s of session.steps) {
+        for (const t of s.targets) items.set(t, (items.get(t) ?? true) && (first.get(s.key) ?? true));
+      }
+      const results: ItemResult[] = [...items].map(([id, correct]) => ({ id, correct }));
+      updateProgress((p, today) => finishLesson(p, { lessonId, xp, accuracy, items: results }, today));
+    } else {
+      passed = accuracy >= PASS_ACCURACY;
+      xp = sessionXp(session.kind, { perfect });
+      if ((session.kind === 'unit-review' || session.kind === 'test-out') && passed && session.unit) {
+        // Testing out passes every unit up to this one; a unit review only its own.
+        const units =
+          session.kind === 'test-out' ? course.units.slice(0, course.units.indexOf(session.unit) + 1) : [session.unit];
+        updateProgress((p, today) =>
+          units.reduce((acc, u) => {
+            const glossary = glossaryUpTo(course, u.id);
+            return completeUnit(
+              acc,
+              {
+                unitId: u.id,
+                lessonIds: u.lessons.map((l) => l.id),
+                itemIds: [...new Set(u.lessons.flatMap((l) => l.exercises.flatMap((e: Exercise) => itemsIn(e, glossary))))],
+                testedOut: session.kind === 'test-out',
+              },
+              today,
+            );
+          }, p),
+        );
+      }
+      updateProgress((p, today) => finishReview(p, xp, today));
+    }
+    sfx.complete();
+    setFinished({ xp, accuracy, passed });
+  };
+
+  const next = () => {
+    if (pos + 1 >= queue.length) return finish();
+    setPos(pos + 1);
+    setAnswer(null);
+    setFeedback(null);
+  };
+
+  if (finished) {
+    const { xp, accuracy, passed } = finished;
+    const perfect = accuracy === 100;
+    const kind = session.kind;
+    const heading =
+      kind === 'lesson'
+        ? perfect
+          ? 'Perfect lesson!'
+          : 'Lesson complete!'
+        : kind === 'unit-review' || kind === 'test-out'
+          ? passed
+            ? kind === 'test-out'
+              ? 'You jumped ahead!'
+              : 'Unit complete!'
+            : 'Almost there'
+          : 'Review done!';
+    const message =
+      (kind === 'unit-review' || kind === 'test-out') && !passed
+        ? `You need ${PASS_ACCURACY}% right at the first try. Practise a little and try again.`
+        : perfect
+          ? 'No mistakes. Bravo!'
+          : 'Mistakes will come back in your reviews.';
+    return (
+      <LessonComplete
+        xp={xp}
+        accuracy={accuracy}
+        seconds={Math.round((Date.now() - started.current) / 1000)}
+        perfect={perfect}
+        heading={heading}
+        message={message}
+        celebrate={passed}
+        newWords={newKeys.map((k) => ({ word: k, meaning: gloss[k] ?? '' }))}
+        onContinue={onClose}
+      />
+    );
+  }
+
+  if (!step || !ex) {
+    return (
+      <div className="lesson">
+        <div className="complete-body">
+          <h1>Nothing to practise yet</h1>
+          <p className="muted">Finish a lesson first: its words then come back here.</p>
+        </div>
+        <footer className="lesson-footer">
+          <Button block onClick={onClose}>
+            Back
+          </Button>
+        </footer>
+      </div>
+    );
+  }
+
+  const tone = feedback && ex.type !== 'conversation' ? (feedback.correct ? 'is-correct' : 'is-wrong') : '';
+  const exHasNew = isLesson && step.targets.some((t) => isWordItem(t) && newKeys.includes(itemKey(t)));
+  const props = {
+    checked: feedback !== null,
+    onAnswer: setAnswer,
+    onSubmit: check,
+    onComplete: complete,
+  };
+  const extra = feedbackNote(ex);
+
+  return (
+    <GlossProvider value={glossValue}>
+      <div className="lesson">
+        <header className="lesson-top">
+          <button className="icon-btn" aria-label="Quit" onClick={() => (first.size > 0 ? setQuitAsk(true) : onClose())}>
+            <Icon name="close" size={26} />
+          </button>
+          <ProgressBar value={solved / session.steps.length} />
+          <button className="icon-btn report-btn" aria-label="Report a problem" onClick={() => setReporting(true)}>
+            <Icon name="flag" size={22} />
+          </button>
+          {combo >= 2 && (
+            <span key={combo} className="combo">
+              {combo} in a row!
+            </span>
+          )}
+        </header>
+
+        <main key={step.key + pos} className="lesson-body">
+          <h2 className="instruction">{ex.instruction ?? defaultInstruction(ex, course.characters[speakerOf(ex) ?? '']?.name)}</h2>
+          {exHasNew && (
+            <p className="new-tag">
+              <span>✦ New words</span>
+              Tap a word to see what it means
+            </p>
+          )}
+          {renderExercise(ex, props, () => {
+            const found = ex.grammar ? course.grammar.get(ex.grammar) : undefined;
+            if (found) setCard(found.card);
+          })}
+        </main>
+
+        <footer className={`lesson-footer ${tone}`}>
+          {feedback && ex.type !== 'conversation' && (
+            <div className="feedback">
+              <span className="feedback-badge">
+                <Icon name={feedback.correct ? 'check' : 'close'} size={28} />
+              </span>
+              <div>
+                <h2>{feedback.correct ? praise : hasSingleAnswer(ex) ? 'Not quite' : 'Done, with some mistakes'}</h2>
+                {!feedback.correct && feedback.expected && (
+                  <p>
+                    Correct answer: <strong lang="sr-Latn">{feedback.expected}</strong>
+                  </p>
+                )}
+                {feedback.accentsOff && (
+                  <p>
+                    Watch the accents: <strong lang="sr-Latn">{feedback.expected}</strong>
+                  </p>
+                )}
+                {extra && (
+                  <p className="feedback-note">
+                    <RichText text={extra} />
+                  </p>
+                )}
+              </div>
+            </div>
+          )}
+          {(hasSingleAnswer(ex) || feedback) && (
+            <Button
+              block
+              variant={!feedback ? 'success' : feedback.correct || ex.type === 'conversation' ? 'success' : 'danger'}
+              disabled={!feedback && answer === null}
+              onClick={feedback ? next : check}
+            >
+              {feedback ? 'Continue' : 'Check'}
+            </Button>
+          )}
+        </footer>
+
+        {quitAsk && (
+          <div className="sheet-backdrop" onClick={() => setQuitAsk(false)}>
+            <div className="sheet" onClick={(e) => e.stopPropagation()}>
+              <h2>Wait, don’t go!</h2>
+              <p className="muted">You’ll lose your progress in this {isLesson ? 'lesson' : 'session'}.</p>
+              <Button block onClick={() => setQuitAsk(false)}>
+                Keep learning
+              </Button>
+              <Button block variant="ghost" className="danger-text" onClick={onClose}>
+                End {isLesson ? 'lesson' : 'session'}
+              </Button>
+            </div>
+          </div>
+        )}
+
+        {reporting && <ReportSheet step={step} answer={answer} onClose={() => setReporting(false)} />}
+
+        {card && (
+          <div className="sheet-backdrop" onClick={closeCard}>
+            <div className="sheet grammar-sheet" onClick={(e) => e.stopPropagation()}>
+              <p className="sheet-kicker">
+                <Icon name="book" size={18} /> Grammar
+              </p>
+              <GrammarCardView card={card} />
+              <Button block onClick={closeCard}>
+                Got it
+              </Button>
+            </div>
+          </div>
+        )}
+      </div>
+    </GlossProvider>
+  );
+}
+
+function ReportSheet({ step, answer, onClose }: { step: SessionStep; answer: string | null; onClose: () => void }) {
+  const [note, setNote] = useState('');
+  const save = () => {
+    updateProgress((p) =>
+      addReport(p, {
+        at: new Date().toISOString(),
+        where: `${step.lessonId ?? step.unitId}/${step.ex.id}`,
+        exercise: step.ex,
+        answer: answer ?? undefined,
+        note: note.trim(),
+      }),
+    );
+    toast('Saved. Send your reports to the reviewer from Me → Reports.');
+    onClose();
+  };
+  return (
+    <div className="sheet-backdrop" onClick={onClose}>
+      <div className="sheet" onClick={(e) => e.stopPropagation()}>
+        <h2>Report a problem</h2>
+        <p className="muted">What’s wrong with this exercise? It is saved on this phone for the reviewer.</p>
+        <textarea
+          className="type-box"
+          rows={3}
+          value={note}
+          placeholder="e.g. “Nobody says this”, or “my answer should be accepted”"
+          onChange={(e) => setNote(e.target.value)}
+          autoFocus
+        />
+        <Button block disabled={!note.trim()} onClick={save}>
+          Save report
+        </Button>
+        <Button block variant="ghost" onClick={onClose}>
+          Cancel
+        </Button>
+      </div>
+    </div>
+  );
+}
+
+const speakerOf = (ex: Exercise) => (ex.type === 'dialogue' ? ex.speaker : undefined);
+
+function defaultInstruction(ex: Exercise, speakerName?: string): string {
+  switch (ex.type) {
+    case 'conversation':
+      return 'Listen to the conversation';
+    case 'dialogue':
+      return speakerName ? `Reply to ${speakerName}` : 'Choose the reply';
+    case 'tiles':
+      return ex.direction === 'to-sr' ? 'Write this in Serbian' : 'Translate this sentence';
+    case 'type':
+      return ex.direction === 'to-sr' ? 'Write this in Serbian' : 'Write this in English';
+    case 'listen':
+      return ex.answer === 'type' ? 'Type what you hear' : 'What do you hear?';
+    case 'match':
+      return 'Match the pairs';
+    case 'fill':
+      return 'Fill in the gap';
+    case 'aspect':
+      return 'Choose the right verb';
+    case 'choice':
+      return 'Choose the right answer';
+    case 'roleplay':
+      return 'Your turn: have the conversation';
+  }
+}
+
+/** Extra explanation under the feedback. */
+function feedbackNote(ex: Exercise): string | undefined {
+  if (ex.type === 'aspect') return ex.why;
+  if (ex.note) return ex.note;
+  if (ex.type === 'listen' && ex.translation) return `“${ex.translation}”`;
+  return undefined;
+}
+
+type RenderProps = {
+  checked: boolean;
+  onAnswer: (a: string | null) => void;
+  onSubmit: () => void;
+  onComplete: (correct: boolean) => void;
+};
+
+function renderExercise(ex: Exercise, p: RenderProps, showGrammar: () => void) {
+  switch (ex.type) {
+    case 'conversation':
+      return <ConversationEx ex={ex} {...p} />;
+    case 'dialogue':
+      return <DialogueEx ex={ex} {...p} />;
+    case 'tiles':
+      return <TilesEx ex={ex} {...p} />;
+    case 'type':
+      return <TypeEx ex={ex} {...p} />;
+    case 'listen':
+      return <ListenEx ex={ex} {...p} />;
+    case 'match':
+      return <MatchEx ex={ex} {...p} />;
+    case 'fill':
+      return <FillEx ex={ex} {...p} onShowGrammar={ex.grammar ? showGrammar : undefined} />;
+    case 'aspect':
+      return <AspectEx ex={ex} {...p} />;
+    case 'choice':
+      return <ChoiceEx ex={ex} {...p} />;
+    case 'roleplay':
+      return <RoleplayEx ex={ex} {...p} />;
+  }
+}

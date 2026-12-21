@@ -18,7 +18,9 @@ export type IconName =
   | 'download'
   | 'upload'
   | 'chevron'
-  | 'clock';
+  | 'clock'
+  | 'flag'
+  | 'bulb';
 
 const stroke = {
   fill: 'none',
@@ -90,6 +92,20 @@ function shape(name: IconName) {
         <>
           <path d="M3 9.4c0-.8.6-1.4 1.4-1.4h3.1l4.6-3.9c.6-.5 1.6-.1 1.6.7v14.4c0 .8-1 1.2-1.6.7L7.5 16H4.4c-.8 0-1.4-.6-1.4-1.4z" />
           <path {...stroke} strokeWidth={2.4} d="M17 8.5a5 5 0 0 1 0 7M19.6 6a8.6 8.6 0 0 1 0 12" />
+        </>
+      );
+    case 'flag':
+      return (
+        <g {...stroke} strokeWidth={2.6}>
+          <path d="M5 21V4" />
+          <path d="M5 4.5c4-2.2 7 2.2 14 0v9c-7 2.2-10-2.2-14 0" fill="currentColor" />
+        </g>
+      );
+    case 'bulb':
+      return (
+        <>
+          <path d="M12 2.5a7 7 0 0 0-4.2 12.6c.7.5 1.2 1.3 1.2 2.2v.7h6v-.7c0-.9.5-1.7 1.2-2.2A7 7 0 0 0 12 2.5z" />
+          <path {...stroke} strokeWidth={2.4} d="M9.5 21h5" />
         </>
       );
     case 'snail':

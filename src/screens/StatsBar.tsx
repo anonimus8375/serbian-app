@@ -1,11 +1,14 @@
 import { Icon } from '../ui/Icon.tsx';
 
 /** Top bar with level, streak and XP. Numbers pop when they change. */
-export function StatsBar({ streak, xp }: { streak: number; xp: number }) {
+export function StatsBar({ level, streak, xp, practisedToday }: { level: string; streak: number; xp: number; practisedToday: boolean }) {
   return (
     <header className="statsbar">
-      <span className="level-chip">A1</span>
-      <span className={`chip chip-flame${streak === 0 ? ' off' : ''}`} aria-label={`${streak} day streak`}>
+      <span className="level-chip">{level.toUpperCase()}</span>
+      <span
+        className={`chip chip-flame${practisedToday ? '' : ' off'}`}
+        aria-label={`${streak} day streak${practisedToday ? '' : ', not yet extended today'}`}
+      >
         <Icon name="flame" size={26} />
         <span key={streak} className="bump">
           {streak}

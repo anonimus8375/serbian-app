@@ -149,8 +149,15 @@ export type SpeakResult = 'ok' | 'no-voice' | 'unsupported';
  * Plays the recorded clip when there is one; otherwise uses the device voice, and stays
  * silent (saying why) when no Serbian, Croatian or Bosnian voice exists.
  */
-export function speakNow(text: string, opts: { slow?: boolean } = {}): SpeakResult {
-  const neural = chosenNeuralVoice();
+export interface SpeakOptions {
+  slow?: boolean;
+  /** Who says it: a woman's line is read by Sophie, a man's by Nicholas. */
+  gender?: 'f' | 'm';
+}
+
+export function speakNow(text: string, opts: SpeakOptions = {}): SpeakResult {
+  const chosen = chosenNeuralVoice();
+  const neural = chosen && opts.gender ? (opts.gender === 'f' ? 'sophie' : 'nicholas') : chosen;
   const clip = neural && clipFor(text, neural);
   if (clip) {
     const s = synth();
@@ -172,7 +179,7 @@ export function speakNow(text: string, opts: { slow?: boolean } = {}): SpeakResu
   return speakWithDevice(text, opts);
 }
 
-function speakWithDevice(text: string, opts: { slow?: boolean }): SpeakResult {
+function speakWithDevice(text: string, opts: SpeakOptions): SpeakResult {
   stopClip();
   const s = synth();
   if (!s || typeof SpeechSynthesisUtterance === 'undefined') return 'unsupported';
@@ -205,8 +212,8 @@ function speakWithDevice(text: string, opts: { slow?: boolean }): SpeakResult {
 }
 
 /** Speaks without a tap (e.g. when a new exercise appears), once a tap has unlocked audio. */
-export function speakAuto(text: string): void {
-  if (unlocked) speakNow(text);
+export function speakAuto(text: string, opts: SpeakOptions = {}): void {
+  if (unlocked) speakNow(text, opts);
 }
 
 /** Message for the learner when speakNow could not play. */

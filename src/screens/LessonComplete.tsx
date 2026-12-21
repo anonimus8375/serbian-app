@@ -40,10 +40,14 @@ interface Props {
   seconds: number;
   perfect: boolean;
   newWords: { word: string; meaning: string }[];
+  heading: string;
+  message: string;
+  /** Confetti and trophy; off when a unit review was not passed. */
+  celebrate?: boolean;
   onContinue: () => void;
 }
 
-export function LessonComplete({ xp, accuracy, seconds, perfect, newWords, onContinue }: Props) {
+export function LessonComplete({ xp, accuracy, seconds, perfect, newWords, heading, message, celebrate = true, onContinue }: Props) {
   const xpShown = useCountUp(xp, 500);
   const accShown = useCountUp(accuracy, 650);
   const time = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
@@ -62,7 +66,7 @@ export function LessonComplete({ xp, accuracy, seconds, perfect, newWords, onCon
   return (
     <div className="lesson complete">
       <div className="confetti" aria-hidden="true">
-        {pieces.map((p, i) => (
+        {celebrate && pieces.map((p, i) => (
           <span
             key={i}
             style={
@@ -80,11 +84,11 @@ export function LessonComplete({ xp, accuracy, seconds, perfect, newWords, onCon
       </div>
 
       <div className="complete-body">
-        <div className="complete-trophy">
-          <Icon name="trophy" size={88} />
+        <div className={`complete-trophy${celebrate ? '' : ' dim'}`}>
+          <Icon name={celebrate ? 'trophy' : 'target'} size={88} />
         </div>
-        <h1>{perfect ? 'Perfect lesson!' : 'Lesson complete!'}</h1>
-        <p className="muted">{perfect ? 'No mistakes. Bravo!' : 'Mistakes will come back in your reviews.'}</p>
+        <h1>{heading}</h1>
+        <p className="muted">{message}</p>
 
         <div className="result-tiles">
           <Tile icon="bolt" label="Total XP" value={String(xpShown)} color="var(--gold-edge)" delay={300} />

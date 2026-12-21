@@ -1,24 +1,18 @@
 // Every Serbian text the app can speak, so scripts/make-audio.ts can record it.
-// Phase 3 adds the real content (content/units/*.json) here.
-
-import { BITI, bitiPhrase } from '../demo/grammar.ts';
-import { SAMPLE_GLOSSARY_SR, SAMPLE_LESSON, type DemoExercise } from '../demo/sample.ts';
+import type { Course } from '../content/course.ts';
+import { serbianTexts } from '../content/texts.ts';
 
 /** Played by Me → Device check. */
 export const VOICE_SAMPLE = 'Zdravo! Kako si? Dobro sam, hvala.';
 
-/** The Serbian strings in one exercise (lines, answer options, tiles, answers). */
-export function serbianTexts(ex: DemoExercise): string[] {
-  if (ex.type === 'dialogue') return [ex.line, ...ex.options];
-  if (ex.type === 'tiles') return [...ex.tiles, ...ex.accepted];
-  return ex.accepted;
-}
-
-export function allSpokenTexts(): string[] {
-  return [
-    VOICE_SAMPLE,
-    ...SAMPLE_LESSON.flatMap(serbianTexts),
-    ...Object.keys(SAMPLE_GLOSSARY_SR),
-    ...BITI.flatMap(([who, yes, no]) => [bitiPhrase(who, yes), bitiPhrase(who, no)]),
-  ];
+export function allSpokenTexts(course: Course): string[] {
+  const texts = [VOICE_SAMPLE];
+  for (const unit of course.units) {
+    texts.push(...Object.keys(unit.glossary));
+    for (const lesson of unit.lessons) for (const ex of lesson.exercises) texts.push(...serbianTexts(ex));
+    for (const card of unit.grammar) {
+      for (const b of card.blocks) if (b.type === 'examples') texts.push(...b.items.map((i) => i.sr));
+    }
+  }
+  return texts;
 }

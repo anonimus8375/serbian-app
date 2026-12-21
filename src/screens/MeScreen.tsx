@@ -1,27 +1,43 @@
 import { useState } from 'react';
-import { Icon, type IconName } from '../ui/Icon.tsx';
-import { Button } from '../ui/Button.tsx';
-import { toast } from '../ui/toast.tsx';
-import { getSettings, saveSettings } from '../settings.ts';
 import { DeviceCheck } from '../components/DeviceCheck.tsx';
-import { getSeen, resetSeen } from '../demo/seen.ts';
+import { dayKey } from '../progress/dates.ts';
+import { clearReports, stats } from '../progress/progress.ts';
+import { reportsAsText } from '../progress/reports.ts';
+import { makeBackup, readBackup, resetProgress, restoreBackup, updateProgress, useProgress, type Backup } from '../progress/store.ts';
+import { getSettings, saveSettings } from '../settings.ts';
+import { Button } from '../ui/Button.tsx';
+import { Icon, type IconName } from '../ui/Icon.tsx';
+import { pickTextFile, shareFile } from '../ui/share.ts';
+import { toast } from '../ui/toast.tsx';
 
-interface Props {
-  streak: number;
-  xp: number;
-  lessonsDone: number;
-}
-
-export function MeScreen({ streak, xp, lessonsDone }: Props) {
+export function MeScreen({ level }: { level: string }) {
+  const progress = useProgress();
+  const s = stats(progress, dayKey());
   const [sound, setSound] = useState(getSettings().sound);
-  const [wordsSeen, setWordsSeen] = useState(() => getSeen().size);
+  const [pending, setPending] = useState<Backup | null>(null);
+  const [confirmReset, setConfirmReset] = useState(false);
 
-  const stats: { icon: IconName; color: string; value: string; label: string }[] = [
-    { icon: 'flame', color: 'var(--orange)', value: String(streak), label: 'Day streak' },
-    { icon: 'bolt', color: 'var(--gold-edge)', value: String(xp), label: 'Total XP' },
-    { icon: 'book', color: 'var(--purple)', value: String(wordsSeen), label: 'Words learned' },
-    { icon: 'check', color: 'var(--green)', value: String(lessonsDone), label: 'Lessons done' },
+  const tiles: { icon: IconName; color: string; value: string; label: string }[] = [
+    { icon: 'flame', color: 'var(--orange)', value: String(s.streak), label: 'Day streak' },
+    { icon: 'bolt', color: 'var(--gold-edge)', value: String(s.xp), label: 'Total XP' },
+    { icon: 'book', color: 'var(--purple)', value: String(s.wordsLearned), label: 'Words and phrases' },
+    { icon: 'trophy', color: 'var(--green)', value: String(s.unitsDone), label: 'Units completed' },
+    { icon: 'check', color: 'var(--blue)', value: String(s.lessonsDone), label: 'Lessons done' },
+    { icon: 'target', color: 'var(--red)', value: s.reviewAccuracy === null ? '–' : `${s.reviewAccuracy}%`, label: 'Review accuracy' },
   ];
+
+  const exportBackup = () =>
+    shareFile(`srpski-backup-${dayKey()}.json`, JSON.stringify(makeBackup(), null, 1), 'application/json');
+
+  const importBackup = async () => {
+    const text = await pickTextFile('application/json,.json');
+    if (text === null) return;
+    try {
+      setPending(readBackup(text));
+    } catch (e) {
+      toast((e as Error).message);
+    }
+  };
 
   return (
     <div className="screen">
@@ -31,23 +47,66 @@ export function MeScreen({ streak, xp, lessonsDone }: Props) {
         </div>
         <div>
           <h1>Learner</h1>
-          <p className="muted">Learning Serbian · A1</p>
+          <p className="muted">
+            Learning Serbian · {level.toUpperCase()} · since {progress.started}
+          </p>
         </div>
       </header>
 
       <h3 className="section-label">Statistics</h3>
       <div className="stat-grid">
-        {stats.map((s) => (
-          <div key={s.label} className="stat-tile">
-            <span style={{ color: s.color }}>
-              <Icon name={s.icon} size={26} />
+        {tiles.map((t) => (
+          <div key={t.label} className="stat-tile">
+            <span style={{ color: t.color }}>
+              <Icon name={t.icon} size={26} />
             </span>
             <div>
-              <strong>{s.value}</strong>
-              <span className="muted">{s.label}</span>
+              <strong>{t.value}</strong>
+              <span className="muted">{t.label}</span>
             </div>
           </div>
         ))}
+      </div>
+
+      <h3 className="section-label">Reports for the reviewer</h3>
+      <div className="card backup">
+        <p className="muted">
+          {progress.reports.length === 0
+            ? 'Use the flag in any exercise to note a problem. Reports are kept here.'
+            : `${progress.reports.length} report(s) saved. Send them to Una to check.`}
+        </p>
+        {progress.reports.length > 0 && (
+          <div className="backup-buttons">
+            <Button variant="outline" onClick={() => shareFile(`srpski-reports-${dayKey()}.txt`, reportsAsText(progress.reports), 'text/plain')}>
+              <Icon name="download" size={20} /> Send
+            </Button>
+            <Button
+              variant="outline"
+              onClick={() => {
+                updateProgress(clearReports);
+                toast('Reports cleared.');
+              }}
+            >
+              <Icon name="close" size={20} /> Clear
+            </Button>
+          </div>
+        )}
+      </div>
+
+      <h3 className="section-label">Backup</h3>
+      <div className="card backup">
+        <p className="muted">
+          Your progress lives on this phone. Save a backup now and then (to Files or iCloud Drive), and restore it on a
+          new phone.
+        </p>
+        <div className="backup-buttons">
+          <Button variant="outline" onClick={exportBackup}>
+            <Icon name="download" size={20} /> Export
+          </Button>
+          <Button variant="outline" onClick={importBackup}>
+            <Icon name="upload" size={20} /> Import
+          </Button>
+        </div>
       </div>
 
       <h3 className="section-label">Settings</h3>
@@ -62,40 +121,64 @@ export function MeScreen({ streak, xp, lessonsDone }: Props) {
         />
       </div>
 
-      <div className="card setting-row">
-        <span>
-          Design preview
-          <br />
-          <span className="muted small">Show the sample words as new again</span>
-        </span>
-        <Button
-          size="s"
-          variant="outline"
-          onClick={() => {
-            resetSeen();
-            setWordsSeen(0);
-            toast('Sample words are new again.');
-          }}
-        >
-          Reset
-        </Button>
-      </div>
-
-      <h3 className="section-label">Backup</h3>
-      <div className="card backup">
-        <p className="muted">Save your progress to a file, or restore it on a new phone.</p>
-        <div className="backup-buttons">
-          <Button variant="outline" onClick={() => toast('Backup arrives in phase 3.')}>
-            <Icon name="download" size={20} /> Export
-          </Button>
-          <Button variant="outline" onClick={() => toast('Backup arrives in phase 3.')}>
-            <Icon name="upload" size={20} /> Import
-          </Button>
-        </div>
-      </div>
-
       <h3 className="section-label">Device check</h3>
       <DeviceCheck />
+
+      <button className="link-btn danger-text center-block" onClick={() => setConfirmReset(true)}>
+        Start over from zero
+      </button>
+
+      {pending && (
+        <div className="sheet-backdrop" onClick={() => setPending(null)}>
+          <div className="sheet" onClick={(e) => e.stopPropagation()}>
+            <h2>Restore this backup?</h2>
+            <p className="muted">
+              Saved {pending.exportedAt.slice(0, 10)}: {pending.progress.xp} XP,{' '}
+              {Object.keys(pending.progress.lessons).length} lessons. It replaces the progress on this phone.
+            </p>
+            <Button
+              block
+              onClick={() => {
+                restoreBackup(pending);
+                setPending(null);
+                setSound(getSettings().sound);
+                toast('Backup restored.');
+              }}
+            >
+              Restore
+            </Button>
+            <Button block variant="ghost" onClick={() => setPending(null)}>
+              Cancel
+            </Button>
+          </div>
+        </div>
+      )}
+
+      {confirmReset && (
+        <div className="sheet-backdrop" onClick={() => setConfirmReset(false)}>
+          <div className="sheet" onClick={(e) => e.stopPropagation()}>
+            <h2>Start over?</h2>
+            <p className="muted">
+              This deletes all progress on this phone: XP, streak, lessons and reviews. Export a backup first if you might
+              want it back.
+            </p>
+            <Button
+              block
+              variant="danger"
+              onClick={() => {
+                resetProgress();
+                setConfirmReset(false);
+                toast('Progress cleared.');
+              }}
+            >
+              Delete my progress
+            </Button>
+            <Button block variant="ghost" onClick={() => setConfirmReset(false)}>
+              Cancel
+            </Button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

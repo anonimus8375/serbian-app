@@ -1,18 +1,18 @@
 import { useRef, useState } from 'react';
-import { Avatar } from '../ui/Avatar.tsx';
-import { GlossText } from '../ui/GlossText.tsx';
 
 const ACCENTS = ['č', 'ć', 'š', 'ž', 'đ', 'dž'];
 
 interface Props {
-  prompt: string;
+  lang: 'sr' | 'en';
   checked: boolean;
+  placeholder: string;
   onChange: (answer: string | null) => void;
   onSubmit: () => void;
+  rows?: number;
 }
 
-/** Type the Serbian sentence. Accent keys help on phones (no long-press needed). */
-export function TypeTranslation({ prompt, checked, onChange, onSubmit }: Props) {
+/** A text box for typed answers. Serbian gets accent keys (no long-press needed on phones). */
+export function TextAnswer({ lang, checked, placeholder, onChange, onSubmit, rows = 3 }: Props) {
   const [text, setText] = useState('');
   const ref = useRef<HTMLTextAreaElement>(null);
 
@@ -34,29 +34,20 @@ export function TypeTranslation({ prompt, checked, onChange, onSubmit }: Props) 
   };
 
   return (
-    <div className="type-ex">
-      <div className="chat-row them">
-        <div className="chat-who">
-          <Avatar color="teal" />
-        </div>
-        <div className="bubble">
-          <GlossText text={prompt} lang="en" />
-        </div>
-      </div>
-
+    <>
       <textarea
         ref={ref}
         className="type-box"
         value={text}
-        placeholder="Type in Serbian"
-        lang="sr-Latn"
+        placeholder={placeholder}
+        lang={lang === 'sr' ? 'sr-Latn' : 'en'}
         autoCapitalize="sentences"
         autoCorrect="off"
         autoComplete="off"
         spellCheck={false}
         enterKeyHint="done"
         readOnly={checked}
-        rows={3}
+        rows={rows}
         onChange={(e) => set(e.target.value)}
         onKeyDown={(e) => {
           if (e.key === 'Enter') {
@@ -65,21 +56,22 @@ export function TypeTranslation({ prompt, checked, onChange, onSubmit }: Props) 
           }
         }}
       />
-
-      <div className="accent-keys">
-        {ACCENTS.map((a) => (
-          <button
-            key={a}
-            className="accent-key"
-            disabled={checked}
-            // Keep the keyboard open: don't steal focus from the textarea.
-            onPointerDown={(e) => e.preventDefault()}
-            onClick={() => insert(a)}
-          >
-            {a}
-          </button>
-        ))}
-      </div>
-    </div>
+      {lang === 'sr' && (
+        <div className="accent-keys">
+          {ACCENTS.map((a) => (
+            <button
+              key={a}
+              className="accent-key"
+              disabled={checked}
+              // Keep the keyboard open: don't steal focus from the text box.
+              onPointerDown={(e) => e.preventDefault()}
+              onClick={() => insert(a)}
+            >
+              {a}
+            </button>
+          ))}
+        </div>
+      )}
+    </>
   );
 }

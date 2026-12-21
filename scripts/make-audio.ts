@@ -15,6 +15,7 @@ import { existsSync, mkdirSync, readdirSync, unlinkSync, writeFileSync } from 'n
 import { join } from 'node:path';
 import { clipKey } from '../src/audio/clipKey.ts';
 import { allSpokenTexts } from '../src/audio/texts.ts';
+import { loadCourseFromDisk } from './load-course.ts';
 import { toCyrillic } from './cyrillic.ts';
 
 const VOICES = {
@@ -45,7 +46,7 @@ async function main() {
     console.error(`Python with edge-tts not found at ${PYTHON}. See the setup note in this script.`);
     process.exit(1);
   }
-  const keys = [...new Set(allSpokenTexts().map(clipKey))].filter(Boolean).sort();
+  const keys = [...new Set(allSpokenTexts(loadCourseFromDisk()).map(clipKey))].filter(Boolean).sort();
   const items: Record<string, string> = {};
   const jobs: (() => Promise<void>)[] = [];
 

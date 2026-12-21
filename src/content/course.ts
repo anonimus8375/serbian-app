@@ -1,8 +1,7 @@
 // The whole course as the app sees it: units in order, characters, and a combined
 // glossary. Built from the JSON files in content/ (validated at build time too).
-import charactersJson from '../../content/characters.json';
 import { glossKey } from '../engine/gloss.ts';
-import { Characters, Unit, type Character, type GrammarCard, type Unit as UnitT } from './schema.ts';
+import type { Character, GrammarCard, Unit as UnitT } from './schema.ts';
 
 export interface GlossHint {
   en: string;
@@ -36,15 +35,4 @@ export function buildCourse(units: UnitT[], characters: Character[]): Course {
 /** Glossary limited to what is taught up to (and including) a unit. */
 export function glossaryUpTo(course: Course, unitId: string): Map<string, GlossHint> {
   return new Map([...course.glossary].filter(([, g]) => g.unit <= unitId));
-}
-
-let cached: Course | undefined;
-
-/** The course bundled with the app. */
-export function loadCourse(): Course {
-  if (cached) return cached;
-  const files = import.meta.glob('../../content/units/*.json', { eager: true, import: 'default' });
-  const units = Object.values(files).map((data) => Unit.parse(data));
-  cached = buildCourse(units, Characters.parse(charactersJson));
-  return cached;
 }

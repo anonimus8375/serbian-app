@@ -1,25 +1,26 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import type { Unit } from '../content/schema.ts';
+import type { PathNode } from '../engine/path.ts';
 import { Button } from '../ui/Button.tsx';
 import { Icon } from '../ui/Icon.tsx';
-import { toast } from '../ui/toast.tsx';
-import type { DemoUnit } from '../demo/sample.ts';
 import { StatsBar } from './StatsBar.tsx';
 
 // Horizontal offsets (px) that make the path wind left and right.
 const WAVE = [0, 46, 70, 46, 0, -46, -70, -46];
+const COLORS = ['blue', 'purple', 'green', 'orange', 'teal', 'red'];
 
 interface Props {
-  units: DemoUnit[];
-  /** Number of lessons completed, counted along the whole path. */
-  done: number;
+  nodes: PathNode[];
+  level: string;
   streak: number;
   xp: number;
-  onStart: (lessonIndex: number) => void;
+  practisedToday: boolean;
+  onStart: (node: PathNode) => void;
+  onTestOut: (unit: Unit) => void;
+  onGuide: (unit: Unit) => void;
 }
 
-type NodeState = 'done' | 'current' | 'locked';
-
-export function LearnScreen({ units, done, streak, xp, onStart }: Props) {
+export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart, onTestOut, onGuide }: Props) {
   const [open, setOpen] = useState<number | null>(null);
   const currentRef = useRef<HTMLDivElement>(null);
 
@@ -27,29 +28,37 @@ export function LearnScreen({ units, done, streak, xp, onStart }: Props) {
     currentRef.current?.scrollIntoView({ block: 'center' });
   }, []);
 
-  let index = 0;
+  // Group the flat path into units, keeping each node's index along the path.
+  const units: { unit: Unit; nodes: { node: PathNode; i: number }[] }[] = [];
+  nodes.forEach((node, i) => {
+    const last = units[units.length - 1];
+    if (last?.unit === node.unit) last.nodes.push({ node, i });
+    else units.push({ unit: node.unit, nodes: [{ node, i }] });
+  });
+
   return (
     <div className="screen learn" onClick={() => setOpen(null)}>
-      <StatsBar streak={streak} xp={xp} />
-      <p className="preview-note">Design preview · sample lessons</p>
+      <StatsBar level={level} streak={streak} xp={xp} practisedToday={practisedToday} />
 
-      {units.map((unit, u) => {
-        const firstIndex = index;
-        const unitLocked = firstIndex > done;
+      {units.map(({ unit, nodes: unitNodes }, u) => {
+        const unitLocked = unitNodes.every(({ node }) => node.state === 'locked');
+        const number = Number(unit.id.slice(3));
         return (
-          <section key={unit.title} className={`unit c-${unit.color}`}>
+          <section key={unit.id} className={`unit c-${COLORS[u % COLORS.length]}`}>
             <header className="unit-banner">
               <div>
-                <p className="unit-kicker">A1 · Unit {u + 1}</p>
-                <h2>{unit.title}</h2>
-                <p className="unit-sub">{unit.subtitle}</p>
+                <p className="unit-kicker">
+                  {unit.level.toUpperCase()} · Section {unit.section} · Unit {number}
+                </p>
+                <h2 lang="sr-Latn">{unit.title}</h2>
+                <p className="unit-sub">{unit.titleEn}</p>
               </div>
               {unitLocked ? (
                 <button
                   className="unit-jump"
                   onClick={(e) => {
                     e.stopPropagation();
-                    toast('Testing out of a unit arrives in phase 3.');
+                    onTestOut(unit);
                   }}
                 >
                   Jump here?
@@ -57,10 +66,10 @@ export function LearnScreen({ units, done, streak, xp, onStart }: Props) {
               ) : (
                 <button
                   className="unit-guide"
-                  aria-label="Unit grammar notes"
+                  aria-label="Unit guide: grammar and key phrases"
                   onClick={(e) => {
                     e.stopPropagation();
-                    toast('Unit guidebooks arrive in phase 3.');
+                    onGuide(unit);
                   }}
                 >
                   <Icon name="book" size={22} />
@@ -69,11 +78,11 @@ export function LearnScreen({ units, done, streak, xp, onStart }: Props) {
             </header>
 
             <div className="path">
-              {Array.from({ length: unit.lessons }, (_, l) => {
-                const i = index++;
-                const state: NodeState = i < done ? 'done' : i === done ? 'current' : 'locked';
-                const isTrophy = l === unit.lessons - 1;
+              {unitNodes.map(({ node, i }) => {
+                const { state } = node;
+                const isTrophy = node.kind === 'review';
                 const x = WAVE[(i + u * 2) % WAVE.length];
+                const lessons = unit.lessons.length;
                 return (
                   <div
                     key={i}
@@ -84,7 +93,7 @@ export function LearnScreen({ units, done, streak, xp, onStart }: Props) {
                     {state === 'current' && open !== i && <div className="node-start">Start</div>}
                     <button
                       className={`node ${state}${isTrophy ? ' trophy' : ''}`}
-                      aria-label={`${unit.title}, ${isTrophy ? 'unit review' : `lesson ${l + 1}`}, ${state}`}
+                      aria-label={`${unit.title}, ${isTrophy ? 'unit review' : `lesson ${node.index + 1}`}, ${state}`}
                       onClick={(e) => {
                         e.stopPropagation();
                         setOpen(open === i ? null : i);
@@ -97,13 +106,13 @@ export function LearnScreen({ units, done, streak, xp, onStart }: Props) {
                     </button>
                     {open === i && (
                       <div className={`node-pop ${state}`} onClick={(e) => e.stopPropagation()}>
-                        <h3>{isTrophy ? 'Unit review' : unit.title}</h3>
+                        <h3>{node.kind === 'lesson' ? node.lesson.title : 'Unit review'}</h3>
                         <p>
                           {state === 'locked'
-                            ? 'Complete all the levels above to unlock this one.'
-                            : isTrophy
-                              ? 'Put the whole unit together in a conversation.'
-                              : `Lesson ${l + 1} of ${unit.lessons - 1}`}
+                            ? 'Complete the lessons above to unlock this one.'
+                            : node.kind === 'review'
+                              ? 'The whole unit, mixed. Get 80% right to complete it.'
+                              : `Lesson ${node.index + 1} of ${lessons}`}
                         </p>
                         {state !== 'locked' && (
                           <Button
@@ -111,10 +120,10 @@ export function LearnScreen({ units, done, streak, xp, onStart }: Props) {
                             variant={state === 'done' ? 'outline' : 'primary'}
                             onClick={() => {
                               setOpen(null);
-                              onStart(i);
+                              onStart(node);
                             }}
                           >
-                            {state === 'done' ? 'Practice again +5 XP' : 'Start +10 XP'}
+                            {state === 'done' ? 'Practise again +5 XP' : isTrophy ? 'Start +15 XP' : 'Start +10 XP'}
                           </Button>
                         )}
                       </div>
@@ -126,6 +135,15 @@ export function LearnScreen({ units, done, streak, xp, onStart }: Props) {
           </section>
         );
       })}
+
+      <div className="card coming-soon">
+        <Icon name="star" size={28} />
+        <p>
+          <strong>More units are on the way.</strong>
+          <br />
+          <span className="muted">New units appear here as they are written and checked by Una.</span>
+        </p>
+      </div>
     </div>
   );
 }

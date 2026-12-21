@@ -1,21 +1,21 @@
 import { useState } from 'react';
-import { Avatar } from '../ui/Avatar.tsx';
 import { sfx } from '../audio/sfx.ts';
-import { GlossText, useGloss } from '../ui/GlossText.tsx';
 import { glossKey } from '../engine/gloss.ts';
+import { useGloss } from '../ui/GlossText.tsx';
 
 interface Props {
-  prompt: string;
   tiles: string[];
+  lang: 'sr' | 'en';
   checked: boolean;
   onChange: (answer: string | null) => void;
 }
 
-/** Build a sentence by tapping tiles; tap a placed tile to send it back. */
-export function WordTiles({ prompt, tiles, checked, onChange }: Props) {
+/** Answer line plus a bank of word tiles: tap to place, tap a placed tile to send it back. */
+export function TileBank({ tiles, lang, checked, onChange }: Props) {
   const [picked, setPicked] = useState<number[]>([]);
   const { isNew } = useGloss();
-  const tileClass = (t: string) => `tile${isNew(glossKey(t)) ? ' is-new' : ''}`;
+  const tileClass = (t: string) => `tile${lang === 'sr' && isNew(glossKey(t)) ? ' is-new' : ''}`;
+  const langAttr = lang === 'sr' ? 'sr-Latn' : 'en';
 
   const update = (next: number[]) => {
     setPicked(next);
@@ -24,25 +24,15 @@ export function WordTiles({ prompt, tiles, checked, onChange }: Props) {
   };
 
   return (
-    <div className="tiles-ex">
-      <div className="chat-row them">
-        <div className="chat-who">
-          <Avatar color="orange" />
-        </div>
-        <div className="bubble">
-          <GlossText text={prompt} lang="en" />
-        </div>
-      </div>
-
-      <div className="answer-lines" lang="sr-Latn">
+    <>
+      <div className="answer-lines" lang={langAttr}>
         {picked.map((i) => (
           <button key={i} className={`${tileClass(tiles[i])} placed`} disabled={checked} onClick={() => update(picked.filter((p) => p !== i))}>
             {tiles[i]}
           </button>
         ))}
       </div>
-
-      <div className="tile-bank" lang="sr-Latn">
+      <div className="tile-bank" lang={langAttr}>
         {tiles.map((t, i) => (
           <span key={i} className="tile-slot">
             {picked.includes(i) ? (
@@ -55,6 +45,6 @@ export function WordTiles({ prompt, tiles, checked, onChange }: Props) {
           </span>
         ))}
       </div>
-    </div>
+    </>
   );
 }
