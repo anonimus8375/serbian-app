@@ -2,7 +2,35 @@
 
 Newest first. Each entry: what was decided, why, and whether it is open.
 
-## 2026-12-21: Curriculum drafted (awaiting review)
+## 2026-12-21: Curriculum second draft, four times bigger (awaiting review)
+The owner found 47 units too few and asked for a Duolingo-sized course with more detailed
+lessons per topic ("no need to rush, I want to learn well"). The curriculum is now 198
+units in 33 sections (A1 45, A2 51, B1 54, B2 48), eight lessons per unit (1,584 lessons),
+plus unit reviews and section checkpoints with longer stories. Vocabulary targets rise to
+about 1,650 words by A2 and 4,550 by B2 (CLAUDE.md updated). The plan is split into
+`docs/curriculum.md` (overview) and one file per level in `docs/curriculum/`.
+Unit ids keep the `a1-01` format (two digits are enough for 54 units).
+
+## 2026-12-21: Answers to the first curriculum review
+- The learner's own lines use masculine forms (*bio sam*); feminine forms are taught for
+  understanding. So the gendered `accepted` answers proposed for the schema are dropped:
+  one answer list per exercise is enough.
+- The partner in the dialogues is called Una.
+- Swear words are included, with strength labels (B2-24).
+- Cyrillic: an optional reading module unlocks at B2, outside the main path. CLAUDE.md
+  updated. When it is built, the content validator's no-Cyrillic rule needs an exception
+  for that module only.
+- The order changes and the per-unit glossary schema addition are approved.
+
+## 2026-12-21: More natural voice
+The owner found the voice robotic. Within the free Web Speech API the app now prefers the
+best-sounding voice: iOS "Enhanced" / "Premium" downloads and Edge "Natural" voices beat
+compact ones; speech runs at normal speed (slowed synthetic speech sounds more robotic);
+and Device check lists every Serbian, Croatian and Bosnian voice so the owner can hear and
+pick one (stored in settings). Open: pre-recorded neural audio or Una's recordings would
+sound far more human; awaiting the owner's choice.
+
+## 2026-12-21: Curriculum first draft (superseded)
 `docs/curriculum.md` maps A1 to B2: 47 units, conversation-first, chunks before rules,
 spoken frequency, a real-life mission per unit. Proposed changes to the suggested order,
 open questions and two content-schema additions are listed there. Content production

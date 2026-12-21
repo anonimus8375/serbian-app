@@ -13,7 +13,7 @@ Focus: speaking and understanding real conversation. Every word and structure ta
 - Native speaker available for review (girlfriend). Content must be easy for her to check.
 
 ## Language decisions
-- Latin alphabet only (latinica). Never show Cyrillic.
+- Latin alphabet only (latinica). Never show Cyrillic, except in the optional Cyrillic reading module, which unlocks at B2 (decided December 2026).
 - Standard Serbian, ekavian (mleko, lepo, dete). Confirm with native reviewer before mass content production.
 - Teach the spoken register: common contractions, natural word order, everyday phrasing. Flag formal vs informal (ti/Vi).
 - Answer checking: accept answers typed without diacritics (c for č/ć, s for š, z for ž, dj for đ) but show the correct spelling and gently flag it.
@@ -72,7 +72,7 @@ Each content item has a `reviewed` field (false by default) and the native revie
 - Dev script that lists all unreviewed content.
 
 ## Curriculum guidance
-Vocabulary chosen by spoken frequency and conversational usefulness (target: about 800 words by A2, about 2,500 by B2).
+Vocabulary chosen by spoken frequency and conversational usefulness (target: about 1,650 words by A2, about 4,500 by B2; course size about 200 units, see `docs/curriculum.md`).
 Suggested grammar order (refine in `docs/curriculum.md`):
 - **A1:** pronunciation and alphabet, greetings, biti (present), gender of nouns, nominative, present tense verb groups (-am, -im, -em), questions and negation, numbers, accusative, locative (where), possessives, likes and wants (voleti, hteti, želeti), time and days
 - **A2:** genitive (quantities, from, there isn't), past tense (perfekat), future tense, dative, instrumental, vocative, reflexive verbs, modal verbs, imperative, plural of all cases (intro), adjective agreement, comparatives
