@@ -2,6 +2,12 @@
 
 Newest first. Each entry: what was decided, why, and whether it is open.
 
+## 2026-12-21: Curriculum drafted (awaiting review)
+`docs/curriculum.md` maps A1 to B2: 47 units, conversation-first, chunks before rules,
+spoken frequency, a real-life mission per unit. Proposed changes to the suggested order,
+open questions and two content-schema additions are listed there. Content production
+waits for the owner's approval (build phase 2).
+
 ## 2026-12-21: New words are marked; every word has a tap hint
 Asked by the owner (like Duolingo):
 - A word or chunk met for the first time gets a gold highlighter and a dotted underline
