@@ -16,7 +16,7 @@ contradict them. Add a line here whenever a unit states a new fact.
 - Moved into the current flat with Una recently (the new neighbour in A1-12).
 - Works for a company, in an office in the centre (A1-11), usually in the office, from
   home on Fridays and some other days (A1-12, A1-37). Works nine to five.
-- Goes to the gym after work. Likes hiking. Supports no football team (A2-25). Goes to bed late.
+- Goes to the gym after work. Likes hiking. Afraid of dogs (A2-39). Supports no football team (A2-25). Goes to bed late.
 - Lives with Una in a new, small flat in the centre of Belgrade (A1-34, A1-39); the
   kitchen is old and ugly. Fifth floor (A2-23). Neighbour: Vesna, who lives above them.
 - Brother Luka, 24, a university student in Italy (A1-13, A1-15); plays basketball.
@@ -53,7 +53,8 @@ contradict them. Add a line here whenever a unit states a new fact.
   beach that Una booked; Luka comes too. Last year they were in Greece too (A2-02).
 - **Zlatibor weekend** (A2 section 1 story): Alberto, Una, Marko and Ana went skiing;
   Alberto fell many times, Marko broke his arm.
-- **Jelena**: Una's friend from Novi Sad; tall, long black hair, blue eyes (A1-40).
+- **Jelena**: Una's friend from Novi Sad, was on the beach when they met (A2-39); has a
+  tall brother (A2-38); tall, long black hair, blue eyes (A1-40).
 - **Stefan**: Alberto's colleague; worked all weekend (A2-01).
 - **Vesna**: the neighbour in Alberto's building; knows everything about everyone. Has a
   daughter in Novi Sad; Alberto waters her plants (A2-29).
