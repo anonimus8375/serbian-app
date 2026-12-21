@@ -215,19 +215,31 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
     }
 
     if (section === 'words') {
-      const m = line.match(/^(.*?) = (.*?)(?:\s*\[([a-z]+)(?: ([a-z]+))?\])?$/);
+      // "word = meaning [pos extra… lemma]", e.g. [n f], [v impf živeti], [adj]
+      const m = line.match(/^(.*?) = (.*?)(?:\s*\[([^\]]+)\])?$/);
       if (!m) throw new SourceError(`line ${n}: expected "word = meaning [pos gender]"`);
-      const [, word, en, pos, extra] = m;
+      const [, word, en, tags] = m;
       const key = glossKey(word);
       const entry: Unit['glossary'][string] = { en };
-      if (pos) {
+      if (tags) {
+        const [pos, ...rest] = tags.trim().split(/\s+/);
         if (!POS[pos]) throw new SourceError(`line ${n}: unknown part of speech "${pos}"`);
-        const vid = vocabId(word);
+        let lemma = word;
+        let gender: VocabEntry['gender'];
+        let aspect: VocabEntry['aspect'];
+        const lemmaParts: string[] = [];
+        for (const t of rest) {
+          if (t === 'm' || t === 'f' || t === 'n') gender = t;
+          else if (t === 'impf') aspect = 'imperfective';
+          else if (t === 'pf') aspect = 'perfective';
+          else lemmaParts.push(t);
+        }
+        if (lemmaParts.length) lemma = lemmaParts.join(' ');
+        const vid = vocabId(lemma);
         entry.vocab = vid;
-        const v: VocabEntry = { id: vid, lemma: word, english: en.replace(/\s*\(.*?\)\s*/g, ' ').trim() || en, pos: POS[pos], unit: id as Unit['id'], reviewed: reviewed() };
-        if (extra && ['m', 'f', 'n'].includes(extra)) v.gender = extra as 'm' | 'f' | 'n';
-        if (extra === 'impf') v.aspect = 'imperfective';
-        if (extra === 'pf') v.aspect = 'perfective';
+        const v: VocabEntry = { id: vid, lemma, english: en.replace(/\s*\(.*?\)\s*/g, ' ').trim() || en, pos: POS[pos], unit: id as Unit['id'], reviewed: reviewed() };
+        if (gender) v.gender = gender;
+        if (aspect) v.aspect = aspect;
         vocab.push(v);
       }
       glossary[key] = entry;
