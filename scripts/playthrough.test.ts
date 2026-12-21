@@ -60,6 +60,11 @@ describe.each(course.units.map((u) => [u.id, u] as const))('unit %s', (_, unit) 
         if ((ex.type === 'dialogue' || ex.type === 'choice') && new Set(ex.options).size !== ex.options.length) {
           failures.push(`${where}: duplicate options`);
         }
+        if (ex.type === 'aspect') {
+          // The explanation must name the form that is marked correct (catches a misplaced *).
+          const right = ex.options[ex.correct].toLowerCase();
+          if (!ex.why.toLowerCase().includes(right)) failures.push(`${where}: aspect answer "${right}" is not the one the explanation names`);
+        }
         if (ex.type === 'match') {
           const left = ex.pairs.map((p) => p[0]);
           const right = ex.pairs.map((p) => p[1]);

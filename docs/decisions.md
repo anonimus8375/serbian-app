@@ -8,6 +8,9 @@ Newest first. Each entry: what was decided, why, and whether it is open.
   become *Extra practice* lessons of about 10, placed before *Your turn*. Existing lesson
   ids are unchanged (new lessons take the next numbers), so saved progress stays valid.
 - The playthrough test fails if any lesson has more than 15 exercises.
+- Aspect exercises: the `*` marks the correct option. Eight had it on the wrong one (one
+  live in A2-07). Fixed, and the playthrough test now checks that each aspect
+  exercise's explanation names the option marked correct.
 
 ## 2026-12-21: Safety nets for content quality
 - `docs/story.md` lists every fact the course states about the characters (ages, jobs,
