@@ -68,6 +68,15 @@ contradict them. Add a line here whenever a unit states a new fact.
 - B1-29: Stefan's terrible week (car broke down, lost his keys, a day at the garage) ends
   with a date with a girl he met at the garage. Vesna's daughter is getting married. Jelena
   has lost her job (and is thinking of moving to Belgrade, B1-25). Nikola passed all his exams.
+- **Marko and Ana are engaged** (B1-30): Marko proposed at Kalemegdan; wedding in the
+  summer; meant to be a secret, but Vesna knew within a day. Una's colleague Maja broke up
+  with her boyfriend. Vesna's daughter is pregnant. Stefan is going out with the girl from
+  the garage. Jelena is moving to Belgrade.
+- Movie night (B1-31): Alberto watches a Serbian series about a Belgrade taxi driver, with
+  subtitles; no spoilers. They watch the old comedy *Ko to tamo peva* (Dragan has seen it a
+  hundred times). Story *Najčudniji dan*: Vesna and Miloš get stuck in the lift (she shouts,
+  he sings); then Luka turns up unannounced to see Marko and Ana before the wedding, and
+  ends up at Vesna's eating sarma.
 - Brother Luka, 24, a university student in Italy (A1-13, A1-15); plays basketball.
   Visits in summer, arriving by plane; comes to Greece with them (A2-15 to A2-24).
 - Birthday: 20 March. Una's birthday: 12 October. Anniversary: July. Una's family slava:
