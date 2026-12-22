@@ -3,10 +3,16 @@
 import { glossKey } from '../engine/gloss.ts';
 import type { Character, GrammarCard, Unit as UnitT } from './schema.ts';
 
+/** Dictionary word → its part of speech; generated from the sources (content/lexicon.json). */
+export type Lexicon = Record<string, string>;
+
 export interface GlossHint {
   en: string;
   /** Unit where the word or chunk is taught. */
   unit: string;
+  /** Dictionary word it is a form of, when the content says so. */
+  vocab?: string;
+  pos?: string;
 }
 
 export interface Course {
@@ -19,13 +25,13 @@ export interface Course {
   grammar: Map<string, { card: GrammarCard; unit: UnitT }>;
 }
 
-export function buildCourse(units: UnitT[], characters: Character[]): Course {
+export function buildCourse(units: UnitT[], characters: Character[], lexicon: Lexicon = {}): Course {
   const sorted = [...units].sort((a, b) => a.id.localeCompare(b.id));
   const glossary = new Map<string, GlossHint>();
   const glossaryEn: Record<string, string> = {};
   const grammar = new Map<string, { card: GrammarCard; unit: UnitT }>();
   for (const unit of sorted) {
-    for (const [k, g] of Object.entries(unit.glossary)) if (!glossary.has(glossKey(k))) glossary.set(glossKey(k), { en: g.en, unit: unit.id });
+    for (const [k, g] of Object.entries(unit.glossary)) if (!glossary.has(glossKey(k))) glossary.set(glossKey(k), { en: g.en, unit: unit.id, vocab: g.vocab, pos: g.vocab ? lexicon[g.vocab] : undefined });
     for (const [k, v] of Object.entries(unit.glossaryEn)) glossaryEn[glossKey(k)] ??= v;
     for (const card of unit.grammar) grammar.set(card.id, { card, unit });
   }

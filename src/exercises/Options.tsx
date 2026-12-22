@@ -33,7 +33,7 @@ export function Options({ options, lang, right, checked, onAnswer, speak = true 
             }}
           >
             <span className="choice-num">{i + 1}</span>
-            <span>{lang === 'sr' ? <GlossText text={o} interactive={false} /> : o}</span>
+            <span>{lang === 'sr' ? <GlossText text={o} interactive={false} highlight={checked} /> : o}</span>
           </button>
         );
       })}

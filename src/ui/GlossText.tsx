@@ -6,7 +6,7 @@ import { speakNow } from '../audio/voices.ts';
 interface Gloss {
   sr: Record<string, string>;
   en: Record<string, string>;
-  /** Keys of Serbian words/chunks met for the first time in this lesson. */
+  /** Keys of Serbian words/chunks shown as new in this exercise. */
   isNew: (key: string) => boolean;
 }
 
@@ -28,9 +28,9 @@ interface OpenHint {
 /**
  * Text whose known words are underlined: tap one to see its meaning (and hear it,
  * for Serbian). New words get a highlighter. With interactive=false (inside a
- * button), words are only highlighted.
+ * button), words are only highlighted; highlight={false} where it would give an answer away.
  */
-export function GlossText({ text, lang = 'sr', interactive = true }: { text: string; lang?: 'sr' | 'en'; interactive?: boolean }) {
+export function GlossText({ text, lang = 'sr', interactive = true, highlight = true }: { text: string; lang?: 'sr' | 'en'; interactive?: boolean; highlight?: boolean }) {
   const gloss = useGloss();
   const dict = lang === 'sr' ? gloss.sr : gloss.en;
   const segments = useMemo(() => withPunctuation(segment(text, (k) => k in dict)), [text, dict]);
@@ -40,7 +40,7 @@ export function GlossText({ text, lang = 'sr', interactive = true }: { text: str
     <span className="gloss-text" lang={lang === 'sr' ? 'sr-Latn' : 'en'}>
       {segments.map((s, i) => {
         if (!s.key) return s.text;
-        const isNew = lang === 'sr' && gloss.isNew(s.key);
+        const isNew = highlight && lang === 'sr' && gloss.isNew(s.key);
         const cls = `gloss${isNew ? ' is-new' : ''}${open?.index === i ? ' is-open' : ''}`;
         if (!interactive) {
           return (

@@ -17,7 +17,8 @@ export function TileBank({ tiles, lang, checked, onChange }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const willMove = useGlide(box);
   const { isNew } = useGloss();
-  const tileClass = (t: string) => `tile${lang === 'sr' && isNew(glossKey(t)) ? ' is-new' : ''}`;
+  // Only once answered: before, a highlighted tile would be one that belongs in the sentence.
+  const tileClass = (t: string) => `tile${checked && lang === 'sr' && isNew(glossKey(t)) ? ' is-new' : ''}`;
   const langAttr = lang === 'sr' ? 'sr-Latn' : 'en';
 
   const update = (next: number[]) => {

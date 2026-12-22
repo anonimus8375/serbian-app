@@ -156,7 +156,7 @@ describe('rounds', () => {
   });
 
   it('round 1 teaches as written, round 2 asks the words from memory', () => {
-    expect(roundSession(course, unit1, lesson, after(0), D, seeded(1)).steps.map((s) => s.ex.id)).toEqual(['e1', 'e2']);
+    expect(roundSession(course, unit1, lesson, after(0), D, seeded(1)).steps.filter((s) => !s.meet).map((s) => s.ex.id)).toEqual(['e1', 'e2']);
     const second = roundSession(course, unit1, lesson, after(1), D, seeded(1));
     expect(second.round).toBe(2);
     expect(second.steps.some((s) => s.recall)).toBe(true);

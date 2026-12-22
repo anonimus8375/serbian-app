@@ -10,6 +10,8 @@ import { serbianTexts, taughtTexts, tileWords } from '../content/texts.ts';
 import type { Progress } from '../progress/progress.ts';
 import { glossKey, keysIn, segment } from './gloss.ts';
 import { bareParts, meaningParts, shortMeaning } from './meaning.ts';
+import { wrongOptions } from './challenge.ts';
+import { wordIndex } from './nearmiss.ts';
 import { shuffle, type Rng } from './random.ts';
 
 /** Rounds needed before the path moves on. */
@@ -101,8 +103,7 @@ const canType = (w: WordInfo) => w.key.split(' ').length <= 3 && w.meaning.lengt
 /** An exercise on a single word: what it means, which word it is, or how to write it. */
 export function wordExercise(course: Course, key: string, task: WordTask, n: number, rng: Rng): Exercise {
   const { list, at, byPart } = wordInfo(course);
-  const index = at.get(key)!;
-  const word = list[index];
+  const word = list[at.get(key)!];
   const { meaning } = word;
   const base = { id: `word-${n}`, reviewed: true };
 
@@ -112,18 +113,10 @@ export function wordExercise(course: Course, key: string, task: WordTask, n: num
     return { ...base, type: 'type', direction: 'to-sr', prompt: meaning, accepted: [key, ...new Set(same.map((w) => w.key))].map(written), instruction: 'Write this in Serbian' };
   }
 
-  // Wrong options: words taught around the same time, the ones easily mixed up.
-  const near: WordInfo[] = [];
-  const consider = (w: WordInfo | undefined) => {
-    if (w && w !== word && w.unit <= word.unit && w.chunk === word.chunk && w.meaning !== meaning && !w.bare.some((p) => word.bare.includes(p))) near.push(w);
-  };
-  for (let d = 1; near.length < 40 && d < list.length; d++) {
-    consider(list[index - d]);
-    consider(list[index + d]);
-  }
-  const wrong = shuffle(near, rng);
+  // Wrong options: the words easily mixed up with it.
+  const wrong = wrongOptions(course, wordIndex(course).at.get(key)!, rng).filter((w) => w.meaning !== meaning);
   if (task === 'meaning') {
-    const options = shuffle([meaning, ...new Set(wrong.map((w) => w.meaning))].slice(0, 4), rng);
+    const options = shuffle([...new Set([meaning, ...wrong.map((w) => w.meaning)])].slice(0, 4), rng);
     return { ...base, type: 'choice', instruction: 'What does it mean?', question: written(key), optionsLang: 'en', options, correct: options.indexOf(meaning) };
   }
   const options = shuffle([key, ...wrong.slice(0, 3).map((w) => w.key)].map(written), rng);
@@ -217,7 +210,7 @@ function gapped(ex: Exercise, sentence: string, translation: string, wanted: Set
     translation,
     accepted: [target.text],
     instruction: 'Type the missing word',
-    hint: `Starts with “${target.text.slice(0, 2)}”, ${target.text.length} letters`,
+    hint: `Starts with “${target.text.slice(0, 1)}”, ${target.text.length} letters`,
   };
 }
 

@@ -17,6 +17,7 @@ import { DialogueEx } from '../exercises/DialogueEx.tsx';
 import { FillEx } from '../exercises/FillEx.tsx';
 import { ListenEx } from '../exercises/ListenEx.tsx';
 import { MatchEx } from '../exercises/MatchEx.tsx';
+import { MeetEx } from '../exercises/MeetEx.tsx';
 import { RoleplayEx } from '../exercises/RoleplayEx.tsx';
 import { SpeakButton } from '../exercises/SpeakButton.tsx';
 import { TilesEx } from '../exercises/TilesEx.tsx';
@@ -28,8 +29,6 @@ import {
   dueItems,
   finishLesson,
   finishReview,
-  isWordItem,
-  itemKey,
   markGrammarSeen,
   passCheckpoint,
   wordItem,
@@ -83,18 +82,19 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     return Object.fromEntries([...map].map(([k, g]) => [k, g.en]));
   }, [course, session, isLesson]);
 
-  // Words and chunks met for the first time: highlighted all through the lesson,
-  // listed at the end, then in spaced repetition.
+  // Words and chunks met for the first time: listed at the end, then in spaced repetition.
+  // Each is highlighted on its card and in the first sentence that uses it (see pacing.ts).
   const [newKeys] = useState(() => {
-    if (!isLesson) return [];
-    const cards = getProgress().cards;
-    const keys = session.steps.filter((s) => !s.recycled).flatMap((s) => s.targets).filter((id) => isWordItem(id) && !cards[id]);
-    return [...new Set(keys)].map(itemKey);
+    const { cards } = getProgress();
+    return [...new Set(session.steps.flatMap((s) => s.fresh ?? []))].filter((k) => !cards[wordItem(k)]);
   });
   const glossValue = useMemo(
-    // Asked for a word from memory: no tap hints until it is answered.
-    () => (step?.recall && !feedback ? { sr: {}, en: {}, isNew: () => false } : { sr: gloss, en: course.glossaryEn, isNew: (k: string) => newKeys.includes(k) }),
-    [gloss, course, newKeys, step, feedback],
+    // Asked for from memory: no tap hints until it is answered.
+    () =>
+      step?.recall && !feedback
+        ? { sr: {}, en: {}, isNew: () => false }
+        : { sr: gloss, en: step?.closed && !feedback ? {} : course.glossaryEn, isNew: (k: string) => !!step?.fresh?.includes(k) },
+    [gloss, course, step, feedback],
   );
 
   // Download the session's recorded audio up front: instant playback, offline too.
@@ -127,7 +127,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   };
 
   const praise = useMemo(() => PRAISE[Math.floor(Math.random() * PRAISE.length)], [pos]);
-  const scored = (s: SessionStep) => s.ex.type !== 'conversation';
+  const scored = (s: SessionStep) => s.ex.type !== 'conversation' && !s.meet;
 
   /** Records the first attempt at a step; reviews grade their items right away. */
   const record = (s: SessionStep, correct: boolean) => {
@@ -160,7 +160,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
       record(step, correct);
       setFeedback({ correct, accentsOff: false, expected: '' });
       setSolved((n) => n + 1);
-      if (step.ex.type !== 'conversation') {
+      if (scored(step)) {
         if (correct) {
           sfx.correct();
           setCombo((c) => c + 1);
@@ -305,8 +305,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     );
   }
 
-  const tone = feedback && ex.type !== 'conversation' ? (feedback.correct ? 'is-correct' : 'is-wrong') : '';
-  const exHasNew = isLesson && step.targets.some((t) => isWordItem(t) && newKeys.includes(itemKey(t)));
+  const tone = feedback && scored(step) ? (feedback.correct ? 'is-correct' : 'is-wrong') : '';
+  const fresh = step.meet ? 0 : (step.fresh?.length ?? 0);
   const props = {
     checked: feedback !== null,
     onAnswer: setAnswer,
@@ -347,20 +347,20 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
               Words you have met before
             </p>
           )}
-          {exHasNew && !step.recall && (
+          {fresh > 0 && (
             <p className="new-tag">
-              <span>✦ New words</span>
+              <span>✦ {fresh === 1 ? 'New word' : 'New words'}</span>
               Tap a word for its meaning
             </p>
           )}
-          {renderExercise(ex, props, () => {
+          {step.meet && ex.type === 'match' ? <MeetEx ex={ex} {...props} /> : renderExercise(ex, props, () => {
             const found = ex.grammar ? course.grammar.get(ex.grammar) : undefined;
             if (found) setCard(found.card);
           })}
         </main>
 
         <footer className={`lesson-footer ${tone}`}>
-          {feedback && ex.type !== 'conversation' && (
+          {feedback && scored(step) && (
             <div className="feedback">
               <span className="feedback-badge">
                 <Icon name={feedback.correct ? 'check' : 'close'} size={26} />
@@ -394,7 +394,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
           {(hasSingleAnswer(ex) || feedback) && (
             <Button
               block
-              variant={!feedback ? 'success' : feedback.correct || ex.type === 'conversation' ? 'success' : 'danger'}
+              variant={!feedback ? 'success' : feedback.correct || !scored(step) ? 'success' : 'danger'}
               disabled={!feedback && answer === null}
               onClick={feedback ? next : check}
             >

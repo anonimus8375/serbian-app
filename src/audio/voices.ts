@@ -155,6 +155,12 @@ export interface SpeakOptions {
   gender?: 'f' | 'm';
 }
 
+/** Is there a recording of this phrase in the chosen voice? True too when the device voice reads everything. */
+export function isRecorded(text: string): boolean {
+  const chosen = chosenNeuralVoice();
+  return !chosen || !!clipFor(text, chosen);
+}
+
 export function speakNow(text: string, opts: SpeakOptions = {}): SpeakResult {
   const chosen = chosenNeuralVoice();
   const neural = chosen && opts.gender ? (opts.gender === 'f' ? 'sophie' : 'nicholas') : chosen;

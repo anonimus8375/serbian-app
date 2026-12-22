@@ -18,6 +18,7 @@ const D = '2026-12-22';
 function problems(s: SessionStep): string[] {
   const { ex } = s;
   const out: string[] = [];
+  if (s.meet) return out; // cards to read, nothing to answer
   const answer = right(ex);
   if (answer !== null && !evaluate(ex, answer).correct) out.push(`"${answer}" rejected`);
   if (ex.type === 'choice') {

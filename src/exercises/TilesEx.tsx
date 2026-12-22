@@ -1,12 +1,14 @@
 import { useState } from 'react';
-import { tileWords } from '../content/texts.ts';
+import { answerTiles } from '../engine/challenge.ts';
 import { shuffle } from '../engine/random.ts';
+import { useCourse } from '../ui/CourseContext.tsx';
 import { Prompt } from './Prompt.tsx';
 import { TileBank } from './TileBank.tsx';
 import type { ExerciseProps } from './types.ts';
 
 export function TilesEx({ ex, checked, onAnswer }: ExerciseProps<'tiles'>) {
-  const [tiles] = useState(() => shuffle([...tileWords(ex.accepted[0]), ...ex.distractors]));
+  const course = useCourse();
+  const [tiles] = useState(() => shuffle([...answerTiles(course, ex.accepted[0], ex.direction === 'to-sr' ? 'sr' : 'en'), ...ex.distractors]));
   const toSr = ex.direction === 'to-sr';
   return (
     <div className="tiles-ex">

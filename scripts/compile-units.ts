@@ -49,6 +49,8 @@ export function compileAll(): { units: number; words: number } {
   // Units are generated from sources only: drop JSON whose source is gone.
   for (const f of readdirSync(UNITS)) if (f.endsWith('.json') && !written.has(f)) unlinkSync(join(UNITS, f));
   save(join(ROOT, 'content', 'vocab.json'), JSON.stringify(vocab, null, 1) + '\n');
+  // Only the parts of speech reach the app: enough to choose plausible wrong answers.
+  save(join(ROOT, 'content', 'lexicon.json'), JSON.stringify(Object.fromEntries(vocab.map((v) => [v.id, v.pos])), null, 0) + '\n');
   return { units: files.length, words: vocab.length };
 }
 

@@ -7,7 +7,9 @@ import { spokenLines, taughtTexts } from '../content/texts.ts';
 import { grammarItem, isWordItem, itemKey, wordItem, type Progress } from '../progress/progress.ts';
 import { dayNumber } from '../progress/dates.ts';
 import { isWeak, weakness } from '../progress/srs.ts';
+import { sharpen } from './challenge.ts';
 import { glossKey, keysIn } from './gloss.ts';
+import { pace } from './pacing.ts';
 import { pick, shuffle, type Rng } from './random.ts';
 import {
   goldRounds,
@@ -37,6 +39,12 @@ export interface SessionStep {
   recycled?: boolean;
   /** A single word asked from memory: tapping it must not show the answer. */
   recall?: boolean;
+  /** New words shown on a card, with their meaning, before they are used. Not scored. */
+  meet?: boolean;
+  /** Words highlighted here: new on this card, or used in a sentence for the first time. */
+  fresh?: string[];
+  /** A sentence already taken, to write in Serbian from memory: no tap hints before answering. */
+  closed?: boolean;
   /** A Cyrillic text (Ćirilica module): how it reads in Latin, shown after the answer. */
   cyrillic?: { reading?: string; handwritten: boolean };
 }
@@ -79,12 +87,45 @@ export const RECYCLED_PER_LESSON = 3;
 /** The session for the next round of a lesson. */
 export function roundSession(course: Course, unit: Unit, lesson: Lesson, progress: Progress, today: string, rng: Rng = Math.random): Session {
   const round = Math.min(goldRounds(lesson), (progress.lessons[lesson.id]?.times ?? 0) + 1);
-  if (lesson.kind !== 'parts') return { ...lessonSession(course, unit, lesson, progress, today, rng), round };
-  if (round === 1) {
-    const mixed = { ...lesson, exercises: withTranslations(lesson.exercises, unit, rng) };
-    return { ...lessonSession(course, unit, mixed, progress, today, rng), lesson, round };
+  let session: Session;
+  if (lesson.kind === 'parts' && round > 1) {
+    session = recallSession(course, unit, lesson, progress, today, round, rng);
+    for (const s of session.steps) if (!s.recall && isTranslation(s.ex) && s.ex.direction === 'to-sr') s.closed = true;
+  } else {
+    const exercises = lesson.kind === 'parts' ? withTranslations(lesson.exercises, unit, rng) : lesson.exercises;
+    session = { ...lessonSession(course, unit, { ...lesson, exercises }, progress, today, rng), lesson, round };
+    const glossary = glossaryUpTo(course, unit.id);
+    session.steps = pace(course, session.steps, progress, unit.id, (ex) => itemsIn(ex, glossary));
   }
-  return recallSession(course, unit, lesson, progress, today, round, rng);
+  return challenging(course, session, rng, progress);
+}
+
+/** Gives every exercise of a session wrong answers worth thinking about (see challenge.ts). */
+function challenging(course: Course, session: Session, rng: Rng, progress?: Progress): Session {
+  const met = new Set<string>();
+  const steps = session.steps.map((s): SessionStep => {
+    s.fresh?.forEach((k) => met.add(k));
+    if (s.meet) return s;
+    const known = (k: string) => !progress || met.has(k) || !!progress.cards[wordItem(k)] || (course.glossary.get(k)?.unit ?? 'z') < s.unitId;
+    const ex = sharpen(s.ex, { course, unit: s.unitId, rng, known, round: session.round, gentle: !!s.fresh?.length, sentences: heardIn(course, s.unitId) });
+    return ex === s.ex ? s : { ...s, ex };
+  });
+  return { ...session, steps };
+}
+
+const heardCache = new WeakMap<Course, Map<string, string[]>>();
+
+/** The listening sentences of a unit: wrong answers for each other. */
+function heardIn(course: Course, unitId: string): string[] {
+  let units = heardCache.get(course);
+  if (!units) heardCache.set(course, (units = new Map()));
+  let list = units.get(unitId);
+  if (!list) {
+    const unit = course.units.find((u) => u.id === unitId);
+    list = [...new Set(unit?.lessons.flatMap((l) => l.exercises.flatMap((e) => (e.type === 'listen' ? [e.text] : []))) ?? [])];
+    units.set(unitId, list);
+  }
+  return list;
 }
 
 /** Words asked one by one in a recall round; the rest of the lesson's words go into the pairs. */
@@ -326,19 +367,15 @@ export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.ra
     const f = pick(finale, rng);
     steps.push(step(f.ex, unit, f.lesson, itemsIn(f.ex, glossaryUpTo(course, unit.id)), steps.length));
   }
-  return { kind: 'unit-review', title: `${unit.title} · Unit review`, unit, steps };
+  return challenging(course, { kind: 'unit-review', title: `${unit.title} · Unit review`, unit, steps }, rng, progress);
 }
 
 /** Jump ahead: a test over every unit up to and including this one. */
 export function testOutSession(course: Course, unit: Unit, rng: Rng = Math.random): Session {
   const index = course.units.indexOf(unit);
   const all = shuffle(pool(course, course.units.slice(0, index + 1)), rng).slice(0, 20);
-  return {
-    kind: 'test-out',
-    title: `Jump to ${unit.title}`,
-    unit,
-    steps: all.map((p, i) => step(p.ex, p.unit, p.lesson, p.items, i)),
-  };
+  const steps = all.map((p, i) => step(p.ex, p.unit, p.lesson, p.items, i));
+  return challenging(course, { kind: 'test-out', title: `Jump to ${unit.title}`, unit, steps }, rng);
 }
 
 /** End of a section: the story with its questions, then a test over the section. */
@@ -352,7 +389,7 @@ export function checkpointSession(course: Course, unit: Unit, rng: Rng = Math.ra
   const test = shuffle(pool(course, sectionUnits), rng)
     .slice(0, 12)
     .map((p, i) => step(p.ex, p.unit, p.lesson, p.items, 200 + i));
-  return { kind: 'checkpoint', title: unit.checkpoint?.title ?? 'Checkpoint', unit, steps: [...story, ...test] };
+  return challenging(course, { kind: 'checkpoint', title: unit.checkpoint?.title ?? 'Checkpoint', unit, steps: [...story, ...test] }, rng);
 }
 
 /** Pass mark for unit reviews and test-outs: right at the first attempt. */
@@ -400,7 +437,7 @@ export function reviewSession(
       steps.push({ ...step(wordExercise(course, itemKey(item), task, n, rng), unit, undefined, [item], n), recall: true });
     }
   });
-  return { kind: mode, title: mode === 'weak' ? 'Weak items' : 'Review', steps: shuffle(steps, rng) };
+  return challenging(course, { kind: mode, title: mode === 'weak' ? 'Weak items' : 'Review', steps: shuffle(steps, rng) }, rng, progress);
 }
 
 /** Listening practice: sentences from lessons already done, typed or picked by ear. */
@@ -433,7 +470,7 @@ export function listeningSession(course: Course, progress: Progress, rng: Rng = 
     };
     return step(ex, l.unit, l.lesson, l.items, n);
   });
-  return { kind: 'listening', title: 'Listening', steps };
+  return challenging(course, { kind: 'listening', title: 'Listening', steps }, rng, progress);
 }
 
 // ---------- XP ----------

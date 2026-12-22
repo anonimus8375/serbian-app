@@ -3,6 +3,7 @@
 import { buildCourse, type Course } from '../src/content/course.ts';
 import { Characters, Unit } from '../src/content/schema.ts';
 import { CyrillicModule } from '../src/content/cyrillic.ts';
+import { readFileSync } from 'node:fs';
 import { loadContent, loadCyrillic } from './content-files.ts';
 
 export function loadCourseFromDisk(): Course {
@@ -10,6 +11,7 @@ export function loadCourseFromDisk(): Course {
   return buildCourse(
     units.map((f) => Unit.parse(f.data)),
     Characters.parse(characters.data),
+    JSON.parse(readFileSync(new URL('../content/lexicon.json', import.meta.url), 'utf8')),
   );
 }
 

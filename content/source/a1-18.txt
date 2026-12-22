@@ -74,7 +74,7 @@ konobar: Može. = Sure.
 you: Izvolite. I zadržite kusur. = Here you are. And keep the change.
 una: Sledeći put ja častim! = Next time it's my treat!
 
-qe: Who pays? -> Alberto | Ana | Una
+qe: Who pays? -> Alberto | Una and Ana | Nobody
 qe: How does Alberto pay? -> By card | In cash | Una pays
 say konobar: Zajedno ili odvojeno? = Together or separately? -> Zajedno, ja častim. | Može kartica. | Račun, molim.
 say ana: Hvala, Alberto! = Thanks, Alberto! -> Nema na čemu! | Ja častim. | Odvojeno.
@@ -136,7 +136,7 @@ grammar: paying
 s listen: Izvolite kusur. = Here's your change.
 s pick: Ovo je bakšiš. = This is the tip.
 s type: Zadržite kusur, hvala. = Keep the change, thanks.
-qe: How much do people usually tip in a café? -> They round up, about 10% | Nothing | 25%
+qe: How much do people usually tip in a café? -> They round up, about 10% | Exactly a quarter of the bill | Nothing, it's rude
 s tiles-en: Napojnica je za nju. = The tip is for her.
 s listen: Gde je moj kusur? = Where's my change?
 s type-en: Ovo je za Vas. = This is for you

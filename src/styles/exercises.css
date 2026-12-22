@@ -499,3 +499,35 @@
 .handwritten .match-col.cyr .match-item {
   font-size: var(--t-xl);
 }
+
+/* ---------- New words, before they are used ---------- */
+.meet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.meet li {
+  animation: fade-up 0.35s var(--ease) both;
+}
+
+.meet .new-word {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--s-4);
+}
+
+.meet .new-word .icon,
+.meet .new-word svg {
+  flex: none;
+  color: var(--gold-ink);
+}
+
+.meet .new-word > span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
