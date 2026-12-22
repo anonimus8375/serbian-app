@@ -248,3 +248,12 @@ December 2026:
 - Housewarming: *useljenje*, *žurka za useljenje* and *Srećno useljenje!* (B1-10) are what people say.
 - *Pola kile* and *dva kila* (A2-08) are the normal everyday forms.
 - *Brate!* (A2-26) is natural between male friends.
+
+## B1 complete (December 2026)
+
+- All 54 B1 units are written, with nine section stories (150 units in total). All are still
+  `reviewed: false`, waiting for Una.
+- **Lessons are bundled per level** (`lessons-a1`, `lessons-a2`, `lessons-b1`), apart from the app
+  itself. One bundle had grown past the 2 MB offline limit and the production build failed. A
+  corrected lesson now makes the phone download one level again, not everything.
+- **Punctuation stays with its word**: a line can no longer start with "?" or a comma.

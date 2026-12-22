@@ -53,3 +53,28 @@ export function keysIn(text: string, has: (key: string) => boolean): string[] {
   const keys = segment(text, has).flatMap((s) => (s.key ? [s.key] : []));
   return [...new Set(keys)];
 }
+
+export interface Piece extends Segment {
+  /** Punctuation touching the word, kept on its line: an opening quote, a comma, "?". */
+  before?: string;
+  after?: string;
+}
+
+/** Hands the punctuation between words to the word it touches, so no line starts with "?". */
+export function withPunctuation(segments: Segment[]): Piece[] {
+  const out: Piece[] = segments.map((s) => ({ ...s }));
+  out.forEach((piece, i) => {
+    if (piece.key) return;
+    const prev = out[i - 1];
+    const next = out[i + 1];
+    if (prev?.key) {
+      prev.after = /^\S*/.exec(piece.text)![0];
+      piece.text = piece.text.slice(prev.after.length);
+    }
+    if (next?.key) {
+      next.before = /\S*$/.exec(piece.text)![0];
+      piece.text = piece.text.slice(0, piece.text.length - next.before.length);
+    }
+  });
+  return out;
+}

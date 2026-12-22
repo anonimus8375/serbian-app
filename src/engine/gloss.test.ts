@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { glossKey, keysIn, segment } from './gloss.ts';
+import { glossKey, keysIn, segment, withPunctuation } from './gloss.ts';
 
 const dict = new Set(['zdravo', 'ja sam', 'sam', 'kako', 'kako se zoveš', 'dobro', 'dobro sam', 'hvala', "i'm"]);
 const has = (k: string) => dict.has(k);
@@ -40,6 +40,29 @@ describe('segment', () => {
         .map((s) => s.text)
         .join(''),
     ).toBe(text);
+  });
+});
+
+describe('withPunctuation', () => {
+  const glued = (text: string) => withPunctuation(segment(text, has));
+  const joined = (text: string) =>
+    glued(text)
+      .map((p) => `${p.before ?? ''}${p.text}${p.after ?? ''}`)
+      .join('');
+
+  it('gives each word the punctuation touching it', () => {
+    expect(glued('Hvala! "Zdravo"?')).toEqual([
+      { text: 'Hvala', key: 'hvala', after: '!' },
+      { text: ' ' },
+      { text: 'Zdravo', key: 'zdravo', before: '"', after: '"?' },
+      { text: '' },
+    ]);
+  });
+
+  it('never loses or repeats a character', () => {
+    for (const text of ['Dobro, sam', 'hvala/zdravo', '„Zdravo“ (hvala)…', '(Ana) hvala - dobro?!', '… ! hvala', 'Ana?']) {
+      expect(joined(text)).toBe(text);
+    }
   });
 });
 

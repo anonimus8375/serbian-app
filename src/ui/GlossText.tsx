@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
-import { segment } from '../engine/gloss.ts';
+import { segment, withPunctuation, type Piece } from '../engine/gloss.ts';
 import { speakNow } from '../audio/voices.ts';
 
 interface Gloss {
@@ -33,7 +33,7 @@ interface OpenHint {
 export function GlossText({ text, lang = 'sr', interactive = true }: { text: string; lang?: 'sr' | 'en'; interactive?: boolean }) {
   const gloss = useGloss();
   const dict = lang === 'sr' ? gloss.sr : gloss.en;
-  const segments = useMemo(() => segment(text, (k) => k in dict), [text, dict]);
+  const segments = useMemo(() => withPunctuation(segment(text, (k) => k in dict)), [text, dict]);
   const [open, setOpen] = useState<OpenHint | null>(null);
 
   return (
@@ -44,29 +44,43 @@ export function GlossText({ text, lang = 'sr', interactive = true }: { text: str
         const cls = `gloss${isNew ? ' is-new' : ''}${open?.index === i ? ' is-open' : ''}`;
         if (!interactive) {
           return (
-            <span key={i} className={cls}>
-              {s.text}
-            </span>
+            <Glued key={i} piece={s}>
+              <span className={cls}>{s.text}</span>
+            </Glued>
           );
         }
         const key = s.key;
         return (
-          <button
-            key={i}
-            type="button"
-            className={cls}
-            onClick={(e) => {
-              e.stopPropagation();
-              if (open?.index === i) return setOpen(null);
-              if (lang === 'sr') speakNow(s.text); // inside the tap, as iOS requires
-              setOpen({ index: i, rect: e.currentTarget.getBoundingClientRect(), meaning: dict[key], isNew });
-            }}
-          >
-            {s.text}
-          </button>
+          <Glued key={i} piece={s}>
+            <button
+              type="button"
+              className={cls}
+              onClick={(e) => {
+                e.stopPropagation();
+                if (open?.index === i) return setOpen(null);
+                if (lang === 'sr') speakNow(s.text); // inside the tap, as iOS requires
+                setOpen({ index: i, rect: e.currentTarget.getBoundingClientRect(), meaning: dict[key], isNew });
+              }}
+            >
+              {s.text}
+            </button>
+          </Glued>
         );
       })}
       {open && <HintBubble hint={open} onClose={() => setOpen(null)} />}
+    </span>
+  );
+}
+
+/** A word with the punctuation touching it. Only a long chunk may wrap inside. */
+function Glued({ piece, children }: { piece: Piece; children: ReactNode }) {
+  const { before = '', text, after = '' } = piece;
+  if (!before && !after) return children;
+  return (
+    <span className={before.length + text.length + after.length <= 24 ? 'glued' : undefined}>
+      {before}
+      {children}
+      {after}
     </span>
   );
 }
