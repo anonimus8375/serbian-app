@@ -235,6 +235,7 @@ has none. The suggested fix downgrades vite-plugin-pwa, so the advisories are ac
 until workbox updates.
 
 ## Open questions
+- **For Una:** housewarming: B1-10 teaches *useljenje*, *žurka za useljenje* and *Srećno useljenje!* Is that what people say?
 - **For Una:** A2-08 uses the spoken *pola kile* (half a kilo) and *dva kila*. Confirm
   they're the normal everyday forms (rather than *pola kilograma*).
 - **For Una:** A2-26 teaches *Brate!* as friendly male-to-male address (Luka to Alberto,

@@ -60,7 +60,8 @@ contradict them. Add a line here whenever a unit states a new fact.
 - **Čika Bora**: Dragan's kum, his best man (A2-27).
 - **New neighbours** downstairs, from Novi Sad, with a dog (A2-27).
 - **Marko**: friend, programmer, works from home, short with short hair, funny.
-  Girlfriend Ana; they live together.
+  Girlfriend Ana; they live together. They move to a bigger flat with a terrace, fourth floor, no lift;
+  Alberto helps carry; housewarming on Saturday, Alberto and Una give a lamp (B1-10).
 - **Ana**: Una's friend, a doctor (*lekarka*), works in the centre, blonde, has a red
   jacket and two brothers.
 - **Summer holiday** (A2-17): a week in Greece in July, by car, in an apartment near the
