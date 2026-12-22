@@ -68,8 +68,8 @@ lines as you like at the end of a unit; they are spread into short lessons autom
 Every practice line is one natural thing a person would say, and its English says all of
 it. A question with its answer is fine (*Ko plaća? Ja plaćam. = Who's paying? I am.*);
 a question followed by a correction, or English that covers only half the line, is not.
-Before validating a new unit, list its two-part lines and read each one:
-`grep -n "^s [a-z-]*: [^=]*? [^=]*=" content/source/<unit>.txt`.
+`scripts/source-lines.test.ts` enforces this: a Serbian line with more sentence breaks than
+its English fails the tests.
 One exercise per line. In option lists the **first option is the right one** (the app
 shuffles them); `+` marks another right option.
 
