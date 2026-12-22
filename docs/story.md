@@ -53,6 +53,11 @@ contradict them. Add a line here whenever a unit states a new fact.
 - Goes to the gym after work. Likes hiking. Afraid of dogs (A2-39). Supports no football team (A2-25). Goes to bed late.
 - Lives with Una in a new, small flat in the centre of Belgrade (A1-34, A1-39); the
   kitchen is old and ugly. Fifth floor (A2-23). Neighbour: Vesna, who lives above them.
+  The area (B1-25): bakery, market and chemist's close by, a kiosk on the corner, a little
+  park behind the building; noisy on Friday and Saturday nights, but their street is quiet.
+  New neighbour across the landing: **Miloš**, a music student from a town in the south, who
+  plays guitar till midnight (Vesna can't stand it) and knows Nikola from university; they
+  play together. He invites everyone to his concert (story *Novi komšija*).
 - Brother Luka, 24, a university student in Italy (A1-13, A1-15); plays basketball.
   Visits in summer, arriving by plane; comes to Greece with them (A2-15 to A2-24).
 - Birthday: 20 March. Una's birthday: 12 October. Anniversary: July. Una's family slava:
