@@ -290,3 +290,5 @@ December 2026:
   the Grammar tab.
 - **Handwriting** shows the Serbian shapes of *g, d, p, t*, built from look-alike characters, because phone fonts
   only have the Russian ones.
+- **Stories had no recorded audio** until now: the recorder read the lessons only and skipped the 33 section
+  stories. Fixed, and a test now walks the raw unit files, so nothing spoken can be left out again.

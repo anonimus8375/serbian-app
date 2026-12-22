@@ -22,7 +22,8 @@ export function allSpokenTexts(course: Course, cyrillic?: CyrillicModule): Spoke
   const plain = (text: string) => out.push({ text, voice: 'nicholas' });
   for (const unit of course.units) {
     Object.keys(unit.glossary).forEach(plain);
-    for (const lesson of unit.lessons) {
+    // The section story (checkpoint) counts too, not only the lessons.
+    for (const lesson of [...unit.lessons, ...(unit.checkpoint ? [unit.checkpoint] : [])]) {
       for (const ex of lesson.exercises) {
         for (const l of spokenLines(ex)) {
           const g = l.speaker ? course.characters[l.speaker]?.gender : undefined;
