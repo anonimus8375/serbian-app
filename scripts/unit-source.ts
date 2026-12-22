@@ -191,10 +191,11 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
       case 'listen':
         return { ...base(), type: 'listen', text: s.sr[0], translation: s.en[0], answer: 'type' };
       case 'pick': {
-        const others = shuffle(
-          sentences.filter((o) => o.sr[0] !== s.sr[0]).map((o) => o.sr[0]),
-          rng,
-        ).slice(0, 2);
+        // Same shuffle as always; a sentence that occurs twice in the unit is skipped
+        // the second time, so the options are always three different sentences.
+        const others = [
+          ...new Set(shuffle(sentences.filter((o) => o.sr[0] !== s.sr[0]).map((o) => o.sr[0]), rng)),
+        ].slice(0, 2);
         if (others.length < 2) return sentenceExercise(s, 'listen');
         return { ...base(), type: 'listen', text: s.sr[0], translation: s.en[0], answer: 'pick', options: shuffle([s.sr[0], ...others], rng) };
       }

@@ -10,6 +10,10 @@ contradict them. Add a line here whenever a unit states a new fact.
   learning Serbian a year ago. Has never been to Niš (A2-04). Met Una three years
   ago at the seaside in Italy, through a friend (A2-05, A2-06). Moved to Belgrade two
   years ago because of her. Parents live in Italy.
+  Grew up in a small town by the sea; primary school near home; got a cat in year two;
+  summers on the beach (B1-06).
+  Studied economics in Italy, graduated at 23; then worked at a company in Italy for seven
+  years; a year after meeting Una he quit and moved to Belgrade (B1-07). Not married.
 - How they met (A2-06): summer, three years ago, at a party at the seaside in Italy,
   through a friend (Ana, who was there on holiday with Una). First date: pizza. He liked
   her straight away; she says it took her a week.
@@ -40,6 +44,13 @@ contradict them. Add a line here whenever a unit states a new fact.
 - **Gordana** (Una's mother): said *Vi* to Alberto when they first met (A1-02), *ti* since; he says *Vi*.
   Her birthday: Alberto gives her a red scarf (A2-13, A2-14 story).
 - **Dragan** (Una's father): talks fast, supports Red Star (Zvezda), likes history. Alberto says *Vi*.
+  When young he cycled to work every day and travelled a lot, often to Italy; once lost his
+  passport in Italy and a waiter found it (B1-03). Now goes to the kafana from time to time.
+  Desa is Dragan's mother: he grew up in her village, walked 5 km to school, helped in the
+  garden, had no TV (B1-06).
+  Came to Belgrade to study history, worked evenings as a waiter in a kafana; met Gordana
+  there (she ordered a juice, he brought her a beer); married two years later, thirty
+  years ago, he at 27, she at 25 (B1-07). Marko and Ana are not married.
 - **Nikola** (Una's brother): 20, student, has a car, plays the guitar, into
   photography, supports Partizan (A2-25). Looks like Dragan. For his birthday Alberto and Una
   gave him a ticket for a match (A2-21).

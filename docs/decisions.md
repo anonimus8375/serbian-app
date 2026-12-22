@@ -11,6 +11,9 @@ Newest first. Each entry: what was decided, why, and whether it is open.
 - Aspect exercises: the `*` marks the correct option. Eight had it on the wrong one (one
   live in A2-07). Fixed, and the playthrough test now checks that each aspect
   exercise's explanation names the option marked correct.
+- Listening picks: when a unit repeats a sentence, the compiler skips the repeat so the
+  three options always differ (existing units compile unchanged).
+- Family: granny Desa is Dragan's mother; Dragan grew up in her village (B1-06).
 
 ## 2026-12-21: Safety nets for content quality
 - `docs/story.md` lists every fact the course states about the characters (ages, jobs,
