@@ -36,6 +36,9 @@ contradict them. Add a line here whenever a unit states a new fact.
 - Nikola fails a history exam again and thinks of quitting; Alberto advises him to talk to
   the professor and tell his parents (B1-19). Story *Šta bi bilo kad bi bilo*: Alberto and
   Una imagine living in Italy and decide they're fine in Belgrade, for now.
+- Una's work (B1-21): colleague Maja (blonde), whom she talks about all the time; a tall
+  boss everyone is afraid of; a colleague brought his dog to the office party.
+- Marko and Ana's shelf fell again; Alberto fixed it with Marko's drill (B1-20).
 - Goes to the gym after work. Likes hiking. Afraid of dogs (A2-39). Supports no football team (A2-25). Goes to bed late.
 - Lives with Una in a new, small flat in the centre of Belgrade (A1-34, A1-39); the
   kitchen is old and ugly. Fifth floor (A2-23). Neighbour: Vesna, who lives above them.
