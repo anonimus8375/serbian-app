@@ -83,7 +83,7 @@ function recycle(course: Course, lesson: Lesson, progress: Progress, t: number, 
     if (c.due <= t) return 100 + (t - c.due); // due now: most urgent
     return 50 - Math.min(49, c.due - t) - Math.min(10, c.reps); // soon due or rarely seen
   };
-  const candidates = pool(course, course.units)
+  const candidates = pool(course, startedUnits(course, progress))
     .filter((p) => p.lesson.id !== lesson.id && progress.lessons[p.lesson.id] && p.ex.type !== 'match')
     .map((p) => {
       const known = p.items.filter((id) => progress.cards[id]);
@@ -105,16 +105,39 @@ function recycle(course: Course, lesson: Lesson, progress: Progress, t: number, 
 /** Exercises worth reusing outside their lesson (not the long conversation). */
 const REUSABLE: ExerciseType[] = ['dialogue', 'tiles', 'type', 'listen', 'match', 'fill', 'aspect', 'choice'];
 
-function pool(course: Course, units: Unit[]) {
-  return units.flatMap((unit) => {
+interface PoolEntry {
+  readonly ex: Exercise;
+  readonly unit: Unit;
+  readonly lesson: Lesson;
+  readonly items: string[];
+}
+
+/** Finding the words of every exercise is slow and the course never changes: do it once per unit. */
+const poolCache = new WeakMap<Course, Map<Unit, readonly PoolEntry[]>>();
+
+function unitPool(course: Course, unit: Unit): readonly PoolEntry[] {
+  let units = poolCache.get(course);
+  if (!units) poolCache.set(course, (units = new Map()));
+  let entries = units.get(unit);
+  if (!entries) {
     const glossary = glossaryUpTo(course, unit.id);
-    return unit.lessons.flatMap((lesson) =>
+    entries = unit.lessons.flatMap((lesson) =>
       lesson.exercises
         .filter((ex) => REUSABLE.includes(ex.type) && !(ex.type === 'choice' && ex.optionsLang === 'en'))
         .map((ex) => ({ ex, unit, lesson, items: itemsIn(ex, glossary) })),
     );
-  });
+    units.set(unit, entries);
+  }
+  return entries;
 }
+
+function pool(course: Course, units: Unit[]): PoolEntry[] {
+  return units.flatMap((unit) => unitPool(course, unit));
+}
+
+/** Units with at least one lesson done. */
+const startedUnits = (course: Course, progress: Progress): Unit[] =>
+  course.units.filter((u) => u.lessons.some((l) => progress.lessons[l.id]));
 
 /** The trophy: a mix of the whole unit, plus a few items from earlier units. */
 export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.random): Session {
@@ -217,8 +240,7 @@ export function reviewSession(
   }
   items = items.slice(0, REVIEW_SIZE);
 
-  const done = course.units.filter((u) => u.lessons.some((l) => progress.lessons[l.id]));
-  const candidates = pool(course, done).filter((p) => progress.lessons[p.lesson.id]);
+  const candidates = pool(course, startedUnits(course, progress)).filter((p) => progress.lessons[p.lesson.id]);
   const used = new Set<Exercise>();
   const steps: SessionStep[] = [];
   items.forEach((item, n) => {
@@ -237,7 +259,7 @@ export function reviewSession(
 
 /** Listening practice: sentences from lessons already done, typed or picked by ear. */
 export function listeningSession(course: Course, progress: Progress, rng: Rng = Math.random): Session {
-  const lines = course.units.flatMap((unit) => {
+  const lines = startedUnits(course, progress).flatMap((unit) => {
     const glossary = glossaryUpTo(course, unit.id);
     return unit.lessons
       .filter((l) => progress.lessons[l.id])

@@ -11,7 +11,7 @@
 
 import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readdirSync, renameSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { clipKey } from '../src/audio/clipKey.ts';
 import { allSpokenTexts } from '../src/audio/texts.ts';
@@ -30,20 +30,20 @@ const PYTHON =
 
 const hashOf = (key: string) => createHash('sha1').update(key).digest('hex').slice(0, 16);
 
-function record(voice: string, text: string, file: string): Promise<void> {
-  // Write to a temporary file and rename when complete, so an interrupted run never
-  // leaves a half-written clip that later runs would skip.
-  const partial = `${file}.part`;
-  return new Promise<void>((resolve, reject) => {
-    const args = ['-m', 'edge_tts', '--voice', voice, '--text', toCyrillic(text), '--write-media', partial];
-    const child = spawn(PYTHON, args, { stdio: ['ignore', 'ignore', 'pipe'] });
-    let err = '';
-    child.stderr.on('data', (d) => (err += d));
+interface Job {
+  voice: string;
+  text: string;
+  file: string;
+}
+
+/** Records the clips in one Python process (scripts/record-clips.py), several at a time. */
+function record(jobs: Job[]): Promise<void> {
+  if (jobs.length === 0) return Promise.resolve();
+  return new Promise((resolve, reject) => {
+    const child = spawn(PYTHON, [join(import.meta.dirname, 'record-clips.py')], { stdio: ['pipe', 'inherit', 'inherit'] });
     child.on('error', reject);
-    child.on('close', (code) => (code === 0 ? resolve() : reject(new Error(`edge-tts failed for "${text}": ${err}`))));
-  }).then(() => {
-    if (statSync(partial).size < 1000) throw new Error(`clip for "${text}" is suspiciously small`);
-    renameSync(partial, file);
+    child.on('close', (code) => (code === 0 ? resolve() : reject(new Error('Recording stopped: run it again to carry on.'))));
+    child.stdin.end(JSON.stringify(jobs));
   });
 }
 
@@ -62,7 +62,7 @@ async function main() {
   }
   const keys = [...wanted.keys()].sort();
   const items: Record<string, [string, string]> = {};
-  const jobs: (() => Promise<void>)[] = [];
+  const jobs: Job[] = [];
   for (const name of Object.keys(VOICES)) mkdirSync(join(OUT, name), { recursive: true });
 
   for (const key of keys) {
@@ -71,27 +71,11 @@ async function main() {
     items[key] = [hash, voices.map((v) => (v === 'nicholas' ? 'n' : 's')).join('')];
     for (const name of voices) {
       const file = join(OUT, name, `${hash}.mp3`);
-      if (!existsSync(file)) jobs.push(() => record(VOICES[name], key, file));
+      if (!existsSync(file)) jobs.push({ voice: VOICES[name], text: toCyrillic(key), file });
     }
   }
 
-  let done = 0;
-  const total = jobs.length;
-  const worker = async () => {
-    for (let job = jobs.shift(); job; job = jobs.shift()) {
-      for (let attempt = 1; ; attempt++) {
-        try {
-          await job();
-          break;
-        } catch (e) {
-          if (attempt >= 4) throw e;
-          await new Promise((r) => setTimeout(r, 2000 * attempt)); // the service hiccups now and then
-        }
-      }
-      if (++done % 200 === 0) console.log(`  ${done}/${total} clips…`);
-    }
-  };
-  await Promise.all(Array.from({ length: 6 }, worker));
+  await record(jobs);
 
   writeFileSync(join(OUT, 'index.json'), JSON.stringify({ version: 2, voices: Object.keys(VOICES), items }) + '\n');
 
@@ -107,7 +91,7 @@ async function main() {
       }
     }
   }
-  console.log(`Audio: ${keys.length} phrases, ${done} clips recorded, ${pruned} pruned.`);
+  console.log(`Audio: ${keys.length} phrases, ${jobs.length} clips recorded, ${pruned} pruned.`);
 }
 
 main().catch((e) => {

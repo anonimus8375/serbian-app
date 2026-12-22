@@ -234,9 +234,17 @@ zone.
 has none. The suggested fix downgrades vite-plugin-pwa, so the advisories are accepted
 until workbox updates.
 
+### Speed as the course grows
+Lessons with recycled words, reviews and tests need the words of every earlier exercise.
+Finding them took about 250 ms on a PC each time and grew with every unit, so the result is
+now kept per unit (`unitPool` in `src/engine/session.ts`) and units not started are skipped.
+Clips are recorded by one Python process (`scripts/record-clips.py`) instead of one per phrase.
+
 ## Open questions
-- **For Una:** housewarming: B1-10 teaches *useljenje*, *žurka za useljenje* and *Srećno useljenje!* Is that what people say?
-- **For Una:** A2-08 uses the spoken *pola kile* (half a kilo) and *dva kila*. Confirm
-  they're the normal everyday forms (rather than *pola kilograma*).
-- **For Una:** A2-26 teaches *Brate!* as friendly male-to-male address (Luka to Alberto,
-  Marko to Alberto). Is it natural, and is it fine between adult friends?
+None at the moment.
+
+## Confirmed by Una
+December 2026:
+- Housewarming: *useljenje*, *žurka za useljenje* and *Srećno useljenje!* (B1-10) are what people say.
+- *Pola kile* and *dva kila* (A2-08) are the normal everyday forms.
+- *Brate!* (A2-26) is natural between male friends.
