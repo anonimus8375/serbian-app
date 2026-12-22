@@ -321,8 +321,8 @@
        "en": "Do you have a brother or a sister?"
       },
       {
-       "sr": "Imamo psa.",
-       "en": "We have a dog."
+       "sr": "Imaju psa.",
+       "en": "They have a dog."
       }
      ]
     },
@@ -423,13 +423,13 @@
       },
       {
        "speaker": "you",
-       "text": "To je moja baka. I moj pas!",
-       "translation": "That's my grandma. And my dog!"
+       "text": "To je moja baka. I moja mačka!",
+       "translation": "That's my grandma. And my cat!"
       },
       {
        "speaker": "gordana",
-       "text": "Imate psa? Mi imamo mačku!",
-       "translation": "You have a dog? We have a cat!"
+       "text": "Imate mačku? I mi imamo mačku!",
+       "translation": "You have a cat? We have a cat too!"
       },
       {
        "speaker": "una",
@@ -571,9 +571,9 @@
      "translation": "These are my parents.",
      "answer": "pick",
      "options": [
-      "Kako se zove tvoja mama?",
-      "Ovo su moji roditelji.",
-      "Gordanin sin je Nikola."
+      "Moj stric je programer.",
+      "Gordana ima mačku.",
+      "Ovo su moji roditelji."
      ]
     },
     {
@@ -596,8 +596,8 @@
       "My father is a doctor."
      ],
      "distractors": [
-      "where",
-      "your"
+      "your",
+      "where"
      ]
     },
     {
@@ -728,9 +728,9 @@
      "translation": "My brother lives in Italy.",
      "answer": "pick",
      "options": [
-      "Nemam sestru.",
+      "Moja majka je iz Italije.",
       "Moj brat živi u Italiji.",
-      "Moja majka je iz Italije."
+      "Ćerka je kod kuće, a sin radi."
      ]
     },
     {
@@ -753,8 +753,8 @@
       "I don't have a brother or a sister."
      ],
      "distractors": [
-      "grandma",
-      "do"
+      "uncle",
+      "are"
      ]
     },
     {
@@ -818,8 +818,8 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Imamo psa.",
-     "translation": "We have a dog.",
+     "text": "Imaju psa.",
+     "translation": "They have a dog.",
      "answer": "type"
     },
     {
@@ -862,9 +862,9 @@
      "translation": "Do you have children?",
      "answer": "pick",
      "options": [
+      "Moj otac i moja majka su u Italiji.",
       "Imate li decu?",
-      "Otac je kod kuće.",
-      "Una ima mačku, a ja imam psa."
+      "Nemam brata ni sestru."
      ]
     },
     {
@@ -887,16 +887,16 @@
       "You don't have a dog?"
      ],
      "distractors": [
-      "son",
-      "grandma"
+      "cousin",
+      "mum"
      ]
     },
     {
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Una ima mačku.",
-     "translation": "Una has a cat.",
+     "text": "Gordana ima mačku.",
+     "translation": "Gordana has a cat.",
      "answer": "type"
     },
     {
@@ -974,8 +974,8 @@
      "translation": "Grandma and grandpa live in the country.",
      "answer": "pick",
      "options": [
+      "Baka živi u gradu? Ne, na selu.",
       "Baka i deda žive na selu.",
-      "Una ima mačku.",
       "Nemam ni psa ni mačku."
      ]
     },
@@ -1008,13 +1008,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Moja baka ima psa.",
+     "prompt": "Komšija ima psa.",
      "accepted": [
-      "My grandma has a dog."
+      "The neighbour has a dog."
      ],
      "distractors": [
-      "you",
-      "from"
+      "teacher",
+      "mum's"
      ]
     },
     {
@@ -1128,9 +1128,9 @@
      "translation": "My aunt is a teacher.",
      "answer": "pick",
      "options": [
-      "Una ima dedu? Ima.",
-      "Moja porodica je u Italiji.",
-      "Moja tetka je nastavnica."
+      "Moja tetka je nastavnica.",
+      "Imam jednu sestru i jednog brata.",
+      "Imaš li dedu?"
      ]
     },
     {
@@ -1153,8 +1153,8 @@
       "My cousin is a student."
      ],
      "distractors": [
-      "programmer",
-      "children"
+      "italy",
+      "we"
      ]
     },
     {
@@ -1258,13 +1258,13 @@
      "id": "e5",
      "reviewed": false,
      "type": "listen",
-     "text": "Imamo psa i mačku.",
-     "translation": "We have a dog and a cat.",
+     "text": "Imaju psa i mačku.",
+     "translation": "They have a dog and a cat.",
      "answer": "pick",
      "options": [
-      "Gde su tvoji roditelji?",
-      "Imamo psa.",
-      "Imamo psa i mačku."
+      "Imam jedan telefon.",
+      "Imam jednog brata i jednu sestru.",
+      "Imaju psa i mačku."
      ]
     },
     {
@@ -1272,13 +1272,21 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-sr",
-     "prompt": "My dog is small.",
+     "prompt": "The dog is small.",
      "accepted": [
-      "Moj pas je mali."
+      "Pas je mali."
      ]
     },
     {
      "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je pas?",
+     "translation": "Where's the dog?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
@@ -1287,12 +1295,12 @@
       "The children are at home."
      ],
      "distractors": [
-      "italy",
-      "family"
+      "is",
+      "that's"
      ]
     },
     {
-     "id": "e8",
+     "id": "e9",
      "reviewed": false,
      "type": "listen",
      "text": "Imate li psa?",
@@ -1300,7 +1308,7 @@
      "answer": "type"
     },
     {
-     "id": "e9",
+     "id": "e10",
      "reviewed": false,
      "type": "type",
      "direction": "to-en",
@@ -1311,7 +1319,7 @@
      ]
     },
     {
-     "id": "e10",
+     "id": "e11",
      "reviewed": false,
      "type": "match",
      "pairs": [
@@ -1353,9 +1361,9 @@
      "translation": "My son? I don't have a son.",
      "answer": "pick",
      "options": [
-      "Moj sin? Nemam sina.",
-      "Moj brat živi u Italiji.",
-      "Ovo je moj rođak."
+      "Nemamo decu.",
+      "Ćerka je kod kuće, a sin radi.",
+      "Moj sin? Nemam sina."
      ]
     },
     {
@@ -1408,8 +1416,8 @@
       "The cousin and the aunt live together."
      ],
      "distractors": [
-      "neither",
-      "speaks"
+      "sleeping",
+      "home"
      ]
     },
     {
@@ -1430,9 +1438,9 @@
      "translation": "Look, that's a cat!",
      "answer": "pick",
      "options": [
-      "Vidite, to je mačka!",
-      "Oni imaju jednu ćerku.",
-      "Kako se zove tvoja mama?"
+      "Imam dedu u Italiji.",
+      "Moji roditelji žive u Italiji.",
+      "Vidite, to je mačka!"
      ]
     },
     {
@@ -1469,9 +1477,9 @@
      "translation": "Where are your parents?",
      "answer": "pick",
      "options": [
-      "Gde su tvoji roditelji?",
-      "Imaš li sestru?",
-      "Imate li decu?"
+      "Imaš li rođaka u Beogradu?",
+      "Nemaš psa?",
+      "Gde su tvoji roditelji?"
      ]
     },
     {
@@ -1516,25 +1524,33 @@
       "Do you have a grandma?"
      ],
      "distractors": [
-      "mum's",
-      "these"
+      "we",
+      "italian"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "listen",
-     "text": "Una ima dedu? Ima.",
-     "translation": "Does Una have a grandpa? She does.",
+     "text": "Una ima baku? Ima.",
+     "translation": "Does Una have a grandma? She does.",
      "answer": "pick",
      "options": [
-      "Una ima mačku.",
-      "Una ima dedu? Ima.",
-      "Moja tetka je nastavnica."
+      "Una ima baku? Ima.",
+      "Imam jednog brata i jednu sestru.",
+      "Moja mačka je mala."
      ]
     },
     {
      "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaš li dedu?",
+     "translation": "Do you have a grandpa?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
      "reviewed": false,
      "type": "type",
      "direction": "to-en",
@@ -1620,17 +1636,17 @@
        "translation": "Do you have a dog or a cat?",
        "replies": [
         {
-         "text": "Imamo psa!",
+         "text": "Imamo mačku!",
          "next": null
         },
         {
-         "text": "Imamo psa. A vi imate mačku, je l' tako?",
+         "text": "Imamo mačku. I vi imate mačku, je l' tako?",
          "next": null
         },
         {
-         "text": "Imamo pas.",
+         "text": "Imamo mačka.",
          "next": null,
-         "wrong": "An animal as object: *psa*."
+         "wrong": "An animal as object: *mačku*."
         }
        ]
       }
@@ -1679,8 +1695,8 @@
      "id": "e5",
      "reviewed": false,
      "type": "listen",
-     "text": "Una ima mačku, a ja imam psa.",
-     "translation": "Una has a cat, and I have a dog.",
+     "text": "Imamo mačku, nemamo psa.",
+     "translation": "We have a cat, we don't have a dog.",
      "answer": "type"
     },
     {
@@ -1702,7 +1718,7 @@
      "translation": "Luka is my brother.",
      "answer": "pick",
      "options": [
-      "Moj tata je iz Italije.",
+      "Nemaš psa?",
       "Luka je moj brat.",
       "Vidite, to je mačka!"
      ]

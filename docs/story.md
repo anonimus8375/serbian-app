@@ -39,6 +39,17 @@ contradict them. Add a line here whenever a unit states a new fact.
 - Una's work (B1-21): colleague Maja (blonde), whom she talks about all the time; a tall
   boss everyone is afraid of; a colleague brought his dog to the office party.
 - Marko and Ana's shelf fell again; Alberto fixed it with Marko's drill (B1-20).
+- Looks (B1-23): Alberto has brown eyes like his dad, who is bald; Dragan has a moustache;
+  Čika Bora is bald with a big moustache; Marko now has a beard; Ana has short blonde hair
+  and blue eyes; Nikola is tall and thin; Gordana is always elegant; Una and Gordana look
+  very alike.
+- Nikola has a girlfriend nobody knew about (B1-23): about twenty, tall, slim, long curly
+  dark hair, green eyes, glasses, a tattoo on her arm. Alberto saw them in a café.
+  Her name is Sara (B1-24): clever, funny, hard-working (studies and works), shy at first,
+  a heart of gold. Nikola: lazy but honest. Alberto on Una: wonderful, patient, honest, and
+  a bit stubborn.
+- Pets: Gordana and Dragan have a cat, so does Desa; Alberto's family in Italy has a cat
+  (A1-13, fixed: it used to say a dog). Alberto and Una have no pets.
 - Goes to the gym after work. Likes hiking. Afraid of dogs (A2-39). Supports no football team (A2-25). Goes to bed late.
 - Lives with Una in a new, small flat in the centre of Belgrade (A1-34, A1-39); the
   kitchen is old and ugly. Fifth floor (A2-23). Neighbour: Vesna, who lives above them.
