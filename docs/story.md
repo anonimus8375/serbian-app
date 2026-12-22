@@ -58,6 +58,10 @@ contradict them. Add a line here whenever a unit states a new fact.
   New neighbour across the landing: **Miloš**, a music student from a town in the south, who
   plays guitar till midnight (Vesna can't stand it) and knows Nikola from university; they
   play together. He invites everyone to his concert (story *Novi komšija*).
+- Before Alberto's birthday (B1-27): Una whispers on the phone, Marko asks if he's free on
+  Saturday, Gordana asks what cake he likes (chocolate); Nikola nearly gives it away.
+- Gordana calls while Una is in the shower; Alberto relays: lunch on Sunday, Una to buy
+  wine, Nikola coming with Sara (B1-26).
 - Brother Luka, 24, a university student in Italy (A1-13, A1-15); plays basketball.
   Visits in summer, arriving by plane; comes to Greece with them (A2-15 to A2-24).
 - Birthday: 20 March. Una's birthday: 12 October. Anniversary: July. Una's family slava:
