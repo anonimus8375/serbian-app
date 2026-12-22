@@ -83,6 +83,46 @@ contradict them. Add a line here whenever a unit states a new fact.
   a hundred and a small band; Marko picks the music.
 - Jelena phones with questions about moving to Belgrade (B1-34); Alberto says it all depends and
   half-promises to help carry her things.
+- Dragan has high blood pressure and is on a diet since the doctor told him to (B1-35); Gordana
+  polices it. Alberto quit smoking five years ago, goes to the gym after work, tries to eat better.
+- Desa's Sunday debate (B1-36): Nikola could never live in the village; Alberto's verdict: the city,
+  but the country at weekends.
+- Desa gets a scam message about a parcel (B1-37); she has no bank card. Una thinks Alberto is on his
+  phone too much. Story *Velika rasprava*: a dinner without phones; Dragan breaks his diet and the
+  rule, so he washes up.
+- Luka stays a few days with Alberto and Una (B1-38) and leaves after a last Sunday walk (B1-41):
+  park, hill, fortress, the old kafana where Dragan worked and met Gordana, the river. Alberto takes
+  chocolate to the children in the building and practises Serbian with them.
+- Marko's drill (B1-39) went from Una to Ana to Miloš to Vesna and back. Miloš borrows chairs and
+  owes Alberto thirty euros by now (B1-40); Alberto won't lend him Una's car.
+- The wedding (B1-42): about a hundred and twenty guests now, about thirty euros each. Ana's older
+  brother has two children, the younger one three; three of Marko's university mates are coming.
+- Desa (B1-42, story *Porodično stablo*) had five brothers and sisters in the family, herself included.
+  Her late husband was **Grandpa Nikola**; Una's brother has his name. When young he worked in
+  Belgrade and wrote to her every week. She says there's room for Alberto on the family tree.
+- **Alberto's new job** (B1-43): at Stefan's company, which also works in Italy. The manager (a
+  woman, *direktorka*) interviews him; he has nine years' experience and four languages; first three
+  months are a trial period. In his first week (B1-44) he's in charge of a report; Stefan is his
+  colleague again.
+- For the new salary Alberto opens a dinar and a foreign-currency account (B1-45); he and Una are
+  saving for a flat, and he asks about mortgages "just asking".
+- **Jelena's flat** (B1-46): Alberto views it for her; 45 square metres, furnished, four hundred euros a
+  month, bills not included. She has a **cat**. The last tenant was Miloš, who played till midnight.
+  She moves in in the story *Prvi stan* (B1-49): the bathroom tap leaks, the landlord pays for repairs.
+- The washing machine at home (B1-47): blocked by a sock, probably Alberto's.
+- Alberto needs a certificate from the town hall for the new job (B1-48) and meets Vesna in the queue.
+  He has temporary residence. The running shoes he bought fall apart after two weeks and he gets new
+  ones after insisting (B1-49).
+- Vesna's slava is Saint Mark (B1-50); Miloš's family, like Una's, celebrates Saint Nicholas.
+- Easter at Desa's (B1-51): she wins the egg contest every time (nobody knows how). Alberto's parents
+  are Catholics; he and Una celebrate Christmas and Easter twice. Alberto doesn't fast, Desa does.
+- **Marko and Ana get married** (B1-52), a hundred and twenty guests, a brass band. Alberto is
+  Marko's *kum* (best man) and Una is Ana's *kuma*; from now on Marko sometimes calls him *kume*.
+- **Stefan's grandfather dies** (B1-53) after a long illness; he was like a father to him. Alberto goes to
+  the funeral.
+- Endearments (B1-54): Desa calls Alberto *zlato moje* and her own grandson just "Nikola". Final B1 story
+  *Slava kod Unine porodice* (19 December): Alberto gives the toast without warning ("this family is
+  mine now too"); Dragan promises that next year they'll cut the slava bread together.
 - Brother Luka, 24, a university student in Italy (A1-13, A1-15); plays basketball.
   Visits in summer, arriving by plane; comes to Greece with them (A2-15 to A2-24).
 - Birthday: 20 March. Una's birthday: 12 October. Anniversary: July. Una's family slava:
