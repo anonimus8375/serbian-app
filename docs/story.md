@@ -27,6 +27,8 @@ contradict them. Add a line here whenever a unit states a new fact.
   Jelena and is stopped by the police, no fine, B1-11).
 - Christmas: after the slava Alberto and Una fly to Italy to his parents; the flight is an
   hour late, the airline loses their suitcase, Luka picks them up (B1-12).
+- Renews his residence permit (*boravak*) in January; forgets the passport copy, comes back
+  the next day to counter three (B1-15).
 - Goes to the gym after work. Likes hiking. Afraid of dogs (A2-39). Supports no football team (A2-25). Goes to bed late.
 - Lives with Una in a new, small flat in the centre of Belgrade (A1-34, A1-39); the
   kitchen is old and ugly. Fifth floor (A2-23). Neighbour: Vesna, who lives above them.
@@ -70,6 +72,8 @@ contradict them. Add a line here whenever a unit states a new fact.
   The new building: number seven, on a corner, near a church and a park; the intercom is
   broken. Moving day (B1-13 story *Selidba*): the van driver was an hour late, they carried
   everything up on foot, the sofa barely went in and is now "a bit different".
+  New Year's Eve at Marko and Ana's: wishes for the year; Marko says he'd like him and Ana
+  to get married ("Is that a question?" "Maybe…") (B1-14).
 - **Ana**: Una's friend, a doctor (*lekarka*), works in the centre, blonde, has a red
   jacket and two brothers.
 - **Summer holiday** (A2-17): a week in Greece in July, by car, in an apartment near the
