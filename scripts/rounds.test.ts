@@ -5,7 +5,7 @@ import type { Exercise } from '../src/content/schema.ts';
 import { evaluate } from '../src/engine/evaluate.ts';
 import { glossKey } from '../src/engine/gloss.ts';
 import { seeded } from '../src/engine/random.ts';
-import { goldRounds, lessonWords, requiredRounds } from '../src/engine/rounds.ts';
+import { goldRounds, isTranslation, lessonWords, requiredRounds, sentenceOf, TRANSLATIONS } from '../src/engine/rounds.ts';
 import { roundSession, unitReviewSession, type SessionStep } from '../src/engine/session.ts';
 import { answerReview, emptyProgress, finishLesson, itemKey, isWordItem, type Progress } from '../src/progress/progress.ts';
 import { dayNumber, keyOfDay } from '../src/progress/dates.ts';
@@ -86,6 +86,25 @@ describe('rounds of word lessons', () => {
       if (missed.length) failures.push(`${unit.id}: never asked in round 2: ${missed.join(', ')}`);
     }
     expect(failures.slice(0, 40)).toEqual([]);
+  }, 60_000);
+
+  it('every round has whole sentences to translate', () => {
+    const bad: string[] = [];
+    const few = new Set<string>(); // greetings, yes and no, numbers: hardly any sentences
+    for (const [u, unit] of course.units.entries()) {
+      for (const lesson of unit.lessons.filter((l) => l.kind === 'parts')) {
+        for (let round = 1; round <= goldRounds(lesson); round++) {
+          const s = roundSession(course, unit, lesson, progressAt(lesson.id, round - 1, emptyProgress(D)), D, seeded(u * 10 + round));
+          const own = s.steps.filter((st) => !st.recycled && !st.recall && isTranslation(st.ex));
+          bad.push(...s.steps.flatMap(problems).map((p) => `${lesson.id} round ${round}: ${p}`));
+          const different = new Set(own.map((st) => sentenceOf(st.ex))).size;
+          if (!different) bad.push(`${lesson.id} round ${round}: nothing to translate (${lesson.title})`);
+          if (different < TRANSLATIONS) few.add(lesson.id);
+        }
+      }
+    }
+    expect(bad).toEqual([]);
+    expect(few.size, [...few].join(' ')).toBeLessThanOrEqual(12);
   }, 60_000);
 
   it('words come back on many different days just by following the path', () => {

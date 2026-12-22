@@ -326,6 +326,10 @@ Asked for by Alberto, after Duolingo's lessons within lessons: a word seen once 
   lessons get rounds for free. Every word a unit teaches belongs to one of its word lessons, so none is left out.
 - Rounds are counted from the times a lesson was done, so saved progress stays valid and finished units stay finished.
 - New answers are single words or gaps, never whole new sentences: Serbian word order is too free to mark those fairly.
+- **Whole sentences in every round**, not only words (asked for by Alberto): at least three to translate, with one or
+  two into Serbian where the lesson has them. Round 2 no longer turns those into gaps. A lesson that only listened gets some
+  of its sentences as translations too: Serbian to read and hear, English tiles, always the course's own translation.
+  Only the handful of lessons on greetings, yes and no, and the tens have fewer. A test keeps it so.
 - **Only real practice counts.** Ruling out a word as a wrong option no longer counts as having practised it.
 - The unit review goes for the words least known instead of a random pick, and a lesson ends with an offer to refresh
   older words when twelve or more are due.

@@ -6,7 +6,7 @@
 import type { Course } from '../content/course.ts';
 import { GAP, type Exercise, type Lesson, type Unit } from '../content/schema.ts';
 import { written } from '../content/names.ts';
-import { serbianTexts, taughtTexts } from '../content/texts.ts';
+import { serbianTexts, taughtTexts, tileWords } from '../content/texts.ts';
 import type { Progress } from '../progress/progress.ts';
 import { glossKey, keysIn, segment } from './gloss.ts';
 import { bareParts, meaningParts, shortMeaning } from './meaning.ts';
@@ -130,9 +130,73 @@ export function wordExercise(course: Course, key: string, task: WordTask, n: num
   return { ...base, type: 'choice', instruction: 'Which one means this?', question: `“${meaning}”`, optionsLang: 'sr', options, correct: options.indexOf(written(key)) };
 }
 
-// ---------- Harder versions of a lesson's sentences ----------
+// ---------- Whole sentences to translate ----------
 
 const wordCount = (text: string) => text.split(/\s+/).length;
+
+/** Whole sentences to translate in every round of a word lesson, at least. */
+export const TRANSLATIONS = 3;
+
+/** A whole sentence to translate, one way or the other. */
+export const isTranslation = (ex: Exercise): ex is Extract<Exercise, { type: 'tiles' | 'type' }> =>
+  (ex.type === 'tiles' || ex.type === 'type') && wordCount(ex.prompt) > 1 && wordCount(ex.accepted[0]) > 1;
+
+/** The Serbian sentence of a translation or listening exercise. */
+export function sentenceOf(ex: Exercise): string | undefined {
+  if (ex.type === 'listen') return ex.text;
+  if (ex.type === 'tiles' || ex.type === 'type') return ex.direction === 'to-sr' ? ex.accepted[0] : ex.prompt;
+}
+
+/** Little words that would fit into many a sentence: as extra tiles they could make a second right answer. */
+const LOOSE = new Set(
+  "a an the this that these those it he she they we you i and but or so very really just too also now then here there not no yes please well all some any still already again always often to of in on at for with from my your his her our their is are was were be do does did can will one it's he's she's they're we're you're i'm".split(' '),
+);
+
+/**
+ * A listening sentence turned into one to translate: Serbian to read and hear, English tiles.
+ * Only this way round, because the English comes from the course and its tiles leave one order,
+ * while a Serbian answer could be right in several.
+ */
+export function toTranslate(ex: Exercise, unit: Unit, rng: Rng): Exercise | null {
+  if (ex.type !== 'listen' || wordCount(ex.text) < 2) return null;
+  const answer = tileWords(ex.translation);
+  if (answer.length < 3 || answer.length > 10 || /[()=/…]/.test(ex.translation)) return null;
+  const used = new Set(answer.map((w) => w.toLowerCase()));
+  const others = unit.lessons.flatMap((l) => l.exercises.flatMap((e) => (e.type === 'listen' ? tileWords(e.translation) : [])));
+  const extra = [...new Set(others)].filter((w) => /^\p{Ll}[\p{Ll}'’-]+$/u.test(w) && !used.has(w) && !LOOSE.has(w));
+  return {
+    id: ex.id,
+    reviewed: ex.reviewed,
+    grammar: ex.grammar,
+    note: ex.note,
+    type: 'tiles',
+    direction: 'to-en',
+    prompt: ex.text,
+    accepted: [ex.translation],
+    distractors: shuffle(extra, rng).slice(0, 2),
+  };
+}
+
+/** Round 1 of a lesson that only listens: some of its sentences are translated instead. */
+export function withTranslations(exercises: readonly Exercise[], unit: Unit, rng: Rng): Exercise[] {
+  const out = [...exercises];
+  const known = new Set(out.filter(isTranslation).map(sentenceOf));
+  let missing = TRANSLATIONS - known.size;
+  // From the end: the first sentences are heard before any is translated.
+  for (let i = out.length - 1; i > 0 && missing > 0; i -= 2) {
+    const ex = known.has(sentenceOf(out[i])) ? null : toTranslate(out[i], unit, rng);
+    if (!ex) {
+      i++; // try the one before it
+      continue;
+    }
+    known.add(sentenceOf(out[i]));
+    out[i] = ex;
+    missing--;
+  }
+  return out;
+}
+
+// ---------- Harder versions of a lesson's sentences ----------
 
 /** Takes a word out of a sentence, to be typed from memory; a wanted word if there is one. */
 function gapped(ex: Exercise, sentence: string, translation: string, wanted: Set<string>, has: (k: string) => boolean, rng: Rng): Exercise | null {

@@ -9,7 +9,19 @@ import { dayNumber } from '../progress/dates.ts';
 import { isWeak, weakness } from '../progress/srs.ts';
 import { glossKey, keysIn } from './gloss.ts';
 import { pick, shuffle, type Rng } from './random.ts';
-import { goldRounds, harder, lessonWords, requiredRounds, wordExercise, type WordTask } from './rounds.ts';
+import {
+  goldRounds,
+  harder,
+  isTranslation,
+  lessonWords,
+  requiredRounds,
+  sentenceOf,
+  toTranslate,
+  TRANSLATIONS,
+  withTranslations,
+  wordExercise,
+  type WordTask,
+} from './rounds.ts';
 import { shortMeaning } from './meaning.ts';
 
 export interface SessionStep {
@@ -67,21 +79,27 @@ export const RECYCLED_PER_LESSON = 3;
 /** The session for the next round of a lesson. */
 export function roundSession(course: Course, unit: Unit, lesson: Lesson, progress: Progress, today: string, rng: Rng = Math.random): Session {
   const round = Math.min(goldRounds(lesson), (progress.lessons[lesson.id]?.times ?? 0) + 1);
-  if (round === 1 || lesson.kind !== 'parts') return { ...lessonSession(course, unit, lesson, progress, today, rng), round };
+  if (lesson.kind !== 'parts') return { ...lessonSession(course, unit, lesson, progress, today, rng), round };
+  if (round === 1) {
+    const mixed = { ...lesson, exercises: withTranslations(lesson.exercises, unit, rng) };
+    return { ...lessonSession(course, unit, mixed, progress, today, rng), lesson, round };
+  }
   return recallSession(course, unit, lesson, progress, today, round, rng);
 }
 
 /** Words asked one by one in a recall round; the rest of the lesson's words go into the pairs. */
-const RECALL_WORDS = 5;
-const RECALL_SENTENCES = 4;
+const RECALL_WORDS = 4;
+/** Sentences in a recall round: TRANSLATIONS to translate whole, the others heard, completed or answered. */
+const RECALL_SENTENCES = 5;
 /** A recall round is topped up with earlier words and more sentences to about this size. */
 const RECALL_SIZE = 12;
 /** Words longest overdue, asked by themselves: some only ever stand in a matching pair, so no sentence brings them back. */
 const OVERDUE_WORDS = 2;
 
 /**
- * Round 2 and 3 of a word lesson. Every word of the lesson is asked from memory, then its
- * sentences come back in a harder form, together with words due from earlier lessons.
+ * Round 2 and 3 of a word lesson. Every word of the lesson is asked from memory; whole
+ * sentences are translated; others come back in a harder form, together with words due
+ * from earlier lessons.
  */
 function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Progress, today: string, round: number, rng: Rng): Session {
   const glossary = glossaryUpTo(course, unit.id);
@@ -117,13 +135,36 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
     return { key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: [wordItem(k)], recall: true, recycled: true };
   });
   const sentences = Math.max(RECALL_SENTENCES, RECALL_SIZE - 1 - asked.length - earlierSteps.length - overdueSteps.length);
-  const sentenceSteps = cover(own, sentences, (id) => (wanted.has(itemKey(id)) ? 3 : 1), rng).map((p): SessionStep => {
-    const ex = harder(p.ex, wanted, has, rng);
-    return { key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: p.items };
-  });
+  const weight = (id: string) => (wanted.has(itemKey(id)) ? 3 : 1);
+  const asStep = (ex: Exercise, items: string[]): SessionStep => ({ key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: items });
+  // Whole sentences first, each one once: into Serbian, then into English, then listening ones made into translations.
+  const usedSentences = new Set<string | undefined>();
+  const translations: SessionStep[] = [];
+  const translate = (entries: readonly PoolEntry[], upTo: number) => {
+    for (const p of cover(entries, entries.length, weight, rng)) {
+      if (translations.length >= upTo) return;
+      const ex = isTranslation(p.ex) ? p.ex : toTranslate(p.ex, unit, rng);
+      if (!ex || usedSentences.has(sentenceOf(p.ex))) continue;
+      usedSentences.add(sentenceOf(p.ex));
+      translations.push(asStep(ex, p.items));
+    }
+  };
+  const toSerbian = own.filter((p) => isTranslation(p.ex) && p.ex.direction === 'to-sr');
+  translate(toSerbian, TRANSLATIONS - 1);
+  translate(own.filter((p) => isTranslation(p.ex) && p.ex.direction === 'to-en'), TRANSLATIONS);
+  translate(toSerbian, TRANSLATIONS);
+  translate(own, TRANSLATIONS);
+  const others = own.filter((p) => !usedSentences.has(sentenceOf(p.ex)) || !sentenceOf(p.ex));
+  const chosen = cover(others, sentences - translations.length, weight, rng);
+  // A short lesson runs out: a translated sentence may come back, heard or with a gap.
+  const again = own.filter((p) => !chosen.includes(p) && !translations.some((t) => t.ex === p.ex));
+  chosen.push(...cover(again, sentences - translations.length - chosen.length, weight, rng));
+  const otherSteps = chosen.map((p) => asStep(harder(p.ex, wanted, has, rng), p.items));
+  const sentenceSteps = translations.flatMap((t, i) => [t, ...otherSteps.slice(i, i + 1)]).concat(otherSteps.slice(translations.length));
 
+  // A translation from an earlier lesson stays one; the rest gets harder.
   const harderEarlier = earlierSteps.map((s): SessionStep => {
-    const ex = harder(s.ex, new Set(s.targets.filter(isWordItem).map(itemKey)), has, rng);
+    const ex = isTranslation(s.ex) ? s.ex : harder(s.ex, new Set(s.targets.filter(isWordItem).map(itemKey)), has, rng);
     return { ...s, key: key(s.key), ex };
   });
   const earlier = [...harderEarlier.slice(0, 1), ...overdueSteps, ...harderEarlier.slice(1)];
