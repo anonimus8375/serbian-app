@@ -123,6 +123,56 @@ contradict them. Add a line here whenever a unit states a new fact.
 - Endearments (B1-54): Desa calls Alberto *zlato moje* and her own grandson just "Nikola". Final B1 story
   *Slava kod Unine porodice* (19 December): Alberto gives the toast without warning ("this family is
   mine now too"); Dragan promises that next year they'll cut the slava bread together.
+- **B2, section 1. The Milan offer:** a wet weekend camping on Mount Tara with Marko and Ana (B2-01).
+  The *direktorka* offers Alberto a year in Milan (B2-02); he learns to cook dinner by phone with Desa
+  and burns the meat (B2-03); he presents the sales results and says they need somebody in Milan "but
+  not every day" (B2-04); he negotiates one week a month, travel expenses, a small raise and flexible
+  hours, starting in January (B2-05). Company dinner in a suit with a missing button (B2-06). Story
+  *Teška odluka*: he goes on one condition, that Una waits for him at the airport every time.
+- **B2, section 2:** what if they'd never met: Alberto only stayed at the party
+  in Italy because he'd missed his bus (B2-07). Alberto and Nikola break
+  Gordana's vase playing football indoors; Dragan had already broken it ten years earlier (B2-08). The
+  cat steals Desa's cake (B2-09). The family album (B2-10): Nikola was the naughty one and threw Una's
+  doll off the terrace. Story *Propušteni voz*: in Milan Alberto misses the airport train and meets an
+  old man who missed a train sixty-five years ago; a girl called Desa was waiting for him in a Serbian
+  village. Alberto has his phone number.
+- **B2, section 3:** the zoo with Ana's niece and nephew, where a monkey takes Alberto's burek (B2-11). Old
+  Belgrade with Dragan, who lived in house number seven as a student, now a bank (B2-12). Una in pyjamas, Alberto is the
+  one who feels like dancing (B2-13). Vesna spreads a rumour that Alberto bought a villa in Milan
+  (B2-14). Story *Glasine u zgradi*: by Sunday it's a wife, a ship and an island; the island is the kitchen.
+- **B2, section 4:** Una wants a puppy, Alberto was once bitten by a hamster; no pet yet, a tortoise or
+  looking after Jelena's cat is the compromise (B2-15). Marko talks Alberto into rafting and horse riding
+  on Tara; Una does a parachute jump (B2-16). Gordana teaches Alberto to bargain; he offers more than the
+  asking price (B2-17). He tells everyone how Una sings in the shower and has to earn forgiveness with
+  flowers and a week of dishes (B2-18). Marko's job interview clothes: yellow jumper, purple tie (B2-19).
+  Politics at Sunday lunch (B2-20). Story *Rasprava za stolom*: Dragan and Nikola fall out over football
+  and make up; they'll go to the match together.
+- **B2, section 5:** Marko and Alberto build a wardrobe with four screws left over and no door (B2-21).
+  Nikola, Sara and Miloš go camping without a tent; Miloš finds a spider in his sleeping bag (B2-22).
+  Nikola teaches Alberto slang; Miloš has a new, boring flatmate (B2-23). Alberto said *jebiga* to Gordana,
+  who laughed (B2-24). Una's in the noisy café with Marko (B2-25). Story *Žurka kod Marka*: forty guests
+  instead of ten; Luka turns up and talks fast Serbian, learned from Marko's voice messages.
+- **B2, section 6:** Una's bad day ends with jam on her white shirt (B2-27). Desa wins the village pie
+  contest against her neighbour Rada; the dog eats Alberto's piece (B2-28). Teča Zoran buys a used car
+  whose engine and brakes don't work (B2-29). Desa's goose sleeps on Una's bed (B2-30). Marko tells jokes
+  with a straight face; one eyebrow gives him away (B2-31). Story *Deda i njegove izreke*: **Deda Sveta**,
+  the man from Milan station, visits Desa. He wrote to her, but his father told him she'd married
+  (she had, happily). He makes up proverbs. Desa says *ti* to him; Alberto calls him *deda Sveto*, *ti*.
+- **B2, section 7:** a hike with Dragan in a storm; they shelter in a cave with a goat, which steals
+  Alberto's apple (B2-32). Forty jars of ajvar are stolen in the next street; the thief loses a trainer
+  (B2-33; he's tried in B2-40). Una spends a week in Novi Sad (B2-34). Alberto tells Marko's niece a bedtime
+  story; Marko falls asleep (B2-35).
+- **B2, section 8:** Nikola applies for an internship at Alberto's company; the first version, with the guitar
+  photo, is the one that gets him in (B2-36, story *Prvi dan na novom poslu*). The manager's name is Marija.
+  **Dragan and Gordana move to *ti* with Alberto (B2-37)**; he still says *Vi* to Mira and Zoran. The downstairs
+  neighbour is called Goran (*ti* since B2-37). Una may sing in the shower until ten, says the lease (B2-39).
+- **B2, section 9:** Una's singing makes the evening news (B2-40). Derby one-all, own goal by Zvezda's keeper
+  (B2-41). Sara plays a tree; Miloš paints *Komšinica*, a picture of Vesna in the lift (B2-42). Dragan and
+  Gordana remember Yugoslavia and the nineties; they danced by candlelight (B2-43). Alberto breaks a finger under a
+  box of Dragan's records (B2-44).
+- **B2, section 10:** Alberto hosts the family and bakes Desa's pie (B2-46). He and Una talk about the future; he
+  doesn't propose ("Not yet. But now I know all the words", B2-47). Desa turns eighty-six. Final story *Dve
+  porodice*: his parents come to Serbia for the first time and he interprets at Desa's table (B2-48).
 - Brother Luka, 24, a university student in Italy (A1-13, A1-15); plays basketball.
   Visits in summer, arriving by plane; comes to Greece with them (A2-15 to A2-24).
 - Birthday: 20 March. Una's birthday: 12 October. Anniversary: July. Una's family slava:
@@ -148,7 +198,7 @@ contradict them. Add a line here whenever a unit states a new fact.
   garden, had no TV (B1-06).
   Came to Belgrade to study history, worked evenings as a waiter in a kafana; met Gordana
   there (she ordered a juice, he brought her a beer); married two years later, thirty
-  years ago, he at 27, she at 25 (B1-07). Marko and Ana are not married.
+  years ago, he at 27, she at 25 (B1-07). 
 - **Nikola** (Una's brother): 20, student, has a car, plays the guitar, into
   photography, supports Partizan (A2-25). Looks like Dragan. For his birthday Alberto and Una
   gave him a ticket for a match (A2-21).
@@ -179,6 +229,6 @@ contradict them. Add a line here whenever a unit states a new fact.
   daughter in Novi Sad; Alberto waters her plants (A2-29).
 
 ## How people address each other
-- Alberto uses *ti* with Una, friends, Nikola and Desa; *Vi* with Gordana, Dragan, Mira
-  and Zoran.
+- Alberto uses *ti* with Una, friends, Nikola and Desa; *Vi* with Mira and Zoran, and with Gordana and
+  Dragan until B2-37, when Dragan proposes *ti*.
 - Older relatives say *ti* to Alberto and *-te* forms to Alberto and Una together.
