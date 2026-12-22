@@ -65,6 +65,11 @@ Kinds: `[conversation]` (lesson 1), `[parts]`, `[your-turn]` (last lesson).
 A lesson longer than 12 exercises is split by the compiler: it keeps 10, and the rest
 become *Extra practice* lessons of about 10 (before *Your turn*). Write as many practice
 lines as you like at the end of a unit; they are spread into short lessons automatically.
+Every practice line is one natural thing a person would say, and its English says all of
+it. A question with its answer is fine (*Ko plaća? Ja plaćam. = Who's paying? I am.*);
+a question followed by a correction, or English that covers only half the line, is not.
+Before validating a new unit, list its two-part lines and read each one:
+`grep -n "^s [a-z-]*: [^=]*? [^=]*=" content/source/<unit>.txt`.
 One exercise per line. In option lists the **first option is the right one** (the app
 shuffles them); `+` marks another right option.
 
