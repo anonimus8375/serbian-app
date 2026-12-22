@@ -22,6 +22,11 @@ contradict them. Add a line here whenever a unit states a new fact.
   home on Fridays and some other days (A1-12, A1-37). Works nine to five.
 - Worked as a waiter when he was young (his worst job, A2-44). Favourite film: an old
   Italian one. Most beautiful place: the beach where he met Una.
+- Una has a car (diesel). In Belgrade Una drives; Alberto rarely does, but drives outside
+  the city (fetches Desa from the village for the slava, B1-09; drives to Novi Sad to see
+  Jelena and is stopped by the police, no fine, B1-11).
+- Christmas: after the slava Alberto and Una fly to Italy to his parents; the flight is an
+  hour late, the airline loses their suitcase, Luka picks them up (B1-12).
 - Goes to the gym after work. Likes hiking. Afraid of dogs (A2-39). Supports no football team (A2-25). Goes to bed late.
 - Lives with Una in a new, small flat in the centre of Belgrade (A1-34, A1-39); the
   kitchen is old and ugly. Fifth floor (A2-23). Neighbour: Vesna, who lives above them.
@@ -62,6 +67,9 @@ contradict them. Add a line here whenever a unit states a new fact.
 - **Marko**: friend, programmer, works from home, short with short hair, funny.
   Girlfriend Ana; they live together. They move to a bigger flat with a terrace, fourth floor, no lift;
   Alberto helps carry; housewarming on Saturday, Alberto and Una give a lamp (B1-10).
+  The new building: number seven, on a corner, near a church and a park; the intercom is
+  broken. Moving day (B1-13 story *Selidba*): the van driver was an hour late, they carried
+  everything up on foot, the sofa barely went in and is now "a bit different".
 - **Ana**: Una's friend, a doctor (*lekarka*), works in the centre, blonde, has a red
   jacket and two brothers.
 - **Summer holiday** (A2-17): a week in Greece in July, by car, in an apartment near the
