@@ -16,6 +16,23 @@ export default defineConfig({
   define: {
     __APP_VERSION__: JSON.stringify(appVersion),
   },
+  build: {
+    // Lessons are split by level, apart from the engine, so a corrected lesson makes the
+    // phone download one level again and not the whole app.
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            {
+              test: /[\\/]content[\\/]units[\\/]/,
+              name: (id: string) => `lessons-${/([ab][12])-\d+\.json/.exec(id)?.[1] ?? 'other'}`,
+            },
+          ],
+        },
+      },
+    },
+    chunkSizeWarningLimit: 3000,
+  },
   plugins: [
     react(),
     VitePWA({
@@ -44,6 +61,8 @@ export default defineConfig({
         // Cache everything the app needs to run offline, including content JSON and the
         // audio index. The clips themselves (thousands of MP3s) are not precached: each
         // is cached when a lesson prefetches it or it is first played.
+        // A level's lessons are over Workbox's 2 MB default; without this the build fails.
+        maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,json,webmanifest}'],
         runtimeCaching: [
           {
@@ -54,7 +73,7 @@ export default defineConfig({
               // Safari asks for audio in byte ranges; serve those from the cached file.
               rangeRequests: true,
               cacheableResponse: { statuses: [200] },
-              expiration: { maxEntries: 20000 },
+              expiration: { maxEntries: 40000 },
             },
           },
         ],
