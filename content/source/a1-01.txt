@@ -95,7 +95,7 @@ ana: Ćao, vidimo se sutra! = Bye, see you tomorrow!
 you: Vidimo se! = See you!
 prodavacica: Prijatno! = Goodbye, have a nice day!
 you: Hvala, doviđenja! = Thanks, goodbye!
-dragan: Dobro veče! = Good evening!
+nenad: Dobro veče! = Good evening!
 you: Dobro veče! = Good evening!
 una: Laku noć! = Good night!
 you: Laku noć! = Good night!
@@ -151,7 +151,7 @@ q: 8 pm. You arrive at Una's parents'. You say: -> Dobro veče! | Laku noć! | D
 note: *Laku noć* is for leaving or going to bed, not for arriving.
 s listen: Dobro veče! = Good evening!
 s tiles: Dobar dan! = Hello! (good afternoon)
-say gordana: Dobro veče! = Good evening! -> Dobro veče! | Ćao! | Dobro jutro!
+say lidija: Dobro veče! = Good evening! -> Dobro veče! | Ćao! | Dobro jutro!
 note: With Una's parents, the polite greeting.
 match: dan = day; jutro = morning; veče = evening; noć = night
 
@@ -231,7 +231,7 @@ roleplay: Your turn: get through the day
 + Hvala, doviđenja! -> n6
 + Doviđenja! -> n6
 - Laku noć! :: Leaving a shop in the daytime: *Doviđenja*.
-@n6 dragan: Dobro veče! = Good evening!
+@n6 nenad: Dobro veče! = Good evening!
 - Ćao! :: With Una's father, be polite: *Dobro veče*.
 - Laku noć! :: You're arriving: *Dobro veče*. *Laku noć* is for leaving.
 + Dobro veče! -> n7
@@ -244,6 +244,6 @@ say marko: Ćao! Vidimo se kasnije? = Hi! See you later? -> Da! Ćao! | Doviđen
 s type: Dobro veče! = Good evening!
 s tiles: Zdravo, Una! Dobro jutro! || Ćao, Una! Dobro jutro! = Hi, Una! Good morning!
 s listen: Vidimo se sutra, Ana! = See you tomorrow, Ana!
-say gordana: Doviđenja! = Goodbye! -> Doviđenja! | Dobro jutro! | Dobar dan!
-do: Gordana says goodbye after lunch. Reply politely.
+say lidija: Doviđenja! = Goodbye! -> Doviđenja! | Dobro jutro! | Dobar dan!
+do: Lidija says goodbye after lunch. Reply politely.
 s type-en: Ne, hvala. = No, thanks / No thanks / No, thank you

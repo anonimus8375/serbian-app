@@ -129,7 +129,7 @@ s listen: Bila jednom jedna princeza. = Once upon a time there was a princess.
 s pick: Živela je preko sedam gora i sedam mora. = She lived over seven mountains and seven seas.
 s type: Bio jednom jedan car. = Once upon a time there was an emperor.
 s tiles-en: Car je imao tri sina i jednu kćer. = The emperor had three sons and one daughter.
-say desa: Hoćeš li bajku ili vesti? = Do you want a fairy tale or the news? -> Bajku! Dosta mi je vesti. | Bajka! Dosta mi je vesti. | Radio.
+say duda: Hoćeš li bajku ili vesti? = Do you want a fairy tale or the news? -> Bajku! Dosta mi je vesti. | Bajka! Dosta mi je vesti. | Radio.
 s listen: Bio jednom jedan stari dvorac. = Once upon a time there was an old castle.
 s type-en: Bila jednom jedna princeza. = Once upon a time there was a princess / There was once a princess / Once there was a princess
 match: bio jednom = once there was (m); bila jednom = once there was (f); bajka = fairy tale; sedam gora = seven mountains; sedam mora = seven seas; kći = daughter
@@ -141,7 +141,7 @@ s listen: Zla veštica živi u kuli. = The wicked witch lives in the tower.
 s pick: Zmaj čuva zlatnu jabuku. = The dragon guards the golden apple.
 s type: Junak ima čarobni mač. = The hero has a magic sword.
 s tiles-en: Car je bio zao, a carica dobra. = The emperor was wicked, and the empress was good.
-say nikola: Ko je junak tvoje bajke? = Who's the hero of your fairy tale? -> Princeza! Zmaj samo hoće da jede. | Princezu! Zmaj samo hoće da jede. | Bajka.
+say tara: Ko je junak tvoje bajke? = Who's the hero of your fairy tale? -> Princeza! Zmaj samo hoće da jede. | Princezu! Zmaj samo hoće da jede. | Bajka.
 s listen: Spasi me od zmaja! = Save me from the dragon!
 s type-en: Zla veštica živi u kuli. = The wicked witch lives in the tower / The evil witch lives in the tower / A wicked witch lives in the tower / The wicked witch lives in a tower
 match: junak = hero; hrabri = brave (m); zla = wicked (f); zao = wicked (m); spasao = saved (m); spasi = save!
@@ -170,11 +170,11 @@ s type-en: Junak ima čarobni mač. = The hero has a magic sword / The hero's go
 match: mačem = with a sword; dvorcu = castle (location); zmaju = dragon (dative); zmaja = dragon (object); čarobni = magic (m); čarobna = magic (f)
 
 ## lesson Songs your in-laws sing [parts]
-s listen: Gordana peva pesmu o caru i devojci. = Gordana's singing a song about an emperor and a girl.
+s listen: Lidija peva pesmu o caru i devojci. = Lidija's singing a song about an emperor and a girl.
 grammar: tale-openings
 s tiles: Svaka pesma ima svoju bajku. = Every song has a fairy tale of its own.
 s pick: "Zlatna moja, zlatna…" Šta to Zoran peva? = "My golden one, my golden one…" What's that Zoran's singing?
-say gordana: Znaš li ovu pesmu, Alberto? = Do you know this song, Alberto? -> Ne znam reči, ali pevam! | Ne zna reči, ali peva! | Bajka.
+say lidija: Znaš li ovu pesmu, Alberto? = Do you know this song, Alberto? -> Ne znam reči, ali pevam! | Ne zna reči, ali peva! | Bajka.
 s listen: Stare pesme pričaju bajke. = Old songs tell fairy tales.
 s type: Znam ovu pesmu! = I know this song!
 s type-en: Svaka pesma ima svoju bajku. = Every song has its own fairy tale / Every song has a fairy tale of its own / Each song has its own fairy tale
@@ -223,11 +223,11 @@ s listen: Mač je težak. = The sword's heavy.
 s pick: Jedna zlatna jabuka, tri sina. = One golden apple, three sons.
 s listen: Spasao sam mačku sa drveta. = I rescued a cat from a tree.
 s pick: Zao čovek nema prijatelja. = A wicked man has no friends.
-s listen: Hrabri Nikola ide kod zubara. = Brave Nikola's going to the dentist.
+s listen: Hrabra Tara ide kod zubara. = Brave Tara's going to the dentist.
 s pick: Nije ona zla, samo je umorna. = She isn't wicked, she's just tired.
 s listen: Bajke nisu samo za decu. = Fairy tales aren't only for children.
-s pick: Ispričaj nam bajku, bako! = Tell us a fairy tale, Granny!
-s listen: Desina rakija je čarobna! = Desa's rakija's magic!
+s pick: Ispričaj nam bajku, baba! = Tell us a fairy tale, Granny!
+s listen: Dudina rakija je čarobna! = Duda's rakija's magic!
 s tiles: Princeza živi u kuli, a radi od kuće. = The princess lives in a tower, and works from home.
 s pick: Spasi poslednji komad torte za mene! = Save the last piece of cake for me!
 s listen: Posadi zrno, zalij ga i čekaj. = Plant the seed, water it and wait.
@@ -245,27 +245,27 @@ s listen: Kad naraste, biće programer. = When he grows up, he'll be a programme
 s pick: Iz zrna naraste drvo. = From a seed grows a tree.
 
 ## story Bajka za laku noć
-talk: Desa tells a bedtime tale
-desa: Bio jednom jedan car, i imao je tri sina. = Once upon a time there was an emperor, and he had three sons.
-desa: Jednog dana reče car: "Ko mi donese najveće bogatstvo, dobija dvorac." = One day the emperor said: "Whoever brings me the greatest treasure gets the castle."
-nikola: Uvek tri sina… = Always three sons…
-desa: Ćuti! Prvi ode preko sedam gora i donese zlato. = Quiet! The first went over seven mountains and brought gold.
-desa: Drugi ode preko sedam mora i donese čarobni mač. = The second went over seven seas and brought a magic sword.
+talk: Duda tells a bedtime tale
+duda: Bio jednom jedan car, i imao je tri sina. = Once upon a time there was an emperor, and he had three sons.
+duda: Jednog dana reče car: "Ko mi donese najveće bogatstvo, dobija dvorac." = One day the emperor said: "Whoever brings me the greatest treasure gets the castle."
+tara: Uvek tri sina… = Always three sons…
+duda: Ćuti! Prvi ode preko sedam gora i donese zlato. = Quiet! The first went over seven mountains and brought gold.
+duda: Drugi ode preko sedam mora i donese čarobni mač. = The second went over seven seas and brought a magic sword.
 you: A treći? = And the third?
-desa: Treći, idući kroz šumu, srete jednu staru ženu. = The third, walking through the forest, met an old woman.
-desa: Bila je gladna, a on joj dade svoj hleb. = She was hungry, and he gave her his bread.
-desa: "Kad budeš gladan," reče ona, "posadi ovo." I dade mu jedno zrno. = "When you're hungry," she said, "plant this." And she gave him one seed.
+duda: Treći, idući kroz šumu, srete jednu staru ženu. = The third, walking through the forest, met an old woman.
+duda: Bila je gladna, a on joj dade svoj hleb. = She was hungry, and he gave her his bread.
+duda: "Kad budeš gladan," reče ona, "posadi ovo." I dade mu jedno zrno. = "When you're hungry," she said, "plant this." And she gave him one seed.
 una: I šta je doneo caru? = And what did he bring the emperor?
-desa: Zrno! Svi se smejahu. Dođe zima, dođe glad… = The seed! Everybody laughed. Winter came, hunger came…
-desa: Zlato se ne jede, ni mač. A iz zrna naraste žito za ceo grad. = You can't eat gold, or a sword. But from the seed grew wheat for the whole town.
+duda: Zrno! Svi se smejahu. Dođe zima, dođe glad… = The seed! Everybody laughed. Winter came, hunger came…
+duda: Zlato se ne jede, ni mač. A iz zrna naraste žito za ceo grad. = You can't eat gold, or a sword. But from the seed grew wheat for the whole town.
 you: I živeli su srećno do kraja života. = And they lived happily ever after.
-desa: I siti! To je važnije. A sad, laku noć. = And with full stomachs! That's more important. And now, good night.
+duda: I siti! To je važnije. A sad, laku noć. = And with full stomachs! That's more important. And now, good night.
 
 qe: What does the emperor ask for? -> The greatest treasure | A magic sword | A golden apple
 qe: Who does the third son help? -> An old woman in the forest | A dragon | His brothers
 qe: Why was the seed the best gift? -> It fed the whole town | It was made of gold | It was magic and could talk
-say nikola: Uvek tri sina! = Always three sons! -> Ćuti i slušaj, brate! | Ćutiš i slušaš, brate! | Dva.
-say desa: Šta je najveće bogatstvo, sine? = What's the greatest treasure, son? -> Dobro srce, bako. I hleb! | Dobar srce, bako. I hleb! | Mač.
+say tara: Uvek tri sina! = Always three sons! -> Ćuti i slušaj, Tara! | Ćutiš i slušaš, Tara! | Dva.
+say duda: Šta je najveće bogatstvo, sine? = What's the greatest treasure, son? -> Dobro srce, baba. I hleb! | Dobar srce, baba. I hleb! | Mač.
 s listen: Bio jednom jedan car, i imao je tri sina. = Once upon a time there was an emperor, and he had three sons.
 s pick: A sad, laku noć. = And now, good night.
 s listen: Kad budeš gladan, posadi ovo. = When you're hungry, plant this.

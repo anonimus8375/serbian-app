@@ -4,7 +4,7 @@
  "section": 2,
  "title": "Doneću ti",
  "titleEn": "Bring, take, fetch, drive",
- "situation": "Tomorrow is the family slava at Gordana and Dragan's. Una sorts out who fetches granny Desa from the village, who carries what, and who drives everyone home.",
+ "situation": "Tomorrow is the family slava at Lidija and Nenad's. Una sorts out who fetches granny Duda from the village, who carries what, and who drives everyone home.",
  "reviewed": false,
  "glossary": {
   "nositi": {
@@ -218,7 +218,7 @@
     },
     {
      "type": "tip",
-     "text": "By car, people say the same: *Odvešću te kući.* (I'll drive you home.) *Idem po baku* = I'm going to fetch granny."
+     "text": "By car, people say the same: *Odvešću te kući.* (I'll drive you home.) *Idem po babu* = I'm going to fetch granny."
     }
    ]
   }
@@ -237,8 +237,8 @@
      "lines": [
       {
        "speaker": "una",
-       "text": "Sutra je slava kod mojih. Možeš li da odeš po baku Desu?",
-       "translation": "Tomorrow's the slava at my parents'. Can you go and fetch granny Desa?"
+       "text": "Sutra je slava kod mojih. Možeš li da odeš po babu Dudu?",
+       "translation": "Tomorrow's the slava at my parents'. Can you go and fetch granny Duda?"
       },
       {
        "speaker": "you",
@@ -267,7 +267,7 @@
       },
       {
        "speaker": "una",
-       "text": "Ne, oni dolaze sami. Ali posle slave odvedi baku kući.",
+       "text": "Ne, oni dolaze sami. Ali posle slave odvedi babu kući.",
        "translation": "No, they're coming on their own. But after the slava take granny home."
       },
       {
@@ -287,14 +287,14 @@
      "id": "e2",
      "reviewed": false,
      "type": "choice",
-     "question": "Who fetches granny Desa?",
+     "question": "Who fetches granny Duda?",
      "optionsLang": "en",
      "options": [
-      "Dragan",
-      "Alberto, in the morning",
-      "Una"
+      "Nenad",
+      "Una",
+      "Alberto, in the morning"
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e3",
@@ -303,22 +303,22 @@
      "question": "Who's making the cakes?",
      "optionsLang": "en",
      "options": [
+      "Lidija",
       "Una",
-      "Gordana",
-      "Granny Desa"
+      "Granny Duda"
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e4",
      "reviewed": false,
      "type": "dialogue",
      "speaker": "una",
-     "line": "Možeš li da odeš po baku?",
+     "line": "Možeš li da odeš po babu?",
      "translation": "Can you go and fetch granny?",
      "options": [
       "Mogu, doneću je ujutru.",
-      "Baka.",
+      "Baba.",
       "Mogu, pokupiću je ujutru."
      ],
      "correct": 2
@@ -341,15 +341,15 @@
      "id": "e6",
      "reviewed": false,
      "type": "fill",
-     "text": "___ baku kući posle ručka.",
+     "text": "___ babu kući posle ručka.",
      "translation": "Take granny home after lunch.",
      "accepted": [
       "Odvedi"
      ],
      "options": [
       "Donesi",
-      "Odvedi",
-      "Odnesi"
+      "Odnesi",
+      "Odvedi"
      ]
     },
     {
@@ -397,8 +397,8 @@
       "Šta nosiš?"
      ],
      "distractors": [
-      "ću",
-      "spavaj"
+      "doneli",
+      "imaju"
      ],
      "grammar": "bring-take"
     },
@@ -520,8 +520,8 @@
       "Doneću ti kafu."
      ],
      "distractors": [
-      "platim",
-      "uzimao"
+      "pomažem",
+      "sedmog"
      ],
      "grammar": "bring-take"
     },
@@ -574,7 +574,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Šta ste doneli?",
      "translation": "What have you brought?",
      "options": [
@@ -644,8 +644,8 @@
       "Dovedi i Unu!"
      ],
      "distractors": [
-      "ponedeljkom",
-      "pij"
+      "siva",
+      "platite"
      ],
      "grammar": "bring-people"
     },
@@ -653,7 +653,7 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Dovešću baku do podne.",
+     "text": "Dovešću babu do podne.",
      "translation": "I'll bring granny by noon.",
      "answer": "type"
     },
@@ -674,14 +674,14 @@
      "id": "e4",
      "reviewed": false,
      "type": "fill",
-     "text": "___ i Nikolu sutra!",
-     "translation": "Bring Nikola tomorrow too!",
+     "text": "___ i Taru sutra!",
+     "translation": "Bring Tara tomorrow too!",
      "accepted": [
       "Dovedi"
      ],
      "options": [
-      "Dovedi",
       "Odnesi",
+      "Dovedi",
       "Donesi"
      ],
      "grammar": "bring-people"
@@ -770,8 +770,8 @@
       "Odvešću te kući."
      ],
      "distractors": [
-      "ma",
-      "nemojte"
+      "telefon",
+      "živi"
      ],
      "grammar": "bring-people"
     },
@@ -779,7 +779,7 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Odvedi baku kući posle slave.",
+     "text": "Odvedi babu kući posle slave.",
      "translation": "Take granny home after the slava.",
      "answer": "type"
     },
@@ -787,13 +787,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan je odveo Nikolu na utakmicu.",
-     "translation": "Dragan took Nikola to the match.",
+     "text": "Nenad je odveo Taru na utakmicu.",
+     "translation": "Nenad took Tara to the match.",
      "answer": "pick",
      "options": [
-      "Kod mojih je uvek puno ljudi.",
-      "Dragan je odveo Nikolu na utakmicu.",
-      "Usput."
+      "Nenad je odveo Taru na utakmicu.",
+      "Idem po babu u selo.",
+      "Kad treba da je pokupiš?"
      ]
     },
     {
@@ -803,7 +803,7 @@
      "direction": "to-sr",
      "prompt": "I'll take granny home.",
      "accepted": [
-      "Odvešću baku kući."
+      "Odvešću babu kući."
      ]
     },
     {
@@ -894,8 +894,8 @@
       "Pokupiću te u osam."
      ],
      "distractors": [
-      "kolima",
-      "boli"
+      "iznosim",
+      "minuta"
      ],
      "grammar": "bring-people"
     },
@@ -1014,11 +1014,11 @@
      "direction": "to-sr",
      "prompt": "I'm going to fetch granny from the village.",
      "accepted": [
-      "Idem po baku u selo."
+      "Idem po babu u selo."
      ],
      "distractors": [
-      "srce",
-      "ponovo"
+      "dete",
+      "banana"
      ]
     },
     {
@@ -1057,7 +1057,7 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Posle slave odvešću baku kući.",
+     "prompt": "Posle slave odvešću babu kući.",
      "accepted": [
       "After the slava I'll take granny home."
      ],
@@ -1093,7 +1093,7 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-en",
-     "prompt": "Idem po baku.",
+     "prompt": "Idem po babu.",
      "accepted": [
       "I'm going to fetch granny",
       "I'm going to get granny"
@@ -1159,7 +1159,7 @@
      "translation": "I left the box downstairs.",
      "answer": "pick",
      "options": [
-      "Idem po baku u selo.",
+      "Idem po babu u selo.",
       "Kutiju sam ostavio dole.",
       "Pokupiću te."
      ]
@@ -1180,7 +1180,7 @@
      "translation": "Give me the box, I'll take it.",
      "answer": "pick",
      "options": [
-      "Idem po baku u selo.",
+      "Idem po babu u selo.",
       "Šta nosiš?",
       "Daj mi kutiju, ja ću je odneti."
      ]
@@ -1210,7 +1210,7 @@
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Odveo sam baku kući.",
+     "text": "Odveo sam babu kući.",
      "translation": "I took granny home.",
      "answer": "type"
     },
@@ -1352,13 +1352,13 @@
      "id": "e11",
      "reviewed": false,
      "type": "listen",
-     "text": "Možeš li da pokupiš Nikolu?",
-     "translation": "Can you pick up Nikola?",
+     "text": "Možeš li da pokupiš Taru?",
+     "translation": "Can you pick up Tara?",
      "answer": "pick",
      "options": [
-      "Možeš li da pokupiš Nikolu?",
-      "Usput.",
-      "Kutiju sam ostavio dole."
+      "Možeš li da pokupiš Taru?",
+      "Marko i Ana dolaze sami.",
+      "Doveo sam i Marka, nadam se da je u redu."
      ]
     },
     {
@@ -1419,7 +1419,7 @@
      "nodes": {
       "n1": {
        "speaker": "una",
-       "line": "Možeš li da odeš po baku?",
+       "line": "Možeš li da odeš po babu?",
        "translation": "Can you go and fetch granny?",
        "replies": [
         {
@@ -1431,7 +1431,7 @@
          "next": "n2"
         },
         {
-         "text": "Doneću baku.",
+         "text": "Doneću babu.",
          "next": null,
          "wrong": "Granny isn't a thing to carry: *dovešću je*, *pokupiću je*."
         }
@@ -1479,7 +1479,7 @@
       },
       "n4": {
        "speaker": "una",
-       "line": "Oni dolaze sami. Posle odvedi baku kući.",
+       "line": "Oni dolaze sami. Posle odvedi babu kući.",
        "translation": "They're coming on their own. Afterwards take granny home.",
        "replies": [
         {
@@ -1491,7 +1491,7 @@
          "next": null
         },
         {
-         "text": "Odnesi baku kući.",
+         "text": "Odnesi babu kući.",
          "next": null,
          "wrong": "People are taken, not carried: *odvedi*, *odvešću*."
         }
@@ -1504,13 +1504,13 @@
      "id": "e2",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Sine, šta nosiš?",
      "translation": "Son, what are you carrying?",
      "options": [
       "Nositi.",
-      "Vino za slavu, bako.",
-      "Vino, bako, odnesi ga."
+      "Vino za slavu, baba.",
+      "Vino, baba, odnesi ga."
      ],
      "correct": 1
     },
@@ -1534,8 +1534,8 @@
       "Odnesi kese u kuhinju."
      ],
      "distractors": [
-      "petkom",
-      "došao"
+      "manje",
+      "žao"
      ]
     },
     {
@@ -1587,7 +1587,7 @@
      "options": [
       "Stavi sve u kese.",
       "Odneo sam tvoj ranac u sobu.",
-      "Odveo sam baku kući."
+      "Odveo sam babu kući."
      ]
     },
     {

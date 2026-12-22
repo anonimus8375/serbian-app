@@ -357,7 +357,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Dakle? Kako vam se dopala predstava?",
        "translation": "So? How did you like the play?"
       },
@@ -367,14 +367,14 @@
        "translation": "Moving! I was left speechless."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Ja sam ostao bez pauze. Tri sata!",
        "translation": "I was left without a break. Three hours!"
       },
       {
-       "speaker": "gordana",
-       "text": "Dragane! Sara je bila divna.",
-       "translation": "Dragan! Sara was wonderful."
+       "speaker": "lidija",
+       "text": "Nenade! Sara je bila divna.",
+       "translation": "Nenad! Sara was wonderful."
       },
       {
        "speaker": "sara",
@@ -397,12 +397,12 @@
        "translation": "And the plot? Who killed the king?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Niko! Kralj je otišao na more. Savremena umetnost!",
        "translation": "Nobody! The king went to the seaside. Contemporary art!"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "O ukusima se ne raspravlja. Ali ja volim klasike.",
        "translation": "There's no accounting for taste. But I love the classics."
       },
@@ -467,7 +467,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Kako ti se dopala predstava?",
      "translation": "How did you like the play?",
      "options": [
@@ -481,15 +481,15 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Ja to ne razumem. To je umetnost?!",
      "translation": "I don't understand it. That's art?!",
      "options": [
-      "O ukusima se ne raspravlja, Dragane.",
       "Slika.",
-      "O ukusima se ne raspravlja, Dragan."
+      "O ukusima se ne raspravlja, Nenad.",
+      "O ukusima se ne raspravlja, Nenade."
      ],
-     "correct": 0
+     "correct": 2
     },
     {
      "id": "e7",
@@ -556,8 +556,8 @@
       "Ta pesma me ostavlja bez reči."
      ],
      "distractors": [
-      "neki",
-      "dođem"
+      "smejte",
+      "dala"
      ],
      "grammar": "talking-culture"
     },
@@ -690,8 +690,8 @@
       "Ko igra glavnu ulogu?"
      ],
      "distractors": [
-      "projekat",
-      "putarina"
+      "kupila",
+      "vodio"
      ],
      "grammar": "book-genitive"
     },
@@ -820,8 +820,8 @@
       "Čitam roman o staroj porodici."
      ],
      "distractors": [
-      "maline",
-      "petka"
+      "mlada",
+      "prešao"
      ],
      "grammar": "book-genitive"
     },
@@ -952,8 +952,8 @@
       "Idemo na izložbu u petak."
      ],
      "distractors": [
-      "bojim",
-      "prenesem"
+      "koliku",
+      "želiš"
      ],
      "grammar": "talking-culture"
     },
@@ -1085,8 +1085,8 @@
       "To je najpoznatiji roman Ive Andrića."
      ],
      "distractors": [
-      "san",
-      "sad"
+      "preterao",
+      "stavi"
      ],
      "grammar": "book-genitive"
     },
@@ -1094,7 +1094,7 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Moja baka voli romane Ive Andrića.",
+     "text": "Moja baba voli romane Ive Andrića.",
      "translation": "My granny loves Ivo Andrić's novels.",
      "answer": "type"
     },
@@ -1102,13 +1102,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan voli stare klasike.",
-     "translation": "Dragan loves the old classics.",
+     "text": "Nenad voli stare klasike.",
+     "translation": "Nenad loves the old classics.",
      "answer": "pick",
      "options": [
-      "Dragan voli stare klasike.",
-      "Zaplet tog romana je lud.",
-      "Na izložbi je bila samo jedna slika."
+      "Nenad voli stare klasike.",
+      "Zaplet je slab.",
+      "Ovaj roman ima petsto strana!"
      ]
     },
     {
@@ -1139,7 +1139,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Voliš li ti poeziju, Alberto?",
      "translation": "Do you like poetry, Alberto?",
      "options": [
@@ -1219,8 +1219,8 @@
       "O ukusima se ne raspravlja."
      ],
      "distractors": [
-      "romane",
-      "hrana"
+      "zauzeta",
+      "svima"
      ],
      "grammar": "talking-culture"
     },
@@ -1266,7 +1266,7 @@
      ],
      "distractors": [
       "stage",
-      "desa's"
+      "duda's"
      ]
     },
     {
@@ -1754,7 +1754,7 @@
      "answer": "pick",
      "options": [
       "Ovaj umetnik je umro mlad.",
-      "Moja baka voli romane Ive Andrića.",
+      "Moja baba voli romane Ive Andrića.",
       "Idemo na izložbu."
      ]
     },
@@ -1762,8 +1762,8 @@
      "id": "e10",
      "reviewed": false,
      "type": "listen",
-     "text": "Desina pita je umetnost!",
-     "translation": "Desa's pie is art!",
+     "text": "Dudina pita je umetnost!",
+     "translation": "Duda's pie is art!",
      "answer": "type"
     }
    ]

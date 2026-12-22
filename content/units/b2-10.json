@@ -4,7 +4,7 @@
  "section": 2,
  "title": "Da bar…",
  "titleEn": "If only…",
- "situation": "A box of old photos on Gordana's table. Una with two front teeth missing, Nikola on a sledge, and everyone suddenly nostalgic.",
+ "situation": "A box of old photos on Lidija's table. Una with two front teeth missing, Tara on a sledge, and everyone suddenly nostalgic.",
  "reviewed": false,
  "glossary": {
   "da bar": {
@@ -257,6 +257,10 @@
   "krenem": {
    "en": "(that) I set off",
    "vocab": "krenuti"
+  },
+  "bacila": {
+   "en": "threw (away) (woman)",
+   "vocab": "baciti"
   }
  },
  "glossaryEn": {
@@ -327,6 +331,10 @@
     },
     {
      "type": "tip",
+     "text": "Short forms go between the two words: *Da sam bar tu! Da je bar petak!*"
+    },
+    {
+     "type": "tip",
      "text": "*Kamo sreće!* is a one-breath answer: \"I wish!\" *Jesi li na odmoru? Kamo sreće!*"
     }
    ]
@@ -391,7 +399,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "Pogledajte šta sam našla! Naš stari album.",
        "translation": "Look what I found! Our old album."
       },
@@ -406,28 +414,28 @@
        "translation": "What a pity you've got two teeth missing in this picture!"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "A ovo sam ja na sankama. Kakva zima je bila!",
        "translation": "And this is me on the sledge. What a winter that was!"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Pravili smo i sneška belića. Da bar opet padne sneg!",
        "translation": "We made a snowman too. If only it would snow again!"
       },
       {
-       "speaker": "gordana",
-       "text": "Una je bila mirna, a Nikola nevaljao.",
-       "translation": "Una was calm, and Nikola was naughty."
+       "speaker": "lidija",
+       "text": "Una je bila mirna, a Tara nevaljala.",
+       "translation": "Una was calm, and Tara was naughty."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Ja?! Ona je sakrila moj sladoled!",
        "translation": "Me?! She hid my ice cream!"
       },
       {
        "speaker": "una",
-       "text": "A ti si bacio moju lutku sa terase!",
+       "text": "A ti si bacila moju lutku sa terase!",
        "translation": "And you threw my doll off the terrace!"
       },
       {
@@ -441,12 +449,12 @@
        "translation": "If only we had a time machine, so I could see you!"
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "Kako je sve to proletelo…",
        "translation": "How it's all flown by…"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Vreme prolazi, ali nema veze. Imamo uspomene.",
        "translation": "Time goes by, but never mind. We've got the memories."
       },
@@ -456,36 +464,36 @@
        "translation": "Dad, are you crying?"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Kamo sreće! To je od luka.",
        "translation": "I wish! It's the onions."
       }
      ],
-     "instruction": "The album at Gordana's"
+     "instruction": "The album at Lidija's"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "choice",
-     "question": "Who was the naughty one, according to Gordana?",
+     "question": "Who was the naughty one, according to Lidija?",
      "optionsLang": "en",
      "options": [
+      "Una",
       "Alberto",
-      "Nikola",
-      "Una"
+      "Tara"
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "What did Nikola do to Una's doll?",
+     "question": "What did Tara do to Una's doll?",
      "optionsLang": "en",
      "options": [
-      "He lost it at the playground",
-      "He hid it",
-      "He threw it off the terrace"
+      "She hid it",
+      "She lost it at the playground",
+      "She threw it off the terrace"
      ],
      "correct": 2
     },
@@ -506,7 +514,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Jesi li na odmoru?",
      "translation": "Are you on holiday?",
      "options": [
@@ -595,8 +603,8 @@
       "Da bar imam više vremena!"
      ],
      "distractors": [
-      "gledala",
-      "miliona"
+      "dvanaestog",
+      "proverim"
      ],
      "grammar": "if-only"
     },
@@ -636,7 +644,7 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Da bar je danas petak!",
+     "prompt": "Da je bar danas petak!",
      "accepted": [
       "If only it were Friday today!"
      ],
@@ -723,8 +731,8 @@
       "Šteta što nisi došao."
      ],
      "distractors": [
-      "zaboraviti",
-      "firmu"
+      "me",
+      "potkrovlje"
      ],
      "grammar": "pity-that"
     },
@@ -853,8 +861,8 @@
       "Žao mi je što te nisam poslušao."
      ],
      "distractors": [
-      "odlučimo",
-      "mokri"
+      "dunav",
+      "smejali"
      ],
      "grammar": "pity-that"
     },
@@ -981,8 +989,8 @@
       "Da bar dođe leto!"
      ],
      "distractors": [
-      "predomisliš",
-      "posao"
+      "dugujem",
+      "gotov"
      ],
      "grammar": "if-only"
     },
@@ -1035,7 +1043,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Sutra imam ispit.",
      "translation": "I've got an exam tomorrow.",
      "options": [
@@ -1109,8 +1117,8 @@
       "U mom detinjstvu nije bilo telefona."
      ],
      "distractors": [
-      "lekarka",
-      "biciklom"
+      "zvao",
+      "zvuči"
      ],
      "grammar": "pity-that"
     },
@@ -1163,7 +1171,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Kakvo je bilo tvoje detinjstvo?",
      "translation": "What was your childhood like?",
      "options": [
@@ -1238,8 +1246,8 @@
       "Pusti prošlost, živi sad."
      ],
      "distractors": [
-      "osamdeset",
-      "detektivu"
+      "svečano",
+      "pokazao"
      ],
      "grammar": "if-only"
     },
@@ -1480,8 +1488,8 @@
       "Hajde da igramo žmurke!"
      ],
      "distractors": [
-      "prestao",
-      "spremam"
+      "dodaj",
+      "sebe"
      ]
     },
     {
@@ -1787,7 +1795,7 @@
      },
      {
       "speaker": "una",
-      "text": "Da bar sam tu sa tobom!",
+      "text": "Da sam bar tu sa tobom!",
       "translation": "If only I were there with you!"
      },
      {
@@ -1812,13 +1820,13 @@
      },
      {
       "speaker": "you",
-      "text": "Da je stigao na taj voz, oženio bi se njom. Zvala se Desa.",
-      "translation": "If he'd caught that train, he'd have married her. Her name was Desa."
+      "text": "Da je stigao na taj voz, oženio bi se njom. Zvala se Duda.",
+      "translation": "If he'd caught that train, he'd have married her. Her name was Duda."
      },
      {
       "speaker": "una",
-      "text": "Alberto… Pa i baka se zove Desa!",
-      "translation": "Alberto… But Granny's name is Desa too!"
+      "text": "Alberto… Pa i baba se zove Duda!",
+      "translation": "Alberto… But Granny's name is Duda too!"
      },
      {
       "speaker": "you",
@@ -1866,11 +1874,11 @@
     "question": "What does the old man's story have to do with Una?",
     "optionsLang": "en",
     "options": [
-     "He knows Dragan",
-     "He's Miloš's grandfather",
-     "The girl may be her granny"
+     "The girl may be her granny",
+     "He knows Nenad",
+     "He's Miloš's grandfather"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "e5",
@@ -1891,7 +1899,7 @@
     "reviewed": false,
     "type": "dialogue",
     "speaker": "una",
-    "line": "Da bar sam tu sa tobom!",
+    "line": "Da sam bar tu sa tobom!",
     "translation": "If only I were there with you!",
     "options": [
      "Stanica.",
@@ -1939,8 +1947,8 @@
      "Uzmi mu broj telefona!"
     ],
     "distractors": [
-     "idete",
-     "srećan"
+     "umro",
+     "odustaj"
     ]
    },
    {

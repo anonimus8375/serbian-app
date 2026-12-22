@@ -284,8 +284,8 @@
        "en": "I'm thirty-two."
       },
       {
-       "sr": "Nikola ima dvadeset godina.",
-       "en": "Nikola is twenty."
+       "sr": "Tara ima dvadeset dve godine.",
+       "en": "Tara is twenty-two."
       }
      ]
     }
@@ -305,23 +305,23 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Danas je moj rođendan!",
        "translation": "Today is my birthday!"
       },
       {
        "speaker": "you",
-       "text": "Srećan rođendan, Nikola!",
-       "translation": "Happy birthday, Nikola!"
+       "text": "Srećan rođendan, Tara!",
+       "translation": "Happy birthday, Tara!"
       },
       {
-       "speaker": "nikola",
-       "text": "Hvala! Imam dvadeset godina.",
-       "translation": "Thanks! I'm twenty."
+       "speaker": "tara",
+       "text": "Hvala! Imam dvadeset dve godine.",
+       "translation": "Thanks! I'm twenty-two."
       },
       {
        "speaker": "you",
-       "text": "Ozbiljno? Ti si mlad!",
+       "text": "Ozbiljno? Ti si mlada!",
        "translation": "Seriously? You're young!"
       },
       {
@@ -335,7 +335,7 @@
        "translation": "You know, Una! I'm thirty-two."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Ti si stariji! A Una?",
        "translation": "You're older! And Una?"
       },
@@ -345,28 +345,28 @@
        "translation": "I'm younger!"
       },
       {
-       "speaker": "nikola",
-       "text": "A baka? Koliko ima godina?",
+       "speaker": "tara",
+       "text": "A baba? Koliko ima godina?",
        "translation": "And grandma? How old is she?"
       },
       {
-       "speaker": "gordana",
-       "text": "Baka ima osamdeset pet godina.",
+       "speaker": "lidija",
+       "text": "Baba ima osamdeset pet godina.",
        "translation": "Grandma is eighty-five."
       }
      ],
-     "instruction": "A family birthday: the little cousin asks questions"
+     "instruction": "A family birthday: Tara asks questions"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "choice",
-     "question": "How old is Nikola today?",
+     "question": "How old is Tara today?",
      "optionsLang": "en",
      "options": [
-      "32",
       "12",
-      "20"
+      "32",
+      "22"
      ],
      "correct": 2
     },
@@ -387,7 +387,7 @@
      "id": "e4",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Danas je moj rođendan!",
      "translation": "Today is my birthday!",
      "options": [
@@ -522,9 +522,9 @@
      "translation": "Five, six, seven.",
      "answer": "pick",
      "options": [
+      "Ona ima dvadeset pet godina.",
       "Pet, šest, sedam.",
-      "Imam sedamdeset godina? Ne!",
-      "Imam dva brata i dve sestre."
+      "Broj sedam."
      ]
     },
     {
@@ -543,9 +543,9 @@
      "translation": "Eight, nine, ten.",
      "answer": "pick",
      "options": [
-      "Imam sedamdeset godina? Ne!",
       "Osam, devet, deset.",
-      "Moj broj? Šezdeset četiri, devedeset."
+      "Imam trideset dve godine.",
+      "Koliko godina ima tvoj brat?"
      ]
     },
     {
@@ -558,8 +558,8 @@
       "Imam dve sestre."
      ],
      "distractors": [
-      "jedan",
-      "prodavačica"
+      "kasnije",
+      "vi"
      ],
      "grammar": "numbers"
     },
@@ -655,9 +655,9 @@
      "translation": "Ten, eleven, twelve.",
      "answer": "pick",
      "options": [
-      "Koliko imaš godina?",
-      "Imam četrdeset godina.",
-      "Deset, jedanaest, dvanaest."
+      "Deset, jedanaest, dvanaest.",
+      "Imam sedamdeset godina? Ne!",
+      "Kad je tvoj rođendan?"
      ]
     },
     {
@@ -676,9 +676,9 @@
      "translation": "Fifteen.",
      "answer": "pick",
      "options": [
+      "Petnaest.",
       "Sto godina!",
-      "Baka nije stara, mlada je!",
-      "Petnaest."
+      "Imam dva brata i dve sestre."
      ]
     },
     {
@@ -711,8 +711,8 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola ima dvadeset godina.",
-     "translation": "Nikola is twenty.",
+     "text": "Tara ima dvadeset dve godine.",
+     "translation": "Tara is twenty-two.",
      "answer": "type"
     },
     {
@@ -725,7 +725,7 @@
       "Moja rođaka ima petnaest godina."
      ],
      "distractors": [
-      "težak",
+      "može",
       "sina"
      ]
     },
@@ -811,9 +811,9 @@
      "translation": "Thirty-five.",
      "answer": "pick",
      "options": [
-      "Moja rođaka ima petnaest godina.",
+      "Moj brat je mlađi.",
       "Trideset pet.",
-      "Moj broj? Šezdeset četiri, devedeset."
+      "Danas je moj rođendan."
      ]
     },
     {
@@ -832,9 +832,9 @@
      "translation": "Fifty-six.",
      "answer": "pick",
      "options": [
-      "Trideset pet.",
-      "Pedeset šest.",
-      "Ko je stariji?"
+      "Moj broj? Šezdeset četiri, devedeset.",
+      "Pedeset, četrdeset, trideset.",
+      "Pedeset šest."
      ]
     },
     {
@@ -881,8 +881,8 @@
       "Sto godina!"
      ],
      "distractors": [
-      "ponovi",
-      "odlično"
+      "ne",
+      "stric"
      ]
     },
     {
@@ -914,8 +914,8 @@
       "Koliko imaš godina?"
      ],
      "distractors": [
-      "mlađa",
-      "stara"
+      "šef",
+      "moj"
      ],
      "grammar": "godina"
     },
@@ -935,9 +935,9 @@
      "translation": "I'm thirty-two.",
      "answer": "pick",
      "options": [
+      "Osam, devet, deset.",
       "Imam trideset dve godine.",
-      "Nikola ima dvadeset godina.",
-      "Moj otac ima šezdeset godina."
+      "Šezdeset devet."
      ]
     },
     {
@@ -990,7 +990,7 @@
       "How old is your brother?"
      ],
      "distractors": [
-      "she's",
+      "but",
       "i'm"
      ]
     },
@@ -998,7 +998,7 @@
      "id": "e8",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Koliko imaš godina?",
      "translation": "How old are you?",
      "options": [
@@ -1061,8 +1061,8 @@
       "Ti si stariji."
      ],
      "distractors": [
-      "seriju",
-      "ovo"
+      "prijatelj",
+      "dan"
      ]
     },
     {
@@ -1077,13 +1077,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Moj brat je mlađi.",
-     "translation": "My brother is younger.",
+     "text": "Moj brat je mlad.",
+     "translation": "My brother is young.",
      "answer": "pick",
      "options": [
-      "Danas je moj rođendan.",
-      "Baka nije stara, mlada je!",
-      "Moj brat je mlađi."
+      "Moj brat je mlad.",
+      "Petnaest.",
+      "Ti si stariji."
      ]
     },
     {
@@ -1121,7 +1121,7 @@
      "direction": "to-sr",
      "prompt": "Grandma is old, but she's great.",
      "accepted": [
-      "Baka je stara, ali je super."
+      "Baba je stara, ali je super."
      ]
     },
     {
@@ -1129,21 +1129,21 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Nikola je mlad.",
+     "prompt": "Tara je mlada.",
      "accepted": [
-      "Nikola is young."
+      "Tara is young."
      ],
      "distractors": [
-      "are",
-      "but"
+      "ninety",
+      "one"
      ]
     },
     {
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Una je starija, Nikola je mlađi.",
-     "translation": "Una is older, Nikola is younger.",
+     "text": "Una je starija, Tara je mlađa.",
+     "translation": "Una is older, Tara is younger.",
      "answer": "type"
     },
     {
@@ -1202,8 +1202,8 @@
       "Srećan rođendan!"
      ],
      "distractors": [
-      "blizu",
-      "psa"
+      "ovde",
+      "jedanaest"
      ]
     },
     {
@@ -1223,8 +1223,8 @@
      "answer": "pick",
      "options": [
       "Danas je moj rođendan.",
-      "Moj broj? Šezdeset četiri, devedeset.",
-      "Šezdeset devet."
+      "Sto godina!",
+      "Trinaest."
      ]
     },
     {
@@ -1256,7 +1256,7 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Baka ima sto godina? Ne, osamdeset pet!",
+     "prompt": "Baba ima sto godina? Ne, osamdeset pet!",
      "accepted": [
       "Is grandma a hundred? No, eighty-five!"
      ],
@@ -1269,7 +1269,7 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Srećan rođendan, baka!",
+     "text": "Srećan rođendan, baba!",
      "translation": "Happy birthday, grandma!",
      "answer": "type"
     },
@@ -1326,9 +1326,9 @@
      "translation": "Fifty, forty, thirty.",
      "answer": "pick",
      "options": [
-      "Ti si stariji.",
-      "Trideset pet.",
-      "Pedeset, četrdeset, trideset."
+      "Una je mlađa.",
+      "Pedeset, četrdeset, trideset.",
+      "Četrdeset dva."
      ]
     },
     {
@@ -1341,8 +1341,8 @@
       "Jedanaest i četiri."
      ],
      "distractors": [
-      "spava",
-      "otac"
+      "stan",
+      "koja"
      ]
     },
     {
@@ -1378,7 +1378,7 @@
      "answer": "pick",
      "options": [
       "Broj jedanaest.",
-      "Kad je tvoj rođendan?",
+      "Tara je mlada.",
       "Kad ti je rođendan, Una?"
      ]
     },
@@ -1400,22 +1400,30 @@
       "Ana je mlada."
      ],
      "distractors": [
-      "tri",
-      "muzika"
+      "veče",
+      "tamo"
      ]
     },
     {
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Baka nije stara, mlada je!",
+     "text": "Baba nije stara, mlada je!",
      "translation": "Grandma isn't old, she's young!",
      "answer": "pick",
      "options": [
-      "Baka nije stara, mlada je!",
-      "Pet, šest, sedam.",
-      "Srećan rođendan!"
+      "Baba nije stara, mlada je!",
+      "Šest, sedam, osam, devet.",
+      "Kad ti je rođendan, Una?"
      ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj brat je mlađi.",
+     "translation": "My brother is younger.",
+     "answer": "type"
     }
    ]
   },
@@ -1432,12 +1440,12 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Danas je moj rođendan!",
        "translation": "Today is my birthday!",
        "replies": [
         {
-         "text": "Srećan rođendan, Nikola!",
+         "text": "Srećan rođendan, Tara!",
          "next": "n2"
         },
         {
@@ -1445,34 +1453,34 @@
          "next": "n2"
         },
         {
-         "text": "Dobro jutro, Nikola!",
+         "text": "Dobro jutro, Tara!",
          "next": null,
-         "wrong": "It's his birthday: *Srećan rođendan!*"
+         "wrong": "It's her birthday: *Srećan rođendan!*"
         }
        ]
       },
       "n2": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Hvala! A koliko ja imam godina?",
        "translation": "Thanks! And how old am I?",
        "replies": [
         {
-         "text": "Dvadeset?",
+         "text": "Dvadeset dve?",
          "next": "n3"
         },
         {
-         "text": "Imaš dvadeset godina?",
+         "text": "Imaš dvadeset dve godine?",
          "next": "n3"
         },
         {
-         "text": "Imaš dvadeset godine?",
+         "text": "Imaš dvadeset dve godina?",
          "next": null,
-         "wrong": "After 20: *godina*."
+         "wrong": "After 2, 3, 4: *godine*."
         }
        ]
       },
       "n3": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Tačno! A ti, koliko imaš godina?",
        "translation": "Right! And you, how old are you?",
        "replies": [
@@ -1493,12 +1501,12 @@
        ]
       },
       "n4": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Ti si stariji!",
        "translation": "You're older!",
        "replies": [
         {
-         "text": "Da, a ti si mlad!",
+         "text": "Da, a ti si mlada!",
          "next": null
         },
         {
@@ -1513,13 +1521,13 @@
        ]
       }
      },
-     "instruction": "Your turn: Nikola's birthday"
+     "instruction": "Your turn: Tara's birthday"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Koliko ima godina tvoj brat?",
      "translation": "How old is your brother?",
      "options": [
@@ -1549,8 +1557,8 @@
       "Broj sedam."
      ],
      "distractors": [
-      "kako",
-      "šezdeset"
+      "zajedno",
+      "bravo"
      ]
     },
     {
@@ -1582,8 +1590,8 @@
      "answer": "pick",
      "options": [
       "Šest, sedam, osam, devet.",
-      "Osam, devet, deset.",
-      "Jedanaest i četiri."
+      "Moj brat je mlađi.",
+      "Koliko imate godina?"
      ]
     },
     {
@@ -1602,9 +1610,9 @@
      "translation": "Thirteen, fifteen, twelve.",
      "answer": "pick",
      "options": [
-      "Trideset pet.",
+      "Moj otac ima šezdeset godina.",
       "Trinaest, petnaest, dvanaest.",
-      "Kad ti je rođendan, Una?"
+      "Sto godina!"
      ]
     },
     {

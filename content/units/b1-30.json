@@ -16,7 +16,8 @@
    "vocab": "zaprositi"
   },
   "vereni": {
-   "en": "engaged (plural) [adj]: vereni su = they're engaged"
+   "en": "engaged (plural): vereni su = they're engaged",
+   "vocab": "vereni"
   },
   "verili": {
    "en": "got engaged (plural): verili su se",
@@ -249,12 +250,12 @@
       },
       {
        "speaker": "vesna",
-       "text": "Alberto! Jesi li čuo? Navodno su se Marko i Ana verili!",
+       "text": "Alberto! Jeste li čuli? Navodno su se Marko i Ana verili!",
        "translation": "Alberto! Have you heard? Apparently Marko and Ana got engaged!"
       },
       {
        "speaker": "you",
-       "text": "Vesna… ko vam je to rekao?!",
+       "text": "Vesna… ko Vam je to rekao?!",
        "translation": "Vesna… who told you that?!"
       }
      ],
@@ -293,7 +294,7 @@
      "question": "Who already knows?",
      "optionsLang": "en",
      "options": [
-      "Gordana",
+      "Lidija",
       "Nobody",
       "Vesna, somehow"
      ],
@@ -387,8 +388,8 @@
       "Jesi li čuo za Marka?"
      ],
      "distractors": [
-      "zovemo",
-      "radio"
+      "te",
+      "ovog"
      ],
      "grammar": "gossip"
     },
@@ -510,8 +511,8 @@
       "Navodno se zabavljaju."
      ],
      "distractors": [
-      "tamo",
-      "obala"
+      "prolaza",
+      "padaće"
      ],
      "grammar": "gossip"
     },
@@ -527,13 +528,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola i Sara se zabavljaju već dugo.",
-     "translation": "Nikola and Sara have been going out for ages.",
+     "text": "Tara i Sara se zabavljaju već dugo.",
+     "translation": "Tara and Sara have been going out for ages.",
      "answer": "pick",
      "options": [
+      "Jesi li čuo za Marka?",
       "Ko ti je to rekao?",
-      "Marko i Ana su vereni već nedelju dana.",
-      "Nikola i Sara se zabavljaju već dugo."
+      "Tara i Sara se zabavljaju već dugo."
      ]
     },
     {
@@ -634,8 +635,8 @@
       "Vereni su!"
      ],
      "distractors": [
-      "kutija",
-      "stižemo"
+      "starija",
+      "dečko"
      ],
      "grammar": "gossip"
     },
@@ -757,8 +758,8 @@
       "Ona je trudna!"
      ],
      "distractors": [
-      "pumpi",
-      "priče"
+      "slažu",
+      "vic"
      ],
      "grammar": "gossip"
     },
@@ -880,8 +881,8 @@
       "Nemoj nikom da kažeš."
      ],
      "distractors": [
-      "odnela",
-      "jedite"
+      "ručka",
+      "ulici"
      ],
      "grammar": "secrets"
     },
@@ -1001,11 +1002,11 @@
      "direction": "to-sr",
      "prompt": "Who told you that?",
      "accepted": [
-      "Ko vam je to rekao?"
+      "Ko Vam je to rekao?"
      ],
      "distractors": [
-      "bašta",
-      "kojoj"
+      "frizera",
+      "dvesta"
      ],
      "grammar": "gossip"
     },
@@ -1168,7 +1169,7 @@
      "answer": "pick",
      "options": [
       "Beba je mala i lepa.",
-      "Ko vam je to rekao?",
+      "Ko Vam je to rekao?",
       "Zajedno smo već tri godine."
      ]
     },
@@ -1240,7 +1241,7 @@
      "options": [
       "Pokazala mi je slike.",
       "Kažu da se zabavljaju.",
-      "Nikola i Sara se zabavljaju već dugo."
+      "Tara i Sara se zabavljaju već dugo."
      ]
     },
     {
@@ -1318,13 +1319,13 @@
      "id": "e9",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola se zabavlja sa Sarom.",
-     "translation": "Nikola's going out with Sara.",
+     "text": "Tara se zabavlja sa Sarom.",
+     "translation": "Tara's going out with Sara.",
      "answer": "pick",
      "options": [
-      "Vesna sve zna.",
-      "Nikola se zabavlja sa Sarom.",
-      "Nikola i Sara se zabavljaju već dugo."
+      "Razveli su se posle dvadeset godina.",
+      "Navodno je ona fina i pametna.",
+      "Tara se zabavlja sa Sarom."
      ]
     }
    ]
@@ -1375,7 +1376,7 @@
          "next": "n3"
         },
         {
-         "text": "Kakav peh!",
+         "text": "Kakav baksuz!",
          "next": null,
          "wrong": "It's great news! *Ma nemoj! Svaka čast!*"
         }
@@ -1403,11 +1404,11 @@
       },
       "n4": {
        "speaker": "vesna",
-       "line": "Jesi li čuo? Marko i Ana su se verili!",
+       "line": "Jeste li čuli? Marko i Ana su se verili!",
        "translation": "Have you heard? Marko and Ana got engaged!",
        "replies": [
         {
-         "text": "Vesna… ko vam je to rekao?!",
+         "text": "Vesna… ko Vam je to rekao?!",
          "next": null
         },
         {
@@ -1417,7 +1418,7 @@
         {
          "text": "Ko ti je to rekao?",
          "next": null,
-         "wrong": "To Vesna, *Vi*: *Ko vam je to rekao?*"
+         "wrong": "To Vesna, *Vi*: *Ko Vam je to rekao?*"
         }
        ]
       }
@@ -1432,11 +1433,11 @@
      "line": "Jesi li čuo? Verili smo se!",
      "translation": "Have you heard? We've got engaged!",
      "options": [
-      "Čestitam, brate! Kakav peh!",
-      "Prsten.",
-      "Čestitam, brate! Svaka čast!"
+      "Čestitam, brate! Svaka čast!",
+      "Čestitam, brate! Kakav baksuz!",
+      "Prsten."
      ],
-     "correct": 2
+     "correct": 0
     },
     {
      "id": "e3",
@@ -1458,8 +1459,8 @@
       "Kažu da se zabavljaju."
      ],
      "distractors": [
-      "užasno",
-      "vredan"
+      "zet",
+      "počinjem"
      ]
     },
     {

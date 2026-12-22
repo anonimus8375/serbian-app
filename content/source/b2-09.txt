@@ -1,6 +1,6 @@
 # b2-09 | Mora da je… | It must be…
 section: 2
-situation: Granny Desa's cake has vanished from the terrace. There are crumbs, there are four suspects, and there's one very small footprint.
+situation: Granny Duda's cake has vanished from the terrace. There are crumbs, there are four suspects, and there's one very small footprint.
 reviewed: no
 
 ## words
@@ -105,25 +105,25 @@ quietly = tiho
 
 ## lesson Who took the cake? [conversation]
 talk: The mystery on the terrace
-desa: Moj kolač je nestao! Bio je ovde, na terasi! = My cake has disappeared! It was here, on the terrace!
-nikola: Nije valjda! Ceo kolač? = Don't tell me! The whole cake?
+duda: Moj kolač je nestao! Bio je ovde, na terasi! = My cake has disappeared! It was here, on the terrace!
+tara: Nije valjda! Ceo kolač? = Don't tell me! The whole cake?
 you: Polako. Detektiv Alberto je ovde. Vidim mrvice. = Easy now. Detective Alberto is here. I can see crumbs.
 una: Mora da je bio gladan, taj lopov. = That thief must have been hungry.
-you: Nikola, tvoja majica je sumnjiva. Šta je ovo? = Nikola, your T-shirt is suspicious. What's this?
-nikola: Doručak! Nevin sam! Imam alibi, spavao sam. = Breakfast! I'm innocent! I have an alibi, I was asleep.
+you: Tara, tvoja majica je sumnjiva. Šta je ovo? = Tara, your T-shirt is suspicious. What's this?
+tara: Doručak! Nevina sam! Imam alibi, spavala sam. = Breakfast! I'm innocent! I have an alibi, I was asleep.
 una: Biće da je tata. On je na dijeti. = It's probably Dad. He's on a diet.
-dragan: Ja?! Ne može biti, ja sam bio u bašti! = Me?! It can't be, I was in the garden!
+nenad: Ja?! Ne može biti, ja sam bio u bašti! = Me?! It can't be, I was in the garden!
 you: Pretpostavljam da niko nije video lopova. = I suppose nobody saw the thief.
-desa: Čekaj, sine. Pogledaj ove tragove. = Wait, dear. Look at these tracks.
+duda: Čekaj, sine. Pogledaj ove tragove. = Wait, dear. Look at these tracks.
 you: Mali su… Izgleda da to nisu cipele. To je šapa! = They're small… It looks like those aren't shoes. It's a paw!
 una: I dlake! Sigurno je mačka! = And hairs! It must be the cat!
-nikola: Vidi je, spava ispod stola! A brkovi puni šećera! = Look at her, asleep under the table! And her whiskers full of sugar!
+tara: Vidi je, spava ispod stola! A brkovi puni šećera! = Look at her, asleep under the table! And her whiskers full of sugar!
 
 qe: What was the first clue? -> Crumbs | A shoe | A knife
-qe: What is Nikola's alibi? -> He was asleep | He was in the garden | He was at university
-qe: Who was the thief? -> The cat | Dragan | Nikola
+qe: What is Tara's alibi? -> She was asleep | She was in the garden | She was at university
+qe: Who was the thief? -> The cat | Nenad | Tara
 say una: Zašto Marko ne odgovara? = Why isn't Marko answering? -> Mora da spava. | Mora spavati je. | Telefon.
-say desa: Kolač je nestao! = The cake has disappeared! -> Nije valjda! | Nisam valjda! | Kolač.
+say duda: Kolač je nestao! = The cake has disappeared! -> Nije valjda! | Nisam valjda! | Kolač.
 fill: ___ da je zaboravio. = He must have forgotten. -> Mora | Moram | Moraš
 hint: deduction
 match: mrvice = crumbs; trag = clue; krivac = culprit; svedok = witness; lopov = thief; šapa = paw
@@ -159,7 +159,7 @@ s listen: Izgleda da je jedini svedok pas. = It looks like the only witness is t
 s pick: Očito nisi spavao. = You obviously haven't slept.
 s type: Izgleda da je nevin. = It looks like he's innocent.
 s tiles-en: Pratimo tragove do kuhinje. = We're following the tracks to the kitchen.
-say nikola: Gde je Sara? = Where's Sara? -> Izgleda da kasni. | Izgledam da kasni. | Sara.
+say tara: Gde je Sara? = Where's Sara? -> Izgleda da kasni. | Izgledam da kasni. | Sara.
 s listen: Izgleda da smo rešili slučaj. = It looks like we've solved the case.
 s type-en: Izgleda da pada kiša. = It looks like it's raining / It seems to be raining / Looks like it's raining
 match: tragove = tracks (object); svedok = witness; nevin = innocent (m); nevina = innocent (f); pratimo = we follow
@@ -183,7 +183,7 @@ s listen: Mora da je neko ušao tiho. = Somebody must have come in quietly.
 s pick: Na stolu su samo mrvice. = There are only crumbs on the table.
 s type: Moj telefon je nestao! = My phone's disappeared!
 s tiles-en: Tragovi su mali, to nije čovek. = The tracks are small, it isn't a person.
-say desa: Šta misliš, šta se desilo? = What do you think happened? -> Mora da je mačka ukrala meso. | Mora da mačka uzeti meso. | Meso.
+say duda: Šta misliš, šta se desilo? = What do you think happened? -> Mora da je mačka ukrala meso. | Mora da mačka uzeti meso. | Meso.
 s listen: Dlake su svuda po kauču. = There are hairs all over the couch.
 s type-en: Moj telefon je nestao! = My phone's disappeared! / My phone has disappeared! / My phone is gone!
 match: tragovi = tracks; dlake = hairs, fur; rep = tail; šape = paws; brkovi = whiskers
@@ -202,19 +202,19 @@ match: sumnjiv = suspicious (m); sumnjiva = suspicious (f); alibi = alibi; mrvic
 
 ## lesson Your turn: detective [your-turn]
 roleplay: Your turn: solve the case
-@n1 desa: Sine, meso je nestalo sa stola! = Dear, the meat's vanished from the table!
+@n1 duda: Sine, meso je nestalo sa stola! = Dear, the meat's vanished from the table!
 + Nije valjda! Ko je bio u kuhinji? -> n2
-+ Polako, bako. Mora da ima tragova. -> n2
++ Polako, baba. Mora da ima tragova. -> n2
 - Nisam valjda! :: *Nije valjda!* is the fixed phrase for surprise.
-@n2 dragan: Ja nisam! Ja sam na dijeti! = It wasn't me! I'm on a diet!
+@n2 nenad: Ja nisam! Ja sam na dijeti! = It wasn't me! I'm on a diet!
 + Pretpostavljam da imate alibi? -> n3
 + Zanimljivo. I malo sumnjivo… -> n3
-- Imaš alibi? :: To Dragan you say *Vi*: *Imate li alibi?*
+- Imaš alibi? :: To Nenad you say *Vi*: *Imate li alibi?*
 @n3 una: Vidi, na podu su mokri tragovi. = Look, there are wet tracks on the floor.
 + Izgleda da to nisu cipele. -> n4
 + Mora da je krivac mali. Jako mali. -> n4
 - Mora da krivac mali. :: Don't forget *je*: *Mora da je krivac mali.*
-@n4 nikola: Čujem nešto ispod stola… = I can hear something under the table…
+@n4 tara: Čujem nešto ispod stola… = I can hear something under the table…
 + Rešili smo slučaj: krivac je mačka! -> end
 + Tiho! Biće da je naš lopov tu. -> end
 - Biće mačka krivac. :: "It's probably" is *biće da*: *Biće da je mačka.*

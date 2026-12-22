@@ -4,16 +4,14 @@ situation: Marko makes a group chat for his party. In an hour there are ninety m
 reviewed: no
 
 ## words
-nzm = dunno (= ne znam) [phr]
-msm = I mean, I think (= mislim) [phr]
-nmg = I can't (= ne mogu) [phr]
-nmvz = never mind (= nema veze) [phr]
-jbg = oh well (= jebiga, medium) [phr]
-vrv = probably (= verovatno) [phr]
-fala = thanks (= hvala) [phr]
-ae = come on, let's (= ajde) [phr]
-sve pet = all good, everything's fine
-pozz = bye, cheers (= pozdrav) [phr]
+lokacija = location [n f]
+lokaciju ~ lokacija = location (object): pošalji mi lokaciju
+odgovori = answer! reply! (to a friend) [v pf odgovoriti]
+odgovaraš = you answer, reply [v impf odgovarati]
+prosledi = forward! (to a friend) [v pf proslediti]
+propušten = missed (masculine): propušten poziv = missed call [adj]
+na mreži = online
+nema frke = no worries, no problem (informal)
 grupa = group [n f]
 grupu ~ grupa = group (object)
 grupi ~ grupa = group (location)
@@ -52,16 +50,17 @@ nekim = some (instrumental) [adj neki]
 likom = guy (instrumental, slang) [n m lik]
 šalje ~ slati = sends
 glasovne = voice messages; voice (adj., plural) [adj glasovni]
+pritisnite ~ pritisnuti = press! (Vi, plural)
+propuštena ~ propušten = missed (after 2, 3, 4)
+poziva ~ poziv = call (after 2, 3, 4; genitive)
 
 ## english
-dunno = nzm / nzmm / pojma nemam
-i mean = msm / mislim
-never mind = nmvz / nema veze
-oh well = jbg / jebiga
-probably = vrv / verovatno
-thanks = fala / hvala
-all good = sve pet
-bye = pozz / pozdrav
+location = lokacija / lokaciju
+reply = odgovori
+forward = prosledi
+missed call = propušten poziv
+online = na mreži
+no worries = nema frke
 group = grupa / grupu / grupi
 chat = četa / četu
 voice message = glasovna poruka / glasovnu poruku
@@ -79,18 +78,17 @@ straws = slame
 glasses = čaše / naočare
 plastic = plastične / plastika
 
-## grammar text-codes | Nzm, msm, nmg | Reading a Serbian message
-| Written | Means | |
-| *nzm* | *ne znam* | dunno
-| *msm* | *mislim* | I think, I mean
-| *nmg* | *ne mogu* | I can't
-| *nmvz* | *nema veze* | never mind
-| *vrv* | *verovatno* | probably
-| *jbg* | *jebiga* | oh well (medium)
-| *ae* | *ajde* | come on
-| *fala, pozz* | *hvala, pozdrav* | thanks, bye
-- Nzm, pitaj Unu. = Dunno, ask Una.
+## grammar text-codes | Stižem! | Real messages are short
+| Message | |
+| *Stižem za pet minuta.* | I'll be there in five minutes.
+| *Javi kad stigneš.* | Let me know when you get there.
+| *Pošalji mi lokaciju.* | Send me your location.
+| *Nema frke.* | No worries.
+| *Važi, vidimo se!* | OK, see you!
+| *Bila si na mreži!* | You were online!
+- Nema frke, stižem! = No worries, I'm on my way!
 ! Most people type with no diacritics: *sta radis* for *šta radiš*, *cekam* for *čekam*. Your brain adds them after a week.
+! You'll see teenagers shorten words even more. Nobody expects it from you: whole words always look right.
 
 ## grammar text-tone | Ok. | Tone without a voice
 | Message | How it feels |
@@ -100,57 +98,57 @@ plastic = plastične / plastika
 | *DOLAZIŠ LI* | shouting
 | *Važiii :)* | very friendly
 - Zašto si stavila tačku? Ljutiš se? = Why did you put a full stop? Are you angry?
-! To Gordana write full sentences: *Dobar dan, Gordana! Stižemo u jedan. Pozdrav, Alberto.*
+! To Lidija write full sentences: *Dobar dan, Lidija! Stižemo u jedan. Pozdrav, Alberto.*
 
 ## lesson The party group [conversation]
 talk: Group chat "Žurka kod Marka"
 marko: Subota, devet uveče, kod mene! Ko dolazi? = Saturday, nine in the evening, at my place! Who's coming?
-nikola: Ja! Msm, vrv. Nzm za Saru. = Me! I mean, probably. Dunno about Sara.
+tara: Ja! Za Saru ne znam, ne odgovara na poruke. = Me! I don't know about Sara, she isn't answering messages.
 ana: Ja živim tu :) = I live here :)
-jelena: Nmg pre deset, radim. Jbg. = I can't before ten, I'm working. Oh well.
-marko: Nmvz, dođi kad možeš. = Never mind, come when you can.
+jelena: Ne mogu pre deset, radim. = I can't before ten, I'm working.
+marko: Nema frke, dođi kad možeš. = No worries, come when you can.
 una: Šta da ponesemo? = What should we bring?
-marko: Nzm. Led? Slame? Plastične čaše? = Dunno. Ice? Straws? Plastic cups?
-you: Mogu ja da ponesem led. = I can bring the ice.
+marko: Ne znam. Led? Slame? Plastične čaše? = Dunno. Ice? Straws? Plastic cups?
+you: Mogu ja da ponesem led. Pošalji mi lokaciju! = I can bring the ice. Send me the location!
 milos: Snimiću vam glasovnu! = I'll record you a voice message!
 una: Ne, piši! Tvoja glasovna traje deset minuta! = No, write! Your voice messages last ten minutes!
 milos: Ok. = OK.
 una: Jao, tačka. Uvredio se. = Oh no, a full stop. He's offended.
 you: Ko je poslao trideset stikera? = Who sent thirty stickers?
-nikola: Pozz! = Bye!
+tara: Ćao, vidimo se! = Bye, see you!
 
 qe: Who's definitely bringing the ice? -> Alberto | Jelena | Miloš
 qe: Why can't Jelena come early? -> She's working | She's ill | She's in Novi Sad
 qe: How does Una know Miloš is offended? -> He used a full stop | He left the group | He sent a sticker
-say nikola: Šta radiš? Ae na piće! = What are you doing? Come for a drink! -> Nmg, radim. Sutra? | Nzm, radim. Sutra ti! | Pozz.
-say marko: Izvini što nisam odgovorio. = Sorry I didn't reply. -> Nmvz, sve pet! | Nmg, sve pet! | Poruka.
-fill: ___ , pitaj Unu. = Dunno, ask Una. -> Nzm | Nmg | Pozz
+say tara: Šta radiš? Idemo na piće? = What are you doing? Shall we go for a drink? -> Ne mogu, radim. Sutra? | Ne može, radim. Sutra ti! | Piće.
+say marko: Izvini što nisam odgovorio. = Sorry I didn't reply. -> Nema frke! | Nema na mreži! | Poruka.
+fill: Pošalji mi ___ ! = Send me your location! -> lokaciju | lokacija | na mreži
 hint: text-codes
-match: nzm = dunno; nmg = I can't; nmvz = never mind; vrv = probably; msm = I mean; jbg = oh well
+match: lokacija = location; odgovori = reply!; prosledi = forward!; propušten = missed (m); na mreži = online; nema frke = no worries
 
-## lesson Short forms [parts]
-s pick: Nzm, pitaj Unu. = Dunno, ask Una.
+## lesson Short messages [parts]
+s tiles: Stižem za deset minuta, pošalji mi lokaciju. = I'll be there in ten minutes, send me the location.
 grammar: text-codes
-s pick: Nmg večeras, umoran sam. = I can't tonight, I'm tired.
-s pick: Vrv kasnim, počnite bez mene. = I'll probably be late, start without me.
-s tiles-en: Nmvz, vidimo se sutra. = Never mind, see you tomorrow.
-s tiles-en: Msm da je to dobra ideja. = I think it's a good idea.
-say jelena: Izvini, zaboravila sam! = Sorry, I forgot! -> Nmvz, sve pet! | Nzm, sve pet! | Fala, izvini!
-s pick: Fala puno, brate! = Thanks a lot, mate!
-s pick: Izgubili smo opet, jbg. = We lost again, oh well.
-match: nzm = dunno; nmg = I can't; nmvz = never mind; vrv = probably; fala = thanks; pozz = bye
+s listen: Imam propušten poziv od Lidije. = I've got a missed call from Lidija.
+s pick: Odgovori mi kad vidiš poruku. = Reply when you see the message.
+s type: Pošalji mi lokaciju. = Send me your location.
+s tiles-en: Javi kad stigneš kući. = Let me know when you get home.
+say jelena: Izvini, zaboravila sam! = Sorry, I forgot! -> Nema frke, vidimo se sutra. | Nema frke, vidi se sutra. | Poruka.
+s listen: Lokacija nije dobra, tu je reka! = The location's wrong, there's a river here!
+s type-en: Pošalji mi lokaciju. = Send me your location / Send me the location / Send me a location
+match: lokacija = location; lokaciju = location (object); odgovori = reply!; propušten = missed (m); prosledi = forward!
 
-## lesson All good [parts]
-s tiles: Sve pet, vidimo se u subotu. = All good, see you on Saturday.
+## lesson Are you online? [parts]
+s tiles: Bila si na mreži, a ne odgovaraš! = You were online, and you're not answering!
 grammar: text-codes
-s listen: Kako si? Sve pet? = How are you? All good?
-s pick: Ae, požuri, čekamo te! = Come on, hurry up, we're waiting for you!
-s type: Sve pet! = All good!
-s tiles-en: Ae na kafu posle posla? = Coffee after work?
-say marko: Jesi li stigao kući? = Did you get home? -> Jesam, sve pet. Pozz! | Jesi, sve pet. Pozz! | Kuća.
+s listen: Prosledi mi tu poruku. = Forward me that message.
+s pick: Zašto ne odgovaraš na poruke? = Why don't you answer messages?
+s type: Nema frke! = No worries!
+s tiles-en: Dva propuštena poziva, a on spava! = Two missed calls, and he's asleep!
+say marko: Jesi li stigao kući? = Did you get home? -> Jesam, sve je u redu. Laku noć! | Jesi, sve je u redu. Laku noć! | Kuća.
 s listen: Pošalji mi skrinšot. = Send me a screenshot.
-s type-en: Sve pet! = All good! / Everything's fine! / Everything's good! / All fine!
-match: sve pet = all good; ae = come on; pozz = bye; skrinšot = screenshot; smajli = smiley; lajk = thumbs up
+s type-en: Nema frke! = No worries! / No problem! / Don't worry about it!
+match: na mreži = online; odgovaraš = you reply; nema frke = no worries; skrinšot = screenshot; smajli = smiley; lajk = thumbs up
 
 ## lesson Voice messages [parts]
 s tiles: Snimi mi glasovnu, vozim. = Record me a voice message, I'm driving.
@@ -159,7 +157,7 @@ s listen: Tvoja glasovna traje šest minuta! = Your voice message is six minutes
 s pick: Ne mogu da slušam glasovnu na poslu. = I can't listen to a voice message at work.
 s type: Snimi glasovnu. = Record a voice message.
 s tiles-en: Hoćeš da snimim glasovnu ili da pišem? = Do you want me to record a voice message or write?
-say desa: Sine, kako da ti pošaljem glas? = Dear, how do I send you my voice? -> Pritisni dugme i pričaj, bako! | Pritisni dugme i pričam, bako! | Glas.
+say duda: Sine, kako da ti pošaljem glas? = Dear, how do I send you my voice? -> Pritisnite dugme i pričajte, baba! | Pritisnite dugme i pričam, baba! | Glas.
 s type-en: Snimi glasovnu. = Record a voice message / Send a voice message
 match: glasovna = voice (adj.); glasovnu = voice (object); snimi = record!; snimim = (that) I record; stiker = sticker
 
@@ -170,8 +168,8 @@ s listen: Dodaj Saru u grupu. = Add Sara to the group.
 s pick: Hoću da isključim ovu grupu, stalno zvoni. = I want to mute this group, it keeps ringing.
 s type: Ko je u grupi? = Who's in the group?
 s tiles-en: Naša grupa ima previše stikera. = Our group has too many stickers.
-say gordana: Kako da uđem u grupu? = How do I join the group? -> Ja ću Vas dodati, Gordana. | Ja ću Vama dodati, Gordana. | Grupa.
-s listen: Vidi, Nikola kuca… već pet minuta. = Look, Nikola's typing… for five minutes now.
+say lidija: Kako da uđem u grupu? = How do I join the group? -> Ja ću Vas dodati, Lidija. | Ja ću Vama dodati, Lidija. | Grupa.
+s listen: Vidi, Tara kuca… već pet minuta. = Look, Tara's typing… for five minutes now.
 s type-en: Ko je u grupi? = Who's in the group? / Who is in the group?
 match: grupa = group; grupu = group (object); grupi = group (location); četu = chat (location); stikera = stickers (genitive); isključim = (that) I mute
 
@@ -187,32 +185,32 @@ s listen: Na moju poruku je stigao samo lajk. = All I got for my message was a t
 s type-en: Zašto si stavila tačku? = Why did you put a full stop? / Why did you put a period? / Why did you use a full stop?
 match: tačka = full stop; tačku = full stop (object); velika slova = capital letters; seen = left on read; kuca = is typing; četa = chat (genitive)
 
-## lesson Writing to Gordana [parts]
-s tiles: Dobar dan, Gordana! Stižemo u jedan. = Hello, Gordana! We'll be there at one.
+## lesson Writing to Lidija [parts]
+s tiles: Dobar dan, Lidija! Stižemo u jedan. = Hello, Lidija! We'll be there at one.
 grammar: text-codes
 s listen: Hvala na pozivu, donosimo led. = Thanks for the invitation, we're bringing ice.
 s pick: Pozdrav svima, vidimo se u nedelju! = Greetings to everybody, see you on Sunday!
 s type: Hvala na pozivu! = Thanks for the invitation!
 s tiles-en: Izvinite, malo kasnimo, gužva je. = Sorry, we're a bit late, there's traffic.
-say gordana: Dolazite li u nedelju? = Are you coming on Sunday? -> Dolazimo! Hvala na pozivu. | Vrv, msm. Pozz. | Ok.
+say lidija: Dolazite li u nedelju? = Are you coming on Sunday? -> Dolazimo! Hvala na pozivu. | Dolazimo! Hvala na poziv. | Ok.
 s listen: Kupi slame i plastične čaše. = Buy straws and plastic cups.
 s type-en: Hvala na pozivu! = Thanks for the invitation! / Thank you for the invitation! / Thanks for inviting us!
 match: led = ice; leda = ice (genitive); slame = straws; čaše = glasses; plastične = plastic (f pl.)
 
 ## lesson Your turn: in the chat [your-turn]
 roleplay: Your turn: answer the group
-@n1 marko: Ae, ko kupuje led? = Come on, who's buying the ice?
-+ Ja, sve pet! -> n2
-+ Nmg, kasno radim. Una? -> n2
-- Pozz! :: That's "bye". He's still waiting for ice.
-@n2 nikola: Nzm šta da obučem… = Dunno what to wear…
-+ Nmvz, bre, žurka je! -> n3
+@n1 marko: Ko kupuje led? Niko ne odgovara! = Who's buying the ice? Nobody's answering!
++ Ja, nema frke! -> n2
++ Ne mogu, kasno radim. Una? -> n2
+- Laku noć! :: He's still waiting for ice. Answer: *Ja, nema frke!*
+@n2 tara: Ne znam šta da obučem… = I don't know what to wear…
++ Nije važno, žurka je! -> n3
 + Pošalji sliku! -> n3
-- OBUCI BILO ŠTA :: Capital letters are shouting. Try *Nmvz, bre!*
-@n3 gordana: Dobar dan, deco! Hoćete li u nedelju na ručak? = Hello, children! Would you like to come for lunch on Sunday?
-+ Dobar dan, Gordana! Dolazimo, hvala! -> n4
+- OBUCI BILO ŠTA :: Capital letters are shouting. Try *Nije važno, žurka je!*
+@n3 lidija: Dobar dan, deco! Hoćete li u nedelju na ručak? = Hello, children! Would you like to come for lunch on Sunday?
++ Dobar dan, Lidija! Dolazimo, hvala! -> n4
 + Hvala na pozivu! Stižemo u jedan. -> n4
-- Vrv, msm. Pozz! :: Not to Gordana! Whole words: *Dolazimo, hvala na pozivu!*
+- Ok. :: To Lidija that sounds cold. Try *Dolazimo, hvala na pozivu!*
 @n4 una: Ok. = OK.
 + Zašto tačka? Ljutiš se? -> end
 + Joj. Snimi glasovnu, šta je bilo? -> end
@@ -239,8 +237,10 @@ s pick: Samo velika slova, opet je ljut. = Only capital letters, he's angry agai
 s listen: Tačka na kraju je hladna. = A full stop at the end is cold.
 s tiles: Mogu li da isključim muziku? = Can I turn off the music?
 s listen: Da isključim svetlo? = Shall I turn off the light?
-s pick: Msm, nije loše. = I mean, it's not bad.
-s pick: Fala, vidimo se! = Thanks, see you!
+s pick: Odgovori joj, čeka te! = Answer her, she's waiting for you!
+s listen: Una je na mreži. = Una's online.
+s pick: Prosledi mi sliku, molim te. = Forward me the photo, please.
+s listen: Ništa ne odgovaraš, jesi li dobro? = You're not answering at all, are you OK?
 s listen: Telefon zvoni! = The phone's ringing!
 s pick: Zvoni, ko je sad? = There's the doorbell, who is it now?
 s listen: Šta donosimo, tortu ili vino? = What are we bringing, cake or wine?
@@ -255,17 +255,17 @@ s listen: Pričao je s nekim ljudima. = He was talking to some people.
 
 ## story Žurka kod Marka
 talk: Marko's flat, Saturday, 11 pm
-marko: Đe si, kume! 'Ajmo 'vamo! 'Oćeš pivo? = Hey, mate! Come on in! Do you want a beer?
-you: 'Oću! Evo ti leda. Jebote, koliko ljudi! = I do! Here's your ice. Bloody hell, so many people!
+marko: Đe si, kume! Ajmo vamo! Oćeš pivo? = Hey, mate! Come on in! Do you want a beer?
+you: Oću! Evo ti leda. Jebote, koliko ljudi! = I do! Here's your ice. Bloody hell, so many people!
 marko: Ma bre, zvao sam deset, došlo je četrdeset! = Oh man, I invited ten, forty came!
-nikola: E, matori, ova klopa je ludilo! = Hey, mate, this food's amazing!
+tara: E, brate, ova klopa je ludilo! = Hey, mate, this food's amazing!
 jelena: Alberto! Ček, ne čujem ništa. Buka je! = Alberto! Wait, I can't hear anything. It's so noisy!
 you: Kažem: gde je Una? = I'm saying: where's Una?
 jelena: Una? Znači, ona je, ono, na terasi. Sa nekim likom. = Una? So, she's, like, on the terrace. With some guy.
 you: S kojim likom?! = What guy?!
 marko: Kuliraj, bre! Dobar je lik, visok, baš ti je sličan… = Chill, man! He's a good guy, tall, looks a lot like you…
 una: Iznenađenje! Vidi ko je došao! = Surprise! Look who's here!
-luka: Burazer! 'Oćeš cugu? = Bro! Do you want a drink?
+luka: Burazer! Oćeš cugu? = Bro! Do you want a drink?
 you: Luka?! Zajebavaš me! Otkad pričaš srpski ovako?! = Luka?! You're kidding me! Since when do you speak Serbian like this?!
 luka: Marko mi šalje glasovne. Svaki dan! = Marko sends me voice messages. Every day!
 you: Majku mu, on priča brže od mene! = Damn it, he talks faster than me!
@@ -273,7 +273,7 @@ you: Majku mu, on priča brže od mene! = Damn it, he talks faster than me!
 qe: How many people came to the party? -> About forty | Ten | A hundred
 qe: Who's the "guy" on the terrace with Una? -> Alberto's brother Luka | Miloš | A stranger
 qe: How has Luka learned Serbian? -> From Marko's voice messages | At university | From a book
-say marko: 'Oćeš pivo? = Do you want a beer? -> 'Oću, daj 'vamo! | 'Oćeš, daj 'vamo! | Buka.
+say marko: Oćeš pivo? = Do you want a beer? -> Oću, daj vamo! | Oćeš, daj vamo! | Buka.
 say luka: Šta kažeš na moj srpski? = What do you say to my Serbian? -> Ludilo! Pričaš brže od mene! | Smor! Pričaš brže od mene! | Peron.
 s pick: Zvao sam deset, došlo je četrdeset! = I invited ten, forty came!
 s pick: Kuliraj, bre, dobar je lik! = Chill, man, he's a good guy!

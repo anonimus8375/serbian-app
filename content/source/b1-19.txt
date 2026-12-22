@@ -1,6 +1,6 @@
 # b1-19 | Šta da radim? | Asking for and giving advice
 section: 3
-situation: Nikola has failed an exam and wants to give up university. He comes to you for advice before he tells his parents.
+situation: Tara has failed an exam and wants to give up university. She comes to you for advice before she tells her parents.
 reviewed: no
 
 ## words
@@ -16,7 +16,7 @@ rešenje = solution [n n]
 opcija = option [n f]
 ispit = exam [n m]
 ispitu = exam (location): pao sam na ispitu = I failed the exam
-odustani = give up! [v pf odustati]: nemoj da odustaneš
+odustani = give up!: nemoj da odustaneš [v pf odustati]
 profesorom = professor (instrumental): sa profesorom
 razgovaraš = (that) you talk
 pokušaj = try! [v pf pokušati]
@@ -85,25 +85,25 @@ I'd miss = nedostajao bi mi / nedostajala bi mi
 | *Hvala na savetu.* | Thanks for the advice.
 ! *Savet* is countable: *jedan savet* (a piece of advice), *dva saveta*.
 
-## lesson Nikola's problem [conversation]
-talk: Nikola needs advice
-nikola: Alberto, treba mi savet. Pao sam na ispitu, opet. = Alberto, I need some advice. I failed the exam, again.
+## lesson Tara's problem [conversation]
+talk: Tara needs advice
+tara: Alberto, treba mi savet. Pala sam na ispitu, opet. = Alberto, I need some advice. I failed the exam, again.
 you: Žao mi je. Koji ispit? = I'm sorry. Which exam?
-nikola: Istorija. Mislim da ću da odustanem od fakulteta. = History. I think I'm going to give up university.
+tara: Istorija. Mislim da ću da odustanem od fakulteta. = History. I think I'm going to give up university.
 you: Polako. Šta kažu mama i tata? = Easy. What do Mum and Dad say?
-nikola: Ne znaju još. Šta da radim? = They don't know yet. What shall I do?
+tara: Ne znaju još. Šta da radim? = They don't know yet. What shall I do?
 you: Na tvom mestu, ja bih razgovarao sa profesorom. = If I were you, I'd talk to the professor.
-nikola: A roditelji? = And my parents?
+tara: A roditelji? = And my parents?
 you: Trebalo bi da im kažeš istinu. Bolje od tebe nego od Vesne! = You should tell them the truth. Better from you than from Vesna!
-nikola: U pravu si. Ali tata je studirao istoriju… biće ljut. = You're right. But Dad studied history… he'll be angry.
+tara: U pravu si. Ali tata je studirao istoriju… biće ljut. = You're right. But Dad studied history… he'll be angry.
 you: Poslušaj me: pokušaj ponovo. Nemoj da odustaneš. = Take my advice: try again. Don't give up.
-nikola: Hvala na savetu, brate. = Thanks for the advice, bro.
+tara: Hvala na savetu, brate. = Thanks for the advice, bro.
 
-qe: What's Nikola's problem? -> He failed an exam again | He lost his car | He broke up with someone
+qe: What's Tara's problem? -> She failed an exam again | She lost her car | She broke up with someone
 qe: What does Alberto advise first? -> Talk to the professor | Give up | Say nothing
-qe: Why is Nikola worried about Dragan? -> Dragan studied history | Dragan is a professor | Dragan needs the car
-say nikola: Šta da radim? = What shall I do? -> Na tvom mestu, ja bih razgovarao sa profesorom. | Na tvom mestu, ja sam razgovarao sa profesorom. | Ispit.
-say nikola: Hoću da odustanem. = I want to give up. -> Nemoj da odustaneš, pokušaj ponovo! | Nemoj, odustani! | Fakultet.
+qe: Why is Tara worried about Nenad? -> Nenad studied history | Nenad is a professor | Nenad needs the car
+say tara: Šta da radim? = What shall I do? -> Na tvom mestu, ja bih razgovarao sa profesorom. | Na tvom mestu, ja sam razgovarao sa profesorom. | Ispit.
+say tara: Hoću da odustanem. = I want to give up. -> Nemoj da odustaneš, pokušaj ponovo! | Nemoj, odustani! | Fakultet.
 fill: ___ bi da razgovaraš sa njim. = You should talk to him. -> Trebalo | Treba | Sam
 match: savet = advice; ispit = exam; rešenje = solution; odustani = give up; pokušaj = try
 
@@ -175,29 +175,29 @@ s listen: Poslušao sam tvoj savet. = I took your advice.
 s pick: To je dobro rešenje. = That's a good solution.
 s type: Hvala na savetu! = Thanks for the advice!
 s tiles-en: Imamo dve opcije. = We've got two options.
-say nikola: Hvala na savetu! = Thanks for the advice! -> Nema na čemu, javi kako je prošlo. | Nema na čemu, javiću juče. | Savet.
+say tara: Hvala na savetu! = Thanks for the advice! -> Nema na čemu, javi kako je prošlo. | Nema na čemu, javiću juče. | Savet.
 s listen: Uvek ima rešenja. = There's always a solution.
 s type-en: Hvala na savetu. = Thanks for the advice
 match: savetu = advice (location); rešenje = solution; opcija = option; nedostajao = would be missed (m)
 
-## lesson Your turn: advise Nikola [your-turn]
-roleplay: Your turn: give Nikola advice
-@n1 nikola: Pao sam na ispitu. Šta da radim? = I failed the exam. What shall I do?
+## lesson Your turn: advise Tara [your-turn]
+roleplay: Your turn: give Tara advice
+@n1 tara: Pala sam na ispitu. Šta da radim? = I failed the exam. What shall I do?
 + Na tvom mestu, ja bih razgovarao sa profesorom. -> n2
 + Polako. Trebalo bi da pokušaš ponovo. -> n2
-- Pao sam na ispitu. :: That's Nikola's line. Give advice: *Na tvom mestu…*
-@n2 nikola: Mislim da ću da odustanem. = I think I'll give up.
+- Pala sam na ispitu. :: That's Tara's line. Give advice: *Na tvom mestu…*
+@n2 tara: Mislim da ću da odustanem. = I think I'll give up.
 + Nemoj da odustaneš! -> n3
 + Poslušaj me: pokušaj ponovo. -> n3
 - Odustani! :: That's "give up!". You want *Nemoj da odustaneš!*
-@n3 nikola: Da kažem roditeljima? = Shall I tell my parents?
+@n3 tara: Da kažem roditeljima? = Shall I tell my parents?
 + Trebalo bi da im kažeš istinu. -> n4
 + Da, bolje od tebe nego od Vesne! -> n4
-- Treba da kažem. :: That's about you. To Nikola: *Trebalo bi da im kažeš.*
-@n4 nikola: Hvala na savetu, brate. = Thanks for the advice, bro.
+- Treba da kažem. :: That's about you. To Tara: *Trebalo bi da im kažeš.*
+@n4 tara: Hvala na savetu, brate. = Thanks for the advice, bro.
 + Nema na čemu. Javi kako je prošlo! -> end
 + Nema na čemu. Biće sve u redu. -> end
-- Hvala na savetu. :: He's thanking you: *Nema na čemu!*
+- Hvala na savetu. :: She's thanking you: *Nema na čemu!*
 
 say vesna: Šta da kuvam za ćerku? = What shall I cook for my daughter? -> Sarmu, naravno! | Sarmu, juče! | Ćerka.
 s type: Trebalo bi da odemo. = We ought to go.
@@ -224,7 +224,7 @@ s pick: Nije pametno da pričaš tako. = It's not wise to talk like that.
 s listen: Imam rešenje! = I've got a solution!
 s pick: Upozoravam vas, deco! = I'm warning you, kids!
 s listen: Nedostajao bi mi Beograd. = I'd miss Belgrade.
-s pick: Nedostajala bi mi baka Desa. = I'd miss granny Desa.
+s pick: Nedostajala bi mi baba Duda. = I'd miss granny Duda.
 s listen: Nema saveta za to. = There's no advice for that.
 s pick: Hvala na savetima, mnogo ste mi pomogli. = Thanks for all the advice, you've helped me a lot.
 s listen: Treba mi malo saveta. = I need a bit of advice.
@@ -245,7 +245,7 @@ s listen: Slažem se sa tobom. = I agree with you.
 s pick: Za sada je sve u redu. = Everything's fine for now.
 s listen: Una je učila nemački u školi. = Una learnt German at school.
 s pick: Učila je ceo dan. = She studied all day.
-s listen: Gordana se ljuti kad kasnimo. = Gordana gets cross when we're late.
+s listen: Lidija se ljuti kad kasnimo. = Lidija gets cross when we're late.
 s pick: Sutra ću da razgovaram sa njim. = I'll talk to him tomorrow.
 s listen: Bolje da ostaneš kod kuće. = You'd better stay at home.
 s pick: Možeš da ostaneš kod nas. = You can stay at ours.
@@ -267,8 +267,8 @@ s listen: Posle ispita idemo na pivo. = After the exam we're going for a beer.
 s pick: Imam još dva ispita. = I've got two more exams.
 s listen: Ostajem kod kuće večeras. = I'm staying at home tonight.
 s pick: Ne idem, ostajem. = I'm not going, I'm staying.
-s listen: Dragan se ljuti kad Nikola kasni. = Dragan gets cross when Nikola's late.
-s pick: Ne odustaj, Nikola! = Don't give up, Nikola!
+s listen: Nenad se ljuti kad Tara kasni. = Nenad gets cross when Tara's late.
+s pick: Ne odustaj, Tara! = Don't give up, Tara!
 s listen: Pokušao je tri puta. = He tried three times.
 s pick: Za ručak je pasta. = It's pasta for lunch.
 s listen: Pasta je na stolu! = The pasta's on the table!
@@ -285,17 +285,17 @@ you: Svaki dan bi zvala. = She'd ring every day.
 una: Jeli bismo picu svako veče! = We'd eat pizza every evening!
 you: Ne, kod mojih se jede pasta. Pica je za subotu. = No, at my parents' it's pasta. Pizza is for Saturday.
 una: A šta bi tebi nedostajalo iz Beograda? = And what would you miss from Belgrade?
-you: Nedostajala bi mi baka Desa, i njena rakija. I Vesna, malo. = I'd miss granny Desa, and her rakija. And Vesna, a bit.
+you: Nedostajala bi mi baba Duda, i njena rakija. I Vesna, malo. = I'd miss granny Duda, and her rakija. And Vesna, a bit.
 una: Samo malo? = Only a bit?
 you: Dobro, mnogo. A tebi? = OK, a lot. And you?
 una: Meni bi nedostajalo sve. Znaš šta? Dobro nam je ovde. = I'd miss everything. You know what? We're fine here.
 you: Slažem se. Bar za sada. = I agree. For now, at least.
 
-qe: Who would cry every day? -> Una's mum | Vesna | Desa
-qe: What would Alberto miss? -> Granny Desa and her rakija, and Vesna | Nothing | The traffic
-qe: What do they decide? -> They're happy in Belgrade, for now | They'll move to Italy | They'll ask Gordana
+qe: Who would cry every day? -> Una's mum | Vesna | Duda
+qe: What would Alberto miss? -> Granny Duda and her rakija, and Vesna | Nothing | The traffic
+qe: What do they decide? -> They're happy in Belgrade, for now | They'll move to Italy | They'll ask Lidija
 say una: Šta bi bilo kad bismo živeli u Italiji? = What would happen if we lived in Italy? -> Ti bi učila italijanski! | Ti si učila italijanski! | Italija.
-say una: Šta bi ti nedostajalo? = What would you miss? -> Nedostajala bi mi baka Desa. | Nedostajao bi mi baka Desa. | Baka.
+say una: Šta bi ti nedostajalo? = What would you miss? -> Nedostajala bi mi baba Duda. | Nedostajao bi mi baba Duda. | Baba.
 say una: Dobro nam je ovde. = We're fine here. -> Slažem se. Bar za sada. | Dobro nam je juče. | Ovde.
 aspect: Svaki dan bi ___. = She'd ring every day. -> *zvala | pozvala :: Every day, repeated: *zvala*.
 s listen: Kad bismo živeli u Italiji, jeli bismo picu. = If we lived in Italy, we'd eat pizza.

@@ -4,7 +4,7 @@
  "section": 4,
  "title": "Šta da mu kupim?",
  "titleEn": "To me, to him: dative pronouns",
- "situation": "New Year presents for the family (in Serbia presents come at New Year): what does Dragan like, what does Gordana need, and is anyone bored of the shopping?",
+ "situation": "New Year presents for the family (in Serbia presents come at New Year): what does Nenad like, what does Lidija need, and is anyone bored of the shopping?",
  "reviewed": false,
  "glossary": {
   "mu": {
@@ -116,6 +116,10 @@
   "pitaću": {
    "en": "I'll ask",
    "vocab": "pitati"
+  },
+  "izgubila": {
+   "en": "lost (woman)",
+   "vocab": "izgubiti"
   }
  },
  "glossaryEn": {
@@ -321,8 +325,8 @@
      "lines": [
       {
        "speaker": "you",
-       "text": "Šta da kupim Draganu?",
-       "translation": "What shall I buy Dragan?"
+       "text": "Šta da kupim Nenadu?",
+       "translation": "What shall I buy Nenad?"
       },
       {
        "speaker": "una",
@@ -341,13 +345,13 @@
       },
       {
        "speaker": "you",
-       "text": "Kupiću joj torbu. A Nikola?",
-       "translation": "I'll buy her a bag. And Nikola?"
+       "text": "Kupiću joj torbu. A Tara?",
+       "translation": "I'll buy her a bag. And Tara?"
       },
       {
        "speaker": "una",
-       "text": "Nikoli treba punjač, opet ga je izgubio.",
-       "translation": "Nikola needs a charger, he's lost his again."
+       "text": "Tari treba punjač, opet ga je izgubila.",
+       "translation": "Tara needs a charger, she's lost hers again."
       },
       {
        "speaker": "you",
@@ -366,13 +370,13 @@
       },
       {
        "speaker": "una",
-       "text": "Još samo baka! Šta da joj kupimo?",
+       "text": "Još samo baba! Šta da joj kupimo?",
        "translation": "Just granny left! What shall we buy her?"
       },
       {
        "speaker": "you",
-       "text": "Ne znam. Pitaću Gordanu i javiću ti.",
-       "translation": "I don't know. I'll ask Gordana and let you know."
+       "text": "Ne znam. Pitaću Lidiju i javiću ti.",
+       "translation": "I don't know. I'll ask Lidija and let you know."
       }
      ],
      "instruction": "Shopping for New Year presents with Una"
@@ -381,7 +385,7 @@
      "id": "e2",
      "reviewed": false,
      "type": "choice",
-     "question": "What will Alberto buy Gordana?",
+     "question": "What will Alberto buy Lidija?",
      "optionsLang": "en",
      "options": [
       "A charger",
@@ -394,14 +398,14 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "Why does Nikola need a charger?",
+     "question": "Why does Tara need a charger?",
      "optionsLang": "en",
      "options": [
+      "She lost hers again",
       "It's broken",
-      "He has none",
-      "He lost his again"
+      "She has none"
      ],
-     "correct": 2
+     "correct": 0
     },
     {
      "id": "e4",
@@ -489,8 +493,8 @@
       "Daj mi telefon."
      ],
      "distractors": [
-      "ostaćemo",
-      "kratka"
+      "student",
+      "jezik"
      ],
      "grammar": "dative-pron"
     },
@@ -613,8 +617,8 @@
       "Šta da mu kupim?"
      ],
      "distractors": [
-      "buduća",
-      "bilo"
+      "po",
+      "pa"
      ],
      "grammar": "dative-pron"
     },
@@ -756,8 +760,8 @@
       "Javiću vam."
      ],
      "distractors": [
-      "niko",
-      "drag"
+      "osećaš",
+      "video"
      ],
      "grammar": "dative-pron"
     },
@@ -810,7 +814,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Šta da vam kuvam?",
      "translation": "What shall I cook for you?",
      "options": [
@@ -880,8 +884,8 @@
       "Sviđa mu se istorija."
      ],
      "distractors": [
-      "spremam",
-      "ljudi"
+      "isto",
+      "cena"
      ],
      "grammar": "why-svida"
     },
@@ -1003,8 +1007,8 @@
       "Dosadno mi je."
      ],
      "distractors": [
-      "nego",
-      "od"
+      "moramo",
+      "pročitao"
      ],
      "grammar": "why-svida"
     },
@@ -1131,8 +1135,8 @@
       "Meni se sviđa, a tebi?"
      ],
      "distractors": [
-      "završi",
-      "ponovi"
+      "rekla",
+      "papuče"
      ],
      "grammar": "long-short"
     },
@@ -1515,8 +1519,8 @@
       },
       "n3": {
        "speaker": "una",
-       "line": "A Nikola? Opet je izgubio punjač.",
-       "translation": "And Nikola? He's lost his charger again.",
+       "line": "A Tara? Opet je izgubila punjač.",
+       "translation": "And Tara? She's lost her charger again.",
        "replies": [
         {
          "text": "Onda mu treba punjač!",
@@ -1529,7 +1533,7 @@
         {
          "text": "Treba joj punjač.",
          "next": null,
-         "wrong": "Nikola: *mu*."
+         "wrong": "Tara: *mu*."
         }
        ]
       },
@@ -1560,7 +1564,7 @@
      "id": "e2",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Šta da kupim Uni?",
      "translation": "What should I buy Una?",
      "options": [
@@ -1590,8 +1594,8 @@
       "Šta da im kupimo?"
      ],
      "distractors": [
-      "veče",
-      "čija"
+      "planina",
+      "nikad"
      ]
     },
     {

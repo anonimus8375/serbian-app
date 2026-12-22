@@ -1,6 +1,6 @@
 # a1-28 | Slobodno vreme | Free time
 section: 4
-situation: Nikola asks what you do in your free time; you compare sports, going out and how often you do things.
+situation: Tara asks what you do in your free time; you compare sports, going out and how often you do things.
 reviewed: no
 
 ## words
@@ -75,22 +75,22 @@ They usually go before the verb or at the start: *Često izlazimo. Subotom obič
 - Volim da šetam. = I like to go for walks.
 
 ## lesson Free time [conversation]
-talk: Nikola asks about your free time
-nikola: Šta radiš u slobodno vreme? = What do you do in your free time?
+talk: Tara asks about your free time
+tara: Šta radiš u slobodno vreme? = What do you do in your free time?
 you: Volim sport. Igram fudbal subotom. = I like sport. I play football on Saturdays.
-nikola: I ja! A košarka? = Me too! And basketball?
+tara: I ja! A košarka? = Me too! And basketball?
 you: Ne igram košarku. Ali plivam često. = I don't play basketball. But I swim often.
-nikola: Ja nikad ne plivam. Ponekad trčim. = I never swim. Sometimes I run.
+tara: Ja nikad ne plivam. Ponekad trčim. = I never swim. Sometimes I run.
 you: A ti? Izlaziš li? = And you? Do you go out?
-nikola: Obično izlazim petkom. A ti? = I usually go out on Fridays. And you?
+tara: Obično izlazim petkom. A ti? = I usually go out on Fridays. And you?
 you: Una i ja retko izlazimo. Volim da šetam sa Unom. = Una and I rarely go out. I like to go for walks with Una.
-nikola: I putujete, je l' tako? = And you travel, right?
+tara: I putujete, je l' tako? = And you travel, right?
 you: Tačno, putujemo često. = Right, we travel often.
 
 qe: When does Alberto play football? -> On Saturdays | Every day | Never
-qe: What does Nikola never do? -> Swim | Run | Go out
-say nikola: Šta radiš u slobodno vreme? = What do you do in your free time? -> Igram fudbal i plivam. | Slobodno vreme. | Igraš fudbal.
-say nikola: Izlaziš li često? = Do you go out often? -> Ne, retko izlazim. | Ne, nikad izlazim. | Izlaziš.
+qe: What does Tara never do? -> Swim | Run | Go out
+say tara: Šta radiš u slobodno vreme? = What do you do in your free time? -> Igram fudbal i plivam. | Slobodno vreme. | Igraš fudbal.
+say tara: Izlaziš li često? = Do you go out often? -> Ne, retko izlazim. | Ne, nikad izlazim. | Izlaziš.
 q: “I never swim”: -> Nikad ne plivam. | Nikad plivam. | Ne nikad plivam.
 match: sport = sport; fudbal = football; tenis = tennis; često = often; nikad = never
 
@@ -99,12 +99,12 @@ s tiles: Igram fudbal subotom. = I play football on Saturdays.
 grammar: igram
 s listen: Ne igram košarku. = I don't play basketball.
 s pick: Marko igra tenis. = Marko plays tennis.
-fill: Nikola ___ fudbal. = Nikola plays football. -> igra | igram | igraš
+fill: Tara ___ fudbal. = Tara plays football. -> igra | igram | igraš
 grammar: igram
 s type: Igraš li tenis? = Do you play tennis?
 s tiles-en: Volim sport. = I like sport.
 s listen: Košarka je super sport. = Basketball is a great sport.
-s type-en: Igram košarku sa Nikolom. = I play basketball with Nikola
+s type-en: Igram košarku sa Tarom. = I play basketball with Tara
 match: igram = I play; igraš = you play; igra = he plays; košarka = basketball; košarku = basketball (object)
 
 ## lesson Running and swimming [parts]
@@ -162,7 +162,7 @@ match: nikad = never; ne = not; ništa = nothing; često = often
 s tiles: Volim da putujem. = I love to travel.
 s listen: Putuješ li često? = Do you travel often?
 s pick: Putujem u Italiju. = I'm travelling to Italy.
-say nikola: Putuješ li? = Do you travel? -> Da, često putujem. | Putuješ. | Nikad putujem.
+say tara: Putuješ li? = Do you travel? -> Da, često putujem. | Putuješ. | Nikad putujem.
 s type: Putujemo zajedno. = We travel together.
 s tiles-en: Ponekad putujem sa Unom. = Sometimes I travel with Una.
 s listen: Volim more i planinu. = I love the sea and the mountains.
@@ -171,19 +171,19 @@ match: putujem = I travel; putuješ = you travel; slobodno vreme = free time; u 
 
 ## lesson Your turn: free time [your-turn]
 roleplay: Your turn: talk about your free time
-@n1 nikola: Šta radiš u slobodno vreme? = What do you do in your free time?
+@n1 tara: Šta radiš u slobodno vreme? = What do you do in your free time?
 + Igram fudbal i plivam. -> n2
 + Volim da šetam i da putujem. -> n2
 - Igra fudbal. :: About yourself: *igram*.
-@n2 nikola: Koliko često? = How often?
+@n2 tara: Koliko često? = How often?
 + Fudbal subotom, a plivam ponekad. -> n3
 + Često. -> n3
 - Nikad. :: But you just said you do it! Try *često* or *ponekad*.
-@n3 nikola: A izlaziš li? = And do you go out?
+@n3 tara: A izlaziš li? = And do you go out?
 + Retko. Volim da sam kod kuće. -> n4
 + Obično petkom. -> n4
 - Nikad izlazim. :: With *nikad* you need *ne*: *Nikad ne izlazim*.
-@n4 nikola: Hoćeš da igramo fudbal u subotu? = Do you want to play football on Saturday?
+@n4 tara: Hoćeš da igramo fudbal u subotu? = Do you want to play football on Saturday?
 + Može! -> end
 + Ne mogu u subotu. Drugi put? -> end
 - Igraš fudbal. :: Answer the invitation: *Može!*
@@ -196,7 +196,7 @@ s type-en: Šta radite u slobodno vreme? = What do you do in your free time?
 s pick: Tenis je skup sport. = Tennis is an expensive sport.
 s listen: Igramo fudbal subotom. = We play football on Saturdays.
 s tiles-en: Igramo li sutra? = Are we playing tomorrow?
-s type: Nikola pliva? Ne, igra fudbal. = Does Nikola swim? No, he plays football.
+s type: Tara pliva? Ne, igra fudbal. = Does Tara swim? No, she plays football.
 s listen: Ana pliva svaki dan. = Ana swims every day.
 s type-en: Trčiš li subotom? = Do you run on Saturdays?
 s pick: Slobodno vreme? Nemam! = Free time? I don't have any!

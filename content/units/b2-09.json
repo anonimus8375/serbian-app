@@ -4,7 +4,7 @@
  "section": 2,
  "title": "Mora da je…",
  "titleEn": "It must be…",
- "situation": "Granny Desa's cake has vanished from the terrace. There are crumbs, there are four suspects, and there's one very small footprint.",
+ "situation": "Granny Duda's cake has vanished from the terrace. There are crumbs, there are four suspects, and there's one very small footprint.",
  "reviewed": false,
  "glossary": {
   "mora da": {
@@ -355,12 +355,12 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Moj kolač je nestao! Bio je ovde, na terasi!",
        "translation": "My cake has disappeared! It was here, on the terrace!"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Nije valjda! Ceo kolač?",
        "translation": "Don't tell me! The whole cake?"
       },
@@ -376,12 +376,12 @@
       },
       {
        "speaker": "you",
-       "text": "Nikola, tvoja majica je sumnjiva. Šta je ovo?",
-       "translation": "Nikola, your T-shirt is suspicious. What's this?"
+       "text": "Tara, tvoja majica je sumnjiva. Šta je ovo?",
+       "translation": "Tara, your T-shirt is suspicious. What's this?"
       },
       {
-       "speaker": "nikola",
-       "text": "Doručak! Nevin sam! Imam alibi, spavao sam.",
+       "speaker": "tara",
+       "text": "Doručak! Nevina sam! Imam alibi, spavala sam.",
        "translation": "Breakfast! I'm innocent! I have an alibi, I was asleep."
       },
       {
@@ -390,7 +390,7 @@
        "translation": "It's probably Dad. He's on a diet."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Ja?! Ne može biti, ja sam bio u bašti!",
        "translation": "Me?! It can't be, I was in the garden!"
       },
@@ -400,7 +400,7 @@
        "translation": "I suppose nobody saw the thief."
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Čekaj, sine. Pogledaj ove tragove.",
        "translation": "Wait, dear. Look at these tracks."
       },
@@ -415,7 +415,7 @@
        "translation": "And hairs! It must be the cat!"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Vidi je, spava ispod stola! A brkovi puni šećera!",
        "translation": "Look at her, asleep under the table! And her whiskers full of sugar!"
       }
@@ -439,12 +439,12 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "What is Nikola's alibi?",
+     "question": "What is Tara's alibi?",
      "optionsLang": "en",
      "options": [
-      "He was asleep",
-      "He was in the garden",
-      "He was at university"
+      "She was asleep",
+      "She was at university",
+      "She was in the garden"
      ],
      "correct": 0
     },
@@ -455,11 +455,11 @@
      "question": "Who was the thief?",
      "optionsLang": "en",
      "options": [
-      "Dragan",
-      "Nikola",
-      "The cat"
+      "Tara",
+      "The cat",
+      "Nenad"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e5",
@@ -479,7 +479,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Kolač je nestao!",
      "translation": "The cake has disappeared!",
      "options": [
@@ -554,8 +554,8 @@
       "Mora da je zaboravio."
      ],
      "distractors": [
-      "slikar",
-      "zapakujete"
+      "plavu",
+      "bojler"
      ],
      "grammar": "deduction"
     },
@@ -682,8 +682,8 @@
       "Biće da je tako."
      ],
      "distractors": [
-      "visok",
-      "mrak"
+      "kojoj",
+      "verujem"
      ],
      "grammar": "deduction"
     },
@@ -812,8 +812,8 @@
       "Izgleda da pada kiša."
      ],
      "distractors": [
-      "zajedno",
-      "glumica"
+      "dobio",
+      "titlova"
      ],
      "grammar": "deduction"
     },
@@ -866,7 +866,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Gde je Sara?",
      "translation": "Where's Sara?",
      "options": [
@@ -941,8 +941,8 @@
       "Nisi valjda zaboravio?"
      ],
      "distractors": [
-      "ćerka",
-      "prve"
+      "pravimo",
+      "uplašena"
      ],
      "grammar": "disbelief"
     },
@@ -1071,8 +1071,8 @@
       "Lopov je ukrao samo kolač."
      ],
      "distractors": [
-      "poslaću",
-      "uzmi"
+      "pauzu",
+      "mlade"
      ],
      "grammar": "deduction"
     },
@@ -1125,7 +1125,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Šta misliš, šta se desilo?",
      "translation": "What do you think happened?",
      "options": [
@@ -1200,8 +1200,8 @@
       "Gde ste bili sinoć u osam?"
      ],
      "distractors": [
-      "izgledao",
-      "pratilac"
+      "napravila",
+      "hranu"
      ],
      "grammar": "disbelief"
     },
@@ -1449,8 +1449,8 @@
       "Ne može biti da je već ponoć!"
      ],
      "distractors": [
-      "šunka",
-      "sezonu"
+      "dobijate",
+      "svirao"
      ]
     },
     {
@@ -1481,7 +1481,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Sine, meso je nestalo sa stola!",
        "translation": "Dear, the meat's vanished from the table!",
        "replies": [
@@ -1490,7 +1490,7 @@
          "next": "n2"
         },
         {
-         "text": "Polako, bako. Mora da ima tragova.",
+         "text": "Polako, baba. Mora da ima tragova.",
          "next": "n2"
         },
         {
@@ -1501,7 +1501,7 @@
        ]
       },
       "n2": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Ja nisam! Ja sam na dijeti!",
        "translation": "It wasn't me! I'm on a diet!",
        "replies": [
@@ -1516,7 +1516,7 @@
         {
          "text": "Imaš alibi?",
          "next": null,
-         "wrong": "To Dragan you say *Vi*: *Imate li alibi?*"
+         "wrong": "To Nenad you say *Vi*: *Imate li alibi?*"
         }
        ]
       },
@@ -1541,7 +1541,7 @@
        ]
       },
       "n4": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Čujem nešto ispod stola…",
        "translation": "I can hear something under the table…",
        "replies": [

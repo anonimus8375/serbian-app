@@ -105,16 +105,16 @@ sculptor = vajar
 
 ## lesson The tree [conversation]
 talk: The student theatre, after the show
-nikola: Dakle? Kako vam se dopala predstava? = So? How did you like the play?
+tara: Dakle? Kako vam se dopala predstava? = So? How did you like the play?
 una: Dirljiva! Ostala sam bez reči. = Moving! I was left speechless.
-dragan: Ja sam ostao bez pauze. Tri sata! = I was left without a break. Three hours!
-gordana: Dragane! Sara je bila divna. = Dragan! Sara was wonderful.
+nenad: Ja sam ostao bez pauze. Tri sata! = I was left without a break. Three hours!
+lidija: Nenade! Sara je bila divna. = Nenad! Sara was wonderful.
 sara: Hvala! Ali ja sam igrala drvo. = Thank you! But I was playing a tree.
 you: Najbolje drvo na pozornici! = The best tree on the stage!
 sara: Bilo je jedino drvo, Alberto. = It was the only tree, Alberto.
 you: A zaplet? Ko je ubio kralja? = And the plot? Who killed the king?
-nikola: Niko! Kralj je otišao na more. Savremena umetnost! = Nobody! The king went to the seaside. Contemporary art!
-dragan: O ukusima se ne raspravlja. Ali ja volim klasike. = There's no accounting for taste. But I love the classics.
+tara: Niko! Kralj je otišao na more. Savremena umetnost! = Nobody! The king went to the seaside. Contemporary art!
+nenad: O ukusima se ne raspravlja. Ali ja volim klasike. = There's no accounting for taste. But I love the classics.
 sara: Sledeći put igram glavnu ulogu. = Next time I'm playing the lead.
 you: Bravo! Koju? = Well done! Which one?
 sara: Kišu. = The rain.
@@ -122,8 +122,8 @@ sara: Kišu. = The rain.
 qe: What did Sara play? -> A tree | The king | A queen
 qe: What happened to the king? -> He went to the seaside | He was killed | He married
 qe: What will Sara play next time? -> The rain | A princess | The king
-say nikola: Kako ti se dopala predstava? = How did you like the play? -> Dirljiva je! Ostao sam bez reči. | Dirljivo je! Ostao sam bez reč. | Pozorište.
-say dragan: Ja to ne razumem. To je umetnost?! = I don't understand it. That's art?! -> O ukusima se ne raspravlja, Dragane. | O ukusima se ne raspravlja, Dragan. | Slika.
+say tara: Kako ti se dopala predstava? = How did you like the play? -> Dirljiva je! Ostao sam bez reči. | Dirljivo je! Ostao sam bez reč. | Pozorište.
+say nenad: Ja to ne razumem. To je umetnost?! = I don't understand it. That's art?! -> O ukusima se ne raspravlja, Nenade. | O ukusima se ne raspravlja, Nenad. | Slika.
 fill: Kako ti se ___ predstava? = How did you like the play? -> dopala | dopao | dopalo
 hint: talking-culture
 match: predstava = play; pozornica = stage; uloga = role; izložba = exhibition; roman = novel; pesnik = poet
@@ -179,11 +179,11 @@ match: izložbu = exhibition (object); izložbi = exhibition (location); predsta
 ## lesson Serbian classics [parts]
 s tiles: To je najpoznatiji roman Ive Andrića. = It's Ivo Andrić's most famous novel.
 grammar: book-genitive
-s listen: Moja baka voli romane Ive Andrića. = My granny loves Ivo Andrić's novels.
-s pick: Dragan voli stare klasike. = Dragan loves the old classics.
+s listen: Moja baba voli romane Ive Andrića. = My granny loves Ivo Andrić's novels.
+s pick: Nenad voli stare klasike. = Nenad loves the old classics.
 s type: Taj film je klasik. = That film's a classic.
 s tiles-en: Poeziju čitam polako, reč po reč. = I read poetry slowly, word by word.
-say dragan: Voliš li ti poeziju, Alberto? = Do you like poetry, Alberto? -> Volim, ali je teška na srpskom! | Volim, ali je težak na srpskom! | Knjiga.
+say nenad: Voliš li ti poeziju, Alberto? = Do you like poetry, Alberto? -> Volim, ali je teška na srpskom! | Volim, ali je težak na srpskom! | Knjiga.
 s listen: Pesme ovog pesnika zna svako dete. = Every child knows this poet's poems.
 s type-en: Taj film je klasik. = That film's a classic / That film is a classic / That movie's a classic / That movie is a classic
 match: klasik = classic; klasike = classics (object); poezija = poetry; poeziju = poetry (object); pesnik = poet; pesnika = poet (genitive)
@@ -227,7 +227,7 @@ s listen: Moja uloga je mala. = My role's small.
 s pick: Svako ima svoju ulogu u porodici. = Everybody has their role in the family.
 s listen: Izložba traje do nedelje. = The exhibition's on until Sunday.
 s pick: Ovaj umetnik je umro mlad. = This artist died young.
-s listen: Desina pita je umetnost! = Desa's pie is art!
+s listen: Dudina pita je umetnost! = Duda's pie is art!
 s pick: Muzej umetnosti je zatvoren. = The art museum's closed.
 s listen: Moja sestra studira istoriju umetnosti. = My sister's studying art history.
 s pick: Bilo je tako dirljivo da sam plakala. = It was so moving that I cried.

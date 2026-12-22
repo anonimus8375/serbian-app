@@ -64,9 +64,9 @@
    "en": "envelope (object)",
    "vocab": "kovertu"
   },
-  "gorko": {
-   "en": "bitter: Gorko! = Kiss! (guests shout it at the couple)",
-   "vocab": "gorko"
+  "bidermajer": {
+   "en": "bridal bouquet",
+   "vocab": "bidermajer"
   },
   "uhvati": {
    "en": "catch! grab! (to a friend): uhvati se = join in, take a hand",
@@ -105,6 +105,18 @@
   "ljube": {
    "en": "(they) kiss: ljube se = they kiss (each other)",
    "vocab": "ljubiti-se"
+  },
+  "baca": {
+   "en": "throws",
+   "vocab": "bacati"
+  },
+  "mladino": {
+   "en": "the bride's (neuter)",
+   "vocab": "mladino"
+  },
+  "uhvatio": {
+   "en": "caught (man)",
+   "vocab": "uhvatiti"
   }
  },
  "glossaryEn": {
@@ -121,7 +133,8 @@
   "invitation": "pozivnica",
   "envelope": "kovertu",
   "dance": "pleše",
-  "speech": "govor"
+  "speech": "govor",
+  "bouquet": "bidermajer"
  },
  "grammar": [
   {
@@ -268,7 +281,7 @@
        "translation": "Here's the bride! Look how gorgeous she is in her dress!"
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "Dajte mi vode! Uvek plače neko, a to sam ja.",
        "translation": "Get me some water! Somebody always cries, and it's me."
       },
@@ -288,19 +301,19 @@
        "translation": "To the bride and groom!"
       },
       {
-       "speaker": "nikola",
-       "text": "Gorko! Gorko!",
-       "translation": "Kiss! Kiss!"
+       "speaker": "tara",
+       "text": "Ana baca bidermajer!",
+       "translation": "Ana's throwing the bouquet!"
       },
       {
        "speaker": "luka",
-       "text": "Šta je gorko?",
-       "translation": "What's bitter?"
+       "text": "Šta je bidermajer?",
+       "translation": "What's a *bidermajer*?"
       },
       {
-       "speaker": "nikola",
-       "text": "Kad gosti viču \"gorko\", mladenci se ljube!",
-       "translation": "When the guests shout \"gorko\", the couple kiss!"
+       "speaker": "tara",
+       "text": "Mladino cveće. Ko ga uhvati, sledeći je na redu!",
+       "translation": "The bride's flowers. Whoever catches it is next!"
       },
       {
        "speaker": "una",
@@ -337,14 +350,14 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "What must the couple do when guests shout \"gorko\"?",
+     "question": "What happens if you catch the *bidermajer*?",
      "optionsLang": "en",
      "options": [
-      "Drink water",
-      "Dance",
-      "Kiss"
+      "You pay for the band",
+      "You'll be the next to get married",
+      "You have to make a speech"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e4",
@@ -447,8 +460,8 @@
       "Stigla je pozivnica za svadbu."
      ],
      "distractors": [
-      "odgovornost",
-      "pametan"
+      "vitka",
+      "njeno"
      ],
      "grammar": "wedding-words"
     },
@@ -468,9 +481,9 @@
      "translation": "We're coming to the wedding, of course!",
      "answer": "pick",
      "options": [
-      "Trideset godina smo u braku.",
-      "Deca viču napolju.",
-      "Dolazimo na svadbu, naravno!"
+      "Dolazimo na svadbu, naravno!",
+      "Ovo je poklon za vas.",
+      "Prati me, znam put."
      ]
     },
     {
@@ -493,8 +506,8 @@
       "The wedding's in a big hall."
      ],
      "distractors": [
-      "short",
-      "and"
+      "late",
+      "look"
      ]
     },
     {
@@ -570,8 +583,8 @@
       "Marko me je zamolio da budem kum."
      ],
      "distractors": [
-      "toga",
-      "kašnjenje"
+      "negde",
+      "ćemo"
      ],
      "grammar": "wedding-words"
     },
@@ -591,9 +604,9 @@
      "translation": "Una's Ana's maid of honour.",
      "answer": "pick",
      "options": [
-      "Uhvati me ako možeš!",
-      "Baš je lepa ova pozivnica.",
-      "Una je Anina kuma."
+      "Una je Anina kuma.",
+      "Imam jedno kumče, zove se Marko.",
+      "Svadba je u velikoj sali."
      ]
     },
     {
@@ -616,8 +629,8 @@
       "The best man has to make a speech."
      ],
      "distractors": [
-      "children",
-      "gordana"
+      "half",
+      "be"
      ]
     },
     {
@@ -693,8 +706,8 @@
       "Mlada je u venčanici."
      ],
      "distractors": [
-      "živeli",
-      "običaj"
+      "šunka",
+      "devedeset"
      ],
      "grammar": "wedding-words"
     },
@@ -715,8 +728,8 @@
      "answer": "pick",
      "options": [
       "Matičar kasni!",
-      "Prati me, znam put.",
-      "Ko vam je kum?"
+      "Tvoj govor je bio odličan!",
+      "Gde su mladenci?"
      ]
     },
     {
@@ -739,15 +752,15 @@
       "His ring's too small!"
      ],
      "distractors": [
-      "kissing",
-      "twenty"
+      "course",
+      "compromise"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Kako vam se čini mlada?",
      "translation": "What do you think of the bride?",
      "options": [
@@ -816,8 +829,8 @@
       "Hajde u kolo!"
      ],
      "distractors": [
-      "gotova",
-      "sviram"
+      "zaljubila",
+      "izađem"
      ],
      "grammar": "wishes"
     },
@@ -833,13 +846,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Gordana najbolje igra kolo.",
-     "translation": "Gordana's the best at dancing the kolo.",
+     "text": "Lidija najbolje igra kolo.",
+     "translation": "Lidija's the best at dancing the kolo.",
      "answer": "pick",
      "options": [
-      "Gordana najbolje igra kolo.",
-      "Krštenje je u nedelju.",
-      "Koliko košta venčanica?"
+      "Dolazimo na svadbu!",
+      "Lidija najbolje igra kolo.",
+      "Trubači sviraju do ponoći."
      ]
     },
     {
@@ -857,20 +870,20 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Dragan pleše sa Gordanom.",
+     "prompt": "Nenad pleše sa Lidijom.",
      "accepted": [
-      "Dragan's dancing with Gordana."
+      "Nenad's dancing with Lidija."
      ],
      "distractors": [
-      "wedding's",
-      "outside"
+      "thirty",
+      "me"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Uhvati se!",
      "translation": "Join in!",
      "options": [
@@ -884,8 +897,8 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Gosti viču: gorko, gorko!",
-     "translation": "The guests are shouting: kiss, kiss!",
+     "text": "Gosti viču: živeli mladenci!",
+     "translation": "The guests are shouting: to the bride and groom!",
      "answer": "type"
     },
     {
@@ -922,8 +935,8 @@
        "catch!"
       ],
       [
-       "gorko",
-       "bitter"
+       "bidermajer",
+       "bouquet"
       ]
      ]
     }
@@ -945,8 +958,8 @@
       "Stavi pare u kovertu."
      ],
      "distractors": [
-      "jabuke",
-      "šapnula"
+      "broj",
+      "slika"
      ],
      "grammar": "wishes"
     },
@@ -966,9 +979,9 @@
      "translation": "What did we buy them for the wedding?",
      "answer": "pick",
      "options": [
-      "Una je Anina kuma.",
-      "Šta smo im kupili za svadbu?",
-      "Stavi pare u kovertu."
+      "Ko vam je kum?",
+      "Vidi, opet se ljube!",
+      "Šta smo im kupili za svadbu?"
      ]
     },
     {
@@ -991,8 +1004,8 @@
       "Don't forget the envelope!"
      ],
      "distractors": [
-      "what",
-      "come"
+      "for",
+      "from"
      ]
     },
     {
@@ -1061,8 +1074,8 @@
       "Živeli mladenci!"
      ],
      "distractors": [
-      "ukusno",
-      "slatkiše"
+      "smejem",
+      "najbliža"
      ],
      "grammar": "wishes"
     },
@@ -1082,8 +1095,8 @@
      "translation": "The christening's on Sunday.",
      "answer": "pick",
      "options": [
-      "Ko vam je kum?",
-      "Venčali su se u subotu.",
+      "Živeli su dugo i srećno.",
+      "Trubači sviraju do ponoći.",
       "Krštenje je u nedelju."
      ]
     },
@@ -1107,8 +1120,8 @@
       "My godchild's two years old."
      ],
      "distractors": [
-      "shouting",
-      "long"
+      "small",
+      "nervous"
      ]
     },
     {
@@ -1196,8 +1209,8 @@
      "translation": "How much does a wedding dress cost?",
      "answer": "pick",
      "options": [
-      "Una lepo pleše.",
-      "Ko vam je kum?",
+      "Ko je uhvatio bidermajer? Una!",
+      "Ko baca bidermajer? Mlada.",
       "Koliko košta venčanica?"
      ]
     },
@@ -1217,9 +1230,9 @@
      "translation": "I've got one godchild, his name's Marko.",
      "answer": "pick",
      "options": [
-      "Vidi, opet se ljube!",
-      "Kad je krštenje?",
-      "Imam jedno kumče, zove se Marko."
+      "Imam jedno kumče, zove se Marko.",
+      "Gde su mladenci?",
+      "Zašto svi viču?"
      ]
     },
     {
@@ -1238,9 +1251,9 @@
      "translation": "Marriage is a compromise.",
      "answer": "pick",
      "options": [
-      "Gosti viču: gorko, gorko!",
       "Brak je kompromis.",
-      "Dobar brak je pola zdravlja!"
+      "Hajde u kolo!",
+      "Šta smo im kupili za svadbu?"
      ]
     },
     {
@@ -1260,8 +1273,8 @@
      "answer": "pick",
      "options": [
       "Živeli su dugo i srećno.",
-      "Hajde u kolo!",
-      "Kume, gde su burme?"
+      "Una je Anina kuma.",
+      "Ko vam je kum?"
      ]
     },
     {
@@ -1282,8 +1295,8 @@
       "Trubači dolaze u osam."
      ],
      "distractors": [
-      "poenta",
-      "mesta"
+      "apoteka",
+      "upalio"
      ]
     }
    ]
@@ -1310,9 +1323,9 @@
      "translation": "Why's everyone shouting?",
      "answer": "pick",
      "options": [
-      "Moje kumče ima dve godine.",
-      "Svadba je u velikoj sali.",
-      "Zašto svi viču?"
+      "Zašto svi viču?",
+      "Mladoženja kasni!",
+      "Lidija najbolje igra kolo."
      ]
     },
     {
@@ -1331,9 +1344,9 @@
      "translation": "Follow me, I know the way.",
      "answer": "pick",
      "options": [
-      "Prati me, znam put.",
-      "Moje kumče ima dve godine.",
-      "Svadba je u velikoj sali."
+      "Mladoženja ima tremu.",
+      "Ko vam je kum?",
+      "Prati me, znam put."
      ]
     },
     {
@@ -1353,8 +1366,8 @@
      "answer": "pick",
      "options": [
       "Vidi, opet se ljube!",
-      "Kume, ti si najbolji!",
-      "Trubači sviraju do ponoći."
+      "Dolazimo na svadbu, naravno!",
+      "Gosti viču: živeli mladenci!"
      ]
     },
     {
@@ -1369,14 +1382,56 @@
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Moja burma je od bake.",
+     "text": "Moja burma je od babe.",
      "translation": "My wedding ring is from Granny.",
      "answer": "pick",
      "options": [
-      "Moja burma je od bake.",
-      "Mladenci se ljube, a gosti viču.",
-      "U sali ima sto dvadeset gostiju."
+      "Venčali su se u subotu.",
+      "Moja burma je od babe.",
+      "Pozivnica je na stolu."
      ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mlada baca cveće.",
+     "translation": "The bride's throwing the flowers.",
+     "answer": "pick",
+     "options": [
+      "Pozivnica je na stolu.",
+      "Mlada baca cveće.",
+      "Mladenci se ljube, a gosti viču."
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko baca bidermajer? Mlada.",
+     "translation": "Who throws the bouquet? The bride.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je mladino mesto?",
+     "translation": "Where's the bride's place?",
+     "answer": "pick",
+     "options": [
+      "Niko ne pleše kao baba.",
+      "Ko vam je kum?",
+      "Gde je mladino mesto?"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je mladino cveće.",
+     "translation": "These are the bride's flowers.",
+     "answer": "type"
     }
    ]
   },
@@ -1433,9 +1488,9 @@
        ]
       },
       "n3": {
-       "speaker": "nikola",
-       "line": "Gorko! Gorko! Kume, reci nešto!",
-       "translation": "Kiss! Kiss! Kum, say something!",
+       "speaker": "tara",
+       "line": "Vreme je za govor! Kume, reci nešto!",
+       "translation": "Time for the speech! Kum, say something!",
        "replies": [
         {
          "text": "Živeli mladenci!",
@@ -1479,8 +1534,8 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Gorko! Gorko!",
-     "translation": "Kiss! Kiss!",
+     "text": "Ko je uhvatio bidermajer? Una!",
+     "translation": "Who caught the bouquet? Una!",
      "answer": "type"
     },
     {
@@ -1491,9 +1546,9 @@
      "translation": "Where are the newlyweds?",
      "answer": "pick",
      "options": [
+      "Gde su mladenci?",
       "Šta smo im kupili za svadbu?",
-      "Ko vam je kum?",
-      "Gde su mladenci?"
+      "Živeli mladenci!"
      ]
     },
     {
@@ -1520,8 +1575,8 @@
      "translation": "Una dances nicely.",
      "answer": "pick",
      "options": [
-      "Hajde u kolo!",
-      "Kume, ti si najbolji!",
+      "Dobar brak je pola zdravlja!",
+      "Kad je krštenje?",
       "Una lepo pleše."
      ]
     },
@@ -1529,7 +1584,7 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Niko ne pleše kao baka.",
+     "text": "Niko ne pleše kao baba.",
      "translation": "Nobody dances like Granny.",
      "answer": "type"
     },
@@ -1541,8 +1596,8 @@
      "translation": "Everyone's in the hall except the maid of honour.",
      "answer": "pick",
      "options": [
-      "Dragan pleše sa Gordanom.",
-      "Hajde u kolo!",
+      "Gosti viču: živeli mladenci!",
+      "Šta smo im kupili za svadbu?",
       "Svi su u sali, samo kuma nije."
      ]
     },
@@ -1562,9 +1617,9 @@
      "translation": "Your speech was excellent!",
      "answer": "pick",
      "options": [
-      "Venčali su se u subotu.",
       "Tvoj govor je bio odličan!",
-      "Moja burma je od bake."
+      "Hajde u kolo!",
+      "Ko vam je kum?"
      ]
     }
    ]

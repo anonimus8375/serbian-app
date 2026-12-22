@@ -87,20 +87,20 @@ Easy for you, hard for English speakers! Just don't split them: *lju-bav*, not �
 
 ## lesson Dinner with Una's father [conversation]
 talk: Dinner: Una's father talks fast
-dragan: Zdravo, Alberto! Kako si? Šta ima? = Hi, Alberto! How are you? What's up?
+nenad: Zdravo, Alberto! Kako si? Šta ima? = Hi, Alberto! How are you? What's up?
 you: Izvinite, ne razumem. Polako, molim vas. = Sorry, I don't understand. Slowly, please.
-dragan: Kako si? = How are you?
+nenad: Kako si? = How are you?
 you: Dobro sam, hvala! A Vi? = I'm fine, thanks! And you?
-dragan: Odlično! Ti učiš srpski? = Great! You're learning Serbian?
+nenad: Odlično! Ti učiš srpski? = Great! You're learning Serbian?
 you: Da, učim srpski. Malo. = Yes, I'm learning Serbian. A little.
-dragan: Bravo! = Well done!
+nenad: Bravo! = Well done!
 you: Hvala! Ne znam puno, ali učim. = Thanks! I don't know much, but I'm learning.
 una: Polako, molim te! = Slowly, please!
 
-qe: Why does Alberto say “Ne razumem”? -> Dragan speaks too fast | He's tired | He doesn't like Dragan
+qe: Why does Alberto say “Ne razumem”? -> Nenad speaks too fast | He's tired | He doesn't like Nenad
 q: How do you ask someone to slow down? -> Polako, molim vas. | Brzo, molim vas. | Hvala lepo.
-say dragan: Ti učiš srpski? = You're learning Serbian? -> Da, učim srpski. | Ne razumem srpski. | Zovem se Alberto.
-say dragan: Kako si? Šta ima? = How are you? What's up? -> Izvinite, ne razumem. | Nema na čemu. | Doviđenja.
+say nenad: Ti učiš srpski? = You're learning Serbian? -> Da, učim srpski. | Ne razumem srpski. | Zovem se Alberto.
+say nenad: Kako si? Šta ima? = How are you? What's up? -> Izvinite, ne razumem. | Nema na čemu. | Doviđenja.
 do: He spoke too fast. Tell him you don't understand.
 qe: “Malo” means: -> a little | a lot | slowly
 match: ne razumem = I don't understand; polako = slowly; malo = a little; ali = but; učim = I'm learning
@@ -125,7 +125,7 @@ s listen: Polako, molim vas. = Slowly, please. (polite)
 q: To Una's father: -> Polako, molim vas. | Polako, molim te.
 grammar: molim-te
 s pick: Brzo! = Quickly!
-say dragan: Šta ima? Kako si? Kako je Una? = What's up? How are you? How's Una? -> Polako, molim vas. | Brzo, molim vas. | Nema problema.
+say nenad: Šta ima? Kako si? Kako je Una? = What's up? How are you? How's Una? -> Polako, molim vas. | Brzo, molim vas. | Nema problema.
 s type: Polako, ne brzo! = Slowly, not fast!
 s tiles-en: Malo polako, molim te. = A bit slower, please.
 fill: Polako, molim ___. = Slowly, please. (to Una) -> te | vas
@@ -197,18 +197,18 @@ s pick: Znam italijanski i engleski. = I know Italian and English.
 
 ## lesson Your turn: dinner with Una's father [your-turn]
 roleplay: Your turn: keep up with Una's father
-@n1 dragan: Zdravo, Alberto! Kako si? Šta ima? Kako je Una? = Hi, Alberto! How are you? What's up? How's Una?
+@n1 nenad: Zdravo, Alberto! Kako si? Šta ima? Kako je Una? = Hi, Alberto! How are you? What's up? How's Una?
 + Izvinite, ne razumem. Polako, molim vas. -> n2
 + Molim? Ponovite, molim vas. -> n2
 - Ne razumem, molim te. :: With Una's father, polite: *molim vas*.
-@n2 dragan: Kako si? = How are you?
+@n2 nenad: Kako si? = How are you?
 + Dobro sam, hvala. A Vi? -> n3
 - Dobro sam, hvala. A ti? :: Polite with him: *A Vi?*
-@n3 dragan: Odlično! Ti učiš srpski? = Great! You're learning Serbian?
+@n3 nenad: Odlično! Ti učiš srpski? = Great! You're learning Serbian?
 + Da, učim srpski. Malo. -> n4
 + Da, ali malo. -> n4
 - Ne razumem srpski. :: You do understand a bit now! Say you're learning: *Učim srpski*.
-@n4 dragan: Bravo! Kako se kaže “bravo” na italijanskom? = Bravo! How do you say “bravo” in Italian?
+@n4 nenad: Bravo! Kako se kaže “bravo” na italijanskom? = Bravo! How do you say “bravo” in Italian?
 + “Bravo”! -> end
 - Ne znam. :: You do know: it's the same, *bravo*!
 

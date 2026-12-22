@@ -159,7 +159,7 @@
        "*Hoćemo, hvala!*"
       ],
       [
-       "*Pozdravite Gordanu!*",
+       "*Pozdravite Lidiju!*",
        "*Hoću! Srećan put!*"
       ]
      ]
@@ -353,8 +353,8 @@
       "Bilo je odlično!"
      ],
      "distractors": [
-      "prekosutra",
-      "važi"
+      "pola",
+      "espreso"
      ],
      "grammar": "bilo-je"
     },
@@ -478,8 +478,8 @@
       "Hvala na svemu!"
      ],
      "distractors": [
-      "trg",
-      "zovete"
+      "košulja",
+      "jaje"
      ],
      "grammar": "goodbyes"
     },
@@ -602,8 +602,8 @@
       "Dođite kod nas!"
      ],
      "distractors": [
-      "mobilni",
-      "izlaziš"
+      "putujete",
+      "gotovina"
      ],
      "grammar": "goodbyes"
     },
@@ -643,13 +643,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Dođi kod nas, Nikola!",
+     "prompt": "Dođi kod nas, Tara!",
      "accepted": [
-      "Come to our place, Nikola!"
+      "Come to our place, Tara!"
      ],
      "distractors": [
-      "hi",
-      "too"
+      "like",
+      "salt"
      ]
     },
     {
@@ -725,8 +725,8 @@
       "Vidimo se uskoro!"
      ],
      "distractors": [
-      "konobar",
-      "toplo"
+      "radije",
+      "leto"
      ],
      "grammar": "goodbyes"
     },
@@ -770,9 +770,9 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-sr",
-     "prompt": "Say hello to Gordana!",
+     "prompt": "Say hello to Lidija!",
      "accepted": [
-      "Pozdravite Gordanu!"
+      "Pozdravite Lidiju!"
      ]
     },
     {
@@ -852,8 +852,8 @@
       "Dobro došli! Uđite!"
      ],
      "distractors": [
-      "slika",
-      "dodajte"
+      "dodajte",
+      "znate"
      ]
     },
     {
@@ -991,8 +991,8 @@
       "Zovem se Alberto i živim u Beogradu."
      ],
      "distractors": [
-      "dvanaest",
-      "kolač"
+      "hoću",
+      "pijemo"
      ]
     },
     {
@@ -1226,8 +1226,8 @@
       "Pozdravi Anu, Marko!"
      ],
      "distractors": [
-      "znate",
-      "salatu"
+      "zauzeta",
+      "peglam"
      ]
     },
     {
@@ -1303,7 +1303,7 @@
     "type": "conversation",
     "lines": [
      {
-      "speaker": "gordana",
+      "speaker": "lidija",
       "text": "Dobro došli, deco! Uđite!",
       "translation": "Welcome, kids! Come in!"
      },
@@ -1313,12 +1313,12 @@
       "translation": "Hello! This is for you."
      },
      {
-      "speaker": "gordana",
+      "speaker": "lidija",
       "text": "Cveće! Hvala, nije trebalo!",
       "translation": "Flowers! Thank you, you shouldn't have!"
      },
      {
-      "speaker": "dragan",
+      "speaker": "nenad",
       "text": "Alberto, rakija?",
       "translation": "Alberto, rakija?"
      },
@@ -1328,7 +1328,7 @@
       "translation": "Just a little, thanks. Cheers!"
      },
      {
-      "speaker": "nikola",
+      "speaker": "tara",
       "text": "Alberto, kakvo je vreme u Italiji sad?",
       "translation": "Alberto, what's the weather like in Italy now?"
      },
@@ -1338,13 +1338,13 @@
       "translation": "It's warm! And here it's snowing."
      },
      {
-      "speaker": "desa",
+      "speaker": "duda",
       "text": "Uzmi još, Alberto!",
       "translation": "Have some more, Alberto!"
      },
      {
       "speaker": "you",
-      "text": "Hvala, bako, stvarno više ne mogu. Odlično kuvaš!",
+      "text": "Hvala, baba, stvarno više ne mogu. Odlično kuvate!",
       "translation": "Thank you, granny, I really can't eat any more. You're a great cook!"
      },
      {
@@ -1358,7 +1358,7 @@
       "translation": "Oh no! OK, just a little."
      },
      {
-      "speaker": "gordana",
+      "speaker": "lidija",
       "text": "Alberto, tvoj srpski je odličan!",
       "translation": "Alberto, your Serbian is excellent!"
      },
@@ -1368,13 +1368,13 @@
       "translation": "Thanks! I study every day."
      }
     ],
-    "instruction": "Sunday lunch: the whole family at Gordana and Dragan's"
+    "instruction": "Sunday lunch: the whole family at Lidija and Nenad's"
    },
    {
     "id": "e2",
     "reviewed": false,
     "type": "choice",
-    "question": "What does Alberto bring Gordana?",
+    "question": "What does Alberto bring Lidija?",
     "optionsLang": "en",
     "options": [
      "Rakija",
@@ -1413,7 +1413,7 @@
     "id": "e5",
     "reviewed": false,
     "type": "dialogue",
-    "speaker": "desa",
+    "speaker": "duda",
     "line": "Uzmi još!",
     "translation": "Have some more!",
     "options": [
@@ -1427,7 +1427,7 @@
     "id": "e6",
     "reviewed": false,
     "type": "dialogue",
-    "speaker": "gordana",
+    "speaker": "lidija",
     "line": "Tvoj srpski je odličan!",
     "translation": "Your Serbian is excellent!",
     "options": [

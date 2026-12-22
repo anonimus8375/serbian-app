@@ -4,7 +4,7 @@
  "section": 1,
  "title": "Svaki dan ili jednom?",
  "titleEn": "Habits vs one-off events",
- "situation": "Dragan compares his life now and when he was young: what he did every day then, and the one time something different happened.",
+ "situation": "Nenad compares his life now and when he was young: what he did every day then, and the one time something different happened.",
  "reviewed": false,
  "glossary": {
   "svaki put": {
@@ -185,7 +185,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Nekada sam svaki dan išao na posao biciklom.",
        "translation": "In the old days I went to work by bike every day."
       },
@@ -195,7 +195,7 @@
        "translation": "Every day? In winter too?"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "I zimi! Ranije sam stalno putovao, često sam bio u Italiji.",
        "translation": "In winter too! Before, I travelled all the time, I was often in Italy."
       },
@@ -205,7 +205,7 @@
        "translation": "Seriously? Where were you?"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Svuda. A jednom sam izgubio pasoš u Italiji!",
        "translation": "Everywhere. And once I lost my passport in Italy!"
       },
@@ -215,7 +215,7 @@
        "translation": "Oh no! And what happened?"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Odjednom je došao jedan konobar i dao mi ga. Našao ga je u restoranu.",
        "translation": "Suddenly a waiter came and gave it to me. He'd found it in the restaurant."
       },
@@ -225,18 +225,18 @@
        "translation": "Lucky!"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "A sad… sad povremeno idem u kafanu i to je to.",
        "translation": "And now… now I go to the kafana from time to time and that's that."
       }
      ],
-     "instruction": "Dragan talks about the old days"
+     "instruction": "Nenad talks about the old days"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "choice",
-     "question": "How did Dragan go to work in the old days?",
+     "question": "How did Nenad go to work in the old days?",
      "optionsLang": "en",
      "options": [
       "On foot",
@@ -252,17 +252,17 @@
      "question": "What happened in Italy?",
      "optionsLang": "en",
      "options": [
+      "He lost his passport",
       "He fell",
-      "He met Gordana",
-      "He lost his passport"
+      "He met Lidija"
      ],
-     "correct": 2
+     "correct": 0
     },
     {
      "id": "e4",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Šta radiš svako jutro?",
      "translation": "What do you do every morning?",
      "options": [
@@ -276,7 +276,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Jesi li ikad izgubio pasoš?",
      "translation": "Have you ever lost your passport?",
      "options": [
@@ -344,8 +344,8 @@
       "Svako jutro pijem kafu."
      ],
      "distractors": [
-      "deseti",
-      "obala"
+      "kupovati",
+      "pomogla"
      ],
      "grammar": "habits"
     },
@@ -468,8 +468,8 @@
       "Ranije sam često putovao."
      ],
      "distractors": [
-      "pošta",
-      "dete"
+      "studentkinja",
+      "tužan"
      ],
      "grammar": "habits"
     },
@@ -498,7 +498,7 @@
      "id": "e4",
      "reviewed": false,
      "type": "aspect",
-     "text": "Kad sam bio mali, često sam ___ kod bake.",
+     "text": "Kad sam bio mali, često sam ___ kod babe.",
      "translation": "When I was little, I often went to granny's.",
      "options": [
       "išao",
@@ -523,13 +523,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Dragan je stalno odlazio u Italiju.",
+     "prompt": "Nenad je stalno odlazio u Italiju.",
      "accepted": [
-      "Dragan was always going to Italy."
+      "Nenad was always going to Italy."
      ],
      "distractors": [
-      "cinema",
-      "keep"
+      "he",
+      "by"
      ]
     },
     {
@@ -591,8 +591,8 @@
       "Jednom sam zaboravio pasoš."
      ],
      "distractors": [
-      "zanimljiv",
-      "svaka"
+      "baštu",
+      "smejemo"
      ],
      "grammar": "once"
     },
@@ -608,13 +608,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Dvaput smo bili kod bake na selu.",
+     "text": "Dvaput smo bili kod babe na selu.",
      "translation": "We've been to granny's in the village twice.",
      "answer": "pick",
      "options": [
-      "Povremeno idemo u bioskop.",
-      "Nekada sam pio mnogo kafe.",
-      "Dvaput smo bili kod bake na selu."
+      "Dvaput smo bili kod babe na selu.",
+      "Svaki put kad dođem, baba kuva sarmu.",
+      "Jednom sam pao sa bicikla."
      ]
     },
     {
@@ -715,8 +715,8 @@
       "Odjednom je počela kiša."
      ],
      "distractors": [
-      "kolače",
-      "siva"
+      "plaže",
+      "zadovoljan"
      ],
      "grammar": "once"
     },
@@ -836,11 +836,11 @@
      "direction": "to-sr",
      "prompt": "Every time I come, granny cooks sarma.",
      "accepted": [
-      "Svaki put kad dođem, baka kuva sarmu."
+      "Svaki put kad dođem, baba kuva sarmu."
      ],
      "distractors": [
-      "gospođo",
-      "nadam"
+      "pomognem",
+      "ćerku"
      ],
      "grammar": "habits"
     },
@@ -860,7 +860,7 @@
      "translation": "Every time it rains, I'm late.",
      "answer": "pick",
      "options": [
-      "Dragan je stalno odlazio u Italiju.",
+      "Nenad je stalno odlazio u Italiju.",
       "Jednom sam zaboravio pasoš.",
       "Svaki put kad pada kiša, kasnim."
      ]
@@ -962,8 +962,8 @@
       "Obično idem peške, ali danas sam uzeo taksi."
      ],
      "distractors": [
-      "reci",
-      "osim"
+      "slikate",
+      "gorivo"
      ],
      "grammar": "once"
     },
@@ -1209,7 +1209,7 @@
      "translation": "Suddenly I remembered where the key is.",
      "answer": "pick",
      "options": [
-      "Dvaput smo bili kod bake na selu.",
+      "Dvaput smo bili kod babe na selu.",
       "Svaki put kad vidim Vesnu, priča mi sve.",
       "Odjednom sam se setio gde je ključ."
      ]
@@ -1242,7 +1242,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Šta si radio nekada, kad si bio mlad?",
        "translation": "What did you do in the old days, when you were young?",
        "replies": [
@@ -1262,7 +1262,7 @@
        ]
       },
       "n2": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "A sad?",
        "translation": "And now?",
        "replies": [
@@ -1282,7 +1282,7 @@
        ]
       },
       "n3": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Da li si nekad izgubio pasoš?",
        "translation": "Have you ever lost your passport?",
        "replies": [
@@ -1302,7 +1302,7 @@
        ]
       },
       "n4": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "I šta si uradio?",
        "translation": "And what did you do?",
        "replies": [
@@ -1322,7 +1322,7 @@
        ]
       }
      },
-     "instruction": "Your turn: tell Dragan about your habits"
+     "instruction": "Your turn: tell Nenad about your habits"
     },
     {
      "id": "e2",
@@ -1358,8 +1358,8 @@
       "Dvaput sam bio u Novom Sadu."
      ],
      "distractors": [
-      "pomozi",
-      "padati"
+      "budi",
+      "deda"
      ]
     },
     {

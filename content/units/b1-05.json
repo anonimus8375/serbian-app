@@ -4,7 +4,7 @@
  "section": 1,
  "title": "Uzmi! Uzimaj!",
  "titleEn": "Aspect in the imperative",
- "situation": "Sunday lunch at Gordana and Dragan's: come in, sit down, take more, have one rakija; then Nikola sets off on a trip and everyone gives him advice.",
+ "situation": "Sunday lunch at Lidija and Nenad's: come in, sit down, take more, have one rakija; then Tara sets off on a trip and everyone gives her advice.",
  "reviewed": false,
  "glossary": {
   "uzimaj": {
@@ -84,7 +84,8 @@
    "en": "(that) you fall"
   },
   "diraj": {
-   "en": "touch! [v impf dirati]: ne diraj = don't touch"
+   "en": "touch!: ne diraj = don't touch",
+   "vocab": "dirati"
   },
   "javljajte": {
    "en": "keep in touch (Vi, you all): javljajte se"
@@ -104,6 +105,10 @@
   },
   "brinite": {
    "en": "worry (Vi)!: ne brinite = don't worry"
+  },
+  "pričaj": {
+   "en": "talk! (to a friend): ne pričaj = don't talk",
+   "vocab": "pricati"
   }
  },
  "glossaryEn": {
@@ -221,9 +226,9 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "gordana",
-       "text": "Ulazi, ulazi! Sedi tu, pored Dragana.",
-       "translation": "Come on in! Sit there, next to Dragan."
+       "speaker": "lidija",
+       "text": "Ulazi, ulazi! Sedi tu, pored Nenada.",
+       "translation": "Come on in! Sit there, next to Nenad."
       },
       {
        "speaker": "you",
@@ -231,7 +236,7 @@
        "translation": "Thanks. It smells lovely!"
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "Uzmi sarmu, napravila sam je jutros.",
        "translation": "Take some sarma, I made it this morning."
       },
@@ -241,7 +246,7 @@
        "translation": "It's excellent!"
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "Uzimaj, uzimaj, ima još!",
        "translation": "Go on, take more, there's plenty!"
       },
@@ -251,7 +256,7 @@
        "translation": "I can't eat any more, really."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Onda popij bar jednu rakiju!",
        "translation": "Then at least have one rakija!"
       },
@@ -261,7 +266,7 @@
        "translation": "OK, just one."
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "Dolazite opet! I javljajte se!",
        "translation": "Come again! And keep in touch!"
       },
@@ -271,7 +276,7 @@
        "translation": "We will. Thanks for everything!"
       }
      ],
-     "instruction": "Lunch at Gordana and Dragan's"
+     "instruction": "Lunch at Lidija and Nenad's"
     },
     {
      "id": "e2",
@@ -280,9 +285,9 @@
      "question": "Who made the sarma?",
      "optionsLang": "en",
      "options": [
-      "Una",
-      "Gordana, this morning",
-      "Dragan"
+      "Nenad",
+      "Lidija, this morning",
+      "Una"
      ],
      "correct": 1
     },
@@ -290,7 +295,7 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "What does Dragan offer?",
+     "question": "What does Nenad offer?",
      "optionsLang": "en",
      "options": [
       "More sarma",
@@ -303,7 +308,7 @@
      "id": "e4",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Uzimaj, ima još!",
      "translation": "Go on, there's more!",
      "options": [
@@ -317,7 +322,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Popij bar jednu!",
      "translation": "At least have one!",
      "options": [
@@ -331,7 +336,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "aspect",
-     "text": "Gordana: ___, ___, ima još!",
+     "text": "Lidija: ___, ___, ima još!",
      "translation": "Go on, take more, there's plenty!",
      "options": [
       "Uzimaj",
@@ -385,8 +390,8 @@
       "Uzmi jednu!"
      ],
      "distractors": [
-      "povratnu",
-      "pomozi"
+      "baba",
+      "bila"
      ],
      "grammar": "imperative-aspect"
     },
@@ -509,8 +514,8 @@
       "Javljaj se!"
      ],
      "distractors": [
-      "predao",
-      "čekaću"
+      "imamo",
+      "osećaj"
      ],
      "grammar": "imperative-aspect"
     },
@@ -632,8 +637,8 @@
       "Ne diraj to!"
      ],
      "distractors": [
-      "ulaz",
-      "dinara"
+      "obalu",
+      "slikam"
      ],
      "grammar": "nemoj"
     },
@@ -756,8 +761,8 @@
       "Poslužite se!"
      ],
      "distractors": [
-      "ljudi",
-      "jako"
+      "pospana",
+      "ostati"
      ],
      "grammar": "imperative-aspect"
     },
@@ -810,7 +815,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Hoćeš još jedno parče?",
      "translation": "Do you want another slice?",
      "options": [
@@ -879,8 +884,8 @@
       "Stani ovde, molim te."
      ],
      "distractors": [
-      "požurite",
-      "tuširam"
+      "probaću",
+      "ključeve"
      ],
      "grammar": "imperative-aspect"
     },
@@ -1002,8 +1007,8 @@
       "Čuvaj se!"
      ],
      "distractors": [
-      "sreća",
-      "srpski"
+      "uzeću",
+      "sobu"
      ],
      "grammar": "nemoj"
     },
@@ -1196,7 +1201,7 @@
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Javljaj kako je baka.",
+     "text": "Javljaj kako je baba.",
      "translation": "Keep me posted on how granny is.",
      "answer": "type"
     },
@@ -1420,7 +1425,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "Ulazi, ulazi! Sedi tu.",
        "translation": "Come on in! Sit there.",
        "replies": [
@@ -1429,7 +1434,7 @@
          "next": "n2"
         },
         {
-         "text": "Hvala, gospođo Gordana.",
+         "text": "Hvala, gospođo Lidija.",
          "next": "n2"
         },
         {
@@ -1440,7 +1445,7 @@
        ]
       },
       "n2": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "Uzimaj, ima još!",
        "translation": "Go on, there's more!",
        "replies": [
@@ -1460,7 +1465,7 @@
        ]
       },
       "n3": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Popij bar jednu rakiju!",
        "translation": "At least have one rakija!",
        "replies": [
@@ -1475,12 +1480,12 @@
         {
          "text": "Dobro, pij jednu.",
          "next": null,
-         "wrong": "*Pij* is a command to Dragan. Say *Dobro, samo jednu.*"
+         "wrong": "*Pij* is a command to Nenad. Say *Dobro, samo jednu.*"
         }
        ]
       },
       "n4": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "Dolazite opet!",
        "translation": "Come again!",
        "replies": [
@@ -1500,13 +1505,13 @@
        ]
       }
      },
-     "instruction": "Your turn: lunch at Gordana's"
+     "instruction": "Your turn: lunch at Lidija's"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Sutra putujem za Grčku!",
      "translation": "I'm off to Greece tomorrow!",
      "options": [
@@ -1536,8 +1541,8 @@
       "Nemoj da zaboraviš pasoš!"
      ],
      "distractors": [
-      "rođen",
-      "krompir"
+      "te",
+      "ležem"
      ]
     },
     {

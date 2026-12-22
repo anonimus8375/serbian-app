@@ -96,16 +96,16 @@ ana: Onako. Umorna sam. = So-so. I'm tired.
 una: I ja sam umorna! = I'm tired too!
 ana: Šta ima? = What's up?
 you: Ništa posebno. = Nothing special.
-gordana: Dobar dan! = Hello!
+lidija: Dobar dan! = Hello!
 you: Dobar dan! Kako ste? = Hello! How are you?
-gordana: Dobro, hvala. A Vi? = Fine, thanks. And you?
+lidija: Dobro, hvala. A Vi? = Fine, thanks. And you?
 you: Odlično, hvala! = Great, thanks!
 una: Sve je u redu! = Everything's fine!
 
 qe: How is Ana? -> So-so, and tired | Great | Busy
 q: How do you ask Una's mother how she is? -> Kako ste? | Kako si? | Šta ima?
 say ana: Zdravo! Kako si? = Hi! How are you? -> Dobro sam, hvala. A ti? | Laku noć. | Doviđenja.
-say gordana: Dobro, hvala. A Vi? = Fine, thanks. And you? -> Odlično, hvala! | +Dobro sam, hvala. | Ćao!
+say lidija: Dobro, hvala. A Vi? = Fine, thanks. And you? -> Odlično, hvala! | +Dobro sam, hvala. | Ćao!
 qe: Who is tired? -> Ana and Una | You | Una's mother
 match: kako = how; odlično = great; onako = so-so; umorna = tired (woman); ništa = nothing
 
@@ -173,7 +173,7 @@ q: Marko is your age. How do you ask how he is? -> Kako si? | Kako ste?
 grammar: ti-vi
 s tiles: Kako ste? = How are you? (polite)
 s listen: Dobro, hvala. A Vi? = Fine, thanks. And you?
-say gordana: Dobar dan! Kako ste? = Hello! How are you? -> Dobro sam, hvala. A Vi? | Dobro sam, hvala. A ti? | Ćao!
+say lidija: Dobar dan! Kako ste? = Hello! How are you? -> Dobro sam, hvala. A Vi? | Dobro sam, hvala. A ti? | Ćao!
 note: With Una's mother, *A Vi?*
 say ana: Kako si? = How are you? -> Dobro sam. A ti? | Dobro sam. A Vi?
 note: Ana is a friend: *A ti?*
@@ -208,10 +208,10 @@ roleplay: Your turn: Ana, then Una's mother
 + Ništa posebno. -> n4
 + Sve je u redu. -> n4
 - Dobro jutro. :: She asked what's up: *Ništa posebno*.
-@n4 gordana: Dobar dan! = Hello!
+@n4 lidija: Dobar dan! = Hello!
 + Dobar dan! Kako ste? -> n5
 - Ćao! Kako si? :: With Una's mother use *Vi*: *Dobar dan! Kako ste?*
-@n5 gordana: Dobro, hvala. A Vi? = Fine, thanks. And you?
+@n5 lidija: Dobro, hvala. A Vi? = Fine, thanks. And you?
 + Odlično, hvala! -> end
 + Dobro sam, hvala. -> end
 - Umorna sam. :: A man says *umoran*. And maybe a happier answer!

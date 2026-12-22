@@ -1,6 +1,6 @@
 # a1-11 | Gde radiš? | Work and studies
 section: 2
-situation: Ana asks what you do for a living; Marko and Nikola talk about their jobs and studies.
+situation: Ana asks what you do for a living; Marko and Tara talk about their jobs and studies.
 reviewed: no
 
 ## words
@@ -89,8 +89,8 @@ ana: Gde je firma? U centru? = Where's the company? In the centre?
 you: Da, ali danas radim od kuće. = Yes, but today I'm working from home.
 ana: Super! Ja sam lekarka. Radim u centru. = Great! I'm a doctor. I work in the centre.
 marko: A ja sam programer. Radim od kuće. = And I'm a programmer. I work from home.
-you: A Nikola? = And Nikola?
-marko: Nikola je student. Studira na fakultetu. = Nikola is a student. He studies at university.
+you: A Tara? = And Tara?
+marko: Tara je studentkinja. Studira na fakultetu. = Tara is a student. She studies at university.
 ana: Sviđa ti se posao, Alberto? = Do you like your job, Alberto?
 you: Sviđa mi se! = I like it!
 
@@ -98,7 +98,7 @@ qe: What does Ana do? -> She's a doctor | She's a programmer | She's a student
 qe: Where is Alberto working today? -> From home | In the office | At university
 say ana: Čime se baviš? = What do you do? -> Radim u jednoj firmi. | Dobro sam, hvala. | Iz Italije sam.
 say ana: Sviđa ti se posao? = Do you like your job? -> Sviđa mi se! | Sviđa ti se! | Ne razumem.
-q: Nikola studies at university. He is: -> student | studentkinja | lekar
+q: Tara studies at university. She is: -> studentkinja | student | lekar
 match: posao = job; firma = company; kancelarija = office; šef = boss; kolega = colleague
 
 ## lesson My job [parts]
@@ -124,7 +124,7 @@ s listen: Marko je programer. = Marko is a programmer.
 s pick: Vesna je nastavnica. = Vesna is a teacher.
 s type: On je inženjer. = He's an engineer.
 s tiles-en: Ona je programerka. = She's a programmer.
-s type-en: Dragan je nastavnik. = Dragan is a teacher
+s type-en: Nenad je nastavnik. = Nenad is a teacher
 match: lekar = doctor (man); lekarka = doctor (woman); nastavnik = teacher (man); nastavnica = teacher (woman); inženjer = engineer
 
 ## lesson Where I work [parts]
@@ -140,11 +140,11 @@ s type-en: Gde je tvoja kancelarija? = Where is your office? / Where's your offi
 match: gde radiš = where do you work?; radim kao = I work as; konobar = waiter; prodavačica = shop assistant
 
 ## lesson Studying [parts]
-s tiles: Nikola je student. = Nikola is a student.
+s tiles: Tara je studentkinja. = Tara is a student.
 s listen: Studiram na fakultetu. = I study at university.
 grammar: na-poslu
 s pick: Ana nije studentkinja. = Ana isn't a student.
-fill: Nikola ___ na fakultetu. = Nikola studies at university. -> studira | studiram | studiraš
+fill: Tara ___ na fakultetu. = Tara studies at university. -> studira | studiram | studiraš
 s type: Šta studiraš? = What are you studying?
 s tiles-en: Ona je studentkinja. = She's a student.
 s listen: Studiraš ili radiš? = Do you study or work?
@@ -184,9 +184,9 @@ roleplay: Your turn: Ana asks about your work
 + Danas radim od kuće. -> n3
 - Na fakultetu sam. :: You work: *Danas radim od kuće*.
 @n3 ana: Ja sam lekarka. A Marko je programer. = I'm a doctor. And Marko is a programmer.
-+ Super! A Nikola? -> n4
++ Super! A Tara? -> n4
 - Ti si lekar? :: Ana is a woman: *lekarka*. And she just told you!
-@n4 ana: Nikola je student. A ti, sviđa ti se posao? = Nikola is a student. And you, do you like your job?
+@n4 ana: Tara je studentkinja. A ti, sviđa ti se posao? = Tara is a student. And you, do you like your job?
 + Sviđa mi se! -> end
 + Da, sviđa mi se posao. -> end
 - Sviđa ti se! :: About yourself: *Sviđa mi se*.

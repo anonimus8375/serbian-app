@@ -4,7 +4,7 @@
  "section": 7,
  "title": "Rekoh ti!",
  "titleEn": "The aorist in speech",
- "situation": "A hike with Dragan. The sky turned black, the path vanished, and somebody's sandwich went over a cliff. Told, as such things must be, in the aorist.",
+ "situation": "A hike with Nenad. The sky turned black, the path vanished, and somebody's sandwich went over a cliff. Told, as such things must be, in the aorist.",
  "reviewed": false,
  "glossary": {
   "odoh": {
@@ -344,7 +344,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Krenuli smo rano. Staza lepa, sunce, toplo…",
        "translation": "We set off early. A lovely path, sun, warm…"
       },
@@ -354,7 +354,7 @@
        "translation": "I told you to take an umbrella!"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Čekaj! I odjednom: dođe oluja! Pade grana, tačno ispred nas!",
        "translation": "Wait! And suddenly, along came a storm! A branch fell, right in front of us!"
       },
@@ -364,17 +364,17 @@
        "translation": "And there went my sandwich. The wind took it!"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Ode mast u propast! Nestade i staza.",
        "translation": "That was that! Even the path vanished."
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "A gde ste bili?",
        "translation": "And where were you?"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "U pećini! Alberto reče: \"Evo, tu je suvo.\"",
        "translation": "In a cave! Alberto said: \"Here, it's dry in here.\""
       },
@@ -394,17 +394,17 @@
        "translation": "A goat. She took my apple and ran away!"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Stigosmo kući u ponoć. Umreh od gladi!",
        "translation": "We got home at midnight. I was starving!"
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "E, sad jedite. A ja odoh da spavam!",
        "translation": "Well, eat now. And I'm off to bed!"
       }
      ],
-     "instruction": "Dragan tells the story at dinner"
+     "instruction": "Nenad tells the story at dinner"
     },
     {
      "id": "e2",
@@ -413,11 +413,11 @@
      "question": "What happened to Alberto's sandwich?",
      "optionsLang": "en",
      "options": [
-      "The wind took it",
       "He ate it",
-      "Dragan sat on it"
+      "The wind took it",
+      "Nenad sat on it"
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e3",
@@ -538,8 +538,8 @@
       "Odoh ja, vidimo se sutra!"
      ],
      "distractors": [
-      "pokaži",
-      "njena"
+      "klopu",
+      "zadužena"
      ],
      "grammar": "aorist-speech"
     },
@@ -667,8 +667,8 @@
       "Rekoh ti da poneseš jaknu!"
      ],
      "distractors": [
-      "životinja",
-      "se"
+      "ćevape",
+      "osigurač"
      ],
      "grammar": "aorist-forms"
     },
@@ -796,8 +796,8 @@
       "Ode autobus, a mi na stanici!"
      ],
      "distractors": [
-      "svratio",
-      "star"
+      "puter",
+      "devojku"
      ],
      "grammar": "aorist-speech"
     },
@@ -982,7 +982,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "I onda pas uze moj sendvič i pobeže!",
      "translation": "And then the dog took my sandwich and ran off!",
      "options": [
@@ -1109,7 +1109,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Videh medveda!",
      "translation": "I saw a bear!",
      "options": [
@@ -1190,8 +1190,8 @@
       "Autobus je otišao."
      ],
      "distractors": [
-      "učiniš",
-      "hrabra"
+      "prihvatio",
+      "radio"
      ],
      "grammar": "aorist-speech"
     },
@@ -1456,8 +1456,8 @@
       "Odosmo mi na planinu!"
      ],
      "distractors": [
-      "kratki",
-      "subota"
+      "napisana",
+      "koza"
      ]
     },
     {
@@ -1525,7 +1525,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Krenuo si bez kišobrana? Pade kiša!",
        "translation": "You set off with no umbrella? Here comes the rain!",
        "replies": [
@@ -1545,7 +1545,7 @@
        ]
       },
       "n2": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Vidi, nestade staza! Kuda sad?",
        "translation": "Look, the path's gone! Which way now?",
        "replies": [
@@ -1565,7 +1565,7 @@
        ]
       },
       "n3": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Umreh od gladi! Imaš li nešto?",
        "translation": "I'm starving! Have you got anything?",
        "replies": [
@@ -1585,7 +1585,7 @@
        ]
       },
       "n4": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Stigosmo! Eno kuće!",
        "translation": "We made it! There's the house!",
        "replies": [
@@ -1605,7 +1605,7 @@
        ]
       }
      },
-     "instruction": "Your turn: hiking with Dragan again"
+     "instruction": "Your turn: hiking with Nenad again"
     },
     {
      "id": "e2",

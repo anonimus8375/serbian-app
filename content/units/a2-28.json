@@ -4,7 +4,7 @@
  "section": 5,
  "title": "Moram da idem",
  "titleEn": "Must, can, should, allowed to",
- "situation": "Luka wants to borrow Nikola's car to drive to Novi Sad: can he drive, is he allowed to, and does he have to be back tonight?",
+ "situation": "Luka wants to borrow Tara's car to drive to Novi Sad: can he drive, is he allowed to, and does he have to be back tonight?",
  "reviewed": false,
  "glossary": {
   "moraš": {
@@ -267,21 +267,21 @@
      "lines": [
       {
        "speaker": "luka",
-       "text": "Nikola, mogu li da uzmem tvoj auto? Hoću da idem u Novi Sad.",
-       "translation": "Nikola, can I take your car? I want to go to Novi Sad."
+       "text": "Tara, mogu li da uzmem tvoj auto? Hoću da idem u Novi Sad.",
+       "translation": "Tara, can I take your car? I want to go to Novi Sad."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Znaš li da voziš?",
        "translation": "Can you drive?"
       },
       {
        "speaker": "luka",
-       "text": "Naravno! Vozim deset godina.",
-       "translation": "Of course! I've been driving for ten years."
+       "text": "Naravno! Vozim već pet godina.",
+       "translation": "Of course! I've been driving for five years."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Dobro. Ali moraš da vratiš auto do osam, imam obaveze.",
        "translation": "OK. But you have to bring the car back by eight, I have things to do."
       },
@@ -291,7 +291,7 @@
        "translation": "No problem. And am I allowed to smoke in the car?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Ne smeš! Zabranjeno je.",
        "translation": "You're not! It's forbidden."
       },
@@ -306,17 +306,17 @@
        "translation": "I know, but by car it's better."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Treba da sipaš gorivo. Nema ga mnogo.",
        "translation": "You should fill it up. There isn't much."
       },
       {
        "speaker": "luka",
-       "text": "Važi, brate!",
-       "translation": "OK, bro!"
+       "text": "Važi, Tara!",
+       "translation": "OK, Tara!"
       }
      ],
-     "instruction": "Luka wants to borrow Nikola's car"
+     "instruction": "Luka wants to borrow Tara's car"
     },
     {
      "id": "e2",
@@ -348,7 +348,7 @@
      "id": "e4",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Znaš li da voziš?",
      "translation": "Can you drive?",
      "options": [
@@ -430,8 +430,8 @@
       "Moram da idem."
      ],
      "distractors": [
-      "dečko",
-      "vikend"
+      "kosa",
+      "jabuke"
      ],
      "grammar": "modals"
     },
@@ -555,8 +555,8 @@
       "Mogu li da uzmem tvoj auto?"
      ],
      "distractors": [
-      "voleo",
-      "ležem"
+      "linija",
+      "trinaest"
      ],
      "grammar": "modals"
     },
@@ -679,8 +679,8 @@
       "Treba da učim."
      ],
      "distractors": [
-      "mamom",
-      "markova"
+      "jako",
+      "jedemo"
      ],
      "grammar": "modals"
     },
@@ -803,8 +803,8 @@
       "Smem li da uđem?"
      ],
      "distractors": [
-      "poslaću",
-      "deca"
+      "koleginica",
+      "mislio"
      ],
      "grammar": "must-not"
     },
@@ -932,8 +932,8 @@
       "Znaš li da voziš?"
      ],
      "distractors": [
-      "ljubazna",
-      "simpatičan"
+      "januara",
+      "verujem"
      ],
      "grammar": "must-not"
     },
@@ -986,7 +986,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Umeš li da plivaš?",
      "translation": "Can you swim?",
      "options": [
@@ -1056,8 +1056,8 @@
       "Ne moraš da dođeš."
      ],
      "distractors": [
-      "grožđa",
-      "studiraš"
+      "želi",
+      "imali"
      ],
      "grammar": "must-not"
     },
@@ -1187,8 +1187,8 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola ne sme da vozi posle piva.",
-     "translation": "Nikola isn't allowed to drive after beer.",
+     "text": "Tara ne sme da vozi posle piva.",
+     "translation": "Tara isn't allowed to drive after beer.",
      "answer": "type"
     },
     {
@@ -1447,7 +1447,7 @@
      "answer": "pick",
      "options": [
       "Šta hoćeš da kažeš?",
-      "Nikola ne sme da vozi posle piva.",
+      "Tara ne sme da vozi posle piva.",
       "Gosti ne smeju da sviraju posle deset."
      ]
     },
@@ -1516,7 +1516,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Šta ti treba?",
        "translation": "What do you need?",
        "replies": [
@@ -1536,7 +1536,7 @@
        ]
       },
       "n2": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Znaš li da voziš?",
        "translation": "Can you drive?",
        "replies": [
@@ -1545,7 +1545,7 @@
          "next": "n3"
         },
         {
-         "text": "Umem, vozim deset godina.",
+         "text": "Umem, vozim već deset godina.",
          "next": "n3"
         },
         {
@@ -1556,7 +1556,7 @@
        ]
       },
       "n3": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Moraš da vratiš auto do osam.",
        "translation": "You have to bring the car back by eight.",
        "replies": [
@@ -1576,7 +1576,7 @@
        ]
       },
       "n4": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "I ne smeš da pušiš u autu!",
        "translation": "And you mustn't smoke in the car!",
        "replies": [
@@ -1596,7 +1596,7 @@
        ]
       }
      },
-     "instruction": "Your turn: ask Nikola for his car"
+     "instruction": "Your turn: ask Tara for her car"
     },
     {
      "id": "e2",
@@ -1632,8 +1632,8 @@
       "Smem li da pušim ovde?"
      ],
      "distractors": [
-      "skreni",
-      "voz"
+      "ostajemo",
+      "puta"
      ]
     },
     {

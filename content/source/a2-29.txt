@@ -31,6 +31,8 @@ recite = tell me, go on (polite)
 olovku = pen (as object)
 zatvoriš = (that) you close
 da li biste mogli = could you? (polite)
+pozajmite ~ pozajmiti = (that) you lend (polite)
+zaliti = to water (plants) [v pf zaliti]
 pomognete = (that) you help (polite)
 zahvalna = grateful (woman)
 dužna = owing (woman): dužna sam ti = I owe you
@@ -39,6 +41,7 @@ pomogla = helped (woman)
 kod ćerke = at my daughter's
 dužan = owing (man)
 učiniš = (that) you do (a favour) [v pf učiniti]
+mogli ~ moći = could (you, polite; they)
 
 ## english
 may i sit down = mogu li da sednem
@@ -76,6 +79,7 @@ of course = svakako
 | | |
 | *Da li bi mogao da mi pomogneš?* | Could you help me? (to a man)
 | *Da li bi mogla da mi pozajmiš punjač?* | Could you lend me a charger? (to a woman)
+| *Da li biste mogli da mi pomognete?* | Could you help me? (*Vi*, or several people)
 | *Imam jednu molbu.* | I have a favour to ask.
 | *Hvala, dužan sam ti!* | Thanks, I owe you!
 | *Nema problema, svakako.* | No problem, of course.
@@ -87,17 +91,17 @@ vesna: Jeste, slobodno. = Yes, it's free.
 you: Hvala. Smeta li Vam ako otvorim prozor? Vruće je. = Thanks. Do you mind if I open the window? It's hot.
 vesna: Ne smeta, slobodno. Alberto?! = I don't mind, go ahead. Alberto?!
 you: Vesna! Šta radite ovde? = Vesna! What are you doing here?
-vesna: Idem kod ćerke u Novi Sad. Da li bi mogao da mi pozajmiš punjač? Prazna mi je baterija. = I'm going to my daughter's in Novi Sad. Could you lend me a charger? My battery's dead.
+vesna: Idem kod ćerke u Novi Sad. Da li biste mogli da mi pozajmite punjač? Prazna mi je baterija. = I'm going to my daughter's in Novi Sad. Could you lend me a charger? My battery's dead.
 you: Svakako, izvolite. = Of course, here you are.
 vesna: Hvala! I imam jednu molbu… = Thanks! And I have a favour to ask…
 you: Recite. = Go on.
-vesna: Da li biste mogli da dođete kod mene u subotu? Cveće treba vodu. = Could you come round on Saturday? The plants need water.
+vesna: Da li biste mogli da dođete kod mene u subotu? Treba zaliti cveće. = Could you come round on Saturday? The plants need watering.
 you: Nema problema! = No problem!
 
 qe: Who does Alberto meet on the train? -> Vesna, the neighbour | Jelena | A stranger
 qe: What favour does Vesna ask? -> To water her plants | To feed her dog | To call her daughter
 say vesna: Smeta li Vam? = Do you mind? -> Ne smeta, slobodno. | Smeta, slobodno. | Smeta li.
-say vesna: Da li bi mogao da mi pozajmiš punjač? = Could you lend me a charger? -> Svakako, izvolite. | Svakako, pozajmiš. | Mogao je.
+say vesna: Da li biste mogli da mi pozajmite punjač? = Could you lend me a charger? -> Svakako, izvolite. | Svakako, pozajmite. | Mogli ste.
 q: “Is this seat free?”: -> Je l' slobodno? | Je l' zauzeto slobodno? | Slobodan li je?
 match: slobodno = free (seat); zauzeto = taken; usluga = favour; svakako = of course; zahvalan = grateful
 
@@ -182,10 +186,10 @@ roleplay: Your turn: on the train to Novi Sad
 + Hvala. Smeta li Vam ako otvorim prozor? -> n3
 + Hvala! Vruće je, mogu li da otvorim prozor? -> n3
 - Smeta li ti ako otvorim prozor? :: To a stranger, *Vi*: *Smeta li Vam*.
-@n3 vesna: Ne smeta. Da li bi mogao da mi pozajmiš punjač? = I don't mind. Could you lend me a charger?
+@n3 vesna: Ne smeta. Da li biste mogli da mi pozajmite punjač? = I don't mind. Could you lend me a charger?
 + Svakako, izvolite. -> n4
 + Naravno, izvolite. -> n4
-- Da li bi mogao. :: She asked you. Answer *Svakako, izvolite*.
+- Da li biste mogli. :: She asked you. Answer *Svakako, izvolite*.
 @n4 vesna: Hvala! Mnogo sam Vam zahvalna. = Thank you! I'm very grateful.
 + Nema na čemu! -> end
 + Molim, nema problema. -> end
@@ -223,3 +227,5 @@ s pick: Zahvalna sam mami za sve. = I'm grateful to Mum for everything.
 s listen: Možeš li da zatvoriš vrata? = Can you close the door?
 s pick: Hoćeš da zatvoriš prozor? = Will you close the window?
 s listen: Ti si meni dužan! = You owe me!
+s tiles: Možeš li zaliti cveće u subotu? = Can you water the flowers on Saturday?
+s listen: Ko će zaliti cveće? = Who's going to water the flowers?

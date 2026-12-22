@@ -4,7 +4,7 @@
  "section": 5,
  "title": "Lik, kul, smor",
  "titleEn": "Slang",
- "situation": "Nikola writes to Alberto and Alberto understands about half. Time for a crash course, from a twenty-year-old, over a free lunch.",
+ "situation": "Tara writes to Alberto and Alberto understands about half. Time for a crash course, from a twenty-two-year-old, over a free lunch.",
  "reviewed": false,
  "glossary": {
   "baš je dobar lik": {
@@ -43,7 +43,7 @@
    "vocab": "cale"
   },
   "matori": {
-   "en": "old man; mate (slang)",
+   "en": "mate (slang, only between friends of the same age); old man",
    "vocab": "matori"
   },
   "klinac": {
@@ -62,17 +62,13 @@
    "en": "money (slang, object)",
    "vocab": "lova"
   },
-  "kinta": {
-   "en": "a penny; money (slang)",
-   "vocab": "kinta"
-  },
-  "kintu": {
-   "en": "a penny (slang, object): nemam kintu = I'm broke",
-   "vocab": "kinta"
+  "love": {
+   "en": "money (slang, genitive): nemam love = I'm broke",
+   "vocab": "lova"
   },
   "soma": {
-   "en": "a thousand (slang)",
-   "vocab": "soma"
+   "en": "thousand (slang, after numbers): dva soma = two thousand",
+   "vocab": "som"
   },
   "klopa": {
    "en": "food, grub (slang)",
@@ -171,6 +167,10 @@
   "benda": {
    "en": "band (genitive)",
    "vocab": "bend"
+  },
+  "provalila": {
+   "en": "figured out (slang, woman)",
+   "vocab": "provaliti"
   }
  },
  "glossaryEn": {
@@ -183,8 +183,8 @@
   "old man": "matori",
   "kid": "klinac / dete",
   "kids": "klinci / deca",
-  "money": "lova / lovu / novac / pare / kinta",
-  "broke": "nemam kintu",
+  "money": "lova / lovu / novac/ pare",
+  "broke": "nemam love",
   "thousand": "soma / hiljada / hiljadu",
   "food": "klopa / klopu / hrana",
   "drink": "cuga / piće",
@@ -232,14 +232,14 @@
        "brother, mate"
       ],
       [
-       "*lova, kinta*",
+       "*lova*",
        "*novac*",
        "money"
       ],
       [
-       "*soma*",
-       "*hiljada*",
-       "a thousand"
+       "*dva soma*",
+       "*dve hiljade*",
+       "two thousand"
       ],
       [
        "*klopa, cuga*",
@@ -269,7 +269,11 @@
     },
     {
      "type": "tip",
-     "text": "Slang declines like any noun: *kod keve, na gajbi, nemam kintu*. With people over fifty, use the normal word."
+     "text": "Slang declines like any noun: *kod keve, na gajbi, nemam love*. With people over fifty, use the normal word."
+    },
+    {
+     "type": "tip",
+     "text": "*Keva* and *ćale* sound a bit rude: among friends only, and never to your own mum's face. *Matori* works only between friends of the same age."
     }
    ]
   },
@@ -343,18 +347,18 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "nikola",
-       "text": "E, matori, idemo na klopu?",
-       "translation": "Hey, mate, shall we go for some food?"
+       "speaker": "tara",
+       "text": "E, brate, idemo na klopu?",
+       "translation": "Hey, bro, shall we go for some food?"
       },
       {
        "speaker": "you",
-       "text": "Zašto matori? Imam trideset dve godine!",
-       "translation": "Why \"old man\"? I'm thirty-two!"
+       "text": "Brate? Ja sam ti budući zet!",
+       "translation": "\"Bro\"? I'm your future brother-in-law!"
       },
       {
-       "speaker": "nikola",
-       "text": "Kuliraj, to se tako kaže. Samo… nemam kintu.",
+       "speaker": "tara",
+       "text": "Kuliraj, to se tako kaže. Samo… nemam love.",
        "translation": "Chill, it's just what people say. Only… I'm broke."
       },
       {
@@ -363,8 +367,8 @@
        "translation": "Again? What about the money from your mum?"
       },
       {
-       "speaker": "nikola",
-       "text": "Vidi ti njega! Naučio si! Ne, dala mi je dve soma, i to je to.",
+       "speaker": "tara",
+       "text": "Vidi ti njega! Naučio si! Ne, dala mi je dva soma, i to je to.",
        "translation": "Look at you! You've learned! No, she gave me two thousand, and that's it."
       },
       {
@@ -373,7 +377,7 @@
        "translation": "All right, it's on me. And Miloš?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Miloš je kul, gotivim ga. Ali njegov novi cimer… smor!",
        "translation": "Miloš is cool, I like him. But his new flatmate… what a bore!"
       },
@@ -383,7 +387,7 @@
        "translation": "Why?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Stalno smara: \"Tiho! Klinci, ja učim!\"",
        "translation": "He's always nagging: \"Quiet! Kids, I'm studying!\""
       },
@@ -393,8 +397,8 @@
        "translation": "Well, maybe he really is studying."
       },
       {
-       "speaker": "nikola",
-       "text": "Ma kakvi! Provalio sam ga: gleda serije.",
+       "speaker": "tara",
+       "text": "Ma kakvi! Provalila sam ga: gleda serije.",
        "translation": "Not at all! I've caught him out: he watches series."
       },
       {
@@ -403,38 +407,38 @@
        "translation": "A good guy, actually."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Znaš šta? Imaš pravo. Zovi ga na cugu!",
        "translation": "You know what? You're right. Invite him for a drink!"
       }
      ],
-     "instruction": "Lunch with Nikola"
+     "instruction": "Lunch with Tara"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "choice",
-     "question": "Why can't Nikola pay for lunch?",
+     "question": "Why can't Tara pay for lunch?",
      "optionsLang": "en",
      "options": [
-      "He's broke",
-      "He's paying next time",
-      "He forgot his wallet"
+      "She forgot her wallet",
+      "She's broke",
+      "She's paying next time"
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "What does Nikola think of Miloš?",
+     "question": "What does Tara think of Miloš?",
      "optionsLang": "en",
      "options": [
-      "He likes him",
+      "He's boring",
       "He's too old",
-      "He's boring"
+      "She likes him"
      ],
-     "correct": 0
+     "correct": 2
     },
     {
      "id": "e4",
@@ -453,13 +457,13 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Idemo na klopu?",
      "translation": "Shall we go for some food?",
      "options": [
       "Klopa.",
-      "Može, ali nemam kintu!",
-      "Može, ali nemam kinta!"
+      "Može, ali nemam love!",
+      "Može, ali nemam lova!"
      ],
      "correct": 1
     },
@@ -484,12 +488,12 @@
      "text": "Nemam ___ , plati ti!",
      "translation": "I'm broke, you pay!",
      "accepted": [
-      "kintu"
+      "love"
      ],
      "options": [
+      "lovu",
       "lova",
-      "kinta",
-      "kintu"
+      "love"
      ],
      "hint": "slang-map"
     },
@@ -542,8 +546,8 @@
       "Baš je dobar lik."
      ],
      "distractors": [
-      "koga",
-      "fotografijom"
+      "mačku",
+      "bolnica"
      ],
      "grammar": "slang-map"
     },
@@ -588,8 +592,8 @@
       "Who are these guys?"
      ],
      "distractors": [
-      "waiting",
-      "fridge"
+      "got",
+      "figured"
      ]
     },
     {
@@ -675,8 +679,8 @@
       "Keva je opet napravila sarmu."
      ],
      "distractors": [
-      "veštine",
-      "prijateljima"
+      "frižider",
+      "signala"
      ],
      "grammar": "slang-map"
     },
@@ -721,15 +725,15 @@
       "My brother lives in Italy."
      ],
      "distractors": [
-      "tonight",
-      "been"
+      "food's",
+      "is"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Čiji je ovo auto?",
      "translation": "Whose car is this?",
      "options": [
@@ -802,11 +806,11 @@
      "direction": "to-sr",
      "prompt": "I'm broke till Friday.",
      "accepted": [
-      "Nemam kintu do petka."
+      "Nemam love do petka."
      ],
      "distractors": [
-      "partizan",
-      "boli"
+      "telefonu",
+      "ukoliko"
      ],
      "grammar": "slang-map"
     },
@@ -814,7 +818,7 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "To košta dve soma.",
+     "text": "To košta dva soma.",
      "translation": "That costs two thousand.",
      "answer": "type"
     },
@@ -838,7 +842,7 @@
      "direction": "to-sr",
      "prompt": "I'm broke.",
      "accepted": [
-      "Nemam kintu."
+      "Nemam love."
      ]
     },
     {
@@ -851,8 +855,8 @@
       "I owe my flatmate five thousand."
      ],
      "distractors": [
-      "great",
-      "what's"
+      "over",
+      "out"
      ]
     },
     {
@@ -863,11 +867,11 @@
      "line": "Matori, imaš li lovu za kiriju?",
      "translation": "Mate, have you got the money for the rent?",
      "options": [
-      "Nemam kintu, brate.",
       "Kirija.",
-      "Nemam kinta, brate."
+      "Nemam lova, brate.",
+      "Nemam love, brate."
      ],
-     "correct": 0
+     "correct": 2
     },
     {
      "id": "e7",
@@ -882,12 +886,14 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-en",
-     "prompt": "Nemam kintu.",
+     "prompt": "Nemam love.",
      "accepted": [
       "I'm broke",
-      "I haven't got a penny",
-      "I don't have a penny",
-      "I don't have a dime"
+      "I've got no money",
+      "I have no money",
+      "I don't have money",
+      "I don't have any money",
+      "I haven't got any money"
      ]
     },
     {
@@ -904,16 +910,12 @@
        "money (slang, object)"
       ],
       [
-       "kinta",
-       "a penny (slang)"
-      ],
-      [
-       "kintu",
-       "a penny (object)"
+       "love",
+       "money (slang, genitive)"
       ],
       [
        "soma",
-       "a thousand"
+       "thousand (after numbers)"
       ]
      ]
     }
@@ -935,8 +937,8 @@
       "Idemo na klopu, pa na cugu."
      ],
      "distractors": [
-      "trideset",
-      "devojkom"
+      "buket",
+      "kontrola"
      ],
      "grammar": "slang-map"
     },
@@ -981,8 +983,8 @@
       "We're hanging out at home, watching a film."
      ],
      "distractors": [
-      "sister's",
-      "drink"
+      "he",
+      "isn't"
      ]
     },
     {
@@ -1069,8 +1071,8 @@
       "Koncert je bio ludilo!"
      ],
      "distractors": [
-      "dezert",
-      "pojedi"
+      "baviš",
+      "tablete"
      ],
      "grammar": "slang-verdicts"
     },
@@ -1090,7 +1092,7 @@
      "translation": "The film's rubbish.",
      "answer": "pick",
      "options": [
-      "Matori, kasniš!",
+      "Miloš kaže Marku \"matori\".",
       "Film je bez veze.",
       "Daj cimeru ključ."
      ]
@@ -1115,8 +1117,8 @@
       "Your T-shirt's cool!"
      ],
      "distractors": [
-      "figured",
-      "really"
+      "are",
+      "did"
      ]
     },
     {
@@ -1198,8 +1200,8 @@
       "Gotivim ga, dobar je lik."
      ],
      "distractors": [
-      "ukratko",
-      "učila"
+      "diplomu",
+      "bratom"
      ],
      "grammar": "slang-verdicts"
     },
@@ -1244,15 +1246,15 @@
       "I waited an hour, he stood me up."
      ],
      "distractors": [
-      "those",
-      "was"
+      "thousand",
+      "that"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Izvini što smaram, ali kad jedemo?",
      "translation": "Sorry to bug you, but when are we eating?",
      "options": [
@@ -1447,13 +1449,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-sr",
-     "prompt": "The food's on the table, mate!",
+     "prompt": "The food's on the table, bro!",
      "accepted": [
-      "Klopa je na stolu, matori!"
+      "Klopa je na stolu, brate!"
      ],
      "distractors": [
-      "loša",
-      "razmislimo"
+      "hleba",
+      "gužve"
      ]
     },
     {
@@ -1494,7 +1496,7 @@
      "answer": "pick",
      "options": [
       "Film je bez veze.",
-      "Nemam kintu.",
+      "Nemam love.",
       "Miloš opet smara, tri sata svira!"
      ]
     }
@@ -1502,7 +1504,7 @@
   },
   {
    "id": "b2-23-l8",
-   "title": "Your turn: speak like Nikola",
+   "title": "Your turn: speak like Tara",
    "kind": "your-turn",
    "reviewed": false,
    "exercises": [
@@ -1513,9 +1515,9 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "nikola",
-       "line": "Matori, šta radiš? Smor mi je…",
-       "translation": "Mate, what are you up to? I'm so bored…",
+       "speaker": "tara",
+       "line": "E, šta radiš? Smor mi je…",
+       "translation": "Hey, what are you up to? I'm so bored…",
        "replies": [
         {
          "text": "Blejim na gajbi. Dođi!",
@@ -1526,15 +1528,15 @@
          "next": "n2"
         },
         {
-         "text": "Dobar dan, Nikola. Ne radim ništa.",
+         "text": "Dobar dan, Tara. Ne radim ništa.",
          "next": null,
-         "wrong": "He'll think you're ill. Try *Blejim na gajbi.*"
+         "wrong": "She'll think you're ill. Try *Blejim na gajbi.*"
         }
        ]
       },
       "n2": {
-       "speaker": "nikola",
-       "line": "Važi! Ali nemam kintu…",
+       "speaker": "tara",
+       "line": "Važi! Ali nemam love…",
        "translation": "OK! But I'm broke…",
        "replies": [
         {
@@ -1546,14 +1548,14 @@
          "next": "n3"
         },
         {
-         "text": "Nemaš kinta.",
+         "text": "Nemaš lova.",
          "next": null,
-         "wrong": "After *nemati*, *kintu*: *nemam kintu*."
+         "wrong": "After *nemati*, the genitive: *nemaš love*."
         }
        ]
       },
       "n3": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Kul! Je l' može i Miloš?",
        "translation": "Cool! Can Miloš come too?",
        "replies": [
@@ -1573,7 +1575,7 @@
        ]
       },
       "n4": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Ludilo! Kakva je klopa tamo?",
        "translation": "Amazing! What's the food like there?",
        "replies": [
@@ -1593,7 +1595,7 @@
        ]
       }
      },
-     "instruction": "Your turn: messages from Nikola"
+     "instruction": "Your turn: messages from Tara"
     },
     {
      "id": "e2",
@@ -1620,16 +1622,16 @@
      "answer": "pick",
      "options": [
       "Burazer, idemo!",
-      "Nemam kintu.",
-      "Matori, kasniš!"
+      "Nemam love.",
+      "Miloš kaže Marku \"matori\"."
      ]
     },
     {
      "id": "e5",
      "reviewed": false,
      "type": "listen",
-     "text": "Matori, kasniš!",
-     "translation": "Mate, you're late!",
+     "text": "Miloš kaže Marku \"matori\".",
+     "translation": "Miloš calls Marko \"matori\".",
      "answer": "type"
     },
     {

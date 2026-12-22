@@ -131,7 +131,7 @@ s listen: Zezaš me? Stvarno dolaziš? = Are you kidding me? You're really comin
 s pick: U ovoj porodici je zezanje normalno. = Teasing's normal in this family.
 s type: Zezam te! = I'm kidding!
 s tiles-en: Ne zezaj, stvarno si položio? = No kidding, you really passed?
-say nikola: Alberto, tvoj srpski je kao moj italijanski. = Alberto, your Serbian's like my Italian. -> Ti ne znaš italijanski! Zezaš me? | Ti ne znaš italijanski! Zezam te? | Jezik.
+say tara: Alberto, tvoj srpski je kao moj italijanski. = Alberto, your Serbian's like my Italian. -> Ti ne znaš italijanski! Zezaš me? | Ti ne znaš italijanski! Zezam te? | Jezik.
 s listen: Dosta zezanja, idemo! = Enough messing around, let's go!
 s type-en: Ne ljuti se, zezam te! = Don't be angry, I'm kidding! / Don't be angry, I'm teasing you! / Don't be mad, I'm kidding!
 match: zezam te = I'm kidding; zezaš me = you're kidding me; zezaj = kid!; zezanje = teasing; bezobrazan = cheeky (m)
@@ -164,7 +164,7 @@ match: sarkazam = sarcasm; ozbiljno = seriously; ozbiljan = serious (m); bezobra
 s tiles: Da ti ispričam jedan vic. = Let me tell you a joke.
 grammar: teasing
 s listen: Ispričaj nam neki vic! = Tell us a joke!
-s pick: Dragan priča iste viceve trideset godina. = Dragan's been telling the same jokes for thirty years.
+s pick: Nenad priča iste viceve trideset godina. = Nenad's been telling the same jokes for thirty years.
 s type: Znaš li neki dobar vic? = Do you know a good joke?
 s tiles-en: Uđe klovn kod lekara i kaže: "Nešto mi je smešno." = A clown walks into a doctor's and says: "I feel funny."
 say marko: I onda magarac kaže: "To je moj auto!" = And then the donkey says: "That's my car!" -> Umro sam od smeha! | Umro je od smeha! | Magarac.
@@ -178,7 +178,7 @@ grammar: irony
 s listen: Naš humor je crn kao kafa. = Our humour's as black as coffee.
 s type: To je crni humor. = That's black humour.
 s tiles-en: Deda kaže: "Zdrav sam, samo sam star i bolestan." = Grandad says: "I'm healthy, I'm just old and ill."
-say dragan: Lekar kaže: još sto godina, ako ne jedem. = The doctor says: another hundred years, if I don't eat. -> Crni humor, Dragane! | Crna humor, Dragane! | Lekar.
+say nenad: Lekar kaže: još sto godina, ako ne jedem. = The doctor says: another hundred years, if I don't eat. -> Crni humor, Nenade! | Crna humor, Nenade! | Lekar.
 s listen: Stefan me je nasmejao i na najgori dan. = Stefan made me laugh even on the worst day.
 s type-en: To je crni humor. = That's black humour / That's black humor / That's dark humour / That's dark humor / It's black humour
 match: crni humor = black humour; humor = humour; nasmejao = made laugh (m); nasmejala = made laugh (f); čelu = forehead (location)
@@ -223,7 +223,7 @@ s pick: Imaš nešto na čelu. = You've got something on your forehead.
 s listen: Toplo ti je čelo, bolestan si. = Your forehead's hot, you're ill.
 s pick: Obrva ti je bela od snega! = Your eyebrow's white with snow!
 s listen: Digao je jednu obrvu. = He raised one eyebrow.
-s pick: Poljubi baku u obraz. = Kiss Granny on the cheek.
+s pick: Poljubi babu u obraz. = Kiss Granny on the cheek.
 s listen: Boli me zub, i ceo obraz. = My tooth hurts, and my whole cheek.
 s pick: Hladno je, imaš crvene obraze. = It's cold, your cheeks are red.
 s listen: Klovn je tužan. = The clown's sad.
@@ -232,7 +232,7 @@ s listen: Pijanac peva ispod prozora. = A drunk's singing under the window.
 s pick: Nije on pijanac, samo voli rakiju. = He isn't a drunk, he just likes rakija.
 s pick: Vicevi su teški na drugom jeziku. = Jokes are hard in another language.
 s listen: Sara je tiha, ali duhovita. = Sara's quiet but witty.
-s pick: Baka nas je sve nasmejala. = Granny made us all laugh.
+s pick: Baba nas je sve nasmejala. = Granny made us all laugh.
 s listen: Šef je ozbiljan čovek. = The boss is a serious man.
 s pick: Namiguje mi neki lik! = Some guy's winking at me!
 s listen: Ironija je teška stvar. = Irony's a difficult thing.
@@ -250,27 +250,27 @@ s listen: Kad sam bila devojčica, imala sam lutku. = When I was a little girl, 
 s pick: Vicevi o meni nisu dobri! = Jokes about me aren't good!
 
 ## story Deda i njegove izreke
-talk: Desa's yard. A visitor from Milan (Deda Sveta, the man from the station)
-you: Bako, neko je došao da te vidi. = Granny, somebody's come to see you.
-desa: Ko? Nije valjda opet Rada! = Who? Don't tell me it's Rada again!
-sveta: Dobar dan, Deso. Malo kasnim. = Hello, Desa. I'm a bit late.
-desa: Sveta?! Malo?! Šezdeset pet godina! = Sveta?! A bit?! Sixty-five years!
-sveta: Propustio sam voz. Ali strpljen spasen. = I missed the train. But patience pays off.
-desa: Strpljen spasen! A pismo? Zar nemaš ruke? = Patience pays off! And a letter? Haven't you got hands?
+talk: Duda's yard. A visitor from Milan (Deda Sveta, the man from the station)
+you: Baba, neko je došao da Vas vidi. = Granny, somebody's come to see you.
+duda: Ko? Nije valjda opet Rada! = Who? Don't tell me it's Rada again!
+sveta: Dobar dan, Dudo. Malo kasnim. = Hello, Duda. I'm a bit late.
+duda: Sveta?! Malo?! Šezdeset pet godina! = Sveta?! A bit?! Sixty-five years!
+sveta: Propustio sam voz. Ali strpljen, spašen. = I missed the train. But patience pays off.
+duda: Strpljen, spašen! A pismo? Zar nemaš ruke? = Patience pays off! And a letter? Haven't you got hands?
 sveta: Pisao sam. Otac mi je rekao: "Ona se udala." = I did write. My father told me: "She's got married."
-desa: Jesam. Za dobrog čoveka. Bio je dobar kao hleb. = I did. To a good man. He was as good as gold.
-sveta: Drago mi je, Deso. Ozbiljno ti kažem. = I'm glad, Desa. I mean it.
-desa: Pa sedi, bre! Jesi li gladan? = Well, sit down, for heaven's sake! Are you hungry?
+duda: Jesam. Za dobrog čoveka. Bio je dobar kao hleb. = I did. To a good man. He was as good as gold.
+sveta: Drago mi je, Dudo. Ozbiljno ti kažem. = I'm glad, Duda. I mean it.
+duda: Pa sedi, bre! Jesi li gladan? = Well, sit down, for heaven's sake! Are you hungry?
 sveta: Ko kasno dolazi, mnogo jede! = He who comes late eats a lot!
-desa: Nema te izreke! = There's no such saying!
+duda: Nema te izreke! = There's no such saying!
 sveta: Sad ima. = There is now.
 una: Alberto… ona se smeje kao devojčica. = Alberto… she's laughing like a little girl.
 
-qe: Who is the visitor? -> The man Alberto met at Milan station | Desa's brother | Rada's husband
-qe: Why did Sveta stop writing? -> He was told Desa had married | He lost her address | He didn't love her
+qe: Who is the visitor? -> The man Alberto met at Milan station | Duda's brother | Rada's husband
+qe: Why did Sveta stop writing? -> He was told Duda had married | He lost her address | He didn't love her
 qe: Is "He who comes late eats a lot" a real proverb? -> No, he's just made it up | Yes, an old one | Yes, an Italian one
-say sveta: Kasnim samo šezdeset pet godina! = I'm only sixty-five years late! -> Strpljen spasen, deda Sveto! | Kratke noge, deda Sveto! | Voz.
-say desa: Nema te izreke! = There's no such saying! -> Sad ima, bako! | Sad imaš, bako! | Izreka.
+say sveta: Kasnim samo šezdeset pet godina! = I'm only sixty-five years late! -> Strpljen, spašen, deda Sveto! | Kratke noge, deda Sveto! | Voz.
+say duda: Nema te izreke! = There's no such saying! -> Sad ima, baba! | Sad imaš, baba! | Izreka.
 s listen: Bio je dobar kao hleb. = He was as good as gold.
 s pick: Ko kasno dolazi, mnogo jede! = He who comes late eats a lot!
 s listen: Ozbiljno ti kažem. = I mean it.

@@ -4,7 +4,7 @@
  "section": 6,
  "title": "Ko rano rani",
  "titleEn": "Proverbs",
- "situation": "Six in the morning in the village. Desa has already fed the hens and has a proverb for every one of Nikola's excuses.",
+ "situation": "Six in the morning in the village. Duda has already fed the hens and has a proverb for every one of Tara's excuses.",
  "reviewed": false,
  "glossary": {
   "izreka": {
@@ -30,8 +30,13 @@
   "jedna lasta ne čini proleće": {
    "en": "one swallow doesn't make a summer"
   },
-  "strpljen spasen": {
-   "en": "patience pays off"
+  "strpljen": {
+   "en": "patient (man): strpljen, spašen = patience pays off",
+   "vocab": "strpljen"
+  },
+  "spašen": {
+   "en": "saved (man): strpljen, spašen = patience pays off",
+   "vocab": "spasen"
   },
   "gde ima dima": {
    "en": "where there's smoke"
@@ -48,8 +53,8 @@
   "ljubav na prvi pogled": {
    "en": "love at first sight"
   },
-  "ispeci pa reci": {
-   "en": "think before you speak (bake it, then say it)"
+  "bolje sprečiti nego lečiti": {
+   "en": "better safe than sorry"
   },
   "jatu": {
    "en": "flock (dative, location)",
@@ -155,11 +160,12 @@
    "en": "trouble, effort (genitive)",
    "vocab": "muka"
   },
-  "prvo skoči pa reci hop": {
-   "en": "don't count your chickens (first jump, then say hop)"
+  "bolje ikad nego nikad": {
+   "en": "better late than never"
   },
-  "svaka ptica svome jatu": {
-   "en": "birds of a feather: svaka ptica svome jatu leti"
+  "skita": {
+   "en": "wanders about: ko pita, ne skita = if you ask, you won't get lost",
+   "vocab": "skitati"
   },
   "nauka": {
    "en": "science; learning",
@@ -188,6 +194,14 @@
   "krovu": {
    "en": "roof (location)",
    "vocab": "krov"
+  },
+  "sama": {
+   "en": "alone (woman)",
+   "vocab": "sam"
+  },
+  "čestitaj": {
+   "en": "congratulate! (to a friend)",
+   "vocab": "cestitati"
   }
  },
  "glossaryEn": {
@@ -196,8 +210,9 @@
   "proverb": "izreka",
   "the early bird": "ko rano rani",
   "no pain no gain": "bez muke nema nauke",
-  "patience pays off": "strpljen spasen",
-  "think before you speak": "ispeci pa reci",
+  "patience pays off": "strpljen, spašen",
+  "better safe than sorry": "bolje sprečiti nego lečiti",
+  "better late than never": "bolje ikad nego nikad",
   "where there's smoke": "gde ima dima",
   "there's fire": "ima i vatre",
   "short legs": "kratke noge",
@@ -211,8 +226,8 @@
   "ducks": "patke",
   "pigeon": "golub",
   "pigeons": "golubovi",
-  "swallow": "lasta / gutaš",
-  "swallows": "laste / guta",
+  "swallow": "lasta /",
+  "swallows": "laste",
   "sparrow": "vrabac",
   "wing": "krilo",
   "wings": "krila",
@@ -247,7 +262,7 @@
        "to students"
       ],
       [
-       "*Strpljen spasen.*",
+       "*Strpljen, spašen.*",
        "patient, saved",
        "to the impatient"
       ],
@@ -300,16 +315,16 @@
        "a lie has short legs"
       ],
       [
-       "*Ispeci pa reci.*",
-       "bake it, then say it"
+       "*Bolje sprečiti nego lečiti.*",
+       "better to prevent than to cure"
       ],
       [
-       "*Svaka ptica svome jatu leti.*",
-       "every bird flies to its own flock"
+       "*Ko pita, ne skita.*",
+       "who asks doesn't wander about"
       ],
       [
-       "*Prvo skoči pa reci hop.*",
-       "first jump, then say hop"
+       "*Bolje ikad nego nikad.*",
+       "better ever than never"
       ]
      ]
     },
@@ -342,57 +357,57 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Dobro jutro! Ko rano rani, dve sreće grabi!",
        "translation": "Good morning! The early bird catches the worm!"
       },
       {
-       "speaker": "nikola",
-       "text": "Bako, šest je sati…",
+       "speaker": "tara",
+       "text": "Baba, šest je sati…",
        "translation": "Granny, it's six o'clock…"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Petao peva od četiri. Kokoške čekaju doručak.",
        "translation": "The rooster's been crowing since four. The hens are waiting for breakfast."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Meni je dosta jedna sreća. U deset.",
        "translation": "One piece of luck's enough for me. At ten."
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Bez muke nema nauke, dete. Tako ćeš i ispit…",
        "translation": "No pain, no gain, child. It's the same with your exam…"
       },
       {
-       "speaker": "nikola",
-       "text": "Položio sam ispit prošli put!",
+       "speaker": "tara",
+       "text": "Položila sam ispit prošli put!",
        "translation": "I passed the exam last time!"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Jedna lasta ne čini proleće.",
        "translation": "One swallow doesn't make a summer."
       },
       {
        "speaker": "you",
-       "text": "Bako, imaš li ti izreku za sve?",
+       "text": "Baba, imate li Vi izreku za sve?",
        "translation": "Granny, do you have a saying for everything?"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Za sve. A gde je moja guska?",
        "translation": "For everything. And where's my goose?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Nije valjda lisica…",
        "translation": "Don't tell me the fox…"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Lisica! Vidi pero na zemlji! Gde ima dima…",
        "translation": "The fox! Look, a feather on the ground! Where there's smoke…"
       },
@@ -407,7 +422,7 @@
        "translation": "Good morning! Why's the goose sleeping on my bed?"
       }
      ],
-     "instruction": "Desa's yard at dawn"
+     "instruction": "Duda's yard at dawn"
     },
     {
      "id": "e2",
@@ -431,7 +446,7 @@
      "options": [
       "The fox took it",
       "It flew away",
-      "Nikola cooked it"
+      "Tara cooked it"
      ],
      "correct": 0
     },
@@ -452,15 +467,15 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Opet spavaš do deset!",
      "translation": "You're sleeping till ten again!",
      "options": [
-      "Znam, bako: gde ima dima…",
       "Krevet.",
-      "Znam, bako: ko rano rani…"
+      "Znam, baba: ko rano rani…",
+      "Znam, baba: gde ima dima…"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e6",
@@ -470,9 +485,9 @@
      "line": "Čekam taj posao već mesec dana.",
      "translation": "I've been waiting for that job for a month.",
      "options": [
-      "Strpljen spasen.",
-      "Lisica.",
-      "Kratke noge."
+      "Strpljen, spašen.",
+      "Kratke noge.",
+      "Lisica."
      ],
      "correct": 0
     },
@@ -541,8 +556,8 @@
       "Ko rano rani, dve sreće grabi."
      ],
      "distractors": [
-      "glasno",
-      "slažem"
+      "skretanje",
+      "probajte"
      ],
      "grammar": "proverbs-work"
     },
@@ -562,9 +577,9 @@
      "translation": "Our rooster crows at four.",
      "answer": "pick",
      "options": [
-      "Nikola spava, a Desa dve sreće grabi.",
-      "Naš petao peva u četiri.",
-      "Laste se vraćaju u aprilu."
+      "Rekao je da je bolestan, a bio je na utakmici. U laži su kratke noge!",
+      "Uzmi jaknu, bolje sprečiti nego lečiti!",
+      "Naš petao peva u četiri."
      ]
     },
     {
@@ -587,15 +602,15 @@
       "What a pain, no power again!"
      ],
      "distractors": [
-      "where",
-      "that"
+      "my",
+      "quiet"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Učim već tri sata!",
      "translation": "I've been studying for three hours!",
      "options": [
@@ -665,11 +680,11 @@
      "direction": "to-sr",
      "prompt": "Patience pays off: the bus is coming!",
      "accepted": [
-      "Strpljen spasen: autobus stiže!"
+      "Strpljen, spašen: autobus stiže!"
      ],
      "distractors": [
-      "dugujem",
-      "zalepim"
+      "neprijatno",
+      "pasoša"
      ],
      "grammar": "proverbs-work"
     },
@@ -689,8 +704,8 @@
      "translation": "The swallows come back in April.",
      "answer": "pick",
      "options": [
-      "U laži su kratke noge.",
-      "Nikola spava, a Desa dve sreće grabi.",
+      "Kako kaže moja baba…",
+      "Pazi, guska ujeda!",
       "Laste se vraćaju u aprilu."
      ]
     },
@@ -701,7 +716,7 @@
      "direction": "to-sr",
      "prompt": "Patience pays off.",
      "accepted": [
-      "Strpljen spasen."
+      "Strpljen, spašen."
      ]
     },
     {
@@ -709,13 +724,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Prvo skoči pa reci hop!",
+     "prompt": "Stigao si! Bolje ikad nego nikad.",
      "accepted": [
-      "Don't count your chickens before they hatch!"
+      "You've arrived! Better late than never."
      ],
      "distractors": [
-      "worm",
-      "fly"
+      "short",
+      "ask"
      ]
     },
     {
@@ -758,8 +773,12 @@
      "type": "match",
      "pairs": [
       [
-       "strpljen spasen",
-       "patience pays off"
+       "strpljen",
+       "patient"
+      ],
+      [
+       "spašen",
+       "saved"
       ],
       [
        "lasta",
@@ -797,8 +816,8 @@
       "Tiha voda breg roni."
      ],
      "distractors": [
-      "ćerka",
-      "kul"
+      "blato",
+      "peć"
      ],
      "grammar": "proverbs-people"
     },
@@ -814,13 +833,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Miloš i Nikola? Svaka ptica svome jatu leti.",
-     "translation": "Miloš and Nikola? Birds of a feather flock together.",
+     "text": "Ne znaš gde je? Ko pita, ne skita!",
+     "translation": "You don't know where it is? If you ask, you won't get lost!",
      "answer": "pick",
      "options": [
+      "Ne znaš gde je? Ko pita, ne skita!",
       "U laži su kratke noge.",
-      "Miloš i Nikola? Svaka ptica svome jatu leti.",
-      "Oni su uvek zajedno: svaka ptica svome jatu leti."
+      "Muka mi je od one pite."
      ]
     },
     {
@@ -843,8 +862,8 @@
       "Pigeons fly in a flock."
      ],
      "distractors": [
-      "we",
-      "had"
+      "only",
+      "her"
      ]
     },
     {
@@ -852,12 +871,12 @@
      "reviewed": false,
      "type": "dialogue",
      "speaker": "ana",
-     "line": "Marko i Alberto opet zajedno gledaju utakmicu.",
-     "translation": "Marko and Alberto are watching the match together again.",
+     "line": "Prvi put idem sama u Niš.",
+     "translation": "I'm going to Niš alone for the first time.",
      "options": [
+      "Niš.",
       "Jedna lasta ne čini proleće!",
-      "Ptica.",
-      "Svaka ptica svome jatu leti!"
+      "Samo pitaj: ko pita, ne skita!"
      ],
      "correct": 2
     },
@@ -929,8 +948,8 @@
       "U laži su kratke noge."
      ],
      "distractors": [
-      "vrv",
-      "pila"
+      "tokom",
+      "retko"
      ],
      "grammar": "proverbs-people"
     },
@@ -946,13 +965,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Ispeci pa reci!",
-     "translation": "Think before you speak!",
+     "text": "Uzmi jaknu, bolje sprečiti nego lečiti!",
+     "translation": "Take a jacket, better safe than sorry!",
      "answer": "pick",
      "options": [
-      "Rada rano rani, kao i Desa.",
-      "Pazi, guska ujeda!",
-      "Ispeci pa reci!"
+      "Strpljen, spašen, kaže deda.",
+      "Uzmi jaknu, bolje sprečiti nego lečiti!",
+      "Sara je tiha, ali tiha voda breg roni."
      ]
     },
     {
@@ -975,8 +994,8 @@
       "He said he was ill, and he was at the match. Lies have short legs!"
      ],
      "distractors": [
-      "waters",
-      "aren't"
+      "safe",
+      "gain"
      ]
     },
     {
@@ -1022,16 +1041,16 @@
        "where there's smoke"
       ],
       [
-       "ima i vatre",
-       "there's fire"
+       "skita",
+       "wanders about"
       ],
       [
        "kratke noge",
        "short legs"
       ],
       [
-       "ispeci pa reci",
-       "think before you speak"
+       "bolje sprečiti nego lečiti",
+       "better safe than sorry"
       ],
       [
        "lisicu",
@@ -1057,8 +1076,8 @@
       "To je bila ljubav na prvi pogled."
      ],
      "distractors": [
-      "kupujem",
-      "četvrti"
+      "njen",
+      "ljube"
      ],
      "grammar": "proverbs-people"
     },
@@ -1078,9 +1097,9 @@
      "translation": "For her it was at third sight.",
      "answer": "pick",
      "options": [
+      "Ko rano rani, prvi pije kafu.",
       "Za nju je to bilo na treći pogled.",
-      "Strpljen spasen, kaže deda.",
-      "Lisica je pametna životinja."
+      "Ko rano rani, dve sreće grabi."
      ]
     },
     {
@@ -1098,13 +1117,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Ljubav ulazi kroz stomak, kaže baka.",
+     "prompt": "Ljubav ulazi kroz stomak, kaže baba.",
      "accepted": [
       "\"Love comes in through the stomach,\" says Granny."
      ],
      "distractors": [
-      "off",
-      "i"
+      "there's",
+      "feather"
      ]
     },
     {
@@ -1171,13 +1190,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-sr",
-     "prompt": "As my granny says: think before you speak.",
+     "prompt": "As my granny says: better safe than sorry.",
      "accepted": [
-      "Kako kaže moja baka: ispeci pa reci."
+      "Kako kaže moja baba: bolje sprečiti nego lečiti."
      ],
      "distractors": [
-      "drugaricu",
-      "koža"
+      "lisicu",
+      "prozor"
      ],
      "grammar": "proverbs-work"
     },
@@ -1198,8 +1217,8 @@
      "answer": "pick",
      "options": [
       "To je samo izreka, ne ljuti se.",
-      "Gde je gnezdo?",
-      "Laste se vraćaju u aprilu."
+      "Vrabac je mali, ali hrabar.",
+      "Strpljen, spašen, kaže deda."
      ]
     },
     {
@@ -1209,7 +1228,7 @@
      "direction": "to-sr",
      "prompt": "As my granny says…",
      "accepted": [
-      "Kako kaže moja baka…"
+      "Kako kaže moja baba…"
      ]
     },
     {
@@ -1217,13 +1236,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Desa ima izreke za svaki dan.",
+     "prompt": "Duda ima izreke za svaki dan.",
      "accepted": [
-      "Desa has sayings for every day."
+      "Duda has sayings for every day."
      ],
      "distractors": [
-      "your",
-      "science"
+      "back",
+      "got"
      ]
     },
     {
@@ -1236,7 +1255,7 @@
      "options": [
       "Posao.",
       "Kratke noge, Jelena.",
-      "Strpljen spasen, Jelena."
+      "Strpljen, spašen, Jelena."
      ],
      "correct": 2
     },
@@ -1253,7 +1272,7 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-en",
-     "prompt": "Kako kaže moja baka…",
+     "prompt": "Kako kaže moja baba…",
      "accepted": [
       "As my granny says",
       "As my grandma says",
@@ -1308,8 +1327,8 @@
      "translation": "The pigeon's eating from my hand.",
      "answer": "pick",
      "options": [
-      "Mačka je opet na krovu!",
-      "Jedna lasta ne čini proleće.",
+      "Gde je gnezdo?",
+      "Zakasnio si, ali bolje ikad nego nikad.",
       "Golub jede iz moje ruke."
      ]
     },
@@ -1329,9 +1348,9 @@
      "translation": "A sparrow's singing outside the window.",
      "answer": "pick",
      "options": [
-      "Vrabac peva ispred prozora.",
-      "Ljubav ulazi kroz stomak, kaže baka.",
-      "Desa ima izreke za svaki dan."
+      "Uzmi jaknu, bolje sprečiti nego lečiti!",
+      "Laste se vraćaju u aprilu.",
+      "Vrabac peva ispred prozora."
      ]
     },
     {
@@ -1350,8 +1369,8 @@
      "translation": "I'm writing a letter, give me a pen.",
      "answer": "pick",
      "options": [
-      "Našla sam belo pero.",
-      "Golubovi lete u jatu.",
+      "Gde ima dima, ima i vatre.",
+      "Zakasnio si, ali bolje ikad nego nikad.",
       "Pišem pismo, daj mi pero."
      ]
     },
@@ -1371,9 +1390,9 @@
      "translation": "Where's the nest?",
      "answer": "pick",
      "options": [
+      "Uzmi jaknu, bolje sprečiti nego lečiti!",
       "Gde je gnezdo?",
-      "Kod nas je bila ljubav na prvi pogled.",
-      "Miloš svira na krovu."
+      "Tiha voda breg roni."
      ]
     },
     {
@@ -1392,9 +1411,9 @@
      "translation": "The fox is a clever animal.",
      "answer": "pick",
      "options": [
-      "Gde je gnezdo?",
       "Lisica je pametna životinja.",
-      "Kakva muka, opet nema struje!"
+      "Boli ga krilo, ne može da leti.",
+      "U gnezdu su tri jaja."
      ]
     },
     {
@@ -1421,9 +1440,9 @@
      "translation": "A plane has two wings.",
      "answer": "pick",
      "options": [
-      "Pišem pismo, daj mi pero.",
-      "Ljubav ulazi kroz stomak, kaže baka.",
-      "Avion ima dva krila."
+      "Avion ima dva krila.",
+      "Patke ne vole mačke.",
+      "Laste se vraćaju u aprilu."
      ]
     },
     {
@@ -1442,9 +1461,9 @@
      "translation": "That pie's made me feel sick.",
      "answer": "pick",
      "options": [
-      "Muka mi je od one pite.",
-      "Vrabac je mali, ali hrabar.",
-      "Svaka kokoška ima ime."
+      "Bez muke nema nauke.",
+      "Gde ima dima, ima i vatre.",
+      "Muka mi je od one pite."
      ]
     },
     {
@@ -1458,28 +1477,22 @@
     {
      "id": "e5",
      "reviewed": false,
-     "type": "tiles",
-     "direction": "to-sr",
-     "prompt": "Think before you speak, and there'll be no trouble.",
-     "accepted": [
-      "Ispeci pa reci, i neće biti problema."
-     ],
-     "distractors": [
-      "starija",
-      "napisala"
-     ]
+     "type": "listen",
+     "text": "Zakasnio si, ali bolje ikad nego nikad.",
+     "translation": "You're late, but better late than never.",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola spava, a Desa dve sreće grabi.",
-     "translation": "Nikola sleeps, and Desa catches the worm.",
+     "text": "Tara spava, a Duda dve sreće grabi.",
+     "translation": "Tara sleeps, and Duda catches the worm.",
      "answer": "pick",
      "options": [
-      "Nikola spava, a Desa dve sreće grabi.",
-      "Miloš i Nikola? Svaka ptica svome jatu leti.",
-      "Boli ga krilo, ne može da leti."
+      "Tara spava, a Duda dve sreće grabi.",
+      "Bez muke nema nauke.",
+      "Tvoje cene nisu tačne."
      ]
     },
     {
@@ -1490,16 +1503,16 @@
      "translation": "Birds fly in a flock.",
      "answer": "pick",
      "options": [
-      "Ptice lete u jatu.",
-      "Golubovi lete u jatu.",
-      "Rada rano rani, kao i Desa."
+      "Naš petao peva u četiri.",
+      "Čestitaj joj danas, bolje ikad nego nikad.",
+      "Ptice lete u jatu."
      ]
     },
     {
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Strpljen spasen, kaže deda.",
+     "text": "Strpljen, spašen, kaže deda.",
      "translation": "\"Patience pays off,\" says Grandad.",
      "answer": "type"
     },
@@ -1507,21 +1520,21 @@
      "id": "e9",
      "reviewed": false,
      "type": "listen",
-     "text": "Rada rano rani, kao i Desa.",
-     "translation": "Rada gets up early, just like Desa.",
+     "text": "Rada rano rani, kao i Duda.",
+     "translation": "Rada gets up early, just like Duda.",
      "answer": "pick",
      "options": [
-      "Dve patke su na reci.",
-      "Rada rano rani, kao i Desa.",
-      "Guske čuvaju kuću bolje od psa."
+      "Ta patka te prati!",
+      "Rada rano rani, kao i Duda.",
+      "Kod nas je bila ljubav na prvi pogled."
      ]
     },
     {
      "id": "e10",
      "reviewed": false,
      "type": "listen",
-     "text": "Prvo skoči pa reci hop, još nismo pobedili.",
-     "translation": "Don't count your chickens, we haven't won yet.",
+     "text": "Ko pita, ne skita, kaže Nenad.",
+     "translation": "\"Ask and you won't get lost,\" says Nenad.",
      "answer": "type"
     }
    ]
@@ -1536,13 +1549,13 @@
      "id": "e1",
      "reviewed": false,
      "type": "listen",
-     "text": "Oni su uvek zajedno: svaka ptica svome jatu leti.",
-     "translation": "They're always together: birds of a feather.",
+     "text": "Čestitaj joj danas, bolje ikad nego nikad.",
+     "translation": "Congratulate her today, better late than never.",
      "answer": "pick",
      "options": [
-      "Golub jede iz moje ruke.",
-      "To je bila ljubav na prvi pogled.",
-      "Oni su uvek zajedno: svaka ptica svome jatu leti."
+      "Svaka kokoška ima ime.",
+      "Čestitaj joj danas, bolje ikad nego nikad.",
+      "Da imam krila, bio bih kod tebe."
      ]
     },
     {
@@ -1557,13 +1570,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Desina sarma je prava nauka!",
-     "translation": "Desa's sarma is a real science!",
+     "text": "Dudina sarma je prava nauka!",
+     "translation": "Duda's sarma is a real science!",
      "answer": "pick",
      "options": [
-      "Guske čuvaju kuću bolje od psa.",
-      "Ove priče nisu tačne.",
-      "Desina sarma je prava nauka!"
+      "Patke ne vole mačke.",
+      "Tvoje cene nisu tačne.",
+      "Dudina sarma je prava nauka!"
      ]
     },
     {
@@ -1582,8 +1595,8 @@
      "translation": "These stories aren't true.",
      "answer": "pick",
      "options": [
-      "Našla sam belo pero.",
-      "Nikola spava, a Desa dve sreće grabi.",
+      "Tiha voda breg roni.",
+      "Da imam krila, bio bih kod tebe.",
       "Ove priče nisu tačne."
      ]
     },
@@ -1603,9 +1616,30 @@
      "translation": "Miloš is playing on the roof.",
      "answer": "pick",
      "options": [
+      "Lisica se boji petla.",
       "Miloš svira na krovu.",
-      "Da imam krila, bio bih kod tebe.",
-      "Lasta ima gnezdo na terasi."
+      "Dudina sarma je prava nauka!"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sama sam kod kuće.",
+     "translation": "I'm home alone. (woman)",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tara voli da bude sama.",
+     "translation": "Tara likes being alone.",
+     "answer": "pick",
+     "options": [
+      "Tara voli da bude sama.",
+      "Bez muke nema nauke.",
+      "Miloš svira na krovu."
      ]
     }
    ]
@@ -1623,12 +1657,12 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "nikola",
-       "line": "Ispit je za tri dana, a ja nisam ni počeo!",
+       "speaker": "tara",
+       "line": "Ispit je za tri dana, a ja nisam ni počela!",
        "translation": "The exam's in three days, and I haven't even started!",
        "replies": [
         {
-         "text": "Bez muke nema nauke, Nikola!",
+         "text": "Bez muke nema nauke, Tara!",
          "next": "n2"
         },
         {
@@ -1643,8 +1677,8 @@
        ]
       },
       "n2": {
-       "speaker": "nikola",
-       "line": "Joj, pričaš kao baka! A Sara uči svaki dan, tiho…",
+       "speaker": "tara",
+       "line": "Joj, pričaš kao baba! A Sara uči svaki dan, tiho…",
        "translation": "Oh no, you sound like Granny! And Sara studies every day, quietly…",
        "replies": [
         {
@@ -1663,8 +1697,8 @@
        ]
       },
       "n3": {
-       "speaker": "nikola",
-       "line": "Ali prošli put sam položio!",
+       "speaker": "tara",
+       "line": "Ali prošli put sam položila!",
        "translation": "But I passed last time!",
        "replies": [
         {
@@ -1672,7 +1706,7 @@
          "next": "n4"
         },
         {
-         "text": "Prvo skoči pa reci hop!",
+         "text": "To je bilo prošli put!",
          "next": "n4"
         },
         {
@@ -1683,12 +1717,12 @@
        ]
       },
       "n4": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Dobro, učim! Ali kad će sreća?",
        "translation": "All right, I'm studying! But when does the luck come?",
        "replies": [
         {
-         "text": "Strpljen spasen!",
+         "text": "Strpljen, spašen!",
          "next": null
         },
         {
@@ -1698,12 +1732,12 @@
         {
          "text": "Kratke noge.",
          "next": null,
-         "wrong": "Only half a proverb, and the wrong one: *Strpljen spasen!*"
+         "wrong": "Only half a proverb, and the wrong one: *Strpljen, spašen!*"
         }
        ]
       }
      },
-     "instruction": "Your turn: you've become Desa"
+     "instruction": "Your turn: you've become Duda"
     },
     {
      "id": "e2",
@@ -1721,9 +1755,9 @@
      "translation": "The hens are asleep, quiet!",
      "answer": "pick",
      "options": [
-      "Tiha voda breg roni.",
-      "Strpljen spasen, kaže deda.",
-      "Kokoške spavaju, tiho!"
+      "Kokoške spavaju, tiho!",
+      "Golub jede iz moje ruke.",
+      "Bez muke nema nauke."
      ]
     },
     {
@@ -1738,13 +1772,13 @@
      "id": "e5",
      "reviewed": false,
      "type": "listen",
-     "text": "Desa je kupila novog petla.",
-     "translation": "Desa's bought a new rooster.",
+     "text": "Duda je kupila novog petla.",
+     "translation": "Duda's bought a new rooster.",
      "answer": "pick",
      "options": [
-      "Miloš svira na krovu.",
-      "Izreke su stare, ali tačne.",
-      "Desa je kupila novog petla."
+      "Gde je gnezdo?",
+      "Duda je kupila novog petla.",
+      "Nauka kaže da je kafa zdrava!"
      ]
     },
     {
@@ -1763,9 +1797,9 @@
      "translation": "That duck's following you!",
      "answer": "pick",
      "options": [
-      "Ta patka te prati!",
-      "Desa je kupila novog petla.",
-      "Vrabac je mali, ali hrabar."
+      "Ove priče nisu tačne.",
+      "Svaka kokoška ima ime.",
+      "Ta patka te prati!"
      ]
     },
     {
@@ -1784,9 +1818,9 @@
      "translation": "Watch out, the goose bites!",
      "answer": "pick",
      "options": [
-      "Muka je kad nema struje.",
-      "Pazi, guska ujeda!",
-      "U laži su kratke noge."
+      "Uzmi jaknu, bolje sprečiti nego lečiti!",
+      "Gde je gnezdo?",
+      "Pazi, guska ujeda!"
      ]
     },
     {

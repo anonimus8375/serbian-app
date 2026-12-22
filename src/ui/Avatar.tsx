@@ -1,5 +1,6 @@
 // Simple illustrated faces for dialogue characters.
 import type { AvatarColor } from './avatarColor.ts';
+import type { Look } from './looks.ts';
 
 export type { AvatarColor };
 
@@ -11,8 +12,15 @@ const SKIN: Record<AvatarColor, { bg: string; hair: string; face: string }> = {
   red: { bg: '#ffe4e6', hair: '#1f1f25', face: '#f1c09a' },
 };
 
-export function Avatar({ color, long = false, size = 56 }: { color: AvatarColor; long?: boolean; size?: number }) {
-  const c = SKIN[color];
+interface Props {
+  color: AvatarColor;
+  long?: boolean;
+  look?: Look;
+  size?: number;
+}
+
+export function Avatar({ color, long = false, look = {}, size = 56 }: Props) {
+  const c = { ...SKIN[color], ...(look.hair && { hair: look.hair }) };
   return (
     <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true" className="avatar">
       <circle cx="32" cy="32" r="32" fill={c.bg} />
@@ -23,6 +31,16 @@ export function Avatar({ color, long = false, size = 56 }: { color: AvatarColor;
       <ellipse cx="26.5" cy="35" rx="2" ry="2.6" fill="#23252d" />
       <ellipse cx="37.5" cy="35" rx="2" ry="2.6" fill="#23252d" />
       <path d="M27 41.5c2.8 2.6 7.2 2.6 10 0" stroke="#23252d" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+      {look.moustache && (
+        <path d="M25.5 40.2c2-1.8 5-1.8 6.5-.4 1.5-1.4 4.5-1.4 6.5 .4-2 1.5-4.8 1.3-6.5 .2-1.7 1.1-4.5 1.3-6.5-.2z" fill={c.hair} />
+      )}
+      {look.glasses && (
+        <g fill="none" stroke="#3d4152" strokeWidth="1.5">
+          <circle cx="26.5" cy="35" r="4.7" />
+          <circle cx="37.5" cy="35" r="4.7" />
+          <path d="M31.2 34.5q.8-.6 1.6 0" />
+        </g>
+      )}
       <circle cx="22.5" cy="40" r="2.4" fill="#ff8f8f" opacity="0.45" />
       <circle cx="41.5" cy="40" r="2.4" fill="#ff8f8f" opacity="0.45" />
     </svg>

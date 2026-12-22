@@ -4,7 +4,7 @@
  "section": 5,
  "title": "Gledao si?",
  "titleEn": "Films, series and books",
- "situation": "Movie night with Nikola and Sara: choosing what to watch, a Serbian series you watch with subtitles, and a strict no-spoilers rule.",
+ "situation": "Movie night with Tara and Sara: choosing what to watch, a Serbian series you watch with subtitles, and a strict no-spoilers rule.",
  "reviewed": false,
  "glossary": {
   "epizodu": {
@@ -30,7 +30,8 @@
    "vocab": "reziser"
   },
   "lik": {
-   "en": "character (in a story) [n m]: glavni lik = the main character"
+   "en": "character (in a story): glavni lik = the main character",
+   "vocab": "lik"
   },
   "scena": {
    "en": "scene",
@@ -262,7 +263,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Šta da pogledamo? Film ili seriju?",
        "translation": "What shall we watch? A film or a series?"
       },
@@ -287,8 +288,8 @@
        "translation": "It's set in Belgrade, thirty years ago. The main character is a taxi driver."
       },
       {
-       "speaker": "nikola",
-       "text": "Znam je! Gledao sam celu prvu sezonu. Na kraju taksista…",
+       "speaker": "tara",
+       "text": "Znam je! Gledala sam celu prvu sezonu. Na kraju taksista…",
        "translation": "I know it! I watched the whole first season. At the end the taxi driver…"
       },
       {
@@ -297,7 +298,7 @@
        "translation": "Don't give away the ending! I haven't watched the last episode yet."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Dobro, dobro. Ali vredi pogledati.",
        "translation": "OK, OK. But it's worth watching."
       },
@@ -307,7 +308,7 @@
        "translation": "Let's watch an old comedy then. Ko to tamo peva?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Tata je gledao taj film sto puta!",
        "translation": "Dad's watched that film a hundred times!"
       },
@@ -336,7 +337,7 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "Why does Alberto stop Nikola?",
+     "question": "Why does Alberto stop Tara?",
      "optionsLang": "en",
      "options": [
       "He doesn't want to know the ending",
@@ -376,7 +377,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Na kraju taksista…",
      "translation": "At the end the taxi driver…",
      "options": [
@@ -446,8 +447,8 @@
       "O čemu se radi?"
      ],
      "distractors": [
-      "čaj",
-      "upravo"
+      "elegantna",
+      "upalili"
      ],
      "grammar": "films"
     },
@@ -570,8 +571,8 @@
       "Glavni lik je jedan taksista."
      ],
      "distractors": [
-      "rekla",
-      "gledati"
+      "baba",
+      "katastrofa"
      ],
      "grammar": "films"
     },
@@ -624,7 +625,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Ko je tvoj omiljeni lik?",
      "translation": "Who's your favourite character?",
      "options": [
@@ -694,8 +695,8 @@
       "Nemoj da mi otkriješ kraj!"
      ],
      "distractors": [
-      "smeha",
-      "nemački"
+      "čujem",
+      "ključevi"
      ],
      "grammar": "spoilers"
     },
@@ -818,8 +819,8 @@
       "Vredi pogledati."
      ],
      "distractors": [
-      "njoj",
-      "odemo"
+      "zgradu",
+      "tvrdoglavi"
      ],
      "grammar": "films"
     },
@@ -942,8 +943,8 @@
       "Moraš da pogledaš ovu seriju!"
      ],
      "distractors": [
-      "pričaš",
-      "li"
+      "slušam",
+      "utakmica"
      ],
      "grammar": "films"
     },
@@ -1066,8 +1067,8 @@
       "Gledam sa titlovima na srpskom."
      ],
      "distractors": [
-      "prognozi",
-      "obećavamo"
+      "kopiju",
+      "uspela"
      ],
      "grammar": "spoilers"
     },
@@ -1107,28 +1108,28 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Dragan je gledao taj film sto puta.",
+     "prompt": "Nenad je gledao taj film sto puta.",
      "accepted": [
-      "Dragan's watched that film a hundred times."
+      "Nenad's watched that film a hundred times."
      ],
      "distractors": [
-      "knew",
-      "when's"
+      "there",
+      "travels"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Jesi li gledao Ko to tamo peva?",
      "translation": "Have you seen Ko to tamo peva?",
      "options": [
       "Film.",
-      "Nisam, ali Nikola kaže da je odličan.",
-      "Nisam, ali Nikola kažem da je odličan."
+      "Nisam, ali Tara kažem da je odličan.",
+      "Nisam, ali Tara kaže da je odličan."
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e7",
@@ -1581,7 +1582,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Šta da pogledamo?",
        "translation": "What shall we watch?",
        "replies": [
@@ -1621,7 +1622,7 @@
        ]
       },
       "n3": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Na kraju taksista…",
        "translation": "At the end the taxi driver…",
        "replies": [
@@ -1697,8 +1698,8 @@
       "Ta epizoda je bila najbolja."
      ],
      "distractors": [
-      "kaput",
-      "njih"
+      "mleka",
+      "planinarenje"
      ]
     },
     {
@@ -2005,8 +2006,8 @@
      "Ovo je bio najčudniji dan."
     ],
     "distractors": [
-     "kijam",
-     "benzin"
+     "kovrdžavu",
+     "smešan"
     ]
    },
    {

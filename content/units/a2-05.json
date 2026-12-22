@@ -4,7 +4,7 @@
  "section": 1,
  "title": "Pre dve godine",
  "titleEn": "Time in the past",
- "situation": "At Sunday lunch Dragan asks about your life: where you were born, when you came to Belgrade, and how long ago you met Una.",
+ "situation": "At Sunday lunch Nenad asks about your life: where you were born, when you came to Belgrade, and how long ago you met Una.",
  "reviewed": false,
  "glossary": {
   "pre dve godine": {
@@ -104,6 +104,10 @@
   },
   "završio sam fakultet": {
    "en": "I finished university"
+  },
+  "igrala": {
+   "en": "played (woman)",
+   "vocab": "igrati"
   }
  },
  "glossaryEn": {
@@ -281,7 +285,7 @@
  "lessons": [
   {
    "id": "a2-05-l1",
-   "title": "Dragan asks",
+   "title": "Nenad asks",
    "kind": "conversation",
    "reviewed": false,
    "exercises": [
@@ -291,7 +295,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Alberto, gde si rođen?",
        "translation": "Alberto, where were you born?"
       },
@@ -301,7 +305,7 @@
        "translation": "I was born in Italy, in '94."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "I tamo si odrastao?",
        "translation": "And you grew up there?"
       },
@@ -311,7 +315,7 @@
        "translation": "Yes, I grew up in Italy and I finished university there."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "A kad si došao u Beograd?",
        "translation": "And when did you come to Belgrade?"
       },
@@ -321,7 +325,7 @@
        "translation": "Two years ago."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "A Unu si upoznao…",
        "translation": "And you met Una…"
       },
@@ -336,7 +340,7 @@
        "translation": "Right. And we've been together since then."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "A stan?",
        "translation": "And the flat?"
       },
@@ -346,7 +350,7 @@
        "translation": "We moved recently, a month ago."
       }
      ],
-     "instruction": "Dragan asks about your life"
+     "instruction": "Nenad asks about your life"
     },
     {
      "id": "e2",
@@ -378,7 +382,7 @@
      "id": "e4",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Gde si rođen?",
      "translation": "Where were you born?",
      "options": [
@@ -392,7 +396,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Kad si došao u Beograd?",
      "translation": "When did you come to Belgrade?",
      "options": [
@@ -460,8 +464,8 @@
       "Došao sam pre dve godine."
      ],
      "distractors": [
-      "razumeš",
-      "gibanica"
+      "devedeset",
+      "ceo"
      ],
      "grammar": "ago"
     },
@@ -588,8 +592,8 @@
       "To je bilo davno."
      ],
      "distractors": [
-      "hleb",
-      "bolestan"
+      "pasulj",
+      "preselio"
      ],
      "grammar": "when-since"
     },
@@ -597,7 +601,7 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Nedavno smo bili kod bake.",
+     "text": "Nedavno smo bili kod babe.",
      "translation": "We were at granny's recently.",
      "answer": "type"
     },
@@ -711,8 +715,8 @@
       "Kad sam bio mali, igrao sam fudbal."
      ],
      "distractors": [
-      "star",
-      "dobru"
+      "će",
+      "jesen"
      ],
      "grammar": "when-since"
     },
@@ -734,7 +738,7 @@
      "options": [
       "Bio sam u Novom Sadu prošle godine.",
       "Kad sam bio mali, nisam voleo sarmu.",
-      "Nedavno smo bili kod bake."
+      "Nedavno smo bili kod babe."
      ]
     },
     {
@@ -765,7 +769,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Šta si voleo kad si bio mali?",
      "translation": "What did you like when you were little?",
      "options": [
@@ -834,8 +838,8 @@
       "Od tada smo zajedno."
      ],
      "distractors": [
-      "voliš",
-      "stara"
+      "sviđaju",
+      "komšije"
      ],
      "grammar": "when-since"
     },
@@ -944,8 +948,8 @@
       "Rođen sam devedeset četvrte."
      ],
      "distractors": [
-      "onda",
-      "grozno"
+      "poslao",
+      "vodu"
      ],
      "grammar": "born"
     },
@@ -1109,7 +1113,7 @@
      "answer": "pick",
      "options": [
       "Zbog posla? Ne, zbog Une!",
-      "Nedavno smo bili kod bake.",
+      "Nedavno smo bili kod babe.",
       "Upoznali smo se na moru. Od tada…"
      ]
     },
@@ -1168,12 +1172,12 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Nikola je igrao ceo dan.",
+     "prompt": "Tara je igrala ceo dan.",
      "accepted": [
-      "Nikola played all day."
+      "Tara played all day."
      ],
      "distractors": [
-      "were",
+      "years",
       "serbian"
      ]
     },
@@ -1221,7 +1225,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Gde si rođen, Alberto?",
        "translation": "Where were you born, Alberto?",
        "replies": [
@@ -1241,7 +1245,7 @@
        ]
       },
       "n2": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "A kad si došao u Beograd?",
        "translation": "And when did you come to Belgrade?",
        "replies": [
@@ -1261,7 +1265,7 @@
        ]
       },
       "n3": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "A sa Unom si…",
        "translation": "And with Una you've been…",
        "replies": [
@@ -1281,7 +1285,7 @@
        ]
       },
       "n4": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Bravo! I sad učiš srpski?",
        "translation": "Bravo! And now you're learning Serbian?",
        "replies": [
@@ -1301,13 +1305,13 @@
        ]
       }
      },
-     "instruction": "Your turn: tell Dragan your story"
+     "instruction": "Your turn: tell Nenad your story"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Kad ste se preselili?",
      "translation": "When did you move?",
      "options": [
@@ -1337,8 +1341,8 @@
       "Odrastao sam na moru."
      ],
      "distractors": [
-      "subotom",
-      "nisam"
+      "porodica",
+      "mogao"
      ]
     },
     {
@@ -1388,7 +1392,7 @@
      "translation": "I finished university a long time ago.",
      "answer": "pick",
      "options": [
-      "Nikola je igrao ceo dan.",
+      "Tara je igrala ceo dan.",
       "Gde si rođena, Ana?",
       "Završio sam fakultet davno."
      ]

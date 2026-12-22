@@ -1,6 +1,6 @@
 # a2-50 | Imamo problem | Problems on the road
 section: 8
-situation: On the way from Novi Sad to granny Desa's village in Nikola's car: you miss the turning, get a flat tyre, and have to find a mechanic.
+situation: On the way from Novi Sad to granny Duda's village in Tara's car: you miss the turning, get a flat tyre, and have to find a mechanic.
 reviewed: no
 
 ## words
@@ -82,7 +82,7 @@ what do we do now = šta sad da radimo
 - Ne brini, rešićemo. = Don't worry, we'll sort it out.
 
 ## lesson On the way to the village [conversation]
-talk: Driving to granny Desa's village
+talk: Driving to granny Duda's village
 una: Alberto, mislim da smo propustili skretanje. = Alberto, I think we've missed the turning.
 you: Jao… Imamo problem. I čuješ li to? = Oh no… We have a problem. And can you hear that?
 una: Šta je to? = What's that?
@@ -91,8 +91,8 @@ una: Super. Šta sad da radimo? = Great. What do we do now?
 you: Ne brini, rešićemo. Izvinite, gde je najbliža benzinska pumpa? = Don't worry, we'll sort it out. Excuse me, where's the nearest petrol station?
 turista: Pet kilometara pravo. Tamo ima i mehaničar. = Five kilometres straight on. There's a mechanic there too.
 you: Hvala Vam mnogo! = Thank you very much!
-una: Zvaću baku. Reći ću joj da ćemo zakasniti. = I'll call granny. I'll tell her we'll be late.
-you: I Nikolu… On ne zna da mu auto ima problem! = And Nikola… He doesn't know his car has a problem!
+una: Zvaću babu. Reći ću joj da ćemo zakasniti. = I'll call granny. I'll tell her we'll be late.
+you: I Taru… Ona ne zna da joj je pukla guma! = And Tara… She doesn't know she's got a flat tyre!
 
 qe: What's the first problem? -> They missed the turning | They lost the wallet | They ran out of petrol
 qe: How far is the petrol station? -> Five kilometres | Fifty kilometres | Next to them
@@ -167,7 +167,7 @@ s listen: Šta sad da radimo? = What do we do now?
 s pick: Mehaničar je rešio problem za sat vremena. = The mechanic fixed the problem in an hour.
 s type: Sve je rešeno! = Everything's sorted!
 s tiles-en: Teško je rešiti sve sam. = It's hard to sort everything out alone.
-say nikola: Šta je bilo sa autom? = What happened with the car? -> Pukla je guma, ali sve je u redu. | Pukla sam guma, ali je u redu. | Auto.
+say tara: Šta je bilo sa autom? = What happened with the car? -> Pukla je guma, ali sve je u redu. | Pukla sam guma, ali je u redu. | Auto.
 s listen: Hvala, mnogo ste nam pomogli! = Thank you, you helped us a lot!
 s type-en: Rešićemo. = We'll sort it out / We'll fix it
 match: šta sad da radimo = what do we do now?; rešiti = to solve; kvar = breakdown; guma = tyre
@@ -191,12 +191,12 @@ roleplay: Your turn: sort out the flat tyre
 + Hvala, mnogo ste nam pomogli! -> end
 - Hvala ti mnogo. :: To a stranger: *Hvala Vam*.
 
-say desa: Zašto kasnite, deco? = Why are you late, kids? -> Pukla nam je guma, izvini, bako. | Pukla nam je guma, izvinite, bako je. | Kasnimo.
+say duda: Zašto kasnite, deco? = Why are you late, kids? -> Pukla nam je guma, izvinite, baba. | Pukla nam je guma, izvinite, baba je. | Kasnimo.
 s type: Imamo problem sa autom. = We have a problem with the car.
 s tiles: Policija je na putu. = The police are on their way.
 s listen: Najbliža pumpa radi? Radi. = Is the nearest petrol station open? It is.
 s type-en: Pozovite policiju! = Call the police!
-s pick: Zakasnili smo na ručak kod bake. = We were late for lunch at granny's.
+s pick: Zakasnili smo na ručak kod babe. = We were late for lunch at granny's.
 s listen: Mehaničar je fin. = The mechanic is nice.
 s pick: Kvar je rešen. = The fault is fixed.
 s listen: Pozovite mehaničara! = Call a mechanic!
@@ -210,7 +210,9 @@ s pick: Problem je rešen? Jeste. = Is the problem solved? Yes.
 s listen: Kupili smo kafu na benzinskoj pumpi. = We bought coffee at the petrol station.
 s pick: Skretanje je levo. = The turning is on the left.
 s listen: Ko je rešio problem? Mehaničar. = Who fixed the problem? The mechanic.
-s pick: Nikola je rešio sve. = Nikola sorted everything out.
+s pick: Mehaničar je rešio sve. = The mechanic sorted everything out.
 s listen: Opet si zakasnio! = You're late again!
 s pick: Nemoj da zakasniš na voz. = Don't miss the train.
 s listen: Požuri, da ne zakasniš! = Hurry, so you're not late!
+s listen: Taj problem je rešen. = That problem is solved.
+s listen: Čekamo te na benzinskoj pumpi. = We're waiting for you at the petrol station.

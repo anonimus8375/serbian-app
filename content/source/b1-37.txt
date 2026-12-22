@@ -1,6 +1,6 @@
 # b1-37 | Na telefonu ceo dan | On the phone all day
 section: 6
-situation: Una says you spend too much time on your phone. Then Nikola rings: Granny Desa has got a strange message about a parcel.
+situation: Una says you spend too much time on your phone. Then Tara rings: Granny Duda has got a strange message about a parcel.
 reviewed: no
 
 ## words
@@ -82,20 +82,20 @@ talk: The strange message
 una: Znaš li koliko vremena provodiš na telefonu? = Do you know how much time you spend on your phone?
 you: Ne mnogo. Samo pratim vesti. = Not much. I just follow the news.
 una: Vesti? Gledaš mačke! = The news? You're looking at cats!
-you: Čekaj, zove Nikola. Halo? = Wait, Nikola's calling. Hello?
-nikola: Baka je dobila poruku: "Paket čeka, klikni na link." = Granny got a message: "Your parcel is waiting, click on the link."
+you: Čekaj, zove Tara. Halo? = Wait, Tara's calling. Hello?
+tara: Baba je dobila poruku: "Paket čeka, klikni na link." = Granny got a message: "Your parcel is waiting, click on the link."
 you: Da li je nešto naručila? = Did she order anything?
-nikola: Baka? Preko interneta? Nikad u životu! = Granny? Online? Never in her life!
+tara: Baba? Preko interneta? Nikad u životu! = Granny? Online? Never in her life!
 you: Onda je to prevara. Nije valjda kliknula? = Then it's a scam. She hasn't clicked, has she?
-nikola: Nije. Traže broj kartice, a ona nema karticu! = No. They want a card number, and she hasn't got a card!
+tara: Nije. Traže broj kartice, a ona nema karticu! = No. They want a card number, and she hasn't got a card!
 you: Odlično! Obriši poruku. I nikad ne daj lozinku ni podatke. = Excellent! Delete the message. And never give out passwords or details.
-una: Vidiš? Baka je pametna žena. = You see? Granny's a clever woman.
+una: Vidiš? Baba je pametna žena. = You see? Granny's a clever woman.
 
 qe: What does Una think Alberto looks at on his phone? -> Cats | The news | Emails
-qe: How do they know the message is a scam? -> Desa never orders anything online | The link doesn't work | Nikola sent it
-qe: Why didn't Desa give her card number? -> She hasn't got a card | She lost it | She doesn't trust Nikola
+qe: How do they know the message is a scam? -> Duda never orders anything online | The link doesn't work | Tara sent it
+qe: Why didn't Duda give her card number? -> She hasn't got a card | She lost it | She doesn't trust Tara
 say una: Šta radiš na telefonu ceo dan? = What do you do on your phone all day? -> Samo pratim vesti! | Samo provodiš vesti! | Telefon.
-say nikola: Baka je dobila poruku i link. = Granny got a message and a link. -> To je prevara! Obriši poruku. | To je dostava! Okači poruku. | Link.
+say tara: Baba je dobila poruku i link. = Granny got a message and a link. -> To je prevara! Obriši poruku. | To je dostava! Okači poruku. | Link.
 fill: Previše vremena ___ na telefonu. = I spend too much time on my phone. -> provodim | trošim | pratim
 hint: spending-time
 match: prevara = scam; paket = parcel; lozinka = password; link = link; podatke = details (object)
@@ -143,7 +143,7 @@ s listen: Koliko sati dnevno provodiš na telefonu? = How many hours a day do yo
 s pick: Vikend provodim bez telefona. = I spend the weekend without my phone.
 s type: Stalno si na telefonu! = You're always on your phone!
 s tiles-en: Kad gledam u ekran, bole me oči. = When I look at the screen, my eyes hurt.
-say gordana: Alberto, i ti gledaš u telefon za stolom? = Alberto, you too, looking at your phone at the table? -> Izvinite, samo sam gledao vesti. | Izvini, samo sam gledao vesti. | Sto.
+say lidija: Alberto, i ti gledaš u telefon za stolom? = Alberto, you too, looking at your phone at the table? -> Izvinite, samo sam gledao vesti. | Izvini, samo sam gledao vesti. | Sto.
 s listen: Ekran mi ne radi. = My screen isn't working.
 s type-en: Stalno si na telefonu! = You're always on your phone!
 match: provodim = I spend (time); provodiš = you spend (time); ekran = screen; telefonu = phone (location)
@@ -167,7 +167,7 @@ s listen: Po meni, društvene mreže nisu tako loše. = In my view, social media
 s pick: Bez interneta ne bih mogao da radim. = Without the internet I couldn't work.
 s type: Ne radi mi internet. = My internet isn't working.
 s tiles-en: Prednost je što mogu da vidim mamu i tatu. = The advantage is that I can see Mum and Dad.
-say dragan: U moje vreme nije bilo telefona! = In my day there were no phones! -> S jedne strane, to je bilo lepo. | S jedna strana, to je bilo lepo. | Vreme.
+say nenad: U moje vreme nije bilo telefona! = In my day there were no phones! -> S jedne strane, to je bilo lepo. | S jedna strana, to je bilo lepo. | Vreme.
 s listen: Lako je naći vesti preko interneta. = It's easy to find the news online.
 s type-en: Ne radi mi internet. = My internet isn't working / My internet is down
 match: mreže = networks; podatke = details (object); okačio = posted (m); okači = post it!; kliknula = clicked (f)
@@ -178,18 +178,18 @@ roleplay: Your turn: help with the strange message
 + Samo pratim vesti! -> n2
 + U pravu si, provodim previše vremena na telefonu. -> n2
 - Provodiš previše vremena na telefonu. :: About you: *provodim*.
-@n2 nikola: Baka je dobila poruku: "Paket čeka." Šta da radim? = Granny got a message: "Your parcel is waiting." What should I do?
+@n2 tara: Baba je dobila poruku: "Paket čeka." Šta da radim? = Granny got a message: "Your parcel is waiting." What should I do?
 + Da li je nešto naručila? -> n3
 + Ne klikni na link! -> n3
 - Klikni na link! :: Never! *Ne klikni na link!*
-@n3 nikola: Nije ništa naručila. Traže broj kartice. = She didn't order anything. They want a card number.
+@n3 tara: Nije ništa naručila. Traže broj kartice. = She didn't order anything. They want a card number.
 + To je prevara! Obriši poruku. -> n4
 + Obriši to! Ne daj podatke. -> n4
-- To je dostava. :: Desa hasn't ordered anything: *To je prevara!*
-@n4 nikola: Dobro. Hvala, brate! = OK. Thanks, bro!
-+ Nema na čemu. Pozdravi baku! -> end
-+ Ništa, brate! Baka je pametna žena. -> end
-- Nema na čemu. Pozdravi baka! :: The object: *baku*.
+- To je dostava. :: Duda hasn't ordered anything: *To je prevara!*
+@n4 tara: Dobro. Hvala, brate! = OK. Thanks, bro!
++ Nema na čemu. Pozdravi babu! -> end
++ Ništa, Tara! Baba je pametna žena. -> end
+- Nema na čemu. Pozdravi baba! :: The object: *babu*.
 
 s listen: Moram da promenim lozinku. = I have to change my password.
 s pick: Moja lozinka više ne radi. = My password doesn't work any more.
@@ -223,27 +223,27 @@ s listen: Ova aplikacija nije besplatna. = This app isn't free.
 ## story Velika rasprava
 talk: A dinner without phones
 una: Predlažem nešto: jedna večera bez telefona. = I've got a suggestion: one dinner without phones.
-nikola: Bez telefona? Ali kako ću da živim? = Without phones? But how will I live?
-dragan: Odlično! Potpuno se slažem. U moje vreme smo razgovarali. = Excellent! I completely agree. In my day we used to talk.
+tara: Bez telefona? Ali kako ću da živim? = Without phones? But how will I live?
+nenad: Odlično! Potpuno se slažem. U moje vreme smo razgovarali. = Excellent! I completely agree. In my day we used to talk.
 you: Zavisi. Šta ako neko zove? = It depends. What if somebody calls?
-gordana: Niko ne zove u nedelju, sine. = Nobody calls on a Sunday, dear.
+lidija: Niko ne zove u nedelju, sine. = Nobody calls on a Sunday, dear.
 una: Ko prvi gleda u telefon, pere sudove! = Whoever looks at their phone first does the dishes!
-nikola: To nije pošteno! = That's not fair!
-you: Ne slažem se, Nikola. Po meni, to je dobra ideja. = I don't agree, Nikola. In my view, it's a good idea.
-dragan: Živeli! A sad, Alberto, ko je u pravu: selo ili grad? = Cheers! So, Alberto, who's right: country or city?
-you: Pre svega, Dragane, kako ide dijeta? = First of all, Dragan, how's the diet going?
-gordana: Dobro pitanje! Dragane, ko je pojeo kolače? = Good question! Dragan, who ate the cakes?
-dragan: Čekaj, neko me zove! Moram da se javim. = Wait, somebody's calling me! I have to answer.
+tara: To nije pošteno! = That's not fair!
+you: Ne slažem se, Tara. Po meni, to je dobra ideja. = I don't agree, Tara. In my view, it's a good idea.
+nenad: Živeli! A sad, Alberto, ko je u pravu: selo ili grad? = Cheers! So, Alberto, who's right: country or city?
+you: Pre svega, Nenade, kako ide dijeta? = First of all, Nenad, how's the diet going?
+lidija: Dobro pitanje! Nenade, ko je pojeo kolače? = Good question! Nenad, who ate the cakes?
+nenad: Čekaj, neko me zove! Moram da se javim. = Wait, somebody's calling me! I have to answer.
 una: Tata! Ti pereš sudove! = Dad! You're doing the dishes!
 
 qe: What does Una suggest? -> A dinner without phones | A dinner in a restaurant | A diet
 qe: What happens to the first person who looks at their phone? -> They wash the dishes | They pay for dinner | They cook
-qe: What does Gordana ask Dragan? -> Who ate the cakes | Who called | Whether he smokes
-qe: Who does the dishes in the end? -> Dragan | Nikola | Alberto
+qe: What does Lidija ask Nenad? -> Who ate the cakes | Who called | Whether he smokes
+qe: Who does the dishes in the end? -> Nenad | Tara | Alberto
 say una: Večera bez telefona. Šta misliš? = A dinner without phones. What do you think? -> Po meni, to je dobra ideja. | Po tebi, to je dobra ideja. | Telefon.
-say nikola: To nije pošteno! = That's not fair! -> Ne slažem se, Nikola. | Ne slažeš se, Nikola. | Pošteno.
-say dragan: Ko je u pravu: selo ili grad? = Who's right: country or city? -> Zavisi. Kako ide dijeta? | Zavisi. Kako idem dijeta? | Grad.
-aspect: Dragane, ko je ___ kolače? = Dragan, who ate the cakes? -> jeo | *pojeo :: They're all gone: *pojeo*.
+say tara: To nije pošteno! = That's not fair! -> Ne slažem se, Tara. | Ne slažeš se, Tara. | Pošteno.
+say nenad: Ko je u pravu: selo ili grad? = Who's right: country or city? -> Zavisi. Kako ide dijeta? | Zavisi. Kako idem dijeta? | Grad.
+aspect: Nenade, ko je ___ kolače? = Nenad, who ate the cakes? -> jeo | *pojeo :: They're all gone: *pojeo*.
 s listen: Ko prvi gleda u telefon, pere sudove! = Whoever looks at their phone first does the dishes!
 s pick: U moje vreme smo razgovarali. = In my day we used to talk.
 s listen: Neko me zove, moram da se javim. = Somebody's calling me, I have to answer.

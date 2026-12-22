@@ -24,7 +24,8 @@
    "vocab": "niz"
   },
   "protiv": {
-   "en": "against [prep]: nemam ništa protiv = I've got nothing against it"
+   "en": "against: nemam ništa protiv = I've got nothing against it",
+   "vocab": "protiv"
   },
   "među": {
    "en": "among, between",
@@ -322,13 +323,13 @@
       },
       {
        "speaker": "you",
-       "text": "U toj staroj kafani je Dragan radio kad je bio student.",
-       "translation": "In that old kafana Dragan worked when he was a student."
+       "text": "U toj staroj kafani je Nenad radio kad je bio student.",
+       "translation": "In that old kafana Nenad worked when he was a student."
       },
       {
        "speaker": "luka",
-       "text": "I tu je upoznao Gordanu? Una mi je pričala!",
-       "translation": "And that's where he met Gordana? Una told me!"
+       "text": "I tu je upoznao Lidiju? Una mi je pričala!",
+       "translation": "And that's where he met Lidija? Una told me!"
       },
       {
        "speaker": "you",
@@ -360,11 +361,11 @@
      "question": "What's in the old building among the houses?",
      "optionsLang": "en",
      "options": [
-      "Una's old school",
+      "The kafana where Nenad worked",
       "A museum",
-      "The kafana where Dragan worked"
+      "Una's old school"
      ],
-     "correct": 2
+     "correct": 0
     },
     {
      "id": "e3",
@@ -386,11 +387,11 @@
      "question": "What do Alberto and Una do every Sunday?",
      "optionsLang": "en",
      "options": [
-      "They walk along the river",
-      "They visit Desa",
-      "They go to the kafana"
+      "They go to the kafana",
+      "They visit Duda",
+      "They walk along the river"
      ],
-     "correct": 0
+     "correct": 2
     },
     {
      "id": "e5",
@@ -481,8 +482,8 @@
       "Živim u starom, lepom gradu."
      ],
      "distractors": [
-      "pomozi",
-      "luka"
+      "putuje",
+      "ležeš"
      ],
      "grammar": "case-table"
     },
@@ -607,8 +608,8 @@
       "Bili smo u jednoj staroj kafani."
      ],
      "distractors": [
-      "sestre",
-      "jer"
+      "luka",
+      "živela"
      ],
      "grammar": "case-table"
     },
@@ -731,8 +732,8 @@
       "Idem sa njom u grad."
      ],
      "distractors": [
-      "moramo",
-      "dole"
+      "slatko",
+      "skupo"
      ],
      "grammar": "pronoun-forms"
     },
@@ -855,8 +856,8 @@
       "Idemo kroz park do reke."
      ],
      "distractors": [
-      "novembar",
-      "banane"
+      "tetovažu",
+      "jer"
      ],
      "grammar": "prepositions-cases"
     },
@@ -984,8 +985,8 @@
       "Idem ka centru."
      ],
      "distractors": [
-      "uspem",
-      "programer"
+      "iskustva",
+      "pre"
      ],
      "grammar": "case-table"
     },
@@ -1126,8 +1127,8 @@
       "Idemo starom stazom prema tvrđavi."
      ],
      "distractors": [
-      "slike",
-      "slobodan"
+      "krompira",
+      "tatine"
      ],
      "grammar": "prepositions-cases"
     },
@@ -1315,8 +1316,8 @@
       "Gledam ga kroz prozor."
      ],
      "distractors": [
-      "duguješ",
-      "stižem"
+      "mrežama",
+      "bavim"
      ]
     }
    ]
@@ -1379,15 +1380,15 @@
        "translation": "And what's here, among the houses?",
        "replies": [
         {
-         "text": "Kafana. Tu je radio Dragan.",
+         "text": "Kafana. Tu je radio Nenad.",
          "next": "n4"
         },
         {
-         "text": "U toj staroj kafani je Dragan upoznao Gordanu.",
+         "text": "U toj staroj kafani je Nenad upoznao Lidiju.",
          "next": "n4"
         },
         {
-         "text": "U toj starom kafani je radio Dragan.",
+         "text": "U toj starom kafani je radio Nenad.",
          "next": null,
          "wrong": "*Kafana* is feminine: *u toj staroj kafani*."
         }

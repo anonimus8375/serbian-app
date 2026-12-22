@@ -185,11 +185,11 @@
      "lines": [
       {
        "speaker": "you",
-       "text": "Nikola, znaš li možda šta Una sprema?",
-       "translation": "Nikola, do you happen to know what Una's planning?"
+       "text": "Tara, znaš li možda šta Una sprema?",
+       "translation": "Tara, do you happen to know what Una's planning?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Ne znam o čemu pričaš.",
        "translation": "I don't know what you're talking about."
       },
@@ -199,17 +199,17 @@
        "translation": "She's always on the phone, whispering. And Marko asked me whether I'm free on Saturday."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Možda samo hoće da idete na pivo.",
        "translation": "Maybe he just wants you to go for a beer."
       },
       {
        "speaker": "you",
-       "text": "Možda. Ali zašto je Gordana pitala koju tortu volim?",
-       "translation": "Maybe. But why did Gordana ask what cake I like?"
+       "text": "Možda. Ali zašto je Lidija pitala koju tortu volim?",
+       "translation": "Maybe. But why did Lidija ask what cake I like?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Ne znam ko ti je šta pitao. Ja ništa ne znam!",
        "translation": "I don't know who asked you what. I don't know anything!"
       },
@@ -219,8 +219,8 @@
        "translation": "You always know everything. I wonder whether this is for my birthday."
       },
       {
-       "speaker": "nikola",
-       "text": "Ćuti, ništa nisam rekao!",
+       "speaker": "tara",
+       "text": "Ćuti, ništa nisam rekla!",
        "translation": "Hush, I didn't say anything!"
       },
       {
@@ -229,7 +229,7 @@
        "translation": "You didn't, but now I know."
       }
      ],
-     "instruction": "You ask Nikola what's happening"
+     "instruction": "You ask Tara what's happening"
     },
     {
      "id": "e2",
@@ -248,7 +248,7 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "What did Gordana ask?",
+     "question": "What did Lidija ask?",
      "optionsLang": "en",
      "options": [
       "What cake he likes",
@@ -264,7 +264,7 @@
      "question": "What does Alberto suspect?",
      "optionsLang": "en",
      "options": [
-      "Nikola is moving",
+      "Tara is moving",
       "Una is ill",
       "A surprise for his birthday"
      ],
@@ -274,7 +274,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "O čemu pričaš?",
      "translation": "What are you talking about?",
      "options": [
@@ -358,8 +358,8 @@
       "Pitao je da li dolaziš."
      ],
      "distractors": [
-      "ponosna",
-      "deo"
+      "imali",
+      "brada"
      ],
      "grammar": "indirect-questions"
     },
@@ -428,8 +428,8 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Gordana je pitala da li jedemo dovoljno.",
-     "translation": "Gordana asked whether we were eating enough.",
+     "text": "Lidija je pitala da li jedemo dovoljno.",
+     "translation": "Lidija asked whether we were eating enough.",
      "answer": "type"
     },
     {
@@ -484,8 +484,8 @@
       "Ne znam gde je."
      ],
      "distractors": [
-      "laže",
-      "simpatičan"
+      "čitala",
+      "potrebno"
      ],
      "grammar": "indirect-questions"
     },
@@ -608,8 +608,8 @@
       "Ne znam ko je zvao."
      ],
      "distractors": [
-      "počinjemo",
-      "januar"
+      "dobru",
+      "dobijao"
      ],
      "grammar": "indirect-questions"
     },
@@ -732,8 +732,8 @@
       "Pitam se šta radi."
      ],
      "distractors": [
-      "odustani",
-      "sipaš"
+      "manji",
+      "pozvaću"
      ],
      "grammar": "polite-indirect"
     },
@@ -856,8 +856,8 @@
       "Znate li možda gde je pošta?"
      ],
      "distractors": [
-      "četrdeset",
-      "sviđaju"
+      "siđite",
+      "lenj"
      ],
      "grammar": "polite-indirect"
     },
@@ -979,8 +979,8 @@
       "Hoću da saznam istinu."
      ],
      "distractors": [
-      "kraju",
-      "navijaš"
+      "svaka",
+      "koncert"
      ],
      "grammar": "indirect-questions"
     },
@@ -1037,9 +1037,9 @@
      "line": "Kako si saznao?",
      "translation": "How did you find out?",
      "options": [
-      "Nikola nije ništa rekao, stvarno!",
+      "Tara nije ništa rekla, stvarno!",
       "Tajna.",
-      "Nikola nisam ništa rekao, stvarno!"
+      "Tara nisam ništa rekla, stvarno!"
      ],
      "correct": 0
     },
@@ -1194,8 +1194,8 @@
      "id": "e10",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola nikad ne čuva tajnu.",
-     "translation": "Nikola never keeps a secret.",
+     "text": "Tara nikad ne čuva tajnu.",
+     "translation": "Tara never keeps a secret.",
      "answer": "type"
     }
    ]
@@ -1286,13 +1286,13 @@
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Baka čuva kokoške.",
+     "text": "Baba čuva kokoške.",
      "translation": "Granny keeps hens.",
      "answer": "pick",
      "options": [
-      "Pitam se da li je sve u redu.",
-      "Treba mi još jedna informacija.",
-      "Baka čuva kokoške."
+      "Ne znam gde je.",
+      "Pitala je da li volim čokoladu.",
+      "Baba čuva kokoške."
      ]
     },
     {
@@ -1340,7 +1340,7 @@
      "translation": "Do you want to check?",
      "answer": "pick",
      "options": [
-      "Nikola nikad ne čuva tajnu.",
+      "Tara nikad ne čuva tajnu.",
       "Hoćeš da proveriš?",
       "Ne znam gde je."
      ]
@@ -1410,7 +1410,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Šta je bilo?",
        "translation": "What's up?",
        "replies": [
@@ -1430,7 +1430,7 @@
        ]
       },
       "n2": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Ne znam o čemu pričaš.",
        "translation": "I don't know what you're talking about.",
        "replies": [
@@ -1439,7 +1439,7 @@
          "next": "n3"
         },
         {
-         "text": "Gordana je pitala koju tortu volim.",
+         "text": "Lidija je pitala koju tortu volim.",
          "next": "n3"
         },
         {
@@ -1450,7 +1450,7 @@
        ]
       },
       "n3": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Možda samo hoće da idete na pivo.",
        "translation": "Maybe he just wants you to go for a beer.",
        "replies": [
@@ -1470,8 +1470,8 @@
        ]
       },
       "n4": {
-       "speaker": "nikola",
-       "line": "Ništa nisam rekao!",
+       "speaker": "tara",
+       "line": "Ništa nisam rekla!",
        "translation": "I didn't say anything!",
        "replies": [
         {
@@ -1483,20 +1483,20 @@
          "next": null
         },
         {
-         "text": "Nisam rekao ništa.",
+         "text": "Nisam rekla ništa.",
          "next": null,
-         "wrong": "That's Nikola's line. You: *Nisi, ali sad znam.*"
+         "wrong": "That's Tara's line. You: *Nisi, ali sad znam.*"
         }
        ]
       }
      },
-     "instruction": "Your turn: question Nikola"
+     "instruction": "Your turn: question Tara"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Koju tortu voliš?",
      "translation": "What cake do you like?",
      "options": [
@@ -1526,8 +1526,8 @@
       "Pitala je da li dolazimo."
      ],
      "distractors": [
-      "zaboraviti",
-      "prži"
+      "vino",
+      "stric"
      ]
     },
     {

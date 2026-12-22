@@ -116,7 +116,7 @@ you: Nisam… Plaćao sam, ali sajt nije radio. = No… I was paying, but the we
 una: Klasika. A Marka? Jesi li ga pozvao za subotu? = Classic. And Marko? Did you invite him for Saturday?
 you: Jesam! Dolazi u osam. = I did! He's coming at eight.
 
-qe: What did Alberto buy? -> A book for Dragan | A present for Una | Nothing
+qe: What did Alberto buy? -> A book for Nenad | A present for Una | Nothing
 qe: Did he pay the bill? -> No, the website didn't work | Yes | Una paid
 say una: Jesi li kupio nešto? = Did you buy anything? -> Jesam, kupio sam knjigu. | Jesam, kupovao sam knjigu. | Kupio.
 say una: Jesi li pročitao knjigu? = Did you finish the book? -> Jesam, pročitao sam je! | Jesam, čitao sam je! | Čitam.
@@ -219,7 +219,7 @@ roleplay: Your turn: tell Una about Saturday
 + Pozvao sam ga! -> end
 - Zvao sam ga. :: “Invite” (done): *pozvao*.
 
-say nikola: Jesi li pročitao moju knjigu? = Did you read my book? -> Čitam je, još nisam završio. | Čitam je, još nisam završila. | Pročitao.
+say tara: Jesi li pročitao moju knjigu? = Did you read my book? -> Čitam je, još nisam završio. | Čitam je, još nisam završila. | Pročitao.
 s type: Otvorio sam vrata. = I opened the door.
 s tiles: Uzimam tri kafe dnevno. = I have three coffees a day.
 s listen: Ko otvara prodavnicu ujutru? = Who opens the shop in the morning?
@@ -249,7 +249,7 @@ s listen: Ne treba otvarati prozor zimi. = You shouldn't open the window in wint
 s pick: Ne smeš otvarati vrata noću. = You mustn't open the door at night.
 s listen: Treba plaćati na vreme. = You should pay on time.
 s pick: Hoćeš da te zovem sutra? = Do you want me to call you tomorrow?
-s listen: Treba pozvati baku. = We need to call granny.
+s listen: Treba pozvati babu. = We need to call granny.
 s pick: Možemo početi sad. = We can start now.
 s listen: Nije lako početi. = It's not easy to start.
 s pick: Teško je počinjati svaki dan rano. = It's hard to start early every day.
@@ -307,7 +307,7 @@ s pick: Učiti srpski je zanimljivo. = Learning Serbian is interesting.
 s listen: Una uvek kupuje previše. = Una always buys too much.
 s pick: Pij lekove posle jela. = Take the medicines after meals.
 s listen: Moram da završim do pet. = I have to finish by five.
-s pick: Baka je dolazila kod nas leti. = Granny used to come to ours in summer.
+s pick: Baba je dolazila kod nas leti. = Granny used to come to ours in summer.
 s listen: Ljudi su dolazili ceo dan. = People kept coming all day.
 s pick: Ko kupuje hleb danas? = Who's buying bread today?
 s listen: Nisam uspeo da kupim kartu. = I didn't manage to buy a ticket.

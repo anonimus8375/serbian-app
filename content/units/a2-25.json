@@ -4,7 +4,7 @@
  "section": 4,
  "title": "Čime se baviš?",
  "titleEn": "Hobbies and interests",
- "situation": "At dinner Luka and Nikola compare hobbies, and then the dangerous question: Zvezda or Partizan?",
+ "situation": "At dinner Luka and Tara compare hobbies, and then the dangerous question: Zvezda or Partizan?",
  "reviewed": false,
  "glossary": {
   "čime": {
@@ -128,6 +128,10 @@
   "hobi": {
    "en": "hobby",
    "vocab": "hobi"
+  },
+  "pobedila": {
+   "en": "won (woman)",
+   "vocab": "pobediti"
   }
  },
  "glossaryEn": {
@@ -285,7 +289,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Luka, čime se baviš u slobodno vreme?",
        "translation": "Luka, what do you do in your free time?"
       },
@@ -295,7 +299,7 @@
        "translation": "I do sport, I play basketball. And you?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Ja sviram gitaru. I zanima me fotografija.",
        "translation": "I play the guitar. And I'm interested in photography."
       },
@@ -305,7 +309,7 @@
        "translation": "Great! Alberto is more into hiking."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "A fudbal? Za koga navijaš, Luka?",
        "translation": "And football? Which team do you support, Luka?"
       },
@@ -315,12 +319,12 @@
        "translation": "In Serbia? I don't know…"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Ovde se navija za Zvezdu!",
        "translation": "Here we support Red Star!"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Tata, nije svako za Zvezdu!",
        "translation": "Dad, not everyone supports Red Star!"
       },
@@ -330,7 +334,7 @@
        "translation": "I don't support anyone. It's better that way."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Bravo, Alberto!",
        "translation": "Well done, Alberto!"
       }
@@ -354,7 +358,7 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "Which team does Dragan support?",
+     "question": "Which team does Nenad support?",
      "optionsLang": "en",
      "options": [
       "None",
@@ -367,7 +371,7 @@
      "id": "e4",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Čime se baviš?",
      "translation": "What are you into?",
      "options": [
@@ -381,7 +385,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Za koga navijaš?",
      "translation": "Which team do you support?",
      "options": [
@@ -449,8 +453,8 @@
       "Čime se baviš?"
      ],
      "distractors": [
-      "vruće",
-      "nož"
+      "slava",
+      "more"
      ],
      "grammar": "baviti-se"
     },
@@ -466,13 +470,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola se bavi muzikom.",
-     "translation": "Nikola is into music.",
+     "text": "Tara se bavi muzikom.",
+     "translation": "Tara is into music.",
      "answer": "pick",
      "options": [
-      "Volim istoriju.",
-      "Nikola se bavi muzikom.",
-      "Zanima me fudbal."
+      "Partizan je izgubio.",
+      "Tara se bavi muzikom.",
+      "Pobedili smo!"
      ]
     },
     {
@@ -578,8 +582,8 @@
       "Igram košarku sa Lukom."
      ],
      "distractors": [
-      "plaćam",
-      "prvi"
+      "njemu",
+      "most"
      ]
     },
     {
@@ -701,8 +705,8 @@
       "Sviram gitaru."
      ],
      "distractors": [
-      "kreveta",
-      "hiljade"
+      "ćerka",
+      "pala"
      ]
     },
     {
@@ -717,13 +721,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola svira gitaru.",
-     "translation": "Nikola plays the guitar.",
+     "text": "Tara svira gitaru.",
+     "translation": "Tara plays the guitar.",
      "answer": "pick",
      "options": [
-      "Sviraš gitaru? Super!",
-      "Nikola svira gitaru.",
-      "Za koga navijaš?"
+      "Zanima me istorija.",
+      "Pobedili smo!",
+      "Tara svira gitaru."
      ]
     },
     {
@@ -731,9 +735,9 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-sr",
-     "prompt": "Nikola is into music.",
+     "prompt": "Tara is into music.",
      "accepted": [
-      "Nikola se bavi muzikom."
+      "Tara se bavi muzikom."
      ]
     },
     {
@@ -824,8 +828,8 @@
       "Zanima me istorija."
      ],
      "distractors": [
-      "platim",
-      "pio"
+      "težak",
+      "sati"
      ],
      "grammar": "zanima"
     },
@@ -846,7 +850,7 @@
      "answer": "pick",
      "options": [
       "Ne zanima me fudbal.",
-      "Nikola je pobedio!",
+      "Tara je pobedila!",
       "Da li te zanima fudbal?"
      ]
     },
@@ -948,8 +952,8 @@
       "Za koga navijaš?"
      ],
      "distractors": [
-      "prljav",
-      "firma"
+      "gledala",
+      "ispred"
      ],
      "grammar": "football"
     },
@@ -957,21 +961,21 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan navija za Zvezdu.",
-     "translation": "Dragan supports Red Star.",
+     "text": "Nenad navija za Zvezdu.",
+     "translation": "Nenad supports Red Star.",
      "answer": "type"
     },
     {
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan navija za Zvezdu, a Nikola za Partizan!",
-     "translation": "Dragan supports Red Star, and Nikola Partizan!",
+     "text": "Nenad navija za Zvezdu, a Tara za Partizan!",
+     "translation": "Nenad supports Red Star, and Tara Partizan!",
      "answer": "pick",
      "options": [
-      "Bavim se planinarenjem.",
-      "Dragan navija za Zvezdu, a Nikola za Partizan!",
-      "Dragan navija za Zvezdu."
+      "Nenad navija za Zvezdu, a Tara za Partizan!",
+      "Luka kaže da ga zanima sve.",
+      "Tara se bavi muzikom."
      ]
     },
     {
@@ -1002,7 +1006,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Ko je pobedio?",
      "translation": "Who won?",
      "options": [
@@ -1076,8 +1080,8 @@
       "Hoćeš da igraš sa nama?"
      ],
      "distractors": [
-      "supu",
-      "sutra"
+      "najviše",
+      "slika"
      ]
     },
     {
@@ -1240,7 +1244,7 @@
      "options": [
       "Svako navija za Zvezdu ili Partizan.",
       "Navija za Zvezdu.",
-      "Nikola svira gitaru."
+      "Tara svira gitaru."
      ]
     },
     {
@@ -1268,8 +1272,8 @@
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola je pobedio!",
-     "translation": "Nikola won!",
+     "text": "Tara je pobedila!",
+     "translation": "Tara won!",
      "answer": "type"
     },
     {
@@ -1311,7 +1315,7 @@
      "options": [
       "Igramo fudbal u subotu. Dođi!",
       "Moj hobi je planinarenje.",
-      "Dragan navija za Zvezdu."
+      "Nenad navija za Zvezdu."
      ]
     },
     {
@@ -1355,13 +1359,13 @@
      "id": "e6",
      "reviewed": false,
      "type": "listen",
-     "text": "Ko svira gitaru? Nikola svira!",
-     "translation": "Who plays the guitar? Nikola plays!",
+     "text": "Ko svira gitaru? Tara svira!",
+     "translation": "Who plays the guitar? Tara plays!",
      "answer": "pick",
      "options": [
-      "Imam trening tri puta nedeljno.",
-      "Nikola se bavi muzikom.",
-      "Ko svira gitaru? Nikola svira!"
+      "Igramo fudbal u subotu. Dođi!",
+      "Ko svira gitaru? Tara svira!",
+      "Bavimo se planinarenjem."
      ]
     }
    ]
@@ -1379,7 +1383,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Čime se baviš u slobodno vreme?",
        "translation": "What do you do in your free time?",
        "replies": [
@@ -1399,7 +1403,7 @@
        ]
       },
       "n2": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "A muzika? Sviraš li nešto?",
        "translation": "And music? Do you play anything?",
        "replies": [
@@ -1419,7 +1423,7 @@
        ]
       },
       "n3": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Šta te zanima?",
        "translation": "What are you interested in?",
        "replies": [
@@ -1439,7 +1443,7 @@
        ]
       },
       "n4": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Za koga navijaš, Alberto?",
        "translation": "Which team do you support, Alberto?",
        "replies": [
@@ -1459,7 +1463,7 @@
        ]
       }
      },
-     "instruction": "Your turn: talk about hobbies with Nikola"
+     "instruction": "Your turn: talk about hobbies with Tara"
     },
     {
      "id": "e2",
@@ -1495,8 +1499,8 @@
       "Zanima me fudbal."
      ],
      "distractors": [
-      "devedeset",
-      "stoji"
+      "italiju",
+      "stan"
      ]
     },
     {

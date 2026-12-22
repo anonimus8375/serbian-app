@@ -4,7 +4,7 @@
  "section": 4,
  "title": "Slobodno vreme",
  "titleEn": "Free time",
- "situation": "Nikola asks what you do in your free time; you compare sports, going out and how often you do things.",
+ "situation": "Tara asks what you do in your free time; you compare sports, going out and how often you do things.",
  "reviewed": false,
  "glossary": {
   "slobodno vreme": {
@@ -258,7 +258,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Šta radiš u slobodno vreme?",
        "translation": "What do you do in your free time?"
       },
@@ -268,7 +268,7 @@
        "translation": "I like sport. I play football on Saturdays."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "I ja! A košarka?",
        "translation": "Me too! And basketball?"
       },
@@ -278,7 +278,7 @@
        "translation": "I don't play basketball. But I swim often."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Ja nikad ne plivam. Ponekad trčim.",
        "translation": "I never swim. Sometimes I run."
       },
@@ -288,7 +288,7 @@
        "translation": "And you? Do you go out?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Obično izlazim petkom. A ti?",
        "translation": "I usually go out on Fridays. And you?"
       },
@@ -298,7 +298,7 @@
        "translation": "Una and I rarely go out. I like to go for walks with Una."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "I putujete, je l' tako?",
        "translation": "And you travel, right?"
       },
@@ -308,7 +308,7 @@
        "translation": "Right, we travel often."
       }
      ],
-     "instruction": "Nikola asks about your free time"
+     "instruction": "Tara asks about your free time"
     },
     {
      "id": "e2",
@@ -327,7 +327,7 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "What does Nikola never do?",
+     "question": "What does Tara never do?",
      "optionsLang": "en",
      "options": [
       "Go out",
@@ -340,7 +340,7 @@
      "id": "e4",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Šta radiš u slobodno vreme?",
      "translation": "What do you do in your free time?",
      "options": [
@@ -354,7 +354,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Izlaziš li često?",
      "translation": "Do you go out often?",
      "options": [
@@ -452,14 +452,14 @@
      "id": "e4",
      "reviewed": false,
      "type": "fill",
-     "text": "Nikola ___ fudbal.",
-     "translation": "Nikola plays football.",
+     "text": "Tara ___ fudbal.",
+     "translation": "Tara plays football.",
      "accepted": [
       "igra"
      ],
      "options": [
-      "igra",
       "igram",
+      "igra",
       "igraš"
      ],
      "grammar": "igram"
@@ -484,7 +484,7 @@
       "I like sport."
      ],
      "distractors": [
-      "nikola",
+      "tara",
       "plays"
      ]
     },
@@ -501,9 +501,9 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-en",
-     "prompt": "Igram košarku sa Nikolom.",
+     "prompt": "Igram košarku sa Tarom.",
      "accepted": [
-      "I play basketball with Nikola"
+      "I play basketball with Tara"
      ]
     },
     {
@@ -552,7 +552,7 @@
      ],
      "distractors": [
       "teretana",
-      "gotovinom"
+      "gotovina"
      ],
      "grammar": "igram"
     },
@@ -676,7 +676,7 @@
      ],
      "distractors": [
       "se",
-      "pasulj"
+      "sarmu"
      ],
      "grammar": "how-often"
     },
@@ -722,7 +722,7 @@
      ],
      "distractors": [
       "drink",
-      "he"
+      "she"
      ]
     },
     {
@@ -799,7 +799,7 @@
      ],
      "distractors": [
       "noć",
-      "živeli"
+      "preporučuješ"
      ],
      "grammar": "how-often"
     },
@@ -934,7 +934,7 @@
       "Nikad ne gledam seriju."
      ],
      "distractors": [
-      "nikola",
+      "tara",
       "li"
      ],
      "grammar": "how-often"
@@ -1087,7 +1087,7 @@
      "id": "e4",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Putuješ li?",
      "translation": "Do you travel?",
      "options": [
@@ -1279,7 +1279,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Šta radiš u slobodno vreme?",
        "translation": "What do you do in your free time?",
        "replies": [
@@ -1299,7 +1299,7 @@
        ]
       },
       "n2": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Koliko često?",
        "translation": "How often?",
        "replies": [
@@ -1319,7 +1319,7 @@
        ]
       },
       "n3": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "A izlaziš li?",
        "translation": "And do you go out?",
        "replies": [
@@ -1339,7 +1339,7 @@
        ]
       },
       "n4": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Hoćeš da igramo fudbal u subotu?",
        "translation": "Do you want to play football on Saturday?",
        "replies": [
@@ -1457,9 +1457,9 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-sr",
-     "prompt": "Does Nikola swim? No, he plays football.",
+     "prompt": "Does Tara swim? No, she plays football.",
      "accepted": [
-      "Nikola pliva? Ne, igra fudbal."
+      "Tara pliva? Ne, igra fudbal."
      ]
     }
    ]

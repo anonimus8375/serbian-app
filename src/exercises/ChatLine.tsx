@@ -3,6 +3,7 @@ import { speakAuto } from '../audio/voices.ts';
 import { Avatar } from '../ui/Avatar.tsx';
 import { useCharacter } from '../ui/CourseContext.tsx';
 import { GlossText } from '../ui/GlossText.tsx';
+import { lookOf } from '../ui/looks.ts';
 import { SpeakButton } from './SpeakButton.tsx';
 
 interface Props {
@@ -27,7 +28,7 @@ export function ChatLine({ speaker, text, translation, autoPlay = true }: Props)
     <div className={`chat-row ${mine ? 'me' : 'them'}`}>
       {!mine && (
         <div className="chat-who">
-          <Avatar color={who.color} long={who.longHair} />
+          <Avatar color={who.color} long={who.longHair} look={lookOf(speaker)} />
           <span>{who.name}</span>
         </div>
       )}

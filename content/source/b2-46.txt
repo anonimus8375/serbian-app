@@ -1,6 +1,6 @@
 # b2-46 | Domaćin | You host Una's family
 section: 10
-situation: For the first time, Alberto and Una have the whole family over. Alberto is the host, he's cooking, and he has invited two people who don't know it yet: Desa and Deda Sveta.
+situation: For the first time, Alberto and Una have the whole family over. Alberto is the host, he's cooking, and he has invited two people who don't know it yet: Duda and Deda Sveta.
 reviewed: no
 
 ## words
@@ -96,24 +96,24 @@ dough = testo
 ## lesson The host [conversation]
 talk: Seven o'clock, the bell rings
 you: Dobro došli! Izvolite, uđite! Osećajte se kao kod kuće! = Welcome! Please come in! Make yourselves at home!
-gordana: Alberto, ti u kecelji! Gde je Una? = Alberto, you in an apron! Where's Una?
+lidija: Alberto, ti u kecelji! Gde je Una? = Alberto, you in an apron! Where's Una?
 you: Una je danas gost. Ja sam domaćin! = Una's a guest today. I'm the host!
-dragan: A šta mirišem? Je l' to… testenina? = And what do I smell? Is that… pasta?
-you: Prvo testenina, pa prase, pa Desina pita. = First pasta, then roast piglet, then Desa's pie.
-desa: Moja pita? Ko ju je ispekao? = My pie? Who baked it?
-you: Ja sam je ispekao, bako. Tri puta. Treća je dobra. = I baked it, Granny. Three times. The third one's good.
-desa: Bravo, zlato moje! Pravi domaćin! = Well done, my dear! A real host!
+nenad: A šta mirišem? Je l' to… testenina? = And what do I smell? Is that… pasta?
+you: Prvo testenina, pa prase, pa Dudina pita. = First pasta, then roast piglet, then Duda's pie.
+duda: Moja pita? Ko ju je ispekao? = My pie? Who baked it?
+you: Ja sam je ispekao, baba. Tri puta. Treća je dobra. = I baked it, Granny. Three times. The third one's good.
+duda: Bravo, zlato moje! Pravi domaćin! = Well done, my dear! A real host!
 una: Sačekajte, stiže još jedan gost. = Wait, there's one more guest coming.
 sveta: Dobro veče! Kasnim li? = Good evening! Am I late?
-desa: Sveta! Ovog puta samo pet minuta! = Sveta! Only five minutes this time!
-dragan: Da nazdravimo! U zdravlje domaćina! = Let's drink a toast! To the host's health!
+duda: Sveta! Ovog puta samo pet minuta! = Sveta! Only five minutes this time!
+nenad: Da nazdravimo! U zdravlje domaćina! = Let's drink a toast! To the host's health!
 you: Živeli! I uzmite još, ima još u kuhinji! = Cheers! And have some more, there's more in the kitchen!
 
-qe: Who's cooking tonight? -> Alberto | Una | Gordana
+qe: Who's cooking tonight? -> Alberto | Una | Lidija
 qe: How many pies did Alberto bake? -> Three | One | Two
 qe: Who's the last guest? -> Deda Sveta | Vesna | Marko
-say gordana: Mogu li da pomognem? = Can I help? -> Ne, ne! Vi ste gosti. Izvolite, sedite! | Ne, ne! Vi ste gost. Izvolite, sedi! | Kuhinja.
-say dragan: Hvala, pun sam! = Thanks, I'm full! -> Ma hajde, samo malo! Ima još! | Ma hajde, samo mala! Ima još! | Tanjir.
+say lidija: Mogu li da pomognem? = Can I help? -> Ne, ne! Vi ste gosti. Izvolite, sedite! | Ne, ne! Vi ste gost. Izvolite, sedi! | Kuhinja.
+say nenad: Hvala, pun sam! = Thanks, I'm full! -> Ma hajde, samo malo! Ima još! | Ma hajde, samo mala! Ima još! | Tanjir.
 fill: Osećajte ___ kao kod kuće. = Make yourselves at home. -> se | si | vas
 hint: hosting
 match: stolnjak = tablecloth; činija = bowl; tava = frying pan; kecelja = apron; sirće = vinegar; prase = piglet
@@ -169,10 +169,10 @@ match: uzmite još malo = have a little more; ima još = there's more; skuvao = 
 s tiles: Da nazdravimo! U zdravlje domaćina! = Let's drink a toast! To the host's health!
 grammar: host-toast
 s listen: Hvala vam što ste večeras sa nama. = Thank you for being with us tonight.
-s pick: Hajde da nazdravimo za Desu! = Let's drink to Desa!
+s pick: Hajde da nazdravimo za Dudu! = Let's drink to Duda!
 s type: U zdravlje domaćina! = To the host's health!
 s tiles-en: Ova porodica je sad i moja. = This family's mine now too.
-say dragan: Alberto, reč ima domaćin! = Alberto, the host has the floor! -> Hvala vam svima što ste ovde. Živeli! | Hvala vas što ste ovde. Živeli! | Čaša.
+say nenad: Alberto, reč ima domaćin! = Alberto, the host has the floor! -> Hvala vam svima što ste ovde. Živeli! | Hvala vas što ste ovde. Živeli! | Čaša.
 s listen: Da nazdravimo za ljubav i dobru hranu! = Let's drink to love and good food!
 s type-en: U zdravlje domaćina! = To the host's health! / To the host! / To the health of the host!
 match: da nazdravimo = let's drink a toast; nazdravimo = (that) we toast; u zdravlje domaćina = to the host's health; prase = piglet; pršutu = prosciutto (object)
@@ -184,7 +184,7 @@ s listen: Srećan put, javite se kad stignete! = Have a good trip, let us know w
 s pick: Spremio sam vam malo pite za put. = I've prepared a bit of pie for you to take.
 s type: Hvala što ste došli! = Thank you for coming!
 s tiles-en: Sledeći put kod nas! = Next time at our place!
-say gordana: Bilo je divno, sine. Hvala! = It was wonderful, son. Thank you! -> Hvala vama što ste došli! | Hvala vas što ste došli! | Vrata.
+say lidija: Bilo je divno, sine. Hvala! = It was wonderful, son. Thank you! -> Hvala vama što ste došli! | Hvala vas što ste došli! | Vrata.
 s listen: Gosti stoje na vratima već pola sata! = The guests have been standing at the door for half an hour!
 s type-en: Hvala što ste došli! = Thank you for coming! / Thanks for coming!
 match: hvala što ste došli = thank you for coming; srećan put = have a good trip; spremio = prepared (m); kuvanje = cooking
@@ -222,7 +222,7 @@ s pick: Paprike su za ajvar. = The peppers are for ajvar.
 s listen: Volim testeninu, ali i sarmu. = I love pasta, but sarma too.
 s pick: Testenina je gotova, za sto! = The pasta's ready, to the table!
 s listen: Testo je u frižideru. = The dough's in the fridge.
-s pick: Testo za pitu pravi Desa. = Desa makes the pie dough.
+s pick: Testo za pitu pravi Duda. = Duda makes the pie dough.
 s listen: Kuvanje me opušta. = Cooking relaxes me.
 s pick: Prase je za slavu. = The piglet's for the slava.
 s listen: Una je skuvala kafu. = Una's made coffee.
@@ -240,3 +240,4 @@ s pick: Šta te opušta? = What relaxes you?
 s listen: Zašto skidate jakne? Idemo odmah! = Why are you taking your jackets off? We're leaving right away!
 s listen: Testo je na stolu, a mačka ga gleda. = The dough's on the table, and the cat's watching it.
 s pick: Zelena ili crvena paprika? = A green or a red pepper?
+s listen: Uđite, ne morate da skidate patike! = Come in, you don't have to take your trainers off!

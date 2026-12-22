@@ -8,7 +8,7 @@ ka = towards [prep]
 kroz = through [prep]
 uz = up, along; with [prep]
 niz = down (a street, a hill) [prep]
-protiv = against [prep]: nemam ništa protiv = I've got nothing against it
+protiv = against: nemam ništa protiv = I've got nothing against it [prep]
 među = among, between [prep]
 brdo = hill [n n]
 tvrđavi = fortress (dative, location): prema tvrđavi
@@ -79,16 +79,16 @@ you: Naravno! Prvo kroz park, pa uz brdo, prema tvrđavi. = Of course! First thr
 luka: Uz brdo? Brate, nedelja je! = Up the hill? Bro, it's Sunday!
 you: Nemaš valjda ništa protiv? Sport je pola zdravlja! = Surely you don't mind? Sport's half your health!
 luka: Imam sve protiv! Vidi, šta je ovo među starim kućama? = I've got everything against it! Look, what's this among the old houses?
-you: U toj staroj kafani je Dragan radio kad je bio student. = In that old kafana Dragan worked when he was a student.
-luka: I tu je upoznao Gordanu? Una mi je pričala! = And that's where he met Gordana? Una told me!
+you: U toj staroj kafani je Nenad radio kad je bio student. = In that old kafana Nenad worked when he was a student.
+luka: I tu je upoznao Lidiju? Una mi je pričala! = And that's where he met Lidija? Una told me!
 you: Tačno. A sad idemo niz ulicu, prema reci. = Exactly. And now we go down the street, towards the river.
 luka: Lepo je ovde. Dolaziš li često sa njom? = It's nice here. Do you often come with her?
 you: Svake nedelje. Uz reku, sve do mosta. = Every Sunday. Along the river, all the way to the bridge.
 luka: Sad znam zašto živiš u ovom gradu. = Now I know why you live in this city.
 
-qe: What's in the old building among the houses? -> The kafana where Dragan worked | A museum | Una's old school
+qe: What's in the old building among the houses? -> The kafana where Nenad worked | A museum | Una's old school
 qe: Where do they go after the kafana? -> Down the street, towards the river | Up the hill | Home by bus
-qe: What do Alberto and Una do every Sunday? -> They walk along the river | They go to the kafana | They visit Desa
+qe: What do Alberto and Una do every Sunday? -> They walk along the river | They go to the kafana | They visit Duda
 say luka: Gde idemo? = Where are we going? -> Kroz park, pa prema reci. | Kroz parka, pa prema reka. | Park.
 say luka: Uz brdo? Peške? = Up the hill? On foot? -> Nemaš valjda ništa protiv! | Nemaš valjda ništa među! | Brdo.
 fill: Idemo prema ___. = We're going towards the river. -> reci | reka | reku
@@ -181,9 +181,9 @@ roleplay: Your turn: show Luka the city
 + Nemaš valjda ništa protiv? Sport je pola zdravlja! -> n3
 - Nemaš valjda ništa kroz sport? :: Against it: *protiv*.
 @n3 luka: A šta je tu, među kućama? = And what's here, among the houses?
-+ Kafana. Tu je radio Dragan. -> n4
-+ U toj staroj kafani je Dragan upoznao Gordanu. -> n4
-- U toj starom kafani je radio Dragan. :: *Kafana* is feminine: *u toj staroj kafani*.
++ Kafana. Tu je radio Nenad. -> n4
++ U toj staroj kafani je Nenad upoznao Lidiju. -> n4
+- U toj starom kafani je radio Nenad. :: *Kafana* is feminine: *u toj staroj kafani*.
 @n4 luka: Super! Je l' sad idemo na ručak? = Great! Are we going for lunch now?
 + Da, niz ulicu, pa uz reku. -> end
 + Naravno! Znam jedan dobar restoran blizu mosta. -> end

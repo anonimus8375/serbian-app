@@ -275,12 +275,12 @@
       },
       {
        "speaker": "una",
-       "text": "Moja baka tebe zove \"zlato moje\", a Nikolu samo \"Nikola\".",
-       "translation": "My granny calls you \"zlato moje\", and Nikola just \"Nikola\"."
+       "text": "Moja baba tebe zove \"zlato moje\", a Taru samo \"Tara\".",
+       "translation": "My granny calls you \"zlato moje\", and Tara just \"Tara\"."
       },
       {
        "speaker": "you",
-       "text": "Baka zna ko je zlato!",
+       "text": "Baba zna ko je zlato!",
        "translation": "Granny knows who's golden!"
       },
       {
@@ -321,11 +321,11 @@
      "question": "Who does Granny call \"zlato moje\"?",
      "optionsLang": "en",
      "options": [
-      "Alberto",
       "Marko",
-      "Nikola"
+      "Tara",
+      "Alberto"
      ],
-     "correct": 0
+     "correct": 2
     },
     {
      "id": "e4",
@@ -428,8 +428,8 @@
       "Hoćemo na kaficu?"
      ],
      "distractors": [
-      "slikali",
-      "ostao"
+      "napravila",
+      "preseliš"
      ],
      "grammar": "diminutives"
     },
@@ -496,7 +496,7 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Bakina supica je najbolja!",
+     "text": "Babina supica je najbolja!",
      "translation": "Granny's soup is the best!",
      "answer": "type"
     },
@@ -557,8 +557,8 @@
       "Kakva lepa kućica!"
      ],
      "distractors": [
-      "gladan",
-      "plivam"
+      "levo",
+      "rođena"
      ],
      "grammar": "diminutives"
     },
@@ -625,7 +625,7 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Baka je napravila kolačiće.",
+     "text": "Baba je napravila kolačiće.",
      "translation": "Granny's made biscuits.",
      "answer": "type"
     },
@@ -682,8 +682,8 @@
       "Gde si, dušo?"
      ],
      "distractors": [
-      "poseban",
-      "nakit"
+      "devetsto",
+      "sečemo"
      ],
      "grammar": "endearments"
     },
@@ -807,8 +807,8 @@
       "Zlato moje, hoćeš li kolačić?"
      ],
      "distractors": [
-      "njeni",
-      "prtljaga"
+      "dati",
+      "sin"
      ],
      "grammar": "endearments"
     },
@@ -932,8 +932,8 @@
       "Kako si, bakice?"
      ],
      "distractors": [
-      "mladenci",
-      "slušam"
+      "spavaj",
+      "poslužite"
      ],
      "grammar": "endearments"
     },
@@ -986,11 +986,11 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Kad ćeš da mi dođeš, zlato?",
      "translation": "When are you coming to see me, sweetheart?",
      "options": [
-      "Baka.",
+      "Baba.",
       "U nedelju, bakice!",
       "U nedelju, zlato!"
      ],
@@ -1056,8 +1056,8 @@
       "Imamo jedan mali problemčić."
      ],
      "distractors": [
-      "živite",
-      "provodiš"
+      "recimo",
+      "umeš"
      ],
      "grammar": "endearments"
     },
@@ -1225,13 +1225,13 @@
      "id": "e6",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan uvek drži zdravicu.",
-     "translation": "Dragan always gives the toast.",
+     "text": "Nenad uvek drži zdravicu.",
+     "translation": "Nenad always gives the toast.",
      "answer": "pick",
      "options": [
-      "Mnogo smo naučili.",
-      "Dragan uvek drži zdravicu.",
-      "Gde si, dušo?"
+      "Mili moj, zašto ne jedeš?",
+      "Ponesi kolačiće za put.",
+      "Nenad uvek drži zdravicu."
      ]
     },
     {
@@ -1309,7 +1309,7 @@
      "answer": "pick",
      "options": [
       "Kakva lepa kućica!",
-      "Ovaj poklončić je za Desu.",
+      "Ovaj poklončić je za Dudu.",
       "Kad sečemo kolač?"
      ]
     },
@@ -1331,7 +1331,7 @@
      "options": [
       "Marko ima smešan nadimak.",
       "Ponesi jaknu, hladno je.",
-      "Dragan uvek drži zdravicu."
+      "Nenad uvek drži zdravicu."
      ]
     },
     {
@@ -1352,8 +1352,8 @@
       "Bakice, volimo te!"
      ],
      "distractors": [
-      "me",
-      "pasta"
+      "gubitak",
+      "ručak"
      ]
     }
    ]
@@ -1371,12 +1371,12 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Zlato moje, stigao si! Hoćeš li nešto?",
        "translation": "Sweetheart, you're here! Would you like something?",
        "replies": [
         {
-         "text": "Kako si, bakice? Može kafica!",
+         "text": "Kako ste, bakice? Može kafica!",
          "next": "n2"
         },
         {
@@ -1391,20 +1391,20 @@
        ]
       },
       "n2": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Evo, i kolačiće sam napravila.",
        "translation": "Here, I've made biscuits too.",
        "replies": [
         {
-         "text": "Bakice, ti si zlato!",
+         "text": "Bakice, Vi ste zlato!",
          "next": "n3"
         },
         {
-         "text": "Divno! Imam i ja poklončić za tebe.",
+         "text": "Divno! Imam i ja poklončić za Vas.",
          "next": "n3"
         },
         {
-         "text": "Bakice, ti si pivce!",
+         "text": "Bakice, Vi ste pivce!",
          "next": null,
          "wrong": "*Pivce* is a beer! She's *zlato*."
         }
@@ -1420,7 +1420,7 @@
          "next": "n4"
         },
         {
-         "text": "Kod bake sam, srećo. Pijem kaficu!",
+         "text": "Kod babe sam, srećo. Pijem kaficu!",
          "next": "n4"
         },
         {
@@ -1431,7 +1431,7 @@
        ]
       },
       "n4": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Sunce moje, dođi mi opet!",
        "translation": "My sunshine, come and see me again!",
        "replies": [
@@ -1461,7 +1461,7 @@
      "translation": "Coffee at noon, every day.",
      "answer": "pick",
      "options": [
-      "Bakina supica je najbolja!",
+      "Babina supica je najbolja!",
       "Kafica u podne, svaki dan.",
       "Kafica i kolačić, šta još treba?"
      ]
@@ -1520,13 +1520,13 @@
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Ovaj poklončić je za Desu.",
-     "translation": "This little present is for Desa.",
+     "text": "Ovaj poklončić je za Dudu.",
+     "translation": "This little present is for Duda.",
      "answer": "pick",
      "options": [
-      "Ovaj poklončić je za Desu.",
-      "Imamo jedan mali problemčić.",
-      "Mili moj, dobro došao!"
+      "Dođi, zlato, supica je gotova!",
+      "Gde je maca? Ispod stola!",
+      "Ovaj poklončić je za Dudu."
      ]
     },
     {
@@ -1567,17 +1567,17 @@
       "translation": "Happy slava, host! Happy slava, hostess!"
      },
      {
-      "speaker": "gordana",
+      "speaker": "lidija",
       "text": "Hvala, zlato! Uđite, prvo žito.",
       "translation": "Thank you, sweetheart! Come in, first the žito."
      },
      {
-      "speaker": "desa",
+      "speaker": "duda",
       "text": "Vidi ti njega! Kašiku, pa zdravlje. Kao pravi Srbin!",
       "translation": "Look at him! A spoonful, then a wish for good health. Like a real Serb!"
      },
      {
-      "speaker": "dragan",
+      "speaker": "nenad",
       "text": "Pre dve godine nije znao šta je sarma.",
       "translation": "Two years ago he didn't know what sarma was."
      },
@@ -1587,12 +1587,12 @@
       "translation": "Now I know that today it's without meat!"
      },
      {
-      "speaker": "nikola",
+      "speaker": "tara",
       "text": "Marko i Ana dolaze za minutić. A gde je tvoj govor, kume?",
       "translation": "Marko and Ana are coming in a minute. And where's your speech, kum?"
      },
      {
-      "speaker": "dragan",
+      "speaker": "nenad",
       "text": "Tako je. Danas Alberto drži zdravicu.",
       "translation": "That's right. Today Alberto's giving the toast."
      },
@@ -1622,12 +1622,12 @@
       "translation": "This family is mine now too. Cheers!"
      },
      {
-      "speaker": "gordana",
+      "speaker": "lidija",
       "text": "Dajte mi vode… Zlato moje!",
       "translation": "Get me some water… My sweetheart!"
      },
      {
-      "speaker": "dragan",
+      "speaker": "nenad",
       "text": "Živeli, sine. Sledeće godine kolač sečemo zajedno.",
       "translation": "Cheers, son. Next year we're cutting the bread together."
      }
@@ -1654,17 +1654,17 @@
     "question": "Why is the sarma without meat?",
     "optionsLang": "en",
     "options": [
-     "Desa's on a diet",
-     "Gordana forgot it",
-     "It's during a fast"
+     "Duda's on a diet",
+     "It's during a fast",
+     "Lidija forgot it"
     ],
-    "correct": 2
+    "correct": 1
    },
    {
     "id": "e4",
     "reviewed": false,
     "type": "choice",
-    "question": "What does Dragan promise for next year?",
+    "question": "What does Nenad promise for next year?",
     "optionsLang": "en",
     "options": [
      "Alberto will cut the bread with him",
@@ -1690,7 +1690,7 @@
     "id": "e6",
     "reviewed": false,
     "type": "dialogue",
-    "speaker": "gordana",
+    "speaker": "lidija",
     "line": "Uđite, prvo žito!",
     "translation": "Come in, first the žito!",
     "options": [
@@ -1704,7 +1704,7 @@
     "id": "e7",
     "reviewed": false,
     "type": "dialogue",
-    "speaker": "dragan",
+    "speaker": "nenad",
     "line": "Danas je zdravica tvoja.",
     "translation": "Today the toast is yours.",
     "options": [
@@ -1718,7 +1718,7 @@
     "id": "e8",
     "reviewed": false,
     "type": "dialogue",
-    "speaker": "dragan",
+    "speaker": "nenad",
     "line": "Sledeće godine kolač sečemo zajedno.",
     "translation": "Next year we're cutting the bread together.",
     "options": [
@@ -1746,7 +1746,7 @@
     "options": [
      "Sokić za dete, molim.",
      "Ova porodica je sad i moja.",
-     "Baka je napravila kolačiće."
+     "Baba je napravila kolačiće."
     ]
    },
    {
@@ -1767,8 +1767,8 @@
      "Naučili ste me jezik i običaje."
     ],
     "distractors": [
-     "stanar",
-     "potpišite"
+     "odozgo",
+     "živeli"
     ]
    },
    {

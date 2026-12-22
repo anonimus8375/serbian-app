@@ -49,12 +49,12 @@ dogovorimo = (that) we agree, arrange: dogovorimo se [v pf dogovoriti]
 potpisujemo ~ potpisivati = we sign
 četkicu ~ četkica = toothbrush (object)
 zube ~ zub = teeth (object)
-kravate ~ kravata = tie (genitive); ties
 medvedom ~ medved = bear (instrumental)
 poslali ~ poslati = sent (we, they, Vi)
 pogrešnu ~ pogrešan = wrong (feminine, object)
 primila ~ primiti = received; took on (woman)
 verzija = version [n f]
+potpisala ~ potpisati = signed (woman)
 
 ## english
 notice period = otkazni rok
@@ -150,7 +150,7 @@ s listen: Poslodavac plaća bolovanje. = The employer pays for sick leave.
 s pick: Zaposleni ima dvadeset dana odmora. = An employee has twenty days' holiday.
 s type: Probni rad traje tri meseca. = The trial period lasts three months.
 s tiles-en: Stefan je na bolovanju, ima temperaturu. = Stefan's on sick leave, he's got a temperature.
-say nikola: Potpisao sam prvi ugovor! = I've signed my first contract! -> Čestitam! Koliko traje probni rad? | Čestitam! Koliko traje narukvica? | Ugovor.
+say tara: Potpisala sam prvi ugovor! = I've signed my first contract! -> Čestitam! Koliko traje probni rad? | Čestitam! Koliko traje narukvica? | Ugovor.
 s listen: Imam dobrog poslodavca. = I've got a good employer.
 s type-en: Probni rad traje tri meseca. = The trial period lasts three months / The trial period is three months / The probation period lasts three months
 match: probni rad = trial period; zaposleni = employee; poslodavac = employer; poslodavca = employer (object); bolovanje = sick leave; bolovanju = sick leave (location)
@@ -234,9 +234,9 @@ s listen: Zaboravio sam četkicu za zube! = I've forgotten my toothbrush!
 s pick: Čija je plava četkica? = Whose is the blue toothbrush?
 s listen: Crvena četkica je moja. = The red toothbrush is mine.
 s pick: Treba mi češalj, vidi mi kosu! = I need a comb, look at my hair!
-s listen: Dragan nosi češalj za brkove. = Dragan carries a comb for his moustache.
+s listen: Nenad nosi češalj za brkove. = Nenad carries a comb for his moustache.
 s pick: Imaš li češalj? = Have you got a comb?
-s listen: Narukvica je poklon od Nikole. = The bracelet's a present from Nikola.
+s listen: Narukvica je poklon od Tare. = The bracelet's a present from Tara.
 s pick: Lepa narukvica! Je l' zlatna? = Nice bracelet! Is it gold?
 s listen: Pevanje je zdravo, kaže Una. = "Singing's healthy," says Una.
 s pick: Dosta pevanja, spavaj! = Enough singing, go to sleep!
@@ -260,32 +260,32 @@ s listen: Koja verzija je prava? = Which version's the right one?
 s pick: Hajde da izbrišemo ove slike. = Let's delete these pictures.
 
 ## story Prvi dan na novom poslu
-talk: Nikola's first day as an intern at Alberto's company
-nikola: Alberto, kravata ili bez kravate? = Alberto, tie or no tie?
-you: Bez kravate, ali ni majica sa medvedom, Nikola. = No tie, but no T-shirt with a bear either, Nikola.
+talk: Tara's first day as an intern at Alberto's company
+tara: Alberto, haljina ili pantalone? = Alberto, a dress or trousers?
+you: Kako hoćeš, ali ne majica sa medvedom, Tara. = Whatever you like, but not the T-shirt with the bear, Tara.
 stefan: Dobro jutro! Ti si nova praksa? Kafa je tamo! = Good morning! Are you the new intern? The coffee's over there!
-nikola: Hvala, brate! Super ekipa. = Thanks, bro! Great team.
+tara: Hvala, brate! Super ekipa. = Thanks, bro! Great team.
 direktorka: Dobar dan. Da li se mi znamo? = Hello. Have we met?
-nikola: Ćao! Ja sam Nikola. I ti si nova? = Hi! I'm Nikola. Are you new too?
-you: Nikola… = Nikola…
+tara: Ćao! Ja sam Tara. I ti si nova? = Hi! I'm Tara. Are you new too?
+you: Tara… = Tara…
 direktorka: Nisam baš nova. Ja sam direktorka. = Not exactly new. I'm the manager.
-nikola: Joj! Izvinite, poštovana gospođo! Omaklo mi se! = Oh no! I'm sorry, dear madam! It slipped out!
+tara: Joj! Izvinite, poštovana gospođo! Omaklo mi se! = Oh no! I'm sorry, dear madam! It slipped out!
 direktorka: Vi ste poslali prijavu sa gitarom, zar ne? = You're the one who sent the application with the guitar, aren't you?
-nikola: Jesam… Poslao sam pogrešnu verziju. = Yes… I sent the wrong version.
+tara: Jesam… Poslala sam pogrešnu verziju. = Yes… I sent the wrong version.
 direktorka: Zato sam Vas i primila. Druga verzija je bila dosadna. = That's why I took you on. The second version was boring.
 stefan: Znači, može i majica sa medvedom? = So the bear T-shirt's OK too?
-direktorka: Polako, Nikola. Sastanak je za pet minuta. = Steady on, Nikola. The meeting's in five minutes.
-nikola: Alberto… ko piše zapisnik? = Alberto… who takes the minutes?
-you: Onaj ko pita, brate. = Whoever asks, bro.
+direktorka: Polako, Tara. Sastanak je za pet minuta. = Steady on, Tara. The meeting's in five minutes.
+tara: Alberto… ko piše zapisnik? = Alberto… who takes the minutes?
+you: Onaj ko pita, Tara. = Whoever asks, Tara.
 
-qe: What mistake does Nikola make? -> He says *ti* to the manager | He comes late | He spills coffee
-qe: Why did the manager take him on? -> She liked the application with the guitar | Alberto asked her to | He was the only one
-qe: Who takes the minutes? -> Nikola | Stefan | Alberto
-say direktorka: Da li se mi znamo? = Have we met? -> Ne još. Ja sam Nikola, drago mi je. | Ne još. Ja sam Nikola, drago ti je. | Kafa.
-say nikola: Rekao sam direktorki "ćao"! = I said "hi" to the manager! -> Sve je u redu, smejala se. | Sve je u redu, smejao se. | Majica.
-s listen: Poslao sam pogrešnu verziju. = I sent the wrong version.
+qe: What mistake does Tara make? -> She says *ti* to the manager | She comes late | She spills coffee
+qe: Why did the manager take her on? -> She liked the application with the guitar | Alberto asked her to | She was the only one
+qe: Who takes the minutes? -> Tara | Stefan | Alberto
+say direktorka: Da li se mi znamo? = Have we met? -> Ne još. Ja sam Tara, drago mi je. | Ne još. Ja sam Tara, drago ti je. | Kafa.
+say tara: Rekla sam direktorki "ćao"! = I said "hi" to the manager! -> Sve je u redu, smejala se. | Sve je u redu, smejao se. | Majica.
+s listen: Poslala sam pogrešnu verziju. = I sent the wrong version.
 s pick: Zato sam Vas i primila. = That's why I took you on.
 s listen: Izvinite, omaklo mi se! = Sorry, it slipped out!
 s tiles: Sastanak je za pet minuta. = The meeting's in five minutes.
 s type-en: Nisam baš nova. = I'm not exactly new / Not exactly new / I'm not really new
-match: praksa = internship; zapisnik = minutes; prijava = application; kravata = tie; dnevni red = agenda
+match: praksa = internship; zapisnik = minutes; prijava = application; dnevni red = agenda

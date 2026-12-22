@@ -4,7 +4,7 @@
  "section": 4,
  "title": "Kum, komšija, kolega",
  "titleEn": "Your social circle",
- "situation": "At Nikola's birthday party Una explains who everyone is: Dragan's kum, the new neighbours, Nikola's mates, and your future brother-in-law.",
+ "situation": "At Tara's birthday party Una explains who everyone is: Nenad's kum, the new neighbours, Tara's mates, and your future sister-in-law.",
  "reviewed": false,
  "glossary": {
   "kum": {
@@ -47,9 +47,9 @@
    "en": "group of friends, company",
    "vocab": "drustvo"
   },
-  "šurak": {
-   "en": "brother-in-law (wife's brother)",
-   "vocab": "surak"
+  "svastika": {
+   "en": "sister-in-law (wife's sister)",
+   "vocab": "svastika"
   },
   "odozgo": {
    "en": "from upstairs, from above",
@@ -74,8 +74,8 @@
   "deo porodice": {
    "en": "part of the family"
   },
-  "nikolini": {
-   "en": "Nikola's (plural things or people)"
+  "tarini": {
+   "en": "Tara's (plural things or people)"
   },
   "sa kolegama": {
    "en": "with colleagues"
@@ -129,7 +129,7 @@
   "mate": "ortak",
   "buddy": "ortak",
   "group of friends": "društvo",
-  "brother-in-law (wife's brother)": "šurak",
+  "sister-in-law (wife's sister)": "svastika",
   "from upstairs": "odozgo",
   "from downstairs": "odozdo",
   "the neighbour upstairs": "komšija odozgo",
@@ -272,11 +272,11 @@
       },
       {
        "speaker": "una",
-       "text": "Nikolini ortaci s fakulteta. Ceo dan sviraju gitaru.",
-       "translation": "Nikola's mates from uni. They play the guitar all day."
+       "text": "Tarini ortaci s fakulteta. Ceo dan sviraju gitaru.",
+       "translation": "Tara's mates from uni. They play the guitar all day."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Alberto, dođi! Ovo je moje društvo.",
        "translation": "Alberto, come here! This is my group of friends."
       },
@@ -286,17 +286,17 @@
        "translation": "Hi, guys! I'm Alberto."
       },
       {
-       "speaker": "nikola",
-       "text": "Alberto je moj budući zet. A ja sam njegov budući šurak!",
-       "translation": "Alberto is my future brother-in-law. And I'm his future brother-in-law!"
+       "speaker": "tara",
+       "text": "Alberto je moj budući zet. A ja sam njegova buduća svastika!",
+       "translation": "Alberto is my future brother-in-law. And I'm his future sister-in-law!"
       },
       {
        "speaker": "una",
-       "text": "Nikola!",
-       "translation": "Nikola!"
+       "text": "Tara!",
+       "translation": "Tara!"
       }
      ],
-     "instruction": "At Nikola's birthday party"
+     "instruction": "At Tara's birthday party"
     },
     {
      "id": "e2",
@@ -305,9 +305,9 @@
      "question": "Who is Bora?",
      "optionsLang": "en",
      "options": [
-      "A neighbour",
-      "Dragan's kum",
-      "Nikola's friend"
+      "Tara's friend",
+      "Nenad's kum",
+      "A neighbour"
      ],
      "correct": 1
     },
@@ -319,7 +319,7 @@
      "optionsLang": "en",
      "options": [
       "Colleagues from work",
-      "Nikola's mates from uni",
+      "Tara's mates from uni",
       "Neighbours"
      ],
      "correct": 1
@@ -342,7 +342,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Ovo je moje društvo!",
      "translation": "This is my group of friends!",
      "options": [
@@ -410,8 +410,8 @@
       "Ovo je moj kum."
      ],
      "distractors": [
-      "odsto",
-      "voz"
+      "so",
+      "jedna"
      ],
      "grammar": "kum"
     },
@@ -456,15 +456,15 @@
       "A kum is like a brother."
      ],
      "distractors": [
-      "nikola",
-      "upstairs"
+      "i've",
+      "colleague"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Znaš li ko je Bora?",
      "translation": "Do you know who Bora is?",
      "options": [
@@ -534,8 +534,8 @@
       "Imamo nove komšije."
      ],
      "distractors": [
-      "četrdeset",
-      "loša"
+      "novu",
+      "plan"
      ],
      "grammar": "plural-nom"
     },
@@ -595,8 +595,8 @@
       "Who lives downstairs?"
      ],
      "distractors": [
-      "gym",
-      "una's"
+      "tara",
+      "sweet"
      ]
     },
     {
@@ -659,8 +659,8 @@
       "Ovo su moje kolege s posla."
      ],
      "distractors": [
-      "pojeo",
-      "tražite"
+      "planove",
+      "šunku"
      ],
      "grammar": "plural-nom"
     },
@@ -705,8 +705,8 @@
       "My colleagues are nice."
      ],
      "distractors": [
-      "friend",
-      "who"
+      "lives",
+      "play"
      ]
     },
     {
@@ -778,21 +778,21 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-sr",
-     "prompt": "Nikola is my future brother-in-law.",
+     "prompt": "Tara is my future sister-in-law.",
      "accepted": [
-      "Nikola je moj budući šurak."
+      "Tara je moja buduća svastika."
      ],
      "distractors": [
-      "sit",
-      "ta"
+      "platim",
+      "viljuška"
      ]
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan i Gordana su moji budući tast i tašta.",
-     "translation": "Dragan and Gordana are my future father- and mother-in-law.",
+     "text": "Nenad i Lidija su moji budući tast i tašta.",
+     "translation": "Nenad and Lidija are my future father- and mother-in-law.",
      "answer": "type"
     },
     {
@@ -804,7 +804,7 @@
      "answer": "pick",
      "options": [
       "Ja sam njihov budući zet.",
-      "Zet i šurak gledaju utakmicu.",
+      "Zet i svastika gledaju utakmicu.",
       "Imam dva kolege i jednu koleginicu."
      ]
     },
@@ -813,9 +813,9 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-sr",
-     "prompt": "My brother-in-law plays the guitar.",
+     "prompt": "My sister-in-law plays the guitar.",
      "accepted": [
-      "Moj šurak svira gitaru."
+      "Moja svastika svira gitaru."
      ]
     },
     {
@@ -828,21 +828,21 @@
       "The kum is part of the family."
      ],
      "distractors": [
-      "saturday",
-      "they"
+      "sister-in-law",
+      "was"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Ko sam ja tebi?",
      "translation": "What am I to you?",
      "options": [
-      "Moj budući šurak!",
-      "Moja buduća šurak!",
-      "Šurak je."
+      "Moja buduća svastika!",
+      "Moj budući svastika!",
+      "Svastika je."
      ],
      "correct": 0
     },
@@ -850,8 +850,8 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Zet i šurak gledaju utakmicu.",
-     "translation": "The son-in-law and the brother-in-law are watching the match.",
+     "text": "Zet i svastika gledaju utakmicu.",
+     "translation": "The brother-in-law and the sister-in-law are watching the match.",
      "answer": "type"
     },
     {
@@ -859,9 +859,9 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-en",
-     "prompt": "Moj budući šurak.",
+     "prompt": "Moja buduća svastika.",
      "accepted": [
-      "My future brother-in-law"
+      "My future sister-in-law"
      ]
     },
     {
@@ -870,8 +870,8 @@
      "type": "match",
      "pairs": [
       [
-       "šurak",
-       "brother-in-law (wife's brother)"
+       "svastika",
+       "sister-in-law (wife's sister)"
       ],
       [
        "zet",
@@ -905,8 +905,8 @@
       "On mi je ortak."
      ],
      "distractors": [
-      "jedem",
-      "tast"
+      "siva",
+      "komad"
      ]
     },
     {
@@ -927,7 +927,7 @@
      "options": [
       "Moji ortaci su u kafani.",
       "Volimo vas oboje!",
-      "Moj šurak svira gitaru."
+      "Moja svastika svira gitaru."
      ]
     },
     {
@@ -950,7 +950,7 @@
       "He's not a friend, just an acquaintance."
      ],
      "distractors": [
-      "mum's",
+      "guitar",
       "brother"
      ]
     },
@@ -1048,7 +1048,7 @@
      "answer": "pick",
      "options": [
       "Moje društvo ide na more.",
-      "Nikolini ortaci su super.",
+      "Tarini ortaci su super.",
       "Čika Bora je stari prijatelj."
      ]
     },
@@ -1085,13 +1085,13 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikolini ortaci su super.",
-     "translation": "Nikola's mates are great.",
+     "text": "Tarini ortaci su super.",
+     "translation": "Tara's mates are great.",
      "answer": "pick",
      "options": [
-      "Moje društvo ide na more.",
-      "Nikolini ortaci su super.",
-      "Pričam srpski sa kolegama."
+      "Tarini ortaci su super.",
+      "Tara je moja buduća svastika.",
+      "Komšije odozdo su fine."
      ]
     },
     {
@@ -1282,13 +1282,13 @@
      "id": "e15",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola je u kafani sa ortacima.",
-     "translation": "Nikola is in the kafana with his mates.",
+     "text": "Tara je u kafani sa ortacima.",
+     "translation": "Tara is in the kafana with her mates.",
      "answer": "pick",
      "options": [
-      "Nikola je u kafani sa ortacima.",
-      "Ovo je moje društvo.",
-      "Čika Bora je stari prijatelj."
+      "Tara je u kafani sa ortacima.",
+      "To je jedan poznanik iz grada.",
+      "Komšije odozdo su fine."
      ]
     }
    ]
@@ -1366,9 +1366,9 @@
        ]
       },
       "n4": {
-       "speaker": "nikola",
-       "line": "Alberto, ja sam tvoj budući šurak!",
-       "translation": "Alberto, I'm your future brother-in-law!",
+       "speaker": "tara",
+       "line": "Alberto, ja sam tvoja buduća svastika!",
+       "translation": "Alberto, I'm your future sister-in-law!",
        "replies": [
         {
          "text": "A ja tvoj budući zet!",
@@ -1379,9 +1379,9 @@
          "next": null
         },
         {
-         "text": "Ja sam tvoj budući šurak.",
+         "text": "Ja sam tvoja buduća svastika.",
          "next": null,
-         "wrong": "That's Nikola. You're his future *zet*."
+         "wrong": "That's Tara. You're her future *zet*."
         }
        ]
       }
@@ -1396,9 +1396,9 @@
      "line": "Ko su momci u kuhinji?",
      "translation": "Who are the guys in the kitchen?",
      "options": [
-      "Ortaci je.",
-      "Nikolini ortaci.",
-      "Nikolin ortak su."
+      "Tarin ortak su.",
+      "Tarini ortaci.",
+      "Ortaci je."
      ],
      "correct": 1
     },
@@ -1422,8 +1422,8 @@
       "Imam dva kolege i jednu koleginicu."
      ],
      "distractors": [
-      "opet",
-      "sestri"
+      "rukom",
+      "studentkinja"
      ]
     },
     {
@@ -1455,7 +1455,7 @@
      "options": [
       "Kum je kao brat.",
       "Ko je tvoj kum?",
-      "Nikolini ortaci su super."
+      "Tarini ortaci su super."
      ]
     },
     {
@@ -1491,7 +1491,7 @@
   }
  ],
  "checkpoint": {
-  "title": "Nikolin rođendan",
+  "title": "Tarin rođendan",
   "exercises": [
    {
     "id": "e1",
@@ -1499,19 +1499,19 @@
     "type": "conversation",
     "lines": [
      {
-      "speaker": "gordana",
-      "text": "Dobro došli, deco! Nikola, gosti su došli!",
-      "translation": "Welcome, kids! Nikola, the guests are here!"
+      "speaker": "lidija",
+      "text": "Dobro došli, deco! Tara, gosti su došli!",
+      "translation": "Welcome, kids! Tara, the guests are here!"
      },
      {
       "speaker": "you",
-      "text": "Srećan rođendan, Nikola! Sve najbolje!",
-      "translation": "Happy birthday, Nikola! All the best!"
+      "text": "Srećan rođendan, Tara! Sve najbolje!",
+      "translation": "Happy birthday, Tara! All the best!"
      },
      {
-      "speaker": "nikola",
-      "text": "Hvala, brate! A gde je moje iznenađenje?",
-      "translation": "Thanks, bro! And where's my surprise?"
+      "speaker": "tara",
+      "text": "Hvala, Alberto! A gde je moje iznenađenje?",
+      "translation": "Thanks, Alberto! And where's my surprise?"
      },
      {
       "speaker": "una",
@@ -1519,22 +1519,22 @@
       "translation": "Here you go, from both of us."
      },
      {
-      "speaker": "nikola",
+      "speaker": "tara",
       "text": "Karta za utakmicu! Partizan! Hvala vam!",
       "translation": "A ticket for the match! Partizan! Thank you!"
      },
      {
-      "speaker": "dragan",
+      "speaker": "nenad",
       "text": "Partizan?! Alberto, sine, šta si uradio?",
       "translation": "Partizan?! Alberto, son, what have you done?"
      },
      {
       "speaker": "you",
-      "text": "Izvinite, Dragane! Nikola ga voli…",
-      "translation": "Sorry, Dragan! Nikola loves them…"
+      "text": "Izvinite, Nenade! Tara ga voli…",
+      "translation": "Sorry, Nenad! Tara loves them…"
      },
      {
-      "speaker": "dragan",
+      "speaker": "nenad",
       "text": "Nema veze. Sedi sa mnom za stolom, sa kumom.",
       "translation": "Never mind. Sit with me at the table, with my kum."
      },
@@ -1544,7 +1544,7 @@
       "translation": "With pleasure!"
      },
      {
-      "speaker": "nikola",
+      "speaker": "tara",
       "text": "Alberto, posle ćemo da sviramo gitaru sa ortacima!",
       "translation": "Alberto, later we're playing the guitar with my mates!"
      },
@@ -1554,13 +1554,13 @@
       "translation": "And I'll sit with Mum and Ana."
      }
     ],
-    "instruction": "Nikola's birthday party, that evening"
+    "instruction": "Tara's birthday party, that evening"
    },
    {
     "id": "e2",
     "reviewed": false,
     "type": "choice",
-    "question": "What did they give Nikola?",
+    "question": "What did they give Tara?",
     "optionsLang": "en",
     "options": [
      "A guitar",
@@ -1573,7 +1573,7 @@
     "id": "e3",
     "reviewed": false,
     "type": "choice",
-    "question": "Who does Dragan support?",
+    "question": "Who does Nenad support?",
     "optionsLang": "en",
     "options": [
      "Nobody",
@@ -1589,17 +1589,17 @@
     "question": "Where does Alberto sit?",
     "optionsLang": "en",
     "options": [
-     "With Nikola's mates",
-     "With Dragan and his kum",
-     "In the kitchen"
+     "With Nenad and his kum",
+     "In the kitchen",
+     "With Tara's mates"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "e5",
     "reviewed": false,
     "type": "dialogue",
-    "speaker": "nikola",
+    "speaker": "tara",
     "line": "Hvala vam!",
     "translation": "Thank you!",
     "options": [
@@ -1613,7 +1613,7 @@
     "id": "e6",
     "reviewed": false,
     "type": "dialogue",
-    "speaker": "dragan",
+    "speaker": "nenad",
     "line": "Sedi sa mnom!",
     "translation": "Sit with me!",
     "options": [

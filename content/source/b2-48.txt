@@ -141,23 +141,23 @@ grammar: keep-talking
 s listen: Prevodim ceo dan, umoran sam! = I've been interpreting all day, I'm tired!
 s type: Prevedi mi to, molim te. = Translate that for me, please.
 roleplay: The two families meet, and you're the interpreter
-@n1 gordana: Alberto, prevedi tvojoj mami: kuća joj je sigurno divna! = Alberto, translate for your mum: her house must be wonderful!
+@n1 lidija: Alberto, prevedi tvojoj mami: kuća joj je sigurno divna! = Alberto, translate for your mum: her house must be wonderful!
 + Kaže: "Dođite kod nas, svi!" -> n2
 + Hvala! Kaže da ti je pita bolja od njene. -> n3
-- Moja mama ne priča srpski. :: That's exactly why Gordana needs you! Translate.
-@n2 gordana: U Italiju? Svi?! Dragane, čuješ li? = To Italy? All of us?! Dragan, do you hear?
+- Moja mama ne priča srpski. :: That's exactly why Lidija needs you! Translate.
+@n2 lidija: U Italiju? Svi?! Nenade, čuješ li? = To Italy? All of us?! Nenad, do you hear?
 + Naravno! Ima mesta za sve. -> n4
 + Kad smo već kod toga: volite li more? -> n4
-- Gordana ne voli avion. :: You're speaking to her! Answer: *Naravno!*
-@n3 gordana: Bolja?! Daj joj još jedno parče! = Better?! Give her another piece!
+- Lidija ne voli avion. :: You're speaking to her! Answer: *Naravno!*
+@n3 lidija: Bolja?! Daj joj još jedno parče! = Better?! Give her another piece!
 + Kaže da je puna, ali… može! -> n4
 + Mama voli sve pite na svetu! -> n4
 - Ona ne voli pitu. :: She's just praised it!
-@n4 dragan: A za koga navija tvoj tata? = And who does your dad support?
-+ Joj, Dragane… Nego, reci mi, ima li još rakije? -> n5
+@n4 nenad: A za koga navija tvoj tata? = And who does your dad support?
++ Joj, Nenade… Nego, reci mi, ima li još rakije? -> n5
 + Kako bih rekao… za svoj grad! -> n5
 - Za Partizan. :: Peace between the families depends on you. Change the subject!
-@n5 dragan: Razumem ja njega i bez prevodioca! Živeli! = I understand him even without an interpreter! Cheers!
+@n5 nenad: Razumem ja njega i bez prevodioca! Živeli! = I understand him even without an interpreter! Cheers!
 + Vidim! Onda ja idem po pitu. -> end
 + Sve u svemu, vi ste isti. Živeli! -> end
 - Ne razumeš ga. :: Two dads and a bottle of rakija don't need grammar.
@@ -183,10 +183,10 @@ roleplay: A year in the new job, and the manager calls you in
 + Mislim da je dosta šest puta za godinu dana. -> n4
 + Stefan voli da putuje. Možda i on da ide? -> n4
 - Ne znam, Vi ste direktorka. :: Bring a proposal, not just a problem.
-@n4 direktorka: Dobro, razmisliću do petka. A Nikola? Kako se snalazi? = All right, I'll think about it until Friday. And Nikola? How's he managing?
+@n4 direktorka: Dobro, razmisliću do petka. A Tara? Kako se snalazi? = All right, I'll think about it until Friday. And Tara? How's she managing?
 + Odlično! Samo bez gitare na poslu. -> n5
 + Početnik je, ali brzo uči. -> n5
-- Nikola je lenj. :: Even if it's true… he's Una's brother. Say something kind.
+- Tara je lenja. :: Even if it's true… she's Una's sister. Say something kind.
 @n5 direktorka: Slažem se. Hvala Vam, Alberto. Dobro ste nam došli. = I agree. Thank you, Alberto. We're glad to have you.
 + Hvala Vama. Doviđenja! -> end
 + Hvala Vama na svemu! -> end
@@ -200,26 +200,26 @@ s tiles: Kad smo već kod toga, jesi li čuo vesti? = Speaking of which, have yo
 grammar: keep-talking
 s listen: Ćaskamo o svemu, samo ne o politici. = We chat about everything, just not politics.
 s type: Jesi li čuo vesti? = Have you heard the news?
-roleplay: Dragan, the newspaper and you
-@n1 dragan: Vidi ovo! Zatvaraju stari bioskop! = Look at this! They're closing the old cinema!
+roleplay: Nenad, the newspaper and you
+@n1 nenad: Vidi ovo! Zatvaraju stari bioskop! = Look at this! They're closing the old cinema!
 + Ne! Tamo smo Una i ja gledali prvi film! -> n2
 + Ozbiljno? A šta će biti tamo? -> n3
-- Super! :: Dragan loves that cinema. React with him: *Ne! Ozbiljno?*
-@n2 dragan: I ja sa Gordanom! Pre trideset godina! = So did I, with Gordana! Thirty years ago!
+- Super! :: Nenad loves that cinema. React with him: *Ne! Ozbiljno?*
+@n2 nenad: I ja sa Lidijom! Pre trideset godina! = So did I, with Lidija! Thirty years ago!
 + Moramo nešto da uradimo! -> n4
 + Koji film? Sećaš li se? -> n4
 - Taj bioskop je bio dosadan. :: He's sharing a memory. Ask about it!
-@n3 dragan: Banka! Naravno! = A bank! Of course!
+@n3 nenad: Banka! Naravno! = A bank! Of course!
 + Još jedna banka?! Nemamo toliko novca! -> n4
 + S jedne strane, posao. S druge strane, šteta! -> n4
 - Volim banke. :: Nobody loves banks. Take his side a little.
-@n4 dragan: Sve menjaju! Nekad je bilo bolje. = They're changing everything! It used to be better.
-+ Nije baš sve bilo bolje, Dragane. -> n5
+@n4 nenad: Sve menjaju! Nekad je bilo bolje. = They're changing everything! It used to be better.
++ Nije baš sve bilo bolje, Nenade. -> n5
 + Možda, ali tada nije bilo mene! -> n5
 - Nekad je bilo gore. :: Too direct for this moment. Soften it: *Nije baš sve…*
-@n5 dragan: Ha! Dobro. Hajde večeras u bioskop, dok još radi. = Ha! Fair enough. Let's go to the cinema tonight, while it's still open.
+@n5 nenad: Ha! Dobro. Hajde večeras u bioskop, dok još radi. = Ha! Fair enough. Let's go to the cinema tonight, while it's still open.
 + Idemo! Ja častim kokice. -> end
-+ Važi! Zovi Gordanu, neka bude kao nekad. -> end
++ Važi! Zovi Lidiju, neka bude kao nekad. -> end
 - Radije bih u banku. :: He's inviting you on a nostalgic evening. Say yes!
 s listen: Ispravi me ako grešim, ali to nije istina. = Correct me if I'm wrong, but that isn't true.
 s type-en: Jesi li čuo vesti? = Have you heard the news? / Did you hear the news?
@@ -241,7 +241,7 @@ roleplay: Marko wants to plan the summer, now
 - Jeste, mnogo je. :: Honest, but then he'll stay at home! *Ma kakvi!*
 @n3 marko: Bez šatora?! Pa gde ćemo da spavamo? = Without a tent?! So where will we sleep?
 + U hotelu, kao ljudi! -> n4
-+ Kod Dese! Ona ima mesta, i pitu. -> n4
++ Kod Dude! Ona ima mesta, i pitu. -> n4
 - U pećini. :: Once was enough. Suggest something with a bed!
 @n4 marko: Dobro. Ko je zadužen za plan? = All right. Who's in charge of the plan?
 + Ti karte, ja smeštaj. Dogovoreno? -> n5
@@ -288,27 +288,27 @@ match: greške = mistakes; grešaka = mistakes (genitive); ispravi me = correct 
 ## lesson A celebration [parts]
 s tiles: Sve u svemu, bila je dobra godina. = All in all, it's been a good year.
 grammar: after-b2
-s listen: Svi sede u krugu, a Desa priča. = Everybody's sitting in a circle, and Desa's telling stories.
+s listen: Svi sede u krugu, a Duda priča. = Everybody's sitting in a circle, and Duda's telling stories.
 s type: Živeli! = Cheers!
-roleplay: Desa turns eighty-six
-@n1 desa: Zlato moje! Došli ste svi! = My dear! You've all come!
-+ Srećan rođendan, bako! Sve najbolje! -> n2
+roleplay: Duda turns eighty-six
+@n1 duda: Zlato moje! Došli ste svi! = My dear! You've all come!
++ Srećan rođendan, baba! Sve najbolje! -> n2
 + Naravno! Osamdeset šest, a kao devojka! -> n3
 - Moje saučešće! :: That's for funerals!! *Srećan rođendan!*
-@n2 desa: Hvala, dete. A gde je poklon? = Thank you, child. And where's my present?
+@n2 duda: Hvala, dete. A gde je poklon? = Thank you, child. And where's my present?
 + Ovde! Otvori ga, polako. -> n4
 + Ja sam poklon! Šalim se, evo ga. -> n4
 - Nemam para. :: Not even in a joke on her birthday! Give her the parcel.
-@n3 desa: Bezobrazan si! Sedi i jedi! = You're cheeky! Sit down and eat!
-+ Samo malo, bako. Dobro… jako malo! -> n4
+@n3 duda: Bezobrazan si! Sedi i jedi! = You're cheeky! Sit down and eat!
++ Samo malo, baba. Dobro… jako malo! -> n4
 + Čija je ovo pita? Tvoja? Na rođendan?! -> n4
 - Hvala, nisam gladan. :: You can't say that in this house.
-@n4 desa: A sad ti reci nešto lepo. Svi te slušaju! = And now you say something nice. Everybody's listening!
-+ Bako, ti si srce ove porodice. -> n5
+@n4 duda: A sad ti reci nešto lepo. Svi te slušaju! = And now you say something nice. Everybody's listening!
++ Baba, ti si srce ove porodice. -> n5
 + Da ne dužim: volimo te. Živela! -> n5
 - Kako bih rekao… :: Go on! Tell her she's the heart of the family.
-@n5 desa: Joj, sad plačem. Ko svira? Hajde, kolo! = Oh dear, now I'm crying. Who's playing? Come on, kolo!
-+ Miloše, sviraj! Bako, daj ruku! -> end
+@n5 duda: Joj, sad plačem. Ko svira? Hajde, kolo! = Oh dear, now I'm crying. Who's playing? Come on, kolo!
++ Miloše, sviraj! Baba, daj ruku! -> end
 + Idemo! Svi u krug! -> end
 - Boli me noga. :: At eighty-six she's dancing. No excuses!
 s listen: Trčim jedan krug oko parka. = I run one lap round the park.
@@ -329,10 +329,10 @@ roleplay: Your turn: the last conversation of the course
 + "Izvini". Ali vežbam svaki dan! -> n4
 + Na vrh jezika mi je… -> n4
 - Sve su teške. :: Not any more!
-@n4 una: Pričaš kao moja baka, znaš li to? = You talk like my granny, do you know that?
+@n4 una: Pričaš kao moja baba, znaš li to? = You talk like my granny, do you know that?
 + Hvala! To je najlepši kompliment. -> n5
 + Ispravi me ako grešim, ali ti to voliš! -> n5
-- Tvoja baka priča loše. :: Desa would like a word with you.
+- Tvoja baba priča loše. :: Duda would like a word with you.
 @n5 una: I šta sad? = And what now?
 + Sad idemo da pričamo sa ljudima! -> end
 + Sad… kafa? I pričaj mi sve, od početka. -> end
@@ -371,62 +371,62 @@ s pick: To je moja greška, izvini. = That's my mistake, sorry.
 s listen: Jedna mala greška, ništa strašno. = One little mistake, nothing serious.
 s listen: Ha! Rekla sam ti! = Ha! I told you!
 s pick: Ha, video sam te! = Ha, I saw you!
-s listen: Desa ponosno priča o Nikoli. = Desa talks proudly about Nikola.
-s pick: Dragan ponosno nosi dres. = Dragan proudly wears the shirt.
+s listen: Duda ponosno priča o Tari. = Duda talks proudly about Tara.
+s pick: Nenad ponosno nosi dres. = Nenad proudly wears the shirt.
 s listen: Pas me tužno gleda. = The dog's looking at me sadly.
 s pick: Tužno je bez gostiju. = It's sad without guests.
 s listen: Šta da radim sa ovim stolom? = What should I do with this table?
 
 ## story Dve porodice
-talk: The last story. Desa's yard in August: Alberto's parents have come to Serbia for the first time.
-desa: Dobro došli! Ko je gladan? Alberto, prevodi! = Welcome! Who's hungry? Alberto, interpret!
+talk: The last story. Duda's yard in August: Alberto's parents have come to Serbia for the first time.
+duda: Dobro došli! Ko je gladan? Alberto, prevodi! = Welcome! Who's hungry? Alberto, interpret!
 you: Kaže da ste umorni i da morate da jedete. = She says you're tired and you have to eat.
-luka: Bako, ja pričam srpski! "Kako stojiš?" = Granny, I speak Serbian! "How do you stand?"
-desa: Stojim dobro, dete, a ti sedi! = I'm standing just fine, child, and you sit down!
-gordana: Alberto, pitaj mamu kako pravi testeninu. Tiho, to je tajna! = Alberto, ask your mum how she makes her pasta. Quietly, it's a secret!
+luka: Baba, ja pričam srpski! "Kako stojiš?" = Granny, I speak Serbian! "How do you stand?"
+duda: Stojim dobro, dete, a ti sedi! = I'm standing just fine, child, and you sit down!
+lidija: Alberto, pitaj mamu kako pravi testeninu. Tiho, to je tajna! = Alberto, ask your mum how she makes her pasta. Quietly, it's a secret!
 you: Mama pita kako se pravi sarma. I to je tajna. = Mum's asking how sarma's made. That's a secret too.
 una: Vidiš? Ne treba im prevodilac, treba im kuhinja. = See? They don't need an interpreter, they need a kitchen.
-dragan: Tvoj tata i ja se odlično razumemo! Fudbal! = Your dad and I understand each other perfectly! Football!
-you: Dragane, on priča o Italiji, a ti o Zvezdi. = Dragan, he's talking about Italy, and you're talking about Zvezda.
-dragan: Pa šta? Obojica smo tužni! = So what? We're both sad!
+nenad: Tvoj tata i ja se odlično razumemo! Fudbal! = Your dad and I understand each other perfectly! Football!
+you: Nenade, on priča o Italiji, a ti o Zvezdi. = Nenad, he's talking about Italy, and you're talking about Zvezda.
+nenad: Pa šta? Obojica smo tužni! = So what? We're both sad!
 marko: Kume, hajde! Govor! = Come on, kum! A speech!
 you: Dobro, da ne dužim. Došao sam u Srbiju zbog jedne devojke. = All right, to cut a long story short. I came to Serbia because of a girl.
 you: Znao sam tri reči: zdravo, hvala i pivo. = I knew three words: hello, thank you and beer.
 you: Pravio sam milion grešaka. Vi ste se smejali, i učili me dalje. = I made a million mistakes. You laughed, and went on teaching me.
 you: Danas za ovim stolom sede dve porodice, a meni treba samo jedan jezik. = Today two families are sitting at this table, and I need only one language.
-desa: Koji, sine? = Which one, son?
-you: Ovaj koji svi razumeju, bako. "Ima još?" = The one everybody understands, Granny. "Is there any more?"
-desa: Ima još! Uvek ima još! = There's more! There's always more!
+duda: Koji, sine? = Which one, son?
+you: Ovaj koji svi razumeju, baba. "Ima još?" = The one everybody understands, Granny. "Is there any more?"
+duda: Ima još! Uvek ima još! = There's more! There's always more!
 
-qe: Where does the story take place? -> In Desa's yard | At the seaside in Italy | In Alberto's flat
-qe: What do Gordana and Alberto's mother both want? -> Each other's recipes | To go home early | A bigger kitchen
-qe: What are Dragan and Alberto's father talking about? -> Different things, and they don't mind | The same match | Politics
+qe: Where does the story take place? -> In Duda's yard | At the seaside in Italy | In Alberto's flat
+qe: What do Lidija and Alberto's mother both want? -> Each other's recipes | To go home early | A bigger kitchen
+qe: What are Nenad and Alberto's father talking about? -> Different things, and they don't mind | The same match | Politics
 qe: Which three words did Alberto know at the beginning? -> Hello, thank you and beer | Yes, no and please | Hello, love and coffee
 qe: What does everybody at the table understand? -> "Is there any more?" | "Good night" | "Excuse me"
-say desa: Je l' ti mama gladna? = Is your mum hungry? -> Kaže da nije, ali daj joj još. | Kažeš da nije, ali daj joj još. | Prevodilac.
-say gordana: Kako da kažem tvojoj mami hvala? = How do I say thank you to your mum? -> Samo je zagrli, razumeće. | Samo ga zagrli, razumeju. | Hvala.
+say duda: Je l' ti mama gladna? = Is your mum hungry? -> Kaže da nije, ali daj joj još. | Kažeš da nije, ali daj joj još. | Prevodilac.
+say lidija: Kako da kažem tvojoj mami hvala? = How do I say thank you to your mum? -> Samo je zagrli, razumeće. | Samo ga zagrli, razumeju. | Hvala.
 say marko: Govor je bio dobar, kume! = The speech was good, kum! -> Hvala! Imao sam dobre učitelje. | Hvala! Imao sam dobri učitelji. | Čaša.
 roleplay: The final test: you, your family and a very long table
-@n1 desa: Alberto, zlato, šta kaže tvoj tata? = Alberto, dear, what's your dad saying?
+@n1 duda: Alberto, zlato, šta kaže tvoj tata? = Alberto, dear, what's your dad saying?
 + Kaže da ovako nije jeo u životu! -> n2
 + Kako bih rekao… hoće tvoju rakiju za put! -> n3
-- Ne znam, ja sam početnik. :: Not any more! Translate something nice for Desa.
-@n2 desa: Vidi se da je dobar čovek! A tvoja mama? = You can see he's a good man! And your mum?
+- Ne znam, ja sam početnik. :: Not any more! Translate something nice for Duda.
+@n2 duda: Vidi se da je dobar čovek! A tvoja mama? = You can see he's a good man! And your mum?
 + Ona bi htela recept za pitu, ako može. -> n4
-+ Ona i Gordana pričaju bez reči! -> n4
++ Ona i Lidija pričaju bez reči! -> n4
 - Mama je guska. :: Wrong animal, wrong mother! Say something kind.
-@n3 desa: Rakiju? Daću mu pet flaša! = Rakija? I'll give him five bottles!
-+ Bako, ne može pet flaša u avion! -> n4
+@n3 duda: Rakiju? Daću mu pet flaša! = Rakija? I'll give him five bottles!
++ Baba, ne može pet flaša u avion! -> n4
 + Hvala! Ali jedna flaša je dosta. -> n4
 - On vozi avion. :: Then he definitely shouldn't have any!
-@n4 desa: A ti, sine? Je l' ostaješ kod nas? = And you, son? Are you staying with us?
-+ Ostajem, bako. Tu sam kod kuće. -> n5
+@n4 duda: A ti, sine? Je l' ostaješ kod nas? = And you, son? Are you staying with us?
++ Ostajem, baba. Tu sam kod kuće. -> n5
 + Pola godine ovde, pola tamo. Ali srce je tu. -> n5
 - Ako budem mogao. :: Correct Serbian, cold answer. Tell her what she wants to hear!
-@n5 desa: Onda dobro. Još jedno parče? = That's all right, then. Another piece?
-+ Uvek, bako! -> end
+@n5 duda: Onda dobro. Još jedno parče? = That's all right, then. Another piece?
++ Uvek, baba! -> end
 + Ma hajde, samo malo… Dobro, dva! -> end
-- Ne, hvala. :: Almost two hundred units, and you still try to refuse Desa's pie?
+- Ne, hvala. :: Almost two hundred units, and you still try to refuse Duda's pie?
 s listen: Znao sam tri reči: zdravo, hvala i pivo. = I knew three words: hello, thank you and beer.
 s pick: Danas za ovim stolom sede dve porodice. = Today two families are sitting at this table.
 s listen: Pravio sam milion grešaka, a vi ste me učili dalje. = I made a million mistakes, and you went on teaching me.

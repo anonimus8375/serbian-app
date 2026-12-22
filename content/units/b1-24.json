@@ -4,7 +4,7 @@
  "section": 4,
  "title": "Kakav je on čovek?",
  "titleEn": "Describing character",
- "situation": "Nikola brings his girlfriend Sara to Sunday lunch. Afterwards Gordana wants your honest opinion of her, and then asks what Una is like to live with, so choose your words carefully.",
+ "situation": "Tara brings her girlfriend Sara to Sunday lunch. Afterwards Lidija wants your honest opinion of her, and then asks what Una is like to live with, so choose your words carefully.",
  "reviewed": false,
  "glossary": {
   "iskrena": {
@@ -261,7 +261,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "Pa, kakva je Sara? Iskreno!",
        "translation": "So, what's Sara like? Honestly!"
       },
@@ -276,7 +276,7 @@
        "translation": "And hard-working. She studies and works at the same time."
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "Malo je stidljiva, zar ne?",
        "translation": "She's a bit shy, isn't she?"
       },
@@ -286,17 +286,17 @@
        "translation": "At first, yes. But I think she's got a heart of gold."
       },
       {
-       "speaker": "gordana",
-       "text": "Dobro. A Nikola? Da li je on dobar prema njoj?",
-       "translation": "Good. And Nikola? Is he good to her?"
+       "speaker": "lidija",
+       "text": "Dobro. A Tara? Da li je ona dobra prema njoj?",
+       "translation": "Good. And Tara? Is she good to her?"
       },
       {
        "speaker": "una",
-       "text": "Nikola je lenj, ali je iskren.",
-       "translation": "Nikola's lazy, but he's honest."
+       "text": "Tara je lenja, ali je iskrena.",
+       "translation": "Tara's lazy, but she's honest."
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "A kakva je Una? Kako je živeti sa njom?",
        "translation": "And what's Una like? What's it like living with her?"
       },
@@ -316,7 +316,7 @@
        "translation": "And a bit stubborn. Just a bit!"
       }
      ],
-     "instruction": "Gordana wants your opinion"
+     "instruction": "Lidija wants your opinion"
     },
     {
      "id": "e2",
@@ -335,7 +335,7 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "What does Una say about Nikola?",
+     "question": "What does Una say about Tara?",
      "optionsLang": "en",
      "options": [
       "Lazy but honest",
@@ -361,7 +361,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Kakva je Sara?",
      "translation": "What's Sara like?",
      "options": [
@@ -445,8 +445,8 @@
       "Baš je dobar čovek."
      ],
      "distractors": [
-      "dete",
-      "dnevno"
+      "pravim",
+      "zakazati"
      ],
      "grammar": "character-traits"
     },
@@ -462,13 +462,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan je vredan, radi ceo život.",
-     "translation": "Dragan's hard-working, he's worked all his life.",
+     "text": "Nenad je vredan, radi ceo život.",
+     "translation": "Nenad's hard-working, he's worked all his life.",
      "answer": "pick",
      "options": [
-      "Moji roditelji su tvrdoglavi.",
-      "Dragan je vredan, radi ceo život.",
-      "Laže stalno."
+      "Pošten čovek ne laže.",
+      "Ponekad kasni, ali uvek dođe.",
+      "Nenad je vredan, radi ceo život."
      ]
     },
     {
@@ -515,8 +515,8 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Baka Desa ima zlatno srce.",
-     "translation": "Granny Desa has a heart of gold.",
+     "text": "Baba Duda ima zlatno srce.",
+     "translation": "Granny Duda has a heart of gold.",
      "answer": "type"
     },
     {
@@ -571,8 +571,8 @@
       "Malo je tvrdoglav."
      ],
      "distractors": [
-      "slažu",
-      "noga"
+      "liče",
+      "pomažem"
      ],
      "grammar": "character-traits"
     },
@@ -580,8 +580,8 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola je lenj, ali je iskren.",
-     "translation": "Nikola's lazy, but he's honest.",
+     "text": "Tara je lenja, ali je iskrena.",
+     "translation": "Tara's lazy, but she's honest.",
      "answer": "type"
     },
     {
@@ -592,7 +592,7 @@
      "translation": "He's stingy, he never buys a drink.",
      "answer": "pick",
      "options": [
-      "Nikola je lenj, ali je iskren.",
+      "Tara je lenja, ali je iskrena.",
       "On je škrt, nikad ne plaća piće.",
       "Bila sam stidljiva kao dete."
      ]
@@ -695,8 +695,8 @@
       "Uvek kasni."
      ],
      "distractors": [
-      "njihov",
-      "želja"
+      "bilo",
+      "ortak"
      ],
      "grammar": "softening"
     },
@@ -819,8 +819,8 @@
       "Prema meni je uvek bio dobar."
      ],
      "distractors": [
-      "soba",
-      "predivan"
+      "traku",
+      "ortaci"
      ],
      "grammar": "character-traits"
     },
@@ -842,7 +842,7 @@
      "options": [
       "Ume da bude jako duhovit.",
       "Duhovit je, sa njim nikad nije dosadno.",
-      "Desa je velikodušna, uvek nam nešto da."
+      "Duda je velikodušna, uvek nam nešto da."
      ]
     },
     {
@@ -887,8 +887,8 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Strpljiv je sa Nikolom.",
-     "translation": "He's patient with Nikola.",
+     "text": "Strpljiv je sa Tarom.",
+     "translation": "He's patient with Tara.",
      "answer": "type"
     },
     {
@@ -942,8 +942,8 @@
       "Ona je strpljiva, a on nije."
      ],
      "distractors": [
-      "prodavao",
-      "stan"
+      "tatin",
+      "dolazio"
      ],
      "grammar": "softening"
     },
@@ -964,7 +964,7 @@
      "answer": "pick",
      "options": [
       "Oboje su tvrdoglavi.",
-      "Gordana je velikodušna prema nama.",
+      "Lidija je velikodušna prema nama.",
       "Baš je dobar čovek."
      ]
     },
@@ -996,9 +996,9 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
-     "line": "Da li se Nikola i Sara slažu?",
-     "translation": "Do Nikola and Sara get on?",
+     "speaker": "lidija",
+     "line": "Da li se Tara i Sara slažu?",
+     "translation": "Do Tara and Sara get on?",
      "options": [
       "Mislim da se odlično slažem.",
       "Mislim da se odlično slažu.",
@@ -1010,8 +1010,8 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola je iskren, a Sara je poštena.",
-     "translation": "Nikola's honest, and Sara's decent.",
+     "text": "Tara je iskrena, a Sara je poštena.",
+     "translation": "Tara's honest, and Sara's decent.",
      "answer": "type"
     },
     {
@@ -1066,8 +1066,8 @@
       "Una je divna, ali malo tvrdoglava."
      ],
      "distractors": [
-      "dinara",
-      "dvanaest"
+      "tetovaže",
+      "kancelarija"
      ],
      "grammar": "softening"
     },
@@ -1190,7 +1190,7 @@
      "options": [
       "Nisam lenj, samo sam umoran!",
       "On je velikodušan.",
-      "Nikola uvek zaboravlja ključ."
+      "Tara uvek zaboravlja ključ."
      ]
     },
     {
@@ -1210,7 +1210,7 @@
      "answer": "pick",
      "options": [
       "Ne laže nikad.",
-      "Dragan je vredan, radi ceo život.",
+      "Nenad je vredan, radi ceo život.",
       "Budi strpljiv, doći će."
      ]
     },
@@ -1226,13 +1226,13 @@
      "id": "e5",
      "reviewed": false,
      "type": "listen",
-     "text": "Desa je velikodušna, uvek nam nešto da.",
-     "translation": "Desa's generous, she always gives us something.",
+     "text": "Duda je velikodušna, uvek nam nešto da.",
+     "translation": "Duda's generous, she always gives us something.",
      "answer": "pick",
      "options": [
-      "Desa je velikodušna, uvek nam nešto da.",
-      "Uvek kasni.",
-      "On je lenj, a ona je vredna. Savršen par!"
+      "Duda je velikodušna, uvek nam nešto da.",
+      "Deca su tvrdoglava.",
+      "Oboje su tvrdoglavi."
      ]
     },
     {
@@ -1272,7 +1272,7 @@
      "translation": "Stefan's a reliable colleague.",
      "answer": "pick",
      "options": [
-      "Nikola je lenj, ali duhovit.",
+      "Tara je lenja, ali duhovita.",
       "Stefan je pouzdan kolega.",
       "Uvek kasni."
      ]
@@ -1343,7 +1343,7 @@
      "translation": "He can be very funny.",
      "answer": "pick",
      "options": [
-      "Strpljiv je sa Nikolom.",
+      "Strpljiv je sa Tarom.",
       "Ume da bude jako duhovit.",
       "On je škrt, nikad ne plaća piće."
      ]
@@ -1364,8 +1364,8 @@
      "translation": "He never lies.",
      "answer": "pick",
      "options": [
-      "Nikola je iskren, a Sara je poštena.",
-      "Nikola uvek zaboravlja ključ.",
+      "Tara je iskrena, a Sara je poštena.",
+      "Tara uvek zaboravlja ključ.",
       "Ne laže nikad."
      ]
     },
@@ -1423,8 +1423,8 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Gordana je velikodušna prema nama.",
-     "translation": "Gordana's generous to us.",
+     "text": "Lidija je velikodušna prema nama.",
+     "translation": "Lidija's generous to us.",
      "answer": "type"
     },
     {
@@ -1444,13 +1444,13 @@
      "id": "e4",
      "reviewed": false,
      "type": "listen",
-     "text": "Moja baka je bila velikodušna.",
+     "text": "Moja baba je bila velikodušna.",
      "translation": "My grandma was generous.",
      "answer": "pick",
      "options": [
-      "On je lenj, a ona je vredna. Savršen par!",
-      "Moja baka je bila velikodušna.",
-      "On je velikodušan."
+      "Samo malo!",
+      "Tara je lenja, ali je iskrena.",
+      "Moja baba je bila velikodušna."
      ]
     },
     {
@@ -1465,8 +1465,8 @@
      "id": "e6",
      "reviewed": false,
      "type": "listen",
-     "text": "Una i Gordana se odlično slažu.",
-     "translation": "Una and Gordana get on brilliantly.",
+     "text": "Una i Lidija se odlično slažu.",
+     "translation": "Una and Lidija get on brilliantly.",
      "answer": "type"
     },
     {
@@ -1494,13 +1494,13 @@
      "id": "e9",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan uvek časti.",
-     "translation": "Dragan always pays for everyone.",
+     "text": "Nenad uvek časti.",
+     "translation": "Nenad always pays for everyone.",
      "answer": "pick",
      "options": [
-      "Malo je tvrdoglav.",
-      "Kad je gladna, nije baš fina.",
-      "Dragan uvek časti."
+      "Nenad uvek časti.",
+      "Lepo je živeti na moru.",
+      "Odlično se slažu."
      ]
     },
     {
@@ -1548,9 +1548,9 @@
      "translation": "He's got a good character.",
      "answer": "pick",
      "options": [
-      "Dragan je pošten čovek.",
+      "Nenad je pošten čovek.",
       "Ima dobar karakter.",
-      "Baka Desa ima zlatno srce."
+      "Baba Duda ima zlatno srce."
      ]
     },
     {
@@ -1569,7 +1569,7 @@
      "translation": "I hate crowds.",
      "answer": "pick",
      "options": [
-      "Strpljiv je sa Nikolom.",
+      "Strpljiv je sa Tarom.",
       "Mrzim gužvu.",
       "Sara je stidljiva, ali duhovita."
      ]
@@ -1591,7 +1591,7 @@
      "answer": "pick",
      "options": [
       "Ana nije škrta.",
-      "Moja baka je bila velikodušna.",
+      "Moja baba je bila velikodušna.",
       "Pošten čovek ne laže."
      ]
     },
@@ -1636,13 +1636,13 @@
      "id": "e1",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola uvek zaboravlja ključ.",
-     "translation": "Nikola always forgets his key.",
+     "text": "Tara uvek zaboravlja ključ.",
+     "translation": "Tara always forgets her key.",
      "answer": "pick",
      "options": [
-      "Oboje su tvrdoglavi.",
-      "Nikola uvek zaboravlja ključ.",
-      "Koje su tvoje mane?"
+      "Baba Duda ima zlatno srce.",
+      "Tara uvek zaboravlja ključ.",
+      "Duda je velikodušna, uvek nam nešto da."
      ]
     },
     {
@@ -1670,8 +1670,8 @@
      "id": "e4",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan je pošten čovek.",
-     "translation": "Dragan's an honest man.",
+     "text": "Nenad je pošten čovek.",
+     "translation": "Nenad's an honest man.",
      "answer": "type"
     },
     {
@@ -1712,7 +1712,7 @@
   },
   {
    "id": "b1-24-l8",
-   "title": "Your turn: Gordana's questions",
+   "title": "Your turn: Lidija's questions",
    "kind": "your-turn",
    "reviewed": false,
    "exercises": [
@@ -1723,7 +1723,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "Kakva je Sara? Iskreno!",
        "translation": "What's Sara like? Honestly!",
        "replies": [
@@ -1743,7 +1743,7 @@
        ]
       },
       "n2": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "Malo je stidljiva, zar ne?",
        "translation": "She's a bit shy, isn't she?",
        "replies": [
@@ -1763,27 +1763,27 @@
        ]
       },
       "n3": {
-       "speaker": "gordana",
-       "line": "A Nikola?",
-       "translation": "And Nikola?",
+       "speaker": "lidija",
+       "line": "A Tara?",
+       "translation": "And Tara?",
        "replies": [
         {
-         "text": "Nikola je malo lenj, ali je iskren.",
+         "text": "Tara je malo lenja, ali je iskrena.",
          "next": "n4"
         },
         {
-         "text": "Dobar je prema njoj.",
+         "text": "Dobra je prema njoj.",
          "next": "n4"
         },
         {
-         "text": "Nikola je lenja.",
+         "text": "Tara je lenj.",
          "next": null,
-         "wrong": "Nikola is a man: *lenj*."
+         "wrong": "Tara is a woman: *lenja*."
         }
        ]
       },
       "n4": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "A kakva je Una?",
        "translation": "And what's Una like?",
        "replies": [
@@ -1803,13 +1803,13 @@
        ]
       }
      },
-     "instruction": "Your turn: give Gordana your opinion"
+     "instruction": "Your turn: give Lidija your opinion"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Kakav je tvoj šef?",
      "translation": "What's your boss like?",
      "options": [
@@ -1834,13 +1834,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-sr",
-     "prompt": "Nikola's lazy, but funny.",
+     "prompt": "Tara's lazy, but funny.",
      "accepted": [
-      "Nikola je lenj, ali duhovit."
+      "Tara je lenja, ali duhovita."
      ],
      "distractors": [
-      "poslaću",
-      "maja"
+      "smeješ",
+      "zakasniš"
      ]
     },
     {
@@ -1891,7 +1891,7 @@
      "answer": "pick",
      "options": [
       "Pošten čovek ne laže.",
-      "Nikola uvek zaboravlja ključ.",
+      "Tara uvek zaboravlja ključ.",
       "Teško je živeti bez kafe."
      ]
     },

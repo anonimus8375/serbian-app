@@ -6,7 +6,7 @@ reviewed: no
 ## words
 trač = gossip [n m]
 zaprosio = proposed (to someone) (man) [v pf zaprositi]
-vereni = engaged (plural) [adj]: vereni su = they're engaged
+vereni = engaged (plural): vereni su = they're engaged [adj]
 verili = got engaged (plural): verili su se [v pf veriti se]
 prsten = ring [n m]
 raskinuli = broke up (plural) [v pf raskinuti]
@@ -73,12 +73,12 @@ una: Juče, na Kalemegdanu. Ana mi je pokazala prsten. = Yesterday, at Kalemegda
 you: Svaka čast, Marko! Kada je svadba? = Well done, Marko! When's the wedding?
 una: Leti, mislim. Ali nemoj nikom da kažeš, još je tajna. = In summer, I think. But don't tell anyone, it's still a secret.
 you: Ostaje među nama, obećavam. = It stays between us, I promise.
-vesna: Alberto! Jesi li čuo? Navodno su se Marko i Ana verili! = Alberto! Have you heard? Apparently Marko and Ana got engaged!
-you: Vesna… ko vam je to rekao?! = Vesna… who told you that?!
+vesna: Alberto! Jeste li čuli? Navodno su se Marko i Ana verili! = Alberto! Have you heard? Apparently Marko and Ana got engaged!
+you: Vesna… ko Vam je to rekao?! = Vesna… who told you that?!
 
 qe: What's the news? -> Marko and Ana are engaged | They broke up | Ana is pregnant
 qe: Where did Marko propose? -> At Kalemegdan | At home | In a restaurant
-qe: Who already knows? -> Vesna, somehow | Nobody | Gordana
+qe: Who already knows? -> Vesna, somehow | Nobody | Lidija
 say una: Jesi li čuo za Marka? = Have you heard about Marko? -> Ne, šta je bilo? | Ne, šta sam bio? | Marko.
 say una: Nemoj nikom da kažeš! = Don't tell anyone! -> Ostaje među nama, obećavam. | Reći ću Vesni! | Tajna.
 fill: Marko i Ana su se ___. = Marko and Ana got engaged. -> verili | raskinuli | razveli
@@ -100,7 +100,7 @@ match: trač = gossip; čuli = heard (pl.); navodno = apparently; ostaje = stays
 s tiles: Navodno se zabavljaju. = Apparently they're going out.
 grammar: gossip
 s listen: Stefan se zabavlja sa devojkom koju je upoznao u servisu. = Stefan's going out with the girl he met at the garage.
-s pick: Nikola i Sara se zabavljaju već dugo. = Nikola and Sara have been going out for ages.
+s pick: Tara i Sara se zabavljaju već dugo. = Tara and Sara have been going out for ages.
 s type: Zabavljaju se. = They're going out.
 s tiles-en: Od kada se zabavljaju? = How long have they been going out?
 say jelena: Da li se Stefan i ona zabavljaju? = Are Stefan and her going out? -> Navodno da! | Navodno ne zna! | Stefan.
@@ -145,7 +145,7 @@ s type-en: Nemoj nikom da kažeš. = Don't tell anyone / Don't tell anybody
 match: nikom = nobody; među nama = between us; ostaje = stays; razveli = got divorced
 
 ## lesson How does Vesna know? [parts]
-s tiles: Ko vam je to rekao? = Who told you that?
+s tiles: Ko Vam je to rekao? = Who told you that?
 grammar: gossip
 s listen: Vesna uvek sve zna. = Vesna always knows everything.
 s pick: Navodno je čula na pijaci. = Apparently she heard at the market.
@@ -165,17 +165,17 @@ roleplay: Your turn: Una's big news
 @n2 una: Vereni su! Marko ju je zaprosio! = They're engaged! Marko proposed to her!
 + Ma nemoj! Svaka čast! -> n3
 + Ne verujem! Kad je svadba? -> n3
-- Kakav peh! :: It's great news! *Ma nemoj! Svaka čast!*
+- Kakav baksuz! :: It's great news! *Ma nemoj! Svaka čast!*
 @n3 una: Nemoj nikom da kažeš! = Don't tell anyone!
 + Ostaje među nama, obećavam. -> n4
 + Ćutim kao grob! -> n4
 - Reći ću Vesni. :: That's the opposite of a secret! *Ostaje među nama.*
-@n4 vesna: Jesi li čuo? Marko i Ana su se verili! = Have you heard? Marko and Ana got engaged!
-+ Vesna… ko vam je to rekao?! -> end
+@n4 vesna: Jeste li čuli? Marko i Ana su se verili! = Have you heard? Marko and Ana got engaged!
++ Vesna… ko Vam je to rekao?! -> end
 + Stvarno? Ništa ne znam! -> end
-- Ko ti je to rekao? :: To Vesna, *Vi*: *Ko vam je to rekao?*
+- Ko ti je to rekao? :: To Vesna, *Vi*: *Ko Vam je to rekao?*
 
-say marko: Jesi li čuo? Verili smo se! = Have you heard? We've got engaged! -> Čestitam, brate! Svaka čast! | Čestitam, brate! Kakav peh! | Prsten.
+say marko: Jesi li čuo? Verili smo se! = Have you heard? We've got engaged! -> Čestitam, brate! Svaka čast! | Čestitam, brate! Kakav baksuz! | Prsten.
 s type: Ko ti je to rekao? = Who told you that?
 s tiles: Kažu da se zabavljaju. = They say they're going out.
 s listen: Marko i Ana su vereni već nedelju dana. = Marko and Ana have been engaged for a week.
@@ -202,4 +202,4 @@ s pick: Sa kim se zabavlja Maja? = Who's Maja going out with?
 s listen: Šetali smo po Kalemegdanu. = We went for a walk round Kalemegdan.
 s pick: Ana se seli kod Marka? Ne, Marko i Ana već žive zajedno. = Is Ana moving in with Marko? No, Marko and Ana already live together.
 s listen: Kupila sam haljinu za svadbu. = I've bought a dress for the wedding.
-s pick: Nikola se zabavlja sa Sarom. = Nikola's going out with Sara.
+s pick: Tara se zabavlja sa Sarom. = Tara's going out with Sara.

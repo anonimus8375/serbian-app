@@ -4,7 +4,7 @@
  "section": 9,
  "title": "Božić i Uskrs",
  "titleEn": "Christmas and Easter",
- "situation": "Easter at Granny Desa's. The red eggs are ready, there's a contest to win, and Desa tells you why Serbians have Christmas in January.",
+ "situation": "Easter at Granny Duda's. The red eggs are ready, there's a contest to win, and Duda tells you why Serbians have Christmas in January.",
  "reviewed": false,
  "glossary": {
   "hristos vaskrse": {
@@ -237,13 +237,13 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Hristos vaskrse!",
        "translation": "Christ is risen!"
       },
       {
        "speaker": "una",
-       "text": "Vaistinu vaskrse, bako!",
+       "text": "Vaistinu vaskrse, baba!",
        "translation": "He is risen indeed, Granny!"
       },
       {
@@ -252,12 +252,12 @@
        "translation": "He is risen indeed! And what's this red egg by the picture?"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "To je prvo jaje. Ono čuva kuću celu godinu.",
        "translation": "That's the first egg. It protects the house all year."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Dosta priče! Alberto, uzmi jaje. Ko ima jače?",
        "translation": "Enough talk! Alberto, take an egg. Who's got the stronger one?"
       },
@@ -272,22 +272,22 @@
        "translation": "Egg on egg! Whoever's breaks hasn't won."
       },
       {
-       "speaker": "nikola",
-       "text": "Da! Tvoje se razbilo! Pobedio sam!",
+       "speaker": "tara",
+       "text": "Da! Tvoje se razbilo! Pobedila sam!",
        "translation": "Yes! Yours broke! I won!"
       },
       {
-       "speaker": "desa",
-       "text": "Polako, sine. Sad ja.",
+       "speaker": "duda",
+       "text": "Polako, dete. Sad ja.",
        "translation": "Not so fast, dear. Now me."
       },
       {
-       "speaker": "nikola",
-       "text": "Bako! Kako si pobedila? Je l' to pravo jaje?",
+       "speaker": "tara",
+       "text": "Baba! Kako si pobedila? Je l' to pravo jaje?",
        "translation": "Granny! How did you win? Is that a real egg?"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Tajna.",
        "translation": "A secret."
       },
@@ -297,7 +297,7 @@
        "translation": "And when's Christmas here?"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Sedmog januara, sine. Dođi, pa ćeš videti!",
        "translation": "On the seventh of January, dear. Come and you'll see!"
       }
@@ -324,8 +324,8 @@
      "question": "Who wins the egg contest in the end?",
      "optionsLang": "en",
      "options": [
-      "Nikola",
-      "Desa",
+      "Tara",
+      "Duda",
       "Alberto"
      ],
      "correct": 1
@@ -347,7 +347,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Hristos vaskrse!",
      "translation": "Christ is risen!",
      "options": [
@@ -361,15 +361,15 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Tvoje jaje se razbilo!",
      "translation": "Your egg broke!",
      "options": [
-      "Jaje.",
       "Dobro, ti si pobedio.",
+      "Jaje.",
       "Dobro, ti si pobedila."
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e7",
@@ -431,8 +431,8 @@
       "Božić je sedmog januara."
      ],
      "distractors": [
-      "većina",
-      "parku"
+      "spremaš",
+      "uzmi"
      ],
      "grammar": "two-calendars"
     },
@@ -452,7 +452,7 @@
      "translation": "He is born indeed!",
      "answer": "pick",
      "options": [
-      "Ja ne postim, a Desa posti.",
+      "Ja ne postim, a Duda posti.",
       "Vaistinu se rodi!",
       "Božić je sedmog januara."
      ]
@@ -485,7 +485,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Hristos se rodi!",
      "translation": "Christ is born!",
      "options": [
@@ -556,8 +556,8 @@
       "Badnji dan je u januaru."
      ],
      "distractors": [
-      "lekarka",
-      "što"
+      "sporo",
+      "zida"
      ],
      "grammar": "two-calendars"
     },
@@ -573,13 +573,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan je kupio badnjak na pijaci.",
-     "translation": "Dragan bought the oak branch at the market.",
+     "text": "Nenad je kupio badnjak na pijaci.",
+     "translation": "Nenad bought the oak branch at the market.",
      "answer": "pick",
      "options": [
-      "Katolici slave Božić u decembru.",
-      "Badnjak je ispred kuće.",
-      "Dragan je kupio badnjak na pijaci."
+      "Hristos se rodi!",
+      "Nenad je kupio badnjak na pijaci.",
+      "Božić je sedmog januara."
      ]
     },
     {
@@ -624,7 +624,7 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Baka posti petkom.",
+     "text": "Baba posti petkom.",
      "translation": "Granny fasts on Fridays.",
      "answer": "type"
     },
@@ -681,7 +681,7 @@
       "Našao sam novčić!"
      ],
      "distractors": [
-      "ljudima",
+      "joj",
       "jeste"
      ],
      "grammar": "church-greetings"
@@ -735,7 +735,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Pa, ko ima novčić?",
      "translation": "So, who's got the coin?",
      "options": [
@@ -805,8 +805,8 @@
       "Farbamo jaja u petak."
      ],
      "distractors": [
-      "sigurno",
-      "signala"
+      "uđite",
+      "šljivovica"
      ],
      "grammar": "church-greetings"
     },
@@ -822,13 +822,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Baka zna najbolje farbati jaja.",
+     "text": "Baba zna najbolje farbati jaja.",
      "translation": "Granny's the best at dyeing eggs.",
      "answer": "pick",
      "options": [
-      "Česnica je hleb za Božić.",
-      "Moji roditelji su katolici.",
-      "Baka zna najbolje farbati jaja."
+      "Baba zna najbolje farbati jaja.",
+      "Ja ne postim.",
+      "Hristos se rodi, Lidija!"
      ]
     },
     {
@@ -859,13 +859,13 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Hristos vaskrse, deco!",
      "translation": "Christ is risen, children!",
      "options": [
       "Jaja.",
-      "Vaistinu vaskrse, bako!",
-      "Vaistinu se rodi, bako!"
+      "Vaistinu vaskrse, baba!",
+      "Vaistinu se rodi, baba!"
      ],
      "correct": 1
     },
@@ -938,8 +938,8 @@
       "Idemo na liturgiju ujutru."
      ],
      "distractors": [
-      "glumica",
-      "avion"
+      "deci",
+      "svira"
      ],
      "grammar": "two-calendars"
     },
@@ -955,13 +955,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Ja ne postim, a Desa posti.",
-     "translation": "I don't fast, but Desa does.",
+     "text": "Ja ne postim, a Duda posti.",
+     "translation": "I don't fast, but Duda does.",
      "answer": "pick",
      "options": [
-      "Hvala, takođe!",
-      "Ja ne postim, a Desa posti.",
-      "Una je pobedila!"
+      "Uveče gori badnjak.",
+      "Ja ne postim, a Duda posti.",
+      "Ko je našao novčić?"
      ]
     },
     {
@@ -992,15 +992,15 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Hoćeš sa mnom na liturgiju?",
      "translation": "Will you come to church with me?",
      "options": [
-      "Hoćeš, bako. U koliko sati?",
-      "Hoću, bako. U koliko sati?",
+      "Hoću, baba. U koliko sati?",
+      "Hoćeš, baba. U koliko sati?",
       "Crkva."
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e7",
@@ -1062,8 +1062,8 @@
       "Srećni praznici, komšija!"
      ],
      "distractors": [
-      "radiću",
-      "izašao"
+      "volela",
+      "kažem"
      ],
      "grammar": "church-greetings"
     },
@@ -1103,7 +1103,7 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Za praznike idemo kod bake.",
+     "prompt": "Za praznike idemo kod babe.",
      "accepted": [
       "For the holidays we're going to Granny's."
      ],
@@ -1201,7 +1201,7 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Idem sa bakom na liturgiju.",
+     "text": "Idem sa babom na liturgiju.",
      "translation": "I'm going to church with Granny.",
      "answer": "type"
     },
@@ -1264,7 +1264,7 @@
      "id": "e9",
      "reviewed": false,
      "type": "listen",
-     "text": "Opet si pobedila, bako!",
+     "text": "Opet si pobedila, baba!",
      "translation": "You've won again, Granny!",
      "answer": "type"
     },
@@ -1277,7 +1277,7 @@
      "answer": "pick",
      "options": [
       "Una i ja slavimo dva puta!",
-      "Za praznike idemo kod bake.",
+      "Za praznike idemo kod babe.",
       "Zvezda je pobedila!"
      ]
     }
@@ -1307,7 +1307,7 @@
      "options": [
       "Partizan je pobedio sinoć.",
       "Hajde da farbamo!",
-      "Ja ne postim, a Desa posti."
+      "Ja ne postim, a Duda posti."
      ]
     },
     {
@@ -1367,16 +1367,16 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Hristos vaskrse, sine!",
        "translation": "Christ is risen, dear!",
        "replies": [
         {
-         "text": "Vaistinu vaskrse, bako!",
+         "text": "Vaistinu vaskrse, baba!",
          "next": "n2"
         },
         {
-         "text": "Vaistinu vaskrse! Kako si, bako?",
+         "text": "Vaistinu vaskrse! Kako ste, baba?",
          "next": "n2"
         },
         {
@@ -1387,7 +1387,7 @@
        ]
       },
       "n2": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Alberto, uzmi jaje. Da vidimo čije je jače!",
        "translation": "Alberto, take an egg. Let's see whose is stronger!",
        "replies": [
@@ -1407,7 +1407,7 @@
        ]
       },
       "n3": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Ne! Moje se razbilo!",
        "translation": "No! Mine broke!",
        "replies": [
@@ -1416,7 +1416,7 @@
          "next": "n4"
         },
         {
-         "text": "Izvini, brate. Moje je jače!",
+         "text": "Izvini, Tara. Moje je jače!",
          "next": "n4"
         },
         {
@@ -1427,12 +1427,12 @@
        ]
       },
       "n4": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Dođi nam i za Božić, sine!",
        "translation": "Come to us for Christmas too, dear!",
        "replies": [
         {
-         "text": "Hoću, bako! Sedmog januara, zar ne?",
+         "text": "Hoću, baba! Sedmog januara, zar ne?",
          "next": null
         },
         {
@@ -1482,13 +1482,13 @@
      "id": "e5",
      "reviewed": false,
      "type": "listen",
-     "text": "Hristos se rodi, Gordana!",
-     "translation": "Christ is born, Gordana!",
+     "text": "Hristos se rodi, Lidija!",
+     "translation": "Christ is born, Lidija!",
      "answer": "pick",
      "options": [
-      "Hristos se rodi, Gordana!",
-      "Božić je sedmog januara.",
-      "Kako provodiš praznike?"
+      "Na Badnji dan cela porodica večera zajedno.",
+      "Hristos se rodi, Lidija!",
+      "Ja ne postim."
      ]
     },
     {
@@ -1509,7 +1509,7 @@
      "options": [
       "Mi takođe slavimo dva puta.",
       "Na Badnji dan je kod nas lepo.",
-      "Za praznike idemo kod bake."
+      "Za praznike idemo kod babe."
      ]
     },
     {
@@ -1529,7 +1529,7 @@
      "answer": "pick",
      "options": [
       "Mi smo pravoslavni, a oni su katolici.",
-      "Baka zna najbolje farbati jaja.",
+      "Baba zna najbolje farbati jaja.",
       "Badnjak je ispred kuće."
      ]
     },

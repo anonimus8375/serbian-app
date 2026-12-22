@@ -4,7 +4,7 @@
  "section": 5,
  "title": "Kaže da…",
  "titleEn": "Reported speech",
- "situation": "Sunday morning: Gordana phones your mobile while Una is in the shower, and you end up passing messages back and forth through the bathroom door.",
+ "situation": "Sunday morning: Lidija phones your mobile while Una is in the shower, and you end up passing messages back and forth through the bathroom door.",
  "reviewed": false,
  "glossary": {
   "rekli": {
@@ -15,7 +15,8 @@
    "vocab": "pozdravljati"
   },
   "prenesi": {
-   "en": "pass on! [v pf preneti]: prenesi joj poruku"
+   "en": "pass on!: prenesi joj poruku",
+   "vocab": "preneti"
   },
   "prenesem": {
    "en": "(that) I pass on"
@@ -59,7 +60,8 @@
    "en": "(that) we come"
   },
   "zvati": {
-   "en": "to call [v impf]: zvaću te = I'll call you"
+   "en": "to call: zvaću te = I'll call you",
+   "vocab": "zvati"
   },
   "smejali": {
    "en": "laughed (plural): smejali su se"
@@ -79,6 +81,14 @@
   },
   "preneću": {
    "en": "I'll pass (it) on"
+  },
+  "prenesite": {
+   "en": "pass on (polite): prenesite joj = tell her",
+   "vocab": "preneti"
+  },
+  "položila": {
+   "en": "passed (an exam, woman)",
+   "vocab": "poloziti"
   }
  },
  "glossaryEn": {
@@ -196,14 +206,14 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "Alberto, ćao! Je l' Una tu?",
        "translation": "Alberto, hi! Is Una there?"
       },
       {
        "speaker": "you",
-       "text": "Ćao! Jeste, ali je u kupatilu. Una! Tvoja mama!",
-       "translation": "Hi! She is, but she's in the bathroom. Una! Your mum!"
+       "text": "Dobar dan! Jeste, ali je u kupatilu. Una! Tvoja mama!",
+       "translation": "Hello! She is, but she's in the bathroom. Una! Your mum!"
       },
       {
        "speaker": "una",
@@ -212,11 +222,11 @@
       },
       {
        "speaker": "you",
-       "text": "Kaže da će vas zvati za pet minuta.",
+       "text": "Kaže da će Vas zvati za pet minuta.",
        "translation": "She says she'll call you in five minutes."
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "Dobro. Reci joj da dođete na ručak u nedelju. I da kupi vino.",
        "translation": "OK. Tell her you should come to lunch on Sunday. And to buy wine."
       },
@@ -227,18 +237,18 @@
       },
       {
        "speaker": "una",
-       "text": "Pitaj je da li dolazi i Nikola.",
-       "translation": "Ask her whether Nikola's coming too."
+       "text": "Pitaj je da li dolazi i Tara.",
+       "translation": "Ask her whether Tara's coming too."
       },
       {
        "speaker": "you",
-       "text": "Una pita da li dolazi i Nikola.",
-       "translation": "Una's asking whether Nikola's coming too."
+       "text": "Una pita da li dolazi i Tara.",
+       "translation": "Una's asking whether Tara's coming too."
       },
       {
-       "speaker": "gordana",
-       "text": "Dolazi, sa Sarom. Dragan kaže da te pozdravlja!",
-       "translation": "He is, with Sara. Dragan says hi!"
+       "speaker": "lidija",
+       "text": "Dolazi, sa Sarom. Nenad kaže da te pozdravlja!",
+       "translation": "She is, with Sara. Nenad says hi!"
       },
       {
        "speaker": "you",
@@ -256,7 +266,7 @@
        "translation": "She said to pass it all on. There, I just did!"
       }
      ],
-     "instruction": "Gordana calls, Una's in the shower"
+     "instruction": "Lidija calls, Una's in the shower"
     },
     {
      "id": "e2",
@@ -275,7 +285,7 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "What does Gordana want?",
+     "question": "What does Lidija want?",
      "optionsLang": "en",
      "options": [
       "A lift",
@@ -288,7 +298,7 @@
      "id": "e4",
      "reviewed": false,
      "type": "choice",
-     "question": "Who's coming with Nikola?",
+     "question": "Who's coming with Tara?",
      "optionsLang": "en",
      "options": [
       "Sara",
@@ -301,7 +311,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Je l' Una tu?",
      "translation": "Is Una there?",
      "options": [
@@ -385,8 +395,8 @@
       "Kaže da kasni."
      ],
      "distractors": [
-      "zabavno",
-      "pauza"
+      "vrata",
+      "pametno"
      ],
      "grammar": "reported"
     },
@@ -406,9 +416,9 @@
      "translation": "Marko says he's ill.",
      "answer": "pick",
      "options": [
-      "Šapnula mi je nešto.",
-      "Preneću joj sve.",
-      "Marko kaže da je bolestan."
+      "Rekao je da je gladan.",
+      "Marko kaže da je bolestan.",
+      "Bili smo umorni posle puta."
      ]
     },
     {
@@ -447,8 +457,8 @@
       "They say it's going to rain."
      ],
      "distractors": [
-      "was",
-      "wasn't"
+      "everything",
+      "he's"
      ]
     },
     {
@@ -511,8 +521,8 @@
       "Rekla je da će doći."
      ],
      "distractors": [
-      "pare",
-      "srpski"
+      "siđite",
+      "zatvori"
      ],
      "grammar": "reported"
     },
@@ -532,9 +542,9 @@
      "translation": "They said they were tired.",
      "answer": "pick",
      "options": [
-      "Mama kaže da te pozdravlja.",
-      "Rekli su da su umorni.",
-      "Ana mi je ispričala sve."
+      "Kaže da kasni.",
+      "Prenesi joj poruku.",
+      "Rekli su da su umorni."
      ]
     },
     {
@@ -557,8 +567,8 @@
       "Jelena said she was coming to Belgrade."
      ],
      "distractors": [
-      "doctor",
-      "claims"
+      "loves",
+      "you're"
      ]
     },
     {
@@ -635,8 +645,8 @@
       "Rekla je da je umorna."
      ],
      "distractors": [
-      "srpskom",
-      "iznosi"
+      "kaput",
+      "čitao"
      ],
      "grammar": "reported"
     },
@@ -656,9 +666,9 @@
      "translation": "She said she had a sister.",
      "answer": "pick",
      "options": [
-      "Mislio sam da si u Italiji.",
-      "Rekla je da ima sestru.",
-      "Una je u kupatilu, zovi kasnije."
+      "Pozdravlja te Vesna.",
+      "Jelena je rekla da dolazi u Beograd.",
+      "Rekla je da ima sestru."
      ]
     },
     {
@@ -697,8 +707,8 @@
       "I thought you were in Italy."
      ],
      "distractors": [
-      "you're",
-      "una's"
+      "they",
+      "lunch"
      ]
     },
     {
@@ -761,8 +771,8 @@
       "Prenesi joj poruku."
      ],
      "distractors": [
-      "ukusan",
-      "mala"
+      "neki",
+      "spakovala"
      ],
      "grammar": "reported-orders"
     },
@@ -782,9 +792,9 @@
      "translation": "Do you want me to pass anything on?",
      "answer": "pick",
      "options": [
-      "Rekla je da će doći.",
-      "Hoćeš da prenesem nešto?",
-      "Rekao je da dođeš."
+      "Rekao je da je gladan.",
+      "Pozdravi Unu od mene!",
+      "Hoćeš da prenesem nešto?"
      ]
     },
     {
@@ -807,8 +817,8 @@
       "Say hi to Una from me!"
      ],
      "distractors": [
-      "she's",
-      "us"
+      "message",
+      "that"
      ]
     },
     {
@@ -816,7 +826,7 @@
      "reviewed": false,
      "type": "dialogue",
      "speaker": "vesna",
-     "line": "Ako vidiš Unu, prenesi joj da je kod mene čeka kolač.",
+     "line": "Ako vidite Unu, prenesite joj da je kod mene čeka kolač.",
      "translation": "If you see Una, tell her there's a cake waiting for her at mine.",
      "options": [
       "Važi, preneću joj.",
@@ -829,8 +839,8 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan te pozdravlja.",
-     "translation": "Dragan says hi.",
+     "text": "Nenad te pozdravlja.",
+     "translation": "Nenad says hi.",
      "answer": "type"
     },
     {
@@ -885,8 +895,8 @@
       "Rekao je da dođeš."
      ],
      "distractors": [
-      "autobusa",
-      "muzej"
+      "italiju",
+      "jedeš"
      ],
      "grammar": "reported-orders"
     },
@@ -906,9 +916,9 @@
      "translation": "She said you shouldn't be late.",
      "answer": "pick",
      "options": [
-      "Rekla je da ne kasniš.",
       "Kaže da kasni.",
-      "Ispričala je vic i svi su se smejali."
+      "Rekla je da ne kasniš.",
+      "Kažu da će padati kiša."
      ]
     },
     {
@@ -947,8 +957,8 @@
       "The doctor said I should drink more water."
      ],
      "distractors": [
-      "enough",
-      "me"
+      "later",
+      "she's"
      ]
     },
     {
@@ -969,8 +979,8 @@
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Gordana je viknula da je ručak gotov.",
-     "translation": "Gordana shouted that lunch was ready.",
+     "text": "Lidija je viknula da je ručak gotov.",
+     "translation": "Lidija shouted that lunch was ready.",
      "answer": "type"
     },
     {
@@ -1025,8 +1035,8 @@
       "Šapnula mi je nešto."
      ],
      "distractors": [
-      "sačekamo",
-      "skretanje"
+      "najlepša",
+      "doručak"
      ],
      "grammar": "reported"
     },
@@ -1046,9 +1056,9 @@
      "translation": "He claims he wasn't at home.",
      "answer": "pick",
      "options": [
-      "Tvrdi da nije bio kod kuće.",
+      "Rekla je da ne kasniš.",
       "Svi su se smejali.",
-      "Ispričala je vic i svi su se smejali."
+      "Tvrdi da nije bio kod kuće."
      ]
     },
     {
@@ -1066,13 +1076,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Nikola tvrdi da je položio ispit.",
+     "prompt": "Tara tvrdi da je položila ispit.",
      "accepted": [
-      "Nikola claims he's passed the exam."
+      "Tara claims she's passed the exam."
      ],
      "distractors": [
-      "anything",
-      "won't"
+      "hungry",
+      "whole"
      ]
     },
     {
@@ -1093,7 +1103,7 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Baka je pitala da li jedeš dovoljno.",
+     "text": "Baba je pitala da li jedeš dovoljno.",
      "translation": "Granny asked whether you're eating enough.",
      "answer": "type"
     },
@@ -1147,9 +1157,9 @@
      "translation": "She told a joke and everyone laughed.",
      "answer": "pick",
      "options": [
-      "Šapnula mi je nešto.",
       "Ispričala je vic i svi su se smejali.",
-      "Priznao je sve."
+      "Ispričao mi je celu priču.",
+      "Mama te pozdravlja."
      ]
     },
     {
@@ -1164,13 +1174,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Sinoć je ispričao kako je upoznao Gordanu.",
-     "translation": "Last night he told how he met Gordana.",
+     "text": "Sinoć je ispričao kako je upoznao Lidiju.",
+     "translation": "Last night he told how he met Lidija.",
      "answer": "pick",
      "options": [
-      "Na ručku je Dragan pričao o fudbalu.",
-      "Svi su se smejali.",
-      "Sinoć je ispričao kako je upoznao Gordanu."
+      "Sinoć je ispričao kako je upoznao Lidiju.",
+      "Ispričao mi je celu priču.",
+      "Pitao me je da li sam slobodan."
      ]
     },
     {
@@ -1189,17 +1199,17 @@
      "translation": "She claims she knows everything.",
      "answer": "pick",
      "options": [
-      "Pričaj mi priču!",
       "Pitao je gde si.",
-      "Tvrdi da zna sve."
+      "Tvrdi da zna sve.",
+      "Preneću mu da si zvao."
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "listen",
-     "text": "Na ručku je Dragan pričao o fudbalu.",
-     "translation": "At lunch Dragan talked about football.",
+     "text": "Na ručku je Nenad pričao o fudbalu.",
+     "translation": "At lunch Nenad talked about football.",
      "answer": "type"
     },
     {
@@ -1210,9 +1220,9 @@
      "translation": "She shouted: Lunch!",
      "answer": "pick",
      "options": [
-      "Gordana je viknula da je ručak gotov.",
       "Viknula je: Ručak!",
-      "Kaže da kasni."
+      "Ana kaže da ne može da dođe.",
+      "Rekli su da su umorni."
      ]
     },
     {
@@ -1231,8 +1241,8 @@
      "translation": "I passed the message on to her.",
      "answer": "pick",
      "options": [
-      "Rekao je da je gladan.",
-      "Marko kaže da je bolestan.",
+      "Rekla je da ne kasniš.",
+      "Rekli su da su umorni.",
       "Preneo sam joj poruku."
      ]
     },
@@ -1260,9 +1270,9 @@
      "translation": "Tell me a story!",
      "answer": "pick",
      "options": [
-      "Znao sam da ćeš doći!",
+      "Preneću joj sve.",
       "Pričaj mi priču!",
-      "Smejali smo se ceo dan."
+      "Priznao je sve."
      ]
     },
     {
@@ -1281,9 +1291,9 @@
      "translation": "We were at lunch at Una's parents'.",
      "answer": "pick",
      "options": [
+      "Pitala je gde je pošta.",
       "Bili smo na ručku kod Uninih.",
-      "Ana mi je ispričala sve.",
-      "Neću ga zvati."
+      "Jelena je rekla da dolazi u Beograd."
      ]
     },
     {
@@ -1302,9 +1312,9 @@
      "translation": "Everyone laughed.",
      "answer": "pick",
      "options": [
-      "Rekli su nam da čekamo.",
       "Svi su se smejali.",
-      "Prenesi joj poruku."
+      "Nenad te pozdravlja.",
+      "Lidija je viknula da je ručak gotov."
      ]
     },
     {
@@ -1323,9 +1333,9 @@
      "translation": "We were tired after the trip.",
      "answer": "pick",
      "options": [
-      "Tvrdi da nije bio kod kuće.",
-      "Rekao je da je gladan.",
-      "Bili smo umorni posle puta."
+      "Lidija je viknula da je ručak gotov.",
+      "Bili smo umorni posle puta.",
+      "Prenesi mu poruku."
      ]
     },
     {
@@ -1344,9 +1354,9 @@
      "translation": "That's an old joke.",
      "answer": "pick",
      "options": [
-      "Gordana je viknula da je ručak gotov.",
+      "Pitao me je da li sam slobodan.",
       "To je stari vic.",
-      "Nikola tvrdi da je položio ispit."
+      "Una je u kupatilu, zovi kasnije."
      ]
     },
     {
@@ -1365,10 +1375,31 @@
      "translation": "I'll pass it all on to her.",
      "answer": "pick",
      "options": [
+      "Mislio sam da si u Italiji.",
       "Rekao je da dođeš.",
-      "Preneću joj sve.",
-      "To je stari vic."
+      "Preneću joj sve."
      ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prenesite mu moju poruku, molim Vas.",
+     "translation": "Please pass on my message to him.",
+     "answer": "pick",
+     "options": [
+      "Mislio sam da si u Italiji.",
+      "Prenesite mu moju poruku, molim Vas.",
+      "Jesi li preneo poruku?"
+     ]
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prenesite Uni moj pozdrav!",
+     "translation": "Give Una my regards!",
+     "answer": "type"
     }
    ]
   },
@@ -1385,7 +1416,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "Je l' Una tu?",
        "translation": "Is Una there?",
        "replies": [
@@ -1410,7 +1441,7 @@
        "translation": "Tell her I'll call her in five minutes!",
        "replies": [
         {
-         "text": "Kaže da će vas zvati za pet minuta.",
+         "text": "Kaže da će Vas zvati za pet minuta.",
          "next": "n3"
         },
         {
@@ -1420,12 +1451,12 @@
         {
          "text": "Kaže da će me zvati.",
          "next": null,
-         "wrong": "Una will call Gordana, not you: *da će vas zvati*."
+         "wrong": "Una will call Lidija, not you: *da će vas zvati*."
         }
        ]
       },
       "n3": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "Reci joj da dođete na ručak u nedelju.",
        "translation": "Tell her you should come to lunch on Sunday.",
        "replies": [
@@ -1465,13 +1496,13 @@
        ]
       }
      },
-     "instruction": "Your turn: relay between Gordana and Una"
+     "instruction": "Your turn: relay between Lidija and Una"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Šta kaže mama?",
      "translation": "What does Mum say?",
      "options": [
@@ -1501,8 +1532,8 @@
       "Ispričao mi je celu priču."
      ],
      "distractors": [
-      "nikola",
-      "puna"
+      "sedeli",
+      "plavi"
      ]
     },
     {
@@ -1533,8 +1564,8 @@
      "answer": "pick",
      "options": [
       "Rekli su nam da čekamo.",
-      "Mama kaže da te pozdravlja.",
-      "Na ručku je Dragan pričao o fudbalu."
+      "Rekla je da je umorna.",
+      "Rekao je da će doći."
      ]
     },
     {
@@ -1553,9 +1584,9 @@
      "translation": "He asked me whether I was free.",
      "answer": "pick",
      "options": [
-      "Rekla je da je umorna.",
-      "Pitao me je da li sam slobodan.",
-      "Mislio sam da si u Italiji."
+      "Znao sam da ćeš doći!",
+      "Ispričao mi je celu priču.",
+      "Pitao me je da li sam slobodan."
      ]
     },
     {

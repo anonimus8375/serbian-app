@@ -62,22 +62,22 @@ Many daily-routine verbs come with *se* (oneself), like Italian *mi sveglio, mi 
 - Posle posla idem u teretanu. = After work I go to the gym.
 
 ## lesson A normal day [conversation]
-talk: Gordana asks about your day
-gordana: Alberto, kakav je tvoj dan? = Alberto, what's your day like?
+talk: Lidija asks about your day
+lidija: Alberto, kakav je tvoj dan? = Alberto, what's your day like?
 you: Ustajem u sedam. Prvo popijem kafu. = I get up at seven. First I have a coffee.
-gordana: Pre doručka? = Before breakfast?
+lidija: Pre doručka? = Before breakfast?
 you: Da! Onda se tuširam i spremam se. = Yes! Then I shower and get ready.
-gordana: A posao? = And work?
+lidija: A posao? = And work?
 you: Radim od devet do pet, uglavnom u kancelariji. = I work from nine to five, mostly in the office.
-gordana: A posle posla? = And after work?
+lidija: A posle posla? = And after work?
 you: Posle posla idem u teretanu, a uveče kuvam sa Unom. = After work I go to the gym, and in the evening I cook with Una.
 una: I kasno ležeš! = And you go to bed late!
 you: Tačno, kasno ležem. = Right, I go to bed late.
 
 qe: What does Alberto do first? -> Has a coffee | Has a shower | Goes to the gym
 qe: What does he do after work? -> Goes to the gym | Sleeps | Cooks alone
-say gordana: U koliko sati ustaješ? = What time do you get up? -> Ustajem u sedam. | Ustaješ u sedam. | Budim se sedam.
-say gordana: A posle posla? = And after work? -> Idem u teretanu. | Pre posla. | Posao je.
+say lidija: U koliko sati ustaješ? = What time do you get up? -> Ustajem u sedam. | Ustaješ u sedam. | Budim se sedam.
+say lidija: A posle posla? = And after work? -> Idem u teretanu. | Pre posla. | Posao je.
 q: “I get dressed”: -> Oblačim se. | Oblačim. | Se oblačim.
 match: ustajem = I get up; budim = (I) wake; tuširam = (I) shower; ležem = I go to bed; uglavnom = mostly
 
@@ -152,16 +152,16 @@ s type-en: Onda idem na posao. = Then I go to work
 match: prvo = first; onda = then; posle = after; pre = before
 
 ## lesson Your turn: your day [your-turn]
-roleplay: Your turn: tell Gordana about your day
-@n1 gordana: U koliko sati ustaješ? = What time do you get up?
+roleplay: Your turn: tell Lidija about your day
+@n1 lidija: U koliko sati ustaješ? = What time do you get up?
 + Ustajem u sedam. -> n2
 + Uglavnom u sedam. -> n2
 - Ustaješ u sedam. :: About yourself: *ustajem*.
-@n2 gordana: I šta prvo radiš? = And what do you do first?
+@n2 lidija: I šta prvo radiš? = And what do you do first?
 + Prvo popijem kafu. -> n3
 + Prvo se tuširam. -> n3
 - Prvo tuširam se. :: *Se* goes in second place: *Prvo se tuširam*.
-@n3 gordana: A posle posla? = And after work?
+@n3 lidija: A posle posla? = And after work?
 + Posle posla idem u teretanu. -> n4
 + Idem kući i kuvam sa Unom. -> n4
 - Pre posla. :: She asked about *after* work.
@@ -180,3 +180,4 @@ s listen: Spremaš se? Kasnimo! = Are you getting ready? We're late!
 s tiles-en: Zašto se ne spremaš? = Why aren't you getting ready?
 s listen: Una se tušira. = Una is having a shower.
 s pick: Ko se tušira sad? = Who's in the shower now?
+s pick: Danas nema doručka. = There's no breakfast today.

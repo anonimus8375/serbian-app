@@ -363,8 +363,8 @@
       },
       {
        "speaker": "you",
-       "text": "Sa Nikolom. On ide sa mnom, ima auto.",
-       "translation": "With Nikola. He's coming with me, he has a car."
+       "text": "Sa Tarom. Ona ide sa mnom, ima auto.",
+       "translation": "With Tara. She's coming with me, she has a car."
       },
       {
        "speaker": "una",
@@ -383,13 +383,13 @@
       },
       {
        "speaker": "you",
-       "text": "A Nikola?",
-       "translation": "And Nikola?"
+       "text": "A Tara?",
+       "translation": "And Tara?"
       },
       {
        "speaker": "una",
-       "text": "Nikola sa tatom, da pričaju o fudbalu!",
-       "translation": "Nikola with Dad, so they can talk about football!"
+       "text": "Tara sa tatom, da pričaju o fudbalu!",
+       "translation": "Tara with Dad, so they can talk about football!"
       },
       {
        "speaker": "you",
@@ -419,11 +419,11 @@
      "question": "Who is going to the airport with Alberto?",
      "optionsLang": "en",
      "options": [
-      "Dragan",
       "Una",
-      "Nikola"
+      "Tara",
+      "Nenad"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e4",
@@ -433,17 +433,17 @@
      "line": "Sa kim ideš?",
      "translation": "Who are you going with?",
      "options": [
-      "Sa Nikola.",
-      "Sa Nikolom.",
-      "Nikolom sa."
+      "Sa Tarom.",
+      "Tarom sa.",
+      "Sa Tara."
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Hoćeš da idem sa tobom?",
      "translation": "Do you want me to come with you?",
      "options": [
@@ -511,8 +511,8 @@
       "Idem u bioskop sa Unom."
      ],
      "distractors": [
-      "cipele",
-      "spavaćeš"
+      "da",
+      "februar"
      ],
      "grammar": "instrumental"
     },
@@ -582,13 +582,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Nikola je sa tatom.",
+     "prompt": "Tara je sa tatom.",
      "accepted": [
-      "Nikola is with Dad."
+      "Tara is with Dad."
      ],
      "distractors": [
-      "phone",
-      "email"
+      "know",
+      "all"
      ]
     },
     {
@@ -655,8 +655,8 @@
       "Hoćeš sa mnom?"
      ],
      "distractors": [
-      "preporučuješ",
-      "vruće"
+      "stana",
+      "radiću"
      ],
      "grammar": "with-me"
     },
@@ -782,8 +782,8 @@
       "Idem na posao autobusom."
      ],
      "distractors": [
-      "spisak",
-      "otac"
+      "čitaš",
+      "uđi"
      ],
      "grammar": "by-means"
     },
@@ -907,8 +907,8 @@
       "Luka sedi između nas."
      ],
      "distractors": [
-      "pala",
-      "mama"
+      "devedeset",
+      "vaša"
      ],
      "grammar": "position"
     },
@@ -1030,8 +1030,8 @@
       "Sedimo za stolom."
      ],
      "distractors": [
-      "dobra",
-      "hleba"
+      "burek",
+      "pospana"
      ],
      "grammar": "position"
     },
@@ -1084,9 +1084,9 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
-     "line": "Gde je Nikola?",
-     "translation": "Where's Nikola?",
+     "speaker": "lidija",
+     "line": "Gde je Tara?",
+     "translation": "Where's Tara?",
      "options": [
       "Sto je.",
       "Za stolom, sa tatom.",
@@ -1153,8 +1153,8 @@
       "Sa kim ideš na more?"
      ],
      "distractors": [
-      "odakle",
-      "govorim"
+      "stvar",
+      "osamsto"
      ]
     },
     {
@@ -1210,11 +1210,11 @@
      "line": "Sa kim ideš na aerodrom?",
      "translation": "Who are you going to the airport with?",
      "options": [
-      "Sa Nikolom.",
-      "Sa Nikola.",
-      "Nikolom."
+      "Sa Tara.",
+      "Sa Tarom.",
+      "Tarom."
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e7",
@@ -1658,17 +1658,17 @@
        "translation": "Who are you going to the airport with?",
        "replies": [
         {
-         "text": "Sa Nikolom.",
+         "text": "Sa Tarom.",
          "next": "n3"
         },
         {
-         "text": "Nikola ide sa mnom.",
+         "text": "Tara ide sa mnom.",
          "next": "n3"
         },
         {
-         "text": "Sa Nikola.",
+         "text": "Sa Tara.",
          "next": null,
-         "wrong": "Instrumental: *sa Nikolom*."
+         "wrong": "Instrumental: *sa Tarom*."
         }
        ]
       },
@@ -1694,15 +1694,15 @@
       },
       "n4": {
        "speaker": "una",
-       "line": "A Nikola?",
-       "translation": "And Nikola?",
+       "line": "A Tara?",
+       "translation": "And Tara?",
        "replies": [
         {
          "text": "Sa tatom, da pričaju o fudbalu!",
          "next": null
         },
         {
-         "text": "Nikola sa tatom.",
+         "text": "Tara sa tatom.",
          "next": null
         },
         {
@@ -1749,8 +1749,8 @@
       "Idemo kolima ili autobusom?"
      ],
      "distractors": [
-      "mlađi",
-      "njemu"
+      "bolestan",
+      "koje"
      ]
     },
     {

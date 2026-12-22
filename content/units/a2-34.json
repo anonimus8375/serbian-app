@@ -423,8 +423,8 @@
       "Treba mi nešto za grlo."
      ],
      "distractors": [
-      "crnu",
-      "filmovi"
+      "trinaest",
+      "jako"
      ],
      "grammar": "pharmacy"
     },
@@ -547,8 +547,8 @@
       "Imate li nešto protiv bolova?"
      ],
      "distractors": [
-      "koštaju",
-      "torba"
+      "atmosfera",
+      "kuda"
      ],
      "grammar": "pharmacy"
     },
@@ -671,8 +671,8 @@
       "Boli me od juče."
      ],
      "distractors": [
-      "imao",
-      "gitaru"
+      "piva",
+      "mejl"
      ],
      "grammar": "od-since"
     },
@@ -795,8 +795,8 @@
       "Zakazao sam pregled."
      ],
      "distractors": [
-      "obožavam",
-      "koštao"
+      "jedan",
+      "pao"
      ]
     },
     {
@@ -918,8 +918,8 @@
       "Pijte tri puta dnevno."
      ],
      "distractors": [
-      "po",
-      "nama"
+      "levo",
+      "napolju"
      ],
      "grammar": "pharmacy"
     },
@@ -1042,8 +1042,8 @@
       "Pozovite hitnu!"
      ],
      "distractors": [
-      "programerka",
-      "autobusom"
+      "imam",
+      "sednem"
      ]
     },
     {
@@ -1574,8 +1574,8 @@
       "Zakazaću pregled za petak."
      ],
      "distractors": [
-      "ceo",
-      "petnaest"
+      "minut",
+      "kaže"
      ]
     },
     {
@@ -1642,7 +1642,7 @@
   }
  ],
  "checkpoint": {
-  "title": "Ručak kod Gordane",
+  "title": "Ručak kod Lidije",
   "exercises": [
    {
     "id": "e1",
@@ -1650,7 +1650,7 @@
     "type": "conversation",
     "lines": [
      {
-      "speaker": "gordana",
+      "speaker": "lidija",
       "text": "Alberto, sine! Kako si? Una kaže da si bio bolestan.",
       "translation": "Alberto, son! How are you? Una says you were ill."
      },
@@ -1660,12 +1660,12 @@
       "translation": "I'm better, thanks. I had a cold all week."
      },
      {
-      "speaker": "gordana",
+      "speaker": "lidija",
       "text": "Sedi, sedi. Jedi supu, to je najbolji lek!",
       "translation": "Sit down, sit down. Eat some soup, it's the best medicine!"
      },
      {
-      "speaker": "dragan",
+      "speaker": "nenad",
       "text": "I malo rakije, to je lek!",
       "translation": "And a bit of rakija, that's medicine!"
      },
@@ -1676,18 +1676,18 @@
      },
      {
       "speaker": "you",
-      "text": "Hvala, Dragane, ali ne smem. Lekar je rekao: bez rakije.",
-      "translation": "Thanks, Dragan, but I'm not allowed. The doctor said: no rakija."
+      "text": "Hvala, Nenade, ali ne smem. Lekar je rekao: bez rakije.",
+      "translation": "Thanks, Nenad, but I'm not allowed. The doctor said: no rakija."
      },
      {
-      "speaker": "dragan",
+      "speaker": "nenad",
       "text": "Ma, šta lekar zna!",
       "translation": "Oh, what does a doctor know!"
      },
      {
-      "speaker": "gordana",
-      "text": "Dragane! Alberto, jesi li naučio da praviš sarmu?",
-      "translation": "Dragan! Alberto, have you learned to make sarma?"
+      "speaker": "lidija",
+      "text": "Nenade! Alberto, jesi li naučio da praviš sarmu?",
+      "translation": "Nenad! Alberto, have you learned to make sarma?"
      },
      {
       "speaker": "you",
@@ -1695,18 +1695,18 @@
       "translation": "I have! Una says it's like yours."
      },
      {
-      "speaker": "gordana",
+      "speaker": "lidija",
       "text": "Kao moja? Videćemo!",
       "translation": "Like mine? We'll see!"
      }
     ],
-    "instruction": "Sunday lunch at Gordana's, after your cold"
+    "instruction": "Sunday lunch at Lidija's, after your cold"
    },
    {
     "id": "e2",
     "reviewed": false,
     "type": "choice",
-    "question": "What does Gordana say is the best medicine?",
+    "question": "What does Lidija say is the best medicine?",
     "optionsLang": "en",
     "options": [
      "Rakija",
@@ -1735,17 +1735,17 @@
     "question": "How good is Alberto's sarma, says Una?",
     "optionsLang": "en",
     "options": [
-     "Better than Gordana's",
-     "Like Gordana's",
+     "Like Lidija's",
+     "Better than Lidija's",
      "Terrible"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "e5",
     "reviewed": false,
     "type": "dialogue",
-    "speaker": "dragan",
+    "speaker": "nenad",
     "line": "Malo rakije?",
     "translation": "A bit of rakija?",
     "options": [
@@ -1759,7 +1759,7 @@
     "id": "e6",
     "reviewed": false,
     "type": "dialogue",
-    "speaker": "gordana",
+    "speaker": "lidija",
     "line": "Kako si?",
     "translation": "How are you?",
     "options": [

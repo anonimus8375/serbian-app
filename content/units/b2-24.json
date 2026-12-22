@@ -4,7 +4,7 @@
  "section": 5,
  "title": "Psovke",
  "titleEn": "Swearing",
- "situation": "Yesterday Alberto used a word he'd learned from Marko in front of Gordana. Today, in a traffic jam, Una explains which words belong where.",
+ "situation": "Yesterday Alberto used a word he'd learned from Marko in front of Lidija. Today, in a traffic jam, Una explains which words belong where.",
  "reviewed": false,
  "glossary": {
   "psovka": {
@@ -190,6 +190,10 @@
   "saobraćaju": {
    "en": "traffic (location)",
    "vocab": "saobracaj"
+  },
+  "babom": {
+   "en": "granny (instrumental): pred babom = in front of granny",
+   "vocab": "baba"
   }
  },
  "glossaryEn": {
@@ -231,7 +235,7 @@
       [
        "**mild**",
        "*majku mu, dođavola, bem ti, sto mu gromova*",
-       "almost anyone; Dragan says them at the table"
+       "friends and people your age; not to parents or grandparents"
       ],
       [
        "**medium**",
@@ -253,6 +257,10 @@
        "en": "Damn it, traffic again!"
       }
      ]
+    },
+    {
+     "type": "tip",
+     "text": "Mild doesn't mean polite. In front of parents and grandparents say *Joj!*, *Jao!* or *Šteta!*"
     },
     {
      "type": "tip",
@@ -306,7 +314,7 @@
     },
     {
      "type": "tip",
-     "text": "In messages *jebiga* becomes *jbg*. Same level, shorter."
+     "text": "*Jebiga* is medium even when it sounds calm: friends only."
     }
    ]
   }
@@ -360,13 +368,13 @@
       },
       {
        "speaker": "you",
-       "text": "A šta Dragan kaže kad gubi Zvezda?",
-       "translation": "And what does Dragan say when Red Star are losing?"
+       "text": "A šta Nenad kaže kad gubi Zvezda?",
+       "translation": "And what does Nenad say when Red Star are losing?"
       },
       {
        "speaker": "una",
-       "text": "\"Majku mu\". To može svuda, blago je.",
-       "translation": "\"Damn it\". You can say that anywhere, it's mild."
+       "text": "\"Majku mu\". Blago je, ali ne pred babom!",
+       "translation": "\"Damn it\". It's mild, but not in front of Granny!"
       },
       {
        "speaker": "you",
@@ -390,8 +398,8 @@
       },
       {
        "speaker": "you",
-       "text": "Čekaj… a zašto se Gordana smejala?",
-       "translation": "Wait… then why did Gordana laugh?"
+       "text": "Čekaj… a zašto se Lidija smejala?",
+       "translation": "Wait… then why did Lidija laugh?"
       },
       {
        "speaker": "una",
@@ -405,7 +413,7 @@
      "id": "e2",
      "reviewed": false,
      "type": "choice",
-     "question": "What did Alberto say to Gordana?",
+     "question": "What did Alberto say to Lidija?",
      "optionsLang": "en",
      "options": [
       "Nothing, he was silent",
@@ -418,20 +426,20 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "Where can you use the mild ones?",
+     "question": "Where should you not use even the mild ones?",
      "optionsLang": "en",
      "options": [
-      "Nowhere",
-      "Only with friends",
-      "Almost anywhere"
+      "Among friends",
+      "In front of parents and grandparents",
+      "In the car"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e4",
      "reviewed": false,
      "type": "choice",
-     "question": "How did Gordana react?",
+     "question": "How did Lidija react?",
      "optionsLang": "en",
      "options": [
       "She laughed",
@@ -444,7 +452,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Zašto kasniš?",
      "translation": "Why are you late?",
      "options": [
@@ -533,8 +541,8 @@
       "Majku mu, zaboravio sam ključeve!"
      ],
      "distractors": [
-      "ju",
-      "sumnjam"
+      "savetuješ",
+      "čamac"
      ],
      "grammar": "swear-scale"
     },
@@ -587,15 +595,15 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Majku mu, opet gol!",
      "translation": "Damn it, another goal!",
      "options": [
-      "Ne psuj, Dragane, to je strašno!",
       "Ima vremena, još ćemo pobediti!",
+      "Ne psuj, Nenade, to je strašno!",
       "Fudbal."
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e7",
@@ -939,8 +947,8 @@
       "Ne budi budala, uzmi kišobran."
      ],
      "distractors": [
-      "kapu",
-      "trpeza"
+      "trista",
+      "crvena"
      ],
      "grammar": "swear-scale"
     },
@@ -1220,8 +1228,8 @@
       "Ne psuj pred decom!"
      ],
      "distractors": [
-      "ocedi",
-      "težak"
+      "bele",
+      "sveću"
      ],
      "grammar": "swear-use"
     },
@@ -1229,8 +1237,8 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan psuje samo kad gleda fudbal.",
-     "translation": "Dragan only swears when he watches football.",
+     "text": "Nenad psuje samo kad gleda fudbal.",
+     "translation": "Nenad only swears when he watches football.",
      "answer": "type"
     },
     {
@@ -1288,13 +1296,13 @@
      "id": "e7",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Mačka je pojela tvoj kolač!",
      "translation": "The cat's eaten your cake!",
      "options": [
-      "Jebote, bako, šteta!",
-      "Majku mu, bako, šteta!",
-      "Kolač."
+      "Kolač.",
+      "Joj, baba, kakva šteta!",
+      "Majku mu, baba, kakva šteta!"
      ],
      "correct": 1
     },
@@ -1349,13 +1357,13 @@
      "id": "e1",
      "reviewed": false,
      "type": "listen",
-     "text": "Sto mu gromova, kaže deda, a baka se smeje.",
+     "text": "Sto mu gromova, kaže deda, a baba se smeje.",
      "translation": "\"Blast it,\" says Grandad, and Granny laughs.",
      "answer": "pick",
      "options": [
-      "\"Šta da se radi\" je lepše od \"jebiga\".",
+      "Sto mu gromova, opet promaja!",
       "Stoka je teška uvreda, pazi.",
-      "Sto mu gromova, kaže deda, a baka se smeje."
+      "Sto mu gromova, kaže deda, a baba se smeje."
      ]
     },
     {
@@ -1546,7 +1554,7 @@
      "translation": "The loser buys the drinks!",
      "answer": "pick",
      "options": [
-      "Sto mu gromova, kaže deda, a baka se smeje.",
+      "Sto mu gromova, kaže deda, a baba se smeje.",
       "Ko gubi, plaća piće!",
       "Zakasnili smo, jebiga."
      ]
@@ -1694,7 +1702,7 @@
      "answer": "pick",
      "options": [
       "Nije lepo, ali nije ni ružno.",
-      "Dragan psuje samo kad gleda fudbal.",
+      "Nenad psuje samo kad gleda fudbal.",
       "\"Debil\" je teška reč, ne koristi je."
      ]
     },
@@ -1795,7 +1803,7 @@
       },
       "n2": {
        "speaker": "marko",
-       "line": "Zvao sam. Kod neke bake je.",
+       "line": "Zvao sam. Kod neke babe je.",
        "translation": "I did. Some old lady has it.",
        "replies": [
         {
@@ -1803,7 +1811,7 @@
          "next": "n3"
         },
         {
-         "text": "Ma nemoj! I šta kaže baka?",
+         "text": "Ma nemoj! I šta kaže baba?",
          "next": "n3"
         },
         {
@@ -1814,7 +1822,7 @@
        ]
       },
       "n3": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "Dobar dan! Šta se desilo?",
        "translation": "Hello! What's happened?",
        "replies": [
@@ -1829,17 +1837,17 @@
         {
          "text": "Sranje, izgubio je telefon!",
          "next": null,
-         "wrong": "Gordana's here: go down two levels!"
+         "wrong": "Lidija's here: go down two levels!"
         }
        ]
       },
       "n4": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "Slobodno reci \"jebiga\", čula sam to već od tebe!",
        "translation": "Go on, say \"jebiga\", I've already heard it from you!",
        "replies": [
         {
-         "text": "Joj, Gordana… izvinite zbog toga!",
+         "text": "Joj, Lidija… izvinite zbog toga!",
          "next": null
         },
         {

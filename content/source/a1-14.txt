@@ -84,24 +84,24 @@ After numbers the noun changes, and *godina* (year) is the one you need every da
 The full rule comes with the genitive in A2. For ages, the pattern is *Imam … godina*: “I have … years”, like Italian *ho trent'anni*.
 - Koliko imaš godina? = How old are you?
 - Imam trideset dve godine. = I'm thirty-two.
-- Nikola ima dvadeset godina. = Nikola is twenty.
+- Tara ima dvadeset dve godine. = Tara is twenty-two.
 
 ## lesson The birthday [conversation]
-talk: A family birthday: the little cousin asks questions
-nikola: Danas je moj rođendan! = Today is my birthday!
-you: Srećan rođendan, Nikola! = Happy birthday, Nikola!
-nikola: Hvala! Imam dvadeset godina. = Thanks! I'm twenty.
-you: Ozbiljno? Ti si mlad! = Seriously? You're young!
+talk: A family birthday: Tara asks questions
+tara: Danas je moj rođendan! = Today is my birthday!
+you: Srećan rođendan, Tara! = Happy birthday, Tara!
+tara: Hvala! Imam dvadeset dve godine. = Thanks! I'm twenty-two.
+you: Ozbiljno? Ti si mlada! = Seriously? You're young!
 una: Alberto, koliko imaš godina? = Alberto, how old are you?
 you: Ti znaš, Una! Imam trideset dve godine. = You know, Una! I'm thirty-two.
-nikola: Ti si stariji! A Una? = You're older! And Una?
+tara: Ti si stariji! A Una? = You're older! And Una?
 una: Ja sam mlađa! = I'm younger!
-nikola: A baka? Koliko ima godina? = And grandma? How old is she?
-gordana: Baka ima osamdeset pet godina. = Grandma is eighty-five.
+tara: A baba? Koliko ima godina? = And grandma? How old is she?
+lidija: Baba ima osamdeset pet godina. = Grandma is eighty-five.
 
-qe: How old is Nikola today? -> 20 | 12 | 32
+qe: How old is Tara today? -> 22 | 12 | 32
 qe: How old is grandma? -> 85 | 58 | 80
-say nikola: Danas je moj rođendan! = Today is my birthday! -> Srećan rođendan! | Dobro jutro! | Nema problema.
+say tara: Danas je moj rođendan! = Today is my birthday! -> Srećan rođendan! | Dobro jutro! | Nema problema.
 say una: Koliko imaš godina? = How old are you? -> Imam trideset dve godine. | Imam trideset dve godina. | Ja sam trideset.
 q: “Twenty”: -> dvadeset | dvanaest | dva
 match: rođendan = birthday; godina = year; star = old; mlad = young; broj = number
@@ -130,7 +130,7 @@ s listen: Trinaest. = Thirteen.
 s pick: Petnaest. = Fifteen.
 q: 12: -> dvanaest | dvadeset | dva
 q: 20: -> dvadeset | dvanaest | deset
-s listen: Nikola ima dvadeset godina. = Nikola is twenty.
+s listen: Tara ima dvadeset dve godine. = Tara is twenty-two.
 s tiles: Moja rođaka ima petnaest godina. = My cousin is fifteen.
 s type-en: Broj jedanaest. = Number eleven / The number eleven
 
@@ -158,7 +158,7 @@ fill: Imam trideset tri ___. = I'm thirty-three. -> godine | godina
 grammar: godina
 s type: Imam četrdeset godina. = I'm forty.
 s tiles-en: Koliko godina ima tvoj brat? = How old is your brother?
-say nikola: Koliko imaš godina? = How old are you? -> Imam trideset dve godine. | Trideset dve godina. | Ja sam trideset.
+say tara: Koliko imaš godina? = How old are you? -> Imam trideset dve godine. | Trideset dve godina. | Ja sam trideset.
 note: Serbian “has” years: *Imam … godina*, like Italian *ho … anni*.
 s type-en: Moj otac ima šezdeset godina. = My father is sixty / My father is sixty years old
 match: koliko imaš godina = how old are you?; godine = years (after 2–4); godina = years (after 5+); sedamdeset = 70
@@ -166,12 +166,12 @@ match: koliko imaš godina = how old are you?; godine = years (after 2–4); god
 ## lesson Older, younger [parts]
 s tiles: Ti si stariji. = You're older.
 s listen: Una je mlađa. = Una is younger.
-s pick: Moj brat je mlađi. = My brother is younger.
+s pick: Moj brat je mlad. = My brother is young.
 fill: Una je ___. = Una is younger. -> mlađa | mlađi
 fill: Moj brat je ___. = My brother is older. -> stariji | starija
-s type: Baka je stara, ali je super. = Grandma is old, but she's great.
-s tiles-en: Nikola je mlad. = Nikola is young.
-s listen: Una je starija, Nikola je mlađi. = Una is older, Nikola is younger.
+s type: Baba je stara, ali je super. = Grandma is old, but she's great.
+s tiles-en: Tara je mlada. = Tara is young.
+s listen: Una je starija, Tara je mlađa. = Una is older, Tara is younger.
 s type-en: Ko je stariji? = Who is older? / Who's older?
 match: star = old (m); stara = old (f); mlad = young (m); mlada = young (f); stariji = older
 
@@ -181,31 +181,31 @@ s listen: Kad ti je rođendan? = When is your birthday?
 s pick: Danas je moj rođendan. = Today is my birthday.
 say ana: Danas je moj rođendan! = It's my birthday today! -> Srećan rođendan! | Hvala lepo! | Laku noć!
 s type: Sutra je Unin rođendan. = Tomorrow is Una's birthday.
-s tiles-en: Baka ima sto godina? Ne, osamdeset pet! = Is grandma a hundred? No, eighty-five!
-s listen: Srećan rođendan, baka! = Happy birthday, grandma!
+s tiles-en: Baba ima sto godina? Ne, osamdeset pet! = Is grandma a hundred? No, eighty-five!
+s listen: Srećan rođendan, baba! = Happy birthday, grandma!
 s type-en: Kad je tvoj rođendan? = When is your birthday?
 match: srećan rođendan = happy birthday; kad ti je rođendan = when is your birthday?; mlađi = younger (m); starija = older (f); mlađa = younger (f)
 
 ## lesson Your turn: the birthday [your-turn]
-roleplay: Your turn: Nikola's birthday
-@n1 nikola: Danas je moj rođendan! = Today is my birthday!
-+ Srećan rođendan, Nikola! -> n2
+roleplay: Your turn: Tara's birthday
+@n1 tara: Danas je moj rođendan! = Today is my birthday!
++ Srećan rođendan, Tara! -> n2
 + Srećan rođendan! -> n2
-- Dobro jutro, Nikola! :: It's his birthday: *Srećan rođendan!*
-@n2 nikola: Hvala! A koliko ja imam godina? = Thanks! And how old am I?
-+ Dvadeset? -> n3
-+ Imaš dvadeset godina? -> n3
-- Imaš dvadeset godine? :: After 20: *godina*.
-@n3 nikola: Tačno! A ti, koliko imaš godina? = Right! And you, how old are you?
+- Dobro jutro, Tara! :: It's her birthday: *Srećan rođendan!*
+@n2 tara: Hvala! A koliko ja imam godina? = Thanks! And how old am I?
++ Dvadeset dve? -> n3
++ Imaš dvadeset dve godine? -> n3
+- Imaš dvadeset dve godina? :: After 2, 3, 4: *godine*.
+@n3 tara: Tačno! A ti, koliko imaš godina? = Right! And you, how old are you?
 + Imam trideset dve godine. -> n4
 - Imam trideset dve godina. :: After 2, 3, 4: *godine*.
 - Ja sam trideset dve. :: Serbian “has” years: *Imam trideset dve godine*.
-@n4 nikola: Ti si stariji! = You're older!
-+ Da, a ti si mlad! -> end
+@n4 tara: Ti si stariji! = You're older!
++ Da, a ti si mlada! -> end
 + Tačno! -> end
 - Ja sam mlađa. :: You're a man: *mlađi*. And you're older anyway!
 
-say gordana: Koliko ima godina tvoj brat? = How old is your brother? -> Ima dvadeset četiri godine. | Imam dvadeset četiri godine. | Ima dvadeset četiri godina.
+say lidija: Koliko ima godina tvoj brat? = How old is your brother? -> Ima dvadeset četiri godine. | Imam dvadeset četiri godine. | Ima dvadeset četiri godina.
 s type: Imam dva brata i dve sestre. = I have two brothers and two sisters.
 s tiles: Broj sedam. = Number seven.
 s listen: Imam sedamdeset godina? Ne! = Am I seventy? No!
@@ -221,4 +221,5 @@ say vesna: Koliko imate godina? = How old are you? -> Imam trideset dve godine. 
 s pick: Kad ti je rođendan, Una? = When is your birthday, Una?
 s listen: Pas je star. = The dog is old.
 s tiles: Ana je mlada. = Ana is young.
-s pick: Baka nije stara, mlada je! = Grandma isn't old, she's young!
+s pick: Baba nije stara, mlada je! = Grandma isn't old, she's young!
+s listen: Moj brat je mlađi. = My brother is younger.

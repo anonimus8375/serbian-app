@@ -4,7 +4,7 @@
  "section": 6,
  "title": "Po meni…",
  "titleEn": "Giving opinions",
- "situation": "Sunday lunch: Dragan asks whether you and Una should rent or buy, and everyone at the table has an opinion, including you.",
+ "situation": "Sunday lunch: Nenad asks whether you and Una should rent or buy, and everyone at the table has an opinion, including you.",
  "reviewed": false,
  "glossary": {
   "čini": {
@@ -218,7 +218,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Pa, šta mislite, da li da kupite stan ili da iznajmljujete?",
        "translation": "So, what do you think, should you buy a flat or rent?"
       },
@@ -228,12 +228,12 @@
        "translation": "In my view, rent is money down the drain."
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "Ali kredit je veliki rizik, Una.",
        "translation": "But a mortgage is a big risk, Una."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Alberto, kakav je tvoj stav?",
        "translation": "Alberto, what's your view?"
       },
@@ -243,7 +243,7 @@
        "translation": "It seems to me that for now it's better to rent."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Zašto?",
        "translation": "Why?"
       },
@@ -253,7 +253,7 @@
        "translation": "Because we don't know where we'll be working in five years."
       },
       {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "text": "To je činjenica.",
        "translation": "That's a fact."
       },
@@ -268,7 +268,7 @@
        "translation": "You know what? I've changed my mind. Una's right."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Pametan momak!",
        "translation": "Smart lad!"
       }
@@ -295,11 +295,11 @@
      "question": "Why does Alberto first prefer renting?",
      "optionsLang": "en",
      "options": [
-      "They don't know where they'll work in five years",
       "Rent is cheap",
-      "Gordana told him"
+      "They don't know where they'll work in five years",
+      "Lidija told him"
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e4",
@@ -308,17 +308,17 @@
      "question": "What happens in the end?",
      "optionsLang": "en",
      "options": [
-      "Alberto changes his mind",
       "Una changes her mind",
-      "Dragan gets angry"
+      "Alberto changes his mind",
+      "Nenad gets angry"
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Kakav je tvoj stav?",
      "translation": "What's your view?",
      "options": [
@@ -402,8 +402,8 @@
       "Mislim da si u pravu."
      ],
      "distractors": [
-      "kojem",
-      "markov"
+      "stidljiva",
+      "rizika"
      ],
      "grammar": "opinions"
     },
@@ -525,8 +525,8 @@
       "Po meni, to je greška."
      ],
      "distractors": [
-      "slobodna",
-      "spor"
+      "spavaćeš",
+      "sačekaš"
      ],
      "grammar": "opinions"
     },
@@ -566,13 +566,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Dragan smatra da je stara muzika bolja.",
+     "prompt": "Nenad smatra da je stara muzika bolja.",
      "accepted": [
-      "Dragan thinks old music is better."
+      "Nenad thinks old music is better."
      ],
      "distractors": [
-      "for",
-      "after"
+      "parents",
+      "rain"
      ]
     },
     {
@@ -649,8 +649,8 @@
       "Čini mi se da je umoran."
      ],
      "distractors": [
-      "kuvaću",
-      "pogled"
+      "recite",
+      "kupićemo"
      ],
      "grammar": "opinions"
     },
@@ -670,7 +670,7 @@
      "translation": "How does the new flat seem to you?",
      "answer": "pick",
      "options": [
-      "Gordana smatra da treba da se venčamo.",
+      "Lidija smatra da treba da se venčamo.",
       "Ubeđen sam.",
       "Kako ti se čini novi stan?"
      ]
@@ -773,8 +773,8 @@
       "Šta Vi mislite?"
      ],
      "distractors": [
-      "kakva",
-      "tvog"
+      "loptu",
+      "supu"
      ],
      "grammar": "asking-opinions"
     },
@@ -827,7 +827,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Šta ti misliš, Alberto?",
      "translation": "What do you think, Alberto?",
      "options": [
@@ -897,8 +897,8 @@
       "Ubeđen sam da je to istina."
      ],
      "distractors": [
-      "odmah",
-      "glumicu"
+      "daljinski",
+      "napravila"
      ],
      "grammar": "opinions"
     },
@@ -951,7 +951,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Siguran si?",
      "translation": "Are you sure?",
      "options": [
@@ -1021,8 +1021,8 @@
       "Predomislio sam se."
      ],
      "distractors": [
-      "kratak",
-      "navija"
+      "porodici",
+      "setio"
      ],
      "grammar": "asking-opinions"
     },
@@ -1172,8 +1172,8 @@
      "id": "e4",
      "reviewed": false,
      "type": "listen",
-     "text": "Gordana smatra da treba da se venčamo.",
-     "translation": "Gordana thinks we should get married.",
+     "text": "Lidija smatra da treba da se venčamo.",
+     "translation": "Lidija thinks we should get married.",
      "answer": "type"
     },
     {
@@ -1185,7 +1185,7 @@
      "answer": "pick",
      "options": [
       "Ubeđena sam da će doći.",
-      "Gordana smatra da treba da se venčamo.",
+      "Lidija smatra da treba da se venčamo.",
       "Čini se da niko ne zna."
      ]
     },
@@ -1214,8 +1214,8 @@
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Šta misle Gordana i Dragan?",
-     "translation": "What do Gordana and Dragan think?",
+     "text": "Šta misle Lidija i Nenad?",
+     "translation": "What do Lidija and Nenad think?",
      "answer": "type"
     },
     {
@@ -1367,7 +1367,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Da li da kupite stan ili da iznajmljujete?",
        "translation": "Should you buy a flat or rent?",
        "replies": [
@@ -1387,7 +1387,7 @@
        ]
       },
       "n2": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "Kredit je veliki rizik.",
        "translation": "A mortgage is a big risk.",
        "replies": [
@@ -1427,7 +1427,7 @@
        ]
       },
       "n4": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Pametan momak!",
        "translation": "Smart lad!",
        "replies": [
@@ -1436,7 +1436,7 @@
          "next": null
         },
         {
-         "text": "Hvala, Dragane.",
+         "text": "Hvala, Nenade.",
          "next": null
         },
         {
@@ -1483,8 +1483,8 @@
       "Smatram da je to pametno."
      ],
      "distractors": [
-      "verujem",
-      "idimo"
+      "ukusan",
+      "parfem"
      ]
     },
     {

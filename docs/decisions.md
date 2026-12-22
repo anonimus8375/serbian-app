@@ -13,7 +13,7 @@ Newest first. Each entry: what was decided, why, and whether it is open.
   exercise's explanation names the option marked correct.
 - Listening picks: when a unit repeats a sentence, the compiler skips the repeat so the
   three options always differ (existing units compile unchanged).
-- Family: granny Desa is Dragan's mother; Dragan grew up in her village (B1-06).
+- Family: granny Duda is Nenad's mother; Nenad grew up in her village (B1-06).
 
 ## 2026-12-21: Safety nets for content quality
 - `docs/story.md` lists every fact the course states about the characters (ages, jobs,
@@ -23,14 +23,14 @@ Newest first. Each entry: what was decided, why, and whether it is open.
 
 ## 2026-12-21: Story continuity in A1 section 6
 - **A1-43 is the first visit to Una's aunt and uncle** (*tetka Mira* and *teča Zoran*,
-  Gordana's sister and her husband) instead of to Gordana and Dragan: the story had
+  Lidija's sister and her husband) instead of to Lidija and Nenad: the story had
   already taken Alberto to dinner at Una's parents' in section 4. Same grammar (*Vi*
   and plural commands, guest phrases); A1-44 is lunch at their table, A1-45 the goodbye.
-  The A1 final story *Nedeljni ručak* is the whole family at Gordana and Dragan's.
+  The A1 final story *Nedeljni ručak* is the whole family at Lidija and Nenad's.
 - **New friend Jelena** (Una's friend from Novi Sad) for A1-40, because Vesna is
   already the neighbour Alberto knows.
 - **Fixed facts** so they stay the same everywhere: Alberto works in an office, from home
-  on Fridays; Una is short with blonde hair; Gordana says *ti* to Alberto, he says *Vi*.
+  on Fridays; Una is short with blonde hair; Lidija says *ti* to Alberto, he says *Vi*.
 
 ## 2026-12-21: Repetition inside lessons, full course now, text sources
 - **Repetition.** The owner wants words to come back across lessons and units, not only
@@ -247,7 +247,7 @@ None at the moment.
 December 2026:
 - Housewarming: *useljenje*, *žurka za useljenje* and *Srećno useljenje!* (B1-10) are what people say.
 - *Pola kile* and *dva kila* (A2-08) are the normal everyday forms.
-- *Brate!* (A2-26) is natural between male friends.
+- *Brate!* (A2-26) is natural between male friends (later answer: for women too).
 
 ## B1 complete (December 2026)
 
@@ -276,8 +276,8 @@ December 2026:
 - **Vocabulary is below the plan:** 2,584 dictionary words and about 1,190 set phrases; the plan was about
   4,550 and 1,500. Open: how to close the gap (extra vocabulary lessons, or a smaller target).
 - **Swear words** (B2-24) carry a strength label and are taught to be understood first.
-- **Register:** Dragan and Gordana move to *ti* with Alberto in B2-37. Mira, Zoran, Vesna and the manager
-  stay on *Vi*, so both forms keep being practised.
+- **Register:** Nenad and Lidija move to *ti* with Alberto in B2-37, and Duda, Mira and Zoran with them. Vesna and
+  the manager stay on *Vi*, so both forms keep being practised.
 - **No proposal scene:** Alberto and Una are real people, so B2-47 talks about the future and leaves it open.
 - **New speakers:** the downstairs neighbour (Goran), Deda Sveta, a TV reporter.
 - **Apostrophes don't matter** in typed answers: "dont" is accepted for "don't".
@@ -292,3 +292,24 @@ December 2026:
   only have the Russian ones.
 - **Stories had no recorded audio** until now: the recorder read the lessons only and skipped the 33 section
   stories. Fixed, and a test now walks the raw unit files, so nothing spoken can be left out again.
+
+## Una's review (22 December 2026)
+
+Una read the conversations and answered the open language questions. Applied everywhere, exercises included:
+
+- **New family names:** Gordana → Lidija, Dragan → Nenad, Desa → Duda. Brother Nikola is now a **sister, Tara**
+  (22). Mount Tara became Mount Zlatar, so the name means one thing only. Una says *baba* for her grandmother;
+  Alberto keeps *baka* for his own.
+- ***Vi* to the grandmother**, the aunt and the uncle until B2-37. Vesna and Alberto say *Vi* both ways.
+- **Words:** *veš mašina* (not *mašina za veš*), *prodavnica* (not *market*), *baksuz* (not *peh*), *na lotou*,
+  *dva uha*, *dva soma*, *nemam love* (not *kintu*), *drugarica* for an everyday friend.
+- **Fast speech** is spelled without apostrophes: *oćeš, ajmo, štaš, neš, moš*.
+- **Texting shortcuts** (*nzm, msm, vrv*…) are gone: B2-26 teaches short messages in whole words.
+- **Idioms:** out went *prodaje maglu*, *mlati praznu slamu*, *ispeci pa reci*, *prvo skoči pa reci hop*, *svaka
+  ptica svome jatu leti* and the wedding shout *Gorko!*. In came *samo priča*, *lupa gluposti*, *bolje sprečiti
+  nego lečiti*, *bolje ikad nego nikad*, *ko pita ne skita* and the bouquet, *bidermajer*. The proverb is *strpljen, spašen*.
+- **Mild swear words** are marked as fine among friends, not in front of parents or grandparents; *keva, ćale* as a
+  bit rude; *matori* only among friends of the same age; *bre* never to older people.
+- She accepted the list of 2,073 extra words with six changes (*trafika, minđuša, soliter* preferred; *đus,
+  marmelada* dropped).
+- To confirm with her: the replacements above that she hasn't seen, and *Vi* to Duda in the early units.

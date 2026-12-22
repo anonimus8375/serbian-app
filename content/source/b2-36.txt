@@ -1,6 +1,6 @@
 # b2-36 | Poštovani, | Formal emails and letters
 section: 8
-situation: Nikola wants a summer internship at Alberto's company. His first draft begins with "Hey, what's up" and ends with a photo of him with a guitar.
+situation: Tara wants a summer internship at Alberto's company. Her first draft begins with "Hey, what's up" and ends with a photo of her with a guitar.
 reviewed: no
 
 ## words
@@ -117,25 +117,25 @@ printed = odštampao
 ! *Molim Vas da* + present is the workhorse of every formal letter.
 
 ## lesson The first draft [conversation]
-talk: Nikola's application
-nikola: Alberto, pogledaj moju prijavu za praksu! = Alberto, look at my application for the internship!
-you: "Ćao, šta ima? Treba mi praksa." Nikola… = "Hey, what's up? I need an internship." Nikola…
-nikola: Šta? Sve je jasno! = What? It's perfectly clear!
+talk: Tara's application
+tara: Alberto, pogledaj moju prijavu za praksu! = Alberto, look at my application for the internship!
+you: "Ćao, šta ima? Treba mi praksa." Tara… = "Hey, what's up? I need an internship." Tara…
+tara: Šta? Sve je jasno! = What? It's perfectly clear!
 you: Piši: "Poštovani, obraćam Vam se u vezi sa praksom." = Write: "Dear Sir or Madam, I'm writing to you about the internship."
-nikola: Direktorka je žena! = The manager's a woman!
+tara: Direktorka je žena! = The manager's a woman!
 you: Onda: "Poštovana gospođo". = Then: "Dear Mrs".
-nikola: Dobro. "U prilogu Vam šaljem sliku sa gitarom." = OK. "Please find attached a picture with a guitar."
-you: Biografiju, Nikola! Biografiju! = Your CV, Nikola! Your CV!
-nikola: A kraj? "Ljubim"? = And the ending? "Kisses"?
+tara: Dobro. "U prilogu Vam šaljem sliku sa gitarom." = OK. "Please find attached a picture with a guitar."
+you: Biografiju, Tara! Biografiju! = Your CV, Tara! Your CV!
+tara: A kraj? "Ljubim"? = And the ending? "Kisses"?
 you: "Unapred hvala. Srdačan pozdrav." = "Thank you in advance. Kind regards."
-nikola: Zvučim kao moj tata! = I sound like my dad!
+tara: Zvučim kao moj tata! = I sound like my dad!
 you: Odlično. Sad dodaj telefon i pošalji. = Excellent. Now add your phone number and send it.
-nikola: Poslao sam. Čekaj… poslao sam prvu verziju. = I've sent it. Wait… I sent the first version.
+tara: Poslala sam. Čekaj… poslala sam prvu verziju. = I've sent it. Wait… I sent the first version.
 
-qe: What's Nikola applying for? -> An internship | A flat | A course
+qe: What's Tara applying for? -> An internship | A flat | A course
 qe: What did he want to attach? -> A picture with a guitar | His CV | A letter from his dad
 qe: What goes wrong at the end? -> He sent the first version | He forgot the address | The internet went down
-say nikola: Kako da počnem mejl? = How do I start the email? -> Sa "Poštovani". | Sa "Srdačan pozdrav". | Mejl.
+say tara: Kako da počnem mejl? = How do I start the email? -> Sa "Poštovani". | Sa "Srdačan pozdrav". | Mejl.
 say jelena: A kako da završim pismo? = And how do I end the letter? -> "Srdačan pozdrav", i ime. | "Poštovana", i ime. | Pismo.
 fill: Poštovana ___ Petrović, = Dear Mrs Petrović, -> gospođo | gospođa | gospodine
 hint: formal-email
@@ -196,7 +196,7 @@ s listen: Nadam se odgovoru. S poštovanjem, Alberto. = I look forward to your r
 s pick: Unapred hvala na pomoći. = Thank you in advance for your help.
 s type: Srdačan pozdrav = Kind regards
 s tiles-en: Ako imate pitanja, slobodno me pozovite. = If you have any questions, feel free to call me.
-say nikola: "S poštovanjem" ili "vidimo se"? = "Yours faithfully" or "see you"? -> S poštovanjem! To je direktorka. | Unapred hvala! To je direktorka. | Pozdrav.
+say tara: "S poštovanjem" ili "vidimo se"? = "Yours faithfully" or "see you"? -> S poštovanjem! To je direktorka. | Unapred hvala! To je direktorka. | Pozdrav.
 s listen: Srdačan pozdrav iz Beograda! = Kind regards from Belgrade!
 s type-en: Unapred hvala. = Thank you in advance / Thanks in advance
 match: unapred hvala = thank you in advance; srdačan pozdrav = kind regards; s poštovanjem = yours faithfully; nadam se odgovoru = I look forward to your reply; prijavu = application (object)
@@ -214,22 +214,22 @@ s type-en: Hvala Vam na brzom odgovoru. = Thank you for your quick reply / Thank
 match: praksu = internship (object); biografiju = CV (object); prilog = attachment; prijava = application; poštovani = Dear Sir or Madam
 
 ## lesson Your turn: write it properly [your-turn]
-roleplay: Your turn: help Nikola write to the manager again
-@n1 nikola: Moram da pišem ponovo. Kako da počnem? = I have to write again. How do I start?
+roleplay: Your turn: help Tara write to the manager again
+@n1 tara: Moram da pišem ponovo. Kako da počnem? = I have to write again. How do I start?
 + "Poštovana gospođo, izvinite zbog prvog mejla." -> n2
 + "Poštovana gospođo, obraćam Vam se ponovo." -> n2
 - "Ćao, opet ja!" :: That's how he got into trouble. Start with *Poštovana gospođo,*
-@n2 nikola: Dobro. A biografija? = Good. And the CV?
+@n2 tara: Dobro. A biografija? = Good. And the CV?
 + "U prilogu Vam šaljem biografiju." -> n3
 + "U prilogu je moja biografija." I stavi prilog! -> n3
 - "Evo ti biografija." :: *Ti* and *evo* are for friends. Write *U prilogu Vam šaljem biografiju.*
-@n3 nikola: Kako da pitam kad počinje praksa? = How do I ask when the internship starts?
+@n3 tara: Kako da pitam kad počinje praksa? = How do I ask when the internship starts?
 + "Molim Vas da mi javite kad počinje praksa." -> n4
 + "Da li biste mogli da mi javite datum?" -> n4
 - "Kad počinjem, bre?" :: Not in an email! Try *Molim Vas da mi javite…*
-@n4 nikola: I kraj? = And the ending?
-+ "Unapred hvala. Srdačan pozdrav, Nikola." -> end
-+ "Nadam se odgovoru. S poštovanjem, Nikola." -> end
+@n4 tara: I kraj? = And the ending?
++ "Unapred hvala. Srdačan pozdrav, Tara." -> end
++ "Nadam se odgovoru. S poštovanjem, Tara." -> end
 - "Ljubim te!" :: Definitely not. *Srdačan pozdrav* is always safe.
 
 s listen: Hemijska ne piše! = The pen doesn't write!

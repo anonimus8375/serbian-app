@@ -4,7 +4,7 @@
  "section": 6,
  "title": "Svaka čast",
  "titleEn": "Praise and criticism idioms",
- "situation": "The pie contest in Desa's village. Three judges, eleven pies, one neighbour who talks more than she bakes, and a dog under the table.",
+ "situation": "The pie contest in Duda's village. Three judges, eleven pies, one neighbour who talks more than she bakes, and a dog under the table.",
  "reviewed": false,
  "glossary": {
   "svaka čast": {
@@ -19,11 +19,11 @@
   "ni luk mirisao": {
    "en": "nor smelled onion: ni luk jeo ni luk mirisao"
   },
-  "prodaje maglu": {
-   "en": "talks hot air, bluffs (sells fog)"
+  "samo priča": {
+   "en": "is all talk"
   },
-  "mlati praznu slamu": {
-   "en": "talks nonsense (threshes empty straw)"
+  "lupa gluposti": {
+   "en": "talks nonsense, talks rubbish"
   },
   "pravi se važan": {
    "en": "shows off (man)"
@@ -39,6 +39,10 @@
   },
   "kao od šale": {
    "en": "effortlessly, as if it were nothing"
+  },
+  "lupaj": {
+   "en": "talk (nonsense)!: ne lupaj gluposti",
+   "vocab": "lupati"
   },
   "dobar kao hleb": {
    "en": "good as gold (good as bread)"
@@ -184,15 +188,22 @@
   "tanke": {
    "en": "thin (feminine plural)",
    "vocab": "tanak"
+  },
+  "slami": {
+   "en": "straw (location)",
+   "vocab": "slama"
+  },
+  "gluposti": {
+   "en": "nonsense, rubbish",
+   "vocab": "glupost"
   }
  },
  "glossaryEn": {
   "well done": "svaka čast / bravo",
   "hats off": "svaka čast / skidam kapu",
   "i take my hat off": "skidam kapu",
-  "hot air": "prodaje maglu",
-  "bluffs": "prodaje maglu",
-  "talks nonsense": "mlati praznu slamu",
+  "all talk": "samo priča",
+  "talks nonsense": "lupa gluposti",
   "shows off": "pravi se važan / pravi se važna",
   "plays dumb": "pravi se lud",
   "golden hands": "zlatne ruke",
@@ -315,7 +326,7 @@
     },
     {
      "type": "tip",
-     "text": "*Ni luk jeo ni luk mirisao* (neither ate nor smelled onion) is for people acting innocent, or really innocent."
+     "text": "*Ni luk jeo ni luk mirisao* (neither ate nor smelled onion) is for people acting innocent, or really innocent. Everybody understands it, few people say it."
     }
    ]
   }
@@ -333,17 +344,17 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Sine, probaj moju pitu pre žirija. Iskreno!",
        "translation": "Dear, try my pie before the judges do. Honestly now!"
       },
       {
        "speaker": "you",
-       "text": "Bako, svaka čast! Ovo je savršeno!",
+       "text": "Baba, svaka čast! Ovo je savršeno!",
        "translation": "Granny, hats off! This is perfect!"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "A Radina pita? Vidi je kako se hvali.",
        "translation": "And Rada's pie? Look at her boasting."
       },
@@ -353,7 +364,7 @@
        "translation": "I've tried it. Not bad…"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Nije loše?!",
        "translation": "Not bad?!"
       },
@@ -368,9 +379,9 @@
        "translation": "Rada says she makes pie as if it were nothing, in ten minutes."
       },
       {
-       "speaker": "desa",
-       "text": "Ona prodaje maglu, dete. Kupuje kore u marketu!",
-       "translation": "She's full of hot air, child. She buys the filo in the supermarket!"
+       "speaker": "duda",
+       "text": "Ona samo priča, dete. Kupuje kore u prodavnici!",
+       "translation": "She's all talk, child. She buys the filo in the shop!"
       },
       {
        "speaker": "una",
@@ -388,17 +399,17 @@
        "translation": "Look at the dog under the table. Butter wouldn't melt in his mouth!"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Tiho! Žiri dolazi!",
        "translation": "Quiet! The judges are coming!"
       },
       {
        "speaker": "you",
-       "text": "Prva nagrada… Desa!",
-       "translation": "First prize… Desa!"
+       "text": "Prva nagrada… Duda!",
+       "translation": "First prize… Duda!"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Ma, pusti. Skidam kapu psu: on je prvi probao!",
        "translation": "Oh, forget it. I take my hat off to the dog: he tasted it first!"
       }
@@ -422,7 +433,7 @@
      "id": "e3",
      "reviewed": false,
      "type": "choice",
-     "question": "What's Rada's secret, according to Desa?",
+     "question": "What's Rada's secret, according to Duda?",
      "optionsLang": "en",
      "options": [
       "She bakes all night",
@@ -448,13 +459,13 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Dobila sam prvu nagradu!",
      "translation": "I've won first prize!",
      "options": [
-      "Svaka čast, bako!",
+      "Svaka čast, baba!",
       "Pita.",
-      "Svako, bako!"
+      "Svako, baba!"
      ],
      "correct": 0
     },
@@ -466,11 +477,11 @@
      "line": "Miloš kaže da je najbolji na svetu.",
      "translation": "Miloš says he's the best in the world.",
      "options": [
-      "Ma, prodaje magla!",
       "Muzika.",
-      "Ma, prodaje maglu!"
+      "Ma, samo priča!",
+      "Ma, samo pričam!"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e7",
@@ -537,8 +548,8 @@
       "Svaka čast na torti!"
      ],
      "distractors": [
-      "setio",
-      "desetog"
+      "obojica",
+      "povređen"
      ],
      "grammar": "praise-scale"
     },
@@ -558,9 +569,9 @@
      "translation": "She did it effortlessly.",
      "answer": "pick",
      "options": [
-      "Ne pravi se važan, i ja to znam!",
-      "Dodaj pavlaku, biće ukusno.",
-      "Uradila je to kao od šale."
+      "Ne pravi se lud!",
+      "Uradila je to kao od šale.",
+      "Ne pravi se važan, i ja to znam!"
      ]
     },
     {
@@ -583,16 +594,16 @@
       "We got a big round of applause."
      ],
      "distractors": [
-      "asleep",
-      "plays"
+      "thin",
+      "house"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
-     "line": "Položio sam sve ispite!",
+     "speaker": "tara",
+     "line": "Položila sam sve ispite!",
      "translation": "I've passed all my exams!",
      "options": [
       "Svaka čast! Idemo da slavimo!",
@@ -605,8 +616,8 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan ima zlatne ruke.",
-     "translation": "Dragan's very good with his hands.",
+     "text": "Nenad ima zlatne ruke.",
+     "translation": "Nenad's very good with his hands.",
      "answer": "type"
     },
     {
@@ -667,8 +678,8 @@
       "Skidam kapu, to nije lako."
      ],
      "distractors": [
-      "uspeh",
-      "otkazan"
+      "brže",
+      "ujutru"
      ],
      "grammar": "praise-scale"
     },
@@ -688,9 +699,9 @@
      "translation": "Sara won a medal at the competition.",
      "answer": "pick",
      "options": [
-      "Deca rastu tako brzo.",
-      "Dragan ima zlatne ruke.",
-      "Sara je dobila medalju na takmičenju."
+      "Sara je dobila medalju na takmičenju.",
+      "Ove rukavice su tanke.",
+      "Deca rastu tako brzo."
      ]
     },
     {
@@ -707,15 +718,15 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Kakva je supa?",
      "translation": "How's the soup?",
      "options": [
+      "Skidam kapu, Lidija!",
       "Supa.",
-      "Prodaje maglu, Gordana!",
-      "Skidam kapu, Gordana!"
+      "Lupa gluposti, Lidija!"
      ],
-     "correct": 2
+     "correct": 0
     },
     {
      "id": "e6",
@@ -782,8 +793,8 @@
       "Ne pravi se lud, znam da si ti!"
      ],
      "distractors": [
-      "četvrt",
-      "kasa"
+      "odlična",
+      "oni"
      ],
      "grammar": "pravi-se"
     },
@@ -803,9 +814,9 @@
      "translation": "Miloš plays dumb when he has to give money back.",
      "answer": "pick",
      "options": [
-      "Nije loše, ali treba još soli.",
-      "Miloš se pravi lud kad treba da vrati lovu.",
-      "Taj portal prodaje maglu, ne veruj mu."
+      "Gleda me kao da nije ni luk jeo.",
+      "Testo treba da stoji dva sata.",
+      "Miloš se pravi lud kad treba da vrati lovu."
      ]
     },
     {
@@ -828,8 +839,8 @@
       "The dog's eaten the pie, and he's looking at us as innocent as can be!"
      ],
      "distractors": [
-      "we",
-      "fast"
+      "effortlessly",
+      "take"
      ]
     },
     {
@@ -840,18 +851,18 @@
      "line": "Ko je pojeo kolač?",
      "translation": "Who ate the cake?",
      "options": [
-      "Pitaj Nikolu, pravi se lud.",
-      "Pitaj Nikolu, pravim se lud.",
+      "Pitaj Taru, pravim se lud.",
+      "Pitaj Taru, pravi se lud.",
       "Kolač."
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan se pravi lud: \"Kakva dijeta?\"",
-     "translation": "Dragan plays dumb: \"What diet?\"",
+     "text": "Nenad se pravi lud: \"Kakva dijeta?\"",
+     "translation": "Nenad plays dumb: \"What diet?\"",
      "answer": "type"
     },
     {
@@ -897,7 +908,7 @@
   },
   {
    "id": "b2-28-l5",
-   "title": "Hot air",
+   "title": "All talk",
    "kind": "parts",
    "reviewed": false,
    "exercises": [
@@ -906,13 +917,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-sr",
-     "prompt": "He's just full of hot air.",
+     "prompt": "He's all talk and does nothing.",
      "accepted": [
-      "On samo prodaje maglu."
+      "On samo priča, a ne radi ništa."
      ],
      "distractors": [
-      "zanimljivo",
-      "uspomene"
+      "gurni",
+      "plakala"
      ],
      "grammar": "pravi-se"
     },
@@ -920,7 +931,7 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Političar mlati praznu slamu.",
+     "text": "Političar lupa gluposti.",
      "translation": "The politician's talking nonsense.",
      "answer": "type"
     },
@@ -928,13 +939,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Sat vremena mlati praznu slamu!",
+     "text": "Sat vremena lupa gluposti!",
      "translation": "He's been talking nonsense for an hour!",
      "answer": "pick",
      "options": [
-      "Žiri ne može da odluči.",
-      "Pazi, supa je vruća!",
-      "Sat vremena mlati praznu slamu!"
+      "Rada pravi pitu od jabuka.",
+      "Šljive rastu iza kuće.",
+      "Sat vremena lupa gluposti!"
      ]
     },
     {
@@ -942,9 +953,9 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-sr",
-     "prompt": "He's bluffing.",
+     "prompt": "He's all talk.",
      "accepted": [
-      "Prodaje maglu."
+      "On samo priča."
      ]
     },
     {
@@ -952,13 +963,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Taj portal prodaje maglu, ne veruj mu.",
+     "prompt": "Taj portal lupa gluposti, ne veruj mu.",
      "accepted": [
-      "That news site's all hot air, don't believe it."
+      "That news site talks nonsense, don't believe it."
      ],
      "distractors": [
-      "new",
-      "soup's"
+      "never",
+      "competition"
      ]
     },
     {
@@ -969,18 +980,18 @@
      "line": "Kakav je bio sastanak?",
      "translation": "How was the meeting?",
      "options": [
+      "Dosadan. Direktor lupa gluposti.",
       "Sastanak.",
-      "Direktor mlati praznu slamu.",
-      "Direktor je prazna slama."
+      "Dosadan. Direktor samo pričaju."
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Rada prodaje maglu, a Desa pravi pitu.",
-     "translation": "Rada talks hot air, and Desa makes the pie.",
+     "text": "Rada samo priča, a Duda pravi pitu.",
+     "translation": "Rada's all talk, and Duda makes the pie.",
      "answer": "type"
     },
     {
@@ -988,12 +999,11 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-en",
-     "prompt": "On samo prodaje maglu.",
+     "prompt": "Ne lupaj gluposti!",
      "accepted": [
-      "He's just full of hot air",
-      "He's just bluffing",
-      "He's all hot air",
-      "He's all talk"
+      "Don't talk nonsense!",
+      "Don't talk rubbish!",
+      "Stop talking nonsense!"
      ]
     },
     {
@@ -1002,11 +1012,11 @@
      "type": "match",
      "pairs": [
       [
-       "prodaje maglu",
-       "talks hot air"
+       "samo priča",
+       "is all talk"
       ],
       [
-       "mlati praznu slamu",
+       "lupa gluposti",
        "talks nonsense"
       ],
       [
@@ -1041,8 +1051,8 @@
       "Pravi se važan otkad ima novi auto."
      ],
      "distractors": [
-      "otkrio",
-      "prednost"
+      "svidelo",
+      "pogled"
      ],
      "grammar": "pravi-se"
     },
@@ -1062,9 +1072,9 @@
      "translation": "Don't show off, I know that too!",
      "answer": "pick",
      "options": [
-      "Una se pravi važna, ima novu haljinu.",
+      "Sat vremena lupa gluposti!",
       "Ne pravi se važan, i ja to znam!",
-      "Zavese su previše tanke."
+      "Pravi se važna otkad ima medalju."
      ]
     },
     {
@@ -1087,8 +1097,8 @@
       "She shows off, and she doesn't know anything."
      ],
      "distractors": [
-      "salt",
-      "plums"
+      "dress",
+      "many"
      ]
     },
     {
@@ -1165,13 +1175,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-sr",
-     "prompt": "It'll do, but it isn't Desa's.",
+     "prompt": "It'll do, but it isn't Duda's.",
      "accepted": [
-      "Može da prođe, ali nije Desina."
+      "Može da prođe, ali nije Dudina."
      ],
      "distractors": [
-      "frizuru",
-      "potreban"
+      "kolika",
+      "baku"
      ],
      "grammar": "praise-scale"
     },
@@ -1191,8 +1201,8 @@
      "translation": "The dough's good, but there aren't many mushrooms.",
      "answer": "pick",
      "options": [
-      "Pravi se važna otkad ima medalju.",
-      "Pravi se važan otkad ima novi auto.",
+      "Moji prsti su puni testa.",
+      "Kupi slamu za kravu.",
       "Testo je dobro, ali pečuraka je malo."
      ]
     },
@@ -1211,13 +1221,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Kad Dragan kaže \"nije loše\", to je kompliment!",
+     "prompt": "Kad Nenad kaže \"nije loše\", to je kompliment!",
      "accepted": [
-      "When Dragan says \"not bad\", it's a compliment!"
+      "When Nenad says \"not bad\", it's a compliment!"
      ],
      "distractors": [
-      "desa's",
-      "full"
+      "take",
+      "filo"
      ]
     },
     {
@@ -1298,13 +1308,13 @@
      "id": "e1",
      "reviewed": false,
      "type": "listen",
-     "text": "Aplauz za Desu!",
-     "translation": "A round of applause for Desa!",
+     "text": "Aplauz za Dudu!",
+     "translation": "A round of applause for Duda!",
      "answer": "pick",
      "options": [
-      "Aplauz za Desu!",
-      "Moji prsti su puni testa.",
-      "Vesna se hvali novom frizurom."
+      "Žiri ne može da odluči.",
+      "Ne lupaj, nije bilo tako.",
+      "Aplauz za Dudu!"
      ]
     },
     {
@@ -1324,8 +1334,8 @@
      "answer": "pick",
      "options": [
       "On se pravi važan.",
-      "Pita je ukusna, ali vruća!",
-      "Uradila je to kao od šale."
+      "Mačka spava na slami.",
+      "Pita je ukusna, ali vruća!"
      ]
     },
     {
@@ -1344,9 +1354,9 @@
      "translation": "I came third in the competition.",
      "answer": "pick",
      "options": [
-      "Kafa je još vruća.",
+      "Kupi slamu za kravu.",
       "Bio sam treći na takmičenju.",
-      "Može da prođe."
+      "Nenad se pravi lud: \"Kakva dijeta?\""
      ]
     },
     {
@@ -1365,9 +1375,9 @@
      "translation": "The judges can't decide.",
      "answer": "pick",
      "options": [
-      "Pas je pojeo pitu, a gleda nas ni luk jeo ni luk mirisao!",
+      "Rada pravi pitu od jabuka.",
       "Žiri ne može da odluči.",
-      "U supi je i jedna šargarepa."
+      "Stefan je dobar kao hleb."
      ]
     },
     {
@@ -1395,8 +1405,8 @@
      "answer": "pick",
      "options": [
       "Miloš svira kao od šale.",
-      "Skidam kapu, to nije lako.",
-      "Vesna se hvali novom frizurom."
+      "Deca rastu tako brzo.",
+      "Takmičenje je u subotu."
      ]
     }
    ]
@@ -1419,30 +1429,51 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola je dobar kao hleb, samo lenj.",
-     "translation": "Nikola's as good as gold, just lazy.",
+     "text": "Mačka spava na slami.",
+     "translation": "The cat's sleeping on the straw.",
      "answer": "pick",
      "options": [
-      "Nikola je dobar kao hleb, samo lenj.",
-      "Ove rukavice su tanke.",
-      "Kafa je još vruća."
+      "Mačka spava na slami.",
+      "On se pravi važan.",
+      "Ne lupaj, nije bilo tako."
      ]
     },
     {
      "id": "e3",
      "reviewed": false,
      "type": "listen",
+     "text": "Kupi slamu za kravu.",
+     "translation": "Buy straw for the cow.",
+     "answer": "type"
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tara je dobra kao hleb, samo lenja.",
+     "translation": "Tara's as good as gold, just lazy.",
+     "answer": "pick",
+     "options": [
+      "Ne pravi se lud, znam da si ti!",
+      "Tara je dobra kao hleb, samo lenja.",
+      "Položio si? Svaka čast!"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
      "text": "Ana se nikad ne pravi važna.",
      "translation": "Ana never shows off.",
      "answer": "pick",
      "options": [
-      "Rada živi pored Dese.",
-      "U supi je i jedna šargarepa.",
-      "Ana se nikad ne pravi važna."
+      "Ana se nikad ne pravi važna.",
+      "Rada pravi pitu od jabuka.",
+      "Ne pravi se važan, i ja to znam!"
      ]
     },
     {
-     "id": "e4",
+     "id": "e6",
      "reviewed": false,
      "type": "listen",
      "text": "Ko je pojeo sve pite?",
@@ -1450,28 +1481,28 @@
      "answer": "type"
     },
     {
-     "id": "e5",
+     "id": "e7",
      "reviewed": false,
      "type": "listen",
      "text": "Pravi se važna otkad ima medalju.",
      "translation": "She's been showing off ever since she got the medal.",
      "answer": "pick",
      "options": [
-      "Prodaje maglu.",
       "Pravi se važna otkad ima medalju.",
-      "Pita je ukusna, ali vruća!"
+      "Ana se nikad ne pravi važna.",
+      "Svaka čast!"
      ]
     },
     {
-     "id": "e6",
+     "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Rada živi pored Dese.",
-     "translation": "Rada lives next to Desa.",
+     "text": "Rada živi pored Dude.",
+     "translation": "Rada lives next to Duda.",
      "answer": "type"
     },
     {
-     "id": "e7",
+     "id": "e9",
      "reviewed": false,
      "type": "listen",
      "text": "Rada pravi pitu od jabuka.",
@@ -1479,37 +1510,16 @@
      "answer": "pick",
      "options": [
       "Rada pravi pitu od jabuka.",
-      "Treće pitanje je teško.",
-      "Ne pravi se lud!"
-     ]
-    },
-    {
-     "id": "e8",
-     "reviewed": false,
-     "type": "listen",
-     "text": "Pazi, supa je vruća!",
-     "translation": "Careful, the soup's hot!",
-     "answer": "type"
-    },
-    {
-     "id": "e9",
-     "reviewed": false,
-     "type": "listen",
-     "text": "Kafa je još vruća.",
-     "translation": "The coffee's still hot.",
-     "answer": "pick",
-     "options": [
-      "Pečurke rastu u šumi.",
-      "Rada živi pored Dese.",
-      "Kafa je još vruća."
+      "Ko je pojeo sve pite?",
+      "Ne pravi se lud, znam da si ti!"
      ]
     },
     {
      "id": "e10",
      "reviewed": false,
      "type": "listen",
-     "text": "Deca rastu tako brzo.",
-     "translation": "Children grow so fast.",
+     "text": "Pazi, supa je vruća!",
+     "translation": "Careful, the soup's hot!",
      "answer": "type"
     }
    ]
@@ -1524,17 +1534,38 @@
      "id": "e1",
      "reviewed": false,
      "type": "listen",
-     "text": "Šljive rastu iza kuće.",
-     "translation": "The plums grow behind the house.",
+     "text": "Kafa je još vruća.",
+     "translation": "The coffee's still hot.",
      "answer": "pick",
      "options": [
-      "Kad Dragan kaže \"nije loše\", to je kompliment!",
-      "Miloš se pravi lud kad treba da vrati lovu.",
-      "Šljive rastu iza kuće."
+      "Ove rukavice su tanke.",
+      "Ne lupaj gluposti!",
+      "Kafa je još vruća."
      ]
     },
     {
      "id": "e2",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Deca rastu tako brzo.",
+     "translation": "Children grow so fast.",
+     "answer": "type"
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šljive rastu iza kuće.",
+     "translation": "The plums grow behind the house.",
+     "answer": "pick",
+     "options": [
+      "Šljive rastu iza kuće.",
+      "Testo treba da stoji dva sata.",
+      "Ne lupaj, nije bilo tako."
+     ]
+    },
+    {
+     "id": "e4",
      "reviewed": false,
      "type": "listen",
      "text": "Ove rukavice su tanke.",
@@ -1542,20 +1573,20 @@
      "answer": "type"
     },
     {
-     "id": "e3",
+     "id": "e5",
      "reviewed": false,
      "type": "listen",
      "text": "Zavese su previše tanke.",
      "translation": "The curtains are too thin.",
      "answer": "pick",
      "options": [
-      "Stare kore su suve.",
-      "Ko je pojeo sve pite?",
-      "Zavese su previše tanke."
+      "Zavese su previše tanke.",
+      "Rada pravi pitu od jabuka.",
+      "Svaka čast!"
      ]
     },
     {
-     "id": "e4",
+     "id": "e6",
      "reviewed": false,
      "type": "listen",
      "text": "To je moje treće pivo.",
@@ -1563,41 +1594,41 @@
      "answer": "type"
     },
     {
-     "id": "e5",
+     "id": "e7",
      "reviewed": false,
      "type": "listen",
      "text": "Treće pitanje je teško.",
      "translation": "The third question's hard.",
      "answer": "pick",
      "options": [
-      "Dodaj pavlaku, biće ukusno.",
-      "Moji prsti su puni testa.",
-      "Treće pitanje je teško."
+      "Stefan je dobar kao hleb.",
+      "Treće pitanje je teško.",
+      "Dobili smo veliki aplauz."
      ]
     },
     {
-     "id": "e6",
+     "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Desa hvali Alberta, a Nikolu ne.",
-     "translation": "Desa praises Alberto, but not Nikola.",
+     "text": "Duda hvali Alberta, a Taru ne.",
+     "translation": "Duda praises Alberto, but not Tara.",
      "answer": "type"
     },
     {
-     "id": "e7",
+     "id": "e9",
      "reviewed": false,
      "type": "listen",
      "text": "Šef je danas hvali.",
      "translation": "The boss is praising her today.",
      "answer": "pick",
      "options": [
-      "Šef je danas hvali.",
-      "Žiri ne može da odluči.",
-      "Pavlaka je u frižideru."
+      "Ko je pojeo sve pite?",
+      "Nije loše, ali treba još soli.",
+      "Šef je danas hvali."
      ]
     },
     {
-     "id": "e8",
+     "id": "e10",
      "reviewed": false,
      "type": "listen",
      "text": "Sedi tu, ni luk jeo ni luk mirisao.",
@@ -1605,12 +1636,12 @@
      "answer": "pick",
      "options": [
       "Sedi tu, ni luk jeo ni luk mirisao.",
-      "On samo prodaje maglu.",
-      "U supi je i jedna šargarepa."
+      "Stare kore su suve.",
+      "Ne pravi se važan, i ja to znam!"
      ]
     },
     {
-     "id": "e9",
+     "id": "e11",
      "reviewed": false,
      "type": "listen",
      "text": "Una se pravi važna, ima novu haljinu.",
@@ -1618,11 +1649,32 @@
      "answer": "type"
     },
     {
-     "id": "e10",
+     "id": "e12",
      "reviewed": false,
      "type": "listen",
      "text": "Moji prsti su puni testa.",
      "translation": "My fingers are covered in dough.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ma, ne lupaj gluposti, molim te!",
+     "translation": "Oh, don't talk nonsense, please!",
+     "answer": "pick",
+     "options": [
+      "Rada samo priča, a Duda pravi pitu.",
+      "Pravi se važna otkad ima medalju.",
+      "Ma, ne lupaj gluposti, molim te!"
+     ]
+    },
+    {
+     "id": "e14",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne lupaj, nije bilo tako.",
+     "translation": "Don't talk rubbish, it wasn't like that.",
      "answer": "type"
     }
    ]
@@ -1640,7 +1692,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Sine, žiri nema trećeg čoveka. Hoćeš li ti?",
        "translation": "Dear, the jury's missing a third person. Will you do it?",
        "replies": [
@@ -1680,22 +1732,22 @@
        ]
       },
       "n3": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "A moja?",
        "translation": "And mine?",
        "replies": [
         {
-         "text": "Svaka čast, bako!",
+         "text": "Svaka čast, baba!",
          "next": "n4"
         },
         {
-         "text": "Skidam kapu! Imaš zlatne ruke.",
+         "text": "Skidam kapu! Imate zlatne ruke.",
          "next": "n4"
         },
         {
          "text": "Može da prođe.",
          "next": null,
-         "wrong": "To Desa?! You want to eat there again one day."
+         "wrong": "To Duda?! You want to eat there again one day."
         }
        ]
       },
@@ -1738,9 +1790,9 @@
      "translation": "Buy sour cream and eggs.",
      "answer": "pick",
      "options": [
-      "Aplauz za Desu!",
-      "Kupi pavlaku i jaja.",
-      "Skidam kapu!"
+      "Sara je dobila medalju na takmičenju.",
+      "Bio sam treći na takmičenju.",
+      "Kupi pavlaku i jaja."
      ]
     },
     {
@@ -1759,9 +1811,9 @@
      "translation": "I love mushroom soup.",
      "answer": "pick",
      "options": [
+      "Vesna se hvali novom frizurom.",
       "Volim supu od pečuraka.",
-      "Ona se pravi važna, a ne zna ništa.",
-      "Una sve radi odlično, skidam kapu."
+      "Nije loše, ali treba još soli."
      ]
     },
     {
@@ -1780,7 +1832,7 @@
      "translation": "A rabbit and a carrot: true love!",
      "answer": "pick",
      "options": [
-      "On se pravi važan.",
+      "Ove rukavice su tanke.",
       "Zec i šargarepa: prava ljubav!",
       "Svaka čast na torti!"
      ]
@@ -1801,9 +1853,9 @@
      "translation": "The old filo sheets are dry.",
      "answer": "pick",
      "options": [
-      "Skidam kapu!",
-      "Dobili smo veliki aplauz.",
-      "Stare kore su suve."
+      "Bio sam treći na takmičenju.",
+      "Stare kore su suve.",
+      "Treće pitanje je teško."
      ]
     },
     {

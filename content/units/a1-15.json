@@ -4,7 +4,7 @@
  "section": 2,
  "title": "Una i ja",
  "titleEn": "You and Una",
- "situation": "Una's grandmother Desa asks about the two of you; you talk about your families with “my, your, his, her, our, their”.",
+ "situation": "Una's grandmother Duda asks about the two of you; you talk about your families with “my, your, his, her, our, their”.",
  "reviewed": false,
  "glossary": {
   "njegov": {
@@ -106,7 +106,7 @@
    "en": "(for) a long time",
    "vocab": "dugo"
   },
-  "bako": {
+  "baba": {
    "en": "grandma! (calling her)"
   }
  },
@@ -192,8 +192,8 @@
      "type": "examples",
      "items": [
       {
-       "sr": "Njen brat je Nikola.",
-       "en": "Her brother is Nikola."
+       "sr": "Njena sestra je Tara.",
+       "en": "Her sister is Tara."
       },
       {
        "sr": "Naš stan je u centru.",
@@ -266,7 +266,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Alberto, ti si Unin dečko?",
        "translation": "Alberto, are you Una's boyfriend?"
       },
@@ -276,7 +276,7 @@
        "translation": "Yes, I'm her boyfriend."
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "A gde je vaš stan?",
        "translation": "And where is your flat?"
       },
@@ -286,7 +286,7 @@
        "translation": "Our flat is in the centre."
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Njeni roditelji su ovde. A tvoji?",
        "translation": "Her parents are here. And yours?"
       },
@@ -296,17 +296,17 @@
        "translation": "My parents are in Italy."
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Vi ste lep par!",
        "translation": "You're a lovely couple!"
       },
       {
        "speaker": "una",
-       "text": "Hvala, bako!",
+       "text": "Hvala, baba!",
        "translation": "Thanks, grandma!"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Zajedno ste dugo?",
        "translation": "Have you been together long?"
       },
@@ -326,7 +326,7 @@
        "translation": "I love you too!"
       }
      ],
-     "instruction": "Una's grandmother Desa wants to know everything"
+     "instruction": "Una's grandmother Duda wants to know everything"
     },
     {
      "id": "e2",
@@ -358,7 +358,7 @@
      "id": "e4",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Ti si Unin dečko?",
      "translation": "Are you Una's boyfriend?",
      "options": [
@@ -376,11 +376,11 @@
      "line": "Volim te!",
      "translation": "I love you!",
      "options": [
-      "Volim je!",
       "I ja tebe!",
-      "Hvala, bako!"
+      "Volim je!",
+      "Hvala, baba!"
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e6",
@@ -440,8 +440,8 @@
       "Ovo je moja porodica."
      ],
      "distractors": [
-      "nastavnik",
-      "se"
+      "stariji",
+      "govoriš"
      ],
      "grammar": "possessives"
     },
@@ -570,13 +570,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-sr",
-     "prompt": "Her brother is Nikola.",
+     "prompt": "Her sister is Tara.",
      "accepted": [
-      "Njen brat je Nikola."
+      "Njena sestra je Tara."
      ],
      "distractors": [
-      "četrdeset",
-      "nastavnik"
+      "petnaest",
+      "njeni"
      ],
      "grammar": "possessives"
     },
@@ -592,14 +592,14 @@
      "id": "e3",
      "reviewed": false,
      "type": "fill",
-     "text": "Una i ___ brat.",
-     "translation": "Una and her brother.",
+     "text": "Luka i ___ brat.",
+     "translation": "Luka and his brother.",
      "accepted": [
-      "njen"
+      "njegov"
      ],
      "options": [
-      "njen",
-      "njegov"
+      "njegov",
+      "njen"
      ],
      "grammar": "possessives"
     },
@@ -622,13 +622,13 @@
      "id": "e5",
      "reviewed": false,
      "type": "listen",
-     "text": "Njena mama je Gordana.",
-     "translation": "Her mum is Gordana.",
+     "text": "Njena mama je Lidija.",
+     "translation": "Her mum is Lidija.",
      "answer": "pick",
      "options": [
-      "Njegov otac je lekar.",
-      "Njena mama je Gordana.",
-      "Naša porodica je velika."
+      "Njena mama je Lidija.",
+      "Njegovo ime je Luka.",
+      "Njeno dete je ovde?"
      ]
     },
     {
@@ -718,8 +718,8 @@
       "Naš stan je u centru."
      ],
      "distractors": [
-      "pas",
-      "jeste"
+      "čovek",
+      "zauzeta"
      ],
      "grammar": "possessives"
     },
@@ -787,7 +787,7 @@
      "id": "e7",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Gde je vaš stan?",
      "translation": "Where is your flat?",
      "options": [
@@ -892,7 +892,7 @@
       "Njihov sin i njihova ćerka."
      ],
      "distractors": [
-      "ponovite",
+      "devedeset",
       "par"
      ]
     },
@@ -908,13 +908,13 @@
      "id": "e6",
      "reviewed": false,
      "type": "listen",
-     "text": "Njen muž je Dragan.",
-     "translation": "Her husband is Dragan.",
+     "text": "Njen muž je Nenad.",
+     "translation": "Her husband is Nenad.",
      "answer": "pick",
      "options": [
-      "Njegovo dete i naše dete.",
-      "Gde je tvoja kuća?",
-      "Njen muž je Dragan."
+      "Naša porodica je u Italiji i u Srbiji.",
+      "Njen muž je Nenad.",
+      "Moja ljubav je u Beogradu."
      ]
     },
     {
@@ -946,9 +946,9 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-en",
-     "prompt": "Gordanin muž je Dragan.",
+     "prompt": "Lidijin muž je Nenad.",
      "accepted": [
-      "Gordana's husband is Dragan"
+      "Lidija's husband is Nenad"
      ]
     },
     {
@@ -996,8 +996,8 @@
       "Una je moja devojka."
      ],
      "distractors": [
-      "drug",
-      "deca"
+      "dečko",
+      "tamo"
      ]
     },
     {
@@ -1035,7 +1035,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Ko je ovaj momak?",
      "translation": "Who is this young man?",
      "options": [
@@ -1056,7 +1056,7 @@
      ],
      "distractors": [
       "belgrade",
-      "dragan"
+      "nenad"
      ]
     },
     {
@@ -1096,7 +1096,7 @@
        "already"
       ],
       [
-       "bako",
+       "baba",
        "grandma!"
       ]
      ]
@@ -1119,8 +1119,8 @@
       "Volim te."
      ],
      "distractors": [
-      "znači",
-      "dve"
+      "roditelji",
+      "dvadeset"
      ],
      "grammar": "volim-te"
     },
@@ -1298,8 +1298,8 @@
       "Moji roditelji ne žive u Srbiji."
      ],
      "distractors": [
-      "lekar",
-      "si"
+      "nisam",
+      "kako"
      ]
     },
     {
@@ -1341,7 +1341,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Ti si Unin dečko?",
        "translation": "Are you Una's boyfriend?",
        "replies": [
@@ -1361,7 +1361,7 @@
        ]
       },
       "n2": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "A gde je vaš stan?",
        "translation": "And where is your flat?",
        "replies": [
@@ -1377,7 +1377,7 @@
        ]
       },
       "n3": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Gde su tvoji roditelji?",
        "translation": "Where are your parents?",
        "replies": [
@@ -1393,12 +1393,12 @@
        ]
       },
       "n4": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Vi ste lep par!",
        "translation": "You're a lovely couple!",
        "replies": [
         {
-         "text": "Hvala, bako!",
+         "text": "Hvala, baba!",
          "next": "n5"
         },
         {
@@ -1433,7 +1433,7 @@
        ]
       }
      },
-     "instruction": "Your turn: answer grandma Desa"
+     "instruction": "Your turn: answer grandma Duda"
     },
     {
      "id": "e2",
@@ -1456,7 +1456,7 @@
      "direction": "to-sr",
      "prompt": "Her grandma is eighty-five.",
      "accepted": [
-      "Njena baka ima osamdeset pet godina."
+      "Njena baba ima osamdeset pet godina."
      ]
     },
     {
@@ -1469,8 +1469,8 @@
       "Naša porodica je u Italiji i u Srbiji."
      ],
      "distractors": [
-      "imaš",
-      "luka"
+      "lepo",
+      "njegov"
      ]
     },
     {
@@ -1521,7 +1521,7 @@
      "answer": "pick",
      "options": [
       "Njegovo ime je Luka.",
-      "Gordanin muž je Dragan.",
+      "Lidijin muž je Nenad.",
       "Ovo je moja porodica."
      ]
     },
@@ -1535,8 +1535,8 @@
       "Njeno ime je Una."
      ],
      "distractors": [
-      "velika",
-      "zauzet"
+      "brzo",
+      "firma"
      ]
     }
    ]
@@ -1561,7 +1561,7 @@
       "translation": "Hello! I'm Luka, Alberto's brother."
      },
      {
-      "speaker": "gordana",
+      "speaker": "lidija",
       "text": "Dobar dan, Luka! Drago mi je. Odakle ste?",
       "translation": "Hello, Luka! Nice to meet you. Where are you from?"
      },
@@ -1571,7 +1571,7 @@
       "translation": "From Italy. But I speak a little Serbian."
      },
      {
-      "speaker": "dragan",
+      "speaker": "nenad",
       "text": "Bravo! Šta radite, Luka?",
       "translation": "Bravo! What do you do, Luka?"
      },
@@ -1581,7 +1581,7 @@
       "translation": "I'm a student. I study at university."
      },
      {
-      "speaker": "gordana",
+      "speaker": "lidija",
       "text": "Koliko imate godina?",
       "translation": "How old are you?"
      },
@@ -1592,11 +1592,11 @@
      },
      {
       "speaker": "una",
-      "text": "A ovo je Nikola, moj brat. On ima dvadeset godina.",
-      "translation": "And this is Nikola, my brother. He's twenty."
+      "text": "A ovo je Tara, moja sestra. Ona ima dvadeset dve godine.",
+      "translation": "And this is Tara, my sister. She's twenty-two."
      },
      {
-      "speaker": "nikola",
+      "speaker": "tara",
       "text": "Ćao, Luka! Gde živiš u Italiji?",
       "translation": "Hi, Luka! Where do you live in Italy?"
      },
@@ -1606,7 +1606,7 @@
       "translation": "My parents and I live together. Our house is small, but it's nice."
      },
      {
-      "speaker": "desa",
+      "speaker": "duda",
       "text": "A zašto učiš srpski?",
       "translation": "And why are you learning Serbian?"
      },
@@ -1625,11 +1625,11 @@
     "question": "Who is Luka?",
     "optionsLang": "en",
     "options": [
+     "Una's cousin",
      "Alberto's brother",
-     "Nikola's friend",
-     "Una's cousin"
+     "Tara's friend"
     ],
-    "correct": 0
+    "correct": 1
    },
    {
     "id": "e3",
@@ -1638,11 +1638,11 @@
     "question": "How old is Luka?",
     "optionsLang": "en",
     "options": [
-     "42",
      "24",
-     "20"
+     "42",
+     "22"
     ],
-    "correct": 1
+    "correct": 0
    },
    {
     "id": "e4",
@@ -1674,7 +1674,7 @@
     "id": "e6",
     "reviewed": false,
     "type": "dialogue",
-    "speaker": "dragan",
+    "speaker": "nenad",
     "line": "Šta radite, Luka?",
     "translation": "What do you do, Luka?",
     "options": [

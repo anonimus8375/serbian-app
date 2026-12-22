@@ -4,7 +4,7 @@
  "section": 9,
  "title": "Svet sutra",
  "titleEn": "Environment, technology, the future",
- "situation": "Nikola has to give a short talk on the world in fifty years. He practises on Alberto and Una, with Desa joining in by video call.",
+ "situation": "Tara has to give a short talk on the world in fifty years. She practises on Alberto and Una, with Duda joining in by video call.",
  "reviewed": false,
  "glossary": {
   "klimatske promene": {
@@ -361,7 +361,7 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "\"Danas ću govoriti o budućnosti.\" Je l' dobro?",
        "translation": "\"Today I'm going to talk about the future.\" Is that good?"
       },
@@ -371,7 +371,7 @@
        "translation": "Excellent. Go on."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "\"S jedne strane, tehnologija nam pomaže. S druge strane, klimatske promene su sve gore.\"",
        "translation": "\"On the one hand, technology helps us. On the other hand, climate change is getting worse and worse.\""
       },
@@ -381,53 +381,53 @@
        "translation": "Well done! And the solution?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "\"Moramo da recikliramo, i da manje vozimo.\"",
        "translation": "\"We have to recycle, and drive less.\""
       },
       {
        "speaker": "una",
-       "text": "Ti ideš kolima do prodavnice, Nikola!",
-       "translation": "You drive to the shop, Nikola!"
+       "text": "Ti ideš kolima do prodavnice, Tara!",
+       "translation": "You drive to the shop, Tara!"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Za pedeset godina voziće me robot!",
        "translation": "In fifty years a robot will drive me!"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "A ko će da pravi sarmu? Robot?!",
        "translation": "And who'll make the sarma? A robot?!"
       },
       {
-       "speaker": "nikola",
-       "text": "Možda, bako! Veštačka inteligencija zna sve.",
+       "speaker": "tara",
+       "text": "Možda, baba! Veštačka inteligencija zna sve.",
        "translation": "Maybe, Granny! Artificial intelligence knows everything."
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Zna li koliko soli ide?",
        "translation": "Does it know how much salt goes in?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Pitaću je… Kaže: \"Koliko voliš.\"",
        "translation": "I'll ask it… It says: \"As much as you like.\""
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Eto! Pametna je. I ja tako kažem.",
        "translation": "There! It's clever. That's what I say too."
       }
      ],
-     "instruction": "Nikola practises his talk"
+     "instruction": "Tara practises her talk"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "choice",
-     "question": "What's Nikola's talk about?",
+     "question": "What's Tara's talk about?",
      "optionsLang": "en",
      "options": [
       "Red Star",
@@ -453,20 +453,20 @@
      "id": "e4",
      "reviewed": false,
      "type": "choice",
-     "question": "What impresses Desa?",
+     "question": "What impresses Duda?",
      "optionsLang": "en",
      "options": [
+      "Tara's Serbian",
       "The AI cooks by feel, like her",
-      "Nikola's Serbian",
       "The robot's sarma"
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Hvala na pažnji! Ima li pitanja?",
      "translation": "Thank you for your attention! Any questions?",
      "options": [
@@ -555,8 +555,8 @@
       "Klimatske promene su sve gore."
      ],
      "distractors": [
-      "predsednika",
-      "ogrlica"
+      "titlova",
+      "ni"
      ],
      "grammar": "predicting"
     },
@@ -609,15 +609,15 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Bašta je suva, opet suša!",
      "translation": "The garden's dry, drought again!",
      "options": [
-      "To su klimatske promene, bako.",
       "Šljive.",
-      "To je klimatske promene, bako."
+      "To su klimatske promene, baba.",
+      "To je klimatske promene, baba."
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e7",
@@ -687,8 +687,8 @@
       "Zimi je smog kao magla."
      ],
      "distractors": [
-      "velikoj",
-      "hoćeš"
+      "patika",
+      "glumicu"
      ],
      "grammar": "predicting"
     },
@@ -819,8 +819,8 @@
       "Tehnologija menja sve, i posao."
      ],
      "distractors": [
-      "pauze",
-      "molba"
+      "tipa",
+      "vodio"
      ],
      "grammar": "predicting"
     },
@@ -887,8 +887,8 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Desa voli tehnologiju: svaki dan šalje slike.",
-     "translation": "Desa loves technology: she sends photos every day.",
+     "text": "Duda voli tehnologiju: svaki dan šalje slike.",
+     "translation": "Duda loves technology: she sends photos every day.",
      "answer": "type"
     },
     {
@@ -947,8 +947,8 @@
       "Hoće li nas zameniti roboti?"
      ],
      "distractors": [
-      "valjda",
-      "kilometara"
+      "staklo",
+      "zelenilo"
      ],
      "grammar": "predicting"
     },
@@ -1079,8 +1079,8 @@
       "Brinem se za planetu."
      ],
      "distractors": [
-      "izlazio",
-      "metlu"
+      "zovete",
+      "zimnica"
      ],
      "grammar": "predicting"
     },
@@ -1211,8 +1211,8 @@
       "Danas ću govoriti o budućnosti."
      ],
      "distractors": [
-      "vikali",
-      "u"
+      "bratu",
+      "reč"
      ],
      "grammar": "short-talk"
     },
@@ -1265,7 +1265,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Kako da počnem izlaganje?",
      "translation": "How do I start the talk?",
      "options": [
@@ -1329,13 +1329,13 @@
      "id": "e1",
      "reviewed": false,
      "type": "listen",
-     "text": "Unuci su došli kod Dese.",
-     "translation": "The grandchildren have come to Desa's.",
+     "text": "Unuci su došli kod Dude.",
+     "translation": "The grandchildren have come to Duda's.",
      "answer": "pick",
      "options": [
-      "Ja sam optimista.",
-      "Unuci su došli kod Dese.",
-      "Robot je pokvaren, zovi čoveka!"
+      "Unuci su došli kod Dude.",
+      "Moja generacija je volela kasete.",
+      "Hoće li nas zameniti roboti?"
      ]
     },
     {
@@ -1350,13 +1350,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Desina unuka se zove Una.",
-     "translation": "Desa's granddaughter's called Una.",
+     "text": "Dudina unuka se zove Una.",
+     "translation": "Duda's granddaughter's called Una.",
      "answer": "pick",
      "options": [
-      "Roboti ne idu na odmor.",
-      "Radim sa ljudima iz pet država, od kuće.",
-      "Desina unuka se zove Una."
+      "Dudina unuka se zove Una.",
+      "Vozači, samo strpljenje!",
+      "Unuci su došli kod Dude."
      ]
     },
     {
@@ -1542,13 +1542,13 @@
      "id": "e11",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola voli veštačku inteligenciju, piše mu sve!",
-     "translation": "Nikola loves artificial intelligence, it writes everything for him!",
+     "text": "Tara voli veštačku inteligenciju, piše joj sve!",
+     "translation": "Tara loves artificial intelligence, it writes everything for her!",
      "answer": "pick",
      "options": [
-      "Recikliramo plastiku.",
-      "Nikola voli veštačku inteligenciju, piše mu sve!",
-      "Pitao sam veštačku inteligenciju za savet."
+      "Kako da sprečimo štrajk?",
+      "Tara voli veštačku inteligenciju, piše joj sve!",
+      "Pesimista kaže: gore ne može. Optimista: može, može!"
      ]
     }
    ]
@@ -1566,7 +1566,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Reč imaš ti! O čemu ćeš govoriti?",
        "translation": "You have the floor! What are you going to talk about?",
        "replies": [
@@ -1586,7 +1586,7 @@
        ]
       },
       "n2": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "I? Je l' to dobro ili loše?",
        "translation": "And? Is that good or bad?",
        "replies": [
@@ -1606,7 +1606,7 @@
        ]
       },
       "n3": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "A šta mi možemo da uradimo?",
        "translation": "And what can we do?",
        "replies": [
@@ -1626,7 +1626,7 @@
        ]
       },
       "n4": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Bravo! Kraj?",
        "translation": "Well done! The ending?",
        "replies": [
@@ -1646,7 +1646,7 @@
        ]
       }
      },
-     "instruction": "Your turn: two minutes on the future, and Nikola asks the questions"
+     "instruction": "Your turn: two minutes on the future, and Tara asks the questions"
     },
     {
      "id": "e2",
@@ -1686,7 +1686,7 @@
      "answer": "pick",
      "options": [
       "Zbog suše nema šljiva.",
-      "Unuci su došli kod Dese.",
+      "Unuci su došli kod Dude.",
       "Vozači, samo strpljenje!"
      ]
     },
@@ -1706,7 +1706,7 @@
      "translation": "Smog's bad for children.",
      "answer": "pick",
      "options": [
-      "Desina unuka se zove Una.",
+      "Dudina unuka se zove Una.",
       "Smog je loš za decu.",
       "Roboti ne idu na odmor."
      ]
@@ -1793,8 +1793,8 @@
      },
      {
       "speaker": "you",
-      "text": "Dragan se ne bi složio!",
-      "translation": "Dragan wouldn't agree!"
+      "text": "Nenad se ne bi složio!",
+      "translation": "Nenad wouldn't agree!"
      },
      {
       "speaker": "novinarka",
@@ -1951,8 +1951,8 @@
      "Zbog snega je zatvoren put za Niš."
     ],
     "distractors": [
-     "novo",
-     "vrv"
+     "bio",
+     "odem"
     ]
    },
    {

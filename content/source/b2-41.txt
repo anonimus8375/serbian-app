@@ -1,6 +1,6 @@
 # b2-41 | Utakmica | Sport
 section: 9
-situation: The derby. Dragan supports Zvezda, Nikola supports Partizan, and Alberto sits between them, holding the sunflower seeds and saying nothing.
+situation: The derby. Nenad supports Zvezda, Tara supports Partizan, and Alberto sits between them, holding the sunflower seeds and saying nothing.
 reviewed: no
 
 ## words
@@ -47,6 +47,7 @@ lopta = ball [n f]
 dele = (they) share [v impf deliti]
 napred = forward [adv]
 spasla ~ spasti = saved (woman)
+izjednačila ~ izjednačiti = equalised (woman)
 
 ## english
 derby = derbi
@@ -102,25 +103,25 @@ who scored = ko je dao gol
 
 ## lesson The derby [conversation]
 talk: At the stadium, eighty-ninth minute
-dragan: Faul! Sudija, jesi li slep?! = Foul! Ref, are you blind?!
-nikola: Kakav faul, tata? Lepo ga je zagrlio! = What foul, Dad? He gave him a nice hug!
+nenad: Faul! Sudija, jesi li slep?! = Foul! Ref, are you blind?!
+tara: Kakav faul, tata? Lepo ga je zagrlio! = What foul, Dad? He gave him a nice hug!
 you: Ima li još semenki? = Any sunflower seeds left?
-dragan: Penal! Bio je penal! Alberto, bio je penal? = Penalty! That was a penalty! Alberto, was that a penalty?
+nenad: Penal! Bio je penal! Alberto, bio je penal? = Penalty! That was a penalty! Alberto, was that a penalty?
 you: Ja… nisam video. Jeo sam semenke. = I… didn't see. I was eating seeds.
-nikola: On je za Partizan! = He's for Partizan!
-dragan: Ma kakvi, za Zvezdu! = No way, for Zvezda!
+tara: On je za Partizan! = He's for Partizan!
+nenad: Ma kakvi, za Zvezdu! = No way, for Zvezda!
 you: Ja sam za semenke. = I'm for the sunflower seeds.
-dragan: GOL! Gol! Ko je dao gol? = GOAL! Goal! Who scored?
-nikola: Vaš golman… u svoj gol. = Your goalkeeper… in his own goal.
-dragan: Ne. Ne! Izjednačio je Partizan?! = No. No! Partizan's equalised?!
-nikola: Jedan-jedan! Najlepši derbi! = One-all! The most beautiful derby ever!
+nenad: GOL! Gol! Ko je dao gol? = GOAL! Goal! Who scored?
+tara: Vaš golman… u svoj gol. = Your goalkeeper… in his own goal.
+nenad: Ne. Ne! Izjednačio je Partizan?! = No. No! Partizan's equalised?!
+tara: Jedan-jedan! Najlepši derbi! = One-all! The most beautiful derby ever!
 you: Nerešeno. Savršeno za ručak u nedelju. = A draw. Perfect for Sunday lunch.
 
-qe: Which team does Dragan support? -> Zvezda | Partizan | Neither
+qe: Which team does Nenad support? -> Zvezda | Partizan | Neither
 qe: Who scored the last goal? -> Zvezda's own goalkeeper | A Partizan striker | The referee
 qe: Why's Alberto glad about the draw? -> Nobody will argue at lunch | He'd bet on it | He wants extra time
-say dragan: Je l' bio penal?! = Was that a penalty?! -> Bio je penal, naravno! | Bila je penal, naravno! | Lopta.
-say nikola: Za koga navijaš? = Who do you support? -> Za sve koji dele semenke. | Za svi koji dele semenke. | Sudija.
+say nenad: Je l' bio penal?! = Was that a penalty?! -> Bio je penal, naravno! | Bila je penal, naravno! | Lopta.
+say tara: Za koga navijaš? = Who do you support? -> Za sve koji dele semenke. | Za svi koji dele semenke. | Sudija.
 fill: Navijam za ___. = I support Zvezda. -> Zvezdu | Zvezda | Zvezde
 hint: at-the-match
 match: golman = goalkeeper; navijač = fan; stadion = stadium; faul = foul; penal = penalty; trener = coach
@@ -144,7 +145,7 @@ s listen: Pobedili smo za jedan koš. = We won by one basket.
 s pick: Košarka je naš sport. = Basketball's our sport.
 s type: Pobedili smo za jedan koš. = We won by one basket.
 s tiles-en: Luka igra košarku na terenu iza škole. = Luka plays basketball on the court behind the school.
-say nikola: Kakva trojka! Jesi li video? = What a three-pointer! Did you see? -> Video sam! Pravo u koš! | Video sam! Prava u koš! | Lopta.
+say tara: Kakva trojka! Jesi li video? = What a three-pointer! Did you see? -> Video sam! Pravo u koš! | Video sam! Prava u koš! | Lopta.
 s listen: Utakmica ide u produžetak! = The match is going to extra time!
 s type-en: Pobedili smo za jedan koš. = We won by one basket / We won by a basket
 match: koš = basket; trojka = three-pointer; trojku = three-pointer (object); teren = court; terenu = court (location); produžetak = extra time
@@ -156,7 +157,7 @@ s listen: Kakav servis! = What a serve!
 s pick: Finale je u nedelju u tri. = The final's on Sunday at three.
 s type: Finale je u nedelju. = The final is on Sunday.
 s tiles-en: Bio je ljut i razbio je reket. = He was angry and smashed his racket.
-say desa: Tiho, igra se finale! = Quiet, it's the final! -> Ko vodi, bako? | Ko vodim, bako? | Tenis.
+say duda: Tiho, igra se finale! = Quiet, it's the final! -> Ko vodi, baba? | Ko vodim, baba? | Tenis.
 s listen: Kad je finale, grad je prazan. = When it's the final, the city's empty.
 s type-en: Finale je u nedelju. = The final is on Sunday / The final's on Sunday
 match: reket = racket; servis = serve; finale = final; finalu = final (location); pobeda = victory; pobedu = victory (object)
@@ -179,7 +180,7 @@ s listen: To nije bio faul! = That wasn't a foul!
 s pick: Bio je ofsajd, svi su videli. = It was offside, everybody saw it.
 s type: Bio je penal! = That was a penalty!
 s tiles-en: Nije sudija slep, nego smo mi loši. = The referee isn't blind, we're just bad.
-say dragan: Bio je ofsajd! = It was offside! -> Ma kakav ofsajd! Čist gol! | Ma kakva ofsajd! Čista gol! | Sudija.
+say nenad: Bio je ofsajd! = It was offside! -> Ma kakav ofsajd! Čist gol! | Ma kakva ofsajd! Čista gol! | Sudija.
 s listen: Slep si kao sudija! = You're as blind as a referee!
 s type-en: Sudija je slep! = The referee's blind! / The referee is blind! / The ref's blind! / The ref is blind!
 match: slep = blind; bio je penal = that was a penalty; faul = foul; ofsajd = offside; derbi = derby
@@ -191,39 +192,39 @@ s listen: Slavimo pobedu do jutra! = We're celebrating the victory till morning!
 s pick: Jedan poraz nije kraj sveta. = One defeat isn't the end of the world.
 s type: Bilo je nerešeno. = It was a draw.
 s tiles-en: Na stadionu je bilo trideset hiljada navijača. = There were thirty thousand fans at the stadium.
-say dragan: Izgubili smo… Nemoj ništa da mi kažeš. = We lost… Don't say anything to me. -> Dobro, Dragane. Hoćeš pivo? | Dobro, Dragane. Hoćete pivo? | Poraz.
+say nenad: Izgubili smo… Nemoj ništa da mi kažeš. = We lost… Don't say anything to me. -> Dobro, Nenade. Hoćeš pivo? | Dobro, Nenade. Hoćete pivo? | Poraz.
 s listen: Nosi isti dres od prošle godine. = He's been wearing the same shirt since last year.
 s type-en: Bilo je nerešeno. = It was a draw / It was a tie / It ended in a draw
 match: poraz = defeat; poraza = defeat (genitive); pobedu = victory (object); dres = sports shirt; semenke = sunflower seeds; stadionu = stadium (location)
 
 ## lesson Your turn: between two fans [your-turn]
 roleplay: Your turn: the second derby, at home this time
-@n1 dragan: Alberto, sedi pored mene! Evo ti dres! = Alberto, sit by me! Here's a shirt for you!
-+ Hvala, Dragane! A gde su semenke? -> n2
+@n1 nenad: Alberto, sedi pored mene! Evo ti dres! = Alberto, sit by me! Here's a shirt for you!
++ Hvala, Nenade! A gde su semenke? -> n2
 + Lep dres, ali ja sam sudija danas! -> n2
-- Ja sam za Partizan! :: On Dragan's sofa? Be careful. Ask for the seeds.
-@n2 nikola: Faul! Alberto, je l' bio faul? = Foul! Alberto, was that a foul?
+- Ja sam za Partizan! :: On Nenad's sofa? Be careful. Ask for the seeds.
+@n2 tara: Faul! Alberto, je l' bio faul? = Foul! Alberto, was that a foul?
 + Ne znam, ja sam slep kao sudija. -> n3
 + Bio je. Mali. -> n3
 - Dva-dva. :: That's a score. He wants to know if it was a foul.
-@n3 dragan: Penal! Kaži mu, Alberto! = Penalty! Tell him, Alberto!
+@n3 nenad: Penal! Kaži mu, Alberto! = Penalty! Tell him, Alberto!
 + Ja idem po pivo. Hoće li još neko? -> n4
 + Bio je penal… ili ofsajd. Ili korner. -> n4
-- Nikola je kriv! :: Now you've got a family derby. Escape with the beer!
-@n4 gordana: Kraj! Nerešeno! Ručak! = It's over! A draw! Lunch!
+- Tara je kriva! :: Now you've got a family derby. Escape with the beer!
+@n4 lidija: Kraj! Nerešeno! Ručak! = It's over! A draw! Lunch!
 + Najlepša reč danas: ručak! -> end
-+ Hvala ti, Gordana, spasla si me! -> end
-- Produžetak! :: Extra time? Gordana's roast is getting cold!
++ Hvala ti, Lidija, spasla si me! -> end
+- Produžetak! :: Extra time? Lidija's roast is getting cold!
 
 s listen: Kupio sam karte za derbi. = I've bought tickets for the derby.
-s pick: Kad je derbi, Dragan ne jede. = When it's the derby, Dragan doesn't eat.
+s pick: Kad je derbi, Nenad ne jede. = When it's the derby, Nenad doesn't eat.
 s listen: Stadion je pun. = The stadium's full.
 s pick: Koncert je na stadionu. = The concert's at the stadium.
 s listen: Naš golman je najbolji. = Our goalkeeper's the best.
-s pick: Nikola je golman, a Miloš gleda. = Nikola's the goalkeeper, and Miloš watches.
+s pick: Tara je golman, a Miloš gleda. = Tara's the goalkeeper, and Miloš watches.
 s listen: Trener kaže: "Trči!" = The coach says: "Run!"
 s pick: Miloš ima novog trenera u teretani. = Miloš has a new coach at the gym.
-s listen: Dragan je veliki navijač. = Dragan's a big fan.
+s listen: Nenad je veliki navijač. = Nenad's a big fan.
 s pick: Jedan navijač je ušao na teren! = A fan's run onto the pitch!
 s listen: Teren je mokar od kiše. = The pitch is wet from the rain.
 s pick: Zaboravio sam reket kod kuće. = I've left my racket at home.
@@ -236,7 +237,7 @@ s pick: Semenke, pivo i drugari. = Sunflower seeds, beer and mates.
 s listen: Posle poraza, pica. = After a defeat, pizza.
 s pick: Baci to u koš. = Throw that in the bin.
 s listen: Produžetak traje pet minuta. = Extra time lasts five minutes.
-s pick: Nikola je izjednačio, sad je dva-dva. = Nikola's equalised, now it's two-all.
+s pick: Tara je izjednačila, sad je dva-dva. = Tara's equalised, now it's two-all.
 s listen: U finalu igraju stari prijatelji. = Old friends are playing in the final.
 s listen: Čija je ova lopta? = Whose ball is this?
 s pick: Lopta je pala u reku. = The ball's fallen into the river.

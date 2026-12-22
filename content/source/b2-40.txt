@@ -1,6 +1,6 @@
 # b2-40 | Vesti | The news
 section: 9
-situation: The evening news at Una's parents'. Dragan shouts at the minister, Gordana waits for the weather, and then something about Una's street comes on.
+situation: The evening news at Una's parents'. Nenad shouts at the minister, Lidija waits for the weather, and then something about Una's street comes on.
 reviewed: no
 
 ## words
@@ -117,25 +117,25 @@ journalist = novinar / novinarka
 
 ## lesson The evening news [conversation]
 talk: Seven thirty at Una's parents'
-dragan: Tiho! Počinju vesti! = Quiet! The news is starting!
-gordana: Mene zanima samo prognoza. = I'm only interested in the forecast.
+nenad: Tiho! Počinju vesti! = Quiet! The news is starting!
+lidija: Mene zanima samo prognoza. = I'm only interested in the forecast.
 novinarka: "Prema rečima ministra, inflacija pada, a plate rastu." = "According to the minister, inflation's falling and salaries are rising."
-dragan: Čije plate? Ministra? = Whose salaries? The minister's?
-you: Dragane, on te ne čuje. = Dragan, he can't hear you.
-dragan: Znam, ali meni je lakše! = I know, but it makes me feel better!
+nenad: Čije plate? Ministra? = Whose salaries? The minister's?
+you: Nenade, on te ne čuje. = Nenad, he can't hear you.
+nenad: Znam, ali meni je lakše! = I know, but it makes me feel better!
 novinarka: "Vozači su od jutros u štrajku, na putu za Niš su radovi." = "Drivers have been on strike since this morning, and there are roadworks on the road to Niš."
-gordana: A prognoza? = And the forecast?
+lidija: A prognoza? = And the forecast?
 novinarka: "I na kraju: čudan slučaj u centru Beograda. Prema rečima svedoka, neko svake noći peva pod tušem." = "And finally: a strange case in the centre of Belgrade. According to witnesses, somebody sings in the shower every night."
 una: Molim?! = What?!
 novinarka: "Kako je saopšteno, komšije traže pesme na zahtev." = "As was announced, the neighbours are asking for requests."
 you: Una… ti si na vestima! = Una… you're on the news!
-gordana: Moje dete na televiziji! A ko je svedok? = My child on television! And who's the witness?
+lidija: Moje dete na televiziji! A ko je svedok? = My child on television! And who's the witness?
 una: Vesna. Ko drugi? = Vesna. Who else?
 
-qe: What does Gordana want to see? -> The forecast | The sports news | A film
+qe: What does Lidija want to see? -> The forecast | The sports news | A film
 qe: According to the minister, what's falling? -> Inflation | Salaries | Snow
 qe: Why is Una in the news? -> She sings in the shower | She won a prize | She's on strike
-say dragan: Ministar opet laže! = The minister's lying again! -> Dragane, on te ne čuje. | Dragane, on ti ne čuje. | Ministar.
+say nenad: Ministar opet laže! = The minister's lying again! -> Nenade, on te ne čuje. | Nenade, on ti ne čuje. | Ministar.
 say vesna: Čula sam da se sele! = I've heard they're moving! -> Prema rečima koje komšinice? | Prema rečima koja komšinica? | Vest.
 fill: Prema ___ svedoka, bilo je mirno. = According to a witness, it was quiet. -> rečima | reči | reč
 hint: news-language
@@ -160,7 +160,7 @@ s listen: Predsednik nije na vestima samo kad spava. = The president's off the n
 s pick: Dve stranke, a ista priča. = Two parties, and the same story.
 s type: Izbori su u nedelju. = The elections are on Sunday.
 s tiles-en: Građani čekaju odgovor vlade. = The citizens are waiting for the government's answer.
-say dragan: Pre izbora svi su dobri! = Before elections they're all nice! -> A posle izbora ih nema! | A posle izbori ih nema! | Nedelja.
+say nenad: Pre izbora svi su dobri! = Before elections they're all nice! -> A posle izbora ih nema! | A posle izbori ih nema! | Nedelja.
 s listen: Na izborima je glasalo pola građana. = Half the citizens voted in the elections.
 s type-en: Izbori su u nedelju. = The elections are on Sunday / The election is on Sunday / Elections are on Sunday
 match: predsednik = president; ministar = minister; stranka = party; stranke = parties; građani = citizens; vlade = government (genitive)
@@ -172,7 +172,7 @@ s listen: Porez je opet veći. = The tax is higher again.
 s pick: Cene rastu brže od plata. = Prices rise faster than salaries.
 s type: Inflacija pada. = Inflation is falling.
 s tiles-en: Podaci su dobri, a novčanik je prazan. = The figures are good, and the wallet's empty.
-say gordana: Zašto je sve ovako skupo? = Why's everything so expensive? -> Zbog inflacije, kažu. | Zbog inflacija, kažu. | Cena.
+say lidija: Zašto je sve ovako skupo? = Why's everything so expensive? -> Zbog inflacije, kažu. | Zbog inflacija, kažu. | Cena.
 s listen: Svi vole novac, a niko ne voli poreze. = Everybody loves money, and nobody loves taxes.
 s type-en: Inflacija pada. = Inflation is falling / Inflation's falling / Inflation is going down
 match: inflacija = inflation; inflacije = inflation (genitive); porez = tax; poreze = taxes (object); podaci = data; prema poslednjim podacima = according to the latest figures

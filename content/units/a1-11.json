@@ -4,7 +4,7 @@
  "section": 2,
  "title": "Gde radiš?",
  "titleEn": "Work and studies",
- "situation": "Ana asks what you do for a living; Marko and Nikola talk about their jobs and studies.",
+ "situation": "Ana asks what you do for a living; Marko and Tara talk about their jobs and studies.",
  "reviewed": false,
  "glossary": {
   "gde radiš": {
@@ -302,13 +302,13 @@
       },
       {
        "speaker": "you",
-       "text": "A Nikola?",
-       "translation": "And Nikola?"
+       "text": "A Tara?",
+       "translation": "And Tara?"
       },
       {
        "speaker": "marko",
-       "text": "Nikola je student. Studira na fakultetu.",
-       "translation": "Nikola is a student. He studies at university."
+       "text": "Tara je studentkinja. Studira na fakultetu.",
+       "translation": "Tara is a student. She studies at university."
       },
       {
        "speaker": "ana",
@@ -381,14 +381,14 @@
      "id": "e6",
      "reviewed": false,
      "type": "choice",
-     "question": "Nikola studies at university. He is:",
+     "question": "Tara studies at university. She is:",
      "optionsLang": "sr",
      "options": [
       "lekar",
       "student",
       "studentkinja"
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e7",
@@ -640,9 +640,9 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-en",
-     "prompt": "Dragan je nastavnik.",
+     "prompt": "Nenad je nastavnik.",
      "accepted": [
-      "Dragan is a teacher"
+      "Nenad is a teacher"
      ]
     },
     {
@@ -809,13 +809,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-sr",
-     "prompt": "Nikola is a student.",
+     "prompt": "Tara is a student.",
      "accepted": [
-      "Nikola je student."
+      "Tara je studentkinja."
      ],
      "distractors": [
-      "ovaj",
-      "žena"
+      "zdravo",
+      "gde"
      ]
     },
     {
@@ -844,8 +844,8 @@
      "id": "e4",
      "reviewed": false,
      "type": "fill",
-     "text": "Nikola ___ na fakultetu.",
-     "translation": "Nikola studies at university.",
+     "text": "Tara ___ na fakultetu.",
+     "translation": "Tara studies at university.",
      "accepted": [
       "studira"
      ],
@@ -1303,7 +1303,7 @@
        "translation": "I'm a doctor. And Marko is a programmer.",
        "replies": [
         {
-         "text": "Super! A Nikola?",
+         "text": "Super! A Tara?",
          "next": "n4"
         },
         {
@@ -1315,8 +1315,8 @@
       },
       "n4": {
        "speaker": "ana",
-       "line": "Nikola je student. A ti, sviđa ti se posao?",
-       "translation": "Nikola is a student. And you, do you like your job?",
+       "line": "Tara je studentkinja. A ti, sviđa ti se posao?",
+       "translation": "Tara is a student. And you, do you like your job?",
        "replies": [
         {
          "text": "Sviđa mi se!",

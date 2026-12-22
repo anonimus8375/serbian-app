@@ -4,7 +4,7 @@
  "section": 1,
  "title": "Gde si bio?",
  "titleEn": "Was, were, had",
- "situation": "Marko asks where you were on Saturday: you missed his party because you were at granny Desa's in the village.",
+ "situation": "Marko asks where you were on Saturday: you missed his party because you were at granny Duda's in the village.",
  "reviewed": false,
  "glossary": {
   "bio": {
@@ -45,7 +45,7 @@
   "nije bilo gužve": {
    "en": "it wasn't crowded"
   },
-  "kod bake": {
+  "kod babe": {
    "en": "at granny's"
   },
   "prošle nedelje": {
@@ -99,7 +99,7 @@
   "people": "ljudi",
   "there were lots of people": "bilo je puno ljudi",
   "it wasn't crowded": "nije bilo gužve",
-  "at granny's": "kod bake",
+  "at granny's": "kod babe",
   "last week": "prošle nedelje",
   "last weekend": "prošlog vikenda",
   "last year": "prošle godine",
@@ -164,7 +164,7 @@
      "type": "examples",
      "items": [
       {
-       "sr": "Gde si bio u subotu? Bio sam kod bake.",
+       "sr": "Gde si bio u subotu? Bio sam kod babe.",
        "en": "Where were you on Saturday? I was at granny's."
       }
      ]
@@ -272,8 +272,8 @@
       },
       {
        "speaker": "you",
-       "text": "Bio sam na selu, kod bake Dese.",
-       "translation": "I was in the village, at granny Desa's."
+       "text": "Bio sam na selu, kod babe Dude.",
+       "translation": "I was in the village, at granny Duda's."
       },
       {
        "speaker": "marko",
@@ -292,7 +292,7 @@
       },
       {
        "speaker": "you",
-       "text": "Una je bila srećna. Baka je kuvala ceo dan!",
+       "text": "Una je bila srećna. Baba je kuvala ceo dan!",
        "translation": "Una was happy. Granny cooked all day!"
       },
       {
@@ -352,9 +352,9 @@
      "line": "Gde si bio u subotu?",
      "translation": "Where were you on Saturday?",
      "options": [
-      "Bila sam kod bake.",
-      "Bio sam kod bake.",
-      "Sam bio kod bake."
+      "Sam bio kod babe.",
+      "Bio sam kod babe.",
+      "Bila sam kod babe."
      ],
      "correct": 1
     },
@@ -427,11 +427,11 @@
      "direction": "to-sr",
      "prompt": "I was at granny's.",
      "accepted": [
-      "Bio sam kod bake."
+      "Bio sam kod babe."
      ],
      "distractors": [
-      "odavde",
-      "pričali"
+      "nego",
+      "zajedno"
      ],
      "grammar": "bio"
     },
@@ -531,7 +531,7 @@
        "were (pl)"
       ],
       [
-       "kod bake",
+       "kod babe",
        "at granny's"
       ]
      ]
@@ -554,8 +554,8 @@
       "Gde si bio sinoć?"
      ],
      "distractors": [
-      "jedem",
-      "pijaca"
+      "kratku",
+      "gledali"
      ],
      "grammar": "bio"
     },
@@ -599,9 +599,9 @@
      "reviewed": false,
      "type": "type",
      "direction": "to-sr",
-     "prompt": "Where was Nikola?",
+     "prompt": "Where was Tara?",
      "accepted": [
-      "Gde je bio Nikola?"
+      "Gde je bila Tara?"
      ]
     },
     {
@@ -678,8 +678,8 @@
       "Imao sam mnogo posla."
      ],
      "distractors": [
-      "naš",
-      "knjiga"
+      "dugo",
+      "taj"
      ],
      "grammar": "imao"
     },
@@ -803,8 +803,8 @@
       "Bilo je lepo."
      ],
      "distractors": [
-      "dosadna",
-      "prijatelj"
+      "razumem",
+      "ide"
      ],
      "grammar": "bilo-je-2"
     },
@@ -927,8 +927,8 @@
       "Bilo je puno ljudi."
      ],
      "distractors": [
-      "ličim",
-      "proleće"
+      "košarku",
+      "izvoli"
      ],
      "grammar": "bilo-je-2"
     },
@@ -1051,8 +1051,8 @@
       "Prošlog vikenda smo bili na selu."
      ],
      "distractors": [
-      "daj",
-      "srećan"
+      "sunčano",
+      "uvek"
      ]
     },
     {
@@ -1175,15 +1175,15 @@
        "translation": "Where were you on Saturday?",
        "replies": [
         {
-         "text": "Bio sam na selu, kod bake.",
+         "text": "Bio sam na selu, kod babe.",
          "next": "n2"
         },
         {
-         "text": "Bio sam kod bake Dese.",
+         "text": "Bio sam kod babe Dude.",
          "next": "n2"
         },
         {
-         "text": "Bila sam kod bake.",
+         "text": "Bila sam kod babe.",
          "next": null,
          "wrong": "You're a man: *bio sam*."
         }
@@ -1260,8 +1260,8 @@
      "line": "Kako si proveo vikend?",
      "translation": "How was your weekend?",
      "options": [
-      "Bio sam kod bake. Bilo je lepo.",
-      "Bila sam kod bake.",
+      "Bio sam kod babe. Bilo je lepo.",
+      "Bila sam kod babe.",
       "Proveo je lepo."
      ],
      "correct": 0
@@ -1286,8 +1286,8 @@
       "Svi su bili na žurci."
      ],
      "distractors": [
-      "sarmu",
-      "miran"
+      "bicikl",
+      "nisu"
      ]
     },
     {

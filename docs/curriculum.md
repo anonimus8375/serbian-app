@@ -95,8 +95,8 @@ The dialogues follow the same people, so the story builds up:
   (*bio sam, umoran sam*). You also learn the feminine forms, because everyone around you
   uses them (*bila sam, umorna sam*).
 - **Una**, your girlfriend.
-- **Gordana and Dragan**, her parents: you use *Vi* with them.
-- **Nikola**, her younger brother; **baka Desa**, her grandmother, in the village.
+- **Lidija and Nenad**, her parents: you use *Vi* with them.
+- **Tara**, her younger sister; **baba Duda**, her grandmother, in the village.
 - **Marko and Ana**, friends; **Stefan**, a colleague; **Vesna**, the neighbour.
 
 ### New words
@@ -222,7 +222,7 @@ Added in this draft: aspect gets a whole section (B1 section 1), swearing gets i
 
 ## 7. Settled after the second review
 
-- Una's family keeps the names used here (Gordana, Dragan, Nikola, baka Desa).
+- Una's family keeps the names used here (Lidija, Nenad, Tara, baba Duda: the names Una chose in December 2026).
 - Una is from Belgrade.
 - Una checked the whole plan, including the **Check:** lines, and confirmed it. Each
   phrase is checked again when its unit's content is written (the `reviewed` flag).

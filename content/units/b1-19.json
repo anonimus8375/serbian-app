@@ -4,7 +4,7 @@
  "section": 3,
  "title": "Šta da radim?",
  "titleEn": "Asking for and giving advice",
- "situation": "Nikola has failed an exam and wants to give up university. He comes to you for advice before he tells his parents.",
+ "situation": "Tara has failed an exam and wants to give up university. She comes to you for advice before she tells her parents.",
  "reviewed": false,
  "glossary": {
   "savet": {
@@ -52,7 +52,8 @@
    "en": "exam (location): pao sam na ispitu = I failed the exam"
   },
   "odustani": {
-   "en": "give up! [v pf odustati]: nemoj da odustaneš"
+   "en": "give up!: nemoj da odustaneš",
+   "vocab": "odustati"
   },
   "profesorom": {
    "en": "professor (instrumental): sa profesorom"
@@ -272,7 +273,7 @@
  "lessons": [
   {
    "id": "b1-19-l1",
-   "title": "Nikola's problem",
+   "title": "Tara's problem",
    "kind": "conversation",
    "reviewed": false,
    "exercises": [
@@ -282,8 +283,8 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "nikola",
-       "text": "Alberto, treba mi savet. Pao sam na ispitu, opet.",
+       "speaker": "tara",
+       "text": "Alberto, treba mi savet. Pala sam na ispitu, opet.",
        "translation": "Alberto, I need some advice. I failed the exam, again."
       },
       {
@@ -292,7 +293,7 @@
        "translation": "I'm sorry. Which exam?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Istorija. Mislim da ću da odustanem od fakulteta.",
        "translation": "History. I think I'm going to give up university."
       },
@@ -302,7 +303,7 @@
        "translation": "Easy. What do Mum and Dad say?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Ne znaju još. Šta da radim?",
        "translation": "They don't know yet. What shall I do?"
       },
@@ -312,7 +313,7 @@
        "translation": "If I were you, I'd talk to the professor."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "A roditelji?",
        "translation": "And my parents?"
       },
@@ -322,7 +323,7 @@
        "translation": "You should tell them the truth. Better from you than from Vesna!"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "U pravu si. Ali tata je studirao istoriju… biće ljut.",
        "translation": "You're right. But Dad studied history… he'll be angry."
       },
@@ -332,25 +333,25 @@
        "translation": "Take my advice: try again. Don't give up."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Hvala na savetu, brate.",
        "translation": "Thanks for the advice, bro."
       }
      ],
-     "instruction": "Nikola needs advice"
+     "instruction": "Tara needs advice"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "choice",
-     "question": "What's Nikola's problem?",
+     "question": "What's Tara's problem?",
      "optionsLang": "en",
      "options": [
-      "He failed an exam again",
-      "He lost his car",
-      "He broke up with someone"
+      "She lost her car",
+      "She failed an exam again",
+      "She broke up with someone"
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e3",
@@ -369,20 +370,20 @@
      "id": "e4",
      "reviewed": false,
      "type": "choice",
-     "question": "Why is Nikola worried about Dragan?",
+     "question": "Why is Tara worried about Nenad?",
      "optionsLang": "en",
      "options": [
-      "Dragan is a professor",
-      "Dragan studied history",
-      "Dragan needs the car"
+      "Nenad is a professor",
+      "Nenad needs the car",
+      "Nenad studied history"
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Šta da radim?",
      "translation": "What shall I do?",
      "options": [
@@ -396,7 +397,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Hoću da odustanem.",
      "translation": "I want to give up.",
      "options": [
@@ -466,8 +467,8 @@
       "Šta da radim?"
      ],
      "distractors": [
-      "dugu",
-      "poslušaj"
+      "autobusom",
+      "fotografija"
      ],
      "grammar": "advice-chunks"
     },
@@ -590,8 +591,8 @@
       "Trebalo bi da razgovaraš sa njom."
      ],
      "distractors": [
-      "svinjetinu",
-      "nisam"
+      "rešenje",
+      "autom"
      ],
      "grammar": "should"
     },
@@ -716,8 +717,8 @@
       "Na tvom mestu, ja bih pokušao ponovo."
      ],
      "distractors": [
-      "častim",
-      "bavim"
+      "komšija",
+      "čaj"
      ],
      "grammar": "should"
     },
@@ -840,8 +841,8 @@
       "Bolje da ne kažeš ništa."
      ],
      "distractors": [
-      "polazak",
-      "fine"
+      "odveo",
+      "saobraćaj"
      ],
      "grammar": "advice-chunks"
     },
@@ -964,8 +965,8 @@
       "Upozoravam te!"
      ],
      "distractors": [
-      "kriva",
-      "pare"
+      "kontrolu",
+      "programerka"
      ],
      "grammar": "advice-chunks"
     },
@@ -1087,8 +1088,8 @@
       "Hvala na savetu."
      ],
      "distractors": [
-      "izgubiš",
-      "poseban"
+      "dinara",
+      "seliš"
      ],
      "grammar": "advice-chunks"
     },
@@ -1134,14 +1135,14 @@
      ],
      "distractors": [
       "cross",
-      "gordana"
+      "lidija"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Hvala na savetu!",
      "translation": "Thanks for the advice!",
      "options": [
@@ -1294,7 +1295,7 @@
      "options": [
       "Bolje da ne kažeš ništa.",
       "Pokušaj da spavaš malo.",
-      "Nedostajala bi mi baka Desa."
+      "Nedostajala bi mi baba Duda."
      ]
     },
     {
@@ -1344,7 +1345,7 @@
      "options": [
       "Nije pametno da pričaš tako.",
       "Mama bi plakala svaki dan.",
-      "Nedostajala bi mi baka Desa."
+      "Nedostajala bi mi baba Duda."
      ]
     },
     {
@@ -1380,13 +1381,13 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Nedostajala bi mi baka Desa.",
-     "translation": "I'd miss granny Desa.",
+     "text": "Nedostajala bi mi baba Duda.",
+     "translation": "I'd miss granny Duda.",
      "answer": "pick",
      "options": [
-      "Nedostajala bi mi baka Desa.",
-      "Pokušaj ponovo.",
-      "Razgovarao sam sa profesorom."
+      "Imaš dve opcije: da ostaneš ili da odeš.",
+      "Nemoj da odustaneš!",
+      "Nedostajala bi mi baba Duda."
      ]
     },
     {
@@ -1619,8 +1620,8 @@
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Gordana se ljuti kad kasnimo.",
-     "translation": "Gordana gets cross when we're late.",
+     "text": "Lidija se ljuti kad kasnimo.",
+     "translation": "Lidija gets cross when we're late.",
      "answer": "type"
     },
     {
@@ -1631,7 +1632,7 @@
      "translation": "I'll talk to him tomorrow.",
      "answer": "pick",
      "options": [
-      "Nedostajala bi mi baka Desa.",
+      "Nedostajala bi mi baba Duda.",
       "Sutra ću da razgovaram sa njim.",
       "Na tvom mestu, ja bih pokušao ponovo."
      ]
@@ -1866,8 +1867,8 @@
      "id": "e10",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan se ljuti kad Nikola kasni.",
-     "translation": "Dragan gets cross when Nikola's late.",
+     "text": "Nenad se ljuti kad Tara kasni.",
+     "translation": "Nenad gets cross when Tara's late.",
      "answer": "type"
     }
    ]
@@ -1882,13 +1883,13 @@
      "id": "e1",
      "reviewed": false,
      "type": "listen",
-     "text": "Ne odustaj, Nikola!",
-     "translation": "Don't give up, Nikola!",
+     "text": "Ne odustaj, Tara!",
+     "translation": "Don't give up, Tara!",
      "answer": "pick",
      "options": [
-      "To nije pametno.",
-      "Učim za ispit.",
-      "Ne odustaj, Nikola!"
+      "Una me je pozvala na ručak.",
+      "Ne odustaj, Tara!",
+      "Odustani, nema šanse."
      ]
     },
     {
@@ -1928,7 +1929,7 @@
      "translation": "I've passed all my exams!",
      "answer": "pick",
      "options": [
-      "Nedostajala bi mi baka Desa.",
+      "Nedostajala bi mi baba Duda.",
       "Položio sam sve ispite!",
       "Nemamo drugu opciju."
      ]
@@ -1958,7 +1959,7 @@
   },
   {
    "id": "b1-19-l8",
-   "title": "Your turn: advise Nikola",
+   "title": "Your turn: advise Tara",
    "kind": "your-turn",
    "reviewed": false,
    "exercises": [
@@ -1969,8 +1970,8 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "nikola",
-       "line": "Pao sam na ispitu. Šta da radim?",
+       "speaker": "tara",
+       "line": "Pala sam na ispitu. Šta da radim?",
        "translation": "I failed the exam. What shall I do?",
        "replies": [
         {
@@ -1982,14 +1983,14 @@
          "next": "n2"
         },
         {
-         "text": "Pao sam na ispitu.",
+         "text": "Pala sam na ispitu.",
          "next": null,
-         "wrong": "That's Nikola's line. Give advice: *Na tvom mestu…*"
+         "wrong": "That's Tara's line. Give advice: *Na tvom mestu…*"
         }
        ]
       },
       "n2": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Mislim da ću da odustanem.",
        "translation": "I think I'll give up.",
        "replies": [
@@ -2009,7 +2010,7 @@
        ]
       },
       "n3": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Da kažem roditeljima?",
        "translation": "Shall I tell my parents?",
        "replies": [
@@ -2024,12 +2025,12 @@
         {
          "text": "Treba da kažem.",
          "next": null,
-         "wrong": "That's about you. To Nikola: *Trebalo bi da im kažeš.*"
+         "wrong": "That's about you. To Tara: *Trebalo bi da im kažeš.*"
         }
        ]
       },
       "n4": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Hvala na savetu, brate.",
        "translation": "Thanks for the advice, bro.",
        "replies": [
@@ -2044,12 +2045,12 @@
         {
          "text": "Hvala na savetu.",
          "next": null,
-         "wrong": "He's thanking you: *Nema na čemu!*"
+         "wrong": "She's thanking you: *Nema na čemu!*"
         }
        ]
       }
      },
-     "instruction": "Your turn: give Nikola advice"
+     "instruction": "Your turn: give Tara advice"
     },
     {
      "id": "e2",
@@ -2085,8 +2086,8 @@
       "Bolje da sačekaš."
      ],
      "distractors": [
-      "simpatična",
-      "navijaš"
+      "smetalo",
+      "ideja"
      ]
     },
     {
@@ -2198,8 +2199,8 @@
      },
      {
       "speaker": "you",
-      "text": "Nedostajala bi mi baka Desa, i njena rakija. I Vesna, malo.",
-      "translation": "I'd miss granny Desa, and her rakija. And Vesna, a bit."
+      "text": "Nedostajala bi mi baba Duda, i njena rakija. I Vesna, malo.",
+      "translation": "I'd miss granny Duda, and her rakija. And Vesna, a bit."
      },
      {
       "speaker": "una",
@@ -2231,11 +2232,11 @@
     "question": "Who would cry every day?",
     "optionsLang": "en",
     "options": [
+     "Una's mum",
      "Vesna",
-     "Desa",
-     "Una's mum"
+     "Duda"
     ],
-    "correct": 2
+    "correct": 0
    },
    {
     "id": "e3",
@@ -2245,10 +2246,10 @@
     "optionsLang": "en",
     "options": [
      "The traffic",
-     "Granny Desa and her rakija, and Vesna",
-     "Nothing"
+     "Nothing",
+     "Granny Duda and her rakija, and Vesna"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "e4",
@@ -2257,8 +2258,8 @@
     "question": "What do they decide?",
     "optionsLang": "en",
     "options": [
-     "They'll ask Gordana",
      "They'll move to Italy",
+     "They'll ask Lidija",
      "They're happy in Belgrade, for now"
     ],
     "correct": 2
@@ -2285,9 +2286,9 @@
     "line": "Šta bi ti nedostajalo?",
     "translation": "What would you miss?",
     "options": [
-     "Nedostajao bi mi baka Desa.",
-     "Nedostajala bi mi baka Desa.",
-     "Baka."
+     "Nedostajao bi mi baba Duda.",
+     "Nedostajala bi mi baba Duda.",
+     "Baba."
     ],
     "correct": 1
    },
@@ -2357,8 +2358,8 @@
      "Nedostajao bi mi Beograd."
     ],
     "distractors": [
-     "saobraćaj",
-     "kome"
+     "ulje",
+     "pravila"
     ]
    },
    {

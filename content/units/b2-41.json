@@ -4,7 +4,7 @@
  "section": 9,
  "title": "Utakmica",
  "titleEn": "Sport",
- "situation": "The derby. Dragan supports Zvezda, Nikola supports Partizan, and Alberto sits between them, holding the sunflower seeds and saying nothing.",
+ "situation": "The derby. Nenad supports Zvezda, Tara supports Partizan, and Alberto sits between them, holding the sunflower seeds and saying nothing.",
  "reviewed": false,
  "glossary": {
   "derbi": {
@@ -175,6 +175,10 @@
   "spasla": {
    "en": "saved (woman)",
    "vocab": "spasti"
+  },
+  "izjednačila": {
+   "en": "equalised (woman)",
+   "vocab": "izjednaciti"
   }
  },
  "glossaryEn": {
@@ -318,12 +322,12 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Faul! Sudija, jesi li slep?!",
        "translation": "Foul! Ref, are you blind?!"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Kakav faul, tata? Lepo ga je zagrlio!",
        "translation": "What foul, Dad? He gave him a nice hug!"
       },
@@ -333,7 +337,7 @@
        "translation": "Any sunflower seeds left?"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Penal! Bio je penal! Alberto, bio je penal?",
        "translation": "Penalty! That was a penalty! Alberto, was that a penalty?"
       },
@@ -343,12 +347,12 @@
        "translation": "I… didn't see. I was eating seeds."
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "On je za Partizan!",
        "translation": "He's for Partizan!"
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Ma kakvi, za Zvezdu!",
        "translation": "No way, for Zvezda!"
       },
@@ -358,22 +362,22 @@
        "translation": "I'm for the sunflower seeds."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "GOL! Gol! Ko je dao gol?",
        "translation": "GOAL! Goal! Who scored?"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Vaš golman… u svoj gol.",
        "translation": "Your goalkeeper… in his own goal."
       },
       {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "text": "Ne. Ne! Izjednačio je Partizan?!",
        "translation": "No. No! Partizan's equalised?!"
       },
       {
-       "speaker": "nikola",
+       "speaker": "tara",
        "text": "Jedan-jedan! Najlepši derbi!",
        "translation": "One-all! The most beautiful derby ever!"
       },
@@ -389,7 +393,7 @@
      "id": "e2",
      "reviewed": false,
      "type": "choice",
-     "question": "Which team does Dragan support?",
+     "question": "Which team does Nenad support?",
      "optionsLang": "en",
      "options": [
       "Zvezda",
@@ -428,7 +432,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Je l' bio penal?!",
      "translation": "Was that a penalty?!",
      "options": [
@@ -442,7 +446,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Za koga navijaš?",
      "translation": "Who do you support?",
      "options": [
@@ -517,8 +521,8 @@
       "Ko je dao gol?"
      ],
      "distractors": [
-      "obećavaš",
-      "pasta"
+      "izabrao",
+      "flašu"
      ],
      "grammar": "at-the-match"
     },
@@ -650,8 +654,8 @@
       "Dao je trojku na kraju!"
      ],
      "distractors": [
-      "odbiti",
-      "plaćaš"
+      "muzikom",
+      "položila"
      ],
      "grammar": "sport-results"
     },
@@ -704,7 +708,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
+     "speaker": "tara",
      "line": "Kakva trojka! Jesi li video?",
      "translation": "What a three-pointer! Did you see?",
      "options": [
@@ -782,8 +786,8 @@
       "Opet je pobedio u finalu!"
      ],
      "distractors": [
-      "crnu",
-      "daleko"
+      "upravo",
+      "učiti"
      ],
      "grammar": "sport-results"
     },
@@ -828,7 +832,7 @@
       "He was angry and smashed his racket."
      ],
      "distractors": [
-      "dragan",
+      "nenad",
       "best"
      ]
     },
@@ -836,13 +840,13 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Tiho, igra se finale!",
      "translation": "Quiet, it's the final!",
      "options": [
-      "Ko vodi, bako?",
-      "Tenis.",
-      "Ko vodim, bako?"
+      "Ko vodi, baba?",
+      "Ko vodim, baba?",
+      "Tenis."
      ],
      "correct": 0
     },
@@ -936,8 +940,8 @@
       "Rezultat je dva-dva."
      ],
      "distractors": [
-      "tamo",
-      "fleksibilno"
+      "lozinka",
+      "igraju"
      ]
     },
     {
@@ -980,7 +984,7 @@
      "translation": "Everybody's watching the coach.",
      "answer": "pick",
      "options": [
-      "Nikola je golman, a Miloš gleda.",
+      "Tara je golman, a Miloš gleda.",
       "Lopta kod golmana, brzo napred, gol!",
       "Svi gledaju trenera."
      ]
@@ -1030,8 +1034,8 @@
       "Sudija je slep!"
      ],
      "distractors": [
-      "prazne",
-      "okačio"
+      "autoput",
+      "drug"
      ],
      "grammar": "at-the-match"
     },
@@ -1084,7 +1088,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Bio je ofsajd!",
      "translation": "It was offside!",
      "options": [
@@ -1160,8 +1164,8 @@
       "Posle poraza tata ne priča ni sa kim."
      ],
      "distractors": [
-      "obećavaš",
-      "kvartalu"
+      "postao",
+      "ljuti"
      ],
      "grammar": "sport-results"
     },
@@ -1214,15 +1218,15 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Izgubili smo… Nemoj ništa da mi kažeš.",
      "translation": "We lost… Don't say anything to me.",
      "options": [
-      "Dobro, Dragane. Hoćete pivo?",
+      "Dobro, Nenade. Hoćeš pivo?",
       "Poraz.",
-      "Dobro, Dragane. Hoćeš pivo?"
+      "Dobro, Nenade. Hoćete pivo?"
      ],
-     "correct": 2
+     "correct": 0
     },
     {
      "id": "e7",
@@ -1405,7 +1409,7 @@
      "answer": "pick",
      "options": [
       "Papir i karton idu ovde.",
-      "Nikola je izjednačio, sad je dva-dva.",
+      "Tara je izjednačila, sad je dva-dva.",
       "Baci to u koš."
      ]
     },
@@ -1421,13 +1425,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola je izjednačio, sad je dva-dva.",
-     "translation": "Nikola's equalised, now it's two-all.",
+     "text": "Tara je izjednačila, sad je dva-dva.",
+     "translation": "Tara's equalised, now it's two-all.",
      "answer": "pick",
      "options": [
-      "Nikola je izjednačio, sad je dva-dva.",
-      "Pobedili smo za jedan koš.",
-      "Posle poraza tata ne priča ni sa kim."
+      "Tara je izjednačila, sad je dva-dva.",
+      "Rezultat je dva-dva.",
+      "Zaboravio sam reket kod kuće."
      ]
     },
     {
@@ -1488,7 +1492,7 @@
      "translation": "Look ahead when you're driving!",
      "answer": "pick",
      "options": [
-      "Dragan je veliki navijač.",
+      "Nenad je veliki navijač.",
       "Kraj utakmice! Pobeda!",
       "Gledaj napred kad voziš!"
      ]
@@ -1529,12 +1533,12 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Alberto, sedi pored mene! Evo ti dres!",
        "translation": "Alberto, sit by me! Here's a shirt for you!",
        "replies": [
         {
-         "text": "Hvala, Dragane! A gde su semenke?",
+         "text": "Hvala, Nenade! A gde su semenke?",
          "next": "n2"
         },
         {
@@ -1544,12 +1548,12 @@
         {
          "text": "Ja sam za Partizan!",
          "next": null,
-         "wrong": "On Dragan's sofa? Be careful. Ask for the seeds."
+         "wrong": "On Nenad's sofa? Be careful. Ask for the seeds."
         }
        ]
       },
       "n2": {
-       "speaker": "nikola",
+       "speaker": "tara",
        "line": "Faul! Alberto, je l' bio faul?",
        "translation": "Foul! Alberto, was that a foul?",
        "replies": [
@@ -1569,7 +1573,7 @@
        ]
       },
       "n3": {
-       "speaker": "dragan",
+       "speaker": "nenad",
        "line": "Penal! Kaži mu, Alberto!",
        "translation": "Penalty! Tell him, Alberto!",
        "replies": [
@@ -1582,14 +1586,14 @@
          "next": "n4"
         },
         {
-         "text": "Nikola je kriv!",
+         "text": "Tara je kriva!",
          "next": null,
          "wrong": "Now you've got a family derby. Escape with the beer!"
         }
        ]
       },
       "n4": {
-       "speaker": "gordana",
+       "speaker": "lidija",
        "line": "Kraj! Nerešeno! Ručak!",
        "translation": "It's over! A draw! Lunch!",
        "replies": [
@@ -1598,13 +1602,13 @@
          "next": null
         },
         {
-         "text": "Hvala ti, Gordana, spasla si me!",
+         "text": "Hvala ti, Lidija, spasla si me!",
          "next": null
         },
         {
          "text": "Produžetak!",
          "next": null,
-         "wrong": "Extra time? Gordana's roast is getting cold!"
+         "wrong": "Extra time? Lidija's roast is getting cold!"
         }
        ]
       }
@@ -1623,13 +1627,13 @@
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Kad je derbi, Dragan ne jede.",
-     "translation": "When it's the derby, Dragan doesn't eat.",
+     "text": "Kad je derbi, Nenad ne jede.",
+     "translation": "When it's the derby, Nenad doesn't eat.",
      "answer": "pick",
      "options": [
-      "Kad je derbi, Dragan ne jede.",
-      "Sudija je slep!",
-      "Gledaj napred kad voziš!"
+      "Dao je trojku na kraju!",
+      "Pobedili smo za jedan koš.",
+      "Kad je derbi, Nenad ne jede."
      ]
     },
     {
@@ -1665,13 +1669,13 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikola je golman, a Miloš gleda.",
-     "translation": "Nikola's the goalkeeper, and Miloš watches.",
+     "text": "Tara je golman, a Miloš gleda.",
+     "translation": "Tara's the goalkeeper, and Miloš watches.",
      "answer": "pick",
      "options": [
-      "Opet je pobedio u finalu!",
-      "Nikola je golman, a Miloš gleda.",
-      "Kupio sam karte za derbi."
+      "Tara je golman, a Miloš gleda.",
+      "Jedan poraz nije kraj sveta.",
+      "Slavimo pobedu do jutra!"
      ]
     },
     {
@@ -1699,8 +1703,8 @@
      "id": "e10",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan je veliki navijač.",
-     "translation": "Dragan's a big fan.",
+     "text": "Nenad je veliki navijač.",
+     "translation": "Nenad's a big fan.",
      "answer": "type"
     }
    ]

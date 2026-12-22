@@ -76,7 +76,7 @@ The long action is imperfective, the one that interrupts it is perfective:
 ## lesson A productive day [conversation]
 talk: You tell Una what you got done
 una: Ćao! Kako je bilo danas? = Hi! How was today?
-you: Odlično! Popravio sam mašinu za veš. = Great! I fixed the washing machine.
+you: Odlično! Popravio sam veš mašinu. = Great! I fixed the washing machine.
 una: Ti? Sam? Bravo! Jesi li uspeo i da prodaš bicikl? = You? On your own? Well done! Did you also manage to sell the bike?
 you: Jesam! Prodao sam ga za pet hiljada. = I did! I sold it for five thousand.
 una: A posao? Jesi li dobio odgovor? = And work? Did you get an answer?
@@ -168,7 +168,7 @@ match: mašina = machine; prodao = sold; promenio = changed; dobio = got
 ## lesson Your turn: what you got done [your-turn]
 roleplay: Your turn: tell Una about your day
 @n1 una: Kako je bilo danas? = How was today?
-+ Odlično! Popravio sam mašinu za veš. -> n2
++ Odlično! Popravio sam veš mašinu. -> n2
 + Super! Uradio sam sve. -> n2
 - Popravljao sam mašinu. :: You fixed it, it works: *popravio sam*.
 @n2 una: Jesi li uspeo da prodaš bicikl? = Did you manage to sell the bike?
@@ -184,7 +184,7 @@ roleplay: Your turn: tell Una about your day
 + Kako? Popraviću ga, ne brini. -> end
 - Pokvario sam ga. :: Una broke it, not you. Say *Popraviću ga*.
 
-say nikola: Šta je bilo sa autom? = What happened with the car? -> Pokvario se, ali sam ga popravio. | Pokvario je, ali sam popravio je. | Auto.
+say tara: Šta je bilo sa autom? = What happened with the car? -> Pokvario se, ali sam ga popravio. | Pokvario je, ali sam popravio je. | Auto.
 s type: Prodao sam stari telefon. = I sold my old phone.
 s tiles: Dobio sam poklon od Une. = I got a present from Una.
 s listen: Promenila je posao! = She's changed jobs!

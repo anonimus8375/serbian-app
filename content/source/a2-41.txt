@@ -8,6 +8,7 @@ prijatelje = friends (as object, plural)
 braća = brothers [n pl]
 braću = brothers (as object)
 uši = ears
+uha = ears (after 2, 3, 4): dva uha
 gradovi = towns, cities (plural)
 gradove = towns, cities (as object, plural)
 kolači = cakes (plural)
@@ -47,6 +48,7 @@ slike = photos, pictures (plural)
 pozvali = invited (plural) [v pf pozvati]
 odlične = excellent (feminine plural)
 hrana = food [n f]
+čuje ~ čuti = hears
 
 ## english
 friends (object) = prijatelje
@@ -78,7 +80,7 @@ Short masculine words often add **-ovi** (or **-evi** after *č, ć, j…*): *gr
 | *dete* | *deca* (object: *decu*)
 | *brat* | *braća* (object: *braću*)
 | *oko* | *oči*
-| *uvo* | *uši*
+| *uvo* | *uši* (but *dva uha*)
 Some words exist only in the plural:
 | | |
 | *kola* | car
@@ -98,12 +100,12 @@ you: Imam! Vesna nam donosi kolače. = I do! Vesna brings us cakes.
 luka: A ovo? Ko su deca? = And this? Who are the children?
 you: Deca od tetke Mire. Una ima mnogo rođaka. = Aunt Mira's children. Una has lots of cousins.
 luka: Ovo su kolači sa slave? = Are these the cakes from the slava?
-you: Jesu! Gordana pravi deset kolača. = They are! Gordana makes ten cakes.
+you: Jesu! Lidija pravi deset kolača. = They are! Lidija makes ten cakes.
 luka: Ovde ljudi stvarno vole hranu. = People here really love food.
 you: I kafu, i rakiju, i goste! = And coffee, and rakija, and guests!
 
-qe: Who brings cakes? -> Vesna | Gordana | Una
-qe: How many cakes does Gordana make? -> Ten | Five | Three
+qe: Who brings cakes? -> Vesna | Lidija | Una
+qe: How many cakes does Lidija make? -> Ten | Five | Three
 say luka: Ko su ovi ljudi? = Who are these people? -> Moji prijatelji. | Moje prijatelji. | Moji prijatelj.
 say luka: Imaš dobre komšije? = Do you have good neighbours? -> Imam, odlične su. | Imam, odličan je. | Komšije su.
 q: “These are my friends”: -> Ovo su moji prijatelji. | Ovo je moji prijatelji. | Ovo su moj prijatelji.
@@ -153,8 +155,8 @@ s listen: Ljudi su ljubazni ovde. = People are kind here.
 s pick: Imaš li braću? = Do you have brothers?
 s type: Deca spavaju. = The children are asleep.
 s tiles-en: Ima plave oči i velike uši. = He has blue eyes and big ears.
-say gordana: Imaš li braću i sestre? = Do you have brothers and sisters? -> Imam jednog brata, Luku. | Imam jedan brat, Luka. | Braća.
-s listen: Una ima samo jednog brata, Nikolu. = Una has only one brother, Nikola.
+say lidija: Imaš li braću i sestre? = Do you have brothers and sisters? -> Imam jednog brata, Luku. | Imam jedan brat, Luka. | Braća.
+s listen: Una ima samo jednu sestru, Taru. = Una has only one sister, Tara.
 s type-en: Volim decu. = I love children / I love kids
 match: braća = brothers; braću = brothers (object); uši = ears; volim decu = I love children
 
@@ -164,8 +166,8 @@ grammar: irregular-pl
 s listen: Vrata su otvorena. = The door is open.
 s pick: Gde su mi naočare? = Where are my glasses?
 s type: Nemam para. = I have no money.
-s tiles-en: Dragan čita novine svako jutro. = Dragan reads the newspaper every morning.
-say dragan: Gde su moje novine? = Where's my newspaper? -> Na stolu su. | Na stolu je. | Novine.
+s tiles-en: Nenad čita novine svako jutro. = Nenad reads the newspaper every morning.
+say nenad: Gde su moje novine? = Where's my newspaper? -> Na stolu su. | Na stolu je. | Novine.
 s listen: Unina kola su stara. = Una's car is old.
 s type-en: Gde su mi naočare? = Where are my glasses?
 match: novine = newspaper; kola = car; vrata = door; naočare = glasses
@@ -200,9 +202,11 @@ roleplay: Your turn: show Luka your photos
 + Tačno, i kafu i rakiju! -> end
 - Ljudi voli hranu. :: *Ljudi vole*.
 
-say nikola: Ko su tvoji prijatelji u Italiji? = Who are your friends in Italy? -> Stari prijatelji sa fakulteta. | Stare prijatelji sa fakulteta. | Prijatelj.
+say tara: Ko su tvoji prijatelji u Italiji? = Who are your friends in Italy? -> Stari prijatelji sa fakulteta. | Stare prijatelji sa fakulteta. | Prijatelj.
 s type: Kolači su na stolu. = The cakes are on the table.
-s tiles: Imam dve uši i dve ruke. = I have two ears and two hands.
+s tiles: Imam dva uha i dve ruke. = I have two ears and two hands.
+s listen: Ima dva uha, a ništa ne čuje! = He's got two ears, and he can't hear a thing!
+s pick: Pas ima dva uha i četiri noge. = A dog has two ears and four legs.
 s listen: Deca vole kolače. = Children love cakes.
 s type-en: Novine su na stolu. = The newspaper is on the table
 s pick: Gradovi u Srbiji nisu veliki. = Towns in Serbia aren't big.
@@ -244,7 +248,7 @@ s listen: Gledam stare slike. = I'm looking at old photos.
 s pick: Pošalji mi slike! = Send me the photos!
 s listen: Unini roditelji su super. = Una's parents are great.
 s pick: Unini prijatelji su super. = Una's friends are great.
-s listen: Dragan čita novine. = Dragan reads the newspaper.
+s listen: Nenad čita novine. = Nenad reads the newspaper.
 s pick: Ko čita knjigu? = Who's reading the book?
 s listen: Pozvali smo sve. = We invited everyone.
 s pick: Odlične su! = They're excellent!
@@ -252,7 +256,7 @@ s listen: Kolači su odlični! = The cakes are excellent!
 s pick: Koga ste pozvali? = Who did you invite?
 s listen: Deca spavaju do devet. = The children sleep until nine.
 s pick: Gde spavaju gosti? = Where are the guests sleeping?
-s listen: Gordana pravi velike kolače. = Gordana makes big cakes.
+s listen: Lidija pravi velike kolače. = Lidija makes big cakes.
 s pick: Hrana je odlična. = The food is excellent.
 s listen: Hrana i piće su na stolu. = The food and drinks are on the table.
 s pick: Jagode su odlične. = The strawberries are excellent.

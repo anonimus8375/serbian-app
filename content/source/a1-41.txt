@@ -162,7 +162,7 @@ match: leto = summer; zima = winter; proleće = spring; jesen = autumn; leti = i
 s tiles: Kakvo je vreme danas? = What's the weather like today?
 s listen: Baš je lep dan! = It's a really nice day!
 s pick: Opet pada kiša. = It's raining again.
-say dragan: Baš je hladno danas! = It's really cold today! -> Jeste, hladno je! | Jeste, hladan sam. | Danas je.
+say nenad: Baš je hladno danas! = It's really cold today! -> Jeste, hladno je! | Jeste, hladan sam. | Danas je.
 s type: Kakvo je vreme u Italiji? = What's the weather like in Italy?
 s tiles-en: Sutra je sunčano. = Tomorrow it's sunny.
 s listen: Leti je ovde kao rerna. = In summer it's like an oven here.
@@ -182,7 +182,7 @@ match: kišobran = umbrella; uzmi = take!; kaput = coat; jaknu = jacket (object)
 ## lesson Your turn: the weather [your-turn]
 roleplay: Your turn: going out on a cold day
 @n1 una: Gde ideš? Napolju pada kiša! = Where are you going? It's raining outside!
-+ U market. Uzimam kišobran. -> n2
++ U prodavnicu. Uzimam kišobran. -> n2
 + Idem u teretanu. -> n2
 - Pada kiša je. :: She asked where you're going.
 @n2 una: Koliko je stepeni, znaš? = Do you know how many degrees it is?
@@ -198,7 +198,7 @@ roleplay: Your turn: going out on a cold day
 + Uzimam i kišobran. -> end
 - Uzmi jaknu. :: She said it to you. Say *Važi, hvala!*
 
-say nikola: Kakvo je vreme u Italiji leti? = What's the weather like in Italy in summer? -> Jako je vruće. | Pada sneg. | Leti je vreme.
+say tara: Kakvo je vreme u Italiji leti? = What's the weather like in Italy in summer? -> Jako je vruće. | Pada sneg. | Leti je vreme.
 s type: Zimi je hladno, a leti vruće. = In winter it's cold, and in summer hot.
 s tiles: Pada sneg, a nemam kaput. = It's snowing, and I don't have a coat.
 s listen: Kakvo je vreme sutra? = What's the weather like tomorrow?

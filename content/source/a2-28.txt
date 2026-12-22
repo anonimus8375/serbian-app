@@ -1,6 +1,6 @@
 # a2-28 | Moram da idem | Must, can, should, allowed to
 section: 5
-situation: Luka wants to borrow Nikola's car to drive to Novi Sad: can he drive, is he allowed to, and does he have to be back tonight?
+situation: Luka wants to borrow Tara's car to drive to Novi Sad: can he drive, is he allowed to, and does he have to be back tonight?
 reviewed: no
 
 ## words
@@ -82,21 +82,21 @@ Careful, as in English:
 ! *Znaš li da voziš?* and *Umeš li da voziš?* both mean “Can you drive?” *Znati* is more common in speech.
 
 ## lesson Can I borrow the car? [conversation]
-talk: Luka wants to borrow Nikola's car
-luka: Nikola, mogu li da uzmem tvoj auto? Hoću da idem u Novi Sad. = Nikola, can I take your car? I want to go to Novi Sad.
-nikola: Znaš li da voziš? = Can you drive?
-luka: Naravno! Vozim deset godina. = Of course! I've been driving for ten years.
-nikola: Dobro. Ali moraš da vratiš auto do osam, imam obaveze. = OK. But you have to bring the car back by eight, I have things to do.
+talk: Luka wants to borrow Tara's car
+luka: Tara, mogu li da uzmem tvoj auto? Hoću da idem u Novi Sad. = Tara, can I take your car? I want to go to Novi Sad.
+tara: Znaš li da voziš? = Can you drive?
+luka: Naravno! Vozim već pet godina. = Of course! I've been driving for five years.
+tara: Dobro. Ali moraš da vratiš auto do osam, imam obaveze. = OK. But you have to bring the car back by eight, I have things to do.
 luka: Nema problema. A smem li da pušim u autu? = No problem. And am I allowed to smoke in the car?
-nikola: Ne smeš! Zabranjeno je. = You're not! It's forbidden.
+tara: Ne smeš! Zabranjeno je. = You're not! It's forbidden.
 you: Luka, ne moraš da ideš autom, ima i autobus. = Luka, you don't have to go by car, there's a bus too.
 luka: Znam, ali autom je bolje. = I know, but by car it's better.
-nikola: Treba da sipaš gorivo. Nema ga mnogo. = You should fill it up. There isn't much.
-luka: Važi, brate! = OK, bro!
+tara: Treba da sipaš gorivo. Nema ga mnogo. = You should fill it up. There isn't much.
+luka: Važi, Tara! = OK, Tara!
 
 qe: When does Luka have to bring the car back? -> By eight | Tomorrow | By midnight
 qe: Can Luka smoke in the car? -> No, it's forbidden | Yes | Only with the window open
-say nikola: Znaš li da voziš? = Can you drive? -> Znam, naravno! | Znaš, naravno! | Vozim li.
+say tara: Znaš li da voziš? = Can you drive? -> Znam, naravno! | Znaš, naravno! | Vozim li.
 say luka: Smem li da pušim? = Am I allowed to smoke? -> Ne smeš! | Ne moraš! | Smeš li.
 q: “You don't have to come” (it's OK either way): -> Ne moraš da dođeš. | Ne smeš da dođeš. | Ne možeš da dođeš.
 match: obaveza = obligation; zabranjeno = forbidden; dozvoljeno = allowed; moguće = possible; nemoguće = impossible
@@ -158,7 +158,7 @@ s listen: Umem da plivam. = I can swim.
 s pick: Ne znam da kuvam sarmu. = I can't cook sarma.
 s type: Umeš li da sviraš gitaru? = Can you play the guitar?
 s tiles-en: Luka zna da vozi. = Luka can drive.
-say nikola: Umeš li da plivaš? = Can you swim? -> Umem, naravno. | Umeš, naravno. | Plivam li.
+say tara: Umeš li da plivaš? = Can you swim? -> Umem, naravno. | Umeš, naravno. | Plivam li.
 s listen: Una zna da govori italijanski. = Una can speak Italian.
 s type-en: Znaš li da voziš? = Can you drive? / Do you know how to drive?
 match: umem = I know how to; umeš = you know how to; znaš li da voziš = can you drive?; voziš = you drive
@@ -176,20 +176,20 @@ s type-en: Ne moraš. = You don't have to / No need
 match: ne moraš = you don't have to; ne moram = I don't have to; nemoguće = impossible; dozvoljeno = allowed
 
 ## lesson Your turn: borrowing the car [your-turn]
-roleplay: Your turn: ask Nikola for his car
-@n1 nikola: Šta ti treba? = What do you need?
+roleplay: Your turn: ask Tara for her car
+@n1 tara: Šta ti treba? = What do you need?
 + Mogu li da uzmem tvoj auto? -> n2
 + Mogu li da vozim tvoj auto? -> n2
 - Moram tvoj auto. :: Ask politely: *Mogu li da uzmem tvoj auto?*
-@n2 nikola: Znaš li da voziš? = Can you drive?
+@n2 tara: Znaš li da voziš? = Can you drive?
 + Znam, naravno! -> n3
-+ Umem, vozim deset godina. -> n3
++ Umem, vozim već deset godina. -> n3
 - Smem da vozim. :: “Can” (know how to): *znam* or *umem*.
-@n3 nikola: Moraš da vratiš auto do osam. = You have to bring the car back by eight.
+@n3 tara: Moraš da vratiš auto do osam. = You have to bring the car back by eight.
 + Nema problema. -> n4
 + Važi, do osam. -> n4
 - Ne moram. :: He says you have to! Say *Nema problema*.
-@n4 nikola: I ne smeš da pušiš u autu! = And you mustn't smoke in the car!
+@n4 tara: I ne smeš da pušiš u autu! = And you mustn't smoke in the car!
 + Ne pušim, ne brini. -> end
 + Važi, neću. -> end
 - Ne moram da pušim. :: That means you don't *have to*. Say *Važi, neću*.
@@ -204,7 +204,7 @@ s listen: Ovde je pušenje zabranjeno? Da, zabranjeno je pušenje. = Is smoking 
 s pick: Imam previše obaveza. = I have too many things to do.
 s listen: Una mora da radi do sedam. = Una has to work until seven.
 s pick: Da li sme da pije? Ne sme, vozi! = Is he allowed to drink? He isn't, he's driving!
-s listen: Nikola ne sme da vozi posle piva. = Nikola isn't allowed to drive after beer.
+s listen: Tara ne sme da vozi posle piva. = Tara isn't allowed to drive after beer.
 s pick: Zabranjeno je pušenje u kafani? = Is smoking forbidden in the kafana?
 s listen: Ko sme da vozi? = Who's allowed to drive?
 s pick: Ne moraš da brineš. = You don't have to worry.

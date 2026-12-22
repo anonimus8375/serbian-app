@@ -4,7 +4,7 @@
  "section": 3,
  "title": "Da bi",
  "titleEn": "In order to: purpose",
- "situation": "Sunday lunch at granny Desa's in the village: she asks why you work so hard at Serbian, and you and Una tell her you're saving up for a big summer trip.",
+ "situation": "Sunday lunch at granny Duda's in the village: she asks why you work so hard at Serbian, and you and Una tell her you're saving up for a big summer trip.",
  "reviewed": false,
  "glossary": {
   "cilj": {
@@ -97,6 +97,10 @@
   "ćuti": {
    "en": "hush! be quiet!",
    "vocab": "cutati"
+  },
+  "pričate": {
+   "en": "you talk (Vi, plural)",
+   "vocab": "pricati"
   }
  },
  "glossaryEn": {
@@ -171,8 +175,8 @@
      ],
      "rows": [
       [
-       "*Učim da bih razumeo Desu.*",
-       "I'm studying so that I understand Desa."
+       "*Učim da bih razumeo Dudu.*",
+       "I'm studying so that I understand Duda."
       ],
       [
        "*Štedimo da bismo išli na put.*",
@@ -213,27 +217,27 @@
      "type": "conversation",
      "lines": [
       {
-       "speaker": "desa",
-       "text": "Sine, ti sad pričaš srpski bolje od Nikole! Zašto toliko učiš?",
-       "translation": "Son, you speak Serbian better than Nikola now! Why do you study so much?"
+       "speaker": "duda",
+       "text": "Sine, ti sad pričaš srpski bolje od Tare! Zašto toliko učiš?",
+       "translation": "Son, you speak Serbian better than Tara now! Why do you study so much?"
       },
       {
        "speaker": "you",
-       "text": "Iz dva razloga, bako. Učim da bih razgovarao sa Uninim roditeljima.",
+       "text": "Iz dva razloga, baba. Učim da bih razgovarao sa Uninim roditeljima.",
        "translation": "For two reasons, granny. I'm learning so I can talk to Una's parents."
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "A drugi razlog?",
        "translation": "And the other reason?"
       },
       {
        "speaker": "you",
-       "text": "Da razumem tebe! Ti pričaš brzo.",
+       "text": "Da razumem Vas! Vi pričate brzo.",
        "translation": "So I can understand you! You talk fast."
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Ja? Nikad! A kako učiš?",
        "translation": "Me? Never! And how do you study?"
       },
@@ -244,26 +248,26 @@
       },
       {
        "speaker": "una",
-       "text": "I štedimo, bako. Hoćemo da idemo u Grčku leti.",
+       "text": "I štedimo, baba. Hoćemo da idemo u Grčku leti.",
        "translation": "And we're saving, granny. We want to go to Greece in summer."
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Bravo, deco. A ja ću vam dati malo para za put.",
        "translation": "Well done, kids. And I'll give you a bit of money for the trip."
       },
       {
        "speaker": "una",
-       "text": "Ne, bako, nema potrebe!",
+       "text": "Ne, baba, nema potrebe!",
        "translation": "No, granny, there's no need!"
       },
       {
-       "speaker": "desa",
+       "speaker": "duda",
        "text": "Ćuti i jedi.",
        "translation": "Hush and eat."
       }
      ],
-     "instruction": "Desa asks why you're learning"
+     "instruction": "Duda asks why you're learning"
     },
     {
      "id": "e2",
@@ -272,11 +276,11 @@
      "question": "Why does Alberto study Serbian?",
      "optionsLang": "en",
      "options": [
-      "To talk to Una's parents and understand Desa",
-      "For an exam",
-      "For work"
+      "For work",
+      "To talk to Una's parents and understand Duda",
+      "For an exam"
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e3",
@@ -308,7 +312,7 @@
      "id": "e5",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Zašto toliko učiš?",
      "translation": "Why do you study so much?",
      "options": [
@@ -322,7 +326,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "desa",
+     "speaker": "duda",
      "line": "Kako učiš?",
      "translation": "How do you study?",
      "options": [
@@ -392,8 +396,8 @@
       "Došao sam da te vidim."
      ],
      "distractors": [
-      "uradila",
-      "rekla"
+      "kutije",
+      "minus"
      ],
      "grammar": "purpose"
     },
@@ -513,13 +517,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-sr",
-     "prompt": "I'm studying so that I understand Desa.",
+     "prompt": "I'm studying so that I understand Duda.",
      "accepted": [
-      "Učim da bih razumeo Desu."
+      "Učim da bih razumeo Dudu."
      ],
      "distractors": [
-      "stani",
-      "hrana"
+      "priliku",
+      "jedeš"
      ],
      "grammar": "da-bih"
     },
@@ -540,7 +544,7 @@
      "answer": "pick",
      "options": [
       "Iz dva razloga.",
-      "Razgovarao sam sa Draganom ceo sat.",
+      "Razgovarao sam sa Nenadom ceo sat.",
       "Govorim sporo da bi me razumeo."
      ]
     },
@@ -644,8 +648,8 @@
       "Učim srpski da razgovaram sa Unom."
      ],
      "distractors": [
-      "obećavaš",
-      "kesa"
+      "trećeg",
+      "verovatno"
      ],
      "grammar": "purpose"
     },
@@ -685,20 +689,20 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Razgovarao sam sa Draganom ceo sat.",
+     "prompt": "Razgovarao sam sa Nenadom ceo sat.",
      "accepted": [
-      "I talked with Dragan for a whole hour."
+      "I talked with Nenad for a whole hour."
      ],
      "distractors": [
-      "any",
-      "holiday"
+      "give",
+      "here"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Zašto učiš srpski?",
      "translation": "Why are you learning Serbian?",
      "options": [
@@ -768,8 +772,8 @@
       "Moj cilj je da pričam tečno."
      ],
      "distractors": [
-      "zadovoljna",
-      "grad"
+      "četvrtak",
+      "udala"
      ],
      "grammar": "purpose"
     },
@@ -789,7 +793,7 @@
      "translation": "I'll do my best.",
      "answer": "pick",
      "options": [
-      "Jeste li razgovarali sa Nikolom?",
+      "Jeste li razgovarali sa Tarom?",
       "Potrudiću se.",
       "Napredak je spor, ali siguran."
      ]
@@ -892,8 +896,8 @@
       "Štedimo da bismo išli u Grčku."
      ],
      "distractors": [
-      "sanjam",
-      "otvoriću"
+      "ranac",
+      "izbor"
      ],
      "grammar": "da-bih"
     },
@@ -1016,8 +1020,8 @@
       "Iz dva razloga."
      ],
      "distractors": [
-      "prva",
-      "završi"
+      "bih",
+      "spor"
      ],
      "grammar": "purpose"
     },
@@ -1498,8 +1502,8 @@
      "id": "e14",
      "reviewed": false,
      "type": "listen",
-     "text": "Jeste li razgovarali sa Nikolom?",
-     "translation": "Have you talked to Nikola?",
+     "text": "Jeste li razgovarali sa Tarom?",
+     "translation": "Have you talked to Tara?",
      "answer": "type"
     }
    ]
@@ -1517,7 +1521,7 @@
      "start": "n1",
      "nodes": {
       "n1": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Zašto toliko učiš srpski?",
        "translation": "Why do you study Serbian so much?",
        "replies": [
@@ -1526,7 +1530,7 @@
          "next": "n2"
         },
         {
-         "text": "Iz dva razloga, bako.",
+         "text": "Iz dva razloga, baba.",
          "next": "n2"
         },
         {
@@ -1537,7 +1541,7 @@
        ]
       },
       "n2": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "A kako učiš?",
        "translation": "And how do you study?",
        "replies": [
@@ -1558,7 +1562,7 @@
       },
       "n3": {
        "speaker": "una",
-       "line": "I štedimo za Grčku, bako.",
+       "line": "I štedimo za Grčku, baba.",
        "translation": "And we're saving for Greece, granny.",
        "replies": [
         {
@@ -1577,33 +1581,33 @@
        ]
       },
       "n4": {
-       "speaker": "desa",
+       "speaker": "duda",
        "line": "Daću vam malo para!",
        "translation": "I'll give you a bit of money!",
        "replies": [
         {
-         "text": "Hvala, bako, ali nema potrebe!",
+         "text": "Hvala, baba, ali nema potrebe!",
          "next": null
         },
         {
-         "text": "Hvala, bako, sami ćemo.",
+         "text": "Hvala, baba, sami ćemo.",
          "next": null
         },
         {
          "text": "Daj više!",
          "next": null,
-         "wrong": "Not very polite with granny! *Hvala, bako, ali nema potrebe.*"
+         "wrong": "Not very polite with granny! *Hvala, baba, ali nema potrebe.*"
         }
        ]
       }
      },
-     "instruction": "Your turn: tell Desa why you study"
+     "instruction": "Your turn: tell Duda why you study"
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Zašto si ustao tako rano?",
      "translation": "Why did you get up so early?",
      "options": [
@@ -1633,8 +1637,8 @@
       "Zvala sam da ti kažem nešto lepo."
      ],
      "distractors": [
-      "izlaza",
-      "starija"
+      "potrebno",
+      "magla"
      ]
     },
     {

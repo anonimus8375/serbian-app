@@ -52,21 +52,21 @@ An indirect question is softer than a direct one:
 | *Ne znam da li da idem.* | I don't know whether to go.
 
 ## lesson Something's going on [conversation]
-talk: You ask Nikola what's happening
-you: Nikola, znaš li možda šta Una sprema? = Nikola, do you happen to know what Una's planning?
-nikola: Ne znam o čemu pričaš. = I don't know what you're talking about.
+talk: You ask Tara what's happening
+you: Tara, znaš li možda šta Una sprema? = Tara, do you happen to know what Una's planning?
+tara: Ne znam o čemu pričaš. = I don't know what you're talking about.
 you: Stalno priča na telefonu i šapuće. A Marko me je pitao da li sam slobodan u subotu. = She's always on the phone, whispering. And Marko asked me whether I'm free on Saturday.
-nikola: Možda samo hoće da idete na pivo. = Maybe he just wants you to go for a beer.
-you: Možda. Ali zašto je Gordana pitala koju tortu volim? = Maybe. But why did Gordana ask what cake I like?
-nikola: Ne znam ko ti je šta pitao. Ja ništa ne znam! = I don't know who asked you what. I don't know anything!
+tara: Možda samo hoće da idete na pivo. = Maybe he just wants you to go for a beer.
+you: Možda. Ali zašto je Lidija pitala koju tortu volim? = Maybe. But why did Lidija ask what cake I like?
+tara: Ne znam ko ti je šta pitao. Ja ništa ne znam! = I don't know who asked you what. I don't know anything!
 you: Ti uvek znaš sve. Pitam se da li je ovo za moj rođendan. = You always know everything. I wonder whether this is for my birthday.
-nikola: Ćuti, ništa nisam rekao! = Hush, I didn't say anything!
+tara: Ćuti, ništa nisam rekla! = Hush, I didn't say anything!
 you: Nisi, ali sad znam. = You didn't, but now I know.
 
 qe: What did Marko ask Alberto? -> Whether he's free on Saturday | Whether he likes cake | Where Una is
-qe: What did Gordana ask? -> What cake he likes | When his birthday is | Whether he's ill
-qe: What does Alberto suspect? -> A surprise for his birthday | Una is ill | Nikola is moving
-say nikola: O čemu pričaš? = What are you talking about? -> Pitam se šta Una sprema. | Pitam se šta Una sprema juče. | Una.
+qe: What did Lidija ask? -> What cake he likes | When his birthday is | Whether he's ill
+qe: What does Alberto suspect? -> A surprise for his birthday | Una is ill | Tara is moving
+say tara: O čemu pričaš? = What are you talking about? -> Pitam se šta Una sprema. | Pitam se šta Una sprema juče. | Una.
 say marko: Da li si slobodan u subotu? = Are you free on Saturday? -> Mislim da jesam. Zašto pitaš? | Mislim da si. Zašto pitaš? | Subota.
 fill: Pitao je ___ sam slobodan. = He asked whether I was free. -> da li | ako | što
 match: saznam = I find out; proverim = I check; tajna = secret; zbunjen = confused; čudan = strange
@@ -80,7 +80,7 @@ fill: Pitala me je ___ hoću kafu. = She asked me whether I wanted a coffee. -> 
 hint: Yes/no question: *da li*.
 s type: Pitao je da li dolaziš. = He asked whether you're coming.
 s tiles-en: Pitaj ga da li ima vremena. = Ask him whether he's got time.
-s listen: Gordana je pitala da li jedemo dovoljno. = Gordana asked whether we were eating enough.
+s listen: Lidija je pitala da li jedemo dovoljno. = Lidija asked whether we were eating enough.
 s type-en: Pitao je da li dolaziš. = He asked whether you're coming / He asked if you're coming
 match: saznam = I find out; saznao = found out (m); otkrio = discovered (m); otkrijem = I discover
 
@@ -139,31 +139,31 @@ s listen: Saznao sam šta Una sprema! = I've found out what Una's planning!
 s pick: Kako si otkrio? = How did you find out?
 s type: Saznao sam sve. = I've found out everything.
 s tiles-en: To je tajna, ne govori ništa. = It's a secret, don't say anything.
-say una: Kako si saznao? = How did you find out? -> Nikola nije ništa rekao, stvarno! | Nikola nisam ništa rekao, stvarno! | Tajna.
+say una: Kako si saznao? = How did you find out? -> Tara nije ništa rekla, stvarno! | Tara nisam ništa rekla, stvarno! | Tajna.
 s listen: Moram da proverim da li je sve spremno. = I've got to check whether everything's ready.
 s type-en: Saznao sam sve. = I've found out everything / I found out everything
 match: saznam = I find out; otkrijem = I discover; proverim = I check; tajnu = secret (object)
 
 ## lesson Your turn: what's going on? [your-turn]
-roleplay: Your turn: question Nikola
-@n1 nikola: Šta je bilo? = What's up?
+roleplay: Your turn: question Tara
+@n1 tara: Šta je bilo? = What's up?
 + Znaš li možda šta Una sprema? -> n2
 + Pitam se šta se dešava. -> n2
 - Šta Una sprema znaš? :: Word order: *Znaš li šta Una sprema?*
-@n2 nikola: Ne znam o čemu pričaš. = I don't know what you're talking about.
+@n2 tara: Ne znam o čemu pričaš. = I don't know what you're talking about.
 + Marko me je pitao da li sam slobodan u subotu. -> n3
-+ Gordana je pitala koju tortu volim. -> n3
++ Lidija je pitala koju tortu volim. -> n3
 - Marko me je pitao ako sam slobodan. :: Whether: *da li*, not *ako*.
-@n3 nikola: Možda samo hoće da idete na pivo. = Maybe he just wants you to go for a beer.
+@n3 tara: Možda samo hoće da idete na pivo. = Maybe he just wants you to go for a beer.
 + Možda. Ali pitam se da li je to za moj rođendan. -> n4
 + Ne verujem. Ti znaš nešto! -> n4
 - Pitam se da li je bio za moj rođendan. :: Keep the tense: *da li je to za moj rođendan*.
-@n4 nikola: Ništa nisam rekao! = I didn't say anything!
+@n4 tara: Ništa nisam rekla! = I didn't say anything!
 + Nisi, ali sad znam. -> end
 + Dobro, dobro, neću više da pitam. -> end
-- Nisam rekao ništa. :: That's Nikola's line. You: *Nisi, ali sad znam.*
+- Nisam rekla ništa. :: That's Tara's line. You: *Nisi, ali sad znam.*
 
-say gordana: Koju tortu voliš? = What cake do you like? -> Volim čokoladnu. Zašto pitate? | Volim čokoladnu. Zašto pitaš? | Torta.
+say lidija: Koju tortu voliš? = What cake do you like? -> Volim čokoladnu. Zašto pitate? | Volim čokoladnu. Zašto pitaš? | Torta.
 s type: Ne znam ko je to. = I don't know who that is.
 s tiles: Pitala je da li dolazimo. = She asked whether we're coming.
 s listen: Znaš li možda kad počinje utakmica? = Do you happen to know when the match starts?
@@ -181,7 +181,7 @@ s listen: Čudan je ovaj dan. = This day's strange.
 s pick: Danas si nekako čudan. = You're somehow strange today.
 s listen: To je naša tajna. = That's our secret.
 s pick: Ne znam da li mogu da čuvam tajnu. = I don't know whether I can keep a secret.
-s listen: Nikola nikad ne čuva tajnu. = Nikola never keeps a secret.
+s listen: Tara nikad ne čuva tajnu. = Tara never keeps a secret.
 s pick: Šta se dešava ovde? = What's going on here?
 s listen: Informacija je dobra. = The information's good.
 s pick: Treba mi još jedna informacija. = I need one more piece of information.
@@ -189,7 +189,7 @@ s listen: Hvala na informaciji, mnogo ste mi pomogli. = Thanks for the informati
 s pick: Napravila je čokoladnu tortu. = She made a chocolate cake.
 s pick: Hvala Vam na informaciji. = Thank you for the information.
 s listen: Čuvam tvoju tajnu. = I'm keeping your secret.
-s pick: Baka čuva kokoške. = Granny keeps hens.
+s pick: Baba čuva kokoške. = Granny keeps hens.
 s listen: Una nešto šapuće na telefonu. = Una's whispering something on the phone.
 s pick: Zašto šapuće? = Why is she whispering?
 s listen: Volim čokoladnu tortu. = I love chocolate cake.

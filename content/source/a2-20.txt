@@ -179,7 +179,7 @@ roleplay: Your turn: tell Una the forecast
 + Ni ja! Videćemo. -> end
 - Verujem prognozi. :: You could, but say *Videćemo!*
 
-say gordana: Kakvo će biti vreme na moru? = What will the weather be like at the seaside? -> Biće sunčano. | Biće sunce je. | Bilo sunčano.
+say lidija: Kakvo će biti vreme na moru? = What will the weather be like at the seaside? -> Biće sunčano. | Biće sunce je. | Bilo sunčano.
 s type: Noću će biti hladno. = At night it'll be cold.
 s tiles: Prognoza kaže da će padati kiša. = The forecast says it'll rain.
 s listen: Magla je na putu. = There's fog on the road.
@@ -199,21 +199,21 @@ s pick: Noću je bilo minus dva. = At night it was minus two.
 s listen: Sutra će biti sparno. = Tomorrow it'll be muggy.
 
 ## story Planovi za leto
-talk: Summer plans: Gordana asks about your holiday
-gordana: Kada idete na more? = When are you going to the seaside?
+talk: Summer plans: Lidija asks about your holiday
+lidija: Kada idete na more? = When are you going to the seaside?
 you: Sutra ujutru! Idemo autom u Grčku. = Tomorrow morning! We're going to Greece by car.
-gordana: Koliko ćete ostati? = How long will you stay?
+lidija: Koliko ćete ostati? = How long will you stay?
 una: Nedelju dana. Luka dolazi sa nama. = A week. Luka is coming with us.
-gordana: Lepo! Gde ćete spavati? = Lovely! Where will you sleep?
+lidija: Lepo! Gde ćete spavati? = Lovely! Where will you sleep?
 una: Rezervisala sam apartman blizu plaže. = I've booked an apartment near the beach.
-gordana: A vreme? = And the weather?
+lidija: A vreme? = And the weather?
 you: Prema prognozi, biće sunčano ceo dan. = According to the forecast, it'll be sunny all day.
-gordana: Uzmite kremu za sunčanje! I javite se kad stignete. = Take sun cream! And let me know when you arrive.
+lidija: Uzmite kremu za sunčanje! I javite se kad stignete. = Take sun cream! And let me know when you arrive.
 you: Hoćemo, obećavam! A posle toga, dolazimo na ručak. = We will, I promise! And after that, we're coming for lunch.
-gordana: Dogovoreno! Srećan put, deco! = Deal! Have a good trip, kids!
+lidija: Dogovoreno! Srećan put, deco! = Deal! Have a good trip, kids!
 
 qe: How are they going to Greece? -> By car | By plane | By bus
-qe: Who's coming with them? -> Luka | Nikola | Marko
-qe: What does Gordana ask them to do? -> Let her know when they arrive | Bring her a present | Call every day
-say gordana: Koliko ćete ostati? = How long will you stay? -> Nedelju dana. | Nedelja dana. | Ostaćemo je.
-say gordana: Javite se kad stignete! = Let me know when you arrive! -> Hoćemo, obećavam! | Hoćete, obećavam! | Kad stignete.
+qe: Who's coming with them? -> Luka | Tara | Marko
+qe: What does Lidija ask them to do? -> Let her know when they arrive | Bring her a present | Call every day
+say lidija: Koliko ćete ostati? = How long will you stay? -> Nedelju dana. | Nedelja dana. | Ostaćemo je.
+say lidija: Javite se kad stignete! = Let me know when you arrive! -> Hoćemo, obećavam! | Hoćete, obećavam! | Kad stignete.

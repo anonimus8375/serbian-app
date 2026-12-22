@@ -32,8 +32,8 @@
   "markova": {
    "en": "Marko's (feminine thing)"
   },
-  "nikolin": {
-   "en": "Nikola's (masculine thing)"
+  "tarin": {
+   "en": "Tara's (masculine thing)"
   },
   "mamin": {
    "en": "Mum's (masculine thing)"
@@ -77,7 +77,7 @@
   "tatine": {
    "en": "Dad's (plural things: tatine naočare)"
   },
-  "bakin": {
+  "babin": {
    "en": "Granny's (masculine thing)"
   },
   "mislim": {
@@ -112,7 +112,7 @@
   "whose phone is this": "čiji je ovo telefon",
   "una's": "Unin / Unina",
   "marko's": "Markov / Markova",
-  "nikola's": "Nikolin",
+  "tara's": "Tarin",
   "mum's": "mamin / mamina",
   "dad's": "tatin",
   "glasses": "naočare",
@@ -199,9 +199,9 @@
        "*Markova jakna*"
       ],
       [
-       "Nikola",
-       "*Nikolin punjač*",
-       "*Nikolina torba*"
+       "Luka",
+       "*Lukin punjač*",
+       "*Lukina torba*"
       ],
       [
        "mama",
@@ -217,7 +217,7 @@
     },
     {
      "type": "tip",
-     "text": "*Nikolina* can also be a girl's name: context tells you."
+     "text": "It works for men's names in *-a* too: *Luka* → *Lukin*, just like *Tara* → *Tarin*."
     }
    ]
   },
@@ -436,8 +436,8 @@
       "Čiji je ovo telefon?"
      ],
      "distractors": [
-      "gosti",
-      "gotovinom"
+      "ličiš",
+      "dedu"
      ],
      "grammar": "whose"
     },
@@ -561,8 +561,8 @@
       "Ovo je Unin telefon."
      ],
      "distractors": [
-      "simpatičan",
-      "pospana"
+      "zaljubio",
+      "sprema"
      ],
      "grammar": "possessive-adj"
     },
@@ -675,7 +675,7 @@
   },
   {
    "id": "a2-11-l4",
-   "title": "Marko's, Nikola's",
+   "title": "Marko's, Tara's",
    "kind": "parts",
    "reviewed": false,
    "exercises": [
@@ -689,8 +689,8 @@
       "To je Markov punjač."
      ],
      "distractors": [
-      "kasno",
-      "lako"
+      "kafe",
+      "probao"
      ],
      "grammar": "possessive-adj"
     },
@@ -698,8 +698,8 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikolin telefon je na stolu.",
-     "translation": "Nikola's phone is on the table.",
+     "text": "Tarin telefon je na stolu.",
+     "translation": "Tara's phone is on the table.",
      "answer": "type"
     },
     {
@@ -712,7 +712,7 @@
      "options": [
       "To je Markov punjač.",
       "Markova jakna je crna.",
-      "Bakin burek je najbolji!"
+      "Babin burek je najbolji!"
      ]
     },
     {
@@ -723,11 +723,11 @@
      "line": "Čiji je ovo kišobran?",
      "translation": "Whose umbrella is this?",
      "options": [
-      "Nikolina.",
-      "Nikolin.",
-      "Nikola je."
+      "Tarina.",
+      "Tara je.",
+      "Tarin."
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e5",
@@ -744,13 +744,13 @@
      "reviewed": false,
      "type": "tiles",
      "direction": "to-en",
-     "prompt": "Nikolin punjač ne radi.",
+     "prompt": "Tarin punjač ne radi.",
      "accepted": [
-      "Nikola's charger doesn't work."
+      "Tara's charger doesn't work."
      ],
      "distractors": [
-      "coffee",
-      "forgot"
+      "beer",
+      "these"
      ]
     },
     {
@@ -785,8 +785,8 @@
        "Marko's (f)"
       ],
       [
-       "Nikolin",
-       "Nikola's (m)"
+       "Tarin",
+       "Tara's (m)"
       ],
       [
        "naočare",
@@ -812,8 +812,8 @@
       "Ovo je jakna mog brata."
      ],
      "distractors": [
-      "sestra",
-      "bicikl"
+      "otac",
+      "jeli"
      ],
      "grammar": "gen-owner"
     },
@@ -866,7 +866,7 @@
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "gordana",
+     "speaker": "lidija",
      "line": "Čiji je ovo auto?",
      "translation": "Whose car is this?",
      "options": [
@@ -904,7 +904,7 @@
        "my (m, gen.)"
       ],
       [
-       "bakin",
+       "babin",
        "Granny's (m)"
       ],
       [
@@ -935,29 +935,29 @@
       "Moj budući tast!"
      ],
      "distractors": [
-      "sreća",
-      "mogu"
+      "piletina",
+      "pica"
      ]
     },
     {
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Dragan je Unin tata.",
-     "translation": "Dragan is Una's dad.",
+     "text": "Nenad je Unin tata.",
+     "translation": "Nenad is Una's dad.",
      "answer": "type"
     },
     {
      "id": "e3",
      "reviewed": false,
      "type": "listen",
-     "text": "Gordana je moja buduća tašta?",
-     "translation": "Is Gordana my future mother-in-law?",
+     "text": "Lidija je moja buduća tašta?",
+     "translation": "Is Lidija my future mother-in-law?",
      "answer": "pick",
      "options": [
-      "Nikolin punjač je u torbi.",
-      "Čiji je ovo telefon?",
-      "Gordana je moja buduća tašta?"
+      "Lidija je moja buduća tašta?",
+      "Telefon je u torbi.",
+      "Ana je Markova devojka."
      ]
     },
     {
@@ -996,7 +996,7 @@
      "id": "e7",
      "reviewed": false,
      "type": "choice",
-     "question": "Gordana calls Alberto:",
+     "question": "Lidija calls Alberto:",
      "optionsLang": "sr",
      "options": [
       "tast",
@@ -1057,8 +1057,8 @@
       "Neko je zaboravio naočare."
      ],
      "distractors": [
-      "duga",
-      "jeftin"
+      "keš",
+      "gledamo"
      ]
     },
     {
@@ -1079,7 +1079,7 @@
      "options": [
       "Ovo su tatine naočare.",
       "Una, moja buduća žena!",
-      "Bakin burek je odličan."
+      "Babin burek je odličan."
      ]
     },
     {
@@ -1137,7 +1137,7 @@
      "answer": "pick",
      "options": [
       "Ovo je moje pivo!",
-      "Bakin kolač je na stolu.",
+      "Babin kolač je na stolu.",
       "Neko je pojeo moju tortu!"
      ]
     },
@@ -1174,7 +1174,7 @@
      "id": "e1",
      "reviewed": false,
      "type": "listen",
-     "text": "Bakin burek je najbolji!",
+     "text": "Babin burek je najbolji!",
      "translation": "Granny's burek is the best!",
      "answer": "type"
     },
@@ -1188,7 +1188,7 @@
      "options": [
       "Ovo je najbolji dan!",
       "Ona je naša snaja.",
-      "Dragan je Unin tata."
+      "Nenad je Unin tata."
      ]
     },
     {
@@ -1203,20 +1203,20 @@
      "id": "e4",
      "reviewed": false,
      "type": "listen",
-     "text": "Bakin kolač je na stolu.",
+     "text": "Babin kolač je na stolu.",
      "translation": "Granny's cake is on the table.",
      "answer": "pick",
      "options": [
-      "Bakin kolač je na stolu.",
-      "Gordana je moja buduća tašta?",
-      "Markova devojka je Ana."
+      "Babin kolač je na stolu.",
+      "Babin burek je najbolji!",
+      "Ovo je najbolji dan!"
      ]
     },
     {
      "id": "e5",
      "reviewed": false,
      "type": "listen",
-     "text": "Bakin burek je odličan.",
+     "text": "Babin burek je odličan.",
      "translation": "Granny's burek is excellent.",
      "answer": "type"
     },
@@ -1406,8 +1406,8 @@
       "Mamina sarma je najbolja."
      ],
      "distractors": [
-      "deca",
-      "zelena"
+      "tri",
+      "polako"
      ]
     },
     {
@@ -1432,21 +1432,21 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "Nikolin punjač je u torbi.",
-     "translation": "Nikola's charger is in the bag.",
+     "text": "Tarin punjač je u torbi.",
+     "translation": "Tara's charger is in the bag.",
      "answer": "pick",
      "options": [
-      "Nikolin punjač je u torbi.",
-      "Una je najbolja!",
-      "Čiji je ovo telefon?"
+      "Ovo je Unin telefon.",
+      "Tarin punjač je u torbi.",
+      "Unina mama je Lidija."
      ]
     },
     {
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Unina mama je Gordana.",
-     "translation": "Una's mum is Gordana.",
+     "text": "Unina mama je Lidija.",
+     "translation": "Una's mum is Lidija.",
      "answer": "type"
     },
     {

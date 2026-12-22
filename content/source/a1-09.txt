@@ -67,21 +67,21 @@ Both are normal; in relaxed speech people often just use rising intonation: *Gov
 
 ## lesson Speak Serbian to me! [conversation]
 talk: At the party: everyone switches to English
-nikola: Govoriš li engleski? = Do you speak English?
+tara: Govoriš li engleski? = Do you speak English?
 you: Da, ali pričaj sa mnom na srpskom, molim te. = Yes, but talk to me in Serbian, please.
-nikola: Stvarno? Govoriš srpski? = Really? You speak Serbian?
+tara: Stvarno? Govoriš srpski? = Really? You speak Serbian?
 you: Govorim malo srpski. Učim. = I speak a little Serbian. I'm learning.
-nikola: Tvoj srpski je odličan! = Your Serbian is excellent!
+tara: Tvoj srpski je odličan! = Your Serbian is excellent!
 you: Ma, ne baš. = Oh, not really.
 ana: Ja govorim nemački i srpski. = I speak German and Serbian.
 you: A ja govorim italijanski, engleski i španski. = And I speak Italian, English and Spanish.
-nikola: Bravo! Tečno? = Bravo! Fluently?
+tara: Bravo! Tečno? = Bravo! Fluently?
 you: Da, tečno. A srpski malo. = Yes, fluently. And Serbian a little.
 
-qe: What does Alberto ask Nikola? -> To talk to him in Serbian | To speak English | To speak slowly
+qe: What does Alberto ask Tara? -> To talk to him in Serbian | To speak English | To speak slowly
 qe: Which languages does Ana speak? -> German and Serbian | Italian and English | Spanish
-say nikola: Govoriš li engleski? = Do you speak English? -> Da, ali pričaj sa mnom na srpskom. | Ne razumem. | Zovem se Alberto.
-say nikola: Tvoj srpski je odličan! = Your Serbian is excellent! -> Ma, ne baš. | Odličan sam. | Nema na čemu.
+say tara: Govoriš li engleski? = Do you speak English? -> Da, ali pričaj sa mnom na srpskom. | Ne razumem. | Zovem se Alberto.
+say tara: Tvoj srpski je odličan! = Your Serbian is excellent! -> Ma, ne baš. | Odličan sam. | Nema na čemu.
 q: “I speak a little Serbian”: -> Govorim malo srpski. | Govoriš malo srpski. | Učim malo srpski.
 match: jezik = language; tečno = fluently; stvarno = really; ne baš = not really; govorim = I speak
 
@@ -138,7 +138,7 @@ match: pričam = I talk; pričaš = you talk; priča = she talks; pričaj sa mno
 ## lesson Learning Serbian [parts]
 s tiles: Učim srpski jezik. = I'm learning the Serbian language.
 s listen: Srpski je težak? Ne baš. = Is Serbian hard? Not really.
-say nikola: Stvarno govoriš srpski? = Do you really speak Serbian? -> Malo. Učim. | Govoriš srpski. | Iz Italije.
+say tara: Stvarno govoriš srpski? = Do you really speak Serbian? -> Malo. Učim. | Govoriš srpski. | Iz Italije.
 s pick: Ma, ne baš. = Oh, not really.
 s type: Stvarno? = Really?
 s tiles-en: Moj jezik je italijanski. = My language is Italian.
@@ -159,19 +159,19 @@ s type-en: Znaš li srpski? = Do you know Serbian? / Do you speak Serbian?
 
 ## lesson Your turn: speak Serbian! [your-turn]
 roleplay: Your turn: keep the party in Serbian
-@n1 nikola: Govoriš li engleski? = Do you speak English?
+@n1 tara: Govoriš li engleski? = Do you speak English?
 + Da, ali pričaj sa mnom na srpskom, molim te. -> n2
 + Govorim, ali pričaj sa mnom na srpskom. -> n2
 - Ne govoriš engleski. :: You're talking about yourself: *govorim*.
-@n2 nikola: Stvarno? Govoriš srpski? = Really? You speak Serbian?
+@n2 tara: Stvarno? Govoriš srpski? = Really? You speak Serbian?
 + Govorim malo. Učim. -> n3
 + Malo srpski, ali učim. -> n3
 - Govorim tečno srpski. :: Not yet! Say *malo*.
-@n3 nikola: Tvoj srpski je odličan! = Your Serbian is excellent!
+@n3 tara: Tvoj srpski je odličan! = Your Serbian is excellent!
 + Ma, ne baš. Hvala! -> n4
 + Hvala! -> n4
 - Nema na čemu. :: He paid you a compliment: say *Hvala* or *Ma, ne baš*.
-@n4 nikola: Koje jezike govoriš? = Which languages do you speak?
+@n4 tara: Koje jezike govoriš? = Which languages do you speak?
 + Italijanski, engleski i španski. -> end
 + Govorim italijanski, engleski i malo srpski. -> end
 - Italija i Srbija. :: Those are countries. Languages: *italijanski, engleski, španski*.

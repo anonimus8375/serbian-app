@@ -231,21 +231,21 @@ s pick: Pijem tabletu pre jela. = I take a tablet before meals.
 s pick: Zakaži termin za mene. = Book an appointment for me.
 s listen: Bio sam bolestan cele nedelje. = I was ill all week.
 
-## story Ručak kod Gordane
-talk: Sunday lunch at Gordana's, after your cold
-gordana: Alberto, sine! Kako si? Una kaže da si bio bolestan. = Alberto, son! How are you? Una says you were ill.
+## story Ručak kod Lidije
+talk: Sunday lunch at Lidija's, after your cold
+lidija: Alberto, sine! Kako si? Una kaže da si bio bolestan. = Alberto, son! How are you? Una says you were ill.
 you: Bolje sam, hvala. Bio sam prehlađen cele nedelje. = I'm better, thanks. I had a cold all week.
-gordana: Sedi, sedi. Jedi supu, to je najbolji lek! = Sit down, sit down. Eat some soup, it's the best medicine!
-dragan: I malo rakije, to je lek! = And a bit of rakija, that's medicine!
+lidija: Sedi, sedi. Jedi supu, to je najbolji lek! = Sit down, sit down. Eat some soup, it's the best medicine!
+nenad: I malo rakije, to je lek! = And a bit of rakija, that's medicine!
 una: Tata, nemoj! Pije tablete. = Dad, don't! He's taking tablets.
-you: Hvala, Dragane, ali ne smem. Lekar je rekao: bez rakije. = Thanks, Dragan, but I'm not allowed. The doctor said: no rakija.
-dragan: Ma, šta lekar zna! = Oh, what does a doctor know!
-gordana: Dragane! Alberto, jesi li naučio da praviš sarmu? = Dragan! Alberto, have you learned to make sarma?
+you: Hvala, Nenade, ali ne smem. Lekar je rekao: bez rakije. = Thanks, Nenad, but I'm not allowed. The doctor said: no rakija.
+nenad: Ma, šta lekar zna! = Oh, what does a doctor know!
+lidija: Nenade! Alberto, jesi li naučio da praviš sarmu? = Nenad! Alberto, have you learned to make sarma?
 you: Jesam! Una kaže da je kao Vaša. = I have! Una says it's like yours.
-gordana: Kao moja? Videćemo! = Like mine? We'll see!
+lidija: Kao moja? Videćemo! = Like mine? We'll see!
 
-qe: What does Gordana say is the best medicine? -> Soup | Rakija | Tea
+qe: What does Lidija say is the best medicine? -> Soup | Rakija | Tea
 qe: Why can't Alberto drink rakija? -> He's taking tablets | He doesn't like it | He's driving
-qe: How good is Alberto's sarma, says Una? -> Like Gordana's | Better than Gordana's | Terrible
-say dragan: Malo rakije? = A bit of rakija? -> Hvala, ali ne smem. | Hvala, ali ne moram. | Rakija je.
-say gordana: Kako si? = How are you? -> Bolje sam, hvala. | Dobar sam, hvala. | Kako sam.
+qe: How good is Alberto's sarma, says Una? -> Like Lidija's | Better than Lidija's | Terrible
+say nenad: Malo rakije? = A bit of rakija? -> Hvala, ali ne smem. | Hvala, ali ne moram. | Rakija je.
+say lidija: Kako si? = How are you? -> Bolje sam, hvala. | Dobar sam, hvala. | Kako sam.

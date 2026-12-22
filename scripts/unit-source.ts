@@ -262,6 +262,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
       const m = line.match(/^(.*?) = (.*?)(?:\s*\[([^\]]+)\])?$/);
       if (!m) throw new SourceError(`line ${n}: expected "word = meaning [pos gender]"`);
       const [, left, en, tags] = m;
+      if (en.includes('[')) throw new SourceError(`line ${n}: put the [part of speech] at the end of the line`);
       // "šumu ~ šuma = forest (object)" is another form of a word already in the vocabulary.
       const [word, base] = left.split(' ~ ').map((x) => x.trim());
       const key = glossKey(word);

@@ -88,8 +88,8 @@
   "tvoje": {
    "en": "your (informal, neuter words)"
   },
-  "nikola": {
-   "en": "Nikola (Una's brother)"
+  "tara": {
+   "en": "Tara (Una's sister)"
   }
  },
  "glossaryEn": {
@@ -332,8 +332,8 @@
       },
       {
        "speaker": "una",
-       "text": "To je Nikola.",
-       "translation": "That's Nikola."
+       "text": "To je Tara.",
+       "translation": "That's Tara."
       },
       {
        "speaker": "you",
@@ -365,11 +365,11 @@
      "question": "Who is the child in the photo?",
      "optionsLang": "en",
      "options": [
-      "Alberto",
+      "Tara",
       "Marko",
-      "Nikola"
+      "Alberto"
      ],
-     "correct": 2
+     "correct": 0
     },
     {
      "id": "e3",
@@ -1068,12 +1068,12 @@
      "line": "Da li je to Marko?",
      "translation": "Is that Marko?",
      "options": [
-      "Jeste, to je Ana.",
       "Hvala lepo.",
-      "Nije, to je Nikola."
+      "Nije, to je Tara.",
+      "Jeste, to je Ana."
      ],
-     "correct": 2,
-     "note": "The photo shows Nikola, not Marko."
+     "correct": 1,
+     "note": "The photo shows Tara, not Marko."
     },
     {
      "id": "e6",
@@ -1191,7 +1191,7 @@
      "id": "e3",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "dragan",
+     "speaker": "nenad",
      "line": "Ti učiš srpski?",
      "translation": "You're learning Serbian?",
      "options": [
@@ -1227,13 +1227,13 @@
      "id": "e6",
      "reviewed": false,
      "type": "listen",
-     "text": "Vidi, to je Nikola!",
-     "translation": "Look, that's Nikola!",
+     "text": "Vidi, to je Tara!",
+     "translation": "Look, that's Tara!",
      "answer": "pick",
      "options": [
-      "Vidi, to je Nikola!",
-      "To je tvoja slika?",
-      "Jeste."
+      "Šta je ono?",
+      "Šta je to?",
+      "Vidi, to je Tara!"
      ]
     },
     {
@@ -1310,8 +1310,8 @@
       },
       "n2": {
        "speaker": "una",
-       "line": "To je Nikola.",
-       "translation": "That's Nikola.",
+       "line": "To je Tara.",
+       "translation": "That's Tara.",
        "replies": [
         {
          "text": "A ko je ova žena?",
@@ -1426,7 +1426,7 @@
      "answer": "pick",
      "options": [
       "Ko je ova žena?",
-      "Vidi, to je Nikola!",
+      "Vidi, to je Tara!",
       "Ko je taj čovek?"
      ]
     },
@@ -1519,18 +1519,18 @@
      },
      {
       "speaker": "you",
-      "text": "Ništa posebno. Ko je ovaj momak?",
-      "translation": "Nothing special. Who is this guy?"
+      "text": "Ništa posebno. Ko je ova devojka?",
+      "translation": "Nothing special. Who is this girl?"
      },
      {
       "speaker": "marko",
-      "text": "To je Nikola.",
-      "translation": "That's Nikola."
+      "text": "To je Tara.",
+      "translation": "That's Tara."
      },
      {
-      "speaker": "nikola",
-      "text": "Zdravo! Ja sam Nikola. Kako se zoveš?",
-      "translation": "Hi! I'm Nikola. What's your name?"
+      "speaker": "tara",
+      "text": "Zdravo! Ja sam Tara. Kako se zoveš?",
+      "translation": "Hi! I'm Tara. What's your name?"
      },
      {
       "speaker": "you",
@@ -1538,7 +1538,7 @@
       "translation": "My name is Alberto. Nice to meet you."
      },
      {
-      "speaker": "nikola",
+      "speaker": "tara",
       "text": "I meni! Ti učiš srpski?",
       "translation": "Me too! You're learning Serbian?"
      },
@@ -1548,7 +1548,7 @@
       "translation": "Yes, a little. Slowly, please!"
      },
      {
-      "speaker": "nikola",
+      "speaker": "tara",
       "text": "Izvini! Razumeš?",
       "translation": "Sorry! Do you understand?"
      },
@@ -1584,12 +1584,12 @@
     "id": "e2",
     "reviewed": false,
     "type": "choice",
-    "question": "Who is Nikola?",
+    "question": "Who is Tara?",
     "optionsLang": "en",
     "options": [
-     "Una's father",
-     "A guy Alberto meets at the party",
-     "The waiter"
+     "The waiter",
+     "A girl Alberto meets at the party",
+     "Una's father"
     ],
     "correct": 1
    },
@@ -1610,7 +1610,7 @@
     "id": "e4",
     "reviewed": false,
     "type": "choice",
-    "question": "What does Alberto ask Nikola to do?",
+    "question": "What does Alberto ask Tara to do?",
     "optionsLang": "sr",
     "options": [
      "Polako, molim te!",
@@ -1626,17 +1626,17 @@
     "question": "Whose phone is it?",
     "optionsLang": "en",
     "options": [
+     "Tara's",
      "Una's",
-     "Alberto's",
-     "Nikola's"
+     "Alberto's"
     ],
-    "correct": 1
+    "correct": 2
    },
    {
     "id": "e6",
     "reviewed": false,
     "type": "dialogue",
-    "speaker": "nikola",
+    "speaker": "tara",
     "line": "Razumeš?",
     "translation": "Do you understand?",
     "options": [

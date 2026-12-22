@@ -142,7 +142,7 @@ export function validateContent(files: ContentFiles, opts: { minUses?: number } 
       speakers.add(c.id);
     }
   }
-  // Proper names need no hint ("Una", "Baka Desa" → "baka" is a word, though).
+  // Proper names need no hint ("Una", "Baba Duda" → "baba" is a word, though).
   const names = chars.success
     ? chars.data.filter((c) => !c.role).flatMap((c) => glossKey(c.name).split(' ').slice(-1))
     : [];

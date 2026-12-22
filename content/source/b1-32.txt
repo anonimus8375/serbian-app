@@ -1,6 +1,6 @@
 # b1-32 | Po meni… | Giving opinions
 section: 6
-situation: Sunday lunch: Dragan asks whether you and Una should rent or buy, and everyone at the table has an opinion, including you.
+situation: Sunday lunch: Nenad asks whether you and Una should rent or buy, and everyone at the table has an opinion, including you.
 reviewed: no
 
 ## words
@@ -64,22 +64,22 @@ From mild to strong:
 
 ## lesson Rent or buy? [conversation]
 talk: Opinions at Sunday lunch
-dragan: Pa, šta mislite, da li da kupite stan ili da iznajmljujete? = So, what do you think, should you buy a flat or rent?
+nenad: Pa, šta mislite, da li da kupite stan ili da iznajmljujete? = So, what do you think, should you buy a flat or rent?
 una: Po meni, kirija je bacanje para. = In my view, rent is money down the drain.
-gordana: Ali kredit je veliki rizik, Una. = But a mortgage is a big risk, Una.
-dragan: Alberto, kakav je tvoj stav? = Alberto, what's your view?
+lidija: Ali kredit je veliki rizik, Una. = But a mortgage is a big risk, Una.
+nenad: Alberto, kakav je tvoj stav? = Alberto, what's your view?
 you: Čini mi se da je za sada bolje da iznajmljujemo. = It seems to me that for now it's better to rent.
-dragan: Zašto? = Why?
+nenad: Zašto? = Why?
 you: Zato što ne znamo gde ćemo raditi za pet godina. = Because we don't know where we'll be working in five years.
-gordana: To je činjenica. = That's a fact.
+lidija: To je činjenica. = That's a fact.
 una: Ali ja sam ubeđena da se kupovina isplati. = But I'm convinced that buying pays off.
 you: Znaš šta? Predomislio sam se. Una je u pravu. = You know what? I've changed my mind. Una's right.
-dragan: Pametan momak! = Smart lad!
+nenad: Pametan momak! = Smart lad!
 
 qe: What does Una think of rent? -> It's money down the drain | It's a good idea | It's cheap
-qe: Why does Alberto first prefer renting? -> They don't know where they'll work in five years | Rent is cheap | Gordana told him
-qe: What happens in the end? -> Alberto changes his mind | Una changes her mind | Dragan gets angry
-say dragan: Kakav je tvoj stav? = What's your view? -> Čini mi se da je bolje da iznajmljujemo. | Čini ti se da je bolje da iznajmljujemo. | Stav.
+qe: Why does Alberto first prefer renting? -> They don't know where they'll work in five years | Rent is cheap | Lidija told him
+qe: What happens in the end? -> Alberto changes his mind | Una changes her mind | Nenad gets angry
+say nenad: Kakav je tvoj stav? = What's your view? -> Čini mi se da je bolje da iznajmljujemo. | Čini ti se da je bolje da iznajmljujemo. | Stav.
 say una: Šta ti misliš? = What do you think? -> Po meni, ti si u pravu. | Po tebi, ti si u pravu. | Mislim.
 fill: ___ sam se. = I've changed my mind. -> Predomislio | Predomislila | Mislim
 match: stav = view; istina = truth; laž = lie; činjenica = fact; kredit = mortgage
@@ -102,7 +102,7 @@ grammar: opinions
 s listen: Po meni, Beograd je najlepši grad. = In my view, Belgrade is the most beautiful city.
 s pick: Smatram da je to pošteno. = I think that's fair.
 s type: Po meni, to je greška. = In my view, it's a mistake.
-s tiles-en: Dragan smatra da je stara muzika bolja. = Dragan thinks old music is better.
+s tiles-en: Nenad smatra da je stara muzika bolja. = Nenad thinks old music is better.
 say marko: Koji je najbolji film? = What's the best film? -> Po meni, Ko to tamo peva. | Po tebi, Ko to tamo peva. | Film.
 s listen: Po Uni, ja uvek kasnim. = According to Una, I'm always late.
 s type-en: Po meni. = In my view / In my opinion
@@ -127,7 +127,7 @@ s listen: Kakav je tvoj stav o tome? = What's your position on that?
 s pick: Kako ti se čini? = How does it seem to you?
 s type: Šta ti misliš? = What do you think?
 s tiles-en: Šta misle tvoji roditelji? = What do your parents think?
-say gordana: Šta ti misliš, Alberto? = What do you think, Alberto? -> Mislim da je Una u pravu. | Misliš da je Una u pravu. | Mislim.
+say lidija: Šta ti misliš, Alberto? = What do you think, Alberto? -> Mislim da je Una u pravu. | Misliš da je Una u pravu. | Mislim.
 s listen: Šta ti kažeš? = What do you say?
 s type-en: Šta Vi mislite? = What do you think? / What's your opinion?
 match: smatraš = you consider; stav = view; činjenica = fact; predomislila = changed her mind
@@ -139,7 +139,7 @@ s listen: Una je ubeđena da će uspeti. = Una's convinced she'll succeed.
 s pick: Nisam siguran, ali mislim da da. = I'm not sure, but I think so.
 s type: Ubeđen sam. = I'm convinced.
 s tiles-en: To je činjenica, nije mišljenje. = That's a fact, not an opinion.
-say dragan: Siguran si? = Are you sure? -> Potpuno sam ubeđen. | Potpuno si ubeđen. | Siguran.
+say nenad: Siguran si? = Are you sure? -> Potpuno sam ubeđen. | Potpuno si ubeđen. | Siguran.
 s listen: To je laž! = That's a lie!
 s type-en: Ubeđen sam. = I'm convinced / I'm sure
 match: ubeđen = convinced (m); ubeđena = convinced (f); činjenica = fact; laž = lie
@@ -158,11 +158,11 @@ match: predomislio = changed his mind; predomislila = changed her mind; isplati 
 
 ## lesson Your turn: rent or buy? [your-turn]
 roleplay: Your turn: give your opinion at lunch
-@n1 dragan: Da li da kupite stan ili da iznajmljujete? = Should you buy a flat or rent?
+@n1 nenad: Da li da kupite stan ili da iznajmljujete? = Should you buy a flat or rent?
 + Čini mi se da je za sada bolje da iznajmljujemo. -> n2
 + Po meni, bolje je da kupimo. -> n2
 - Po tebi, bolje je da kupimo. :: Your opinion: *po meni*.
-@n2 gordana: Kredit je veliki rizik. = A mortgage is a big risk.
+@n2 lidija: Kredit je veliki rizik. = A mortgage is a big risk.
 + To je činjenica. -> n3
 + Mislim da se ipak isplati. -> n3
 - Mislim da je rizik. :: Fine, but say something: *To je činjenica.*
@@ -170,9 +170,9 @@ roleplay: Your turn: give your opinion at lunch
 + Znaš šta? Predomislio sam se. -> n4
 + Možda si u pravu. -> n4
 - Predomislila sam se. :: You're a man: *predomislio sam se*.
-@n4 dragan: Pametan momak! = Smart lad!
+@n4 nenad: Pametan momak! = Smart lad!
 + Hvala! Una je uvek u pravu. -> end
-+ Hvala, Dragane. -> end
++ Hvala, Nenade. -> end
 - Pametna devojka! :: He means you: *Hvala!*
 
 say jelena: Šta misliš o Beogradu? = What do you think of Belgrade? -> Po meni, to je najlepši grad. | Po tebi, to je najlepši grad. | Beograd.
@@ -187,11 +187,11 @@ s listen: Imaju kredit za stan. = They've got a mortgage for the flat.
 s pick: Bez kredita ne možemo da kupimo stan. = Without a mortgage we can't buy a flat.
 s listen: Ne isplati se. = It's not worth it.
 s pick: Smatraš li da je skupo? = Do you think it's expensive?
-s listen: Gordana smatra da treba da se venčamo. = Gordana thinks we should get married.
+s listen: Lidija smatra da treba da se venčamo. = Lidija thinks we should get married.
 s pick: Ubeđena sam da će doći. = I'm convinced she'll come.
 s listen: Predomislila se u poslednjem trenutku. = She changed her mind at the last moment.
 s pick: Una misli da treba da kupimo stan. = Una thinks we should buy a flat.
-s listen: Šta misle Gordana i Dragan? = What do Gordana and Dragan think?
+s listen: Šta misle Lidija i Nenad? = What do Lidija and Nenad think?
 s pick: Svi misle da sam lud. = Everyone thinks I'm crazy.
 s listen: Stigao sam u poslednjem trenutku. = I arrived at the last moment.
 s pick: Ne znamo još. = We don't know yet.

@@ -76,14 +76,14 @@ marko: A za mene jedno pivce. = And a nice beer for me.
 you: Kafica, pivce, sokić… Je l' kod vas sve malo? = Kafica, pivce, sokić… Is everything little here?
 marko: Samo račun nije mali. = Only the bill isn't little.
 ana: Kad ti majstor kaže da ima mali problemčić, pazi! = When a repairman tells you there's a "little problem", watch out!
-una: Moja baka tebe zove "zlato moje", a Nikolu samo "Nikola". = My granny calls you "zlato moje", and Nikola just "Nikola".
-you: Baka zna ko je zlato! = Granny knows who's golden!
+una: Moja baba tebe zove "zlato moje", a Taru samo "Tara". = My granny calls you "zlato moje", and Tara just "Tara".
+you: Baba zna ko je zlato! = Granny knows who's golden!
 konobar: Izvolite, jedna kafica! = Here you are, one coffee!
 you: Hvala, srećo! = Thanks, darling!
 una: Alberto! On je konobar, a ne tvoja devojka! = Alberto! He's the waiter, not your girlfriend!
 
 qe: What does "kafica" really mean? -> A nice coffee with company | A very small coffee | A cold coffee
-qe: Who does Granny call "zlato moje"? -> Alberto | Nikola | Marko
+qe: Who does Granny call "zlato moje"? -> Alberto | Tara | Marko
 qe: What was Alberto's mistake? -> He called the waiter "darling" | He ordered the wrong coffee | He didn't pay
 say ana: Hoćemo na kaficu? = Shall we go for a coffee? -> Može, idemo! | Može, idete! | Kafica.
 say una: Gde si, dušo? = Where are you, darling? -> Evo me, ljubavi! | Evo ga, ljubavi! | Dušo.
@@ -99,7 +99,7 @@ s pick: Hoćeš li sokić? = Do you want some juice?
 s type: Hoćemo na kaficu? = Shall we go for a coffee?
 s tiles-en: Kafica i kolačić, šta još treba? = Coffee and a biscuit, what else do you need?
 say marko: Jedno pivce? = A quick beer? -> Može jedno, ali samo jedno! | Može jedna, ali samo jedna! | Pivo.
-s listen: Bakina supica je najbolja! = Granny's soup is the best!
+s listen: Babina supica je najbolja! = Granny's soup is the best!
 s type-en: Hoćemo na kaficu? = Shall we go for a coffee? / Shall we go for coffee? / Shall we go for a little coffee?
 match: kaficu = coffee (nice, object); pivce = beer (nice); sokić = juice (nice); kolačić = little cake; supica = soup (nice)
 
@@ -111,7 +111,7 @@ s pick: To je mali gradić blizu mora. = It's a small town near the sea.
 s type: Imam poklončić za tebe. = I have a little present for you.
 s tiles-en: Naš stančić je mali, ali lep. = Our flat is small but nice.
 say jelena: Kako ti se čini moj stančić? = What do you think of my little flat? -> Mali je, ali baš lep! | Mala je, ali baš lepa! | Stan.
-s listen: Baka je napravila kolačiće. = Granny's made biscuits.
+s listen: Baba je napravila kolačiće. = Granny's made biscuits.
 s type-en: Imam poklončić za tebe. = I have a little present for you / I've got a little present for you / I have a little gift for you
 match: kućica = little house; gradić = small town; stančić = small flat; poklončić = little present
 
@@ -146,7 +146,7 @@ s listen: Jedi, sine, jedi, zlato! = Eat, dear, eat, sweetheart!
 s pick: Bakice, supica je odlična! = Granny, the soup's excellent!
 s type: Kako si, bakice? = How are you, Granny?
 s tiles-en: Mili moj, zašto ne jedeš? = My dear boy, why aren't you eating?
-say desa: Kad ćeš da mi dođeš, zlato? = When are you coming to see me, sweetheart? -> U nedelju, bakice! | U nedelju, zlato! | Baka.
+say duda: Kad ćeš da mi dođeš, zlato? = When are you coming to see me, sweetheart? -> U nedelju, bakice! | U nedelju, zlato! | Baba.
 s listen: Ponesi kolačiće za put. = Take some biscuits for the road.
 s type-en: Kako si, bakice? = How are you, Granny? / How are you, Grandma?
 match: bakice = granny! (warm); mili = dear (m); supica = soup (nice); kolačiće = biscuits (object)
@@ -165,19 +165,19 @@ match: minutić = just a minute; problemčić = little problem; nadimak = nickna
 
 ## lesson Your turn: coffee at Granny's [your-turn]
 roleplay: Your turn: sound like family
-@n1 desa: Zlato moje, stigao si! Hoćeš li nešto? = Sweetheart, you're here! Would you like something?
-+ Kako si, bakice? Može kafica! -> n2
+@n1 duda: Zlato moje, stigao si! Hoćeš li nešto? = Sweetheart, you're here! Would you like something?
++ Kako ste, bakice? Može kafica! -> n2
 + Može jedan sokić, bakice! -> n2
 - Može jedna sokić! :: *Sokić* stays masculine: *jedan sokić*.
-@n2 desa: Evo, i kolačiće sam napravila. = Here, I've made biscuits too.
-+ Bakice, ti si zlato! -> n3
-+ Divno! Imam i ja poklončić za tebe. -> n3
-- Bakice, ti si pivce! :: *Pivce* is a beer! She's *zlato*.
+@n2 duda: Evo, i kolačiće sam napravila. = Here, I've made biscuits too.
++ Bakice, Vi ste zlato! -> n3
++ Divno! Imam i ja poklončić za Vas. -> n3
+- Bakice, Vi ste pivce! :: *Pivce* is a beer! She's *zlato*.
 @n3 una: Gde si, dušo? Čekam te napolju! = Where are you, darling? I'm waiting for you outside!
 + Samo minutić, ljubavi! -> n4
-+ Kod bake sam, srećo. Pijem kaficu! -> n4
++ Kod babe sam, srećo. Pijem kaficu! -> n4
 - Samo minutić, gospođo! :: To Una: *ljubavi, dušo, srećo*.
-@n4 desa: Sunce moje, dođi mi opet! = My sunshine, come and see me again!
+@n4 duda: Sunce moje, dođi mi opet! = My sunshine, come and see me again!
 + Dolazim u nedelju, bakice! -> end
 + Hoću! Hvala, zlato moje! -> end
 - Hoću, zlato moja! :: *Zlato* is neuter: *zlato moje*.
@@ -188,7 +188,7 @@ s pick: Sokić za dete, molim. = A juice for the child, please.
 s listen: Ovaj kolačić je moj! = This biscuit's mine!
 s pick: Ispred kuće je mala kućica za psa. = In front of the house there's a little house for the dog.
 s listen: Volim ovaj gradić. = I love this little town.
-s pick: Ovaj poklončić je za Desu. = This little present is for Desa.
+s pick: Ovaj poklončić je za Dudu. = This little present is for Duda.
 s listen: Kupio sam poklončić za Unu. = I've bought a little present for Una.
 s pick: Imaš li minutić? = Have you got a minute?
 s listen: Mila, jesi li dobro? = Dear, are you all right?
@@ -196,7 +196,7 @@ s pick: Mili moj, dobro došao! = Welcome, my dear!
 s listen: Laku noć, pile moje. = Good night, my little one.
 s pick: Hajde, srećo, kasnimo! = Come on, darling, we're late!
 s listen: Ko drži zdravicu? = Who's giving the toast?
-s pick: Dragan uvek drži zdravicu. = Dragan always gives the toast.
+s pick: Nenad uvek drži zdravicu. = Nenad always gives the toast.
 s listen: Zašto drži telefon u ruci? = Why's he holding his phone?
 s listen: Napisao sam zdravicu. = I've written a toast.
 s pick: Mnogo smo naučili. = We've learned a lot.
@@ -212,27 +212,27 @@ s tiles: Bakice, volimo te! = Granny, we love you!
 ## story Slava kod Unine porodice
 talk: The nineteenth of December (the B1 final story)
 you: Srećna slava, domaćine! Srećna slava, domaćice! = Happy slava, host! Happy slava, hostess!
-gordana: Hvala, zlato! Uđite, prvo žito. = Thank you, sweetheart! Come in, first the žito.
-desa: Vidi ti njega! Kašiku, pa zdravlje. Kao pravi Srbin! = Look at him! A spoonful, then a wish for good health. Like a real Serb!
-dragan: Pre dve godine nije znao šta je sarma. = Two years ago he didn't know what sarma was.
+lidija: Hvala, zlato! Uđite, prvo žito. = Thank you, sweetheart! Come in, first the žito.
+duda: Vidi ti njega! Kašiku, pa zdravlje. Kao pravi Srbin! = Look at him! A spoonful, then a wish for good health. Like a real Serb!
+nenad: Pre dve godine nije znao šta je sarma. = Two years ago he didn't know what sarma was.
 you: Sad znam da je danas posna! = Now I know that today it's without meat!
-nikola: Marko i Ana dolaze za minutić. A gde je tvoj govor, kume? = Marko and Ana are coming in a minute. And where's your speech, kum?
-dragan: Tako je. Danas Alberto drži zdravicu. = That's right. Today Alberto's giving the toast.
+tara: Marko i Ana dolaze za minutić. A gde je tvoj govor, kume? = Marko and Ana are coming in a minute. And where's your speech, kum?
+nenad: Tako je. Danas Alberto drži zdravicu. = That's right. Today Alberto's giving the toast.
 una: Tata! Nisi mu rekao! = Dad! You didn't tell him!
 you: Nema veze, dušo. Dobro… Živeli domaćini! = Never mind, darling. All right… To the hosts!
 you: Kad sam došao, nisam znao ni reč. = When I came, I didn't know a word.
 you: Naučili ste me jezik, običaje i kako se jede za troje. = You taught me the language, the customs and how to eat for three.
 you: Ova porodica je sad i moja. Živeli! = This family is mine now too. Cheers!
-gordana: Dajte mi vode… Zlato moje! = Get me some water… My sweetheart!
-dragan: Živeli, sine. Sledeće godine kolač sečemo zajedno. = Cheers, son. Next year we're cutting the bread together.
+lidija: Dajte mi vode… Zlato moje! = Get me some water… My sweetheart!
+nenad: Živeli, sine. Sledeće godine kolač sečemo zajedno. = Cheers, son. Next year we're cutting the bread together.
 
 qe: What didn't Alberto know in advance? -> That he was giving the toast | That it was the slava | That Marko was coming
-qe: Why is the sarma without meat? -> It's during a fast | Desa's on a diet | Gordana forgot it
-qe: What does Dragan promise for next year? -> Alberto will cut the bread with him | Alberto will cook | They'll go to Italy
+qe: Why is the sarma without meat? -> It's during a fast | Duda's on a diet | Lidija forgot it
+qe: What does Nenad promise for next year? -> Alberto will cut the bread with him | Alberto will cook | They'll go to Italy
 qe: What does Alberto say about the family? -> It's his now too | It's too big | It's loud
-say gordana: Uđite, prvo žito! = Come in, first the žito! -> Hvala. Srećna slava, domaćice! | Hvala. Srećan slava, domaćice! | Žito.
-say dragan: Danas je zdravica tvoja. = Today the toast is yours. -> Ja? Dobro… Živeli domaćini! | Ja? Dobro… Živeli domaćina! | Zdravica.
-say dragan: Sledeće godine kolač sečemo zajedno. = Next year we're cutting the bread together. -> Hvala Vam, to mi mnogo znači. | Hvala Vam, to ti mnogo znači. | Kolač.
+say lidija: Uđite, prvo žito! = Come in, first the žito! -> Hvala. Srećna slava, domaćice! | Hvala. Srećan slava, domaćice! | Žito.
+say nenad: Danas je zdravica tvoja. = Today the toast is yours. -> Ja? Dobro… Živeli domaćini! | Ja? Dobro… Živeli domaćina! | Zdravica.
+say nenad: Sledeće godine kolač sečemo zajedno. = Next year we're cutting the bread together. -> Hvala Vam, to mi mnogo znači. | Hvala Vam, to ti mnogo znači. | Kolač.
 s listen: Kad sam došao, nisam znao ni reč. = When I came, I didn't know a word.
 s pick: Ova porodica je sad i moja. = This family is mine now too.
 s listen: Danas Alberto drži zdravicu. = Today Alberto's giving the toast.

@@ -1,6 +1,6 @@
 # b2-44 | Zdravstvo | Healthcare in depth
 section: 9
-situation: Alberto drops a box of old records on his hand. Three hours in casualty follow, with Dragan as his guide to the system.
+situation: Alberto drops a box of old records on his hand. Three hours in casualty follow, with Nenad as his guide to the system.
 reviewed: no
 
 ## words
@@ -105,24 +105,24 @@ privately = privatno
 
 ## lesson Three hours [conversation]
 talk: The waiting room in casualty
-dragan: Pokaži prst. Boli li mnogo? = Show me the finger. Does it hurt a lot?
+nenad: Pokaži prst. Boli li mnogo? = Show me the finger. Does it hurt a lot?
 you: Samo kad dišem. Koliko već čekamo? = Only when I breathe. How long have we been waiting?
-dragan: Tri sata. To je normalno za hitnu. Imaš li knjižicu? = Three hours. That's normal for casualty. Have you got your health card?
+nenad: Tri sata. To je normalno za hitnu. Imaš li knjižicu? = Three hours. That's normal for casualty. Have you got your health card?
 you: Imam, i osiguranje plaćam svaki mesec! = I have, and I pay my insurance every month!
 sluzbenica: Gospodine, sledeći ste. Šta se desilo? = Sir, you're next. What happened?
 you: Kutija sa pločama mi je pala na ruku. = A box of records fell on my hand.
-dragan: A moje ploče? Jesu li dobro? = And my records? Are they all right?
-you: Dragane… = Dragan…
+nenad: A moje ploče? Jesu li dobro? = And my records? Are they all right?
+you: Nenade… = Nenad…
 lekar: Rendgen kaže: prst je slomljen. Treba gips, tri nedelje. = The X-ray says the finger's broken. You need a cast for three weeks.
 you: Je l' treba operacija? = Do I need an operation?
 lekar: Ne. Samo jedna injekcija. = No. Just an injection.
-you: Injekcija? Dragane, drži me za drugu ruku! = An injection? Dragan, hold my other hand!
+you: Injekcija? Nenade, drži me za drugu ruku! = An injection? Nenad, hold my other hand!
 lekar: Brzo ćete se oporaviti. A kakve su to ploče bile? = You'll recover quickly. And what records were they?
 
 qe: How long did they wait? -> Three hours | Three weeks | Half an hour
 qe: What's the diagnosis? -> A broken finger | A broken arm | Only a bruise
-qe: What is Dragan relieved about? -> His records aren't broken | The hospital's near | It's free
-say gordana: Šta je rekao lekar? = What did the doctor say? -> Prst mi je slomljen. Tri nedelje gipsa. | Prst me je slomljen. Tri nedelje gipsa. | Bolnica.
+qe: What is Nenad relieved about? -> His records aren't broken | The hospital's near | It's free
+say lidija: Šta je rekao lekar? = What did the doctor say? -> Prst mi je slomljen. Tri nedelje gipsa. | Prst me je slomljen. Tri nedelje gipsa. | Bolnica.
 say sluzbenica: Imate li uput? = Do you have a referral? -> Imam, izvolite. I knjižica. | Imam, izvoli. I knjižica. | Red.
 fill: Treba mi uput za ___. = I need a referral to a specialist. -> specijalistu | specijalista | specijaliste
 hint: health-system
@@ -222,7 +222,7 @@ roleplay: Your turn: three weeks later, back at the doctor's
 s listen: Slomila sam nokat! = I've broken a nail!
 s pick: Boli me nokat na nozi. = My toenail hurts.
 s listen: Sara ima plavi nokat. = Sara has a blue nail.
-s pick: Bakina kičma ne voli kišu. = Granny's back doesn't like the rain.
+s pick: Babina kičma ne voli kišu. = Granny's back doesn't like the rain.
 s listen: Boli me kičma od te stolice. = That chair's given me a sore back.
 s pick: Diši, imaš zdrava pluća. = Breathe, you have healthy lungs.
 s listen: Imaš jaka pluća kao pevač! = You've got strong lungs, like a singer!

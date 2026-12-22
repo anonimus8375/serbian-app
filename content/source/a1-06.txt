@@ -27,7 +27,7 @@ stvar = thing [n f]
 tvoj = your (informal, masculine words) [pron]
 tvoja = your (informal, feminine words)
 tvoje = your (informal, neuter words)
-nikola = Nikola (Una's brother)
+tara = Tara (Una's sister)
 
 ## english
 who = ko
@@ -89,13 +89,13 @@ una: Vidi, slika! = Look, a photo!
 you: Ko je to? = Who is that?
 una: To je Marko, a ovo je Ana. = That's Marko, and this is Ana.
 you: A ko je ovo dete? = And who is this child?
-una: To je Nikola. = That's Nikola.
+una: To je Tara. = That's Tara.
 you: A šta je ovo? = And what's this?
 una: To je moj telefon! = That's my phone!
 you: Da li je ovo tvoja slika? = Is this your photo?
 una: Jeste! = Yes, it is!
 
-qe: Who is the child in the photo? -> Nikola | Marko | Alberto
+qe: Who is the child in the photo? -> Tara | Marko | Alberto
 q: How do you ask “Who is that?” -> Ko je to? | Šta je to? | Kako se zoveš?
 say una: Vidi, slika! = Look, a photo! -> Ko je to? | Hvala lepo. | Laku noć.
 say una: To je Marko. = That's Marko. -> A ko je ovo? | A šta je ovo? | Nije.
@@ -162,8 +162,8 @@ grammar: da-li
 s listen: Jeste. = Yes, it is.
 s pick: Nije. = No, it isn't.
 say ana: Da li je to tvoj telefon? = Is that your phone? -> Jeste. | Kako se zoveš? | Nema na čemu.
-say una: Da li je to Marko? = Is that Marko? -> Nije, to je Nikola. | Jeste, to je Ana. | Hvala lepo.
-note: The photo shows Nikola, not Marko.
+say una: Da li je to Marko? = Is that Marko? -> Nije, to je Tara. | Jeste, to je Ana. | Hvala lepo.
+note: The photo shows Tara, not Marko.
 fill: ___ li je to Ana? = Is that Ana? -> Da | Ne
 grammar: da-li
 s type: Da li je ovo tvoja slika? = Is this your photo?
@@ -174,10 +174,10 @@ match: da li je = is it…?; jeste = yes, it is; nije = no, it isn't; da = yes; 
 ## lesson Review: the first conversations [parts]
 say ana: Zdravo! Kako si? = Hi! How are you? -> Dobro sam, hvala. A ti? | Laku noć. | Zovem se Ana.
 say marko: Kako se zoveš? = What's your name? -> Zovem se Alberto. | Jeste. | Polako.
-say dragan: Ti učiš srpski? = You're learning Serbian? -> Da, malo. | Nije. | Vidimo se.
+say nenad: Ti učiš srpski? = You're learning Serbian? -> Da, malo. | Nije. | Vidimo se.
 say vesna: Dobro jutro! = Good morning! -> Dobro jutro! | Dobro veče! | Laku noć!
 s listen: Ko je ovaj čovek? || Ko je taj čovek? = Who is this man?
-s pick: Vidi, to je Nikola! = Look, that's Nikola!
+s pick: Vidi, to je Tara! = Look, that's Tara!
 s tiles: Izvini, ko je to? = Sorry, who is that?
 s type-en: Ne znam ko je to. = I don't know who that is / I don't know who it is
 qe: You didn't hear the name. You say: -> Molim? Ponovite, molim. | Jeste. | Nije loše.
@@ -188,7 +188,7 @@ roleplay: Your turn: look at Una's photos
 + Ko je to? -> n2
 + Ko je ovo? -> n2
 - Šta je to? :: There's a person in the photo: ask *Ko je to?*
-@n2 una: To je Nikola. = That's Nikola.
+@n2 una: To je Tara. = That's Tara.
 + A ko je ova žena? -> n3
 + A ko je ovo? -> n3
 - A šta je ovo dete? :: For people, ask *ko*, not *šta*.
@@ -218,21 +218,21 @@ ana: Zdravo, Alberto! Kako si? = Hi, Alberto! How are you?
 you: Dobro sam, hvala. A ti? = I'm fine, thanks. And you?
 ana: Onako. Malo sam umorna. = So-so. I'm a little tired.
 marko: Ćao! Šta ima? = Hi! What's up?
-you: Ništa posebno. Ko je ovaj momak? = Nothing special. Who is this guy?
-marko: To je Nikola. = That's Nikola.
-nikola: Zdravo! Ja sam Nikola. Kako se zoveš? = Hi! I'm Nikola. What's your name?
+you: Ništa posebno. Ko je ova devojka? = Nothing special. Who is this girl?
+marko: To je Tara. = That's Tara.
+tara: Zdravo! Ja sam Tara. Kako se zoveš? = Hi! I'm Tara. What's your name?
 you: Zovem se Alberto. Drago mi je. = My name is Alberto. Nice to meet you.
-nikola: I meni! Ti učiš srpski? = Me too! You're learning Serbian?
+tara: I meni! Ti učiš srpski? = Me too! You're learning Serbian?
 you: Da, malo. Polako, molim te! = Yes, a little. Slowly, please!
-nikola: Izvini! Razumeš? = Sorry! Do you understand?
+tara: Izvini! Razumeš? = Sorry! Do you understand?
 you: Da, razumem. Hvala! = Yes, I understand. Thanks!
 una: Alberto, ovo je moj telefon? = Alberto, is this my phone?
 you: Nije, to je moj telefon. = No, that's my phone.
 una: Izvini! Laku noć! = Sorry! Good night!
 you: Laku noć! Vidimo se! = Good night! See you!
 
-qe: Who is Nikola? -> A guy Alberto meets at the party | Una's father | The waiter
+qe: Who is Tara? -> A girl Alberto meets at the party | Una's father | The waiter
 qe: How is Ana? -> A little tired | Great | Busy
-q: What does Alberto ask Nikola to do? -> Polako, molim te! | Ponovi, molim te! | Izvoli!
-qe: Whose phone is it? -> Alberto's | Una's | Nikola's
-say nikola: Razumeš? = Do you understand? -> Da, razumem. | Drago mi je. | Nema problema.
+q: What does Alberto ask Tara to do? -> Polako, molim te! | Ponovi, molim te! | Izvoli!
+qe: Whose phone is it? -> Alberto's | Una's | Tara's
+say tara: Razumeš? = Do you understand? -> Da, razumem. | Drago mi je. | Nema problema.

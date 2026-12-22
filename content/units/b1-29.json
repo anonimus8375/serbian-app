@@ -7,8 +7,9 @@
  "situation": "Over coffee, Stefan tells you about the worst week of his life, which ends surprisingly well. You react to every twist.",
  "reviewed": false,
  "glossary": {
-  "peh": {
-   "en": "bad luck, mishap [n m]: kakav peh = what bad luck"
+  "baksuz": {
+   "en": "bad luck; a jinx: kakav baksuz = what bad luck",
+   "vocab": "baksuz"
   },
   "bože": {
    "en": "God!, gosh!",
@@ -94,8 +95,8 @@
   }
  },
  "glossaryEn": {
-  "bad luck": "peh",
-  "what bad luck": "kakav peh",
+  "bad luck": "baksuz",
+  "what bad luck": "kakav baksuz",
   "god": "bože",
   "shock": "šok",
   "incredible": "neverovatno / neverovatan",
@@ -129,7 +130,7 @@
       ],
       [
        "*Ne verujem!*",
-       "*Kakav peh!*",
+       "*Kakav baksuz!*",
        "*Sjajno!*"
       ],
       [
@@ -230,7 +231,7 @@
       },
       {
        "speaker": "you",
-       "text": "Kakav peh!",
+       "text": "Kakav baksuz!",
        "translation": "What bad luck!"
       },
       {
@@ -323,9 +324,9 @@
      "line": "Pokvario mi se auto.",
      "translation": "My car broke down.",
      "options": [
-      "Kakav peh!",
-      "Svaka čast!",
-      "Auto."
+      "Kakav baksuz!",
+      "Auto.",
+      "Svaka čast!"
      ],
      "correct": 0
     },
@@ -337,11 +338,11 @@
      "line": "Upoznao sam jednu devojku.",
      "translation": "I met a girl.",
      "options": [
-      "Kakav peh! Pričaj!",
-      "Ma nemoj! Pričaj!",
-      "Devojka."
+      "Devojka.",
+      "Kakav baksuz! Pričaj!",
+      "Ma nemoj! Pričaj!"
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e7",
@@ -350,11 +351,11 @@
      "text": "Izgubio je ključeve? ___!",
      "translation": "He lost his keys? What bad luck!",
      "accepted": [
-      "Kakav peh"
+      "Kakav baksuz"
      ],
      "options": [
       "Sjajno",
-      "Kakav peh",
+      "Kakav baksuz",
       "Svaka čast"
      ]
     },
@@ -364,7 +365,7 @@
      "type": "match",
      "pairs": [
       [
-       "peh",
+       "baksuz",
        "bad luck"
       ],
       [
@@ -403,8 +404,8 @@
       "Ma nemoj!"
      ],
      "distractors": [
-      "ruci",
-      "šoku"
+      "draga",
+      "ustaješ"
      ],
      "grammar": "reactions"
     },
@@ -449,8 +450,8 @@
       "I was in shock."
      ],
      "distractors": [
-      "mess",
-      "something"
+      "next",
+      "week"
      ]
     },
     {
@@ -461,11 +462,11 @@
      "line": "Marko je naučio da kuva!",
      "translation": "Marko's learnt to cook!",
      "options": [
-      "Kakav peh! Ne verujem!",
       "Ma nemoj! Ne verujem!",
-      "Kuvati."
+      "Kuvati.",
+      "Kakav baksuz! Ne verujem!"
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e7",
@@ -527,8 +528,8 @@
       "Jao, baš mi je žao."
      ],
      "distractors": [
-      "zida",
-      "njeno"
+      "roštilj",
+      "spremim"
      ],
      "grammar": "reactions"
     },
@@ -536,7 +537,7 @@
      "id": "e2",
      "reviewed": false,
      "type": "listen",
-     "text": "Kakav peh!",
+     "text": "Kakav baksuz!",
      "translation": "What bad luck!",
      "answer": "type"
     },
@@ -560,7 +561,7 @@
      "direction": "to-sr",
      "prompt": "What bad luck!",
      "accepted": [
-      "Kakav peh!"
+      "Kakav baksuz!"
      ]
     },
     {
@@ -573,8 +574,8 @@
       "I'm sorry, that's awful."
      ],
      "distractors": [
-      "with",
-      "to"
+      "vesna's",
+      "everyone"
      ]
     },
     {
@@ -595,8 +596,8 @@
      "id": "e7",
      "reviewed": false,
      "type": "listen",
-     "text": "To je bio veliki peh.",
-     "translation": "That was really bad luck.",
+     "text": "Ja sam pravi baksuz!",
+     "translation": "I'm a real jinx!",
      "answer": "type"
     },
     {
@@ -616,7 +617,7 @@
      "type": "match",
      "pairs": [
       [
-       "peh",
+       "baksuz",
        "bad luck"
       ],
       [
@@ -651,8 +652,8 @@
       "Ne verujem ti!"
      ],
      "distractors": [
-      "lepu",
-      "firma"
+      "dobio",
+      "iskreno"
      ],
      "grammar": "reactions"
     },
@@ -697,20 +698,20 @@
       "You're crazy!"
      ],
      "distractors": [
-      "joking",
-      "shock"
+      "got",
+      "it's"
      ]
     },
     {
      "id": "e6",
      "reviewed": false,
      "type": "dialogue",
-     "speaker": "nikola",
-     "line": "Položio sam sve ispite!",
+     "speaker": "tara",
+     "line": "Položila sam sve ispite!",
      "translation": "I've passed all my exams!",
      "options": [
       "Ispit.",
-      "Ne verujem! Kakav peh!",
+      "Ne verujem! Kakav baksuz!",
       "Ne verujem! Svaka čast!"
      ],
      "correct": 2
@@ -775,8 +776,8 @@
       "Smejao sam se ceo sat."
      ],
      "distractors": [
-      "izađi",
-      "muči"
+      "raspoloženju",
+      "glava"
      ],
      "grammar": "reactions"
     },
@@ -821,8 +822,8 @@
       "I can't stop laughing."
      ],
      "distractors": [
-      "garage",
-      "she"
+      "mess",
+      "is"
      ]
     },
     {
@@ -834,10 +835,10 @@
      "translation": "My phone fell into the sea!",
      "options": [
       "More.",
-      "Svaka čast! Ali je smešno.",
-      "Kakav peh! Ali je smešno."
+      "Kakav baksuz! Ali je smešno.",
+      "Svaka čast! Ali je smešno."
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e7",
@@ -899,8 +900,8 @@
       "Pa šta je bilo posle?"
      ],
      "distractors": [
-      "užina",
-      "komšiluk"
+      "način",
+      "zakasniš"
      ],
      "grammar": "keep-going"
     },
@@ -945,8 +946,8 @@
       "How did it end?"
      ],
      "distractors": [
-      "music",
-      "at"
+      "garage",
+      "was"
      ]
     },
     {
@@ -988,7 +989,7 @@
      "type": "match",
      "pairs": [
       [
-       "peh",
+       "baksuz",
        "bad luck"
       ],
       [
@@ -1023,8 +1024,8 @@
       "Nećeš verovati šta mi se desilo."
      ],
      "distractors": [
-      "loptu",
-      "valjda"
+      "kuvaću",
+      "krastavac"
      ],
      "grammar": "keep-going"
     },
@@ -1069,7 +1070,7 @@
       "In the end everything was brilliant."
      ],
      "distractors": [
-      "traffic",
+      "true",
       "believe"
      ]
     },
@@ -1217,7 +1218,7 @@
      "id": "e8",
      "reviewed": false,
      "type": "listen",
-     "text": "Kakav peh, opet pada kiša!",
+     "text": "Kakav baksuz, opet pada kiša!",
      "translation": "What bad luck, it's raining again!",
      "answer": "type"
     },
@@ -1501,7 +1502,7 @@
        "translation": "On Monday my car broke down.",
        "replies": [
         {
-         "text": "Kakav peh!",
+         "text": "Kakav baksuz!",
          "next": "n2"
         },
         {
@@ -1511,7 +1512,7 @@
         {
          "text": "Svaka čast!",
          "next": null,
-         "wrong": "That's \"well done\". For bad news: *Kakav peh!*"
+         "wrong": "That's \"well done\". For bad news: *Kakav baksuz!*"
         }
        ]
       },
@@ -1549,7 +1550,7 @@
          "next": "n4"
         },
         {
-         "text": "Kakav peh!",
+         "text": "Kakav baksuz!",
          "next": null,
          "wrong": "That's good news! *Ne verujem! Pričaj!*"
         }
@@ -1586,11 +1587,11 @@
      "line": "Moja ćerka se udaje!",
      "translation": "My daughter's getting married!",
      "options": [
-      "Ma nemoj! Kakav peh!",
       "Ma nemoj! Svaka čast!",
+      "Ma nemoj! Kakav baksuz!",
       "Ćerka."
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e3",
@@ -1612,8 +1613,8 @@
       "Kakva katastrofa!"
      ],
      "distractors": [
-      "koga",
-      "većina"
+      "pušiš",
+      "stižeš"
      ]
     },
     {

@@ -93,20 +93,20 @@ Adjectives take the noun's gender: masculine no ending, feminine *-a*.
 
 ## lesson Una's mother asks [conversation]
 talk: Una's mother wants to know everything
-gordana: Gde živiš, Alberto? = Where do you live, Alberto?
+lidija: Gde živiš, Alberto? = Where do you live, Alberto?
 you: Živim u Beogradu, u centru. = I live in Belgrade, in the centre.
-gordana: U stanu? = In a flat?
+lidija: U stanu? = In a flat?
 you: Da, stan je mali, ali je u centru. = Yes, the flat is small, but it's in the centre.
 una: Mama, mi živimo zajedno! = Mum, we live together!
-gordana: Znam, znam. A gde je stan? = I know, I know. And where's the flat?
+lidija: Znam, znam. A gde je stan? = I know, I know. And where's the flat?
 you: Tu, blizu. Nije daleko. = Here, close by. It's not far.
-gordana: Mi živimo u kući, daleko. = We live in a house, far away.
+lidija: Mi živimo u kući, daleko. = We live in a house, far away.
 una: Kuća je velika, ali je daleko. = The house is big, but it's far.
 
 qe: Where does Alberto live? -> In a flat in the centre | In a house | In a village
 qe: Where do Una's parents live? -> In a big house, far away | In the centre | In Italy
-say gordana: Gde živiš? = Where do you live? -> Živim u Beogradu. | Iz Italije sam. | Zovem se Alberto.
-say gordana: Da li je stan daleko? = Is the flat far? -> Nije, blizu je. | Jeste, blizu je. | Mali je.
+say lidija: Gde živiš? = Where do you live? -> Živim u Beogradu. | Iz Italije sam. | Zovem se Alberto.
+say lidija: Da li je stan daleko? = Is the flat far? -> Nije, blizu je. | Jeste, blizu je. | Mali je.
 q: “We live together” is: -> Mi živimo zajedno. | Oni žive zajedno. | Mi smo zajedno.
 match: gde = where; stan = flat; kuća = house; blizu = near; daleko = far
 
@@ -132,7 +132,7 @@ grammar: im-verbs
 say ana: Gde živiš? = Where do you live? -> U Beogradu, u centru. | Iz Italije. | Dobro sam.
 s pick: Gde živi Marko? = Where does Marko live?
 s type: Marko živi tamo. = Marko lives there.
-s tiles-en: Gde žive Una i Nikola? = Where do Una and Nikola live?
+s tiles-en: Gde žive Una i Tara? = Where do Una and Tara live?
 s type-en: Gde živite? = Where do you live?
 match: živim = I live; živiš = you live; živi = he lives; žive = they live
 
@@ -144,7 +144,7 @@ s pick: Oni žive na selu. = They live in the country.
 s type: Ne živim na selu. = I don't live in the country.
 q: In the country: -> na selu | u centru | u stanu
 grammar: u-places
-s tiles-en: Gordana živi na selu? Ne, u gradu. = Does Gordana live in the country? No, in town.
+s tiles-en: Lidija živi na selu? Ne, u gradu. = Does Lidija live in the country? No, in town.
 s listen: Selo je blizu. = The village is close.
 s type-en: Živimo u gradu. = We live in town / We live in the city
 match: grad = city; selo = village; na selu = in the country; u gradu = in town
@@ -182,7 +182,7 @@ s listen: Una i ja živimo zajedno. = Una and I live together.
 fill: Mi ___ zajedno. = We live together. -> živimo | živite | živim
 grammar: im-verbs
 s pick: Vi živite zajedno? = Do you live together?
-say gordana: Vi živite zajedno? = Do you live together? -> Da, mi živimo zajedno. | Ne, mi smo iz Italije. | Zovem se Una.
+say lidija: Vi živite zajedno? = Do you live together? -> Da, mi živimo zajedno. | Ne, mi smo iz Italije. | Zovem se Una.
 s type: Mama živi daleko. = Mum lives far away.
 s tiles-en: Oni žive zajedno u kući. = They live together in a house.
 s type-en: Živimo zajedno u stanu. = We live together in a flat / We live together in an apartment
@@ -190,25 +190,25 @@ match: zajedno = together; živimo = we live; živite = you live; mama = mum
 
 ## lesson Your turn: Una's mother asks [your-turn]
 roleplay: Your turn: answer Una's mother
-@n1 gordana: Gde živiš, Alberto? = Where do you live, Alberto?
+@n1 lidija: Gde živiš, Alberto? = Where do you live, Alberto?
 + Živim u Beogradu. -> n2
 + U Beogradu, u centru. -> n2
 - Živim u Beograd. :: After *u*: *u Beogradu*.
 - Gde živiš? :: She asked you: answer *Živim u Beogradu*.
-@n2 gordana: U stanu ili u kući? = In a flat or in a house?
+@n2 lidija: U stanu ili u kući? = In a flat or in a house?
 + U stanu. Mali je, ali je u centru. -> n3
 - U stanu. Mala je. :: *stan* is masculine: *mali*.
-@n3 gordana: Da li je daleko? = Is it far?
+@n3 lidija: Da li je daleko? = Is it far?
 + Nije, blizu je. -> n4
 + Ne, blizu je. -> n4
 - Velika je. :: She asked if it's far: *Nije, blizu je*.
-@n4 gordana: A Una? = And Una?
+@n4 lidija: A Una? = And Una?
 + Mi živimo zajedno. -> end
 - Oni žive zajedno. :: You and Una: *Mi živimo zajedno*.
 
 say ana: Gde živi Una? = Where does Una live? -> U Beogradu, u centru. | Iz Srbije. | Nema problema.
 s type: Živim u centru, blizu. = I live in the centre, close by.
-s tiles: Gde žive tvoja mama i Nikola? = Where do your mum and Nikola live?
+s tiles: Gde žive tvoja mama i Tara? = Where do your mum and Tara live?
 s listen: Stan je mali, ali je super. = The flat is small, but it's great.
 s type-en: Gde je tvoja kuća? = Where is your house? / Where's your house?
 s pick: Centar je daleko? = Is the centre far?
