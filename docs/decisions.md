@@ -350,3 +350,19 @@ Asked for by Alberto, after Duolingo's lessons within lessons: a word seen once 
 - **To check with Una:** she approved the words, not yet the example sentences.
 - **Names keep their capitals** wherever a word stands by itself (recall questions, pairs, tiles, word lists):
   `content/names.json` lists them, because glossary keys are lowercase.
+
+## Visual overhaul (22 December 2026)
+
+- **One set of rules** in `src/styles/tokens.css`: 4 corner sizes, 3 button depths, 6 spacing steps, 7 text sizes,
+  4 icon sizes and shared animation timings. The other style sheets only use these. Everything you can press shares
+  one press effect, defined once in `base.css`.
+- **Colour with a contrast floor:** all text reaches 4.5:1 in light and dark mode (white on the old green was 2.6:1).
+  Accents come in three forms: the fill, a soft tint, and an ink for text. Gold always carries dark text.
+  `scripts/design.test.ts` checks this, so a later colour change cannot make text hard to read.
+- White cards on a cool grey page; the current lesson has a thick ring with one arc per round, gold when done.
+- **Motion says something:** a right answer hops and its tick draws itself, a wrong one shakes, word tiles travel
+  to their place, the progress bar gleams when it grows. All of it is off when the iPhone's Reduce Motion is on.
+- **The path draws only the units near the screen.** Drawing all 2,600 circles at once made opening Learn slow and
+  scrolling hitch. Each unit has its height set in advance (`PATH` in `LearnScreen.tsx`), so nothing moves.
+- **Tappable words are inline text**, not buttons, so a long phrase wraps like normal text on a small phone.
+- Lessons, answer checking, reviews, saved progress and audio are unchanged.

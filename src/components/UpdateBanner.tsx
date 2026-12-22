@@ -1,4 +1,5 @@
 import { useRegisterSW } from 'virtual:pwa-register/react';
+import { Button } from '../ui/Button.tsx';
 
 /** Shows a banner when a new app version is ready; it applies only when tapped. */
 export function UpdateBanner() {
@@ -12,12 +13,12 @@ export function UpdateBanner() {
   return (
     <div className="banner" role="status">
       <span>A new version is ready.</span>
-      <button className="btn small" onClick={() => updateServiceWorker(true)}>
+      <Button size="s" onClick={() => updateServiceWorker(true)}>
         Reload
-      </button>
-      <button className="btn small ghost" onClick={() => setNeedRefresh(false)}>
+      </Button>
+      <Button size="s" variant="ghost" onClick={() => setNeedRefresh(false)}>
         Later
-      </button>
+      </Button>
     </div>
   );
 }

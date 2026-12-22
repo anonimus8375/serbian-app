@@ -146,7 +146,10 @@ function shape(name: IconName) {
   }
 }
 
-export function Icon({ name, size = 24, className }: { name: IconName; size?: number; className?: string }) {
+/** The four icon sizes: beside text, in controls, on the path, in big round badges. */
+export type IconSize = 20 | 26 | 34 | 48;
+
+export function Icon({ name, size = 26, className }: { name: IconName; size?: IconSize; className?: string }) {
   return (
     <svg
       className={className}

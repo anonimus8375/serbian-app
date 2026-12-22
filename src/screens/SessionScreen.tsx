@@ -324,7 +324,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
           </button>
           <ProgressBar value={solved / session.steps.length} />
           <button className="icon-btn report-btn" aria-label="Report a problem" onClick={() => setReporting(true)}>
-            <Icon name="flag" size={22} />
+            <Icon name="flag" size={26} />
           </button>
           {combo >= 2 && (
             <span key={combo} className="combo">
@@ -344,13 +344,13 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
           {step.recall && !step.recycled && (
             <p className="new-tag recall-tag">
               <span>★ From memory</span>
-              Words you have already met
+              Words you have met before
             </p>
           )}
           {exHasNew && !step.recall && (
             <p className="new-tag">
               <span>✦ New words</span>
-              Tap a word to see what it means
+              Tap a word for its meaning
             </p>
           )}
           {renderExercise(ex, props, () => {
@@ -363,7 +363,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
           {feedback && ex.type !== 'conversation' && (
             <div className="feedback">
               <span className="feedback-badge">
-                <Icon name={feedback.correct ? 'check' : 'close'} size={28} />
+                <Icon name={feedback.correct ? 'check' : 'close'} size={26} />
               </span>
               <div>
                 <h2>{feedback.correct ? praise : hasSingleAnswer(ex) ? 'Not quite' : 'Done, with some mistakes'}</h2>
@@ -424,7 +424,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
           <div className="sheet-backdrop" onClick={closeCard}>
             <div className={`sheet grammar-sheet${step.cyrillic?.handwritten ? ' handwritten' : ''}`} onClick={(e) => e.stopPropagation()}>
               <p className="sheet-kicker">
-                <Icon name="book" size={18} /> {session.intro ? 'Ćirilica' : 'Grammar'}
+                <Icon name="book" size={20} /> {session.intro ? 'Ćirilica' : 'Grammar'}
               </p>
               <GrammarCardView card={card} />
               <Button block onClick={closeCard}>

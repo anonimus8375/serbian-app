@@ -25,7 +25,7 @@ export function UnitGuide({ unit, onClose }: { unit: Unit; onClose: () => void }
         ) : (
           <>
             <p className="sheet-kicker">
-              <Icon name="book" size={18} /> Unit guide
+              <Icon name="book" size={20} /> Unit guide
             </p>
             <h2 lang="sr-Latn">{unit.title}</h2>
             <p className="muted">{unit.situation}</p>
@@ -52,7 +52,7 @@ export function UnitGuide({ unit, onClose }: { unit: Unit; onClose: () => void }
                     {(list as [string, { en: string }][]).map(([k, g]) => (
                       <li key={k}>
                         <button onClick={() => say(k)}>
-                          <Icon name="speaker" size={18} />
+                          <Icon name="speaker" size={20} />
                           <strong lang="sr-Latn">{written(k)}</strong>
                           <span className="muted">{g.en}</span>
                         </button>

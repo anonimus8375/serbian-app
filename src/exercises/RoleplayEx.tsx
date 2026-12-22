@@ -85,7 +85,7 @@ export function RoleplayEx({ ex, onComplete }: ExerciseProps<'roleplay'>) {
       )}
       {why && (
         <p className="why-tip">
-          <Icon name="bulb" size={18} />
+          <Icon name="bulb" size={20} />
           <span>
             <RichText text={why.text} /> Try again.
           </span>

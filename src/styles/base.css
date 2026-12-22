@@ -45,21 +45,33 @@ p {
   margin: 0;
 }
 
-h1 {
-  font-size: 1.65rem;
+h1,
+h2,
+h3 {
   font-weight: 900;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--t-2xl);
   line-height: 1.15;
 }
 
 h2 {
-  font-size: 1.3rem;
-  font-weight: 900;
+  font-size: var(--t-xl);
   line-height: 1.2;
 }
 
 h3 {
-  font-size: 1.05rem;
+  font-size: var(--t-l);
   font-weight: 800;
+  line-height: 1.25;
+}
+
+:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--blue-ink) 60%, transparent);
+  outline-offset: 2px;
 }
 
 .muted {
@@ -70,6 +82,14 @@ h3 {
   color: var(--ink-faint);
 }
 
+.small {
+  font-size: var(--t-s);
+}
+
+.center {
+  text-align: center;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -78,25 +98,130 @@ h3 {
   clip: rect(0 0 0 0);
 }
 
+/* ---------- Colour themes: --u fill, --u-edge side, --on text on the fill ---------- */
+.c-blue {
+  --u: var(--blue);
+  --u-edge: var(--blue-edge);
+}
+.c-purple {
+  --u: var(--purple);
+  --u-edge: var(--purple-edge);
+}
+.c-green {
+  --u: var(--green);
+  --u-edge: var(--green-edge);
+}
+.c-orange {
+  --u: var(--orange);
+  --u-edge: var(--orange-edge);
+}
+.c-red {
+  --u: var(--red);
+  --u-edge: var(--red-edge);
+}
+.c-teal {
+  --u: var(--teal);
+  --u-edge: var(--teal-edge);
+}
+.c-pink {
+  --u: var(--pink);
+  --u-edge: var(--pink-edge);
+}
+.c-gold {
+  --u: var(--gold);
+  --u-edge: var(--gold-edge);
+  --on: var(--on-gold);
+}
+
+/*
+ * ---------- Everything that presses ----------
+ * One rule for every 3D control: it stands on an edge (--side, --d deep), goes down fast
+ * under the finger and springs back. A component only sets its colours and depth.
+ */
+:where(
+    .btn,
+    .card-pressable,
+    .choice,
+    .match-item,
+    .tile,
+    .accent-key,
+    .new-word,
+    .speak-btn,
+    .voice-option,
+    .unit-guide,
+    .unit-jump,
+    .node
+  ) {
+  --d: var(--d-m);
+  --side: var(--edge);
+  --top: transparent;
+  appearance: none;
+  border: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  box-shadow:
+    inset 0 2px 0 var(--top),
+    0 var(--d) 0 var(--side);
+  transition:
+    transform var(--smooth) var(--spring),
+    box-shadow var(--smooth) var(--spring),
+    background-color var(--quick),
+    border-color var(--quick),
+    color var(--quick),
+    opacity var(--smooth);
+}
+
+:where(
+    .btn,
+    .card-pressable,
+    .choice,
+    .match-item,
+    .tile,
+    .accent-key,
+    .new-word,
+    .speak-btn,
+    .voice-option,
+    .unit-guide,
+    .unit-jump,
+    .node
+  ):active:not(:disabled) {
+  transform: translateY(var(--d));
+  box-shadow:
+    inset 0 2px 0 var(--top),
+    0 0 0 var(--side);
+  transition-duration: var(--press);
+}
+
+:where(.btn, .card-pressable, .choice, .match-item, .tile, .accent-key, .voice-option):disabled {
+  cursor: default;
+}
+
+/* ---------- Shared movements ---------- */
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
 @keyframes fade-up {
   from {
     opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
+    transform: translateY(14px);
   }
 }
 
 @keyframes pop-in {
-  0% {
+  from {
     opacity: 0;
-    transform: scale(0.85);
+    transform: scale(0.8);
   }
-  100% {
-    opacity: 1;
-    transform: none;
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
   }
 }
 
@@ -104,8 +229,33 @@ h3 {
   from {
     transform: translateY(100%);
   }
-  to {
-    transform: none;
+}
+
+/* A little hop, for a right answer. */
+@keyframes hop {
+  35% {
+    translate: 0 -7px;
+    scale: 1.03;
+  }
+  70% {
+    translate: 0 2px;
+    scale: 0.99;
+  }
+}
+
+/* A soft shake, for a wrong one. */
+@keyframes shake {
+  20% {
+    translate: -6px 0;
+  }
+  45% {
+    translate: 5px 0;
+  }
+  70% {
+    translate: -3px 0;
+  }
+  88% {
+    translate: 2px 0;
   }
 }
 
@@ -114,6 +264,7 @@ h3 {
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }

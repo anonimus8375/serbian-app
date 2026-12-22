@@ -17,7 +17,7 @@ export function ReviewScreen({ due, weak, learned, accuracy, onStart }: Props) {
 
       <section className="hero-card c-blue">
         <div className="hero-art" aria-hidden="true">
-          <Icon name="review" size={44} />
+          <Icon name="review" size={48} />
         </div>
         <h2>{empty ? 'Nothing to review yet' : due > 0 ? `${due} to review` : 'All caught up!'}</h2>
         <p>

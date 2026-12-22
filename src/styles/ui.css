@@ -1,47 +1,27 @@
+/* Shared pieces: buttons, cards, progress, toast, chips, tab bar, switch, sheets. */
+
 /* ---------- Buttons ---------- */
 .btn {
   --c: var(--blue);
-  --c-edge: var(--blue-edge);
   --c-ink: #fff;
-  appearance: none;
+  --side: var(--blue-edge);
+  --top: var(--shine);
   position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  min-height: 52px;
-  padding: 12px 20px;
-  border: none;
-  border-radius: var(--radius);
+  gap: var(--s-2);
+  min-height: 54px;
+  padding: var(--s-3) var(--s-5);
+  margin-bottom: var(--d);
+  border-radius: var(--r-m);
   background: var(--c);
   color: var(--c-ink);
   font-weight: 900;
-  font-size: 0.95rem;
-  letter-spacing: 0.06em;
+  font-size: var(--t-m);
+  line-height: 1.2;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  box-shadow: 0 var(--edge) 0 var(--c-edge);
-  transform: translateY(0);
-  transition:
-    transform 0.08s ease-out,
-    box-shadow 0.08s ease-out,
-    filter 0.15s;
-  cursor: pointer;
-}
-
-.btn:hover:not(:disabled) {
-  filter: brightness(1.05);
-}
-
-.btn:active:not(:disabled) {
-  transform: translateY(var(--edge));
-  box-shadow: 0 0 0 var(--c-edge);
-}
-
-.btn:disabled {
-  --c: var(--sunk);
-  --c-edge: var(--line);
-  --c-ink: var(--ink-faint);
-  cursor: default;
 }
 
 .btn-block {
@@ -50,48 +30,70 @@
 }
 
 .btn-s {
+  --d: var(--d-s);
   min-height: 40px;
-  padding: 8px 14px;
-  font-size: 0.8rem;
-  border-radius: var(--radius-s);
+  padding: var(--s-2) var(--s-4);
+  font-size: var(--t-s);
+  border-radius: var(--r-s);
 }
 
 .btn-success {
   --c: var(--green);
-  --c-edge: var(--green-edge);
+  --side: var(--green-edge);
 }
 
 .btn-danger {
   --c: var(--red);
-  --c-edge: var(--red-edge);
+  --side: var(--red-edge);
 }
 
 .btn-gold {
   --c: var(--gold);
-  --c-edge: var(--gold-edge);
-  --c-ink: #5a3b00;
+  --c-ink: var(--on-gold);
+  --side: var(--gold-edge);
 }
 
 .btn-purple {
   --c: var(--purple);
-  --c-edge: var(--purple-edge);
+  --side: var(--purple-edge);
 }
 
 .btn-outline {
   --c: var(--surface);
-  --c-edge: var(--line);
-  --c-ink: var(--blue);
+  --c-ink: var(--blue-ink);
+  --side: var(--edge);
+  --top: transparent;
   border: 2px solid var(--line);
+}
+
+/* On a coloured card: always white, with the card's colour as text. */
+.btn.on-color {
+  --c: #fff;
+  --c-ink: var(--u);
+  --side: rgb(0 0 0 / 0.22);
+  border: none;
+}
+
+.btn:disabled {
+  --c: var(--sunk);
+  --c-ink: var(--ink-faint);
+  --side: var(--edge);
+  --top: transparent;
 }
 
 .btn-ghost {
   --c: transparent;
-  --c-edge: transparent;
-  --c-ink: var(--blue);
-  box-shadow: none;
+  --c-ink: var(--blue-ink);
+  --side: transparent;
+  --top: transparent;
+  --d: 2px;
 }
 
-/* Round icon button (speaker, close) */
+.btn.danger-text {
+  --c-ink: var(--red-ink);
+}
+
+/* Bare icon button (close, report) */
 .icon-btn {
   appearance: none;
   display: inline-grid;
@@ -99,134 +101,203 @@
   width: 44px;
   height: 44px;
   flex: none;
+  padding: 0;
   border: none;
-  border-radius: 14px;
+  border-radius: var(--r-m);
   background: transparent;
   color: var(--ink-faint);
   cursor: pointer;
-  transition: transform 0.1s;
 }
 
-.icon-btn:active {
-  transform: scale(0.9);
+.icon-btn:not(.speak-btn) {
+  transition: transform var(--smooth) var(--spring);
+}
+
+.icon-btn:not(.speak-btn):active {
+  transform: scale(0.86);
+  transition-duration: var(--press);
 }
 
 .speak-btn {
+  --side: var(--blue-edge);
+  --top: var(--shine);
   width: 48px;
   height: 48px;
-  border-radius: 14px;
   background: var(--blue);
   color: #fff;
-  box-shadow: 0 var(--edge) 0 var(--blue-edge);
-}
-
-.speak-btn:active {
-  transform: translateY(var(--edge));
-  box-shadow: none;
 }
 
 .speak-btn.small {
-  width: 36px;
-  height: 36px;
-  border-radius: 11px;
-  box-shadow: 0 3px 0 var(--blue-edge);
+  --d: var(--d-s);
+  width: 38px;
+  height: 38px;
+  border-radius: var(--r-s);
+}
+
+.link-btn,
+.back-link {
+  appearance: none;
+  min-height: 40px;
+  padding: var(--s-2) 0;
+  border: none;
+  background: none;
+  color: var(--blue-ink);
+  font-weight: 800;
+  text-align: left;
+  cursor: pointer;
+}
+
+.back-link {
+  align-self: flex-start;
+}
+
+.link-btn:active,
+.back-link:active {
+  opacity: 0.6;
+}
+
+.link-btn.danger-text {
+  color: var(--red-ink);
 }
 
 /* ---------- Cards ---------- */
 .card {
-  background: var(--surface);
+  padding: var(--s-4);
   border: 2px solid var(--line);
-  border-radius: var(--radius-l);
-  padding: 18px;
+  border-radius: var(--r-l);
+  background: var(--surface);
 }
 
 .card-pressable {
-  box-shadow: 0 var(--edge) 0 var(--line);
-  transition:
-    transform 0.08s,
-    box-shadow 0.08s;
-  cursor: pointer;
+  margin-bottom: var(--d);
 }
 
-.card-pressable:active {
-  transform: translateY(var(--edge));
-  box-shadow: none;
+.card-pressable:disabled {
+  opacity: 0.6;
+}
+
+/* Icon, title, one line of text, arrow */
+.row-card {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  width: 100%;
+  text-align: left;
+}
+
+/* Screens and sheets space their cards with a gap; inside a section there is none. */
+section > .row-card + .row-card {
+  margin-top: var(--s-4);
+}
+
+.row-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  flex: none;
+  border-radius: var(--r-m);
+  background: var(--u);
+  color: var(--on, #fff);
+  box-shadow:
+    inset 0 2px 0 var(--shine),
+    0 var(--d-s) 0 var(--u-edge);
+}
+
+.row-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  font-size: var(--t-s);
+}
+
+.row-text h3 {
+  font-size: var(--t-m);
+}
+
+.row-card > .faint {
+  flex: none;
+}
+
+.section-label {
+  margin: var(--s-3) 0 0;
+  font-size: var(--t-xs);
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
 }
 
 /* ---------- Progress ---------- */
 .progress {
   position: relative;
   flex: 1;
-  height: 16px;
-  border-radius: 99px;
+  height: 18px;
+  border-radius: var(--r-full);
   background: var(--sunk);
-  overflow: hidden;
 }
 
 .progress-fill {
   position: relative;
   height: 100%;
-  min-width: 16px;
-  border-radius: 99px;
-  transition: width 0.5s var(--spring);
+  min-width: 18px;
+  overflow: hidden;
+  border-radius: var(--r-full);
+  transition: width var(--slow) var(--ease);
 }
 
 .progress-fill::after {
   content: '';
   position: absolute;
   top: 4px;
-  left: 8px;
-  right: 8px;
+  left: 9px;
+  right: 9px;
   height: 4px;
-  border-radius: 99px;
-  background: rgb(255 255 255 / 0.35);
+  border-radius: var(--r-full);
+  background: rgb(255 255 255 / 0.45);
+}
+
+/* A gleam that runs along the bar each time it grows. */
+.progress-gleam {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 20%, rgb(255 255 255 / 0.75) 50%, transparent 80%);
+  transform: translateX(-100%);
+  animation: gleam 0.8s 0.1s var(--ease);
+}
+
+@keyframes gleam {
+  to {
+    transform: translateX(100%);
+  }
 }
 
 /* ---------- Toast ---------- */
 .toast {
   position: fixed;
   z-index: 100;
-  top: calc(env(safe-area-inset-top) + 12px);
+  top: calc(env(safe-area-inset-top) + var(--s-3));
   left: 50%;
   width: max-content;
   max-width: calc(100% - 32px);
   transform: translateX(-50%);
-  padding: 12px 18px;
-  border-radius: var(--radius);
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-m);
   background: var(--ink);
   color: var(--bg);
-  font-size: 0.9rem;
+  font-size: var(--t-s);
   font-weight: 700;
-  box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
-  animation: toast-in 0.3s var(--spring);
+  box-shadow: var(--float);
+  animation: toast-in var(--smooth) var(--spring);
 }
 
 @keyframes toast-in {
   from {
     opacity: 0;
-    transform: translate(-50%, -16px);
+    transform: translate(-50%, -24px) scale(0.92);
   }
-}
-
-/* ---------- Stat chips (streak, XP) ---------- */
-.chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  font-weight: 900;
-  font-size: 1rem;
-}
-
-.chip-flame {
-  color: var(--orange);
-}
-
-.chip-bolt {
-  color: var(--gold-edge);
-}
-
-.chip-flame.off {
-  color: var(--ink-faint);
 }
 
 /* ---------- Tab bar ---------- */
@@ -237,77 +308,127 @@
   right: 0;
   bottom: 0;
   display: flex;
-  justify-content: space-around;
+  justify-content: center;
   height: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
-  padding: 6px 8px env(safe-area-inset-bottom);
-  background: var(--surface);
+  padding: var(--s-1) var(--s-2) env(safe-area-inset-bottom);
   border-top: 2px solid var(--line);
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  -webkit-backdrop-filter: blur(18px) saturate(1.6);
+  backdrop-filter: blur(18px) saturate(1.6);
 }
 
 .tab {
   appearance: none;
+  position: relative;
   flex: 1;
-  max-width: 96px;
+  max-width: 120px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1px;
-  margin: 2px 4px;
-  border: 2px solid transparent;
-  border-radius: 14px;
+  gap: 2px;
+  margin: 2px 3px;
+  padding: 0;
+  border: none;
+  border-radius: var(--r-m);
   background: none;
   color: var(--ink-faint);
   cursor: pointer;
   transition:
-    background 0.2s,
-    border-color 0.2s,
-    color 0.2s;
+    color var(--quick),
+    transform var(--smooth) var(--spring);
+}
+
+/* The highlight grows out from the middle of the tab. */
+.tab::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--blue-soft);
+  opacity: 0;
+  transform: scale(0.6);
+  transition:
+    opacity var(--quick),
+    transform var(--smooth) var(--spring);
+}
+
+.tab:active {
+  transform: scale(0.93);
+  transition-duration: var(--press);
 }
 
 .tab svg {
-  transition: transform 0.25s var(--spring);
+  transition: transform var(--smooth) var(--spring);
 }
 
 .tab.active {
-  color: var(--blue);
-  background: var(--blue-soft);
-  border-color: color-mix(in srgb, var(--blue) 35%, transparent);
+  color: var(--blue-ink);
+}
+
+.tab.active::before {
+  opacity: 1;
+  transform: none;
 }
 
 .tab.active svg {
-  transform: scale(1.12);
+  transform: translateY(-1px) scale(1.12);
 }
 
 .tab-label {
-  font-size: 0.7rem;
+  font-size: var(--t-xs);
   font-weight: 800;
 }
 
-/* ---------- Toggle ---------- */
+.tab-badge {
+  position: absolute;
+  top: 3px;
+  left: calc(50% + 6px);
+  min-width: 22px;
+  padding: 0 5px;
+  border: 2px solid var(--surface);
+  border-radius: var(--r-full);
+  background: var(--red);
+  color: #fff;
+  font-size: var(--t-xs);
+  font-weight: 900;
+  line-height: 18px;
+  text-align: center;
+  animation: pop-in var(--smooth) var(--spring);
+}
+
+/* ---------- Switch ---------- */
 .switch {
   position: relative;
-  width: 52px;
-  height: 32px;
+  width: 56px;
+  height: 34px;
   flex: none;
-  border-radius: 99px;
+  padding: 0;
   border: none;
+  border-radius: var(--r-full);
   background: var(--line-strong);
   cursor: pointer;
-  transition: background 0.2s;
+  transition: background-color var(--smooth);
 }
 
 .switch::after {
   content: '';
   position: absolute;
-  top: 3px;
-  left: 3px;
+  top: 4px;
+  left: 4px;
   width: 26px;
   height: 26px;
   border-radius: 50%;
   background: #fff;
-  box-shadow: 0 2px 4px rgb(0 0 0 / 0.2);
-  transition: transform 0.25s var(--spring);
+  box-shadow: 0 2px 5px rgb(0 0 0 / 0.25);
+  transition:
+    transform var(--smooth) var(--spring),
+    width var(--quick);
+}
+
+.switch:active::after {
+  width: 31px;
 }
 
 .switch[aria-checked='true'] {
@@ -315,5 +436,98 @@
 }
 
 .switch[aria-checked='true']::after {
-  transform: translateX(20px);
+  transform: translateX(22px);
+}
+
+.switch[aria-checked='true']:active::after {
+  transform: translateX(17px);
+}
+
+/* ---------- Sheets ---------- */
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: flex-end;
+  background: var(--scrim);
+  animation: fade var(--smooth);
+}
+
+.sheet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: var(--s-3) var(--s-5) calc(env(safe-area-inset-bottom) + var(--s-4));
+  border-radius: var(--r-l) var(--r-l) 0 0;
+  background: var(--surface);
+  /* Fills the gap below while the sheet springs up. */
+  box-shadow: 0 60px 0 var(--surface);
+  text-align: center;
+  animation: slide-up 0.42s cubic-bezier(0.25, 1.2, 0.4, 1);
+}
+
+.sheet::before {
+  content: '';
+  align-self: center;
+  flex: none;
+  width: 44px;
+  height: 5px;
+  margin-bottom: var(--s-2);
+  border-radius: var(--r-full);
+  background: var(--line-strong);
+}
+
+.sheet > * {
+  flex-shrink: 0;
+}
+
+.sheet .muted {
+  margin-bottom: var(--s-2);
+}
+
+.sheet-kicker {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: var(--purple-ink);
+  font-size: var(--t-s);
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.grammar-sheet,
+.guide-sheet {
+  max-height: 88vh;
+  max-height: 88dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  text-align: left;
+}
+
+.guide-sheet .muted {
+  margin: 0;
+}
+
+/* ---------- Update banner ---------- */
+.banner {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: calc(env(safe-area-inset-top) + var(--s-2)) var(--s-4) var(--s-2);
+  background: var(--blue-soft);
+  font-size: var(--t-s);
+  font-weight: 800;
+}
+
+.banner span {
+  flex: 1;
 }

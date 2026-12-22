@@ -52,18 +52,28 @@ export function GlossText({ text, lang = 'sr', interactive = true }: { text: str
         const key = s.key;
         return (
           <Glued key={i} piece={s}>
-            <button
-              type="button"
+            {/* Not a <button>: browsers make that a solid block, and a long phrase could not wrap. */}
+            <span
+              role="button"
+              tabIndex={0}
               className={cls}
+              onKeyDown={(e) => {
+                if (e.key !== 'Enter' && e.key !== ' ') return;
+                e.preventDefault();
+                e.currentTarget.click();
+              }}
               onClick={(e) => {
                 e.stopPropagation();
                 if (open?.index === i) return setOpen(null);
                 if (lang === 'sr') speakNow(s.text); // inside the tap, as iOS requires
-                setOpen({ index: i, rect: e.currentTarget.getBoundingClientRect(), meaning: dict[key], isNew });
+                const word = e.currentTarget;
+                // Over two lines: point at the line that was tapped.
+                const line = [...word.getClientRects()].find((r) => e.clientY >= r.top && e.clientY <= r.bottom);
+                setOpen({ index: i, rect: line ?? word.getBoundingClientRect(), meaning: dict[key], isNew });
               }}
             >
               {s.text}
-            </button>
+            </span>
           </Glued>
         );
       })}
@@ -72,12 +82,12 @@ export function GlossText({ text, lang = 'sr', interactive = true }: { text: str
   );
 }
 
-/** A word with the punctuation touching it. Only a long chunk may wrap inside. */
+/** A word with the punctuation touching it. A phrase may wrap between its words. */
 function Glued({ piece, children }: { piece: Piece; children: ReactNode }) {
   const { before = '', text, after = '' } = piece;
   if (!before && !after) return children;
   return (
-    <span className={before.length + text.length + after.length <= 24 ? 'glued' : undefined}>
+    <span className={text.includes(' ') ? undefined : 'glued'}>
       {before}
       {children}
       {after}

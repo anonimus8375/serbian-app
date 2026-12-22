@@ -17,7 +17,7 @@ interface SpeakButtonProps {
 }
 
 export function SpeakButton({ text, small = false, gender, slow = false, big = false }: SpeakButtonProps) {
-  const size = big ? (slow ? 30 : 44) : small ? 20 : 24;
+  const size = big ? (slow ? 34 : 48) : small ? 20 : 26;
   return (
     <button
       className={`icon-btn speak-btn${small ? ' small' : ''}${big ? ' big' : ''}${slow ? ' slow' : ''}`}

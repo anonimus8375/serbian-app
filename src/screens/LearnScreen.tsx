@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { Fragment, useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import type { Unit } from '../content/schema.ts';
 import type { PathNode, Rounds } from '../engine/path.ts';
 import { Button } from '../ui/Button.tsx';
@@ -7,7 +7,36 @@ import { StatsBar } from './StatsBar.tsx';
 
 // Horizontal offsets (px) that make the path wind left and right.
 const WAVE = [0, 46, 70, 46, 0, -46, -70, -46];
-const COLORS = ['blue', 'purple', 'green', 'orange', 'teal', 'red'];
+const COLORS = ['blue', 'purple', 'green', 'orange', 'teal', 'pink'];
+
+// Sizes of the path in screens.css, in px: they give each unit its height before it is drawn.
+const PATH = { padding: 98, node: 72, checkpoint: 86, gap: 26, start: 94 };
+
+function pathHeight(nodes: { node: PathNode }[]): number {
+  return nodes.reduce(
+    (sum, { node }) => sum + (node.kind === 'checkpoint' ? PATH.checkpoint : PATH.node) + (node.state === 'current' ? PATH.start : 0),
+    PATH.padding + PATH.gap * (nodes.length - 1),
+  );
+}
+
+/**
+ * The circles of one unit, drawn only while they are near the screen (the current unit always): the whole course is
+ * more than 2,000 circles. The box always has its full height, so nothing moves.
+ */
+function UnitPath({ height, current, children }: { height: number; current: boolean; children: () => ReactNode }) {
+  const box = useRef<HTMLDivElement>(null);
+  const [near, setNear] = useState(false);
+  useEffect(() => {
+    const observer = new IntersectionObserver((seen) => setNear(seen[seen.length - 1].isIntersecting), { rootMargin: '1600px 0px' });
+    observer.observe(box.current!);
+    return () => observer.disconnect();
+  }, []);
+  return (
+    <div className="path" style={{ height }} ref={box}>
+      {(near || current) && children()}
+    </div>
+  );
+}
 
 interface Props {
   nodes: PathNode[];
@@ -58,7 +87,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
   const [open, setOpen] = useState<number | null>(null);
   const currentRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     currentRef.current?.scrollIntoView({ block: 'center' });
   }, []);
 
@@ -108,13 +137,13 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                     onGuide(unit);
                   }}
                 >
-                  <Icon name="book" size={22} />
+                  <Icon name="book" size={26} />
                 </button>
               )}
             </header>
 
-            <div className="path">
-              {unitNodes.map(({ node, i }) => {
+            <UnitPath height={pathHeight(unitNodes)} current={unitNodes.some(({ node }) => node.state === 'current')}>
+              {() => unitNodes.map(({ node, i }) => {
                 const { state } = node;
                 const isTrophy = node.kind === 'review';
                 const isCheckpoint = node.kind === 'checkpoint';
@@ -141,7 +170,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                     >
                       <Icon
                         name={state === 'locked' ? 'lock' : isCheckpoint ? 'flag' : isTrophy ? 'trophy' : state === 'done' && !isGold ? 'check' : 'star'}
-                        size={state === 'locked' ? 28 : 34}
+                        size={state === 'locked' ? 26 : 34}
                       />
                     </button>
                     {open === i && (
@@ -179,14 +208,14 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                   </div>
                 );
               })}
-            </div>
+            </UnitPath>
           </section>
           </Fragment>
         );
       })}
 
       <div className="card coming-soon">
-        <Icon name="trophy" size={28} />
+        <Icon name="trophy" size={26} />
         <p>
           <strong>The end of the path, for now.</strong>
           <br />

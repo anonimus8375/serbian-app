@@ -31,12 +31,12 @@ export function FillEx({ ex, checked, onAnswer, onSubmit, onShowGrammar }: Props
         <div className="hint-row">
           {ex.hint && (
             <button className="link-btn" onClick={() => setHint(!hint)}>
-              <Icon name="bulb" size={18} /> {hint ? ex.hint : 'Hint'}
+              <Icon name="bulb" size={20} /> {hint ? ex.hint : 'Hint'}
             </button>
           )}
           {onShowGrammar && (
             <button className="link-btn" onClick={onShowGrammar}>
-              <Icon name="book" size={18} /> Grammar
+              <Icon name="book" size={20} /> Grammar
             </button>
           )}
         </div>

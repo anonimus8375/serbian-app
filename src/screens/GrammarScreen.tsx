@@ -43,7 +43,7 @@ export function GrammarScreen({ reached, extra }: { reached: Set<string>; extra?
                 onClick={() => setOpen(card)}
               >
                 <span className="row-icon c-purple">
-                  <Icon name={locked ? 'lock' : 'book'} size={24} />
+                  <Icon name={locked ? 'lock' : 'book'} size={26} />
                 </span>
                 <span className="row-text">
                   <h3>{card.title}</h3>

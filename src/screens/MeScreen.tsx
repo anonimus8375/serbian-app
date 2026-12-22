@@ -20,13 +20,13 @@ export function MeScreen({ level }: { level: string }) {
   const [pending, setPending] = useState<Backup | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
 
-  const tiles: { icon: IconName; color: string; value: string; label: string }[] = [
-    { icon: 'flame', color: 'var(--orange)', value: String(s.streak), label: 'Day streak' },
-    { icon: 'bolt', color: 'var(--gold-edge)', value: String(s.xp), label: 'Total XP' },
-    { icon: 'book', color: 'var(--purple)', value: String(s.wordsLearned), label: 'Words and phrases' },
-    { icon: 'trophy', color: 'var(--green)', value: String(s.unitsDone), label: 'Units completed' },
-    { icon: 'check', color: 'var(--blue)', value: String(s.lessonsDone), label: 'Lessons done' },
-    { icon: 'target', color: 'var(--red)', value: s.reviewAccuracy === null ? '–' : `${s.reviewAccuracy}%`, label: 'Review accuracy' },
+  const tiles: { icon: IconName; color: 'gold' | 'orange' | 'purple' | 'green' | 'blue' | 'red'; value: string; label: string }[] = [
+    { icon: 'flame', color: 'orange', value: String(s.streak), label: 'Day streak' },
+    { icon: 'bolt', color: 'gold', value: String(s.xp), label: 'Total XP' },
+    { icon: 'book', color: 'purple', value: String(s.wordsLearned), label: 'Words and phrases' },
+    { icon: 'trophy', color: 'green', value: String(s.unitsDone), label: 'Units completed' },
+    { icon: 'check', color: 'blue', value: String(s.lessonsDone), label: 'Lessons done' },
+    { icon: 'target', color: 'red', value: s.reviewAccuracy === null ? '–' : `${s.reviewAccuracy}%`, label: 'Review accuracy' },
   ];
 
   const exportBackup = () =>
@@ -46,7 +46,7 @@ export function MeScreen({ level }: { level: string }) {
     <div className="screen">
       <header className="profile">
         <div className="profile-avatar">
-          <Icon name="user" size={44} />
+          <Icon name="user" size={48} />
         </div>
         <div>
           <h1>Learner</h1>
@@ -60,7 +60,7 @@ export function MeScreen({ level }: { level: string }) {
       <div className="stat-grid">
         {tiles.map((t) => (
           <div key={t.label} className="stat-tile">
-            <span style={{ color: t.color }}>
+            <span className={`stat-icon c-${t.color}`}>
               <Icon name={t.icon} size={26} />
             </span>
             <div>

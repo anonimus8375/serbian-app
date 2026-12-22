@@ -32,71 +32,134 @@
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 
+/*
+ * Design rules. Everything below is used by name; no one-off sizes or colours elsewhere.
+ * Contrast is checked by scripts/design.test.ts: text 4.5:1 or better, in light and dark.
+ */
 :root {
-  /* Brand and feedback colours: each has a darker "edge" used for the 3D bottom shadow. */
-  --blue: #2f6bff;
-  --blue-edge: #1f4fcc;
-  --blue-soft: #e7eeff;
-  --red: #ee4b57;
-  --red-edge: #c22f3b;
-  --red-soft: #ffe9eb;
-  --red-ink: #c22f3b;
-  --green: #21b86a;
-  --green-edge: #168f50;
-  --green-soft: #dff7e9;
-  --green-ink: #0f7a42;
-  --gold: #ffbf2e;
+  /* Accents: fill (carries white text), darker edge (the button's side), tint, and ink (text on neutrals). */
+  --blue: #2b62ff;
+  --blue-edge: #1a44c4;
+  --blue-soft: #e6edff;
+  --blue-ink: #1f52e6;
+  --purple: #7a45f0;
+  --purple-edge: #5a2bc4;
+  --purple-soft: #efe9ff;
+  --purple-ink: #6a35dd;
+  --green: #0a8749;
+  --green-edge: #066335;
+  --green-soft: #dcf8e8;
+  --green-ink: #0a6b3b;
+  --red: #dd3142;
+  --red-edge: #ab1f2e;
+  --red-soft: #ffe7ea;
+  --red-ink: #b3202f;
+  --orange: #cc4a08;
+  --orange-edge: #993503;
+  --orange-soft: #ffeedd;
+  --orange-ink: #bd4407;
+  --teal: #08837a;
+  --teal-edge: #055f58;
+  --pink: #d42a78;
+  --pink-edge: #a3195a;
+  /* Gold is bright, so it carries dark text. */
+  --gold: #ffc233;
   --gold-edge: #db9500;
-  --gold-soft: #fff4d6;
-  --orange: #ff8a1f;
-  --orange-edge: #d96a00;
-  --purple: #8b5cf6;
-  --purple-edge: #6c3fd8;
-  --purple-soft: #f0eaff;
-  --teal: #14b8a6;
-  --teal-edge: #0e8f81;
+  --gold-soft: #fff3d1;
+  --gold-ink: #8f5a00;
+  --on-gold: #5c3a00;
+  /* Brighter versions for fills without text: progress, flames, glows. */
+  --green-bright: #1fc673;
+  --green-glow: #7cf0b2;
+  --flame: #ff7a1a;
 
-  /* Neutrals */
-  --bg: #ffffff;
+  /* Neutrals: a cool, quiet page with white things to tap on it. */
+  --bg: #f3f5fb;
   --surface: #ffffff;
-  --sunk: #f3f4f8;
-  --line: #e3e5ec;
-  --line-strong: #cfd3dc;
-  --ink: #23252d;
-  --ink-soft: #5d6273;
-  --ink-faint: #9aa0ae;
+  --sunk: #e6eaf4;
+  --line: #dfe4f0;
+  --edge: #cbd2e3;
+  --line-strong: #b9c1d5;
+  --ink: #1d2130;
+  --ink-soft: #4d5468;
+  --ink-faint: #667085;
+  --scrim: rgb(22 27 45 / 0.5);
+  --shine: rgb(255 255 255 / 0.28);
+  --float: 0 10px 30px rgb(29 33 48 / 0.18);
+  /* How much of a unit's colour its text keeps on a neutral background. */
+  --keep: 100%;
 
-  --radius-s: 12px;
-  --radius: 16px;
-  --radius-l: 22px;
-  --edge: 4px;
-  --tabbar-h: 64px;
+  /* Corners */
+  --r-s: 10px;
+  --r-m: 16px;
+  --r-l: 24px;
+  --r-full: 999px;
+
+  /* Depth of the 3D edge */
+  --d-s: 3px;
+  --d-m: 5px;
+  --d-l: 8px;
+
+  /* Spacing */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 36px;
+
+  /* Type */
   --font: 'Nunito', ui-rounded, -apple-system, 'SF Pro Rounded', system-ui, sans-serif;
+  --t-xs: 0.76rem;
+  --t-s: 0.88rem;
+  --t-m: 1rem;
+  --t-l: 1.15rem;
+  --t-xl: 1.42rem;
+  --t-2xl: 1.85rem;
+  --t-3xl: 2.15rem;
+
+  /* Motion */
+  --press: 60ms;
+  --quick: 160ms;
+  --smooth: 280ms;
+  --slow: 600ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --statsbar-h: 60px;
+  --tabbar-h: 68px;
 
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --blue: #4a80ff;
-    --blue-edge: #2a5bd6;
-    --blue-soft: #1c2a4d;
-    --red-soft: #3d1d22;
-    --red-ink: #ff7a83;
-    --green-soft: #15382a;
-    --green-ink: #5fe0a0;
-    --gold-soft: #3d3216;
-    --purple-soft: #2c2347;
+    --blue-soft: #1d2b52;
+    --blue-ink: #92b1ff;
+    --purple-soft: #2d2450;
+    --purple-ink: #c0a6ff;
+    --green-soft: #12372a;
+    --green-ink: #62e3a4;
+    --red-soft: #42202a;
+    --red-ink: #ff9aa3;
+    --orange-soft: #40260f;
+    --orange-ink: #ff9d57;
+    --gold-soft: #3a2f12;
+    --gold-ink: #ffd166;
 
-    --bg: #14161c;
-    --surface: #1b1e26;
-    --sunk: #232733;
-    --line: #2d3240;
-    --line-strong: #3b4152;
-    --ink: #f1f2f6;
-    --ink-soft: #b4b9c7;
-    --ink-faint: #7a8091;
+    --bg: #12141b;
+    --surface: #1e222e;
+    --sunk: #2a3040;
+    --line: #333a4c;
+    --edge: #3f475d;
+    --line-strong: #56607a;
+    --ink: #f2f4fa;
+    --ink-soft: #bcc3d4;
+    --ink-faint: #9aa2b8;
+    --scrim: rgb(0 0 0 / 0.62);
+    --shine: rgb(255 255 255 / 0.2);
+    --float: 0 10px 30px rgb(0 0 0 / 0.5);
+    --keep: 45%;
 
     color-scheme: dark;
   }

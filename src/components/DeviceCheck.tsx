@@ -119,7 +119,7 @@ export function DeviceCheck() {
               className={`voice-option${o.id === selected?.id ? ' is-on' : ''}`}
               onClick={() => pick(o)}
             >
-              <Icon name="speaker" size={18} />
+              <Icon name="speaker" size={20} />
               <span>
                 {o.label} <span className="faint">({o.note})</span>
               </span>

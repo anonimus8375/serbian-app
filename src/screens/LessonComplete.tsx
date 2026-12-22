@@ -3,7 +3,7 @@ import { Button } from '../ui/Button.tsx';
 import { Icon, type IconName } from '../ui/Icon.tsx';
 import { say } from '../exercises/SpeakButton.tsx';
 
-const CONFETTI_COLORS = ['#2f6bff', '#ee4b57', '#ffbf2e', '#21b86a', '#8b5cf6', '#ff8a1f'];
+const CONFETTI_COLORS = ['#2b62ff', '#ff4d6d', '#ffc233', '#1fc673', '#7a45f0', '#ff7a1a'];
 
 /** Counts from 0 up to `to` over ~0.8 s. */
 function useCountUp(to: number, delay = 0) {
@@ -22,12 +22,12 @@ function useCountUp(to: number, delay = 0) {
   return n;
 }
 
-function Tile({ icon, label, value, color, delay }: { icon: IconName; label: string; value: string; color: string; delay: number }) {
+function Tile({ icon, label, value, color, delay }: { icon: IconName; label: string; value: string; color: 'gold' | 'green' | 'blue'; delay: number }) {
   return (
-    <div className="result-tile" style={{ '--c': color, animationDelay: `${delay}ms` } as CSSProperties}>
+    <div className={`result-tile c-${color}`} style={{ animationDelay: `${delay}ms` }}>
       <span className="result-label">{label}</span>
       <span className="result-value">
-        <Icon name={icon} size={22} />
+        <Icon name={icon} size={20} />
         {value}
       </span>
     </div>
@@ -88,15 +88,15 @@ export function LessonComplete({ xp, accuracy, seconds, perfect, newWords, headi
 
       <div className="complete-body">
         <div className={`complete-trophy${celebrate ? '' : ' dim'}`}>
-          <Icon name={celebrate ? 'trophy' : 'target'} size={88} />
+          <Icon name={celebrate ? 'trophy' : 'target'} size={48} />
         </div>
         <h1>{heading}</h1>
         <p className="muted">{message}</p>
 
         <div className="result-tiles">
-          <Tile icon="bolt" label="Total XP" value={String(xpShown)} color="var(--gold-edge)" delay={300} />
-          <Tile icon="target" label={perfect ? 'Perfect' : 'Accuracy'} value={`${accShown}%`} color="var(--green)" delay={420} />
-          <Tile icon="clock" label="Time" value={time} color="var(--blue)" delay={540} />
+          <Tile icon="bolt" label="Total XP" value={String(xpShown)} color="gold" delay={300} />
+          <Tile icon="target" label={perfect ? 'Perfect' : 'Accuracy'} value={`${accShown}%`} color="green" delay={420} />
+          <Tile icon="clock" label="Time" value={time} color="blue" delay={540} />
         </div>
 
         {newWords.length > 0 && (

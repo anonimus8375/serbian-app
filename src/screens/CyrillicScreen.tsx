@@ -12,7 +12,7 @@ export function CyrillicCard({ module, progress, open, onOpen }: { module: Cyril
   return (
     <button className="card card-pressable row-card cyr-card" disabled={!open} onClick={onOpen}>
       <span className="row-icon c-red cyr" aria-hidden="true">
-        {open ? 'Ћ' : <Icon name="lock" size={24} />}
+        {open ? 'Ћ' : <Icon name="lock" size={26} />}
       </span>
       <span className="row-text">
         <h3>Ćirilica: read the other alphabet</h3>
@@ -52,7 +52,7 @@ export function CyrillicScreen({
           return (
             <button key={lesson.id} className="card card-pressable row-card" disabled={locked} onClick={() => onStart(lesson)}>
               <span className={`row-icon ${isDone ? 'c-green' : 'c-red'}`}>
-                <Icon name={locked ? 'lock' : isDone ? 'check' : 'star'} size={24} />
+                <Icon name={locked ? 'lock' : isDone ? 'check' : 'star'} size={26} />
               </span>
               <span className="row-text">
                 <h3>{lesson.title}</h3>
