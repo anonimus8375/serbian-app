@@ -7,6 +7,13 @@ describe('normalize', () => {
     expect(normalize('„Kako si?“')).toBe('kako si');
   });
 
+  it('joins a word around its apostrophe', () => {
+    expect(normalize("I don't know")).toBe('i dont know');
+    expect(normalize('Šta’š?')).toBe('štaš');
+    expect(checkAnswer('dont touch that', ["Don't touch that!"]).correct).toBe(true);
+    expect(normalize("Je l' tako?")).toBe('je l tako');
+  });
+
   it('keeps diacritics', () => {
     expect(normalize('Laku NOĆ')).toBe('laku noć');
   });

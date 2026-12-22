@@ -10,11 +10,15 @@ export interface AnswerResult {
   expected: string;
 }
 
-/** Lowercase, drop punctuation, collapse whitespace. Keeps diacritics. */
+/**
+ * Lowercase, drop punctuation, collapse whitespace. Keeps diacritics.
+ * An apostrophe inside a word joins it, so "dont" matches "don't" and "štaš" matches "šta'š".
+ */
 export function normalize(text: string): string {
   return text
     .normalize('NFC')
     .toLowerCase()
+    .replace(/(?<=\p{L})['’](?=\p{L})/gu, '')
     .replace(/[.,!?;:"'„“”‚‘’«»…()\-–—]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
