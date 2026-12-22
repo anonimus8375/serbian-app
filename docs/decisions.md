@@ -257,3 +257,14 @@ December 2026:
   itself. One bundle had grown past the 2 MB offline limit and the production build failed. A
   corrected lesson now makes the phone download one level again, not everything.
 - **Punctuation stays with its word**: a line can no longer start with "?" or a comma.
+
+## Vocabulary count and word forms (December 2026)
+
+- **Where we are:** at the end of B1 the course has about 1,800 dictionary words and 900 phrases; the
+  curriculum aimed at about 3,050 words by then. Each unit spent many of its new-word places on case
+  and verb forms of words already taught (*šuma*, then *šumu*, *šume*).
+- **What changes from B2 on:** `šumu ~ šuma = forest (object)` in the source links a form to its
+  word. A word still needs three exercises in the unit that teaches it, counted over all its forms;
+  a new form of an older word needs one. That frees places for new words. The JSON schema is the
+  same (it uses the existing `vocab` link).
+- **Open:** how to close the rest of the gap (for example extra vocabulary lessons in A2 and B1).

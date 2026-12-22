@@ -150,6 +150,27 @@ describe('validateContent', () => {
     expect(errors).toContain('content/units/a1-01.json: "zdravo" is practised in 1 exercise(s); new words need at least 3');
   });
 
+  it('counts the forms of a word together, and asks less of forms of an older word', () => {
+    const words = vocab([
+      { id: 'zdravo', lemma: 'zdravo', english: 'hello', pos: 'interjection', unit: 'a1-01', reviewed: false },
+    ]);
+    const say = (line: string, id: string) => dialogue({ id, line });
+    const glossary = { zdravo: { en: 'hello', vocab: 'zdravo' }, 'laku noć': { en: 'good night' } };
+    const first = unit({ glossary }, ['a', 'b', 'c'].map((id) => say('Zdravo! Laku noć!', id)));
+    const later = (line: string) =>
+      file(
+        unit({
+          id: 'a1-02',
+          glossary: { zdravi: { en: 'hello (plural)', vocab: 'zdravo' } },
+          lessons: [{ id: 'a1-02-l1', title: 'x', kind: 'parts', reviewed: false, exercises: [say(line, 'd')] }],
+        }),
+        'content/units/a1-02.json',
+      );
+    const missing = (line: string) => run([file(first), later(line)], words, 3).filter((e) => e.includes('"zdravi"'));
+    expect(missing('Zdravi! Laku noć!')).toEqual([]);
+    expect(missing('Zdravo! Laku noć!')).toEqual(['content/units/a1-02.json: "zdravi" is never practised']);
+  });
+
   it('rejects glossary keys that are not normalised', () => {
     const errors = run([file(unit({ glossary: { Zdravo: { en: 'hi' }, 'laku noć': { en: 'x' }, ćao: { en: 'x' } } }))]);
     expect(errors.some((e) => e.includes('should be written "zdravo"'))).toBe(true);

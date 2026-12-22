@@ -166,6 +166,8 @@ export function validateContent(files: ContentFiles, opts: { minUses?: number } 
     else ids.set(id, where);
   };
   const glossary = new Set<string>(names);
+  const vocab = Vocab.safeParse(vocabFile.data);
+  const vocabById = new Map(vocab.success ? vocab.data.map((v) => [v.id as string, v]) : []);
   const cards = new Set<string>();
 
   for (const { file, unit } of units) {
@@ -216,9 +218,17 @@ export function validateContent(files: ContentFiles, opts: { minUses?: number } 
         }
       }
     }
-    for (const key of Object.keys(unit.glossary)) {
-      const n = uses.get(glossKey(key)) ?? 0;
-      if (n < minUses) errors.push(`${file.path}: "${key}" is practised in ${n} exercise(s); new words need at least ${minUses}`);
+    // Forms of one word (šuma, šumu) are practised together: the word needs the full count in
+    // the unit that teaches it, and a new form of a word from an earlier unit needs one use.
+    const count = (key: string) => uses.get(glossKey(key)) ?? 0;
+    const entries = Object.entries(unit.glossary);
+    for (const [key, g] of entries) {
+      const word = g.vocab ? vocabById.get(g.vocab) : undefined;
+      const known = word !== undefined && word.unit < unit.id;
+      const n = known ? count(key) : word ? entries.reduce((sum, [k, o]) => sum + (o.vocab === g.vocab ? count(k) : 0), 0) : count(key);
+      if (minUses > 0 && count(key) === 0) {
+        errors.push(`${file.path}: "${key}" is never practised`);
+      } else if (n < (known ? Math.min(1, minUses) : minUses)) errors.push(`${file.path}: "${key}" is practised in ${n} exercise(s); new words need at least ${minUses}`);
     }
   }
 

@@ -33,6 +33,10 @@ one item. `[pos gender]` adds the word to the master vocabulary: pos is one of n
 adv, pron, num, prep, conj, part, interj, phr; then m / f / n for nouns, impf / pf for
 verbs. Each new word must appear in at least 3 exercises of its unit.
 
+`šumu ~ šuma = forest (object)` declares another form of a word that has a `[pos]` line here
+or in an earlier unit. Forms are counted together with their word: the unit that teaches the
+word needs 3 exercises for all its forms, and a new form of an older word needs at least 1.
+
 ```
 ## english
 how are you = kako si

@@ -261,9 +261,13 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
       // "word = meaning [pos extra… lemma]", e.g. [n f], [v impf živeti], [adj]
       const m = line.match(/^(.*?) = (.*?)(?:\s*\[([^\]]+)\])?$/);
       if (!m) throw new SourceError(`line ${n}: expected "word = meaning [pos gender]"`);
-      const [, word, en, tags] = m;
+      const [, left, en, tags] = m;
+      // "šumu ~ šuma = forest (object)" is another form of a word already in the vocabulary.
+      const [word, base] = left.split(' ~ ').map((x) => x.trim());
       const key = glossKey(word);
       const entry: Unit['glossary'][string] = { en };
+      if (base && tags) throw new SourceError(`line ${n}: a form (~) takes its part of speech from "${base}"`);
+      if (base) entry.vocab = vocabId(base);
       if (tags) {
         const [pos, ...rest] = tags.trim().split(/\s+/);
         if (!POS[pos]) throw new SourceError(`line ${n}: unknown part of speech "${pos}"`);
