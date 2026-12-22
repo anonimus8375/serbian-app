@@ -112,7 +112,7 @@ s listen: Gde je apoteka? = Where's the pharmacy?
 s pick: Bio sam u apoteci. = I was at the pharmacy.
 s type: Imate li sirup za kašalj? = Do you have cough syrup?
 s tiles-en: Lek je skup. = The medicine is expensive.
-say una: Šta si kupio u apoteci? = What did you buy at the pharmacy? -> Sirup i tablete. | Sirup i tableta je. | Apoteka.
+say una: Šta si kupio u apoteci? = What did you buy at the pharmacy? -> Sirup i tablete. | Sirup i tableta je. | Od juče.
 s listen: Apoteka radi do deset. = The pharmacy is open until ten.
 s type-en: U apoteci. = At the pharmacy / In the pharmacy
 match: u apoteci = at the pharmacy; lek = medicine; sirup = syrup; tablete = tablets
@@ -124,7 +124,7 @@ s listen: Treba mi nešto za stomak. = I need something for my stomach.
 s pick: Ovo je dobar lek za grip. = This is a good medicine for flu.
 s type: Treba mi nešto za glavu. = I need something for my head.
 s tiles-en: Da li mi treba recept? = Do I need a prescription?
-say prodavacica: Za šta Vam treba? = What do you need it for? -> Za grlo, boli me. | Za grlo, bole me. | Treba.
+say prodavacica: Za šta Vam treba? = What do you need it for? -> Za grlo, boli me. | Za grlo, bole me. | Od juče.
 s listen: Za ovaj lek treba recept. = You need a prescription for this medicine.
 s type-en: Imate li nešto protiv bolova? = Do you have anything for pain? / Do you have a painkiller?
 match: imate li nešto protiv bolova = do you have something for pain?; treba mi nešto za grlo = I need something for my throat; recept = prescription; tableta = tablet
@@ -148,7 +148,7 @@ s listen: Hteo bih da zakažem pregled. = I'd like to book an appointment.
 s pick: Imate li termin za sutra? = Do you have an appointment for tomorrow?
 s type: Imam termin u deset. = I have an appointment at ten.
 s tiles-en: Sledeći termin je u petak. = The next slot is on Friday.
-say prodavacica: Kada Vam odgovara? = When suits you? -> Sutra ujutru, ako može. | Sutra ujutru, ako mogu je. | Odgovara.
+say prodavacica: Kada Vam odgovara? = When suits you? -> Sutra ujutru, ako može. | Sutra ujutru, ako mogu je. | Kod kuće, imam grip.
 s listen: Moram da zakažem pregled kod zubara. = I have to book an appointment at the dentist's.
 s type-en: Zakazao sam pregled. = I've booked an appointment / I booked a check-up
 match: zakazao sam pregled = I've booked an appointment; zakazati = to book; termin = appointment; pregled = check-up
@@ -195,7 +195,7 @@ roleplay: Your turn: buy medicine for your cold
 + Hvala, doviđenja! -> end
 - Idite kod lekara. :: That's her advice. Say *Važi, hvala!*
 
-say lekar: Šta Vas boli? = What hurts? -> Grlo, od juče. | Grlo, do juče. | Boli.
+say lekar: Šta Vas boli? = What hurts? -> Grlo, od juče. | Grlo, do juče. | Dvadesetog marta.
 s type: Treba mi lek za glavu. = I need medicine for my head.
 s tiles: Zakazaću pregled za petak. = I'll book a check-up for Friday.
 s listen: Imate li alergiju? = Do you have any allergies?

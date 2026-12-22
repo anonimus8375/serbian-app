@@ -102,7 +102,7 @@ una: Bilo je predivno! Hvala, Jelena! = It was wonderful! Thanks, Jelena!
 
 qe: What does Jelena say they must see? -> The fortress | The museum | The church
 qe: Until when is the museum open? -> Until five | Until ten | All night
-say you: Šta vredi videti? = What's worth seeing? -> Obavezno tvrđava! | Obavezno tvrđavu je! | Vredi.
+say you: Šta vredi videti? = What's worth seeing? -> Obavezno tvrđava! | Obavezno tvrđavu je! | U devet.
 say una: Možete li da nas slikate? = Could you take a photo of us? -> Naravno! | Naravno je! | Slikate.
 q: “Until when is the museum open?”: -> Do kada radi muzej? | Do kada muzej je? | Kada radi do muzej?
 match: muzej = museum; tvrđava = fortress; crkva = church; spomenik = monument; reka = river
@@ -114,7 +114,7 @@ s listen: Obavezno idite na tvrđavu. = Definitely go to the fortress.
 s pick: Vredi videti muzej. = The museum is worth seeing.
 s type: Šta vredi videti u Beogradu? = What's worth seeing in Belgrade?
 s tiles-en: Ne vredi, dosadno je. = It's not worth it, it's boring.
-say luka: Šta da vidim u Beogradu? = What should I see in Belgrade? -> Obavezno Kalemegdan! | Obavezno Kalemegdan je! | Vidim.
+say luka: Šta da vidim u Beogradu? = What should I see in Belgrade? -> Obavezno Kalemegdan! | Obavezno Kalemegdan je! | Kasno, imam puno posla.
 s listen: Crkva je stara i lepa. = The church is old and beautiful.
 s type-en: Šta vredi videti? = What's worth seeing?
 match: šta vredi videti = what's worth seeing?; vredi = it's worth; obavezno = definitely; turisti = tourists
@@ -125,7 +125,7 @@ s listen: Idemo na tvrđavu. = We're going to the fortress.
 s pick: Dunav je velika reka. = The Danube is a big river.
 s type: Sedimo na obali. = We're sitting on the riverbank.
 s tiles-en: Spomenik je na trgu. = The monument is in the square.
-say jelena: Gde idemo prvo? = Where are we going first? -> Na tvrđavu! | Na tvrđava! | Prvo.
+say jelena: Gde idemo prvo? = Where are we going first? -> Na tvrđavu! | Na tvrđava! | Mali, ali lep.
 s listen: Pogled sa tvrđave je predivan. = The view from the fortress is gorgeous.
 s type-en: Na obali. = On the riverbank / On the bank
 match: na tvrđavu = to the fortress; Dunav = the Danube; na obali = on the riverbank; obala = bank
@@ -137,7 +137,7 @@ s listen: Radno vreme je od devet do pet. = Opening hours are nine to five.
 s pick: Muzej ne radi ponedeljkom. = The museum is closed on Mondays.
 s type: Koliko košta ulaznica? = How much is a ticket?
 s tiles-en: Gde je ulaz? = Where's the entrance?
-say turista: Izvinite, gde je ulaz u muzej? = Excuse me, where's the museum entrance? -> Tamo, levo. | Tamo, ulaz je. | Ulaz.
+say turista: Izvinite, gde je ulaz u muzej? = Excuse me, where's the museum entrance? -> Tamo, levo. | Tamo, ulaz je. | Odlično, hvala!
 s listen: Ulaznica je jeftina. = The ticket is cheap.
 s type-en: Do kada radi muzej? = Until when is the museum open? / What time does the museum close?
 match: radno vreme = opening hours; do kada radi muzej = until when is the museum open?; ulaz = entrance; ulaznica = ticket
@@ -149,7 +149,7 @@ s listen: Slikaj nas, Jelena! = Take a photo of us, Jelena!
 s pick: Još jednom, molim Vas. = Once more, please.
 s type: Odlična slika! = Great photo!
 s tiles-en: Slikaj me ispred crkve. = Take a photo of me in front of the church.
-say turista: Hoćete da Vas slikam? = Shall I take a photo of you? -> Može, hvala! | Može, hvala je! | Slikam.
+say turista: Hoćete da Vas slikam? = Shall I take a photo of you? -> Može, hvala! | Može, hvala je! | Plava je lepša.
 s listen: Imam sto slika sa Dunava. = I have a hundred photos of the Danube.
 s type-en: Slikaj nas! = Take a photo of us! / Take our picture!
 match: možete li da nas slikate = could you take a photo of us?; slikate = (that) you take a photo; slikaj nas = take a photo of us; vodič = guide
@@ -160,7 +160,7 @@ s listen: Vodič kaže da je crkva jako stara. = The guide says the church is ve
 s pick: Turisti su na tvrđavi. = The tourists are at the fortress.
 s type: Obavezno probaj ribu ovde. = Definitely try the fish here.
 s tiles-en: Ne vredi, previše je skupo. = It's not worth it, it's too expensive.
-say una: Je l' vredi otići u muzej? = Is it worth going to the museum? -> Vredi, obavezno! | Vredi, obavezno je je! | Muzej.
+say una: Je l' vredi otići u muzej? = Is it worth going to the museum? -> Vredi, obavezno! | Vredi, obavezno je je! | Na ime Alberto.
 s listen: Vodič je odličan. = The guide is excellent.
 s type-en: Obavezno! = Definitely! / A must!
 match: obavezno = definitely; vodič = guide; turisti = tourists; spomenik = monument
@@ -195,7 +195,7 @@ roleplay: Your turn: plan the day with Jelena
 + Jelena, slikaj nas! -> end
 - Slikaj me. :: Both of you: *slikaj nas*.
 
-say marko: Šta si video u Novom Sadu? = What did you see in Novi Sad? -> Tvrđavu i Dunav. | Tvrđava i Dunava. | Videli.
+say marko: Šta si video u Novom Sadu? = What did you see in Novi Sad? -> Tvrđavu i Dunav. | Tvrđava i Dunava. | U devet.
 s type: Crkva je pored muzeja. = The church is next to the museum.
 s tiles: Ulaz je tamo. = The entrance is over there.
 s listen: Na obali ima puno kafića. = There are lots of cafés on the riverbank.

@@ -135,8 +135,8 @@ tara: Poslala sam. Čekaj… poslala sam prvu verziju. = I've sent it. Wait… I
 qe: What's Tara applying for? -> An internship | A room in a flat | A language course
 qe: What did he want to attach? -> A picture with a guitar | His CV | A letter from his dad
 qe: What goes wrong at the end? -> He sent the first version | He forgot the address | The internet went down
-say tara: Kako da počnem mejl? = How do I start the email? -> Sa "Poštovani". | Sa "Srdačan pozdrav". | Mejl.
-say jelena: A kako da završim pismo? = And how do I end the letter? -> "Srdačan pozdrav", i ime. | "Poštovana", i ime. | Pismo.
+say tara: Kako da počnem mejl? = How do I start the email? -> Sa "Poštovani". | Sa "Srdačan pozdrav". | Vraćajući se sa posla.
+say jelena: A kako da završim pismo? = And how do I end the letter? -> "Srdačan pozdrav", i ime. | "Poštovana", i ime. | Kad budem znao, reći ću ti.
 fill: Poštovana ___ Petrović, = Dear Mrs Petrović, -> gospođo | gospođa | gospodine
 hint: formal-email
 match: prijava = application; praksa = internship; prilog = attachment; biografija = CV; hemijska = ballpoint pen; štampač = printer
@@ -148,7 +148,7 @@ s listen: Poštovana gospođo Petrović, hvala na pismu. = Dear Mrs Petrović, t
 s pick: Poštovani gospodine Petroviću, čitao sam Vaš oglas. = Dear Mr Petrović, I've read your advert.
 s type: Obraćam Vam se u vezi sa praksom. = I'm writing to you about the internship.
 s tiles-en: Prijavljujem se za posao iz oglasa. = I'm applying for the job in the advert.
-say una: Pišem direktorki. "Draga" ili "poštovana"? = I'm writing to the manager. "Draga" or "poštovana"? -> Poštovana! Ne poznaješ je dobro. | Poštovani! Ne poznaješ je dobro. | Pismo.
+say una: Pišem direktorki. "Draga" ili "poštovana"? = I'm writing to the manager. "Draga" or "poštovana"? -> Poštovana! Ne poznaješ je dobro. | Poštovani! Ne poznaješ je dobro. | "Srdačan pozdrav", i ime.
 s listen: Gospodine, ispala Vam je hemijska! = Sir, you've dropped your pen!
 s type-en: Prijavljujem se za praksu. = I'm applying for the internship / I am applying for the internship / I'm applying for an internship
 match: poštovani = Dear Sir or Madam; poštovana = Dear (to a woman); gospodine = sir; gospođo = madam; obraćam Vam se = I'm writing to you; prijavljujem se = I'm applying
@@ -160,7 +160,7 @@ s listen: Bio bih Vam zahvalan na odgovoru. = I'd be grateful for your reply.
 s pick: Molim Vas da mi pošaljete račun. = Please send me the bill.
 s type: Molim Vas da mi pošaljete račun. = Please send me the bill.
 s tiles-en: Molim Vas da mi odgovorite u najkraćem roku. = Please reply to me as soon as possible.
-say direktorka: Kad mogu da očekujem izveštaj? = When can I expect the report? -> Najkasnije do srede. | Srdačan pozdrav do srede. | Izveštaj.
+say direktorka: Kad mogu da očekujem izveštaj? = When can I expect the report? -> Najkasnije do srede. | Srdačan pozdrav do srede. | Pametna, i uvek kasni.
 s listen: Da li biste mogli da mi pošaljete adresu? = Could you send me the address?
 s type-en: Molim Vas da mi odgovorite do petka. = Please reply to me by Friday / Please reply by Friday / Please answer me by Friday
 match: najkasnije do = by … at the latest; u najkraćem roku = as soon as possible; šaljem = I'm sending; šaljete = you're sending; nadam se odgovoru = I look forward to your reply
@@ -172,7 +172,7 @@ s listen: Zaboravili ste prilog! = You've forgotten the attachment!
 s pick: Molim Vas da prijavu dostavite najkasnije do petka. = Please submit your application by Friday at the latest.
 s type: U prilogu Vam šaljem ugovor. = Please find attached the contract.
 s tiles-en: Koje papire treba da dostavim? = Which documents do I need to submit?
-say direktorka: Mejl je stigao bez priloga. = The email arrived without the attachment. -> Izvinite! Odmah šaljem ponovo. | Izvinite! Odmah šaljete ponovo. | Mejl.
+say direktorka: Mejl je stigao bez priloga. = The email arrived without the attachment. -> Izvinite! Odmah šaljem ponovo. | Izvinite! Odmah šaljete ponovo. | Sa "Poštovani".
 s listen: Odštampaj mi prijavu, molim te. = Print my application for me, please.
 s type-en: U prilogu Vam šaljem biografiju. = Please find attached my CV / I'm sending you my CV in the attachment / I'm attaching my CV
 match: u prilogu Vam šaljem = please find attached; dostavim = (that) I submit; dostavite = submit!; odštampaj = print!; odštampao = printed; priloga = attachment (genitive)
@@ -184,7 +184,7 @@ s listen: Kupio sam kod Vas štampač, ali ne radi. = I bought a printer from yo
 s pick: Žao nam je zbog kašnjenja. Kakva neprijatnost! = We're sorry about the delay. How unpleasant!
 s type: Nisam zadovoljan uslugom. = I'm not satisfied with the service.
 s tiles-en: Čekam odgovor već mesec dana. = I've been waiting for a reply for a month.
-say una: Štampač opet ne radi! Šta da radimo? = The printer isn't working again! What shall we do? -> Pišem im odmah: "Poštovani, nisam zadovoljan…" | Napisao im: "Poštovani, nisam zadovoljan…" | Štampač.
+say una: Štampač opet ne radi! Šta da radimo? = The printer isn't working again! What shall we do? -> Pišem im odmah: "Poštovani, nisam zadovoljan…" | Napisao im: "Poštovani, nisam zadovoljan…" | Kupio bih kuću na moru.
 s listen: Hvala Vam. Bez Vas bi bila velika neprijatnost. = Thank you. Without you it would have been very unpleasant.
 s type-en: Nisam zadovoljan uslugom. = I'm not satisfied with the service / I'm not happy with the service / I am not satisfied with the service
 match: neprijatnost = inconvenience; hemijska = ballpoint pen; štampač = printer; gospodin = gentleman; gospođa = lady
@@ -196,7 +196,7 @@ s listen: Nadam se odgovoru. S poštovanjem, Alberto. = I look forward to your r
 s pick: Unapred hvala na pomoći. = Thank you in advance for your help.
 s type: Srdačan pozdrav = Kind regards
 s tiles-en: Ako imate pitanja, slobodno me pozovite. = If you have any questions, feel free to call me.
-say tara: "S poštovanjem" ili "vidimo se"? = "Yours faithfully" or "see you"? -> S poštovanjem! To je direktorka. | Unapred hvala! To je direktorka. | Pozdrav.
+say tara: "S poštovanjem" ili "vidimo se"? = "Yours faithfully" or "see you"? -> S poštovanjem! To je direktorka. | Unapred hvala! To je direktorka. | Deci iz zgrade.
 s listen: Srdačan pozdrav iz Beograda! = Kind regards from Belgrade!
 s type-en: Unapred hvala. = Thank you in advance / Thanks in advance
 match: unapred hvala = thank you in advance; srdačan pozdrav = kind regards; s poštovanjem = yours faithfully; nadam se odgovoru = I look forward to your reply; prijavu = application (object)
@@ -208,7 +208,7 @@ s listen: Poštovani gospodine, primili smo Vašu prijavu. = Dear Sir, we have r
 s pick: Pozivamo Vas na razgovor u četvrtak. = We invite you for an interview on Thursday.
 s type: Hvala na odgovoru. = Thank you for your reply.
 s tiles-en: Termin mi odgovara. Vidimo se u četvrtak. = The time suits me. See you on Thursday.
-say direktorka: Da li Vam odgovara četvrtak u deset? = Does Thursday at ten suit you? -> Odgovara mi, hvala Vam. | Odgovara me, hvala Vam. | Četvrtak.
+say direktorka: Da li Vam odgovara četvrtak u deset? = Does Thursday at ten suit you? -> Odgovara mi, hvala Vam. | Odgovara me, hvala Vam. | Pametna, i uvek kasni.
 s listen: Žao nam je, nemamo praksu ovog leta. = We're sorry, we don't have an internship this summer.
 s type-en: Hvala Vam na brzom odgovoru. = Thank you for your quick reply / Thank you for the quick reply / Thanks for your quick reply
 match: praksu = internship (object); biografiju = CV (object); prilog = attachment; prijava = application; poštovani = Dear Sir or Madam

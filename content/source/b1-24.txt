@@ -93,8 +93,8 @@ you: I malo tvrdoglava. Samo malo! = And a bit stubborn. Just a bit!
 qe: What does Alberto think of Sara? -> Clever, funny, a heart of gold | Lazy, selfish and rude | Stubborn but always kind
 qe: What does Una say about Tara? -> Lazy but honest | Patient and kind | Stingy but funny
 qe: How does Alberto describe Una? -> Wonderful, patient, honest… and a bit stubborn | Lazy, disorganised, stubborn… but always funny | Shy at first, then loud and cheerful
-say lidija: Kakva je Sara? = What's Sara like? -> Pametna je i duhovita. | Pametan je i duhovit. | Sara.
-say una: Kakva sam ja? = What am I like? -> Divna, ali malo tvrdoglava. | Divna, ali malo tvrdoglav. | Una.
+say lidija: Kakva je Sara? = What's Sara like? -> Pametna je i duhovita. | Pametan je i duhovit. | Gde god hoćeš.
+say una: Kakva sam ja? = What am I like? -> Divna, ali malo tvrdoglava. | Divna, ali malo tvrdoglav. | U gužvi smo, kasnimo malo.
 fill: Sara je ___. = Sara is hard-working. -> vredna | vredan | lenj
 match: iskren = honest; lenj = lazy; tvrdoglav = stubborn; strpljiv = patient; škrt = stingy
 
@@ -118,7 +118,7 @@ s listen: Tara je lenja, ali je iskrena. = Tara's lazy, but she's honest.
 s pick: On je škrt, nikad ne plaća piće. = He's stingy, he never buys a drink.
 s type: Malo je tvrdoglava. = She's a bit stubborn.
 s tiles-en: Ne volim kad je neko sebičan. = I don't like it when someone's selfish.
-say marko: Kakav je tvoj šef? = What's your boss like? -> Nije loš, ali je malo sebičan. | Nije loša, ali je malo sebična. | Šef.
+say marko: Kakav je tvoj šef? = What's your boss like? -> Nije loš, ali je malo sebičan. | Nije loša, ali je malo sebična. | Izašla je iz autobusa, dolazi.
 s listen: Ne mogu da ga podnesem. = I can't stand him.
 s type-en: Malo je tvrdoglav. = He's a bit stubborn / He's slightly stubborn
 match: lenj = lazy; škrt = stingy; sebičan = selfish; podnesem = I stand
@@ -130,7 +130,7 @@ s listen: Ponekad kasni, ali uvek dođe. = Sometimes he's late, but he always co
 s pick: Ume da bude lenj nedeljom. = He can be lazy on Sundays.
 s type: Ponekad kasni. = Sometimes she's late.
 s tiles-en: Stalno priča o fudbalu. = He's always talking about football.
-say una: Šta ti smeta kod mene? = What bothers you about me? -> Ništa! Pa… ponekad kasniš. | Ništa! Pa… ponekad kasni. | Smetam.
+say una: Šta ti smeta kod mene? = What bothers you about me? -> Ništa! Pa… ponekad kasniš. | Ništa! Pa… ponekad kasni. | Kod Nenada, naravno!
 s listen: Uvek zaboravlja ključeve. = She always forgets her keys.
 s type-en: Uvek kasni. = He's always late / She's always late
 match: strpljiva = patient (f); stidljiva = shy (f); duhovita = funny (f); vredna = hard-working (f)
@@ -142,7 +142,7 @@ s listen: Velikodušan je, uvek časti. = He's generous, he always treats everyo
 s pick: Duhovit je, sa njim nikad nije dosadno. = He's funny, it's never boring with him.
 s type: On je velikodušan. = He's generous.
 s tiles-en: Sara je stidljiva, ali duhovita. = Sara's shy, but funny.
-say ana: Kakav je Stefan? = What's Stefan like? -> Pouzdan i duhovit. | Pouzdan i duhovita. | Stefan.
+say ana: Kakav je Stefan? = What's Stefan like? -> Pouzdan i duhovit. | Pouzdan i duhovita. | Na uglu, kod crkve.
 s listen: Strpljiv je sa Tarom. = He's patient with Tara.
 s type-en: On je velikodušan. = He's generous
 match: velikodušan = generous; duhovit = funny (m); strpljiv = patient (m); iskren = honest (m)
@@ -154,7 +154,7 @@ s listen: On je lenj, a ona je vredna. Savršen par! = He's lazy and she's hard-
 s pick: Oboje su tvrdoglavi. = They're both stubborn.
 s type: Odlično se slažu. = They get on really well.
 s tiles-en: Ima svoje mane, kao i svi. = She has her faults, like everyone.
-say lidija: Da li se Tara i Sara slažu? = Do Tara and Sara get on? -> Mislim da se odlično slažu. | Mislim da se odlično slažem. | Sara.
+say lidija: Da li se Tara i Sara slažu? = Do Tara and Sara get on? -> Mislim da se odlično slažu. | Mislim da se odlično slažem. | Pametna je i duhovita.
 s listen: Tara je iskrena, a Sara je poštena. = Tara's honest, and Sara's decent.
 s type-en: Odlično se slažu. = They get on really well / They get on brilliantly
 match: tvrdoglava = stubborn (f); iskrena = honest (f); zlatno srce = a heart of gold; podnesem = I stand
@@ -166,7 +166,7 @@ s listen: Nije baš strpljiva ujutru. = She's not exactly patient in the morning
 s pick: Una je pametna i vredna. = Una's clever and hard-working.
 s type: Samo malo! = Just a bit!
 s tiles-en: Una je najbolja osoba koju znam. = Una's the best person I know.
-say una: Jesam li ja tvrdoglava? = Am I stubborn? -> Ne, samo znaš šta hoćeš! | Ne, samo znam šta hoćeš! | Tvrdoglava.
+say una: Jesam li ja tvrdoglava? = Am I stubborn? -> Ne, samo znaš šta hoćeš! | Ne, samo znam šta hoćeš! | Vesni, kao i uvek.
 s listen: Kad je gladna, nije baš fina. = When she's hungry, she's not exactly nice.
 s type-en: Samo malo! = Just a bit! / Only a little!
 match: duhovita = funny (f); strpljiva = patient (f); poštena = decent (f); stidljiva = shy (f)
@@ -190,7 +190,7 @@ roleplay: Your turn: give Lidija your opinion
 + Ima zlatno srce, kao i Vi. -> end
 - Una je škrta i sebična. :: Careful! She's listening: *Divna, strpljiva…*
 
-say nenad: Kakav je tvoj šef? = What's your boss like? -> Pošten, ali malo tvrdoglav. | Poštena, ali malo tvrdoglava. | Šef.
+say nenad: Kakav je tvoj šef? = What's your boss like? -> Pošten, ali malo tvrdoglav. | Poštena, ali malo tvrdoglava. | Iz Novog Sada, na severu.
 s type: Ona je iskrena. = She's honest.
 s tiles: Tara je lenja, ali duhovita. = Tara's lazy, but funny.
 s listen: Vesna je dobra, ali previše priča. = Vesna's nice, but she talks too much.

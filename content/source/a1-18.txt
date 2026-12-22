@@ -77,7 +77,7 @@ una: Sledeći put ja častim! = Next time it's my treat!
 qe: Who pays? -> Alberto | Una and Ana | Nobody
 qe: How does Alberto pay? -> By card | In cash | Una pays
 say konobar: Zajedno ili odvojeno? = Together or separately? -> Zajedno, ja častim. | Može kartica. | Račun, molim.
-say ana: Hvala, Alberto! = Thanks, Alberto! -> Nema na čemu! | Ja častim. | Odvojeno.
+say ana: Hvala, Alberto! = Thanks, Alberto! -> Nema na čemu! | Ja častim. | Ja sam Alberto, novi komšija.
 q: “The bill, please”: -> Račun, molim. | Račun, hvala. | Kusur, molim.
 match: račun = bill; kartica = card; kusur = change; odvojeno = separately; gotovina = cash
 
@@ -143,7 +143,7 @@ s type-en: Ovo je za Vas. = This is for you
 match: kusur = change; zadržite kusur = keep the change; bakšiš = tip (casual); napojnica = tip (standard)
 
 ## lesson Leaving [parts]
-say konobar: Hvala, prijatno! = Thank you, have a nice evening! -> Hvala, doviđenja! | Prijatno je. | Odvojeno.
+say konobar: Hvala, prijatno! = Thank you, have a nice evening! -> Hvala, doviđenja! | Prijatno je. | Ja sam Unin dečko.
 s tiles: Hvala, doviđenja! = Thanks, goodbye!
 s listen: Prijatno! = Have a nice day!
 s pick: Račun je skup! = The bill is expensive!
@@ -171,7 +171,7 @@ roleplay: Your turn: pay the bill
 + Hvala, doviđenja! -> end
 - Ja častim kusur. :: Leaving the change? *Zadržite kusur*.
 
-say una: Ko plaća danas? = Who's paying today? -> Ja častim! | Ti plaćaš. | Napojnica.
+say una: Ko plaća danas? = Who's paying today? -> Ja častim! | Ti plaćaš. | Napojnica je za nju.
 s type: Račun, molim. Možemo li da platimo karticom? = The bill, please. Can we pay by card?
 s tiles: Imate li kusur? = Do you have change?
 s listen: Plaćaš ti ili ja? = Are you paying or am I?

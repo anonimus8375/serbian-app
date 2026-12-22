@@ -135,8 +135,8 @@ una: Vesna. Ko drugi? = Vesna. Who else?
 qe: What does Lidija want to see? -> The forecast | The sports news | A film
 qe: According to the minister, what's falling? -> Inflation | Salaries | Snow
 qe: Why is Una in the news? -> She sings in the shower | She has won a singing prize | She's on strike with her colleagues
-say nenad: Ministar opet laže! = The minister's lying again! -> Nenade, on te ne čuje. | Nenade, on ti ne čuje. | Ministar.
-say vesna: Čula sam da se sele! = I've heard they're moving! -> Prema rečima koje komšinice? | Prema rečima koja komšinica? | Vest.
+say nenad: Ministar opet laže! = The minister's lying again! -> Nenade, on te ne čuje. | Nenade, on ti ne čuje. | Bio jednom jedan car…
+say vesna: Čula sam da se sele! = I've heard they're moving! -> Prema rečima koje komšinice? | Prema rečima koja komšinica? | Kad je to čula, nasmejala se.
 fill: Prema ___ svedoka, bilo je mirno. = According to a witness, it was quiet. -> rečima | reči | reč
 hint: news-language
 match: vlada = government; izbori = elections; sud = court; porez = tax; poplava = flood; štrajk = strike
@@ -148,7 +148,7 @@ s listen: Naslov je odličan, a vest dosadna. = The headline's great, and the st
 s pick: Svi naslovi su isti danas. = All the headlines are the same today.
 s type: To su lažne vesti. = That's fake news.
 s tiles-en: Novinarka je pitala, a ministar nije odgovorio. = The journalist asked, and the minister didn't answer.
-say una: Piše da kafa nije zdrava! = It says coffee's bad for you! -> Ma, to su lažne vesti! | Ma, to je lažna vesti! | Kafa.
+say una: Piše da kafa nije zdrava! = It says coffee's bad for you! -> Ma, to su lažne vesti! | Ma, to je lažna vesti! | Pa, ono, kao, nije loš.
 s listen: Jesi li pročitao članak ili samo naslov? = Did you read the article or only the headline?
 s type-en: To su lažne vesti. = That's fake news / It's fake news / This is fake news
 match: naslov = headline; naslovi = headlines; naslove = headlines (object); lažne vesti = fake news; novinar = journalist (man); novinarka = journalist (woman)
@@ -160,7 +160,7 @@ s listen: Predsednik nije na vestima samo kad spava. = The president's off the n
 s pick: Dve stranke, a ista priča. = Two parties, and the same story.
 s type: Izbori su u nedelju. = The elections are on Sunday.
 s tiles-en: Građani čekaju odgovor vlade. = The citizens are waiting for the government's answer.
-say nenad: Pre izbora svi su dobri! = Before elections they're all nice! -> A posle izbora ih nema! | A posle izbori ih nema! | Nedelja.
+say nenad: Pre izbora svi su dobri! = Before elections they're all nice! -> A posle izbora ih nema! | A posle izbori ih nema! | Puno posla, ali dobro.
 s listen: Na izborima je glasalo pola građana. = Half the citizens voted in the elections.
 s type-en: Izbori su u nedelju. = The elections are on Sunday / The election is on Sunday / Elections are on Sunday
 match: predsednik = president; ministar = minister; stranka = party; stranke = parties; građani = citizens; vlade = government (genitive)
@@ -172,7 +172,7 @@ s listen: Porez je opet veći. = The tax is higher again.
 s pick: Cene rastu brže od plata. = Prices rise faster than salaries.
 s type: Inflacija pada. = Inflation is falling.
 s tiles-en: Podaci su dobri, a novčanik je prazan. = The figures are good, and the wallet's empty.
-say lidija: Zašto je sve ovako skupo? = Why's everything so expensive? -> Zbog inflacije, kažu. | Zbog inflacija, kažu. | Cena.
+say lidija: Zašto je sve ovako skupo? = Why's everything so expensive? -> Zbog inflacije, kažu. | Zbog inflacija, kažu. | Znači, ovako: bila je noć…
 s listen: Svi vole novac, a niko ne voli poreze. = Everybody loves money, and nobody loves taxes.
 s type-en: Inflacija pada. = Inflation is falling / Inflation's falling / Inflation is going down
 match: inflacija = inflation; inflacije = inflation (genitive); porez = tax; poreze = taxes (object); podaci = data; prema poslednjim podacima = according to the latest figures
@@ -184,7 +184,7 @@ s listen: Optužen je zbog četrdeset tegli ajvara. = He's charged over forty ja
 s pick: Sudija je pitao: "Zašto baš ajvar?" = The judge asked: "Why ajvar?"
 s type: Prema rečima svedoka, bio je gladan. = According to a witness, he was hungry.
 s tiles-en: Kako je saopšteno, sud je odlučio: jedna godina bez ajvara. = As was announced, the court has decided: one year without ajvar.
-say una: Šta kaže sudija? = What does the judge say? -> Da mora da vrati sve tegle. | Da mora da vrati sve tegli. | Sud.
+say una: Šta kaže sudija? = What does the judge say? -> Da mora da vrati sve tegle. | Da mora da vrati sve tegli. | Zato što je danas post.
 s listen: Svedok kaže da ga je video. = The witness says he saw him.
 s type-en: Danas je na sudu. = He's in court today / He is in court today / Today he's in court / She's in court today
 match: sud = court; sudu = court (location); sudija = judge; optužen = charged (m); prema rečima = according to; kako je saopšteno = as was announced
@@ -196,7 +196,7 @@ s listen: Na jugu su poplave, povređenih nema. = There are floods in the south,
 s pick: Radovi na putu traju već godinu dana. = The roadworks have been going on for a year.
 s type: Povređenih nema. = Nobody's injured.
 s tiles-en: Očekuje se sneg na planinama. = Snow is expected in the mountains.
-say stefan: Zašto kasniš? = Why are you late? -> Radovi na putu, opet. | Radovi na put, opet. | Put.
+say stefan: Zašto kasniš? = Why are you late? -> Radovi na putu, opet. | Radovi na put, opet. | Pametna, i uvek kasni.
 s listen: Vozači autobusa su u štrajku. = Bus drivers are on strike.
 s type-en: Vozači su u štrajku. = The drivers are on strike / Drivers are on strike
 match: poplava = flood; poplave = floods; radovi na putu = roadworks; povređenih = injured (genitive); štrajk = strike; štrajku = strike (location)
@@ -208,7 +208,7 @@ s listen: Ne gledam vesti, bolje spavam! = I don't watch the news, I sleep bette
 s pick: Ništa novo: kiša, politika i sport. = Nothing new: rain, politics and sport.
 s type: Jesi li čuo za poplave? = Have you heard about the floods?
 s tiles-en: Gledamo uživo, sve se vidi. = We're watching live, you can see everything.
-say marko: Čuo si? Biće besplatan prevoz! = Have you heard? Public transport's going to be free! -> Ne verujem dok ne vidim. | Ne verujem dok ne vidiš. | Autobus.
+say marko: Čuo si? Biće besplatan prevoz! = Have you heard? Public transport's going to be free! -> Ne verujem dok ne vidim. | Ne verujem dok ne vidiš. | Sparno je, biće oluja.
 s listen: Dobra vest: sutra ne radimo! = Good news: we're off work tomorrow!
 s type-en: Jesi li čuo za štrajk? = Have you heard about the strike? / Did you hear about the strike?
 match: uživo = live; građana = citizens (genitive); izbora = elections (genitive); izborima = elections (location); ministra = minister (object); predsednika = president (object)

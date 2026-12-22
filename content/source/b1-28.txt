@@ -88,8 +88,8 @@ you: Malo. Na kraju me je Una zagrlila i rekla: Srećan rođendan, ljubavi. = A 
 qe: What did Marko do at the start? -> Invited Alberto for a beer | Called the police about the noise | Baked a cake for Una
 qe: What happened as soon as Alberto walked in? -> Someone switched on the lights and everyone shouted Surprise | The cake fell off the table and everyone started laughing | Nothing at all, because nobody had come yet
 qe: Who was at the party? -> Everyone, even Vesna | Only Una and Tara | Only Marko and Ana
-say luka: I onda? = And then? -> Čim sam ušao, svi su viknuli: Iznenađenje! | Čim sam ulazio, svi su vikali juče. | Onda.
-say luka: Jesi li plakao? = Did you cry? -> Malo, ne smej se! | Malo, ne smeješ se! | Plakao.
+say luka: I onda? = And then? -> Čim sam ušao, svi su viknuli: Iznenađenje! | Čim sam ulazio, svi su vikali juče. | Mislim da je to Miloš, novi komšija.
+say luka: Jesi li plakao? = Did you cry? -> Malo, ne smej se! | Malo, ne smeješ se! | Na Vas, naravno!
 aspect: Dok smo ___ pivo, Una je slala poruke. = While we were having a beer, Una was sending messages. -> *pili | popili :: The background, while: *pili*.
 aspect: Čim sam ušao, neko je ___ svetla. = As soon as I walked in, someone switched on the lights. -> palio | *upalio :: One event that moves the story on: *upalio*.
 match: iznenada = suddenly; najzad = at last; zatim = then; u međuvremenu = in the meantime; sveće = candles
@@ -101,7 +101,7 @@ s listen: Bilo je kasno i padala je kiša. = It was late and it was raining.
 s pick: Stan je bio u mraku. = The flat was in the dark.
 s type: Bilo je kasno. = It was late.
 s tiles-en: Sedeli smo u kafiću i pričali. = We were sitting in the café, talking.
-say una: Kako je počelo? = How did it start? -> Bilo je kasno, i sedeli smo u kafiću. | Bilo je kasno, i sedeli smo sutra. | Kafić.
+say una: Kako je počelo? = How did it start? -> Bilo je kasno, i sedeli smo u kafiću. | Bilo je kasno, i sedeli smo sutra. | Preporučujem ti centar, ako voliš kafu i ljude.
 s listen: Bio je lep dan. = It was a lovely day.
 s type-en: U početku je sve bilo normalno. = At first everything was normal / At the start everything was normal
 match: mraku = dark (location); u međuvremenu = in the meantime; zatim = then; najzad = at last
@@ -113,7 +113,7 @@ s listen: Iznenada je počela muzika. = Suddenly the music started.
 s pick: Odjednom su svi viknuli: Iznenađenje! = Suddenly everyone shouted: Surprise!
 s type: I onda odjednom… = And then suddenly…
 s tiles-en: Iznenada je zazvonio telefon. = Suddenly the phone rang.
-say jelena: Šta se onda desilo? = What happened then? -> Odjednom je neko upalio svetla. | Odjednom je neko palio svetla svaki dan. | Svetla.
+say jelena: Šta se onda desilo? = What happened then? -> Odjednom je neko upalio svetla. | Odjednom je neko palio svetla svaki dan. | Učio bih više.
 s listen: Neko je upalio svetla. = Someone switched on the lights.
 s type-en: I onda odjednom. = And then suddenly / And then all of a sudden
 match: iznenada = suddenly; upalio = switched on (m); upalila = switched on (f); svetla = lights
@@ -138,7 +138,7 @@ s listen: Čim je Una videla tortu, počela je da plače. = As soon as Una saw t
 s pick: Čim smo stigli, počela je kiša. = As soon as we arrived, it started raining.
 s type: Čim sam ušao, svi su viknuli. = As soon as I walked in, everyone shouted.
 s tiles-en: Javi mi čim stigneš. = Let me know as soon as you arrive.
-say marko: Šta si uradio čim si ušao? = What did you do as soon as you walked in? -> Ostao sam bez reči! | Reči. | Ušao.
+say marko: Šta si uradio čim si ušao? = What did you do as soon as you walked in? -> Ostao sam bez reči! | Kod Nenada, naravno! | Učio bih više.
 s listen: Čim sam video Vesnu, znao sam da je to iznenađenje. = As soon as I saw Vesna, I knew it was a surprise.
 s type-en: Čim sam ušao. = As soon as I walked in / As soon as I came in
 match: viknuli = shouted (pl.); sveće = candles; ugasio = blew out (m); zagrlila = hugged (f)
@@ -150,7 +150,7 @@ s listen: Posle toga smo jeli tortu. = After that we ate the cake.
 s pick: Zatim su svi pevali. = Then everyone sang.
 s type: Zatim smo jeli tortu. = Then we ate the cake.
 s tiles-en: Pre nego što dođeš, javi se. = Before you come, let me know.
-say luka: Šta ste radili posle toga? = What did you do after that? -> Pevali smo i jeli tortu. | Pevali smo sutra. | Torta.
+say luka: Šta ste radili posle toga? = What did you do after that? -> Pevali smo i jeli tortu. | Pevali smo sutra. | Kasno, imam puno posla.
 s listen: Ugasio sam sveće iz prvog puta! = I blew out the candles at the first try!
 s type-en: Posle toga. = After that / Afterwards
 match: zatim = then; ugasio = blew out (m); sveće = candles; pevali = sang (pl.)
@@ -162,7 +162,7 @@ s listen: Najzad smo stigli kući. = At last we got home.
 s pick: Na kraju me je Una zagrlila. = In the end Una hugged me.
 s type: Najzad! = At last!
 s tiles-en: Srećom, niko nije video. = Luckily, nobody saw.
-say luka: Kako se završilo? = How did it end? -> Na kraju je sve bilo u redu. | Na kraju je sve bio u redu. | Kraj.
+say luka: Kako se završilo? = How did it end? -> Na kraju je sve bilo u redu. | Na kraju je sve bio u redu. | Čekam u redu, ima mnogo ljudi.
 s listen: Nažalost, torta je bila mala za sve. = Unfortunately, the cake was small for everyone.
 s type-en: Najzad! = At last! / Finally!
 match: najzad = at last; zagrlila = hugged (f); plakao = cried (m); mraku = dark (location)
@@ -186,7 +186,7 @@ roleplay: Your turn: tell Luka about your birthday
 + Najzad smo jeli tortu! -> end
 - Na kraju sam zagrlila Unu. :: That's a woman speaking. Una hugged you: *Una me je zagrlila.*
 
-say vesna: Je l' bilo lepo iznenađenje? = Was it a nice surprise? -> Divno! Hvala što ste došli. | Divno! Hvala što si došla. | Iznenađenje.
+say vesna: Je l' bilo lepo iznenađenje? = Was it a nice surprise? -> Divno! Hvala što ste došli. | Divno! Hvala što si došla. | Visok, ćelav, sa bradom.
 s type: Najzad si stigao! = You're here at last!
 s tiles: Iznenada je počela kiša. = Suddenly it started raining.
 s listen: U međuvremenu je stigla i Tara. = In the meantime Tara arrived too.

@@ -96,7 +96,7 @@ you: I Taru… Ona ne zna da joj je pukla guma! = And Tara… She doesn't know s
 
 qe: What's the first problem? -> They missed the turning | They lost the wallet | They ran out of petrol
 qe: How far is the petrol station? -> Five kilometres | Fifty kilometres | Next to them
-say una: Šta sad da radimo? = What do we do now? -> Ne brini, rešićemo. | Ne brini, rešeno je je. | Radimo.
+say una: Šta sad da radimo? = What do we do now? -> Ne brini, rešićemo. | Ne brini, rešeno je je. | Ustajem u sedam.
 say turista: Mogu li da Vam pomognem? = Can I help you? -> Pukla mi je guma. | Pukla sam guma. | Guma je.
 q: “Where's the nearest petrol station?”: -> Gde je najbliža benzinska pumpa? | Gde je najbliži benzinska pumpa? | Gde najbliža pumpa je?
 match: guma = tyre; kvar = breakdown; mehaničar = mechanic; policija = police; problem = problem
@@ -108,7 +108,7 @@ s listen: Mislim da smo se izgubili. = I think we're lost.
 s pick: Imamo problem. = We have a problem.
 s type: Gde smo? Ne znam. = Where are we? I don't know.
 s tiles-en: Ovo nije pravi put. = This isn't the right way.
-say una: Gde smo? = Where are we? -> Ne znam, propustili smo skretanje. | Ne znam, propustili sam skretanje. | Smo.
+say una: Gde smo? = Where are we? -> Ne znam, propustili smo skretanje. | Ne znam, propustili sam skretanje. | Sve bolje i bolje!
 s listen: Idemo do sela. = Let's go to the village.
 s type-en: Imamo problem. = We have a problem / We've got a problem
 match: imamo problem = we have a problem; propustili smo skretanje = we missed the turning; propustili = missed; problem = problem
@@ -120,7 +120,7 @@ s listen: Sledeći polazi za sat vremena. = The next one leaves in an hour.
 s pick: Zakasnio sam na voz. = I missed the train.
 s type: Zakasnili smo! = We're late!
 s tiles-en: Nemoj da zakasniš! = Don't be late!
-say jelena: Gde ste? = Where are you? -> Zakasnili smo na autobus. | Zakasnili smo autobus je. | Kasno.
+say jelena: Gde ste? = Where are you? -> Zakasnili smo na autobus. | Zakasnili smo autobus je. | Autobusom, direktno.
 s listen: Bojim se da ćemo zakasniti. = I'm afraid we'll be late.
 s type-en: Zakasnili smo. = We're late / We missed it
 match: zakasnili smo = we're late; rešiti = to sort out; rešićemo = we'll sort it out; hitno = urgently
@@ -132,7 +132,7 @@ s listen: Pozovite policiju! = Call the police!
 s pick: Izgubio sam novčanik. = I've lost my wallet.
 s type: Gde je policija? = Where are the police?
 s tiles-en: Ukrali su joj telefon. = Her phone's been stolen.
-say vesna: Šta se desilo? = What happened? -> Ukrali su mi novčanik. | Ukrali smo novčanik. | Novčanik.
+say vesna: Šta se desilo? = What happened? -> Ukrali su mi novčanik. | Ukrali smo novčanik. | Kasno, u deset.
 s listen: Policija je stigla brzo. = The police came quickly.
 s type-en: Ukrali su mi novčanik. = My wallet's been stolen / Someone stole my wallet
 match: ukrali su mi novčanik = my wallet has been stolen; ukrali = stole; policija = police; šta sad da radimo = what do we do now?
@@ -144,7 +144,7 @@ s listen: Hitno je! = It's urgent!
 s pick: Gde mogu da nađem mehaničara? = Where can I find a mechanic?
 s type: Možete li da mi pomognete, molim Vas? = Can you help me, please?
 s tiles-en: Hvala Vam mnogo! = Thank you very much!
-say turista: Šta Vam treba? = What do you need? -> Mehaničar, hitno je. | Mehaničara, hitno je. | Treba.
+say turista: Šta Vam treba? = What do you need? -> Mehaničar, hitno je. | Mehaničara, hitno je. | Dvadesetog marta.
 s listen: Javite se ako treba. = Let me know if you need anything.
 s type-en: Hitno je. = It's urgent
 match: mehaničara = mechanic (object); hitno = urgently; najbliža = the nearest (f); rešićemo = we'll sort it out
@@ -156,7 +156,7 @@ s listen: Auto ima kvar. = The car has broken down.
 s pick: Gde je najbliža benzinska pumpa? = Where's the nearest petrol station?
 s type: Treba mi mehaničar. = I need a mechanic.
 s tiles-en: Mehaničar kaže da je kvar mali. = The mechanic says the fault is small.
-say una: Šta je bilo sa autom? = What was wrong with the car? -> Pukla mi je guma. | Pukla sam guma. | Auto.
+say una: Šta je bilo sa autom? = What was wrong with the car? -> Pukla mi je guma. | Pukla sam guma. | Vraćam se u šest.
 s listen: Na benzinskoj pumpi ima i kafa. = There's coffee at the petrol station too.
 s type-en: Auto ima kvar. = The car has broken down / The car has a fault
 match: pukla mi je guma = I've got a flat tyre; auto ima kvar = the car has broken down; benzinska pumpa = petrol station; gde je najbliža benzinska pumpa = where's the nearest petrol station?
@@ -167,7 +167,7 @@ s listen: Šta sad da radimo? = What do we do now?
 s pick: Mehaničar je rešio problem za sat vremena. = The mechanic fixed the problem in an hour.
 s type: Sve je rešeno! = Everything's sorted!
 s tiles-en: Teško je rešiti sve sam. = It's hard to sort everything out alone.
-say tara: Šta je bilo sa autom? = What happened with the car? -> Pukla je guma, ali sve je u redu. | Pukla sam guma, ali je u redu. | Auto.
+say tara: Šta je bilo sa autom? = What happened with the car? -> Pukla je guma, ali sve je u redu. | Pukla sam guma, ali je u redu. | Zato što je moja devojka odavde.
 s listen: Hvala, mnogo ste nam pomogli! = Thank you, you helped us a lot!
 s type-en: Rešićemo. = We'll sort it out / We'll fix it
 match: šta sad da radimo = what do we do now?; rešiti = to solve; kvar = breakdown; guma = tyre
@@ -191,7 +191,7 @@ roleplay: Your turn: sort out the flat tyre
 + Hvala, mnogo ste nam pomogli! -> end
 - Hvala ti mnogo. :: To a stranger: *Hvala Vam*.
 
-say duda: Zašto kasnite, deco? = Why are you late, kids? -> Pukla nam je guma, izvinite, baba. | Pukla nam je guma, izvinite, baba je. | Kasnimo.
+say duda: Zašto kasnite, deco? = Why are you late, kids? -> Pukla nam je guma, izvinite, baba. | Pukla nam je guma, izvinite, baba je. | Svi naši prijatelji, oko petnaest.
 s type: Imamo problem sa autom. = We have a problem with the car.
 s tiles: Policija je na putu. = The police are on their way.
 s listen: Najbliža pumpa radi? Radi. = Is the nearest petrol station open? It is.

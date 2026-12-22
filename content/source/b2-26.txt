@@ -120,8 +120,8 @@ tara: Ćao, vidimo se! = Bye, see you!
 qe: Who's definitely bringing the ice? -> Alberto | Jelena | Miloš
 qe: Why can't Jelena come early? -> She's working | She's ill | She's in Novi Sad
 qe: How does Una know Miloš is offended? -> He used a full stop | He left the group | He sent a sticker
-say tara: Šta radiš? Idemo na piće? = What are you doing? Shall we go for a drink? -> Ne mogu, radim. Sutra? | Ne može, radim. Sutra ti! | Piće.
-say marko: Izvini što nisam odgovorio. = Sorry I didn't reply. -> Nema frke! | Nema na mreži! | Poruka.
+say tara: Šta radiš? Idemo na piće? = What are you doing? Shall we go for a drink? -> Ne mogu, radim. Sutra? | Ne može, radim. Sutra ti! | Smor, bukvalno sam spavao.
+say marko: Izvini što nisam odgovorio. = Sorry I didn't reply. -> Nema frke! | Nema na mreži! | Gotivan lik!
 fill: Pošalji mi ___ ! = Send me your location! -> lokaciju | lokacija | na mreži
 hint: text-codes
 match: lokacija = location; odgovori = reply!; prosledi = forward!; propušten = missed (m); na mreži = online; nema frke = no worries
@@ -133,7 +133,7 @@ s listen: Imam propušten poziv od Lidije. = I've got a missed call from Lidija.
 s pick: Odgovori mi kad vidiš poruku. = Reply when you see the message.
 s type: Pošalji mi lokaciju. = Send me your location.
 s tiles-en: Javi kad stigneš kući. = Let me know when you get home.
-say jelena: Izvini, zaboravila sam! = Sorry, I forgot! -> Nema frke, vidimo se sutra. | Nema frke, vidi se sutra. | Poruka.
+say jelena: Izvini, zaboravila sam! = Sorry, I forgot! -> Nema frke, vidimo se sutra. | Nema frke, vidi se sutra. | Znači, ovako: bila je noć…
 s listen: Lokacija nije dobra, tu je reka! = The location's wrong, there's a river here!
 s type-en: Pošalji mi lokaciju. = Send me your location / Send me the location / Send me a location
 match: lokacija = location; lokaciju = location (object); odgovori = reply!; propušten = missed (m); prosledi = forward!
@@ -145,7 +145,7 @@ s listen: Prosledi mi tu poruku. = Forward me that message.
 s pick: Zašto ne odgovaraš na poruke? = Why don't you answer messages?
 s type: Nema frke! = No worries!
 s tiles-en: Dva propuštena poziva, a on spava! = Two missed calls, and he's asleep!
-say marko: Jesi li stigao kući? = Did you get home? -> Jesam, sve je u redu. Laku noć! | Jesi, sve je u redu. Laku noć! | Kuća.
+say marko: Jesi li stigao kući? = Did you get home? -> Jesam, sve je u redu. Laku noć! | Jesi, sve je u redu. Laku noć! | Izgrađena je pre rata, valjda.
 s listen: Pošalji mi skrinšot. = Send me a screenshot.
 s type-en: Nema frke! = No worries! / No problem! / Don't worry about it!
 match: na mreži = online; odgovaraš = you reply; nema frke = no worries; skrinšot = screenshot; smajli = smiley; lajk = thumbs up
@@ -157,7 +157,7 @@ s listen: Tvoja glasovna traje šest minuta! = Your voice message is six minutes
 s pick: Ne mogu da slušam glasovnu na poslu. = I can't listen to a voice message at work.
 s type: Snimi glasovnu. = Record a voice message.
 s tiles-en: Hoćeš da snimim glasovnu ili da pišem? = Do you want me to record a voice message or write?
-say duda: Sine, kako da ti pošaljem glas? = Dear, how do I send you my voice? -> Pritisnite dugme i pričajte, baba! | Pritisnite dugme i pričam, baba! | Glas.
+say duda: Sine, kako da ti pošaljem glas? = Dear, how do I send you my voice? -> Pritisnite dugme i pričajte, baba! | Pritisnite dugme i pričam, baba! | Kuliraj, još pet minuta.
 s type-en: Snimi glasovnu. = Record a voice message / Send a voice message
 match: glasovna = voice (adj.); glasovnu = voice (object); snimi = record!; snimim = (that) I record; stiker = sticker
 
@@ -168,7 +168,7 @@ s listen: Dodaj Saru u grupu. = Add Sara to the group.
 s pick: Hoću da isključim ovu grupu, stalno zvoni. = I want to mute this group, it keeps ringing.
 s type: Ko je u grupi? = Who's in the group?
 s tiles-en: Naša grupa ima previše stikera. = Our group has too many stickers.
-say lidija: Kako da uđem u grupu? = How do I join the group? -> Ja ću Vas dodati, Lidija. | Ja ću Vama dodati, Lidija. | Grupa.
+say lidija: Kako da uđem u grupu? = How do I join the group? -> Ja ću Vas dodati, Lidija. | Ja ću Vama dodati, Lidija. | Kuliraj, još pet minuta.
 s listen: Vidi, Tara kuca… već pet minuta. = Look, Tara's typing… for five minutes now.
 s type-en: Ko je u grupi? = Who's in the group? / Who is in the group?
 match: grupa = group; grupu = group (object); grupi = group (location); četu = chat (location); stikera = stickers (genitive); isključim = (that) I mute
@@ -180,7 +180,7 @@ s listen: Ne piši velika slova, to je kao da vičeš. = Don't write in capital 
 s pick: Stavi smajli da znaju da se šališ. = Put a smiley so they know you're joking.
 s type: Ljutiš se? = Are you angry?
 s tiles-en: Pročitala je i ostavila me na "seen". = She read it and left me on read.
-say una: Ok. = OK. -> Joj, tačka. Šta sam uradio? | Joj, lajk. Šta si uradio? | Ok!
+say una: Ok. = OK. -> Joj, tačka. Šta sam uradio? | Joj, lajk. Šta si uradio? | Ja ću Vas dodati, Lidija.
 s listen: Na moju poruku je stigao samo lajk. = All I got for my message was a thumbs up.
 s type-en: Zašto si stavila tačku? = Why did you put a full stop? / Why did you put a period? / Why did you use a full stop?
 match: tačka = full stop; tačku = full stop (object); velika slova = capital letters; seen = left on read; kuca = is typing; četa = chat (genitive)
@@ -192,7 +192,7 @@ s listen: Hvala na pozivu, donosimo led. = Thanks for the invitation, we're brin
 s pick: Pozdrav svima, vidimo se u nedelju! = Greetings to everybody, see you on Sunday!
 s type: Hvala na pozivu! = Thanks for the invitation!
 s tiles-en: Izvinite, malo kasnimo, gužva je. = Sorry, we're a bit late, there's traffic.
-say lidija: Dolazite li u nedelju? = Are you coming on Sunday? -> Dolazimo! Hvala na pozivu. | Dolazimo! Hvala na poziv. | Ok.
+say lidija: Dolazite li u nedelju? = Are you coming on Sunday? -> Dolazimo! Hvala na pozivu. | Dolazimo! Hvala na poziv. | Pritisnite dugme i pričajte, baba!
 s listen: Kupi slame i plastične čaše. = Buy straws and plastic cups.
 s type-en: Hvala na pozivu! = Thanks for the invitation! / Thank you for the invitation! / Thanks for inviting us!
 match: led = ice; leda = ice (genitive); slame = straws; čaše = glasses; plastične = plastic (f pl.)

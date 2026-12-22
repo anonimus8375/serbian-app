@@ -116,8 +116,8 @@ ana: Brada je savršena. = The beard's perfect.
 qe: What does Marko need advice about? -> His clothes for a job interview | A birthday party for thirty people | A present for Ana's parents
 qe: What colour is the tie? -> Purple | Yellow | Brown
 qe: What gets a real compliment? -> His beard | His cap | His jumper
-say marko: Kako ti se čini moja kapa? = What do you think of my cap? -> Nemoj da se uvrediš, ali malo je previše. | Nemoj da si uvrediš, ali malo je previše. | Kapa.
-say lidija: Je l' ti se sviđa moja nova suknja? = Do you like my new skirt? -> Lepa je, i odlično Vam stoji! | Lepa je, i odlično Vas stoji! | Suknja.
+say marko: Kako ti se čini moja kapa? = What do you think of my cap? -> Nemoj da se uvrediš, ali malo je previše. | Nemoj da si uvrediš, ali malo je previše. | Vratio sam ti je u subotu.
+say lidija: Je l' ti se sviđa moja nova suknja? = Do you like my new skirt? -> Lepa je, i odlično Vam stoji! | Lepa je, i odlično Vas stoji! | Danas je peti jul.
 fill: Nemoj da se ___ , ali kapa je smešna. = Don't be offended, but the cap's funny. -> uvrediš | uvredio | uvređena
 hint: tactful
 match: žuta = yellow; ljubičasta = purple; roze = pink; braon = brown; kravata = tie; džemper = jumper
@@ -129,7 +129,7 @@ s listen: Da budem iskren, nisam ni čitao. = To be honest, I didn't even read i
 s pick: Bez uvrede, ali ova žuta je strašna. = No offence, but this yellow is awful.
 s type: Da ti kažem iskreno… = To be honest with you…
 s tiles-en: Ne zameri, ali kasniš svaki put. = No offence, but you're late every time.
-say jelena: Kako ti se sviđa moja nova frizura? = How do you like my new haircut? -> Iskreno? Odlična je! | Iskren? Odličan je! | Frizura.
+say jelena: Kako ti se sviđa moja nova frizura? = How do you like my new haircut? -> Iskreno? Odlična je! | Iskren? Odličan je! | U ovu kantu, komšinice.
 s listen: Iskrenost nije uvek laka. = Honesty isn't always easy.
 s type-en: Bez uvrede, ali ne sviđa mi se. = No offence, but I don't like it
 match: da ti kažem iskreno = to be honest with you; zameri = hold it against; iskrenost = honesty; iskren = honest (m); iskrena = honest (f)
@@ -141,7 +141,7 @@ s listen: Imam samo jednu malu kritiku. = I've only got one small criticism.
 s pick: Da Vam kažem iskreno, plan je loš. = To be honest with you, the plan's bad.
 s type: Moglo bi bolje. = It could be better.
 s tiles-en: Savetujem ti da popraviš kraj. = I advise you to improve the ending.
-say direktorka: Početak je odličan, ali kraj je slab. = The beginning's excellent, but the ending's weak. -> Hvala, popraviću ga do sutra. | Hvala, popravila ga do sutra. | Kraj.
+say direktorka: Početak je odličan, ali kraj je slab. = The beginning's excellent, but the ending's weak. -> Hvala, popraviću ga do sutra. | Hvala, popravila ga do sutra. | Ja! Marko mi je dao bušilicu.
 s listen: Dobra kritika pomaže. = Good criticism helps.
 s type-en: Moglo bi bolje. = It could be better / Could be better
 match: kritika = criticism; kritiku = criticism (object); savetujem = I advise; savetuješ = you advise; popraviš = (that) you improve; moglo bi bolje = it could be better
@@ -153,7 +153,7 @@ s listen: Ta kapa ti ne stoji, ne zameri. = That cap doesn't suit you, no offenc
 s pick: Roze kravata? Hrabro! = A pink tie? Brave!
 s type: Ne ide uz cipele. = It doesn't go with the shoes.
 s tiles-en: Minđuše su lepe, ali malo previše velike. = The earrings are lovely, but a bit too big.
-say ana: Žuta ili braon suknja? = The yellow skirt or the brown one? -> Braon ide uz sve. | Braon idem uz sve. | Suknja.
+say ana: Žuta ili braon suknja? = The yellow skirt or the brown one? -> Braon ide uz sve. | Braon idem uz sve. | Dva i po sata.
 s listen: Žuti džemper i narandžasta kapa? Ne! = A yellow jumper and an orange cap? No!
 s type-en: Kravata ne ide uz ovu košulju. = The tie doesn't go with this shirt / The tie doesn't match this shirt
 match: ne ide uz = doesn't go with; malo previše = a bit too much; narandžasta = orange (f); suknja = skirt; minđuše = earrings; kapa = cap
@@ -165,7 +165,7 @@ s listen: Boli, ali imaš pravo. = It hurts, but you're right.
 s pick: Šta mogu da popravim? = What can I improve?
 s type: Hvala što si iskren. = Thanks for being honest.
 s tiles-en: Ne volim kritiku, ali mi treba. = I don't like criticism, but I need it.
-say una: Kuvaš odlično, samo je uvek previše soli. = You cook brilliantly, there's just always too much salt. -> Hvala, sledeći put ću paziti. | Hvala, prošli put ću paziti. | So.
+say una: Kuvaš odlično, samo je uvek previše soli. = You cook brilliantly, there's just always too much salt. -> Hvala, sledeći put ću paziti. | Hvala, prošli put ću paziti. | Odličan! Tetka odlično kuva.
 s listen: Una je uvek iskrena, i to je dobro. = Una's always honest, and that's good.
 s type-en: Šta mogu da popravim? = What can I improve? / What can I fix? / What can I do better?
 match: popravim = (that) I improve; bez uvrede = no offence; uvrediš = (that) you offend; da budem iskren = to be honest; žuti = yellow (m)
@@ -177,7 +177,7 @@ s listen: To je najlepši kompliment! = That's the nicest compliment!
 s pick: Ove minđuše idu uz tvoje oči. = These earrings go with your eyes.
 s type: Kakav lep kompliment! = What a lovely compliment!
 s tiles-en: Ljubičasta je tvoja boja! = Purple's your colour!
-say vesna: Kako Vam se čini moja frizura? = What do you think of my hairstyle? -> Izgledate deset godina mlađe! | Izgledaš deset godina mlađe! | Frizura.
+say vesna: Kako Vam se čini moja frizura? = What do you think of my hairstyle? -> Izgledate deset godina mlađe! | Izgledaš deset godina mlađe! | U prodavnici, ili na uglu.
 s listen: Volim tvoju novu frizuru. = I love your new haircut.
 s type-en: Odlično ti stoji ta frizura. = That haircut really suits you / That hairstyle really suits you / That haircut suits you perfectly / That haircut looks great on you
 match: kompliment = compliment; frizura = hairstyle; frizuru = hairstyle (object); suknju = skirt (object); kapu = cap (object)
@@ -189,7 +189,7 @@ s listen: Hvala na pozivu, ali ove nedelje putujemo. = Thanks for the invitation
 s pick: Nemojte da se uvredite, ali nema mesta za još jedan tepih. = Don't be offended, but there's no room for another rug.
 s type: Hvala, ali stvarno ne mogu. = Thank you, but I really can't.
 s tiles-en: Baba mi je dala braon džemper, i nosim ga! = Granny gave me a brown jumper, and I wear it!
-say lidija: Dolazite u nedelju? = Are you coming on Sunday? -> Ne zamerite, ali ove nedelje ne možemo. | Ne zameri, ali ove nedelje ne možete. | Nedelja.
+say lidija: Dolazite u nedelju? = Are you coming on Sunday? -> Ne zamerite, ali ove nedelje ne možemo. | Ne zameri, ali ove nedelje ne možete. | Nemoj da se uvrediš, ali malo je previše.
 s listen: Ovu kravatu mi je dao Nenad. = Nenad gave me this tie.
 s type-en: Hvala, ali stvarno ne mogu. = Thank you, but I really can't / Thanks, but I really can't
 match: braon = brown; roze = pink; džemper = jumper; ljubičastu = purple (object, f); da Vam kažem iskreno = to be honest with you (formal)

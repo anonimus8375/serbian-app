@@ -119,8 +119,8 @@ marko: Pa… to je moderno! = Well… it's modern!
 qe: Why does Marko ignore the instructions? -> He thinks he can do it from memory | They're only in Swedish and he can't read it | He lost them on the way home from the shop
 qe: What's left over at the end? -> Four screws | A drawer | The pliers
 qe: What's wrong with the finished wardrobe? -> It has no door | It's too big | It's the wrong colour
-say marko: Sve sam to sam uradio! = I did it all by myself! -> Ma nemoj! A ja? | Ma nemojte! A ja? | Ormar.
-say una: Alberto, gde si? = Alberto, where are you? -> Evo me! | Eto me ti! | Kuća.
+say marko: Sve sam to sam uradio! = I did it all by myself! -> Ma nemoj! A ja? | Ma nemojte! A ja? | Loše, kašljem.
+say una: Alberto, gde si? = Alberto, where are you? -> Evo me! | Eto me ti! | Isto, verujte mi!
 fill: ___ daj, to nije istina! = Come on, that isn't true! -> Ma | Pa | Eto
 hint: particles
 match: šraf = screw; šrafciger = screwdriver; ekser = nail; klešta = pliers; daska = board; fioka = drawer
@@ -132,7 +132,7 @@ s listen: Šta radiš, bre? = What are you doing, man?
 s pick: Dobro, bre, ne viči! = All right, all right, don't shout!
 s type: Ajde, bre! = Come on, man!
 s tiles-en: Gde si, bre, ceo dan te zovem! = Where have you been, man, I've been calling you all day!
-say marko: Neću da idem. = I'm not going. -> Ajde, bre, biće lepo! | Ajde, Vi, biće lepo! | Put.
+say marko: Neću da idem. = I'm not going. -> Ajde, bre, biće lepo! | Ajde, Vi, biće lepo! | Mojim kolima!
 s listen: Nemoj, bre, to je moja fioka! = Don't, man, that's my drawer!
 s type-en: Ajde, bre, kasnimo! = Come on, will you, we're late! / Come on, man, we're late! / Come on, we're late!
 match: bre = (adds force); fioku = drawer (object); merdevine = ladder; prst = finger; višak = left over
@@ -144,7 +144,7 @@ s listen: Ma nema veze, kupićemo novi. = Never mind, we'll buy a new one.
 s pick: Ma kakvi, nisam umoran! = Not at all, I'm not tired!
 s type: Ma daj! = Come on!
 s tiles-en: Ma pusti ga, ne zna on ništa. = Oh, forget him, he doesn't know anything.
-say ana: Marko kaže da je majstor! = Marko says he's a real handyman! -> Ma nemoj! A ormar? | Ma nema! A ormar? | Marko.
+say ana: Marko kaže da je majstor! = Marko says he's a real handyman! -> Ma nemoj! A ormar? | Ma nema! A ormar? | Isto, verujte mi!
 s listen: Je l' se ljutiš? Ma kakvi! = Are you angry? Not at all!
 s type-en: Ma nema veze. = Never mind / It doesn't matter / Oh, it doesn't matter / No worries
 match: ma daj = come on!; ma nemoj = you don't say!; ma pusti = oh, forget it; ma kakvi = not at all; naopako = upside down
@@ -156,7 +156,7 @@ s listen: Eto vidiš, nije bilo teško. = There you go, it wasn't hard.
 s pick: Evo ti klešta. = Here are the pliers.
 s type: Evo me! = Here I am!
 s tiles-en: Eto, sklopili smo ga za tri sata. = There, we put it together in three hours.
-say una: Jesi li našao ekser? = Have you found a nail? -> Evo ga, u fioci je bio! | Eto ga ti, fioka je bio! | Ekser.
+say una: Jesi li našao ekser? = Have you found a nail? -> Evo ga, u fioci je bio! | Eto ga ti, fioka je bio! | Izgledate deset godina mlađe!
 s listen: Eto, uvek ja nosim merdevine. = There you are, it's always me who carries the ladder.
 s type-en: Eto vidiš! = There you go! / There you are! / You see! / See!
 match: evo me = here I am; eto vidiš = there you go; klešta = pliers; eksera = nails (genitive); sklopili = put together (pl.)
@@ -168,7 +168,7 @@ s listen: Joj, zaboravila sam na supu! = Oh no, I forgot about the soup!
 s pick: Jao, što je lepo! = Oh, how lovely!
 s type: Joj, boli! = Ow, it hurts!
 s tiles-en: Jao, vidi koliko je sati! = Oh no, look at the time!
-say marko: Napravio sam rupu u zidu. = I've made a hole in the wall. -> Joj, Marko! Velika rupa? | Joj, Marko! Veliki rupa? | Zid.
+say marko: Napravio sam rupu u zidu. = I've made a hole in the wall. -> Joj, Marko! Velika rupa? | Joj, Marko! Veliki rupa? | Izgledate deset godina mlađe!
 s listen: Joj, nemoj na te merdevine! = Oh no, don't get on that ladder!
 s type-en: Jao, udario sam prst! = Ow, I've hit my finger! / Ouch, I hit my finger! / Ow, I hit my finger!
 match: udario = hit (m); rupa = hole; rupu = hole (object); krivo = crooked; levak = bungler
@@ -180,7 +180,7 @@ s listen: Baš me briga! = I couldn't care less!
 s pick: Sedi bar pet minuta. = Sit down for at least five minutes.
 s type: Baš me briga! = I couldn't care less!
 s tiles-en: Pročitaj bar prvu stranu uputstva! = Read at least the first page of the instructions!
-say marko: Je l' stoji pravo? = Is it standing straight? -> Nije baš… Malo je krivo. | Nije bar… Malo je krivo. | Ormar.
+say marko: Je l' stoji pravo? = Is it standing straight? -> Nije baš… Malo je krivo. | Nije bar… Malo je krivo. | Ja sam kriv.
 s listen: Uradio si to majstorski! = You did that like a pro!
 s type-en: Baš me briga! = I couldn't care less! / I don't care! / I don't give a damn!
 match: baš me briga = I couldn't care less; majstorski = like a pro; dasku = board (object); šrafova = screws (genitive); sklopiti = assemble
@@ -192,7 +192,7 @@ s listen: Ma eto, baš sam hteo da te zovem! = Well there you go, I was just abo
 s pick: Pa dobro, bre, je l' to moguće?! = For heaven's sake, is that possible?!
 s type: E, slušaj! = Hey, listen!
 s tiles-en: Ej, hajde da sklopimo i onaj sto. = Hey, let's put that table together too.
-say milos: Ej, brate, imaš li ekser? = Hey, mate, have you got a nail? -> Imam, evo ti deset! | Imam, eto deset meni! | Ekser.
+say milos: Ej, brate, imaš li ekser? = Hey, mate, have you got a nail? -> Imam, evo ti deset! | Imam, eto deset meni! | Isto, verujte mi!
 s listen: Jao, ma daj, bre, opet kiša! = Oh, come on, not rain again!
 s type-en: E, slušaj! = Hey, listen! / Hey, listen up! / Listen!
 match: e = hey, well (opens a sentence); ej = hey! (calls attention); sklopimo = (that) we put together; šraf = screw; prst = finger

@@ -79,8 +79,8 @@ you: Vesna… ko Vam je to rekao?! = Vesna… who told you that?!
 qe: What's the news? -> Marko and Ana are engaged | Ana and Marko broke up | Ana is having a baby
 qe: Where did Marko propose? -> At Kalemegdan | At home | In a restaurant
 qe: Who already knows? -> Vesna, somehow | Lidija, of course | Nobody yet
-say una: Jesi li čuo za Marka? = Have you heard about Marko? -> Ne, šta je bilo? | Ne, šta sam bio? | Marko.
-say una: Nemoj nikom da kažeš! = Don't tell anyone! -> Ostaje među nama, obećavam. | Reći ću Vesni! | Tajna.
+say una: Jesi li čuo za Marka? = Have you heard about Marko? -> Ne, šta je bilo? | Ne, šta sam bio? | Ja! Marko mi je dao bušilicu.
+say una: Nemoj nikom da kažeš! = Don't tell anyone! -> Ostaje među nama, obećavam. | Reći ću Vesni! | Neki muzičar, novi komšija.
 fill: Marko i Ana su se ___. = Marko and Ana got engaged. -> verili | raskinuli | razveli
 match: trač = gossip; vereni = engaged; raskinuli = broke up; trudna = pregnant; navodno = apparently
 
@@ -91,7 +91,7 @@ s listen: Jesi li čula za Jelenu? = Have you heard about Jelena?
 s pick: Ko ti je to rekao? = Who told you that?
 s type: Jesi li čuo za Marka? = Have you heard about Marko?
 s tiles-en: Čuli smo za vaš novi stan. = We've heard about your new flat.
-say ana: Jesi li čuo novi trač? = Have you heard the latest gossip? -> Nisam, pričaj! | Nisi, pričaj! | Trač.
+say ana: Jesi li čuo novi trač? = Have you heard the latest gossip? -> Nisam, pričaj! | Nisi, pričaj! | Na Vas, naravno!
 s listen: Ne volim tračeve, ali pričaj! = I don't like gossip, but go on!
 s type-en: Ko ti je to rekao? = Who told you that?
 match: trač = gossip; čuli = heard (pl.); navodno = apparently; ostaje = stays
@@ -103,7 +103,7 @@ s listen: Stefan se zabavlja sa devojkom koju je upoznao u servisu. = Stefan's g
 s pick: Tara i Sara se zabavljaju već dugo. = Tara and Sara have been going out for ages.
 s type: Zabavljaju se. = They're going out.
 s tiles-en: Od kada se zabavljaju? = How long have they been going out?
-say jelena: Da li se Stefan i ona zabavljaju? = Are Stefan and her going out? -> Navodno da! | Navodno ne zna! | Stefan.
+say jelena: Da li se Stefan i ona zabavljaju? = Are Stefan and her going out? -> Navodno da! | Navodno ne zna! | Pouzdan i duhovit.
 s listen: Navodno je ona fina i pametna. = Apparently she's nice and clever.
 s type-en: Navodno se zabavljaju. = Apparently they're going out / Apparently they're dating
 match: zabavljaju = are going out; navodno = apparently; trač = gossip; među nama = between us
@@ -115,7 +115,7 @@ s listen: Marko je zaprosio Anu. = Marko proposed to Ana.
 s pick: Maja i njen dečko su raskinuli. = Maja and her boyfriend have broken up.
 s type: Raskinuli su. = They've broken up.
 s tiles-en: Pokazala mi je prsten. = She showed me the ring.
-say una: Znaš li da su Maja i dečko raskinuli? = Did you know Maja and her boyfriend broke up? -> Jao, baš mi je žao. | Jao, svaka čast. | Prsten.
+say una: Znaš li da su Maja i dečko raskinuli? = Did you know Maja and her boyfriend broke up? -> Jao, baš mi je žao. | Jao, svaka čast. | Mislim da je Unin.
 s listen: Njeni roditelji su se razveli kad je bila mala. = Her parents got divorced when she was little.
 s type-en: Vereni su. = They're engaged
 match: vereni = engaged; verili = got engaged; zaprosio = proposed; prsten = ring
@@ -127,7 +127,7 @@ s listen: Kažu da Vesnina ćerka čeka bebu. = They say Vesna's daughter is exp
 s pick: Beba stiže uskoro. = The baby's due soon.
 s type: Kada je svadba? = When's the wedding?
 s tiles-en: Idemo na svadbu u julu. = We're going to a wedding in July.
-say vesna: Moja ćerka je trudna! = My daughter's pregnant! -> Čestitam! Kad stiže beba? | Čestitam! Kad stiže bebu? | Beba.
+say vesna: Moja ćerka je trudna! = My daughter's pregnant! -> Čestitam! Kad stiže beba? | Čestitam! Kad stiže bebu? | Visok, ćelav, sa bradom.
 s listen: Svi pričaju samo o tome. = Everyone's talking about nothing else.
 s type-en: Ona je trudna! = She's pregnant!
 match: trudna = pregnant; beba = baby; bebu = baby (object); svadbu = wedding (object)
@@ -139,7 +139,7 @@ s listen: Ostaje među nama. = It stays between us.
 s pick: Nikom ni reči! = Not a word to anyone!
 s type: Ostaje među nama. = It stays between us.
 s tiles-en: Obećavam, nikom neću reći. = I promise, I won't tell anyone.
-say ana: Una ti je rekla? = Did Una tell you? -> Jeste, ali ostaje među nama. | Jesam, ali ostaje među nama. | Una.
+say ana: Una ti je rekla? = Did Una tell you? -> Jeste, ali ostaje među nama. | Jesam, ali ostaje među nama. | Mislim da su to makaze.
 s listen: Ćutim kao grob. = My lips are sealed.
 s type-en: Nemoj nikom da kažeš. = Don't tell anyone / Don't tell anybody
 match: nikom = nobody; među nama = between us; ostaje = stays; razveli = got divorced
@@ -151,7 +151,7 @@ s listen: Vesna uvek sve zna. = Vesna always knows everything.
 s pick: Navodno je čula na pijaci. = Apparently she heard at the market.
 s type: Vesna sve zna. = Vesna knows everything.
 s tiles-en: Ovde svi sve znaju. = Everyone knows everything here.
-say una: Kako Vesna zna? = How does Vesna know? -> Ne znam, ona uvek sve zna! | Ne znam, ja uvek sve znam! | Vesna.
+say una: Kako Vesna zna? = How does Vesna know? -> Ne znam, ona uvek sve zna! | Ne znam, ja uvek sve znam! | Na trafici na uglu.
 s listen: Svi već znaju! = Everyone already knows!
 s type-en: Vesna sve zna. = Vesna knows everything
 match: trač = gossip; čuli = heard (pl.); trudna = pregnant; beba = baby
@@ -175,7 +175,7 @@ roleplay: Your turn: Una's big news
 + Stvarno? Ništa ne znam! -> end
 - Ko ti je to rekao? :: To Vesna, *Vi*: *Ko Vam je to rekao?*
 
-say marko: Jesi li čuo? Verili smo se! = Have you heard? We've got engaged! -> Čestitam, brate! Svaka čast! | Čestitam, brate! Kakav baksuz! | Prsten.
+say marko: Jesi li čuo? Verili smo se! = Have you heard? We've got engaged! -> Čestitam, brate! Svaka čast! | Čestitam, brate! Kakav baksuz! | Divna, ali malo tvrdoglava.
 s type: Ko ti je to rekao? = Who told you that?
 s tiles: Kažu da se zabavljaju. = They say they're going out.
 s listen: Marko i Ana su vereni već nedelju dana. = Marko and Ana have been engaged for a week.

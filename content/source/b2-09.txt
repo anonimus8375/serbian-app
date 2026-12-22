@@ -122,8 +122,8 @@ tara: Vidi je, spava ispod stola! A brkovi puni šećera! = Look at her, asleep 
 qe: What was the first clue? -> Crumbs | A shoe | A knife
 qe: What is Tara's alibi? -> She was asleep | She was in the garden | She was at university
 qe: Who was the thief? -> The cat | Nenad | Tara
-say una: Zašto Marko ne odgovara? = Why isn't Marko answering? -> Mora da spava. | Mora spavati je. | Telefon.
-say duda: Kolač je nestao! = The cake has disappeared! -> Nije valjda! | Nisam valjda! | Kolač.
+say una: Zašto Marko ne odgovara? = Why isn't Marko answering? -> Mora da spava. | Mora spavati je. | Mali i miran, blizu mora.
+say duda: Kolač je nestao! = The cake has disappeared! -> Nije valjda! | Nisam valjda! | Nije loša!
 fill: ___ da je zaboravio. = He must have forgotten. -> Mora | Moram | Moraš
 hint: deduction
 match: mrvice = crumbs; trag = clue; krivac = culprit; svedok = witness; lopov = thief; šapa = paw
@@ -135,7 +135,7 @@ s listen: Čujem muziku, mora da je Miloš kod kuće. = I can hear music, Miloš
 s pick: Mora da si umoran posle puta. = You must be tired after the journey.
 s type: Mora da je kasno. = It must be late.
 s tiles-en: Mora da je lopov prošao kroz baštu. = The thief must have gone through the garden.
-say una: Stefan nije došao na posao. = Stefan didn't come to work. -> Mora da je bolestan. | Mora da je bolesna. | Posao.
+say una: Stefan nije došao na posao. = Stefan didn't come to work. -> Mora da je bolestan. | Mora da je bolesna. | Pouzdan i duhovit.
 s listen: Mora da se šališ! = You must be joking!
 s type-en: Mora da je zaboravio. = He must have forgotten / He must've forgotten
 match: mora da = must be; lopov = thief; ukrao = stole (m); tiho = quietly; očito = obviously
@@ -147,7 +147,7 @@ s listen: Sigurno je u gužvi. = He must be stuck in traffic.
 s pick: Pretpostavljam da dolaziš sam. = I assume you're coming alone.
 s type: Verovatno spava. = He's probably asleep.
 s tiles-en: Biće da je krivac neko iz kuće. = The culprit's probably somebody from the house.
-say ana: Ko je to na vratima? = Who's that at the door? -> Biće da je Vesna. | Bila da je Vesna. | Vrata.
+say ana: Ko je to na vratima? = Who's that at the door? -> Biće da je Vesna. | Bila da je Vesna. | Gde god hoćeš!
 s listen: Pretpostavljam da je detektiv u pravu. = I suppose the detective's right.
 s type-en: Verovatno spava. = He's probably asleep / He's probably sleeping / She's probably asleep / She's probably sleeping
 match: biće da = it's probably; pretpostavljam = I suppose; sigurno je = surely he's; krivac = culprit; detektiv = detective
@@ -159,7 +159,7 @@ s listen: Izgleda da je jedini svedok pas. = It looks like the only witness is t
 s pick: Očito nisi spavao. = You obviously haven't slept.
 s type: Izgleda da je nevin. = It looks like he's innocent.
 s tiles-en: Pratimo tragove do kuhinje. = We're following the tracks to the kitchen.
-say tara: Gde je Sara? = Where's Sara? -> Izgleda da kasni. | Izgledam da kasni. | Sara.
+say tara: Gde je Sara? = Where's Sara? -> Izgleda da kasni. | Izgledam da kasni. | Čim voda proključa.
 s listen: Izgleda da smo rešili slučaj. = It looks like we've solved the case.
 s type-en: Izgleda da pada kiša. = It looks like it's raining / It seems to be raining / Looks like it's raining
 match: tragove = tracks (object); svedok = witness; nevin = innocent (m); nevina = innocent (f); pratimo = we follow
@@ -171,7 +171,7 @@ s listen: Nije valjda opet pukla guma? = Don't tell me we've got another flat ty
 s pick: Ne može biti, ključevi su bili ovde! = It can't be, the keys were here!
 s type: Nije valjda! = Don't tell me!
 s tiles-en: Nisi valjda ti pojela ceo kolač? = You didn't eat the whole cake, did you?
-say vesna: Miloš odlazi iz zgrade! = Miloš is leaving the building! -> Nije valjda! Zašto? | Nisam valjda! Zašto? | Zgrada.
+say vesna: Miloš odlazi iz zgrade! = Miloš is leaving the building! -> Nije valjda! Zašto? | Nisam valjda! Zašto? | Biće da je Vesna.
 s listen: Ne može biti, opet kasnimo! = It can't be, we're late again!
 s type-en: Nisi valjda zaboravio? = You haven't forgotten, have you? / Don't tell me you forgot / Don't tell me you've forgotten / You didn't forget, did you?
 match: nije valjda = don't tell me!; ne može biti = it can't be; misterija = mystery; nestao = disappeared (m); alibi = alibi
@@ -183,7 +183,7 @@ s listen: Mora da je neko ušao tiho. = Somebody must have come in quietly.
 s pick: Na stolu su samo mrvice. = There are only crumbs on the table.
 s type: Moj telefon je nestao! = My phone's disappeared!
 s tiles-en: Tragovi su mali, to nije čovek. = The tracks are small, it isn't a person.
-say duda: Šta misliš, šta se desilo? = What do you think happened? -> Mora da je mačka ukrala meso. | Mora da mačka uzeti meso. | Meso.
+say duda: Šta misliš, šta se desilo? = What do you think happened? -> Mora da je mačka ukrala meso. | Mora da mačka uzeti meso. | Zato što razmišljam o ponudi.
 s listen: Dlake su svuda po kauču. = There are hairs all over the couch.
 s type-en: Moj telefon je nestao! = My phone's disappeared! / My phone has disappeared! / My phone is gone!
 match: tragovi = tracks; dlake = hairs, fur; rep = tail; šape = paws; brkovi = whiskers
@@ -195,7 +195,7 @@ s listen: Imate li alibi? = Do you have an alibi?
 s pick: Ovo je sumnjiva priča. = This is a suspicious story.
 s type: Ja sam nevin! = I'm innocent!
 s tiles-en: Onaj čovek je sumnjiv, gleda nas ceo dan. = That man's suspicious, he's been watching us all day.
-say policajac: Gde ste bili sinoć? = Where were you last night? -> Kod kuće, pretpostavljam. Spavao sam. | Kod kuće, pretpostavljaš. Spavao sam. | Kuća.
+say policajac: Gde ste bili sinoć? = Where were you last night? -> Kod kuće, pretpostavljam. Spavao sam. | Kod kuće, pretpostavljaš. Spavao sam. | Zato što sam se navikao na Beograd.
 s listen: Detektivu, imamo novi slučaj! = Detective, we've got a new case!
 s type-en: Ja sam nevin! = I'm innocent! / I am innocent!
 match: sumnjiv = suspicious (m); sumnjiva = suspicious (f); alibi = alibi; mrvica = crumb; dlaka = hair

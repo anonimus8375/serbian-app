@@ -85,8 +85,8 @@ you: Zvuči dobro. Dogovoreno! = Sounds good. Deal!
 qe: What does Una suggest? -> Moving to a bigger flat | Buying a car for the two of them | Going to Italy for the summer
 qe: Why does Alberto want to wait? -> They're saving for Greece | He likes the neighbours too much | He's too busy at work now
 qe: What's the compromise? -> Stay until autumn, then look | Move out now, pay less | Never move, buy new furniture
-say una: Kako bi bilo da se preselimo? = How about moving? -> Moram da razmislim. | Moram da razmislićemo. | Stan.
-say una: Predlažem kompromis. = I suggest a compromise. -> Zvuči dobro! | Zvuči dobar! | Kompromis.
+say una: Kako bi bilo da se preselimo? = How about moving? -> Moram da razmislim. | Moram da razmislićemo. | Izgubili su nam ga!
+say una: Predlažem kompromis. = I suggest a compromise. -> Zvuči dobro! | Zvuči dobar! | Loše, kašljem.
 match: predlog = suggestion; kirija = rent; kompromis = compromise; zvuči = sounds; razmisli = think about it
 
 ## lesson Suggesting [parts]
@@ -96,7 +96,7 @@ s listen: Šta kažeš na picu večeras? = What do you say to pizza tonight?
 s pick: Mogli bismo da idemo u subotu. = We could go on Saturday.
 s type: Šta kažeš na kafu? = What do you say to a coffee?
 s tiles-en: Imam jedan predlog. = I've got a suggestion.
-say marko: Šta kažeš na utakmicu u nedelju? = What do you say to the match on Sunday? -> Zvuči dobro! | Zvuči dobra! | Utakmica.
+say marko: Šta kažeš na utakmicu u nedelju? = What do you say to the match on Sunday? -> Zvuči dobro! | Zvuči dobra! | Učio bih više.
 s listen: Predlažem da idemo odmah. = I suggest we go straight away.
 s type-en: Imam jedan predlog. = I've got a suggestion / I have a suggestion
 match: predlog = suggestion; predlažem = I suggest; predložio = suggested (m); zvuči = sounds
@@ -108,7 +108,7 @@ s listen: Bilo bi bolje da ne kažeš ništa. = It would be better not to say an
 s pick: Bolje da idemo autobusom. = We'd better go by bus.
 s type: Bilo bi bolje da sačekamo. = It would be better to wait.
 s tiles-en: Marko je predložio da idemo na more. = Marko suggested we go to the seaside.
-say ana: Da idemo peške? = Shall we walk? -> Bilo bi bolje taksijem, kasno je. | Bilo je bolje taksijem, kasno je. | Peške.
+say ana: Da idemo peške? = Shall we walk? -> Bilo bi bolje taksijem, kasno je. | Bilo je bolje taksijem, kasno je. | Da pričam srpski bolje.
 s listen: Razmisli malo pre nego što kažeš. = Think a bit before you speak.
 s type-en: Bilo bi bolje. = It would be better / That would be better
 match: razmisli = think about it; razmislim = I think it over; razmislićemo = we'll think about it; kompromis = compromise
@@ -132,7 +132,7 @@ s listen: Una bi volela da ima karijeru. = Una would like to have a career.
 s pick: Šta kažeš na novi posao? = What do you say to a new job?
 s type: Karijera nije sve. = Career isn't everything.
 s tiles-en: Mogao bih da tražim posao bliže kući. = I could look for a job closer to home.
-say stefan: Hoćeš da pređeš kod nas? = Do you want to come over to us? -> Razmisliću, hvala. | Razmisli, hvala. | Firma.
+say stefan: Hoćeš da pređeš kod nas? = Do you want to come over to us? -> Razmisliću, hvala. | Razmisli, hvala. | Plava je lepša.
 s listen: Stefan je dobio predlog za bolji posao. = Stefan's had an offer of a better job.
 s type-en: Karijera nije sve. = Career isn't everything / A career isn't everything
 match: karijera = career; karijeru = career (object); predlog = suggestion; zajednički = shared
@@ -144,7 +144,7 @@ s listen: Imamo zajednički plan za budućnost. = We've got a shared plan for th
 s pick: To je naš zajednički stan. = It's our shared flat.
 s type: Videćemo, ima vremena. = We'll see, there's time.
 s tiles-en: Razmislićemo o tome posle leta. = We'll think about it after the summer.
-say lidija: A kad ćete vi da se venčate? = And when are you two getting married? -> Videćemo, ima vremena! | Venčali smo se! | Venčanje.
+say lidija: A kad ćete vi da se venčate? = And when are you two getting married? -> Videćemo, ima vremena! | Venčali smo se! | Iz Novog Sada, na severu.
 s listen: Lidija stalno pita kad ćemo da se venčamo. = Lidija keeps asking when we'll get married.
 s type-en: Videćemo. = We'll see
 match: zajednički = shared; razmislićemo = we'll think about it; razmislim = I think it over; karijeru = career (object)
@@ -156,7 +156,7 @@ s listen: Zvuči dobro, dogovoreno! = Sounds good, deal!
 s pick: Ostajemo ovde do jeseni. = We're staying here until autumn.
 s type: Zvuči dobro! = Sounds good!
 s tiles-en: Moram da razmislim. = I need to think about it.
-say una: Može kompromis? = Can we compromise? -> Može, dogovoreno! | Može, kompromis je. | Kompromis.
+say una: Može kompromis? = Can we compromise? -> Može, dogovoreno! | Može, kompromis je. | Plava je lepša.
 s listen: To je dobar kompromis. = That's a good compromise.
 s type-en: Moram da razmislim. = I need to think about it / I have to think it over
 match: kompromis = compromise; zvuči = sounds; kako bi bilo da = how about; predlažem = I suggest
@@ -180,7 +180,7 @@ roleplay: Your turn: plan your future with Una
 + Videćemo, ima vremena. -> end
 - Vesna je plakala. :: It's the future: say *Videćemo!*
 
-say tara: Kako bi bilo da idemo svi na Zlatibor? = How about us all going to Zlatibor? -> Zvuči dobro, kad? | Zvuči dobra, kad? | Zlatibor.
+say tara: Kako bi bilo da idemo svi na Zlatibor? = How about us all going to Zlatibor? -> Zvuči dobro, kad? | Zvuči dobra, kad? | Odrastao sam na moru.
 s type: Imam predlog za vikend. = I've got a suggestion for the weekend.
 s tiles: Šta kažeš na Novi Sad u subotu? = What do you say to Novi Sad on Saturday?
 s listen: Ne sviđa mi se taj predlog. = I don't like that suggestion.

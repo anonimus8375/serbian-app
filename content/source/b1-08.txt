@@ -104,8 +104,8 @@ you: Sačekaj, silazim! = Wait, I'm coming down!
 
 qe: Where does Jelena get off? -> At the next stop | At the last stop | At the bridge
 qe: Which floor do Alberto and Una live on? -> The fifth | The first | The third
-say jelena: Gde da izađem? = Where shall I get off? -> Izađi na sledećoj stanici. | Uđi na sledećoj stanici. | Izađem.
-say jelena: Lift ne radi! = The lift isn't working! -> Sačekaj, silazim! | Sačekaj, popni se liftom! | Lift.
+say jelena: Gde da izađem? = Where shall I get off? -> Izađi na sledećoj stanici. | Uđi na sledećoj stanici. | Visoka je i ima dugu kosu.
+say jelena: Lift ne radi! = The lift isn't working! -> Sačekaj, silazim! | Sačekaj, popni se liftom! | Tarini ortaci.
 fill: Jelena je ___ iz autobusa. = Jelena got off the bus. -> izašla | ušla | prošla
 match: uđi = come in; izađi = get off; pređi = cross; prođi = go past; siđi = come down
 
@@ -116,7 +116,7 @@ s listen: Izađi na sledećoj stanici. = Get off at the next stop.
 s pick: Ušao sam u zgradu. = I went into the building.
 s type: Kako da uđem? = How do I get in?
 s tiles-en: Una je izašla pre pet minuta. = Una went out five minutes ago.
-say vesna: Mogu li da uđem? = May I come in? -> Naravno, uđite! | Naravno, izađi! | Uđem.
+say vesna: Mogu li da uđem? = May I come in? -> Naravno, uđite! | Naravno, izađi! | Novi Sad, naravno!
 s listen: Ne mogu da izađem, pada kiša. = I can't go out, it's raining.
 s type-en: Uđi! = Come in! / Go in!
 match: uđi = come in; ušao = went in (m); ušla = went in (f); izađi = go out
@@ -128,7 +128,7 @@ s listen: Prođi pored kafića i idi levo. = Go past the café and go left.
 s pick: Prešao sam most peške. = I crossed the bridge on foot.
 s type: Prođi pored kafića. = Go past the café.
 s tiles-en: Moramo da pređemo preko mosta. = We have to go across the bridge.
-say jelena: Gde je pekara? = Where's the bakery? -> Pređi ulicu, tu je. | Prešao sam ulicu, tu je. | Pekara.
+say jelena: Gde je pekara? = Where's the bakery? -> Pređi ulicu, tu je. | Prešao sam ulicu, tu je. | Predivno je, mirno!
 s listen: Autobus je prošao! = The bus has gone past!
 s type-en: Pređi ulicu. = Cross the street / Cross the road
 match: prođi = go past; prošao = went past (m); pređi = cross; mosta = bridge (genitive)
@@ -140,7 +140,7 @@ s listen: Siđi, čekam te dole. = Come down, I'm waiting for you downstairs.
 s pick: Zađi iza ugla. = Go round the corner.
 s type: Sačekaj, silazim! = Wait, I'm coming down!
 s tiles-en: Popeo sam se peške na peti sprat. = I walked up to the fifth floor.
-say una: Gde si? = Where are you? -> Silazim, odmah sam dole! | Silazim, odmah sam gore! | Siđem.
+say una: Gde si? = Where are you? -> Silazim, odmah sam dole! | Silazim, odmah sam gore! | Autobusom, direktno.
 s listen: Pekara je odmah iza ugla. = The bakery is just round the corner.
 s type-en: Siđi dole! = Come down! / Come downstairs!
 match: siđi = come down; silazim = I'm coming down; popni = go up; zađi = go round
@@ -152,7 +152,7 @@ s listen: Navrati kad god hoćeš. = Drop by whenever you like.
 s pick: Mogu li da svratim posle posla? = Can I drop in after work?
 s type: Svrati sutra! = Drop in tomorrow!
 s tiles-en: Svratio sam kod Vesne na pet minuta. = I dropped in at Vesna's for five minutes.
-say vesna: Svratite do mene na kafu! = Pop round to mine for a coffee! -> Hvala, doći ćemo posle! | Hvala, svrati ti! | Kafa.
+say vesna: Svratite do mene na kafu! = Pop round to mine for a coffee! -> Hvala, doći ćemo posle! | Hvala, svrati ti! | Drugačija, brza!
 s listen: Navrati do nas kad budeš u Beogradu. = Drop by when you're in Belgrade.
 s type-en: Svrati do mene. = Drop in at mine / Pop round to my place
 match: svrati = drop in; svratim = I drop in; navrati = drop by; dole = downstairs
@@ -199,7 +199,7 @@ roleplay: Your turn: guide Jelena to your flat
 + Popni se peške, izvini! -> end
 - Siđem. :: Can't stand alone: *Silazim!* (I'm coming down.)
 
-say una: Gde je Jelena? = Where's Jelena? -> Izašla je iz autobusa, dolazi. | Ušla je iz autobusa, dolazi. | Jelena.
+say una: Gde je Jelena? = Where's Jelena? -> Izašla je iz autobusa, dolazi. | Ušla je iz autobusa, dolazi. | Svi naši prijatelji, oko petnaest.
 s type: Izađi napolje! = Go outside!
 s tiles: Uđi u zgradu, peti sprat. = Go into the building, fifth floor.
 s listen: Moram da siđem dole. = I have to go downstairs.

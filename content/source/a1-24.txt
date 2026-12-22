@@ -95,7 +95,7 @@ ana: Šalim se. U ponedeljak i u sredu. = Just kidding. On Monday and Wednesday.
 qe: What day is it? -> Thursday | Friday | Monday
 qe: When does Ana really go to the gym? -> Monday and Wednesday | Saturday and Sunday | Every single day
 say ana: Koji je danas dan? = What day is it today? -> Danas je četvrtak. | Danas je u četvrtak. | Četvrtak dan.
-say ana: Šta radiš subotom? = What do you do on Saturdays? -> Idem u teretanu. | Subota je. | Juče.
+say ana: Šta radiš subotom? = What do you do on Saturdays? -> Idem u teretanu. | Subota je. | Zato što radim.
 q: “On Saturdays”: -> subotom | u subotu | subota
 match: ponedeljak = Monday; petak = Friday; subota = Saturday; nedelja = Sunday; vikend = weekend
 
@@ -144,7 +144,7 @@ grammar: week-words
 s listen: Danas je petak! = Today is Friday!
 s pick: Juče: ponedeljak. Danas: utorak. = Yesterday: Monday. Today: Tuesday.
 s type: Sutra je subota. = Tomorrow is Saturday.
-say una: Šta radiš sutra? = What are you doing tomorrow? -> Sutra je subota, odmaram! | Juče. | Sutra je subotom.
+say una: Šta radiš sutra? = What are you doing tomorrow? -> Sutra je subota, odmaram! | Zato što radim puno. | Sutra je subotom.
 s tiles-en: Prekosutra ne radim. = The day after tomorrow I'm not working.
 s listen: Juče, danas, sutra. = Yesterday, today, tomorrow.
 s type-en: Danas je četvrtak, a sutra je petak. = Today is Thursday, and tomorrow is Friday
@@ -169,7 +169,7 @@ s pick: Teretana je blizu. = The gym is close.
 s type: Ana je u teretani. = Ana is at the gym.
 s tiles-en: Nedeljom ručam kod Lidije. = On Sundays I have lunch at Lidija's.
 s listen: U teretani sam svaki dan. = I'm at the gym every day.
-say una: Gde si? = Where are you? -> U teretani. | Teretana. | U teretanu.
+say una: Gde si? = Where are you? -> U teretani. | U pola osam. | U teretanu.
 s type-en: Teretana je skupa. = The gym is expensive
 match: teretana = gym; u teretani = at the gym; volim = I love; nedeljom = on Sundays
 

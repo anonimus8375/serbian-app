@@ -87,8 +87,8 @@ you: Sa računom, molim Vas! = With a receipt, please!
 qe: What must Alberto do before the repairman comes? -> Turn off the water and the machine | Call Una and ask her where the bill is | Clean the kitchen and move the table
 qe: What was blocking the pipe? -> A sock | A key | Ice
 qe: What does Alberto want at the end? -> A receipt | A discount | A new machine
-say majstor: Odakle curi? = Where's it leaking from? -> Ispod mašine. | Ispod mašina. | Voda.
-say majstor: Pet hiljada, bez računa. = Five thousand, without a receipt. -> Sa računom, molim Vas. | Sa račun, molim Vas. | Račun.
+say majstor: Odakle curi? = Where's it leaking from? -> Ispod mašine. | Ispod mašina. | Do kraja dana.
+say majstor: Pet hiljada, bez računa. = Five thousand, without a receipt. -> Sa računom, molim Vas. | Sa račun, molim Vas. | Odličan! Svetao i namešten.
 fill: Pokvarila ___ veš mašina. = The washing machine's broken. -> se | je | sam
 hint: broken
 match: slavina = tap; cev = pipe; osigurač = fuse; utičnica = socket; sijalica = light bulb
@@ -100,7 +100,7 @@ s listen: Pokvario se bojler, nema tople vode. = The water heater's broken, ther
 s pick: Slavina u kupatilu curi. = The bathroom tap's leaking.
 s type: Pokvarila se veš mašina. = The washing machine's broken.
 s tiles-en: Naš auto se stalno kvari. = Our car keeps breaking down.
-say una: Zašto nema svetla? = Why is there no light? -> Sijalica ne radi. | Sijalica ne radiš. | Svetlo.
+say una: Zašto nema svetla? = Why is there no light? -> Sijalica ne radi. | Sijalica ne radiš. | Odličan! Svetao i namešten.
 s listen: Nema struje, to je osigurač. = There's no electricity, it's the fuse.
 s type-en: Pokvarila se veš mašina. = The washing machine's broken / The washing machine has broken down
 match: kvari = breaks down; bojler = water heater; osigurač = fuse; slavina = tap; sijalica = light bulb
@@ -112,7 +112,7 @@ s listen: Majstore, hitno je! = It's urgent!
 s pick: Imate li broj dobrog majstora? = Do you have a good repairman's number?
 s type: Treba mi majstor. = I need a repairman.
 s tiles-en: Majstore, možete li da mi pomognete? = Can you help me?
-say vesna: Meni curi slavina već mesec dana! = My tap's been leaking for a month! -> Znam jednog dobrog majstora. | Znam jedan dobar majstora. | Slavina.
+say vesna: Meni curi slavina već mesec dana! = My tap's been leaking for a month! -> Znam jednog dobrog majstora. | Znam jedan dobar majstora. | Odličan! Svetao i namešten.
 s listen: Zatvorite vodu i čekajte me. = Turn off the water and wait for me.
 s type-en: Treba mi majstor. = I need a repairman / I need a plumber
 match: majstore = repairman! (calling); zatvorite = turn off! (water); isključite = switch off!; popraviti = repair
@@ -124,7 +124,7 @@ s listen: Cev je zapušena. = The pipe's blocked.
 s pick: Utičnica u sobi ne radi. = The socket in the room doesn't work.
 s type: Curi voda! = There's a leak!
 s tiles-en: Voda je curila celu noć. = The water was leaking all night.
-say majstor: Šta je problem? = What's the problem? -> Bojler ne radi i nema tople vode. | Bojler ne radim i nema tople vode. | Problem.
+say majstor: Šta je problem? = What's the problem? -> Bojler ne radi i nema tople vode. | Bojler ne radim i nema tople vode. | Zato što imate dobar tim i zanimljiv posao.
 s listen: Tuš je zapušen. = The shower's blocked.
 s type-en: Curi voda! = There's a leak! / Water's leaking! / There's water leaking!
 match: curi = is leaking; zapušen = blocked (m); zapušena = blocked (f); poplava = flood
@@ -136,7 +136,7 @@ s listen: Dolazim za sat vremena. = I'll be there in an hour.
 s pick: Možete li da dođete danas? = Can you come today?
 s type: Kad možete da dođete? = When can you come?
 s tiles-en: Čekam majstora od osam ujutru. = I've been waiting for the repairman since eight in the morning.
-say majstor: Može sutra, između osam i pet? = Is tomorrow between eight and five OK? -> Radim. Možete li posle pet? | Radiš. Možete li posle pet? | Sutra.
+say majstor: Može sutra, između osam i pet? = Is tomorrow between eight and five OK? -> Radim. Možete li posle pet? | Radiš. Možete li posle pet? | Onaj ko je poslednji stigao!
 s listen: Majstor kasni dva sata. = The repairman's two hours late.
 s type-en: Kad možete da dođete? = When can you come?
 match: gotovo = done; cev = pipe; utičnica = socket; čarapa = sock; čarapu = sock (object)
@@ -148,7 +148,7 @@ s listen: Pet hiljada dinara, sa računom. = Five thousand dinars, with a receip
 s pick: Koliko to otprilike košta? = Roughly how much does it cost?
 s type: Koliko sam dužan? = How much do I owe you?
 s tiles-en: Bolje je zameniti mašinu nego je popraviti. = It's better to replace the machine than to repair it.
-say una: Koliko si platio majstora? = How much did you pay the repairman? -> Pet hiljada. A čarapa je bila moja. | Pet hiljada. A čarapa je bio moj. | Majstor.
+say una: Koliko si platio majstora? = How much did you pay the repairman? -> Pet hiljada. A čarapa je bila moja. | Pet hiljada. A čarapa je bio moj. | Vratio sam ti je u subotu.
 s listen: Novi bojler je skup. = A new water heater's expensive.
 s type-en: Koliko sam dužan? = How much do I owe you? / What do I owe you?
 match: zameniti = replace; zamenio = replaced (m); popraviti = repair; iz prve = first time
@@ -160,7 +160,7 @@ s listen: Gotovo! Sad sve radi. = Done! Everything works now.
 s pick: Popravio je mašinu iz prve. = He fixed the machine first time.
 s type: Sad radi, hvala Vam. = It works now, thank you.
 s tiles-en: Zamenio je cev ispod mašine. = He replaced the pipe under the machine.
-say majstor: Evo, probajte sad. = There, try it now. -> Odlično, više ne curi! | Odlično, više ne curila! | Voda.
+say majstor: Evo, probajte sad. = There, try it now. -> Odlično, više ne curi! | Odlično, više ne curila! | Odlično! Direktorka je bila fina.
 s listen: Položio je ispit iz prve. = He passed the exam first time.
 s type-en: Više ne curi. = It's not leaking any more / It doesn't leak any more
 match: gotovo = done; curila = was leaking (f); poplava = flood; čarapa = sock

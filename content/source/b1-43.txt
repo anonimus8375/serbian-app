@@ -93,8 +93,8 @@ direktorka: Polako! Javićemo Vam se do petka. = Steady on! We'll be in touch by
 qe: Why is Alberto a good candidate? -> He speaks four languages | He lives close to the office | He doesn't ask for much money
 qe: What does he say his weakness is? -> Serbian cases | Being late | Teamwork
 qe: How long is the trial period? -> Three months | Nine months | A week
-say direktorka: Zašto želite da radite kod nas? = Why do you want to work here? -> Zato što radite i u Italiji. | Zato što radim i u Italija. | Rad.
-say direktorka: Imate li iskustva? = Have you got any experience? -> Imam devet godina iskustva. | Imam devet godine iskustvo. | Iskustvo.
+say direktorka: Zašto želite da radite kod nas? = Why do you want to work here? -> Zato što radite i u Italiji. | Zato što radim i u Italija. | Dvadeset evra po osobi.
+say direktorka: Imate li iskustva? = Have you got any experience? -> Imam devet godina iskustva. | Imam devet godine iskustvo. | Dva i po sata.
 fill: Najjača strana mi ___ rad u timu. = My strongest point is teamwork. -> je | su | sam
 hint: interview
 match: veštine = skills; slabost = weakness; radno mesto = position; probni rad = trial period; odgovornost = responsibility
@@ -106,7 +106,7 @@ s listen: Radio sam u jednoj firmi sedam godina. = I worked at one company for s
 s pick: Poslao sam im svoju biografiju. = I sent them my CV.
 s type: Imam pet godina iskustva. = I have five years' experience.
 s tiles-en: Prijavio sam se za novi posao. = I've applied for a new job.
-say direktorka: Gde ste radili ranije? = Where did you work before? -> U jednoj firmi u Italiji. | U jedna firma u Italiji. | Firma.
+say direktorka: Gde ste radili ranije? = Where did you work before? -> U jednoj firmi u Italiji. | U jedna firma u Italiji. | Zato što radite i u Italiji.
 s listen: Vaša biografija je odlična. = Your CV is excellent.
 s type-en: Imam pet godina iskustva. = I have five years' experience / I've got five years of experience
 match: biografija = CV; biografiju = CV (object); prijavio = applied (m); poslodavac = employer
@@ -118,7 +118,7 @@ s listen: Koje veštine imate? = What skills do you have?
 s pick: Govorim četiri jezika. = I speak four languages.
 s type: Volim da radim u timu. = I like working in a team.
 s tiles-en: Slabost mi je što previše radim. = My weakness is that I work too much.
-say direktorka: Koja je Vaša najjača strana? = What's your strongest point? -> Brzo učim i dobro radim u timu. | Brzo učiš i dobro radiš u timu. | Tim.
+say direktorka: Koja je Vaša najjača strana? = What's your strongest point? -> Brzo učim i dobro radim u timu. | Brzo učiš i dobro radiš u timu. | Zato što radite i u Italiji.
 s listen: Koliko jezika govorite? = How many languages do you speak?
 s type-en: Govorim četiri jezika. = I speak four languages
 match: najjača strana = strongest point; slabost = weakness; timu = team (location); jezika = languages (genitive)
@@ -129,7 +129,7 @@ grammar: interview
 s listen: Šta želite da radite kod nas? = What do you want to do here?
 s type: Zašto želite ovaj posao? = Why do you want this job?
 s tiles-en: Ovo radno mesto je baš za mene. = This position is just right for me.
-say direktorka: Zašto baš mi? = Why us? -> Zato što imate dobar tim i zanimljiv posao. | Zato što imaš dobar tim i zanimljiv posao. | Mi.
+say direktorka: Zašto baš mi? = Why us? -> Zato što imate dobar tim i zanimljiv posao. | Zato što imaš dobar tim i zanimljiv posao. | Mislim da je to Miloš, novi komšija.
 s listen: Ovaj posao je velika odgovornost. = This job is a big responsibility.
 s type-en: Zašto želite ovaj posao? = Why do you want this job?
 match: želite = you want (Vi); radno mesto = position; odgovornost = responsibility; veštine = skills
@@ -141,7 +141,7 @@ s listen: Koliku platu očekujete? = What salary do you expect?
 s pick: Očekujem malo više nego sad. = I expect a bit more than now.
 s type: Da li je to neto? = Is that net?
 s tiles-en: Plata je hiljadu i po evra neto. = The salary's one and a half thousand euros net.
-say direktorka: Koliku platu očekujete? = What salary do you expect? -> Očekujem oko hiljadu i petsto evra. | Očekujete oko hiljadu i petsto evra. | Plata.
+say direktorka: Koliku platu očekujete? = What salary do you expect? -> Očekujem oko hiljadu i petsto evra. | Očekujete oko hiljadu i petsto evra. | Dvadeset evra po osobi.
 s listen: Prva tri meseca su probni rad. = The first three months are a trial period.
 s type-en: Da li je to neto ili bruto? = Is that net or gross? / Is it net or gross?
 match: neto = net; bruto = gross; očekujete = you expect; očekujem = I expect; probni rad = trial period
@@ -152,7 +152,7 @@ grammar: interview
 s pick: Imate li Vi neka pitanja? = Do you have any questions?
 s type: Kada mogu da počnem? = When can I start?
 s tiles-en: Mogu li da radim od kuće petkom? = Can I work from home on Fridays?
-say direktorka: Imate li pitanja? = Any questions? -> Da, koje je radno vreme? | Da, koja je radno vreme? | Pitanje.
+say direktorka: Imate li pitanja? = Any questions? -> Da, koje je radno vreme? | Da, koja je radno vreme? | Brzo učim i dobro radim u timu.
 s type-en: Kada mogu da počnem? = When can I start?
 match: pitanja = questions; zaposleni = employees; honorarno = freelance; poslodavac = employer
 
@@ -163,7 +163,7 @@ s listen: Javićemo Vam se do petka. = We'll be in touch by Friday.
 s pick: Dobio sam posao! = I got the job!
 s type: Dobio sam posao! = I got the job!
 s tiles-en: Imao sam tremu, ali razgovor je bio dobar. = I was nervous, but the interview went well.
-say una: Kako je prošao razgovor? = How did the interview go? -> Odlično! Direktorka je bila fina. | Odlično! Direktorka je bio fin. | Razgovor.
+say una: Kako je prošao razgovor? = How did the interview go? -> Odlično! Direktorka je bila fina. | Odlično! Direktorka je bio fin. | U jednoj firmi u Italiji.
 s listen: Imaš li tremu? = Are you nervous?
 s type-en: Dobio sam posao! = I got the job!
 match: razgovor = interview; tremu = nerves (object); kravatu = tie (object); direktorka = manager

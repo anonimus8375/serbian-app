@@ -133,8 +133,8 @@ stefan: Svaka čast, brate! Na kraju krajeva, tremu niko nije video. = Well done
 qe: What do the results show? -> Sales have grown | Sales have fallen | Nothing's changed
 qe: What's happening with the competition in Italy? -> It's down | It's growing fast | There isn't any
 qe: What is Alberto's conclusion? -> Somebody's needed in Milan, but not every day | They should leave Italy and open an office in Niš | He must move to Milan before the end of the year
-say direktorka: Dakle, koji je Vaš zaključak? = So what's your conclusion? -> Ukratko: prodaja raste. | Ukratko: prodaja rastem. | Zaključak.
-say stefan: Zašto idemo peške? = Why are we walking? -> Nema autobusa, tako da nemamo izbora. | Nema autobusa, tako što nemamo izbora. | Autobus.
+say direktorka: Dakle, koji je Vaš zaključak? = So what's your conclusion? -> Ukratko: prodaja raste. | Ukratko: prodaja rastem. | Kad god hoćete, baba!
+say stefan: Zašto idemo peške? = Why are we walking? -> Nema autobusa, tako da nemamo izbora. | Nema autobusa, tako što nemamo izbora. | Visok, ćelav, sa bradom.
 fill: Radi do pet, ___ stiže u šest. = He works till five, which means that he arrives at six. -> što znači da | zato što | iako
 hint: result-links
 match: prodaja = sales; rast = growth; pad = drop; tržište = market; konkurencija = competition; prihod = revenue
@@ -146,7 +146,7 @@ s listen: Cene su porasle, tako da štedimo. = Prices have gone up, so we're sav
 s pick: Konkurencija je jaka, tako da moramo biti bolji. = The competition's strong, so we have to be better.
 s type: Nemam auto, tako da idem peške. = I don't have a car, so I'm walking.
 s tiles-en: Pritom nemamo ni dovoljno ljudi. = Besides, we don't even have enough people.
-say una: Dolaziš na večeru? = Are you coming to dinner? -> Radim do osam, tako da ću malo kasniti. | Radim do osam, tako da kasniti malo. | Večera.
+say una: Dolaziš na večeru? = Are you coming to dinner? -> Radim do osam, tako da ću malo kasniti. | Radim do osam, tako da kasniti malo. | Bilo je kasno, i sedeli smo u kafiću.
 s listen: Prodaja raste, tako da je direktorka zadovoljna. = Sales are growing, so the manager's happy.
 s type-en: Nemam auto, tako da idem peške. = I don't have a car, so I'm walking / I don't have a car, so I walk / I haven't got a car, so I'm walking
 match: tako da = so; pritom = besides; raste = is growing; porasla = went up (f); prodaju = sales (object)
@@ -158,7 +158,7 @@ s listen: Tržište je malo. Stoga idemo u inostranstvo. = The market's small. T
 s pick: Rok je u petak. Prema tome, radimo i sutra. = The deadline's Friday. So we're working tomorrow too.
 s type: Dakle, slažemo se. = So, we agree.
 s tiles-en: Troškovi su veliki. Prema tome, moramo da ih smanjimo. = The costs are high. So we have to reduce them.
-say direktorka: Prodaja je porasla. Dakle? = Sales have gone up. So? -> Dakle, ponuda je dobra. | Dakle, ponuda je dobar. | Prodaja.
+say direktorka: Prodaja je porasla. Dakle? = Sales have gone up. So? -> Dakle, ponuda je dobra. | Dakle, ponuda je dobar. | Dva i po sata.
 s listen: Dakle, idemo ili ne idemo? = So, are we going or not?
 s type-en: Dakle, slažemo se. = So, we agree / So we agree / Therefore, we agree
 match: dakle = so; stoga = therefore; prema tome = accordingly; smanjimo = (that) we reduce; troškove = costs (object)
@@ -170,7 +170,7 @@ s listen: Gledajte, ovo je tabela za prošli kvartal. = Look, this is the table 
 s pick: Povećali smo prihod za pet procenata. = We've increased revenue by five per cent.
 s type: Šta to znači? = What does that mean?
 s tiles-en: Ćuti, što znači da je ljuta. = She's silent, which means she's angry.
-say stefan: Rezultat je dva jedan za Zvezdu! = The score's two-one to Red Star! -> Što znači da večeras častiš! | Što znači da večeras častim ti! | Rezultat.
+say stefan: Rezultat je dva jedan za Zvezdu! = The score's two-one to Red Star! -> Što znači da večeras častiš! | Što znači da večeras častim ti! | Ukratko: prodaja raste.
 s listen: Smanjili su mi platu! = They've cut my salary!
 s type-en: Šta to znači? = What does that mean? / What does it mean?
 match: što znači da = which means that; tabela = table; povećali = increased; smanjili = reduced; rezultat = result
@@ -182,7 +182,7 @@ s listen: Kao drugo, ovo je naš najveći uspeh. = Secondly, this is our biggest
 s pick: Kao prvo, kasniš. Kao drugo, gde je vino? = Firstly, you're late. Secondly, where's the wine?
 s type: Kao prvo, nemamo vremena. = First of all, we don't have time.
 s tiles-en: Kao što vidite na grafikonu, ovaj kvartal je najbolji. = As you can see on the chart, this quarter's the best.
-say una: Zašto ne kupimo psa? = Why don't we get a dog? -> Kao prvo, stan je mali. | Kao prvi, stan je mali. | Pas.
+say una: Zašto ne kupimo psa? = Why don't we get a dog? -> Kao prvo, stan je mali. | Kao prvi, stan je mali. | Mali je, ali baš lep!
 s listen: Publika je bila odlična. = The audience was excellent.
 s type-en: Kao prvo, nemamo vremena. = First of all, we don't have time / Firstly, we don't have time / First, we don't have time
 match: kao prvo = first of all; kao drugo = secondly; grafikon = chart; kvartal = quarter; publika = audience
@@ -194,7 +194,7 @@ s listen: Na kraju krajeva, to je samo posao. = After all, it's only a job.
 s pick: Koji je tvoj zaključak? = What's your conclusion?
 s type: Ukratko, slažem se. = In short, I agree.
 s tiles-en: Na kraju krajeva, uspeh nije sve. = When all's said and done, success isn't everything.
-say marko: Kako je bilo u Milanu? = How was Milan? -> Ukratko: skupo, ali lepo. | Ukratko: skup, ali lepa. | Milano.
+say marko: Kako je bilo u Milanu? = How was Milan? -> Ukratko: skupo, ali lepo. | Ukratko: skup, ali lepa. | Čim voda proključa.
 s listen: Rezultati su dobri, a zaključak je još bolji. = The results are good, and the conclusion's even better.
 s type-en: Ukratko, slažem se. = In short, I agree
 match: ukratko = in short; zaključak = conclusion; na kraju krajeva = after all; rezultati = results; uspeh = success
@@ -206,7 +206,7 @@ s listen: Danas ću govoriti o našem tržištu. = Today I'll be talking about o
 s pick: Baba uvek traži pažnju. = Granny always wants attention.
 s type: Hvala na pažnji. = Thank you for your attention.
 s tiles-en: Govorite jasno i polako. = Speak clearly and slowly.
-say direktorka: Imate li pitanja? = Do you have any questions? -> Nemam, sve je jasno. | Nemaš, sve je jasno. | Pitanje.
+say direktorka: Imate li pitanja? = Do you have any questions? -> Nemam, sve je jasno. | Nemaš, sve je jasno. | Ukratko: skupo, ali lepo.
 s listen: Bez konkurencije je lako. = It's easy without competition.
 s type-en: Hvala na pažnji. = Thank you for your attention / Thanks for your attention
 match: pažnju = attention (object); jasno = clearly; rast = growth; tržištu = market (location); prihodi = revenues

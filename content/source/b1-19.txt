@@ -102,8 +102,8 @@ tara: Hvala na savetu, brate. = Thanks for the advice, bro.
 qe: What's Tara's problem? -> She failed an exam again | She lost her car | She broke up with someone
 qe: What does Alberto advise first? -> Talk to the professor | Give up the exam for now | Say nothing to anyone
 qe: Why is Tara worried about Nenad? -> Nenad studied history | Nenad is a professor | Nenad needs the car
-say tara: Šta da radim? = What shall I do? -> Na tvom mestu, ja bih razgovarao sa profesorom. | Na tvom mestu, ja sam razgovarao sa profesorom. | Ispit.
-say tara: Hoću da odustanem. = I want to give up. -> Nemoj da odustaneš, pokušaj ponovo! | Nemoj, odustani! | Fakultet.
+say tara: Šta da radim? = What shall I do? -> Na tvom mestu, ja bih razgovarao sa profesorom. | Na tvom mestu, ja sam razgovarao sa profesorom. | Da bih razgovarao sa Uninim roditeljima.
+say tara: Hoću da odustanem. = I want to give up. -> Nemoj da odustaneš, pokušaj ponovo! | Nemoj, odustani! | Stari prijatelji sa fakulteta.
 fill: ___ bi da razgovaraš sa njim. = You should talk to him. -> Trebalo | Treba | Sam
 match: savet = advice; ispit = exam; rešenje = solution; odustani = give up; pokušaj = try
 
@@ -114,7 +114,7 @@ s listen: Treba mi tvoj savet. = I need your advice.
 s pick: Imaš li neki savet za mene? = Have you got any advice for me?
 s type: Treba mi savet. = I need some advice.
 s tiles-en: Ne znam šta da radim. = I don't know what to do.
-say jelena: Imam problem sa šefom. = I've got a problem with my boss. -> Šta se desilo? Pričaj. | Šta se desilo? Pričajte juče. | Šef.
+say jelena: Imam problem sa šefom. = I've got a problem with my boss. -> Šta se desilo? Pričaj. | Šta se desilo? Pričajte juče. | Da pričam srpski bolje.
 s listen: Daj mi jedan savet. = Give me a piece of advice.
 s type-en: Šta da radim? = What shall I do? / What should I do?
 match: savet = advice; saveta = advice (genitive); savetu = advice (location); opcija = option
@@ -139,7 +139,7 @@ s listen: Na tvom mestu, ja bih razgovarao sa profesorom. = If I were you, I'd t
 s pick: Pokušaj ponovo. = Try again.
 s type: Pokušaj ponovo! = Try again!
 s tiles-en: Ja na tvom mestu ne bih odustao. = If I were you, I wouldn't give up.
-say ana: Da li da kupim ovaj stan? = Should I buy this flat? -> Na tvom mestu, ja bih još razmislio. | Na tvom mestu, kupila sam ga. | Stan.
+say ana: Da li da kupim ovaj stan? = Should I buy this flat? -> Na tvom mestu, ja bih još razmislio. | Na tvom mestu, kupila sam ga. | Izlaz pet, ukrcavanje je u deset.
 s listen: Nemoj da odustaneš! = Don't give up!
 s type-en: Pokušaj ponovo. = Try again / Have another go
 match: odustani = give up; pokušaj = try; ispitu = exam (location); ispit = exam
@@ -151,7 +151,7 @@ s listen: Bolje da ne ideš sam. = You'd better not go alone.
 s pick: Bolje da sačekaš do sutra. = You'd better wait until tomorrow.
 s type: Bolje da ne kažeš ništa. = You'd better not say anything.
 s tiles-en: Nije pametno da voziš posle rakije. = It's not sensible to drive after rakija.
-say una: Da kažem mami? = Shall I tell Mum? -> Bolje da ne kažeš još. | Bolje da ne kažem još juče. | Mama.
+say una: Da kažem mami? = Shall I tell Mum? -> Bolje da ne kažeš još. | Bolje da ne kažem još juče. | Mama me je zvala.
 s listen: To nije pametno. = That's not wise.
 s type-en: To nije pametno. = That's not sensible / That's not smart
 match: pametno = sensible; rešenje = solution; opcija = option; upozorio = warned (m)
@@ -163,7 +163,7 @@ s listen: Upozorio sam te, ali nisi me slušao. = I warned you, but you didn't l
 s pick: Pazi, upozoravam te: ona se ljuti brzo. = Careful, I'm warning you: she gets cross quickly.
 s type: Upozorio sam te. = I warned you.
 s tiles-en: Niko me nije upozorio. = Nobody warned me.
-say marko: Idem na Zlatibor bez jakne. = I'm going to Zlatibor without a jacket. -> Upozoravam te, hladno je! | Upozorio sam te sutra! | Jakna.
+say marko: Idem na Zlatibor bez jakne. = I'm going to Zlatibor without a jacket. -> Upozoravam te, hladno je! | Upozorio sam te sutra! | Preko prijatelja, na moru.
 s listen: Poslušaj me, nemoj da ideš. = Take my advice, don't go.
 s type-en: Upozoravam te. = I'm warning you
 match: upozoravam = I'm warning; upozorio = warned (m); poslušaj = take my advice; pokušaj = try
@@ -175,7 +175,7 @@ s listen: Poslušao sam tvoj savet. = I took your advice.
 s pick: To je dobro rešenje. = That's a good solution.
 s type: Hvala na savetu! = Thanks for the advice!
 s tiles-en: Imamo dve opcije. = We've got two options.
-say tara: Hvala na savetu! = Thanks for the advice! -> Nema na čemu, javi kako je prošlo. | Nema na čemu, javiću juče. | Savet.
+say tara: Hvala na savetu! = Thanks for the advice! -> Nema na čemu, javi kako je prošlo. | Nema na čemu, javiću juče. | Bio sam kod babe. Bilo je lepo.
 s listen: Uvek ima rešenja. = There's always a solution.
 s type-en: Hvala na savetu. = Thanks for the advice
 match: savetu = advice (location); rešenje = solution; opcija = option; nedostajao = would be missed (m)
@@ -199,7 +199,7 @@ roleplay: Your turn: give Tara advice
 + Nema na čemu. Biće sve u redu. -> end
 - Hvala na savetu. :: She's thanking you: *Nema na čemu!*
 
-say vesna: Šta da kuvam za ćerku? = What shall I cook for my daughter? -> Sarmu, naravno! | Sarmu, juče! | Ćerka.
+say vesna: Šta da kuvam za ćerku? = What shall I cook for my daughter? -> Sarmu, naravno! | Sarmu, juče! | Ustajem u sedam.
 s type: Trebalo bi da odemo. = We ought to go.
 s tiles: Bolje da sačekaš. = You'd better wait.
 s listen: Imaš dve opcije: da ostaneš ili da odeš. = You've got two options: stay or go.

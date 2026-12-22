@@ -86,8 +86,8 @@ you: Idem na recepciju. = I'm going to reception.
 
 qe: How many nights do they stay? -> Two | One | Three
 qe: What's the problem in the room? -> The air conditioning doesn't work | It's noisy because of the street | There are no towels in the bathroom
-say recepcija: Izvolite? = Can I help you? -> Imam rezervaciju na ime Alberto. | Imam rezervacija na ime Alberto. | Rezervacija.
-say una: Da li je doručak uključen? = Is breakfast included? -> Jeste, od sedam. | Jesam, od sedam. | Doručak.
+say recepcija: Izvolite? = Can I help you? -> Imam rezervaciju na ime Alberto. | Imam rezervacija na ime Alberto. | Sve naše prijatelje!
+say una: Da li je doručak uključen? = Is breakfast included? -> Jeste, od sedam. | Jesam, od sedam. | Drugačija, brza!
 q: “For two nights”: -> za dve noći | za dva noći | za dve noć
 match: rezervacija = booking; recepcija = reception; pasoš = passport; lična karta = ID card; peškiri = towels
 
@@ -98,7 +98,7 @@ s listen: Za dve osobe, dve noći. = For two people, two nights.
 s pick: Dvokrevetna soba, molim. = A double room, please.
 s type: Imate li slobodnu sobu za večeras? = Do you have a free room for tonight?
 s tiles-en: Rezervisao sam za dve noći. = I've booked for two nights.
-say recepcija: Za koliko noći? = For how many nights? -> Za dve noći. | Za dve noć. | Noći.
+say recepcija: Za koliko noći? = For how many nights? -> Za dve noći. | Za dve noć. | Na sastanku.
 s listen: Rezervacija je na moje ime. = The booking is in my name.
 s type-en: Za dve noći. = For two nights
 match: imate li slobodnu sobu = do you have a free room?; slobodnu = free (f, object); dvokrevetna soba = double room; za dve noći = for two nights
@@ -133,7 +133,7 @@ s listen: Doručak je od sedam do deset. = Breakfast is from seven to ten.
 s pick: Doručak nije uključen. = Breakfast isn't included.
 s type: Gde je doručak? = Where's breakfast?
 s tiles-en: Kafa je uključena? = Is coffee included?
-say una: Je l' uključen doručak? = Is breakfast included? -> Jeste, do deset. | Jesam, do deset. | Uključen.
+say una: Je l' uključen doručak? = Is breakfast included? -> Jeste, do deset. | Jesam, do deset. | Mala, ali čista.
 s listen: Doručak je odličan! = Breakfast is excellent!
 s type-en: Da li je doručak uključen? = Is breakfast included?
 match: da li je doručak uključen = is breakfast included?; uključen = included; noći = nights; slobodnu = free (f, object)
@@ -156,7 +156,7 @@ s listen: Do jedanaest. = By eleven.
 s pick: Možemo li da ostavimo prtljag ovde? = Can we leave our luggage here?
 s type: Ključ je na recepciji. = The key is at reception.
 s tiles-en: Hvala, sve je bilo odlično. = Thank you, everything was excellent.
-say recepcija: Kako je bilo? = How was it? -> Odlično, hvala! | Odličan, hvala! | Bilo.
+say recepcija: Kako je bilo? = How was it? -> Odlično, hvala! | Odličan, hvala! | Za dve noći.
 s listen: Možete da platite karticom. = You can pay by card.
 s type-en: Do kada? = Until when? / By what time?
 match: na drugom spratu = on the second floor; napustimo = (that we) leave; pasoš = passport; na ime = in the name of
@@ -180,7 +180,7 @@ roleplay: Your turn: check in and sort a problem
 + Zvaću recepciju. -> end
 - Klima ne radim. :: The AC: *klima ne radi*.
 
-say luka: Kakav je hotel? = What's the hotel like? -> Mali, ali lep. | Mala, ali lepa. | Hotel.
+say luka: Kakav je hotel? = What's the hotel like? -> Mali, ali lep. | Mala, ali lepa. | Na godišnjem.
 s type: Rezervacija je za petak. = The booking is for Friday.
 s tiles: Imamo sobu za dve noći. = We have a room for two nights.
 s listen: Gde je recepcija? = Where's reception?

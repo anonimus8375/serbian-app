@@ -88,8 +88,8 @@ una: Odmah zovem mamu! = I'm calling Mum right now!
 qe: What's the girl's hair like? -> Long, curly and dark | Short and blonde | She's bald
 qe: What colour are her eyes? -> Green, he thinks | Blue, he's sure | Brown, like Tara's
 qe: What does Una do at the end? -> She calls her mum | She calls Tara | She goes to the café
-say una: Kako izgleda? = What does she look like? -> Visoka je i ima dugu kosu. | Visoka je i ima duga kosa. | Lice.
-say una: Na koga liči? = Who does she look like? -> Liči na neku glumicu. | Liči na neka glumica. | Glumica.
+say una: Kako izgleda? = What does she look like? -> Visoka je i ima dugu kosu. | Visoka je i ima duga kosa. | Sleteli smo, čekamo kofer.
+say una: Na koga liči? = Who does she look like? -> Liči na neku glumicu. | Liči na neka glumica. | Kod Nenada, naravno!
 fill: Ima ___ kosu. = She's got curly hair. -> kovrdžavu | kovrdžava | kratka
 match: lice = face; bradu = beard (object); tetovažu = tattoo (object); naočare = glasses; vitka = slim (f)
 
@@ -126,7 +126,7 @@ s listen: Nosi farmerke i patike. = He wears jeans and trainers.
 s pick: Uvek je elegantna. = She's always elegant.
 s type: Nosi naočare. = She wears glasses.
 s tiles-en: Obučen je sportski. = He's dressed casually.
-say ana: Šta da nosim na žurku? = What should I wear to the party? -> Sportski, farmerke i patike. | Sportski, juče. | Žurka.
+say ana: Šta da nosim na žurku? = What should I wear to the party? -> Sportski, farmerke i patike. | Sportski, juče. | Kod Nenada, naravno!
 s listen: Lidija je uvek lepo obučena. = Lidija's always nicely dressed.
 s type-en: Lepo je obučena. = She's nicely dressed / She's well dressed
 match: elegantna = elegant (f); obučena = dressed (f); sportski = casually; tetovažu = tattoo (object)
@@ -138,7 +138,7 @@ s listen: Ima oko četrdeset, mislim. = He's about forty, I think.
 s pick: Izgleda mlađe nego što jeste. = She looks younger than she is.
 s type: Ima oko trideset godina. = He's about thirty.
 s tiles-en: Koliko mu je godina? = How old is he?
-say vesna: Koliko ima godina vaš novi komšija? = How old is your new neighbour? -> Ima oko pedeset, mislim. | Ima oko pedeset, misliš. | Godina.
+say vesna: Koliko ima godina vaš novi komšija? = How old is your new neighbour? -> Ima oko pedeset, mislim. | Ima oko pedeset, misliš. | Mislim da je Unin.
 s listen: Izgleda umorno. = He looks tired.
 s type-en: Ima oko dvadeset godina. = She's about twenty / She's around twenty
 match: lice = face; glumca = actor (object); glumicu = actress (object); vitka = slim (f)
@@ -150,7 +150,7 @@ s listen: Una liči na mamu. = Una looks like her mum.
 s pick: Na koga ličiš, na mamu ili na tatu? = Who do you look like, your mum or your dad?
 s type: Liči na jednog glumca. = He looks like an actor.
 s tiles-en: Svi kažu da ličim na tatu. = Everyone says I look like my dad.
-say lidija: Na koga liči Una? = Who does Una look like? -> Na Vas, naravno! | Na Vi, naravno! | Una.
+say lidija: Na koga liči Una? = Who does Una look like? -> Na Vas, naravno! | Na Vi, naravno! | Ima oko pedeset, mislim.
 s listen: Marko i Stefan liče kao braća. = Marko and Stefan look like brothers.
 s type-en: Liči na mamu. = She looks like her mum / He looks like his mum
 match: glumca = actor (object); glumicu = actress (object); bradu = beard (object); lice = face
@@ -162,7 +162,7 @@ s listen: Bila je niska žena, imala je kratku kosu. = It was a short woman, she
 s pick: Ima tetovažu na ruci. = He's got a tattoo on his arm.
 s type: Ima bradu i brkove. = He's got a beard and a moustache.
 s tiles-en: Nosio je crnu jaknu i kapu. = He was wearing a black jacket and a hat.
-say policajac: Kako je izgledao? = What did he look like? -> Visok, ćelav, sa bradom. | Visoka, sa brada. | Izgledao.
+say policajac: Kako je izgledao? = What did he look like? -> Visok, ćelav, sa bradom. | Visoka, sa brada. | Pravo, pa u prvu ulicu levo.
 s listen: Lice mi je poznato. = Your face looks familiar.
 s type-en: Ima tetovažu. = He's got a tattoo / She has a tattoo
 match: ćelav = bald; brkove = moustache (object); mršav = thin; sportski = casually
@@ -186,7 +186,7 @@ roleplay: Your turn: tell Una about the girl
 + Ne znam, malo liči na tebe! -> end
 - Liči na neka glumica. :: *Ličiti na* + accusative: *na neku glumicu*.
 
-say tara: Ko vam je rekao?! = Who told you?! -> Niko! Samo sam te video u kafiću. | Niko! Samo si me video u kafiću. | Kafić.
+say tara: Ko vam je rekao?! = Who told you?! -> Niko! Samo sam te video u kafiću. | Niko! Samo si me video u kafiću. | Pravo, pa u prvu ulicu levo.
 s type: Ima kratku kosu. = She's got short hair.
 s tiles: Liči na neku glumicu. = She looks like some actress.
 s listen: Ana ima plavu kosu i plave oči. = Ana's got blonde hair and blue eyes.

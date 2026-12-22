@@ -116,7 +116,7 @@ qe: What did Alberto say to Lidija? -> A medium-strength swear word | Nothing at
 qe: Where should you not use even the mild ones? -> In front of parents and grandparents | Among friends, when you're playing cards | In the car, when you're stuck in traffic
 qe: How did Lidija react? -> She laughed | She was offended | She left the room
 say lidija: Zašto kasniš? = Why are you late? -> Izvinite, velika je gužva! | Jebiga, velika je gužva! | Boli me dupe!
-say marko: Izgubili smo, jebiga. = We lost, oh well. -> Šta da se radi, biće bolje. | Sto mu gromova, pobedili smo! | Psovka.
+say marko: Izgubili smo, jebiga. = We lost, oh well. -> Šta da se radi, biće bolje. | Sto mu gromova, pobedili smo! | Miran je i sve je blizu.
 fill: ___ mu, opet kiša! = Damn it, rain again! -> Majku | Majka | Majke
 hint: swear-scale
 match: psovka = swear word; uvreda = insult; budala = fool; glupak = stupid person; majku mu = damn it (mild); dođavola = to hell (mild)
@@ -128,7 +128,7 @@ s listen: Dođavola, opet je pukla guma! = Damn, another flat tyre!
 s pick: Sto mu gromova, gde su mi naočare? = Blast it, where are my glasses?
 s type: Majku mu! = Damn it!
 s tiles-en: Bem ti, što je hladno! = Damn, it's cold!
-say nenad: Majku mu, opet gol! = Damn it, another goal! -> Ima vremena, još ćemo pobediti! | Ne psuj, Nenade, to je strašno! | Fudbal.
+say nenad: Majku mu, opet gol! = Damn it, another goal! -> Ima vremena, još ćemo pobediti! | Ne psuj, Nenade, to je strašno! | Znači, ovako: bila je noć…
 s listen: Bem ti ovaj telefon, opet je prazan. = Blast this phone, the battery's dead again.
 s type-en: Majku mu, opet gužva! = Damn it, traffic again! / Damn, traffic again!
 match: majku mu = damn it (mild); bem ti = damn, blast (mild); sto mu gromova = blast it (mild); dođavola = damn, to hell (mild); psuje = swears
@@ -163,7 +163,7 @@ s listen: Kakav kreten, parkirao je na trotoaru! = What a jerk, he's parked on t
 s pick: Nisam ja glupak, sve razumem. = I'm not stupid, I understand everything.
 s type: Ne budi budala! = Don't be a fool!
 s tiles-en: Stoka je teška uvreda, pazi. = "Stoka" is a serious insult, careful.
-say marko: Dao sam mu sto evra, a on je nestao. Kakav idiot! = I gave him a hundred euros and he's vanished. What an idiot! -> Ko, on ili ti, budalo? | Ko, on ili ti, gospodine? | Lova.
+say marko: Dao sam mu sto evra, a on je nestao. Kakav idiot! = I gave him a hundred euros and he's vanished. What an idiot! -> Ko, on ili ti, budalo? | Ko, on ili ti, gospodine? | Veći je i ima terasu.
 s pick: Reč "debil" je ružna, nemoj. = The word "debil" is ugly, don't.
 s listen: Ti si jedan veliki idiot. I moj najbolji drug! = You're one big idiot. And my best friend!
 s type-en: Ne budi budala! = Don't be a fool! / Don't be silly! / Don't be stupid!
@@ -175,7 +175,7 @@ grammar: swear-use
 s pick: Gde si, budalo, nisam te video sto godina! = How are you, you fool, I haven't seen you in ages!
 s pick: Među drugovima to nije uvreda. = Among friends that isn't an insult.
 s tiles-en: Dođi ovamo, budalo jedna! = Come here, you silly thing!
-say marko: Gde si, budalo! = How are you, you old fool! -> Evo me, budalo! | Kakva teška uvreda! | Kreten.
+say marko: Gde si, budalo! = How are you, you old fool! -> Evo me, budalo! | Kakva teška uvreda! | Od mog ćaleta.
 s pick: "Šta da se radi" je lepše od "jebiga". = "What can you do" is nicer than "jebiga".
 s listen: Ublaži to malo, tu su deca. = Tone it down a bit, there are children here.
 s type: Ti si moja budala. = You're my fool.
@@ -189,7 +189,7 @@ s pick: Na poslu ne psujem. = I don't swear at work.
 s type: Ne psuj! = Don't swear!
 s tiles-en: Psovke su prvo što stranac nauči. = Swear words are the first thing a foreigner learns.
 say direktorka: Izgubili smo klijenta. = We've lost a client. -> To je jako loša vest. | Kakvo sranje! | Jebiga, nema veze.
-say duda: Mačka je pojela tvoj kolač! = The cat's eaten your cake! -> Joj, baba, kakva šteta! | Majku mu, baba, kakva šteta! | Kolač.
+say duda: Mačka je pojela tvoj kolač! = The cat's eaten your cake! -> Joj, baba, kakva šteta! | Majku mu, baba, kakva šteta! | Od mog ćaleta.
 s type-en: Ne psuj pred decom! = Don't swear in front of the children! / Don't swear in front of the kids! / No swearing in front of the children!
 match: psujem = I swear; psuj = swear!; psuje = swears; psovke = swear words; uvreda = insult
 

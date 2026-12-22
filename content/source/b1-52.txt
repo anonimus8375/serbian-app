@@ -91,8 +91,8 @@ una: Uhvati se i prati mene! = Take my hand and follow me!
 qe: What is Alberto at the wedding? -> The best man | The registrar | A musician
 qe: What happens if you catch the *bidermajer*? -> You'll be the next to get married | You have to pay for the brass band | You have to make a speech for the couple
 qe: What does Alberto say about the kolo? -> He can't dance it | He's tired of it | He loves dancing it
-say marko: Kume, imaš li burme? = Kum, have you got the rings? -> Imam, ne brini! | Imaš, ne brini! | Burma.
-say una: Hajde u kolo! = Come and dance the kolo! -> Ali ne znam da igram! | Ali ne znam da igraš! | Kolo.
+say marko: Kume, imaš li burme? = Kum, have you got the rings? -> Imam, ne brini! | Imaš, ne brini! | Deci iz zgrade.
+say una: Hajde u kolo! = Come and dance the kolo! -> Ali ne znam da igram! | Ali ne znam da igraš! | Ja! Biće to dobra godina.
 fill: Sve najbolje u ___! = All the best in your marriage! -> braku | brak
 hint: wishes
 match: mladenci = newlyweds; mladoženja = groom; burme = wedding rings; matičar = registrar; trubači = brass band
@@ -104,7 +104,7 @@ s listen: Pozivnica je na stolu. = The invitation's on the table.
 s pick: Dolazimo na svadbu, naravno! = We're coming to the wedding, of course!
 s type: Dolazimo na svadbu! = We're coming to the wedding!
 s tiles-en: Svadba je u velikoj sali. = The wedding's in a big hall.
-say marko: Dolazite li na svadbu? = Are you coming to the wedding? -> Naravno, dolazimo oboje! | Naravno, dolazimo obojica Una i ja! | Svadba.
+say marko: Dolazite li na svadbu? = Are you coming to the wedding? -> Naravno, dolazimo oboje! | Naravno, dolazimo obojica Una i ja! | Na Vas, naravno!
 s listen: Baš je lepa ova pozivnica. = This invitation's really nice.
 s type-en: Dolazimo na svadbu! = We're coming to the wedding!
 match: pozivnica = invitation; sali = hall (location); govor = speech; kovertu = envelope (object)
@@ -116,7 +116,7 @@ s listen: Ko vam je kum? = Who's your best man?
 s pick: Una je Anina kuma. = Una's Ana's maid of honour.
 s type: Ko vam je kum? = Who's your best man?
 s tiles-en: Kum mora da ima govor. = The best man has to make a speech.
-say marko: Hoćeš li da mi budeš kum? = Will you be my best man? -> Naravno, brate! Hvala ti. | Naravno, brate! Hvala mi. | Kum.
+say marko: Hoćeš li da mi budeš kum? = Will you be my best man? -> Naravno, brate! Hvala ti. | Naravno, brate! Hvala mi. | Sa prijateljima i kolegama.
 s listen: Kume, gde su burme? = Kum, where are the rings?
 s type-en: Ko vam je kum? = Who's your best man?
 match: kume = kum! (calling); govor = speech; burma = wedding ring; mladenci = newlyweds
@@ -128,7 +128,7 @@ s listen: Mladoženja ima tremu. = The groom's nervous.
 s pick: Matičar kasni! = The registrar's late!
 s type: Mladoženja kasni! = The groom's late!
 s tiles-en: Burma mu je mala! = His ring's too small!
-say lidija: Kako vam se čini mlada? = What do you think of the bride? -> Prelepa je u venčanici! | Prelepa si u venčanici! | Mlada.
+say lidija: Kako vam se čini mlada? = What do you think of the bride? -> Prelepa je u venčanici! | Prelepa si u venčanici! | Poslao sam Vam ga mejlom.
 s listen: Venčali su se u subotu. = They got married on Saturday.
 s type-en: Venčali su se. = They got married
 match: mladoženja = groom; matičar = registrar; venčanica = wedding dress; venčanici = wedding dress (location)
@@ -140,7 +140,7 @@ s listen: Trubači sviraju do ponoći. = The brass band plays till midnight.
 s pick: Lidija najbolje igra kolo. = Lidija's the best at dancing the kolo.
 s type: Hajde u kolo! = Come and dance the kolo!
 s tiles-en: Nenad pleše sa Lidijom. = Nenad's dancing with Lidija.
-say tara: Uhvati se! = Join in! -> Evo me, ali ne znam da igram! | Evo ga, ali ne znam da igram! | Kolo.
+say tara: Uhvati se! = Join in! -> Evo me, ali ne znam da igram! | Evo ga, ali ne znam da igram! | Ja! Marko mi je dao bušilicu.
 s listen: Gosti viču: živeli mladenci! = The guests are shouting: to the bride and groom!
 s type-en: Hajde u kolo! = Come and dance the kolo! / Let's dance the kolo! / Come on, let's dance the kolo!
 match: kolo = kolo (round dance); trubači = brass band; pleše = dances; uhvati = catch!; bidermajer = bouquet
@@ -152,7 +152,7 @@ s listen: Koliko para da stavim u kovertu? = How much money should I put in the 
 s pick: Šta smo im kupili za svadbu? = What did we buy them for the wedding?
 s type: Ovo je poklon za vas. = This is a present for you.
 s tiles-en: Ne zaboravi kovertu! = Don't forget the envelope!
-say ana: Hvala vam za sve! = Thank you both for everything! -> Živeli! Sve najbolje u braku! | Živeli! Sve najbolji u braku! | Poklon.
+say ana: Hvala vam za sve! = Thank you both for everything! -> Živeli! Sve najbolje u braku! | Živeli! Sve najbolji u braku! | Prelepa je u venčanici!
 s type-en: Ovo je poklon za vas. = This is a present for you / This is a gift for you
 match: kovertu = envelope (object); burme = wedding rings; krštenje = christening; kumče = godchild
 
@@ -163,7 +163,7 @@ s listen: Sve najbolje u braku! = All the best in your marriage!
 s pick: Krštenje je u nedelju. = The christening's on Sunday.
 s type: Živeli mladenci! = To the bride and groom!
 s tiles-en: Moje kumče ima dve godine. = My godchild's two years old.
-say marko: Kume, reci nešto! = Kum, say something! -> Živite dugo i srećno! | Živiš dugo i srećno! | Govor.
+say marko: Kume, reci nešto! = Kum, say something! -> Živite dugo i srećno! | Živiš dugo i srećno! | Mislim da su to makaze.
 s listen: Kad je krštenje? = When's the christening?
 s type-en: Živeli mladenci! = To the bride and groom! / To the newlyweds! / Cheers to the newlyweds!
 match: krštenje = christening; kumče = godchild; braku = marriage (location); brak = marriage; dugo i srećno = long and happily

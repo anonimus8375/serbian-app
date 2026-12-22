@@ -94,8 +94,8 @@ una: Vidiš? Baba je pametna žena. = You see? Granny's a clever woman.
 qe: What does Una think Alberto looks at on his phone? -> Cats | The news | Emails
 qe: How do they know the message is a scam? -> Duda never orders anything online | The link doesn't open on Duda's phone | Tara has sent it to everyone as a joke
 qe: Why didn't Duda give her card number? -> She hasn't got a card | She lost it | She doesn't trust Tara
-say una: Šta radiš na telefonu ceo dan? = What do you do on your phone all day? -> Samo pratim vesti! | Samo provodiš vesti! | Telefon.
-say tara: Baba je dobila poruku i link. = Granny got a message and a link. -> To je prevara! Obriši poruku. | To je dostava! Okači poruku. | Link.
+say una: Šta radiš na telefonu ceo dan? = What do you do on your phone all day? -> Samo pratim vesti! | Samo provodiš vesti! | Zato što spavam premalo.
+say tara: Baba je dobila poruku i link. = Granny got a message and a link. -> To je prevara! Obriši poruku. | To je dostava! Okači poruku. | Neko koga ne poznajem.
 fill: Previše vremena ___ na telefonu. = I spend too much time on my phone. -> provodim | trošim | pratim
 hint: spending-time
 match: prevara = scam; paket = parcel; lozinka = password; link = link; podatke = details (object)
@@ -107,7 +107,7 @@ s listen: Skini aplikaciju, besplatna je. = Download the app, it's free.
 s pick: Koja aplikacija je najbolja za srpski? = Which app is best for Serbian?
 s type: Pošalji mi link. = Send me the link.
 s tiles-en: Ova aplikacija mi mnogo pomaže. = This app helps me a lot.
-say vesna: Kako da nađem taksi? = How do I find a taxi? -> Imam dobru aplikaciju. | Imam dobra aplikacija. | Taksi.
+say vesna: Kako da nađem taksi? = How do I find a taxi? -> Imam dobru aplikaciju. | Imam dobra aplikacija. | Kod kuće, imam grip.
 s listen: Klikni ovde i sačekaj. = Click here and wait.
 s type-en: Pošalji mi link. = Send me the link / Send me a link
 match: aplikacija = app; aplikaciju = app (object); ekran = screen; klikni = click!
@@ -119,7 +119,7 @@ s listen: Ne volim društvene mreže. = I don't like social media.
 s pick: Okačio sam sliku sa svadbe. = I posted a photo from the wedding.
 s type: Okači sliku! = Post the photo!
 s tiles-en: Njena objava je smešna. = Her post is funny.
-say sara: Jesi li video moju sliku? = Did you see my photo? -> Jesam, odlična objava! | Jesam, odličan objava! | Slika.
+say sara: Jesi li video moju sliku? = Did you see my photo? -> Jesam, odlična objava! | Jesam, odličan objava! | Ona koja ide do reke.
 s listen: Šta radiš na mrežama ceo dan? = What do you do on social media all day?
 s type-en: Okačio sam sliku. = I posted a photo / I put up a photo
 match: objava = post; pratilac = follower; pratim = I follow; okačiti = to post; društvene mreže = social media
@@ -131,7 +131,7 @@ s listen: Dostava je besplatna. = Delivery's free.
 s pick: Paket stiže u petak. = The parcel's arriving on Friday.
 s type: Paket je stigao. = The parcel's arrived.
 s tiles-en: Naručio sam večeru, stiže za pola sata. = I've ordered dinner, it'll be here in half an hour.
-say una: Kakav je ovo paket? = What's this parcel? -> Naručio sam ti nešto. | Naručila sam ti nešto. | Paket.
+say una: Kakav je ovo paket? = What's this parcel? -> Naručio sam ti nešto. | Naručila sam ti nešto. | Izgubili su nam ga!
 s listen: Koliko košta dostava? = How much is delivery?
 s type-en: Naručio sam preko interneta. = I ordered it online / I ordered online
 match: naručiti = order; dostava = delivery; paket = parcel; naručio = ordered (m); interneta = internet (genitive)
@@ -143,7 +143,7 @@ s listen: Koliko sati dnevno provodiš na telefonu? = How many hours a day do yo
 s pick: Vikend provodim bez telefona. = I spend the weekend without my phone.
 s type: Stalno si na telefonu! = You're always on your phone!
 s tiles-en: Kad gledam u ekran, bole me oči. = When I look at the screen, my eyes hurt.
-say lidija: Alberto, i ti gledaš u telefon za stolom? = Alberto, you too, looking at your phone at the table? -> Izvinite, samo sam gledao vesti. | Izvini, samo sam gledao vesti. | Sto.
+say lidija: Alberto, i ti gledaš u telefon za stolom? = Alberto, you too, looking at your phone at the table? -> Izvinite, samo sam gledao vesti. | Izvini, samo sam gledao vesti. | Ona koja ide do reke.
 s listen: Ekran mi ne radi. = My screen isn't working.
 s type-en: Stalno si na telefonu! = You're always on your phone!
 match: provodim = I spend (time); provodiš = you spend (time); ekran = screen; telefonu = phone (location)
@@ -155,7 +155,7 @@ s listen: To je sigurno prevara. = That's definitely a scam.
 s pick: Nikom ne daj lozinku. = Don't give anyone your password.
 s type: To je prevara! = It's a scam!
 s tiles-en: Zaboravio sam lozinku. = I've forgotten my password.
-say vesna: Piše da sam dobila milion evra! = It says I've won a million euros! -> Vesna, to je sigurno prevara! | Vesna, to je sigurno dostava! | Milion.
+say vesna: Piše da sam dobila milion evra! = It says I've won a million euros! -> Vesna, to je sigurno prevara! | Vesna, to je sigurno dostava! | Naručio sam ti nešto.
 s listen: Neko koristi moj nalog! = Somebody's using my account!
 s type-en: Zaboravio sam lozinku. = I've forgotten my password / I forgot my password
 match: lozinka = password; lozinku = password (object); nalog = account; prevara = scam; obriši = delete it!
@@ -167,7 +167,7 @@ s listen: Po meni, društvene mreže nisu tako loše. = In my view, social media
 s pick: Bez interneta ne bih mogao da radim. = Without the internet I couldn't work.
 s type: Ne radi mi internet. = My internet isn't working.
 s tiles-en: Prednost je što mogu da vidim mamu i tatu. = The advantage is that I can see Mum and Dad.
-say nenad: U moje vreme nije bilo telefona! = In my day there were no phones! -> S jedne strane, to je bilo lepo. | S jedna strana, to je bilo lepo. | Vreme.
+say nenad: U moje vreme nije bilo telefona! = In my day there were no phones! -> S jedne strane, to je bilo lepo. | S jedna strana, to je bilo lepo. | Bilo je kasno, i sedeli smo u kafiću.
 s listen: Lako je naći vesti preko interneta. = It's easy to find the news online.
 s type-en: Ne radi mi internet. = My internet isn't working / My internet is down
 match: mreže = networks; podatke = details (object); okačio = posted (m); okači = post it!; kliknula = clicked (f)

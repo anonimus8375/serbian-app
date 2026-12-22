@@ -350,7 +350,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
           {fresh > 0 && (
             <p className="new-tag">
               <span>✦ {fresh === 1 ? 'New word' : 'New words'}</span>
-              Tap a word for its meaning
+              {canTap(ex) && 'Tap a word for its meaning'}
             </p>
           )}
           {step.meet && ex.type === 'match' ? <MeetEx ex={ex} {...props} /> : renderExercise(ex, props, () => {
@@ -476,6 +476,9 @@ function ReportSheet({ step, answer, onClose }: { step: SessionStep; answer: str
     </div>
   );
 }
+
+/** Does it show Serbian text whose words can be tapped, before answering? */
+const canTap = (ex: Exercise) => ['conversation', 'dialogue', 'aspect', 'fill'].includes(ex.type) || ((ex.type === 'tiles' || ex.type === 'type') && ex.direction === 'to-en');
 
 const speakerOf = (ex: Exercise) => (ex.type === 'dialogue' ? ex.speaker : undefined);
 

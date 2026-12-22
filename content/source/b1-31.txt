@@ -99,8 +99,8 @@ you: Onda ga gledamo i mi. = Then we're watching it too.
 qe: What's Alberto's series about? -> A taxi driver in Belgrade, thirty years ago | A football team from Niš that wins everything | A doctor in Italy, forty years ago
 qe: Why does Alberto stop Tara? -> He doesn't want to know the ending | He's tired and wants to go to bed | The film has already started
 qe: What do they watch in the end? -> An old comedy | A documentary | A drama
-say sara: O čemu se radi? = What's it about? -> Radnja se dešava u Beogradu. | Radnja se dešava juče. | Film.
-say tara: Na kraju taksista… = At the end the taxi driver… -> Nemoj da mi otkriješ kraj! | Nemoj da mi otkrijem kraj! | Kraj.
+say sara: O čemu se radi? = What's it about? -> Radnja se dešava u Beogradu. | Radnja se dešava juče. | Mislim da su to makaze.
+say tara: Na kraju taksista… = At the end the taxi driver… -> Nemoj da mi otkriješ kraj! | Nemoj da mi otkrijem kraj! | Mislim da su to makaze.
 fill: Vredi ___. = It's worth watching. -> pogledati | pogledamo | gledaš
 match: epizoda = episode; sezona = season; glumac = actor; režiser = director; lik = character
 
@@ -111,7 +111,7 @@ s listen: Radnja se dešava u Beogradu. = It's set in Belgrade.
 s pick: Film je o jednoj porodici na selu. = The film's about a family in the village.
 s type: O čemu se radi? = What's it about?
 s tiles-en: Radnja je lepa. = The plot's lovely.
-say una: O čemu je ta knjiga? = What's that book about? -> O jednom čoveku koji putuje. | O jednom čoveku koja putuje. | Knjiga.
+say una: O čemu je ta knjiga? = What's that book about? -> O jednom čoveku koji putuje. | O jednom čoveku koja putuje. | To je čovek koji živi dole.
 s listen: Ne sećam se radnje. = I don't remember the plot.
 s type-en: O čemu se radi? = What's it about? / What is it about?
 match: o čemu se radi = what it's about; radnje = plot (genitive); drama = drama; komedija = comedy
@@ -123,7 +123,7 @@ s listen: Glumac koji ga igra je odličan. = The actor who plays him is excellen
 s pick: Režiser je iz Novog Sada. = The director's from Novi Sad.
 s type: Glavni lik je policajac. = The main character is a policeman.
 s tiles-en: Ona je najbolja glumica u filmu. = She's the best actress in the film.
-say tara: Ko je tvoj omiljeni lik? = Who's your favourite character? -> Taksista, on je duhovit. | Taksista, on je duhovita. | Lik.
+say tara: Ko je tvoj omiljeni lik? = Who's your favourite character? -> Taksista, on je duhovit. | Taksista, on je duhovita. | Buka i kirije.
 s listen: Ta scena je bila odlična. = That scene was excellent.
 s type-en: Glavni lik. = The main character / The main role
 match: lik = character; glumac = actor; režiser = director; scena = scene
@@ -135,7 +135,7 @@ s listen: Nisam još gledao poslednju epizodu. = I haven't watched the last epis
 s pick: Dokle si stigao? = How far have you got?
 s type: Nemoj da mi otkriješ kraj! = Don't give away the ending!
 s tiles-en: Ne smem ništa da ti kažem. = I can't tell you anything.
-say marko: Hoćeš da ti kažem kraj? = Do you want me to tell you the ending? -> Ćuti! Nemoj da mi otkriješ! | Ćuti! Nemoj da mi otkrijem! | Sezona.
+say marko: Hoćeš da ti kažem kraj? = Do you want me to tell you the ending? -> Ćuti! Nemoj da mi otkriješ! | Ćuti! Nemoj da mi otkrijem! | Taksista, on je duhovit.
 s listen: Gledao sam jednu epizodu sinoć. = I watched one episode last night.
 s type-en: Nemoj da mi otkriješ kraj. = Don't give away the ending / Don't tell me the ending
 match: otkriješ = you give away; epizodu = episode (object); sezonu = season (object); titlove = subtitles (object)
@@ -147,7 +147,7 @@ s listen: Film je bio dosadan, zaspao sam. = The film was boring, I fell asleep.
 s pick: Nije nešto. = It's not up to much.
 s type: Vredi pogledati. = It's worth watching.
 s tiles-en: Prva sezona je najbolja. = The first season is the best.
-say jelena: Kakav je film? = What's the film like? -> Odličan, vredi pogledati. | Odlična, vredi pogledati. | Film.
+say jelena: Kakav je film? = What's the film like? -> Odličan, vredi pogledati. | Odlična, vredi pogledati. | Buka i kirije.
 s listen: To je najbolja komedija koju sam gledao. = That's the best comedy I've ever watched.
 s type-en: Nije nešto. = It's not up to much / It's nothing special
 match: pogledati = to watch; pogledamo = we watch; komediju = comedy (object); dokumentarac = documentary
@@ -159,7 +159,7 @@ s listen: Preporučujem ti jedan dokumentarac o Beogradu. = I recommend a docume
 s pick: Šta da pogledamo večeras? = What shall we watch tonight?
 s type: Šta da pogledamo? = What shall we watch?
 s tiles-en: Ako voliš drame, ovo je za tebe. = If you like dramas, this is for you.
-say una: Šta mi preporučuješ? = What do you recommend? -> Moraš da pogledaš jednu srpsku seriju. | Moraš da gledam jednu srpsku seriju. | Serija.
+say una: Šta mi preporučuješ? = What do you recommend? -> Moraš da pogledaš jednu srpsku seriju. | Moraš da gledam jednu srpsku seriju. | Da bih razgovarao sa vama.
 s listen: Ova knjiga je bolja od filma. = This book is better than the film.
 s type-en: Šta da pogledamo? = What shall we watch? / What should we watch?
 match: pogledamo = we watch; dokumentarac = documentary; drama = drama; epizoda = episode
@@ -171,7 +171,7 @@ s listen: Ova komedija je najbolja. = This comedy is the best.
 s pick: Bez titlova ne razumem sve. = Without subtitles I don't understand everything.
 s type: Gledam sa titlovima. = I watch with subtitles.
 s tiles-en: Nenad je gledao taj film sto puta. = Nenad's watched that film a hundred times.
-say nenad: Jesi li gledao Ko to tamo peva? = Have you seen Ko to tamo peva? -> Nisam, ali Tara kaže da je odličan. | Nisam, ali Tara kažem da je odličan. | Film.
+say nenad: Jesi li gledao Ko to tamo peva? = Have you seen Ko to tamo peva? -> Nisam, ali Tara kaže da je odličan. | Nisam, ali Tara kažem da je odličan. | Bilo je kasno, i sedeli smo u kafiću.
 s listen: Uključi titlove, molim te. = Put the subtitles on, please.
 s type-en: Gledam sa titlovima. = I watch with subtitles / I watch with the subtitles on
 match: titlovima = subtitles (instr.); titlove = subtitles (object); komedija = comedy; sezona = season
@@ -195,7 +195,7 @@ roleplay: Your turn: choose what to watch
 + Može, vredi pogledati. -> end
 - Vredi pogledamo. :: *Vredi pogledati.*
 
-say ana: Da li ti se sviđa serija? = Do you like the series? -> Odlična je, vredi pogledati. | Odlična si, vredi pogledati. | Serija.
+say ana: Da li ti se sviđa serija? = Do you like the series? -> Odlična je, vredi pogledati. | Odlična si, vredi pogledati. | Odličan, vredi pogledati.
 s type: Ko je režiser? = Who's the director?
 s tiles: Ta epizoda je bila najbolja. = That episode was the best.
 s listen: Čekam novu sezonu. = I'm waiting for the new season.

@@ -102,7 +102,7 @@ nenad: Bravo, Alberto! = Well done, Alberto!
 qe: What does Luka play? -> Basketball | The guitar | Football
 qe: Which team does Nenad support? -> Red Star | Partizan | None
 say tara: Čime se baviš? = What are you into? -> Bavim se sportom. | Bavim sport. | Bavi se sportom.
-say nenad: Za koga navijaš? = Which team do you support? -> Ne navijam ni za koga. | Ne navijam nikoga. | Navija.
+say nenad: Za koga navijaš? = Which team do you support? -> Ne navijam ni za koga. | Ne navijam nikoga. | U decembru, za Božić.
 q: “I'm interested in history”: -> Zanima me istorija. | Zanima mi istorija. | Ja zanima istoriju.
 match: tim = team; igrač = player; trening = training; nerešeno = a draw; planinarenje = hiking
 
@@ -148,7 +148,7 @@ s listen: Zanimaju me filmovi. = I'm interested in films.
 s pick: Da li te zanima fudbal? = Are you interested in football?
 s type: Ne zanima me fudbal. = I'm not interested in football.
 s tiles-en: Šta te zanima? = What are you interested in?
-say marko: Da li te zanima košarka? = Are you interested in basketball? -> Ne baš, više fudbal. | Ne baš, više sportom. | Zanima.
+say marko: Da li te zanima košarka? = Are you interested in basketball? -> Ne baš, više fudbal. | Ne baš, više sportom. | Za petog jula, molim.
 s listen: Luka kaže da ga zanima sve. = Luka says he's interested in everything.
 s type-en: Zanima me istorija. = I'm interested in history / History interests me
 match: zanima me = I'm interested in; zanima = interests; zanimaju me = I'm interested in (pl.); planinarenje = hiking
@@ -160,7 +160,7 @@ s listen: Nenad navija za Zvezdu. = Nenad supports Red Star.
 s pick: Nenad navija za Zvezdu, a Tara za Partizan! = Nenad supports Red Star, and Tara Partizan!
 s type: Pobedili smo! = We won!
 s tiles-en: Izgubili smo juče. = We lost yesterday.
-say tara: Ko je pobedio? = Who won? -> Bilo je nerešeno. | Bio je nerešeno. | Pobedili.
+say tara: Ko je pobedio? = Who won? -> Bilo je nerešeno. | Bio je nerešeno. | Dvadesetog marta.
 s listen: Utakmica? Nerešeno. = The match? A draw.
 s type-en: Za koga navijaš? = Which team do you support? / Who do you support?
 match: za koga navijaš = which team do you support?; navijam = I support; navijaš = you support; pobedili = won (pl.); izgubili = lost (pl.)

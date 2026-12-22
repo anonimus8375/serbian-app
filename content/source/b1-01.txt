@@ -118,8 +118,8 @@ you: Jesam! Dolazi u osam. = I did! He's coming at eight.
 
 qe: What did Alberto buy? -> A book for Nenad | A present for Una | Nothing
 qe: Did he pay the bill? -> No, the website didn't work | Yes, he paid it on the website | No, Una had already paid
-say una: Jesi li kupio nešto? = Did you buy anything? -> Jesam, kupio sam knjigu. | Jesam, kupovao sam knjigu. | Kupio.
-say una: Jesi li pročitao knjigu? = Did you finish the book? -> Jesam, pročitao sam je! | Jesam, čitao sam je! | Čitam.
+say una: Jesi li kupio nešto? = Did you buy anything? -> Jesam, kupio sam knjigu. | Jesam, kupovao sam knjigu. | Predivno je, mirno!
+say una: Jesi li pročitao knjigu? = Did you finish the book? -> Jesam, pročitao sam je! | Jesam, čitao sam je! | Plava je lepša.
 aspect: Ceo dan sam ___ poklone. = I was buying presents all day. -> *kupovao | kupio :: “All day”: the process. *Kupovao*.
 match: kupovati = to buy (impf.); kupiti = to buy (pf.); čitati = to read (impf.); pročitati = to read through (pf.); platiti = to pay (pf.)
 
@@ -157,7 +157,7 @@ s listen: Uvek plaćam karticom. = I always pay by card.
 s pick: Ko plaća? Ja ću da platim. = Who's paying? I'll pay.
 s type: Otvorio sam prozor. = I opened the window.
 s tiles-en: Kupujem hleb svaki dan. = I buy bread every day.
-say marko: Ko je platio? = Who paid? -> Ja sam platio. | Ja sam plaćao. | Platiti.
+say marko: Ko je platio? = Who paid? -> Ja sam platio. | Ja sam plaćao. | Na tvrđavu!
 s listen: Prodavnica se otvara u sedam. = The shop opens at seven.
 s type-en: Platio sam. = I paid / I've paid
 match: plaćati = to pay (impf.); platiti = to pay (pf.); platio = paid; otvarati = to open (impf.); otvoriti = to open (pf.)
@@ -169,7 +169,7 @@ s listen: Uvek uzimam kafu sa mlekom. = I always have coffee with milk.
 s pick: Marko je dolazio svake subote. = Marko used to come every Saturday.
 s type: Uzmi jednu! = Take one!
 s tiles-en: Ko je uzeo moj telefon? = Who took my phone?
-say una: Gde su ključevi? = Where are the keys? -> Uzeo sam ih. | Uzimao sam ih. | Uzeti.
+say una: Gde su ključevi? = Where are the keys? -> Uzeo sam ih. | Uzimao sam ih. | Za dve noći.
 s listen: Dolazio je kod nas svaki dan. = He used to come to ours every day.
 s type-en: Uzeo sam ih. = I took them / I've taken them
 match: uzimati = to take (impf.); uzeti = to take (pf.); uzeo = took; dolaziti = to come (impf.); dolazio = used to come
@@ -181,7 +181,7 @@ s listen: Kada počinje film? = When does the film start?
 s pick: Završio sam posao. = I've finished work.
 s type: Posao završavam u pet. = I finish work at five.
 s tiles-en: Pozvao sam Marka na žurku. = I invited Marko to the party.
-say ana: Jesi li pozvao Marka? = Did you invite Marko? -> Jesam, pozvao sam ga. | Jesam, zvao sam ga. | Pozvati.
+say ana: Jesi li pozvao Marka? = Did you invite Marko? -> Jesam, pozvao sam ga. | Jesam, zvao sam ga. | Ja sam platio.
 s listen: Moram da počnem da učim. = I have to start studying.
 s type-en: Završio sam. = I've finished / I'm done
 match: početi = to begin (pf.); počinjati = to begin (impf.); završiti = to finish (pf.); završavati = to finish (impf.); pozvati = to invite (pf.)
@@ -219,7 +219,7 @@ roleplay: Your turn: tell Una about Saturday
 + Pozvao sam ga! -> end
 - Zvao sam ga. :: “Invite” (done): *pozvao*.
 
-say tara: Jesi li pročitao moju knjigu? = Did you read my book? -> Čitam je, još nisam završio. | Čitam je, još nisam završila. | Pročitao.
+say tara: Jesi li pročitao moju knjigu? = Did you read my book? -> Čitam je, još nisam završio. | Čitam je, još nisam završila. | Prvi je bolji.
 s type: Otvorio sam vrata. = I opened the door.
 s tiles: Uzimam tri kafe dnevno. = I have three coffees a day.
 s listen: Ko otvara prodavnicu ujutru? = Who opens the shop in the morning?

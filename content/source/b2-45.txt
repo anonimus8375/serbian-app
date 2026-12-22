@@ -127,8 +127,8 @@ duda: Eto! Pametna je. I ja tako kažem. = There! It's clever. That's what I say
 qe: What's Tara's talk about? -> The future | Red Star | Cooking
 qe: Why does Una laugh at him? -> He drives to the shop | He doesn't recycle | He forgot his notes
 qe: What impresses Duda? -> The AI cooks by feel, like her | Tara's Serbian is better than hers | The robot's sarma tastes like hers
-say tara: Hvala na pažnji! Ima li pitanja? = Thank you for your attention! Any questions? -> Imam jedno: ko će da pere sudove? | Imam jedan: ko će da pere sudove? | Robot.
-say una: Jesi li ti optimista ili pesimista? = Are you an optimist or a pessimist? -> Optimista! A ti se brineš? | Optimista! A ti se brinem? | Budućnost.
+say tara: Hvala na pažnji! Ima li pitanja? = Thank you for your attention! Any questions? -> Imam jedno: ko će da pere sudove? | Imam jedan: ko će da pere sudove? | Operisali su ga, sad je bolje.
+say una: Jesi li ti optimista ili pesimista? = Are you an optimist or a pessimist? -> Optimista! A ti se brineš? | Optimista! A ti se brinem? | Boli me kičma, treba mi uput.
 fill: ___ pedeset godina sve će biti drugačije. = In fifty years everything will be different. -> Za | Od | Do
 hint: predicting
 match: suša = drought; planeta = planet; otpad = waste; robot = robot; optimista = optimist; izlaganje = talk
@@ -140,7 +140,7 @@ s listen: Ovog leta je bila velika suša. = There was a big drought this summer.
 s pick: Naučnici pričaju o tome već godinama. = Scientists have been talking about it for years.
 s type: Klimatske promene su problem. = Climate change is a problem.
 s tiles-en: Ako ovako nastavimo, neće biti snega. = If we go on like this, there won't be any snow.
-say duda: Bašta je suva, opet suša! = The garden's dry, drought again! -> To su klimatske promene, baba. | To je klimatske promene, baba. | Šljive.
+say duda: Bašta je suva, opet suša! = The garden's dry, drought again! -> To su klimatske promene, baba. | To je klimatske promene, baba. | Operisali su ga, sad je bolje.
 s listen: Moramo da sprečimo nove poplave. = We have to prevent new floods.
 s type-en: Klimatske promene su problem. = Climate change is a problem / Climate changes are a problem
 match: klimatske promene = climate change; promene = changes; suša = drought; suše = droughts; naučnici = scientists; sprečimo = (that) we prevent
@@ -152,7 +152,7 @@ s listen: Danas je vazduh loš, zatvori prozor. = The air's bad today, close the
 s pick: Recikliramo papir i staklo. = We recycle paper and glass.
 s type: Recikliramo plastiku. = We recycle plastic.
 s tiles-en: Naša zgrada reciklira samo kad Vesna gleda. = Our building only recycles when Vesna's watching.
-say una: Zašto kašlješ? = Why are you coughing? -> Zbog smoga, ne vidi se ni reka! | Zbog smog, ne vidi se ni reka! | Magla.
+say una: Zašto kašlješ? = Why are you coughing? -> Zbog smoga, ne vidi se ni reka! | Zbog smog, ne vidi se ni reka! | Operisali su ga, sad je bolje.
 s listen: Imamo previše otpada. = We have too much waste.
 s type-en: Recikliramo plastiku. = We recycle plastic / We're recycling plastic
 match: smog = smog; otpad = waste; otpada = waste (genitive); recikliramo = we recycle; reciklira = recycles; planetu = planet (object)
@@ -164,7 +164,7 @@ s listen: Radim sa ljudima iz pet država, od kuće. = I work with people from f
 s pick: Bez tehnologije ne bih mogao da radim. = Without technology I couldn't work.
 s type: Tehnologija menja sve. = Technology is changing everything.
 s tiles-en: Kupio je električni bicikl, a ide kolima. = He's bought an electric bike, and he goes by car.
-say marko: Električni bicikl, električni auto… = Electric bike, electric car… -> A kad nema struje? | A kad nema struja? | Bicikl.
+say marko: Električni bicikl, električni auto… = Electric bike, electric car… -> A kad nema struje? | A kad nema struja? | Boli me kičma, treba mi uput.
 s listen: Duda voli tehnologiju: svaki dan šalje slike. = Duda loves technology: she sends photos every day.
 s type-en: Tehnologija menja sve. = Technology is changing everything / Technology changes everything
 match: tehnologija = technology; tehnologiju = technology (object); tehnologije = technology (genitive); električni = electric (m); električna = electric (f)
@@ -176,7 +176,7 @@ s listen: Veštačka inteligencija mi pomaže na poslu. = Artificial intelligenc
 s pick: Robot je pokvaren, zovi čoveka! = The robot's broken, call a human!
 s type: Hoće li nas zameniti roboti? = Will robots replace us?
 s tiles-en: Pitao sam veštačku inteligenciju za savet. = I asked artificial intelligence for advice.
-say stefan: Zameniće nas roboti, videćeš! = Robots will replace us, you'll see! -> Dobro, a ko će da pije kafu? | Dobro, a ko ćemo da pije kafu? | Posao.
+say stefan: Zameniće nas roboti, videćeš! = Robots will replace us, you'll see! -> Dobro, a ko će da pije kafu? | Dobro, a ko ćemo da pije kafu? | Boli me kičma, treba mi uput.
 s listen: Robota ne boli glava. = A robot doesn't get headaches.
 s type-en: Hoće li nas zameniti roboti? = Will robots replace us? / Are robots going to replace us?
 match: veštačka inteligencija = artificial intelligence; veštačku inteligenciju = artificial intelligence (object); robot = robot; roboti = robots; robota = robot (object); zameniće = will replace
@@ -188,7 +188,7 @@ s listen: Pesimista kaže: gore ne može. Optimista: može, može! = A pessimist
 s pick: Zašto se brineš? Biće bolje. = Why are you worrying? It'll be better.
 s type: Ja sam optimista. = I'm an optimist.
 s tiles-en: Nadam se da će naši unuci videti sneg. = I hope our grandchildren will see snow.
-say una: Brinem se za budućnost… = I'm worried about the future… -> Ne brini se, mlađe generacije su pametnije. | Ne brineš se, mlađe generacije su pametnije. | Sneg.
+say una: Brinem se za budućnost… = I'm worried about the future… -> Ne brini se, mlađe generacije su pametnije. | Ne brineš se, mlađe generacije su pametnije. | Operisali su ga, sad je bolje.
 s listen: Svaka generacija ima svoje probleme. = Every generation has its own problems.
 s type-en: Ja sam optimista. = I'm an optimist / I am an optimist
 match: optimista = optimist; pesimista = pessimist; brinem = I worry; brineš = you worry; generacija = generation; unuci = grandchildren
@@ -200,7 +200,7 @@ s listen: S jedne strane je brzo, s druge strane je skupo. = On the one hand it'
 s pick: Hvala na pažnji! Ima li pitanja? = Thank you for your attention! Any questions?
 s type: Hvala na pažnji! = Thank you for your attention!
 s tiles-en: Tvoje izlaganje je bilo odlično. = Your talk was excellent.
-say tara: Kako da počnem izlaganje? = How do I start the talk? -> "Danas ću govoriti o…" | "Danas ćemo govoriti ja o…" | Škola.
+say tara: Kako da počnem izlaganje? = How do I start the talk? -> "Danas ću govoriti o…" | "Danas ćemo govoriti ja o…" | Najkasnije do srede.
 s listen: S druge strane, imamo još vremena. = On the other hand, we still have time.
 s type-en: Hvala na pažnji! = Thank you for your attention! / Thanks for your attention!
 match: s jedne strane = on the one hand; s druge strane = on the other hand; izlaganje = talk; hvala na pažnji = thank you for your attention

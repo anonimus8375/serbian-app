@@ -122,8 +122,8 @@ sara: Kišu. = The rain.
 qe: What did Sara play? -> A tree | The king | A queen
 qe: What happened to the king? -> He went to the seaside | He was killed in a battle | He married a peasant girl
 qe: What will Sara play next time? -> The rain | A princess | The king
-say tara: Kako ti se dopala predstava? = How did you like the play? -> Dirljiva je! Ostao sam bez reči. | Dirljivo je! Ostao sam bez reč. | Pozorište.
-say nenad: Ja to ne razumem. To je umetnost?! = I don't understand it. That's art?! -> O ukusima se ne raspravlja, Nenade. | O ukusima se ne raspravlja, Nenad. | Slika.
+say tara: Kako ti se dopala predstava? = How did you like the play? -> Dirljiva je! Ostao sam bez reči. | Dirljivo je! Ostao sam bez reč. | U velikoj sali, u deset.
+say nenad: Ja to ne razumem. To je umetnost?! = I don't understand it. That's art?! -> O ukusima se ne raspravlja, Nenade. | O ukusima se ne raspravlja, Nenad. | To je tatin kum.
 fill: Kako ti se ___ predstava? = How did you like the play? -> dopala | dopao | dopalo
 hint: talking-culture
 match: predstava = play; pozornica = stage; uloga = role; izložba = exhibition; roman = novel; pesnik = poet
@@ -135,7 +135,7 @@ s listen: Kako ti se dopao koncert? = How did you like the concert?
 s pick: Ta muzika nije po mom ukusu. = That music isn't to my taste.
 s type: Nije po mom ukusu. = It's not to my taste.
 s tiles-en: Svira kao pravi umetnik. = He plays like a real artist.
-say milos: Dopala ti se moja nova pesma? = Did you like my new song? -> Dopala mi se! Vrlo je dirljiva. | Dopao mi se! Vrlo je dirljiva. | Pesma.
+say milos: Dopala ti se moja nova pesma? = Did you like my new song? -> Dopala mi se! Vrlo je dirljiva. | Dopao mi se! Vrlo je dirljiva. | Ja ću Vas dodati, Lidija.
 s listen: Ta pesma je pravo remek-delo. = That song's a real masterpiece.
 s type-en: Nije po mom ukusu. = It's not to my taste / It isn't to my taste / Not to my taste / It's not my taste
 match: nije po mom ukusu = it's not to my taste; bez reči = speechless; ostavlja bez reči = leaves you speechless; umetnik = artist; dirljivo = moving (n); dirljiva = moving (f)
@@ -147,7 +147,7 @@ s listen: Zaplet je slab, a muzika odlična. = The plot's weak, and the music's 
 s pick: Film je o ljubavi, kao i uvek. = The film's about love, as always.
 s type: Zaplet je slab. = The plot is weak.
 s tiles-en: Glavna uloga je bila odlična, a kraj dosadan. = The leading role was excellent, and the ending was boring.
-say marko: Kakav je film? = What's the film like? -> Dobar je, ali zaplet je čudan. | Dobro je, ali zaplet je dirljiva. | Karta.
+say marko: Kakav je film? = What's the film like? -> Dobar je, ali zaplet je čudan. | Dobro je, ali zaplet je dirljiva. | U velikoj sali, u deset.
 s listen: Glumac je dobio ulogu života. = The actor got the role of a lifetime.
 s type-en: Ko igra glavnu ulogu? = Who plays the lead? / Who plays the leading role? / Who plays the main role? / Who's playing the lead?
 match: zaplet = plot; glavna uloga = the leading role; ulogu = role (object); remek-delo = masterpiece; klasik = classic
@@ -159,7 +159,7 @@ s listen: Ovaj roman ima petsto strana! = This novel has five hundred pages!
 s pick: U knjižari ima hiljadu romana. = There are a thousand novels in the bookshop.
 s type: Čitam dobar roman. = I'm reading a good novel.
 s tiles-en: Una čita romane, a ja recepte. = Una reads novels, and I read recipes.
-say jelena: Šta da čitam na moru? = What should I read at the seaside? -> Imam preporuku: jedan kratak roman. | Imam preporuka: jedan kratak roman. | Plaža.
+say jelena: Šta da čitam na moru? = What should I read at the seaside? -> Imam preporuku: jedan kratak roman. | Imam preporuka: jedan kratak roman. | Zbog inflacije, kažu.
 s listen: Knjižara radi do deset uveče. = The bookshop's open till ten in the evening.
 s type-en: Čitam dobar roman. = I'm reading a good novel / I am reading a good novel
 match: romana = novels (genitive); romane = novels (object); knjižara = bookshop; knjižari = bookshop (location); preporuka = recommendation; preporuku = recommendation (object)
@@ -171,7 +171,7 @@ s listen: Na izložbi je bila samo jedna slika. = There was only one picture at 
 s pick: Karte za predstavu su skupe. = Tickets for the play are expensive.
 s type: Idemo na izložbu. = We're going to an exhibition.
 s tiles-en: To nije umetnost, to je moj kaput! = That isn't art, that's my coat!
-say una: Kako ti se dopala izložba? = How did you like the exhibition? -> Lepa je, ali ništa nisam razumeo. | Lep je, ali ništa nisam razumeo. | Muzej.
+say una: Kako ti se dopala izložba? = How did you like the exhibition? -> Lepa je, ali ništa nisam razumeo. | Lep je, ali ništa nisam razumeo. | Idući kući, ispred banke.
 s listen: Vajar pravi psa od starog auta. = The sculptor's making a dog out of an old car.
 s type-en: Idemo na izložbu. = We're going to an exhibition / We're going to the exhibition / Let's go to an exhibition
 match: izložbu = exhibition (object); izložbi = exhibition (location); predstavu = play (object); vajar = sculptor; umetnost = art; pozornici = stage (location)
@@ -183,7 +183,7 @@ s listen: Moja baba voli romane Ive Andrića. = My granny loves Ivo Andrić's no
 s pick: Nenad voli stare klasike. = Nenad loves the old classics.
 s type: Taj film je klasik. = That film's a classic.
 s tiles-en: Poeziju čitam polako, reč po reč. = I read poetry slowly, word by word.
-say nenad: Voliš li ti poeziju, Alberto? = Do you like poetry, Alberto? -> Volim, ali je teška na srpskom! | Volim, ali je težak na srpskom! | Knjiga.
+say nenad: Voliš li ti poeziju, Alberto? = Do you like poetry, Alberto? -> Volim, ali je teška na srpskom! | Volim, ali je težak na srpskom! | Dobar je, ali zaplet je čudan.
 s listen: Pesme ovog pesnika zna svako dete. = Every child knows this poet's poems.
 s type-en: Taj film je klasik. = That film's a classic / That film is a classic / That movie's a classic / That movie is a classic
 match: klasik = classic; klasike = classics (object); poezija = poetry; poeziju = poetry (object); pesnik = poet; pesnika = poet (genitive)
@@ -195,7 +195,7 @@ s listen: Imaš li neku preporuku za vikend? = Do you have a recommendation for 
 s pick: Tvoja preporuka je bila odlična! = Your recommendation was excellent!
 s type: O ukusima se ne raspravlja. = There's no accounting for taste.
 s tiles-en: Savremena muzika nije po mom ukusu. = Contemporary music isn't to my taste.
-say ana: Meni je film bio dosadan. = I found the film boring. -> Meni se dopao. O ukusima se ne raspravlja! | Meni se dopala. O ukusima se ne raspravlja! | Bioskop.
+say ana: Meni je film bio dosadan. = I found the film boring. -> Meni se dopao. O ukusima se ne raspravlja! | Meni se dopala. O ukusima se ne raspravlja! | Lepa je, ali ništa nisam razumeo.
 s listen: Moraš to da vidiš, ostavlja bez reči! = You have to see it, it leaves you speechless!
 s type-en: O ukusima se ne raspravlja. = There's no accounting for taste / There is no accounting for taste / You can't argue about taste
 match: o ukusima se ne raspravlja = there's no accounting for taste; savremena = contemporary (f); preporuka = recommendation; remek-delo = masterpiece; predstave = plays

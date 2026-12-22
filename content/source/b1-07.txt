@@ -95,8 +95,8 @@ you: Nije! To je bila najbolja odluka u životu. = No! It was the best decision 
 
 qe: What did Alberto study? -> Economics | History | Medicine
 qe: What did he do a year after meeting Una? -> He quit and moved to Belgrade | He finished university in Italy | He got married in Belgrade
-say jelena: Šta si studirao? = What did you study? -> Studirao sam ekonomiju. | Studiram ekonomiju sutra. | Fakultet.
-say jelena: Nije ti žao? = Don't you regret it? -> Nije, to je bila najbolja odluka! | Nije, to je bio najbolji odluka! | Žao.
+say jelena: Šta si studirao? = What did you study? -> Studirao sam ekonomiju. | Studiram ekonomiju sutra. | Sutra ujutru, ako može.
+say jelena: Nije ti žao? = Don't you regret it? -> Nije, to je bila najbolja odluka! | Nije, to je bio najbolji odluka! | Mali i miran, blizu mora.
 aspect: Posle godinu dana sam ___ odluku. = A year later I made a decision. -> donosio | *doneo :: One decision, made: *doneo*.
 s listen: Tata je svako jutro donosio hleb. = Dad used to bring bread every morning.
 s pick: Uvek mi je donosio cveće. = He always used to bring me flowers.
@@ -109,7 +109,7 @@ s listen: Una je rođena u Beogradu. = Una was born in Belgrade.
 s pick: Rođen sam i odrastao na moru. = I was born and grew up by the sea.
 s type: Gde si rođen? = Where were you born?
 s tiles-en: Rođen sam u jednom malom gradu. = I was born in a small town.
-say jelena: Odakle si tačno? = Where exactly are you from? -> Iz jednog grada na moru. | Iz jednog gradu. | Tačno.
+say jelena: Odakle si tačno? = Where exactly are you from? -> Iz jednog grada na moru. | Iz jednog gradu. | Sećam se, bio sam jako nervozan!
 s listen: Tara je rođena u Beogradu i tu je odrasla. = Tara was born in Belgrade and grew up here.
 s type-en: Rođen sam u Italiji. = I was born in Italy
 match: životu = life (location); na kraju = in the end; hrabro = brave; sutradan = the next day
@@ -134,7 +134,7 @@ s listen: Radio sam sedam godina u Italiji. = I worked in Italy for seven years.
 s pick: Bilo je to dobro iskustvo. = It was good experience.
 s type: Zaposlio sam se posle fakulteta. = I got a job after university.
 s tiles-en: Kad sam bio mlad, radio sam kao konobar u kafani. = When I was young, I worked as a waiter in a kafana.
-say stefan: Imaš li iskustva? = Have you got experience? -> Imam, sedam godina. | Imaš, sedam godina. | Iskustvo.
+say stefan: Imaš li iskustva? = Have you got experience? -> Imam, sedam godina. | Imaš, sedam godina. | Tari, za rođendan.
 s listen: Dao sam otkaz u petak. = I quit on Friday.
 s type-en: Zaposlio sam se. = I got a job / I found a job
 match: zaposlio = got a job; iskustvo = experience; iskustva = experience (genitive); kafani = kafana (location)
@@ -146,7 +146,7 @@ s listen: Prvo sam studirao, onda sam se zaposlio. = First I studied, then I got
 s pick: Posle godinu dana sam se preselio. = A year later I moved.
 s type: Na kraju sam se preselio. = In the end I moved.
 s tiles-en: Sutradan sam počeo da tražim stan. = The next day I started looking for a flat.
-say jelena: Kada si se preselio? = When did you move? -> Pre dve godine. | Za dve godine. | Preselio.
+say jelena: Kada si se preselio? = When did you move? -> Pre dve godine. | Za dve godine. | Mali, ali lep.
 s listen: Na kraju je sve bilo u redu. = In the end everything was fine.
 s type-en: Na kraju. = In the end / Finally
 match: na kraju = in the end; sutradan = the next day; priliku = chance; doneo = made (a decision)
@@ -171,7 +171,7 @@ s listen: Sad živim u Beogradu i učim srpski. = Now I live in Belgrade and I'm
 s pick: To je bila najbolja odluka u životu. = It was the best decision of my life.
 s type: Srećan sam ovde. = I'm happy here.
 s tiles-en: Nikad mi nije bilo žao. = I've never regretted it.
-say una: Da li ti je žao što si došao? = Do you regret coming? -> Nikad! Najbolja odluka u životu. | Nikad! Najbolji odluka. | Došao.
+say una: Da li ti je žao što si došao? = Do you regret coming? -> Nikad! Najbolja odluka u životu. | Nikad! Najbolji odluka. | Visoka je i ima dugu kosu.
 s listen: Moji roditelji žive u Italiji. = My parents live in Italy.
 s type-en: Najbolja odluka u životu. = The best decision of my life / The best decision in my life
 match: životu = life (location); odluka = decision; studirao = studied; diplomirao = graduated
@@ -195,7 +195,7 @@ roleplay: Your turn: tell Jelena your story
 + Hvala! Nije mi žao. -> end
 - Hrabro sam! :: Mixed up. Just thank her: *Hvala!*
 
-say ana: Gde si se zaposlio? = Where did you get a job? -> U jednoj firmi u centru. | U jednom firmi u centru. | Zaposlio.
+say ana: Gde si se zaposlio? = Where did you get a job? -> U jednoj firmi u centru. | U jednom firmi u centru. | Sećam se, bio sam jako nervozan!
 s type: Rođen sam u Italiji. = I was born in Italy.
 s tiles: Upoznao sam Unu i sve se promenilo. = I met Una and everything changed.
 s listen: Nenad je studirao istoriju. = Nenad studied history.

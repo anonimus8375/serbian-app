@@ -111,7 +111,7 @@ duda: Živeli, deco! = Cheers, kids!
 qe: Why are they late? -> A flat tyre | They got lost | The bus was late
 qe: What is the rakija made from? -> Granny's plums | Grapes from Italy | Granny's apples
 say duda: Dobro došao, sine! = Welcome, son! -> Hvala, baba! Izvinite što kasnimo. | Hvala, sine! | Došao sam.
-say duda: Samo jednu čašicu! = Just one small glass! -> Samo jednu, baba. Živeli! | Samo jednu, baba je. | Čašicu.
+say duda: Samo jednu čašicu! = Just one small glass! -> Samo jednu, baba. Živeli! | Samo jednu, baba je. | Samo jednom.
 q: “Everything is homemade”: -> Sve je domaće. | Sve je domaći. | Svi su domaće.
 match: bašta = garden; dvorište = yard; kokoške = hens; krava = cow; peć = stove
 
@@ -122,7 +122,7 @@ s listen: U bašti ima paradajza i paprike. = In the garden there are tomatoes a
 s pick: Sve je iz bašte. = Everything's from the garden.
 s type: Radim u bašti sa babom. = I'm working in the garden with granny.
 s tiles-en: Dvorište je puno cveća. = The yard is full of flowers.
-say duda: Hoćeš da vidiš baštu? = Do you want to see the garden? -> Hoću, rado! | Hoćeš, rado! | Bašta.
+say duda: Hoćeš da vidiš baštu? = Do you want to see the garden? -> Hoću, rado! | Hoćeš, rado! | Isto, svi loše!
 s listen: Šljive su u dvorištu. = The plums are in the yard.
 s type-en: U bašti. = In the garden
 match: bašta = garden; u bašti = in the garden; dvorište = yard; u dvorištu = in the yard; šljive = plums
@@ -145,7 +145,7 @@ s listen: Sve sam ja pravila. = I made it all myself.
 s pick: Ajvar je domaći, zimnica od prošle godine. = The ajvar is homemade, preserves from last year.
 s type: Ovo je babina zimnica. = These are granny's preserves.
 s tiles-en: Domaće je bolje. = Homemade is better.
-say una: Ko pravi sir? = Who makes the cheese? -> Baba, sve je domaće. | Baba, sve je domaći. | Sir.
+say una: Ko pravi sir? = Who makes the cheese? -> Baba, sve je domaće. | Baba, sve je domaći. | Zakasnili smo na autobus.
 s listen: Pravila sam ajvar ceo dan. = I made ajvar all day.
 s type-en: Sve je domaće. = Everything is homemade / It's all homemade
 match: sve je domaće = everything is homemade; sve sam ja pravila = I made it all myself; pravila = made (f); zimnica = winter preserves
@@ -156,7 +156,7 @@ s listen: Šljivovica je od naših šljiva. = The plum rakija is from our own pl
 s pick: Rakija je jaka, polako! = The rakija is strong, slowly!
 s type: Samo jednu, baba. Živeli! = Just one, granny. Cheers!
 s tiles-en: Hoćeš još jednu čašicu? = Do you want another small glass?
-say duda: Još jednu? = Another one? -> Ne mogu više, hvala! | Ne možeš više, hvala! | Jednu.
+say duda: Još jednu? = Another one? -> Ne mogu više, hvala! | Ne možeš više, hvala! | Baba, sve je domaće.
 s listen: Rakija pre ručka je običaj. = Rakija before lunch is a custom.
 s type-en: Samo jednu čašicu. = Just one small glass / Just a small one
 match: šljivovica = plum rakija; samo jednu čašicu = just one small glass; čašicu = small glass (object); šljive = plums
@@ -168,10 +168,10 @@ s listen: Sedimo pored peći i pričamo. = We sit by the stove and talk.
 s pick: Baba priča priče iz mladosti. = Granny tells stories from her youth.
 s type: Kad sam ja bila mlada, nije bilo struje. = When I was young, there was no electricity.
 s tiles-en: Pored peći je toplo. = It's warm by the stove.
-say duda: Kad sam ja bila mlada, sve je bilo drugačije. = When I was young, everything was different. -> Stvarno? Pričajte, baba! | Stvarno? Pričamo, baba! | Mlada.
+say duda: Kad sam ja bila mlada, sve je bilo drugačije. = When I was young, everything was different. -> Stvarno? Pričajte, baba! | Stvarno? Pričamo, baba! | Baba, sve je domaće.
 s listen: Ceo komšiluk je došao da vidi Alberta. = The whole neighbourhood came to see Alberto.
 s type-en: Pored peći. = By the stove / Next to the stove
-match: peć = stove; pored peći = by the stove; kad sam ja bila mlada = when I was young; komšiluk = the neighbours
+match: peć = stove; pored peći = by the stove; kad sam ja bila mlada = when I was young; komšiluk = the neighbours; bašta = garden
 
 ## lesson Your turn: at granny's [your-turn]
 roleplay: Your turn: a weekend at granny Duda's
@@ -192,7 +192,7 @@ roleplay: Your turn: a weekend at granny Duda's
 + Samo malo, odlično je! -> end
 - Uzmi ti. :: Answer *Hvala, stvarno više ne mogu*.
 
-say una: Kako ti se sviđa selo? = How do you like the village? -> Predivno je, mirno! | Predivan je, mirno! | Selo.
+say una: Kako ti se sviđa selo? = How do you like the village? -> Predivno je, mirno! | Predivan je, mirno! | Tamo, levo.
 s type: Navratite opet, deco! = Come again, kids!
 s tiles: Kokoške su u bašti! = The hens are in the garden!
 s listen: Hvala na svemu, baba. Navratićemo opet. = Thanks for everything, granny. We'll come again.

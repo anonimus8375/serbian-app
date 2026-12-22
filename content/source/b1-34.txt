@@ -79,8 +79,8 @@ you: Zavisi od sprata! = Depends which floor!
 qe: What does Alberto say about life in Belgrade? -> It's generally more expensive than in Novi Sad | It's cheaper than in Novi Sad, but only for students | It's always cheap if you eat at home
 qe: What are the people like, according to Alberto? -> Mostly nice, but always late | Always on time, but not very nice | All irritable, but only in summer
 qe: What will Alberto's help with the move depend on? -> The floor | The weather | The day
-say jelena: Je l' život u Beogradu skup? = Is life in Belgrade expensive? -> Zavisi od kraja. | Zavisi od kraj. | Život.
-say jelena: Kažu da su ljudi nervozni. = They say people are irritable. -> Kako ko. Većinom su dobri. | Kako ko. Većinom je dobri. | Ljudi.
+say jelena: Je l' život u Beogradu skup? = Is life in Belgrade expensive? -> Zavisi od kraja. | Zavisi od kraj. | Odličan, vredi pogledati.
+say jelena: Kažu da su ljudi nervozni. = They say people are irritable. -> Kako ko. Većinom su dobri. | Kako ko. Većinom je dobri. | Čini mi se da je jako fina.
 fill: Zavisi od ___. = It depends on the day. -> dana | dan | danas
 hint: hedging
 match: generalno = in general; ustvari = actually; recimo = for instance; barem = at least; većinom = mostly
@@ -92,7 +92,7 @@ s listen: Zavisi od kraja. = It depends on the area.
 s pick: Zavisi od raspoloženja. = It depends on my mood.
 s type: Zavisi od dana. = It depends on the day.
 s tiles-en: To zavisi samo od tebe. = That depends only on you.
-say stefan: Da li ideš u teretanu svaki dan? = Do you go to the gym every day? -> Kako kad. | Kako kada je. | Teretana.
+say stefan: Da li ideš u teretanu svaki dan? = Do you go to the gym every day? -> Kako kad. | Kako kada je. | Visok, ćelav, sa bradom.
 s listen: Kako kad, nekad da, nekad ne. = It varies, sometimes yes, sometimes no.
 s type-en: Zavisi od tebe. = It depends on you / It's up to you
 match: zavisi od = depends on; kako kad = it varies; kako ko = it depends who; raspoloženje = mood
@@ -104,7 +104,7 @@ s listen: Valjda će sve biti u redu. = Hopefully everything will be fine.
 s pick: Možda dolazimo u petak. = Maybe we're coming on Friday.
 s type: Verovatno će padati kiša. = It'll probably rain.
 s tiles-en: Valjda znaš šta radiš. = I hope you know what you're doing.
-say una: Imaš li ključeve? = Have you got the keys? -> Valjda imam. | Valjda imaš. | Ključevi.
+say una: Imaš li ključeve? = Have you got the keys? -> Valjda imam. | Valjda imaš. | Vesni, kao i uvek.
 s listen: Verovatno neće naći stan u centru. = She probably won't find a flat in the centre.
 s type-en: Verovatno. = Probably
 match: naći = find; preseliš = you move (house); skuplje = more expensive; relativno = relatively
@@ -116,7 +116,7 @@ s listen: Donekle te razumem. = I understand you to some extent.
 s pick: Stan je relativno blizu centra. = The flat's relatively close to the centre.
 s type: U principu, slažem se. = In principle, I agree.
 s tiles-en: U principu nemam problem sa tim. = Basically I've got no problem with that.
-say ana: Je l' ti se svideo film? = Did you like the film? -> Donekle. Kraj je bio dosadan. | Donekle. Kraj je bila dosadan. | Film.
+say ana: Je l' ti se svideo film? = Did you like the film? -> Donekle. Kraj je bio dosadan. | Donekle. Kraj je bila dosadan. | Po meni, Ko to tamo peva.
 s listen: Kirija je relativno mala. = The rent's relatively low.
 s type-en: U principu, da. = In principle, yes / Basically, yes
 match: relativno = relatively; u principu = in principle; donekle = to some extent; recimo = let's say
@@ -128,7 +128,7 @@ s listen: S jedne strane hoću da idem, s druge strane sam umoran. = On the one 
 s pick: S druge strane, ovde ima posla. = On the other hand, there's work here.
 s type: S jedne strane, imaš pravo. = On the one hand, you're right.
 s tiles-en: S jedne strane je stan mali, s druge strane je u centru. = On the one hand the flat's small, on the other it's in the centre.
-say jelena: Da li da uzmem taj posao? = Should I take that job? -> S jedne strane je zanimljiv, s druge strane je daleko. | S jedna strana je zanimljiv, s druga strana je daleko. | Posao.
+say jelena: Da li da uzmem taj posao? = Should I take that job? -> S jedne strane je zanimljiv, s druge strane je daleko. | S jedna strana je zanimljiv, s druga strana je daleko. | Čini mi se da je bolje da iznajmljujemo.
 s listen: S druge strane, kirija je barem mala. = On the other hand, at least the rent's low.
 s type-en: S druge strane… = On the other hand…
 match: barem = at least; nervozni = irritable (pl.); opušteni = relaxed (pl.); većinom = mostly
@@ -140,7 +140,7 @@ s listen: Generalno, u Novom Sadu su ljudi opušteni. = In general, people in No
 s pick: Većinom jedemo kod kuće. = We mostly eat at home.
 s type: Generalno, volim svoj posao. = In general, I like my job.
 s tiles-en: Većinom radim od kuće. = I mostly work from home.
-say stefan: Svi Italijani vole fudbal, zar ne? = All Italians love football, don't they? -> Kako ko. Ja ne! | Kako kad. Ja ne! | Italijani.
+say stefan: Svi Italijani vole fudbal, zar ne? = All Italians love football, don't they? -> Kako ko. Ja ne! | Kako kad. Ja ne! | Slični vama!
 s listen: Ljudi su nervozni kad je gužva. = People are irritable when there's traffic.
 s type-en: Generalno, da. = In general, yes / Generally, yes
 match: generalno = in general; opušteni = relaxed (pl.); nervozni = irritable (pl.)
@@ -152,7 +152,7 @@ s listen: Ustvari, predomislio sam se. = Actually, I've changed my mind.
 s pick: Zapravo, to nije istina. = Actually, that's not true.
 s type: Ustvari, ne znam. = Actually, I don't know.
 s tiles-en: On zapravo nije loš čovek. = He's not actually a bad person.
-say tara: Ti nikad ne pomažeš! = You never help! -> Preteruješ. Barem perem sudove. | Preteruješ. Barem pereš sudove. | Pomoć.
+say tara: Ti nikad ne pomažeš! = You never help! -> Preteruješ. Barem perem sudove. | Preteruješ. Barem pereš sudove. | Onaj ko je poslednji stigao!
 s listen: Ustvari, sve zavisi od para. = In fact, it all depends on money.
 s type-en: Zapravo, nisam gladan. = Actually, I'm not hungry / I'm not hungry, actually
 match: zapravo = actually; preteruješ = you're exaggerating; barem = at least; skuplje = more expensive

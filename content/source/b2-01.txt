@@ -146,8 +146,8 @@ marko: Naravno. Ali ipak dolazim i sledeći put! = Of course. But I'm still comi
 qe: What did Marko think he heard? -> A bear | A bird | A car
 qe: Where is the tent? -> Under a tree by the lake | At the summit, in the wind | In a field near the road
 qe: What does Marko say about the weekend in the end? -> It's the best this year | It was a mistake | He's never coming back
-say ana: Pada kiša, a mi idemo na vrh? = It's raining, and we're going to the summit? -> Idemo, bez obzira na kišu! | Idemo, bez obzira na kiša! | Kiša.
-say una: Jesi li umoran? = Are you tired? -> Jesam, ali ipak idem do vrha. | Jesam, iako ipak idem do vrh. | Vrh.
+say ana: Pada kiša, a mi idemo na vrh? = It's raining, and we're going to the summit? -> Idemo, bez obzira na kišu! | Idemo, bez obzira na kiša! | Devojka sa kojom Una radi.
+say una: Jesi li umoran? = Are you tired? -> Jesam, ali ipak idem do vrha. | Jesam, iako ipak idem do vrh. | To je čovek koji živi dole.
 fill: ___ svemu, bilo je lepo. = In spite of everything, it was lovely. -> Uprkos | Iako | Mada
 hint: despite
 match: šuma = forest; jezero = lake; vrh = summit; staza = path; nebo = sky; oblaci = clouds
@@ -159,7 +159,7 @@ s listen: Iako je mokra, trava lepo miriše. = Although it's wet, the grass smel
 s pick: Iako sam umoran, idem do jezera. = Although I'm tired, I'm going to the lake.
 s type: Iako je kasno, idemo. = Although it's late, we're going.
 s tiles-en: Staza je teška, iako je kratka. = The path is hard, although it's short.
-say marko: Zašto ideš? Pada kiša! = Why are you going? It's raining! -> Idem iako pada kiša. | Idem uprkos pada kiša. | Kiša.
+say marko: Zašto ideš? Pada kiša! = Why are you going? It's raining! -> Idem iako pada kiša. | Idem uprkos pada kiša. | Sa drugovima.
 s listen: Oblaci su crni, a čizme su mi kod kuće. = The clouds are black, and my boots are at home.
 s type-en: Iako je kasno, hajde još jedno piće. = Although it's late, let's have one more drink / Even though it's late, let's have one more drink / It's late, but let's have one more drink
 match: iako = although; trava = grass; čizme = boots; staza = path; jezero = lake
@@ -171,7 +171,7 @@ s listen: Vrh je blizu, mada ga ne vidim. = The summit's near, though I can't se
 s pick: Volim šumu, mada se bojim medveda. = I love the forest, though I'm afraid of bears.
 s type: Volim zimu, mada je hladno. = I love winter, though it's cold.
 s tiles-en: Ovaj kamen je mokar, ne sedi tu. = This rock's wet, don't sit there.
-say ana: Je l' ti se sviđa ovde? = Do you like it here? -> Da, mada bih voleo suve čarape. | Da, mada bih voleo suv čarape. | Čarape.
+say ana: Je l' ti se sviđa ovde? = Do you like it here? -> Da, mada bih voleo suve čarape. | Da, mada bih voleo suv čarape. | Dvadeset evra po osobi.
 s listen: Mi smo mokri, mada je šator suv. = We're wet, though the tent's dry.
 s type-en: Volim šumu, mada se bojim medveda. = I love the forest, though I'm afraid of bears / I love the forest, although I'm afraid of bears / I like the forest, though I'm afraid of bears
 match: mada = though; kamen = rock; medved = bear; šator = tent; suv = dry (m)
@@ -183,7 +183,7 @@ s listen: Pokisli smo, ali ipak smo stigli do vrha. = We got soaked, but we stil
 s pick: Znam da je daleko, ali ipak idem. = I know it's far, but I'm still going.
 s type: Ipak sam došao. = I came after all.
 s tiles-en: Čizme su nove, a ipak su pune blata. = The boots are new, and still they're full of mud.
-say una: Pokisli ste? = Did you get soaked? -> Jesmo, ali ipak je bilo super. | Jesmo, ali iako je bilo super. | Kiša.
+say una: Pokisli ste? = Did you get soaked? -> Jesmo, ali ipak je bilo super. | Jesmo, ali iako je bilo super. | Nezadovoljan sam, čekali smo sat vremena.
 s listen: Izdrži još malo, vrh je blizu! = Hold on a bit longer, the summit's near!
 s type-en: Ipak sam došao. = I came after all / I still came / Still, I came
 match: pokisli = got soaked; blato = mud; mokar = wet (m); izdrži = hold on!; drvo = tree
@@ -195,7 +195,7 @@ s listen: Uprkos tome, izdržali smo do kraja. = In spite of that, we held out t
 s pick: Uprkos svemu, volim ovaj posao. = In spite of everything, I love this job.
 s type: Uprkos svemu, bilo je lepo. = In spite of everything, it was lovely.
 s tiles-en: Pokisli smo. Uprkos tome, pevali smo. = We got soaked. In spite of that, we sang.
-say marko: Kako je bilo na planini? = How was it in the mountains? -> Uprkos kiši, super! | Uprkos kiša, super! | Planina.
+say marko: Kako je bilo na planini? = How was it in the mountains? -> Uprkos kiši, super! | Uprkos kiša, super! | U nedelju, bakice!
 s listen: Vatra gori uprkos kiši. = The fire's burning despite the rain.
 s type-en: Uprkos svemu, bilo je lepo. = In spite of everything, it was lovely / Despite everything, it was lovely / In spite of everything, it was nice / Despite everything, it was nice
 match: uprkos = despite; uprkos tome = in spite of that; vatra = fire; ptica = bird; nebo = sky
@@ -207,7 +207,7 @@ s listen: Kupiću te čizme bez obzira na cenu. = I'll buy those boots regardles
 s pick: Volim te, bez obzira na sve. = I love you, no matter what.
 s type: Idemo bez obzira na kišu. = We're going regardless of the rain.
 s tiles-en: Bez obzira na to, moramo da nađemo stazu. = Regardless of that, we have to find the path.
-say ana: Ako padne kiša, idemo li? = If it rains, are we going? -> Idemo, bez obzira na vreme. | Idemo, bez obzira na vremena. | Vreme.
+say ana: Ako padne kiša, idemo li? = If it rains, are we going? -> Idemo, bez obzira na vreme. | Idemo, bez obzira na vremena. | Liči na neku glumicu.
 s listen: Bez obzira na to šta kaže Marko, ovo je ptica. = Regardless of what Marko says, this is a bird.
 s type-en: Idemo bez obzira na vreme. = We're going regardless of the weather / We're going whatever the weather / We're going no matter the weather
 match: bez obzira na = regardless of; vatru = fire (object); oblak = cloud; ptice = birds; šumi = forest (location)
@@ -219,7 +219,7 @@ s listen: Ako se umoriš, stani makar pet minuta. = If you get tired, stop for a
 s pick: Bio je mokar, ali srećan. = He was wet but happy.
 s type: Pozovi me makar jednom. = Call me at least once.
 s tiles-en: Slažem se, mada nisi potpuno u pravu. = I agree, though you're not completely right.
-say una: Hoćeš da spavaš u šatoru? = Do you want to sleep in the tent? -> Hoću, mada je u hotelu toplije. | Hoću, mada u hotelu toplije je. | Hotel.
+say una: Hoćeš da spavaš u šatoru? = Do you want to sleep in the tent? -> Hoću, mada je u hotelu toplije. | Hoću, mada u hotelu toplije je. | Brzo učim i dobro radim u timu.
 s listen: Ptice pevaju, iako je tek četiri ujutru! = The birds are singing, although it's only four in the morning!
 s type-en: Ostani makar još jedan sat. = Stay for at least one more hour / Stay at least one more hour / Stay at least another hour
 match: makar = at least; umoriš = you get tired; svemu = everything (dative); nebo = sky; blata = mud (genitive)

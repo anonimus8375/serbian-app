@@ -77,8 +77,8 @@ you: Kafa nije problem! = Coffee's no problem!
 qe: How much does Miloš already owe Alberto? -> Ten euros | Twenty euros | Nothing
 qe: When will Miloš give the chairs back? -> Tomorrow | On payday | At the weekend
 qe: Why does Alberto refuse to lend the car? -> It's Una's | It's broken | Miloš can't drive
-say milos: Možeš li da mi pozajmiš stolice? = Can you lend me some chairs? -> Naravno, nema frke. | Naravno, duguješ mi. | Stolice.
-say milos: Da li bi mi pozajmio auto? = Would you lend me the car? -> Rado bih, ali stvarno ne mogu. | Rado bi, ali stvarno ne može. | Auto.
+say milos: Možeš li da mi pozajmiš stolice? = Can you lend me some chairs? -> Naravno, nema frke. | Naravno, duguješ mi. | O svojim komšijama.
+say milos: Da li bi mi pozajmio auto? = Would you lend me the car? -> Rado bih, ali stvarno ne mogu. | Rado bi, ali stvarno ne može. | Sa prijateljima i kolegama.
 fill: Možeš li da ___ pozajmiš kišobran? = Can you lend me an umbrella? -> mi | me | ja
 hint: lend-borrow
 match: molba = favour to ask; dug = debt; neprijatno = uncomfortable; nezgodno = awkward; obećavam = I promise
@@ -90,7 +90,7 @@ s listen: Možeš li da mi pozajmiš knjigu? = Can you lend me the book?
 s pick: Pozajmi mi punjač na pet minuta. = Lend me your charger for five minutes.
 s type: Pozajmi mi kišobran. = Lend me an umbrella.
 s tiles-en: Marko mi je pozajmio bušilicu. = Marko lent me his drill.
-say ana: Joj, pada kiša! = Oh no, it's raining! -> Mogu da ti pozajmim kišobran. | Mogu da mi pozajmim kišobran. | Kiša.
+say ana: Joj, pada kiša! = Oh no, it's raining! -> Mogu da ti pozajmim kišobran. | Mogu da mi pozajmim kišobran. | Deci iz zgrade.
 s listen: Imaš li sitno za parking? = Have you got change for the parking?
 s type-en: Pozajmi mi kišobran. = Lend me an umbrella / Lend me your umbrella
 match: pozajmi = lend!; pozajmim = (that) I lend; sitno = small change; veruj = believe!
@@ -102,7 +102,7 @@ s listen: Pozajmio sam pare od Marka. = I borrowed money from Marko.
 s pick: Smem li da te zamolim nešto? = May I ask you a favour?
 s type: Imam jednu molbu. = I've got a favour to ask.
 s tiles-en: Hoću da te zamolim za uslugu. = I want to ask you for a favour.
-say vesna: Alberto, imam jednu molbu. = Alberto, I've got a favour to ask. -> Recite, Vesna. | Reci je, Vesna. | Molba.
+say vesna: Alberto, imam jednu molbu. = Alberto, I've got a favour to ask. -> Recite, Vesna. | Reci je, Vesna. | Sa drugovima.
 s listen: Mogu li da pozajmim auto za subotu? = Can I borrow the car for Saturday?
 s type-en: Imam jednu molbu. = I've got a favour to ask / I have a request
 match: molba = favour to ask; molbu = favour to ask (object); zamolim = (that) I ask; rado = gladly
@@ -114,7 +114,7 @@ s listen: Vratiću ti pare do petka, obećavam. = I'll give you the money back b
 s pick: Kad ćeš mi vratiti knjigu? = When will you give me back the book?
 s type: Vratiću ti sutra. = I'll give it back to you tomorrow.
 s tiles-en: Obećavam da ću ti sve vratiti. = I promise I'll give you everything back.
-say una: Kad će Miloš vratiti stolice? = When will Miloš bring the chairs back? -> Kaže da će ih vratiti sutra. | Kaže da ih će vratiti sutra. | Stolice.
+say una: Kad će Miloš vratiti stolice? = When will Miloš bring the chairs back? -> Kaže da će ih vratiti sutra. | Kaže da ih će vratiti sutra. | Vratio sam ti je u subotu.
 s listen: Vrati mi kad možeš, bez brige. = Give it back when you can, don't worry.
 s type-en: Vratiću ti sutra. = I'll give it back tomorrow / I'll give it back to you tomorrow / I'll pay you back tomorrow
 match: obećavam = I promise; bez brige = don't worry; do plate = until payday; dug = debt
@@ -126,7 +126,7 @@ s listen: Koliko ti dugujem? = How much do I owe you?
 s pick: Duguješ mi dvadeset evra. = You owe me twenty euros.
 s type: Koliko ti dugujem? = How much do I owe you?
 s tiles-en: Dužan sam ti kafu. = I owe you a coffee.
-say marko: Platio sam ti ručak. = I paid for your lunch. -> Hvala! Koliko ti dugujem? | Hvala! Koliko mi dugujem? | Ručak.
+say marko: Platio sam ti ručak. = I paid for your lunch. -> Hvala! Koliko ti dugujem? | Hvala! Koliko mi dugujem? | Jako mi se svidela!
 s listen: Ne volim da dugujem pare. = I don't like owing money.
 s type-en: Dugujem ti kafu. = I owe you a coffee
 match: dugujem = I owe; duguješ = you owe; dužan = in debt (m); dug = debt
@@ -136,7 +136,7 @@ s tiles: Malo mi je neprijatno, ali treba mi pomoć. = I feel a bit bad, but I n
 grammar: polite-no
 s listen: Neprijatno mi je da pitam. = I feel awkward asking.
 s type: Neprijatno mi je. = I feel bad about it.
-say stefan: Možeš li da mi pomogneš u subotu? = Can you help me on Saturday? -> Rado! U koliko sati? | Rado bi! U koliko sati? | Subota.
+say stefan: Možeš li da mi pomogneš u subotu? = Can you help me on Saturday? -> Rado! U koliko sati? | Rado bi! U koliko sati? | O svojim komšijama.
 s listen: Rado ću ti pomoći. = I'll gladly help you.
 s type-en: Neprijatno mi je. = I feel bad about it / I feel awkward / I feel uncomfortable
 match: neprijatno = uncomfortable; rado = gladly; molbu = favour to ask (object); veruj = believe!
@@ -147,7 +147,7 @@ grammar: polite-no
 s listen: Izvini, ali malo mi je nezgodno. = Sorry, but it's a bit awkward for me.
 s type: Izvini, stvarno ne mogu. = Sorry, I really can't.
 s tiles-en: Teško je odbiti prijatelja. = It's hard to refuse a friend.
-say tara: Pozajmi mi sto evra! = Lend me a hundred euros! -> Izvini, stvarno ne mogu. | Izvini, stvarno ne može. | Evro.
+say tara: Pozajmi mi sto evra! = Lend me a hundred euros! -> Izvini, stvarno ne mogu. | Izvini, stvarno ne može. | Deci iz zgrade.
 s listen: Zamolio me je, ali sam odbio. = He asked me, but I refused.
 s type-en: Izvini, stvarno ne mogu. = Sorry, I really can't
 match: odbiti = refuse; odbio = refused (m); nezgodno = awkward; nema frke = no worries

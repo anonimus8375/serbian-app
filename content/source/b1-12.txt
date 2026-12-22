@@ -95,8 +95,8 @@ luka: Ne brini, biće sve u redu. Mama vas čeka sa ručkom! = Don't worry, it'l
 qe: How many suitcases do they check in? -> One | Two | None
 qe: How late is the flight? -> About an hour | Two hours | It's cancelled
 qe: Who's waiting at arrivals? -> Luka | Alberto's mum | Jelena
-say sluzbenica: Prozor ili prolaz? = Window or aisle? -> Prozor, molim Vas. | Prozor, molim te. | Let.
-say luka: Gde ste? = Where are you? -> Sleteli smo, čekamo kofer. | Sleteo sam kofer, čekamo. | Aerodrom.
+say sluzbenica: Prozor ili prolaz? = Window or aisle? -> Prozor, molim Vas. | Prozor, molim te. | Pola kile, molim.
+say luka: Gde ste? = Where are you? -> Sleteli smo, čekamo kofer. | Sleteo sam kofer, čekamo. | U subotu, i treba mi pomoć!
 match: let = flight; avion = plane; izlaz = gate; prolaz = aisle; ukrcavanje = boarding
 
 ## lesson Check-in [parts]
@@ -118,7 +118,7 @@ s listen: Na aerodromu je uvek gužva. = The airport is always crowded.
 s pick: Tečnosti ne mogu u ručni prtljag. = Liquids can't go in hand luggage.
 s type: Kontrola je brza. = Security is quick.
 s tiles-en: Stavite laptop ovde, molim Vas. = Put the laptop here, please.
-say sluzbenica: Imate li tečnosti? = Have you got any liquids? -> Nemam, samo laptop. | Nemam, samo tečnosti. | Kontrola.
+say sluzbenica: Imate li tečnosti? = Have you got any liquids? -> Nemam, samo laptop. | Nemam, samo tečnosti. | Na ime Alberto.
 s listen: Kontrola je bila brza. = Security was quick.
 s type-en: Prošli smo kontrolu. = We've gone through security / We got through security
 match: kontrola = security check; kontrolu = security (object); tečnosti = liquids; aerodromu = airport (location)
@@ -130,7 +130,7 @@ s listen: Ukrcavanje je na izlazu pet. = Boarding is at gate five.
 s pick: Naš let je otkazan! = Our flight's been cancelled!
 s type: Avion kasni. = The plane's late.
 s tiles-en: Kada poleće avion? = When does the plane take off?
-say una: Koji izlaz? = Which gate? -> Izlaz pet, ukrcavanje je u deset. | Izlaz pet, ukrcavanje je sutra juče. | Let.
+say una: Koji izlaz? = Which gate? -> Izlaz pet, ukrcavanje je u deset. | Izlaz pet, ukrcavanje je sutra juče. | U subotu, i treba mi pomoć!
 s listen: Kašnjenje je sat vremena. = The delay is an hour.
 s type-en: Let kasni dva sata. = The flight's two hours late / The flight is delayed by two hours
 match: izlazu = gate (location); kašnjenje = delay; otkazan = cancelled; poleće = takes off
@@ -141,7 +141,7 @@ s listen: Hoćeš prozor ili prolaz? = Do you want the window or the aisle?
 s pick: Ja sedim do prozora, a Una do prolaza. = I'm sitting by the window, and Una's on the aisle.
 s type: Gde je moje sedište? = Where's my seat?
 s tiles-en: Avion poleće za deset minuta. = The plane takes off in ten minutes.
-say una: Hoćeš prozor? = Do you want the window? -> Ne, uzmi ti prozor. | Ne, uzmi ti prolaza. | Pojas.
+say una: Hoćeš prozor? = Do you want the window? -> Ne, uzmi ti prozor. | Ne, uzmi ti prolaza. | Izlaz pet, ukrcavanje je u deset.
 s listen: Let do Italije traje sat i po. = The flight to Italy takes an hour and a half.
 s type-en: Vežite pojas. = Fasten your seat belt / Fasten your seat belts
 match: pojas = seat belt; prolaz = aisle; avion = plane; let = flight
@@ -153,7 +153,7 @@ s listen: Izgubili su mi kofer. = They've lost my suitcase.
 s pick: Moj kofer nije stigao. = My suitcase hasn't arrived.
 s type: Gde ti je pasoš? = Where's your passport?
 s tiles-en: Ukrali su mu telefon na aerodromu. = They stole his phone at the airport.
-say luka: Gde vam je kofer? = Where's your suitcase? -> Izgubili su nam ga! | Izgubili su ga mi! | Kofer.
+say luka: Gde vam je kofer? = Where's your suitcase? -> Izgubili su nam ga! | Izgubili su ga mi! | Isto kao kod vas.
 s listen: Pao ti je ključ. = You've dropped your key.
 s type-en: Izgubili su mi kofer. = They've lost my suitcase / They lost my suitcase
 match: sleteli = landed; izlaza = exit (genitive); roditelje = parents (object); roditelja = parents (genitive)
@@ -165,7 +165,7 @@ s listen: Luka nas čeka na aerodromu. = Luka's waiting for us at the airport.
 s pick: Kada sleće tvoj avion? Sleće u pet. = When does your plane land? It lands at five.
 s type: Doći ću po tebe na aerodrom. = I'll come and get you at the airport.
 s tiles-en: Idemo kod roditelja za Božić. = We're going to my parents' for Christmas.
-say luka: Sleteli ste? = Have you landed? -> Jesmo, izlazimo za pet minuta. | Jesmo, poleće avion. | Let.
+say luka: Sleteli ste? = Have you landed? -> Jesmo, izlazimo za pet minuta. | Jesmo, poleće avion. | Izlaz pet, ukrcavanje je u deset.
 s listen: Mama nas čeka sa ručkom. = Mum's waiting for us with lunch.
 s type-en: Čekam te ispred izlaza. = I'm waiting for you outside the exit / I'll wait for you outside the exit
 match: izlaz = exit; roditelje = parents (object); otkazan = cancelled; ručni prtljag = hand luggage
@@ -189,7 +189,7 @@ roleplay: Your turn: check in and land
 + Sleteli smo, izlazimo za pet minuta. -> end
 - Poleće za pet minuta. :: You've landed: *Sleteli smo*.
 
-say luka: Kako je bio let? = How was the flight? -> Dobro, samo je malo kasnio. | Dobro, samo je malo otkazan. | Let.
+say luka: Kako je bio let? = How was the flight? -> Dobro, samo je malo kasnio. | Dobro, samo je malo otkazan. | U gužvi smo, kasnimo malo.
 s type: Naš let je otkazan. = Our flight's been cancelled.
 s tiles: Ukrcavanje počinje za deset minuta. = Boarding starts in ten minutes.
 s listen: Imamo kašnjenje zbog kiše. = We've got a delay because of the rain.

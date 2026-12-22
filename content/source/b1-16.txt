@@ -82,8 +82,8 @@ una: Ja sam pametna. Na tvom mestu, ja bih kupila samo jednu kuću. = I'm smart.
 qe: What would Alberto do with more time? -> Study Serbian every day | Travel round the whole country | Sleep until noon
 qe: What would Alberto buy with the lottery money? -> A house by the sea | A new car for Una | Nothing, he'd save it
 qe: What would Una do with a million euros? -> Put it in the bank | Stop working at once | Buy a house by the sea
-say una: Šta bi uradio kad bi imao više vremena? = What would you do if you had more time? -> Učio bih više. | Učio sam više. | Vreme.
-say una: Šta bi kupio kad bi dobio na lotou? = What would you buy if you won the lottery? -> Kupio bih kuću na moru. | Kupio sam kuću na moru. | Loto.
+say una: Šta bi uradio kad bi imao više vremena? = What would you do if you had more time? -> Učio bih više. | Učio sam više. | Na uglu, kod crkve.
+say una: Šta bi kupio kad bi dobio na lotou? = What would you buy if you won the lottery? -> Kupio bih kuću na moru. | Kupio sam kuću na moru. | Iz jednog grada na moru.
 fill: Kad ___ imao vremena, putovao bih. = If I had time, I'd travel. -> bih | bi | bismo
 match: na tvom mestu = if I were you; zamisli = imagine; rizik = risk; budućnost = future; bogat = rich
 
@@ -107,7 +107,7 @@ s listen: Na tvom mestu, ne bih rizikovao. = If I were you, I wouldn't risk it.
 s pick: Šta bi ti uradio na mom mestu? = What would you do in my place?
 s type: Na tvom mestu, ja bih išao. = If I were you, I'd go.
 s tiles-en: Na tvom mestu, ja bih joj rekao istinu. = If I were you, I'd tell her the truth.
-say tara: Da prodam auto? = Shall I sell the car? -> Na tvom mestu, ja ne bih. | Na tvom mestu, ja nisam. | Auto.
+say tara: Da prodam auto? = Shall I sell the car? -> Na tvom mestu, ja ne bih. | Na tvom mestu, ja nisam. | Da budemo svi zdravi.
 s listen: Ja na tvom mestu ne bih čekao. = If I were you, I wouldn't wait.
 s type-en: Na tvom mestu. = If I were you / In your place
 match: na tvom mestu = if I were you; mestu = place (location); rizik = risk; uradili = did (pl.)
@@ -119,7 +119,7 @@ s listen: Zamisli: kuća i more! = Imagine: a house and the sea!
 s pick: Ne mogu da zamislim život bez tebe. = I can't imagine life without you.
 s type: Zamisli! = Imagine!
 s tiles-en: Zamisli da imamo veliku kuću. = Imagine we had a big house.
-say una: Zamisli da imamo psa! = Imagine we had a dog! -> Ne bih nikad! Bojim se pasa. | Ne bi nikad! | Pas.
+say una: Zamisli da imamo psa! = Imagine we had a dog! -> Ne bih nikad! Bojim se pasa. | Ne bi nikad! | Visoka je i ima dugu kosu.
 s listen: Kako vidiš budućnost? = How do you see the future?
 s type-en: Zamisli! = Imagine! / Just imagine!
 match: zamisli = imagine; budućnost = future; budućnosti = future (location); lotou = lottery (location)
@@ -143,7 +143,7 @@ s listen: Šta biste uradili da nemate posao? = What would you do if you had no 
 s pick: Ne bih nikad! = I never would!
 s type: Šta bi ti uradio? = What would you do?
 s tiles-en: Ja bih otišao u Italiju. = I'd go to Italy.
-say ana: Šta bi uradio da izgubiš novčanik u Beogradu? = What would you do if you lost your wallet in Belgrade? -> Zvao bih policiju. | Zvao sam policiju juče. | Novčanik.
+say ana: Šta bi uradio da izgubiš novčanik u Beogradu? = What would you do if you lost your wallet in Belgrade? -> Zvao bih policiju. | Zvao sam policiju juče. | Učio bih više.
 s listen: Ne bih nikad živeo na selu. = I'd never live in the village.
 s type-en: Ne bih nikad! = I never would! / I'd never do that!
 match: uradili = did (pl.); prestao = stopped; zamisli = imagine; na tvom mestu = if I were you
@@ -155,7 +155,7 @@ s listen: Milion evra je mnogo novca. = A million euros is a lot of money.
 s pick: Pola miliona bih dao roditeljima. = I'd give half a million to my parents.
 s type: Kad bih dobio na lotou, prestao bih da radim. = If I won the lottery, I'd stop working.
 s tiles-en: Ne bih nikad prestao da radim. = I'd never stop working.
-say una: Kad bi bio bogat, šta bi kupio? = If you were rich, what would you buy? -> Kupio bih kuću na moru. | Kupila bih kuću na moru. | Bogat.
+say una: Kad bi bio bogat, šta bi kupio? = If you were rich, what would you buy? -> Kupio bih kuću na moru. | Kupila bih kuću na moru. | Iz jednog grada na moru.
 s listen: Novac nije sve. = Money isn't everything.
 s type-en: Novac nije sve. = Money isn't everything
 match: lotou = lottery (location); milion = million; miliona = million (genitive); novca = money (genitive)
@@ -179,7 +179,7 @@ roleplay: Your turn: play "what if" with Una
 + Ne mogu ni da zamislim! -> end
 - Zamisli ti. :: Answer her dream: *Bilo bi divno!*
 
-say stefan: Da li bi promenio posao? = Would you change jobs? -> Možda, za više novca. | Možda, promenio sam juče. | Plata.
+say stefan: Da li bi promenio posao? = Would you change jobs? -> Možda, za više novca. | Možda, promenio sam juče. | Ja sam platio.
 s type: Kad bih bio bogat, putovao bih. = If I were rich, I'd travel.
 s tiles: Zamisli da imamo veliku terasu. = Imagine we had a big terrace.
 s listen: Kad bih mogao, spavao bih do podne. = If I could, I'd sleep till noon.

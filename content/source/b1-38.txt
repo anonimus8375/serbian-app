@@ -84,8 +84,8 @@ luka: Onda je ova čokolada za njih, a ona druga za mene? = So this chocolate's 
 qe: Who does Vesna talk about all day? -> Her neighbours | Her colleagues | The children
 qe: Who is the chocolate for? -> The children from the building | Marko, for his birthday | Vesna, for looking after the cat
 qe: What does Luka think big cities are like? -> Nobody knows their neighbours | Everyone knows everyone | They're full of children
-say luka: Sa kim izlaziš? = Who do you go out with? -> Sa prijateljima i kolegama. | Sa prijatelji i kolege. | Prijatelji.
-say luka: O kome priča Vesna? = Who does Vesna talk about? -> O svojim komšijama. | O svojim komšije. | Vesna.
+say luka: Sa kim izlaziš? = Who do you go out with? -> Sa prijateljima i kolegama. | Sa prijatelji i kolege. | Izađi na sledećoj stanici.
+say luka: O kome priča Vesna? = Who does Vesna talk about? -> O svojim komšijama. | O svojim komšije. | Pređi ulicu, tu je.
 fill: Izlazim sa ___. = I go out with friends. -> prijateljima | prijatelji | prijatelja
 hint: plural-cases
 match: prijateljima = friends; komšijama = neighbours; kolegama = colleagues; deci = children; ljudima = people
@@ -109,7 +109,7 @@ s listen: Una je večeras sa drugaricama. = Una's with her girl friends tonight.
 s pick: Igram fudbal sa drugovima. = I play football with my mates.
 s type: Idem sa kolegama. = I'm going with colleagues.
 s tiles-en: Često se družim sa komšijama. = I often hang out with the neighbours.
-say una: Sa kim ideš na utakmicu? = Who are you going to the match with? -> Sa drugovima. | Sa drugovi. | Utakmica.
+say una: Sa kim ideš na utakmicu? = Who are you going to the match with? -> Sa drugovima. | Sa drugovi. | U Grčku, na more.
 s listen: Družim se sa svim komšijama. = I hang out with all the neighbours.
 s type-en: Idem na piće sa kolegama. = I'm going for a drink with colleagues / I'm going for a drink with my colleagues
 match: drugovima = mates; drugaricama = girl friends; družim = I hang out; družiš = you hang out
@@ -121,7 +121,7 @@ s listen: Baba čita deci. = Granny reads to the children.
 s pick: Treba pomoći starim ljudima. = You should help old people.
 s type: Nosim čokoladu deci. = I'm taking chocolate to the children.
 s tiles-en: Pišem prijateljima u Italiji. = I'm writing to friends in Italy.
-say lidija: Kome nosiš tortu? = Who are you taking the cake to? -> Deci iz zgrade. | Deca iz zgrade. | Torta.
+say lidija: Kome nosiš tortu? = Who are you taking the cake to? -> Deci iz zgrade. | Deca iz zgrade. | U jakni!
 s listen: Rekli smo svim komšijama za žurku. = We told all the neighbours about the party.
 s type-en: Nosim čokoladu deci. = I'm taking chocolate to the children / I'm bringing chocolate to the children
 match: deci = children; starim = old (pl.); poznanik = acquaintance
@@ -133,7 +133,7 @@ s listen: U malim gradovima je život jeftiniji. = Life's cheaper in small towns
 s pick: Na selima nema mnogo posla. = There isn't much work in the villages.
 s type: Živeo sam u velikim gradovima. = I've lived in big cities.
 s tiles-en: U kafićima je bilo puno ljudi. = The cafés were full of people.
-say marko: Gde je kafa najbolja? = Where's the coffee best? -> U malim kafićima. | U malim kafić. | Kafa.
+say marko: Gde je kafa najbolja? = Where's the coffee best? -> U malim kafićima. | U malim kafić. | Naručio sam ti nešto.
 s listen: U velikim gradovima ljudi žive brzo. = In big cities people live fast.
 s type-en: U velikim gradovima… = In big cities…
 match: velikim = big (pl.); malim = small (pl.); kafićima = cafés; gradovima = cities
@@ -156,7 +156,7 @@ grammar: plural-cases
 s listen: Ne pričam o poslu sa prijateljima. = I don't talk about work with friends.
 s type: O kome pričaš? = Who are you talking about?
 s tiles-en: On je samo poznanik, nije prijatelj. = He's only an acquaintance, he's not a friend.
-say jelena: Koga poznaješ na svadbi? = Who do you know at the wedding? -> Samo Anu i Marka. | Samo Anu i Marko. | Svadba.
+say jelena: Koga poznaješ na svadbi? = Who do you know at the wedding? -> Samo Anu i Marka. | Samo Anu i Marko. | U malim kafićima.
 s listen: Sreo sam jednog poznanika. = I ran into an acquaintance.
 s type-en: O kome pričaš? = Who are you talking about?
 match: naročito = especially; poznanik = acquaintance; knjigama = books; ljudima = people

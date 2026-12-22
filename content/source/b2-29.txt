@@ -139,8 +139,8 @@ zoran: Može. Kaže: hiljadu evra. = He can. He says: a thousand euros.
 qe: What didn't Zoran check? -> The engine | The price | The colour
 qe: What does Mira say he bought? -> A pig in a poke | A real bargain | An old tractor
 qe: How much will the repair cost? -> A thousand euros | Two hundred euros | Nothing
-say marko: Ovaj sat je zlatan, samo deset evra! = This watch is gold, only ten euros! -> Nisam ja pao s kruške! | Nisam ja pao iz kruške! | Sat.
-say una: Hoću veliki stan i malu kiriju. = I want a big flat and a small rent. -> Ne može i jare i pare! | Ne može i jare ni pare! | Stan.
+say marko: Ovaj sat je zlatan, samo deset evra! = This watch is gold, only ten euros! -> Nisam ja pao s kruške! | Nisam ja pao iz kruške! | Pitaj Taru, pravi se lud.
+say una: Hoću veliki stan i malu kiriju. = I want a big flat and a small rent. -> Ne može i jare i pare! | Ne može i jare ni pare! | Dosadan. Direktor lupa gluposti.
 fill: Do ___ sam u poslu. = I'm up to my neck in work. -> guše | gušu | guša
 hint: up-to-neck
 match: koza = goat; ovca = sheep; svinja = pig; bubreg = kidney; džak = sack; kočnice = brakes
@@ -152,7 +152,7 @@ s listen: Mačka živi kao bubreg u loju. = The cat lives in clover.
 s pick: Zdravlje je pravo bogatstvo. = Health is the real wealth.
 s type: Živi kao bubreg u loju. = He lives in clover.
 s tiles-en: Njegov brat ima bogatstvo, a nosi isti kaput. = His brother has a fortune, and wears the same coat.
-say jelena: Kako je Luka u Italiji? = How's Luka doing in Italy? -> Kao bubreg u loju! Mama kuva. | Kao mačka u džaku! Mama kuva. | Italija.
+say jelena: Kako je Luka u Italiji? = How's Luka doing in Italy? -> Kao bubreg u loju! Mama kuva. | Kao mačka u džaku! Mama kuva. | Vesna, gledajte svoja posla!
 s listen: Novac nije sve, ali pomaže. = Money isn't everything, but it helps.
 s type-en: Živi kao bubreg u loju. = He lives in clover / He's living in clover / He lives like a king / She lives in clover
 match: kao bubreg u loju = living in clover; bogatstvo = fortune; bubrezi = kidneys; koze = goats; ovce = sheep (plural)
@@ -164,7 +164,7 @@ s listen: Jedva sastavljamo kraj s krajem. = We barely make ends meet.
 s pick: On samo baca pare. = He just wastes money.
 s type: U minusu sam. = I'm overdrawn.
 s tiles-en: Ovaj kaput je skup kao suvo zlato! = This coat costs a fortune!
-say ana: Zašto ne kupiš nov telefon? = Why don't you buy a new phone? -> U minusu sam do petka. | U minus sam do petka. | Telefon.
+say ana: Zašto ne kupiš nov telefon? = Why don't you buy a new phone? -> U minusu sam do petka. | U minus sam do petka. | Kao bubreg u loju! Mama kuva.
 s listen: Imam dvesta dinara u kasici. = I've got two hundred dinars in my piggy bank.
 s type-en: U minusu sam. = I'm overdrawn / I'm in the red / My account is overdrawn
 match: u minusu = overdrawn; minus = overdraft; kraj s krajem = make ends meet; sastavljamo = we put together; baca pare = wastes money; kasica = piggy bank
@@ -176,7 +176,7 @@ s listen: Motor radi, auto ide kao po loju. = The engine works, the car goes lik
 s pick: Posao u Milanu ide kao po loju. = The work in Milan is going like clockwork.
 s type: Sve ide kao po loju. = Everything's going like clockwork.
 s tiles-en: Kad radimo zajedno, sve ide kao po loju. = When we work together, everything goes like clockwork.
-say direktorka: Kako ide izveštaj? = How's the report going? -> Kao po loju! Gotov je sutra. | Kao bubreg! Gotov je sutra. | Izveštaj.
+say direktorka: Kako ide izveštaj? = How's the report going? -> Kao po loju! Gotov je sutra. | Kao bubreg! Gotov je sutra. | U prodavnici, ili na uglu.
 s listen: Sreća ga prati ceo život. = Luck's followed him all his life.
 s type-en: Sve ide kao po loju. = Everything's going like clockwork / Everything is going smoothly / It's all going like clockwork
 match: ide kao po loju = goes like clockwork; sreća ga prati = luck follows him; motor = engine; motora = engine (genitive); štednja = savings
@@ -188,7 +188,7 @@ s listen: Ne kupuj mačku u džaku. = Don't buy a pig in a poke.
 s pick: Prevarili su ga, jer je naivan. = They cheated him, because he's naive.
 s type: Nisam pao s kruške. = I wasn't born yesterday.
 s tiles-en: Nisam naivna, pročitala sam sve. = I'm not naive, I've read everything.
-say una: Kaže da je princ i da mu treba lova. = He says he's a prince and he needs money. -> Ma daj, nisi valjda pala s kruške! | Ma daj, nisi valjda pao s kruške! | Princ.
+say una: Kaže da je princ i da mu treba lova. = He says he's a prince and he needs money. -> Ma daj, nisi valjda pala s kruške! | Ma daj, nisi valjda pao s kruške! | Kao po loju! Gotov je sutra.
 s listen: Stan bez slika? To je mačka u džaku. = A flat with no pictures? That's a pig in a poke.
 s type-en: Nisam pao s kruške! = I wasn't born yesterday! / I'm not that naive!
 match: pao s kruške = born yesterday; mačku u džaku = a pig in a poke (object); mačka u džaku = a pig in a poke; naivan = naive (m); naivna = naive (f); prevario = cheated (m)
@@ -200,7 +200,7 @@ s listen: Do guše sam u papirima. = I'm up to my neck in paperwork.
 s pick: Ne može i jare i pare, izaberi. = You can't have your cake and eat it, choose.
 s type: Do guše sam u poslu. = I'm up to my neck in work.
 s tiles-en: Hoće i jare i pare: da ne radi, a da zarađuje! = He wants to have his cake and eat it: not to work, and to earn!
-say stefan: Hoćeš na pivo posle posla? = Fancy a beer after work? -> Ne mogu, do guše sam u poslu. | Ne mogu, do gušu sam u posao. | Pivo.
+say stefan: Hoćeš na pivo posle posla? = Fancy a beer after work? -> Ne mogu, do guše sam u poslu. | Ne mogu, do gušu sam u posao. | Kao bubreg u loju! Mama kuva.
 s listen: Boli me guša, ne mogu da pričam. = My throat hurts, I can't speak.
 s type-en: Do guše sam u poslu. = I'm up to my neck in work / I'm swamped with work / I'm snowed under with work
 match: guše = throat (genitive); guša = throat; i jare i pare = have your cake and eat it; jare = baby goat; džak = sack
@@ -212,7 +212,7 @@ s listen: Kupio sam polovan bicikl, odličan je! = I bought a second-hand bike, 
 s pick: Polovna knjiga ima svoju priču. = A second-hand book has a story of its own.
 s type: Imao sam sreće. = I was lucky.
 s tiles-en: Sreća ga prati: opet je dobio nagradu. = Luck follows him: he's won a prize again.
-say una: Našla sam sto evra na ulici! = I found a hundred euros in the street! -> Sreća te prati! Častiš? | Sreća ga prati! Častiš? | Ulica.
+say una: Našla sam sto evra na ulici! = I found a hundred euros in the street! -> Sreća te prati! Častiš? | Sreća ga prati! Častiš? | Pitaj Taru, pravi se lud.
 s listen: Štednja ide polako, ali ide. = The saving's going slowly, but it's going.
 s type-en: Imao sam sreće. = I was lucky / I got lucky / I had some luck
 match: imao sam sreće = I was lucky; polovan = second-hand (m); polovna = second-hand (f); kaput = coat; kasici = piggy bank (location)

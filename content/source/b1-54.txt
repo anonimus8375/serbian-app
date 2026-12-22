@@ -85,8 +85,8 @@ una: Alberto! On je konobar, a ne tvoja devojka! = Alberto! He's the waiter, not
 qe: What does "kafica" really mean? -> A nice coffee with company | A very small, strong coffee | A coffee that's gone cold
 qe: Who does Granny call "zlato moje"? -> Alberto | Tara | Marko
 qe: What was Alberto's mistake? -> He called the waiter "darling" | He ordered the wrong coffee | He didn't pay
-say ana: Hoćemo na kaficu? = Shall we go for a coffee? -> Može, idemo! | Može, idete! | Kafica.
-say una: Gde si, dušo? = Where are you, darling? -> Evo me, ljubavi! | Evo ga, ljubavi! | Dušo.
+say ana: Hoćemo na kaficu? = Shall we go for a coffee? -> Može, idemo! | Može, idete! | Prvi je bolji.
+say una: Gde si, dušo? = Where are you, darling? -> Evo me, ljubavi! | Evo ga, ljubavi! | Zato što je danas post.
 fill: Hoćemo na ___? = Shall we go for a coffee? -> kaficu | kafica
 hint: diminutives
 match: kafica = coffee (small and nice); pivce = beer (small and nice); zlato = gold, darling; maca = kitty; nadimak = nickname
@@ -98,7 +98,7 @@ s listen: Jedno pivce, molim. = One nice beer, please.
 s pick: Hoćeš li sokić? = Do you want some juice?
 s type: Hoćemo na kaficu? = Shall we go for a coffee?
 s tiles-en: Kafica i kolačić, šta još treba? = Coffee and a biscuit, what else do you need?
-say marko: Jedno pivce? = A quick beer? -> Može jedno, ali samo jedno! | Može jedna, ali samo jedna! | Pivo.
+say marko: Jedno pivce? = A quick beer? -> Može jedno, ali samo jedno! | Može jedna, ali samo jedna! | Samo Anu i Marka.
 s listen: Babina supica je najbolja! = Granny's soup is the best!
 s type-en: Hoćemo na kaficu? = Shall we go for a coffee? / Shall we go for coffee? / Shall we go for a little coffee?
 match: kaficu = coffee (nice, object); pivce = beer (nice); sokić = juice (nice); kolačić = little cake; supica = soup (nice)
@@ -110,7 +110,7 @@ s listen: Imamo stančić u centru. = We have a small flat in the centre.
 s pick: To je mali gradić blizu mora. = It's a small town near the sea.
 s type: Imam poklončić za tebe. = I have a little present for you.
 s tiles-en: Naš stančić je mali, ali lep. = Our flat is small but nice.
-say jelena: Kako ti se čini moj stančić? = What do you think of my little flat? -> Mali je, ali baš lep! | Mala je, ali baš lepa! | Stan.
+say jelena: Kako ti se čini moj stančić? = What do you think of my little flat? -> Mali je, ali baš lep! | Mala je, ali baš lepa! | U malim kafićima.
 s listen: Baba je napravila kolačiće. = Granny's made biscuits.
 s type-en: Imam poklončić za tebe. = I have a little present for you / I've got a little present for you / I have a little gift for you
 match: kućica = little house; gradić = small town; stančić = small flat; poklončić = little present
@@ -122,7 +122,7 @@ s listen: Sunce moje, kako si? = My sunshine, how are you?
 s pick: Srećo, jesi li gladan? = Darling, are you hungry?
 s type: Gde si, dušo? = Where are you, darling?
 s tiles-en: Mila moja, sve će biti u redu. = My dear, everything's going to be all right.
-say una: Volim te, srećo. = I love you, darling. -> I ja tebe, ljubavi! | I ja ti, ljubavi! | Sreća.
+say una: Volim te, srećo. = I love you, darling. -> I ja tebe, ljubavi! | I ja ti, ljubavi! | Mali je, ali baš lep!
 s listen: Kako ti je nadimak? = What's your nickname?
 s type-en: Gde si, dušo? = Where are you, darling? / Where are you, honey? / Where are you, sweetheart?
 match: srećo = darling!; mili = dear (m); mila = dear (f); nadimak = nickname
@@ -134,7 +134,7 @@ s listen: Spavaj, pile moje. = Sleep, my little one.
 s pick: Vidi, maca! = Look, a kitty!
 s type: Vidi, maca! = Look, a kitty!
 s tiles-en: Dođi, zlato, supica je gotova! = Come here, sweetie, the soup's ready!
-say una: Ne spava mi beba. = The baby won't sleep. -> Umorna je, zlato moje. | Umoran je, zlato moja. | Beba.
+say una: Ne spava mi beba. = The baby won't sleep. -> Umorna je, zlato moje. | Umoran je, zlato moja. | Mali je, ali baš lep!
 s listen: Gde je maca? Ispod stola! = Where's the kitty? Under the table!
 s type-en: Vidi, maca! = Look, a kitty! / Look, a cat! / Look, kitty!
 match: pile = chick, sweetie; maca = kitty; kolačiće = biscuits (object); zlato = gold, darling
@@ -146,7 +146,7 @@ s listen: Jedi, sine, jedi, zlato! = Eat, dear, eat, sweetheart!
 s pick: Bakice, supica je odlična! = Granny, the soup's excellent!
 s type: Kako si, bakice? = How are you, Granny?
 s tiles-en: Mili moj, zašto ne jedeš? = My dear boy, why aren't you eating?
-say duda: Kad ćeš da mi dođeš, zlato? = When are you coming to see me, sweetheart? -> U nedelju, bakice! | U nedelju, zlato! | Baba.
+say duda: Kad ćeš da mi dođeš, zlato? = When are you coming to see me, sweetheart? -> U nedelju, bakice! | U nedelju, zlato! | Ispod mašine.
 s listen: Ponesi kolačiće za put. = Take some biscuits for the road.
 s type-en: Kako si, bakice? = How are you, Granny? / How are you, Grandma?
 match: bakice = granny! (warm); mili = dear (m); supica = soup (nice); kolačiće = biscuits (object)
@@ -158,7 +158,7 @@ s listen: Samo minutić, molim Vas! = Just a minute, please!
 s pick: Nemoj da kažeš "dušo" na poslu! = Don't say "darling" at work!
 s type: Samo minutić! = Just a minute!
 s tiles-en: Nije problemčić, nego problem! = It's not a little problem, it's a problem!
-say majstor: Imamo mali problemčić. = We've got a little problem. -> Koliko košta taj problemčić? | Koliko košta ta problemčić? | Majstor.
+say majstor: Imamo mali problemčić. = We've got a little problem. -> Koliko košta taj problemčić? | Koliko košta ta problemčić? | Mali je, ali baš lep!
 s listen: Marko ima smešan nadimak. = Marko's got a funny nickname.
 s type-en: Samo minutić! = Just a minute! / Just a moment! / One minute!
 match: minutić = just a minute; problemčić = little problem; nadimak = nickname; gradić = small town

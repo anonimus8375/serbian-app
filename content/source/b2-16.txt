@@ -125,8 +125,8 @@ you: Dobro, ubedio si me! Ali hoću malog konja. = All right, you've convinced m
 qe: What does Alberto need for the rafting? -> A helmet, a life jacket and a paddle | A parachute, warm gloves and good luck | Boots, a hat and a map
 qe: What is Una going to do? -> A parachute jump | Horse riding | Nothing, she's staying home
 qe: How does Marko finally convince Alberto? -> Una's going too, and she's brave | He promises him a good lunch by the river | It's free, and there's no danger at all
-say marko: Hajde na rafting! = Come rafting! -> Nema šanse, bojim se! | Nema šanse, bojiš se! | Voda.
-say una: Bojim se da skočim. = I'm afraid to jump. -> Veruj mi, uživaćeš! | Veruj mene, uživaćeš! | Skok.
+say marko: Hajde na rafting! = Come rafting! -> Nema šanse, bojim se! | Nema šanse, bojiš se! | Ona koja ide do reke.
+say una: Bojim se da skočim. = I'm afraid to jump. -> Veruj mi, uživaćeš! | Veruj mene, uživaćeš! | Nas četvoro, molim.
 fill: Una će skočiti ___ . = Una's going to do a parachute jump. -> padobranom | padobran | sa padobran
 hint: instrumental-means
 match: konj = horse; magarac = donkey; kaciga = helmet; veslo = paddle; padobran = parachute; prsluk = vest
@@ -138,7 +138,7 @@ s listen: Veruj mi na reč. = Take my word for it.
 s pick: Šta imaš da izgubiš? = What have you got to lose?
 s type: Veruj mi! = Trust me!
 s tiles-en: Rafting je najbolji doživljaj na Zlataru. = Rafting's the best experience on Zlatar.
-say jelena: Je l' vredi ići na Zlatar? = Is it worth going to Zlatar? -> Veruj mi na reč, vredi! | Veruj mi na reč, ne znam! | Planina.
+say jelena: Je l' vredi ići na Zlatar? = Is it worth going to Zlatar? -> Veruj mi na reč, vredi! | Veruj mi na reč, ne znam! | O svojim komšijama.
 s listen: Uživaćeš, obećavam ti. = You'll enjoy it, I promise you.
 s type-en: Šta imaš da izgubiš? = What have you got to lose? / What do you have to lose?
 match: veruj mi = trust me; veruj mi na reč = take my word for it; uživaćeš = you'll enjoy it; doživljaj = experience; rafting = rafting
@@ -150,7 +150,7 @@ s listen: Dođi kod nas bar jednom! = Come to our place just once!
 s pick: Probaj bar jednom, pa onda pričaj. = Try it once, and then talk.
 s type: Probaj bar jednom! = Try it just once!
 s tiles-en: Zamisli kakav će to biti doživljaj! = Imagine what an experience it'll be!
-say ana: Ne volim rakiju. = I don't like rakija. -> Daj, probaj bar jednom! | Dam, probaj bar jednom! | Rakija.
+say ana: Ne volim rakiju. = I don't like rakija. -> Daj, probaj bar jednom! | Dam, probaj bar jednom! | Ja sam zadužen za njega.
 s listen: Zamisli da živimo na moru! = Imagine we lived at the seaside!
 s type-en: Daj, probaj bar jednom. = Come on, try it just once / Come on, try it at least once / Come on, just try it once
 match: bar jednom = just once; zamisli = imagine!; šta imaš da izgubiš = what have you got to lose; jahanje = horse riding; jahao = rode (m)
@@ -162,7 +162,7 @@ s listen: Deda je išao u školu na konju. = Grandad went to school on horseback
 s pick: Idemo autobusom ili vozom? = Are we going by bus or by train?
 s type: Idem u Niš vozom. = I'm going to Niš by train.
 s tiles-en: Drži veslo ovako. = Hold the paddle like this.
-say una: Kako idemo na Zlatar? = How are we going to Zlatar? -> Mojim kolima! | Sa moja kola! | Planina.
+say una: Kako idemo na Zlatar? = How are we going to Zlatar? -> Mojim kolima! | Sa moja kola! | Tobože u biblioteci!
 s listen: Instruktor kaže: stavite kacigu! = The instructor says: put on your helmet!
 s type-en: Idem u Niš vozom. = I'm going to Niš by train / I go to Niš by train / I'm taking the train to Niš
 match: padobranom = with a parachute; konju = horse (location); konja = horse (object); instruktor = instructor; kacigu = helmet (object)
@@ -174,7 +174,7 @@ s listen: Ruku na srce, ja sam kukavica. = To be honest, I'm a coward.
 s pick: Nisam kukavica, samo sam pametan. = I'm not a coward, I'm just clever.
 s type: Nema šanse! = No way!
 s tiles-en: Boli me rame, ne mogu na rafting. = My shoulder hurts, I can't go rafting.
-say marko: Skoči u vodu, nije hladna! = Jump into the water, it isn't cold! -> Nema šanse, kume! | Nema ne, kume! | Voda.
+say marko: Skoči u vodu, nije hladna! = Jump into the water, it isn't cold! -> Nema šanse, kume! | Nema ne, kume! | Mojim kolima!
 s listen: Lakat me boli od jutros. = My elbow's been hurting since this morning.
 s type-en: Nema šanse! = No way! / No chance! / Not a chance!
 match: nema šanse = no way; visine = height (genitive); kukavica = coward; rame = shoulder; lakat = elbow
@@ -186,7 +186,7 @@ s listen: Ti si hrabra, možeš ti to! = You're brave, you can do it!
 s pick: Prvi skok je uvek težak. = The first jump's always hard.
 s type: Možeš ti to! = You can do it!
 s tiles-en: To je čist adrenalin! = It's pure adrenaline!
-say una: Ne mogu, bojim se… = I can't, I'm scared… -> Možeš ti to, ja sam tu! | Mogu ti to, ja si tu! | Strah.
+say una: Ne mogu, bojim se… = I can't, I'm scared… -> Možeš ti to, ja sam tu! | Mogu ti to, ja si tu! | Naručio sam ti nešto.
 s listen: Samo skoči i ne gledaj dole. = Just jump and don't look down.
 s type-en: Možeš ti to! = You can do it! / You can do this!
 match: hrabar = brave (m); hrabra = brave (f); skok = jump; skoči = jump!; skočio = jumped (m)
@@ -198,7 +198,7 @@ s listen: Nije lako ubediti Unu. = It isn't easy to convince Una.
 s pick: Ubedio sam Nenada da ide kod lekara. = I convinced Nenad to go to the doctor.
 s type: Ubedio si me! = You've convinced me!
 s tiles-en: Neću da skočim, ni za milion evra! = I won't jump, not even for a million euros!
-say marko: I, šta kažeš? = So, what do you say? -> Dobro, ubedio si me! | Dobro, ubediti si me! | Šta.
+say marko: I, šta kažeš? = So, what do you say? -> Dobro, ubedio si me! | Dobro, ubediti si me! | Kaže da će ih vratiti sutra.
 s listen: Veruj mi, posle ćeš mi reći hvala. = Trust me, you'll thank me later.
 s type-en: Dobro, ubedio si me. = All right, you've convinced me / OK, you've convinced me / Fine, you convinced me / OK, you convinced me
 match: ubedio = convinced (m); ubediti = convince; ruku na srce = to be honest; adrenalin = adrenaline; prsluk = life jacket

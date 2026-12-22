@@ -146,8 +146,8 @@ vesna: Promaja?! To je još gore! = A draught?! That's even worse!
 qe: What does Vesna think Alberto bought? -> A villa | A car | The building
 qe: Where did she get the story? -> From her hairdresser, who got it from Miloš | From Una, who was there and saw everything | From a news site, with photos
 qe: What frightens Vesna most at the end? -> The draught | The ghost | The move
-say vesna: Je l' istina da se selite? = Is it true you're moving? -> Koliko ja znam, ne! | Koliko ja znaš, ne! | Stan.
-say marko: Priča se da si novi direktor! = They say you're the new manager! -> Ne veruj svemu što čuješ! | Ne veruj sve što čuješ! | Posao.
+say vesna: Je l' istina da se selite? = Is it true you're moving? -> Koliko ja znam, ne! | Koliko ja znaš, ne! | Izgrađena je pre rata, valjda.
+say marko: Priča se da si novi direktor! = They say you're the new manager! -> Ne veruj svemu što čuješ! | Ne veruj sve što čuješ! | Sa njim, sa starim drugom.
 fill: Priča ___ da se zgrada prodaje. = They say the building's being sold. -> se | si | ga
 hint: rumours
 match: duh = ghost; tavan = attic; promaja = draught; izvor = source; vila = fairy; veštica = witch
@@ -159,7 +159,7 @@ s listen: Smatra se da je to najbolja kafana u gradu. = It's considered the best
 s pick: Priča se svašta. = People say all sorts of things.
 s type: Priča se da se sele. = They say they're moving.
 s tiles-en: Kaže se da mačka ima devet života. = They say a cat has nine lives.
-say ana: Šta je novo u firmi? = What's new at the company? -> Priča se da dolazi novi direktor. | Pričaju se da dolazi novi direktor. | Firma.
+say ana: Šta je novo u firmi? = What's new at the company? -> Priča se da dolazi novi direktor. | Pričaju se da dolazi novi direktor. | Kasnije, još sam u kancelariji.
 s listen: Smatra se da promaja nije zdrava. = A draught is considered unhealthy.
 s type-en: Priča se da se sele. = They say they're moving / There's talk that they're moving / Rumour has it that they're moving / Rumour has it they're moving
 match: priča se = they say; smatra se = it's considered; navodno = allegedly; tobože = supposedly (I don't believe it); vest = piece of news
@@ -171,7 +171,7 @@ s listen: Navodno će sutra padati sneg. = Supposedly it's going to snow tomorro
 s pick: Tobože uči, a gleda film. = He's supposedly studying, and he's watching a film.
 s type: Navodno je bolestan. = He's supposedly ill.
 s tiles-en: Tobože ga boli glava, a ide na žurku. = He supposedly has a headache, yet he's going to a party.
-say una: Gde je Tara? = Where's Tara? -> Tobože u biblioteci! | Tobože u biblioteka! | Tara.
+say una: Gde je Tara? = Where's Tara? -> Tobože u biblioteci! | Tobože u biblioteka! | Kad god hoćete, baba!
 s listen: Krađa je bila navodno noću. = The theft was allegedly at night.
 s type-en: Navodno je bolestan. = He's supposedly ill / He's allegedly ill / Supposedly he's ill / Apparently he's ill / He's supposedly sick
 match: krađa = theft; izmišljotina = made-up story; izmišljotine = made-up stories; lažna = fake (f); širi = spreads
@@ -183,7 +183,7 @@ s listen: Ko ti je to rekao? = Who told you that?
 s pick: Koliko ja znam, ne. = Not as far as I know.
 s type: Je l' istina? = Is it true?
 s tiles-en: To je čista izmišljotina! = That's a complete fabrication!
-say jelena: Je l' istina da imaš vilu? = Is it true you have a villa? -> Izmišljotina! Imam samo podrum. | Izmišljotine! Imaš samo podrum. | Vila.
+say jelena: Je l' istina da imaš vilu? = Is it true you have a villa? -> Izmišljotina! Imam samo podrum. | Izmišljotine! Imaš samo podrum. | Kod nas se ljubi dva puta.
 s listen: Veruješ li ti u to? = Do you believe that?
 s type-en: Je l' istina da se seliš? = Is it true you're moving? / Is it true that you're moving?
 match: veruješ = you believe; veruje = believes; veruj = believe!; proverio = checked (m); proveriti = check
@@ -195,7 +195,7 @@ s listen: Baba veruje u vile. = Granny believes in fairies.
 s pick: Nisam sujeveran, ali ipak pazim. = I'm not superstitious, but I'm careful anyway.
 s type: Duhovi ne postoje! = Ghosts don't exist!
 s tiles-en: Čudovište ispod kreveta je bila mačka! = The monster under the bed was the cat!
-say duda: Zatvori prozor, sine, promaja je! = Close the window, dear, there's a draught! -> Evo, baba, zatvaram. | Evo, baba, zatvori. | Prozor.
+say duda: Zatvori prozor, sine, promaja je! = Close the window, dear, there's a draught! -> Evo, baba, zatvaram. | Evo, baba, zatvori. | Povuci ovde, polako.
 s listen: Kucni u drvo! = Knock on wood!
 s type-en: Duhovi ne postoje! = Ghosts don't exist! / There are no such things as ghosts! / There's no such thing as ghosts!
 match: čudovište = monster; duhovi = ghosts; veštice = witches; sujeveran = superstitious (m); sujeverna = superstitious (f)
@@ -207,7 +207,7 @@ s listen: Koji je tvoj izvor? = What's your source?
 s pick: Proverio sam, nije istina. = I've checked, it isn't true.
 s type: Proveri izvor. = Check the source.
 s tiles-en: To sam čuo iz dobrog izvora. = I heard that from a good source.
-say una: Kažu da je most srušen! = They say the bridge has been destroyed! -> Čekaj, prvo proveri! | Čekaj, prvo proverio! | Most.
+say una: Kažu da je most srušen! = They say the bridge has been destroyed! -> Čekaj, prvo proveri! | Čekaj, prvo proverio! | Pritisni dugme i čekaj.
 s listen: Moraš sve proveriti dva puta. = You have to check everything twice.
 s type-en: Proveri izvor. = Check the source
 match: izvora = source (genitive); proveri = check!; portala = news site (genitive); pečat = stamp, seal; kuca = knocks
@@ -219,7 +219,7 @@ s listen: Vest se širi brže od vatre. = News spreads faster than fire.
 s pick: Čitam samo dva portala. = I only read two news sites.
 s type: Ne veruj svemu! = Don't believe everything!
 s tiles-en: Ovaj portal piše same izmišljotine. = This news site writes nothing but made-up stories.
-say zoran: Piše da je kafa sad zabranjena! = It says coffee's been banned! -> Ma daj, to je lažna vest! | Ma daj, to su lažna vest! | Kafa.
+say zoran: Piše da je kafa sad zabranjena! = It says coffee's been banned! -> Ma daj, to je lažna vest! | Ma daj, to su lažna vest! | Lepo. Ceo dan napolju!
 s listen: Ovaj pečat nije pravi. = This stamp isn't genuine.
 s type-en: To je lažna vest. = That's fake news / That's a fake news story / That is fake news / It's fake news
 match: lažne = fake (f pl.); portal = news site; tavanu = attic (location); promaje = draught (genitive); duha = ghost (object)

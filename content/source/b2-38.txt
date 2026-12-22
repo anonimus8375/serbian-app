@@ -127,8 +127,8 @@ stefan: Ja! Mogu li da idem u Grčku? = Me! Can I go to Greece?
 qe: What's happened to sales? -> They've gone up twenty percent | They've fallen by twelve percent | They haven't changed since last year
 qe: What does the projector show? -> A photo of a beach | The table | A video of a dog
 qe: What do they need? -> One more person | A new projector | More fish
-say direktorka: Prelazimo na drugu tačku. Pitanja? = We're moving on to the second item. Questions? -> Ako mogu da dodam nešto o prvoj… | Reč imate Vi nešto o prvoj… | Tačka.
-say stefan: …i onda smo išli na plažu, a riba… = …and then we went to the beach, and the fish… -> Da se vratimo na temu! | Reč imate Vi, riba! | Riba.
+say direktorka: Prelazimo na drugu tačku. Pitanja? = We're moving on to the second item. Questions? -> Ako mogu da dodam nešto o prvoj… | Reč imate Vi nešto o prvoj… | Na Vi, dok ona ne predloži "ti".
+say stefan: …i onda smo išli na plažu, a riba… = …and then we went to the beach, and the fish… -> Da se vratimo na temu! | Reč imate Vi, riba! | Princeza! Zmaj samo hoće da jede.
 fill: Prodaja je porasla ___ deset procenata. = Sales have gone up by ten percent. -> za | na | od
 hint: formal-disagreement
 match: dnevni red = agenda; zapisnik = minutes (of a meeting); projektor = projector; brojke = figures; tabla = board; sala = meeting room
@@ -140,7 +140,7 @@ s listen: Dobar dan svima, možemo li da počnemo? = Hello, everyone, can we sta
 s pick: Ko piše zapisnik danas? = Who's taking the minutes today?
 s type: Reč imate Vi. = You have the floor.
 s tiles-en: Dnevni red je na tabli. = The agenda's on the board.
-say stefan: Gde je sastanak? = Where's the meeting? -> U velikoj sali, u deset. | U velika sala, u deset. | Sat.
+say stefan: Gde je sastanak? = Where's the meeting? -> U velikoj sali, u deset. | U velika sala, u deset. | Najkasnije do srede.
 s listen: Dnevni red je kratak. = The agenda's short.
 s type-en: Prelazimo na prvu tačku. = We're moving on to the first item / Let's move on to the first item / We're moving on to the first point
 match: dnevni red = agenda; prva tačka = the first item; reč imate Vi = you have the floor; prelazimo na = we're moving on to; sali = meeting room (location); tabli = board (location)
@@ -152,7 +152,7 @@ s listen: Prodaja je porasla za deset procenata. = Sales have gone up by ten per
 s pick: Prodaja je pala za pet procenata. = Sales have fallen by five percent.
 s type: Prodaja je porasla. = Sales have gone up.
 s tiles-en: Kao što vidite u tabeli, brojke su dobre. = As you can see in the table, the figures are good.
-say direktorka: Kakve su brojke za maj? = What are the figures for May like? -> Dobre: prodaja je porasla. | Dobre: prodaja je pao. | Maj.
+say direktorka: Kakve su brojke za maj? = What are the figures for May like? -> Dobre: prodaja je porasla. | Dobre: prodaja je pao. | Pametna, i uvek kasni.
 s listen: Sto procenata si siguran? = Are you a hundred percent sure?
 s type-en: Želim da vam predstavim rezultate. = I'd like to present the results to you / I want to present the results to you / I'd like to present the results
 match: predstavim = (that) I present; rezultate = results (object); porasla = went up (f); pala za = fell by; procenat = percent; procenata = percent (genitive plural)
@@ -164,7 +164,7 @@ s listen: Izvinite, imam jedno pitanje. = Excuse me, I have a question.
 s pick: Skrenuli smo s teme. = We've got off the point.
 s type: Ako mogu da dodam nešto… = If I may add something…
 s tiles-en: Da se vratimo na temu, molim vas. = Let's get back to the point, please.
-say direktorka: Ima li neko pitanja? = Does anybody have questions? -> Ako mogu da pitam: ko je zadužen za Milano? | Ako može da pitam: ko je zadužen za Milano? | Pitanje.
+say direktorka: Ima li neko pitanja? = Does anybody have questions? -> Ako mogu da pitam: ko je zadužen za Milano? | Ako može da pitam: ko je zadužen za Milano? | Na Vi, dok ona ne predloži "ti".
 s listen: Skrenuli smo s teme, a sat ide. = We've got off the point, and the clock's ticking.
 s type-en: Da se vratimo na temu. = Let's get back to the point / Let's get back to the topic / Let's return to the topic
 match: ako mogu da dodam = if I may add; da se vratimo na temu = let's get back to the point; skrenuli smo s teme = we've got off the point; predstavi = introduce!; brojkama = figures (location)
@@ -176,7 +176,7 @@ s listen: Saglasan sam sa predlogom. = I agree with the proposal.
 s pick: Nismo svi saglasni. = We don't all agree.
 s type: Uz dužno poštovanje, ne slažem se. = With all due respect, I don't agree.
 s tiles-en: Hajde da vidimo šta je za, a šta protiv. = Let's see what's for and what's against.
-say stefan: Predlažem sastanke svakog jutra u sedam! = I propose meetings every morning at seven! -> Uz dužno poštovanje, ja sam protiv. | Uz dužno poštovanje, ja sam za i protiv. | Jutro.
+say stefan: Predlažem sastanke svakog jutra u sedam! = I propose meetings every morning at seven! -> Uz dužno poštovanje, ja sam protiv. | Uz dužno poštovanje, ja sam za i protiv. | Na Vi, dok ona ne predloži "ti".
 s listen: Svaki predlog ima za i protiv. = Every proposal has its pros and cons.
 s type-en: Saglasan sam. = I agree / I'm in agreement
 match: uz dužno poštovanje = with all due respect; saglasan = in agreement (m); saglasna = in agreement (f); saglasni = in agreement (plural); protiv = against; za i protiv = pros and cons
@@ -188,7 +188,7 @@ s listen: Ukratko: brojke su dobre, a kafa loša. = In short: the figures are go
 s pick: Da rezimiramo pre pauze. = Let's sum up before the break.
 s type: Da rezimiramo. = Let's sum up.
 s tiles-en: Glasamo: ko je za, a ko protiv? = We're voting: who's for, and who's against?
-say direktorka: Možemo li da završimo? = Can we finish? -> Samo da rezimiramo: svi smo saglasni. | Samo da rezimiramo: svi smo saglasan. | Kraj.
+say direktorka: Možemo li da završimo? = Can we finish? -> Samo da rezimiramo: svi smo saglasni. | Samo da rezimiramo: svi smo saglasan. | Princeza! Zmaj samo hoće da jede.
 s listen: Pošalji svima zapisnik. = Send everybody the minutes.
 s type-en: Da rezimiramo. = Let's sum up / Let's summarise / Let's summarize / To sum up
 match: da rezimiramo = let's sum up; glasamo = we vote; zapisnik = minutes; zadatke = tasks (object); zaduženi = in charge (plural)
@@ -200,7 +200,7 @@ s listen: Ko je zadužen za projektor? = Who's in charge of the projector?
 s pick: Svako ima svoje zadatke. = Everybody has their own tasks.
 s type: Koji je sledeći korak? = What's the next step?
 s tiles-en: Sledeći korak je razgovor sa bankom. = The next step is talking to the bank.
-say direktorka: Vi ste zaduženi za izveštaj. = You're in charge of the report. -> Važi. Do kad treba? | Važi. Od kad ste? | Izveštaj.
+say direktorka: Vi ste zaduženi za izveštaj. = You're in charge of the report. -> Važi. Do kad treba? | Važi. Od kad ste? | Bio jednom jedan car…
 s listen: Do cilja imamo još dva koraka. = We have two more steps to the goal.
 s type-en: Koji je sledeći korak? = What's the next step? / What is the next step?
 match: sledeći korak = next step; koraka = steps (genitive); zadatke = tasks (object); projektor = projector; prva tačka = the first item

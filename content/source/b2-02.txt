@@ -117,8 +117,8 @@ you: Zbog toga što prvi put stvarno imam šta da izgubim. = Because for the fir
 qe: What is the offer? -> A year in Milan | A new flat | A trip with Stefan
 qe: Why did they choose Alberto? -> He speaks both languages | He's the cheapest of all | He asked the boss for it
 qe: Why does Alberto have doubts? -> He has something to lose | He doesn't like Milan | The salary's lower
-say stefan: Zašto ne želiš da ideš? = Why don't you want to go? -> Zato što sam se navikao na Beograd. | Jer zato navikao sam se na Beograd. | Milano.
-say direktorka: Šta mislite o ponudi? = What do you think about the offer? -> Moram da razmislim, s obzirom na to da imam devojku. | Moram da razmislim, s obzirom na devojka. | Ponuda.
+say stefan: Zašto ne želiš da ideš? = Why don't you want to go? -> Zato što sam se navikao na Beograd. | Jer zato navikao sam se na Beograd. | Ne navijam ni za koga.
+say direktorka: Šta mislite o ponudi? = What do you think about the offer? -> Moram da razmislim, s obzirom na to da imam devojku. | Moram da razmislim, s obzirom na devojka. | Zato što imate dobar tim i zanimljiv posao.
 fill: ___ si već tu, pomozi mi. = Since you're already here, help me. -> Pošto | Zbog | Zato
 hint: because
 match: ponuda = offer; izazov = challenge; sigurnost = security; razvoj = development; posledice = consequences; opravdanje = excuse
@@ -130,7 +130,7 @@ s listen: Zašto kasniš? Zato što nema autobusa! = Why are you late? Because t
 s pick: To nije opravdanje! = That's no excuse!
 s type: Ostajem jer te volim. = I'm staying because I love you.
 s tiles-en: Živim u inostranstvu već pet godina. = I've lived abroad for five years.
-say una: Zašto ćutiš? = Why are you so quiet? -> Zato što razmišljam o ponudi. | Jer razmišljaš o ponudi. | Ponuda.
+say una: Zašto ćutiš? = Why are you so quiet? -> Zato što razmišljam o ponudi. | Jer razmišljaš o ponudi. | Uprkos kiši, super!
 s listen: Volim ovaj posao jer je svaki dan novi izazov. = I love this job because every day's a new challenge.
 s type-en: Ostajem jer volim ovaj grad. = I'm staying because I love this city / I'm staying because I love this town / I'm staying because I like this city
 match: opravdanje = excuse; inostranstvu = abroad (location); inostranstvo = abroad (going there); izazov = challenge
@@ -142,7 +142,7 @@ s listen: Pošto sutra ne radim, spavaću do deset. = Since I'm not working tomo
 s pick: Budući da je ponuda dobra, prihvatio sam. = Given that the offer's good, I accepted.
 s type: Pošto si već tu, sedi. = Since you're already here, sit down.
 s tiles-en: Pošto nema sumnje, potpišite ovde. = Since there's no doubt, sign here.
-say ana: Zar ne ideš na trening? = Aren't you going to training? -> Ne, pošto me boli noga. | Ne, pošto boli me noga. | Trening.
+say ana: Zar ne ideš na trening? = Aren't you going to training? -> Ne, pošto me boli noga. | Ne, pošto boli me noga. | Uprkos kiši, super!
 s listen: Ponudili su mi posao u inostranstvu. = They've offered me a job abroad.
 s type-en: Pošto si već tu, pomozi mi. = Since you're already here, help me / Since you're here already, help me / As you're already here, help me
 match: pošto = since, as; budući da = given that; sumnja = doubt; prihvatio = accepted (m); ponudili = offered (pl.)
@@ -154,7 +154,7 @@ s listen: S obzirom na cenu, hotel je odličan. = Considering the price, the hot
 s pick: Moraš da znaš posledice. = You have to know the consequences.
 s type: S obzirom na cenu, dobro je. = Considering the price, it's good.
 s tiles-en: S obzirom na to da si novi, radiš odlično. = Considering that you're new, you're doing very well.
-say stefan: Je l' to dobra ponuda? = Is it a good offer? -> Jeste, s obzirom na platu. | Jeste, s obzirom na plata. | Plata.
+say stefan: Je l' to dobra ponuda? = Is it a good offer? -> Jeste, s obzirom na platu. | Jeste, s obzirom na plata. | Ja! Biće to dobra godina.
 s listen: Zbog posla sam se navikao da ustajem rano. = Because of work I've got used to getting up early.
 s type-en: S obzirom na cenu, dobro je. = Considering the price, it's good / Considering the price, it's fine / For the price, it's good
 match: s obzirom na = considering; ponudu = offer (object); navikao = got used to (m); posledice = consequences
@@ -166,7 +166,7 @@ s listen: Prve godine sam imao nostalgiju. = The first year I was homesick.
 s pick: Trebalo mi je vreme da se naviknem. = I needed time to get used to it.
 s type: Navikao sam se na buku. = I've got used to the noise.
 s tiles-en: Nisam hteo da odustanem, zbog toga što sam obećao Uni. = I didn't want to give up, because I'd promised Una.
-say jelena: Je l' ti bilo teško na početku? = Was it hard for you at the start? -> Jeste, zbog jezika. | Jeste, zbog jezik. | Teško.
+say jelena: Je l' ti bilo teško na početku? = Was it hard for you at the start? -> Jeste, zbog jezika. | Jeste, zbog jezik. | Uprkos kiši, super!
 s listen: Kad me uhvati nostalgija, zovem mamu. = When I get homesick, I call my mum.
 s type-en: Navikao sam se na buku. = I've got used to the noise / I got used to the noise / I've gotten used to the noise
 match: nostalgija = homesickness; naviknem = I get used to; inostranstvo = abroad (going there); zbog toga što = because
@@ -178,7 +178,7 @@ s listen: Želim sigurnost, a ne samo platu. = I want security, not just a salar
 s pick: Razvoj je važan, ali i porodica je važna. = Development matters, but family matters too.
 s type: Prihvatio sam ponudu. = I accepted the offer.
 s tiles-en: Ako prihvatiš, ideš sam. = If you accept, you're going alone.
-say direktorka: Zašto ne želite taj posao? = Why don't you want that job? -> Iskreno rečeno, ovde sam srećan. | Iskreno rečeno, ovde sam srećna. | Posao.
+say direktorka: Zašto ne želite taj posao? = Why don't you want that job? -> Iskreno rečeno, ovde sam srećan. | Iskreno rečeno, ovde sam srećna. | Niko osim Une.
 s listen: To je logično, ali nije lako. = It makes sense, but it isn't easy.
 s type-en: Prihvatio sam ponudu. = I accepted the offer / I've accepted the offer
 match: prihvatim = I accept; prihvatio = accepted (m); razvoj = development; sigurnost = security; logično = logical
@@ -190,7 +190,7 @@ s listen: Umoran si? Baš zato treba da ideš na more! = You're tired? That's ex
 s pick: Bojiš se? Baš zato probaj! = You're scared? That's exactly why you should try!
 s type: Baš zato! = That's exactly why!
 s tiles-en: Znam da imaš sumnje, i to je razumljivo. = I know you have doubts, and that's understandable.
-say una: Ali Milano je daleko… = But Milan's far away… -> Baš zato imam sumnje. | Baš zato imaš sumnja. | Milano.
+say una: Ali Milano je daleko… = But Milan's far away… -> Baš zato imam sumnje. | Baš zato imaš sumnja. | Mali je, ali baš lep!
 s listen: Odluči do petka. = Decide by Friday.
 s type-en: To je samo opravdanje. = That's just an excuse / It's just an excuse / That's only an excuse
 match: baš zato = that's exactly why; razumljivo = understandable; sumnje = doubts; odustati = give up; iskreno rečeno = to be honest

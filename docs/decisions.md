@@ -366,3 +366,24 @@ Asked for by Alberto, after Duolingo's lessons within lessons: a word seen once 
   scrolling hitch. Each unit has its height set in advance (`PATH` in `LearnScreen.tsx`), so nothing moves.
 - **Tappable words are inline text**, not buttons, so a long phrase wraps like normal text on a small phone.
 - Lessons, answer checking, reviews, saved progress and audio are unchanged.
+
+## Harder, fairer exercises and gentler new words (22 December 2026)
+
+Asked for by Alberto. Scoring, unlocking, saved progress and the JSON schema are unchanged.
+
+- **Near misses are made by the app** (`src/engine/nearmiss.ts`, `challenge.ts`), from words already taught: other
+  forms of the same word, look-alikes, related words. They reach tiles, listening, gaps, replies and pairs.
+- **A near miss must be wrong.** No extra tile may complete another sentence the course accepts, and no wrong option may
+  be accepted. Never used: a formal, casual or slang twin, a form right for the other gender when the sentence
+  does not say, or a word that differs only by an accent. `scripts/challenge.test.ts` checks the whole course.
+- **Extra tiles:** 3 in A1, 4 in A2, 5 from B1; one more in gold rounds, one fewer when a sentence has new words, never
+  under 2. The first tile no longer gives itself away with a capital. Listening has 3 options in A1, 4 later.
+- **New words come at most 4 at a time** (`src/engine/pacing.ts`), on a "Meet the new words" card that is not scored,
+  right before the exercises that use them. Long opening dialogues are split into parts within the lesson. A
+  sentence to understand has at most one new word that was not shown first.
+- **New words are marked only when they really are new**, and after answering where marking them would give the answer away.
+- **Wrong replies are whole sentences.** 917 one-word ones ("Pasoš.") became real replies to a different question,
+  all lines from the course that Una approved and that are recorded. Each was read to be sure it does not fit.
+- **Story questions:** the right answer is no longer the longest one (246 rewritten).
+- Left as they are: the first A1 units, where the only words known are greetings, and a few long B2 openings (up to 24
+  steps), because splitting them over two lessons would change the path.

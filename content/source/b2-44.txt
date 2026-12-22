@@ -122,8 +122,8 @@ lekar: Brzo ćete se oporaviti. A kakve su to ploče bile? = You'll recover quic
 qe: How long did they wait? -> Three hours | Three weeks | Half an hour
 qe: What's the diagnosis? -> A broken finger | A broken arm | Only a bruise
 qe: What is Nenad relieved about? -> His records aren't broken | The examination is completely free | The hospital is close to home
-say lidija: Šta je rekao lekar? = What did the doctor say? -> Prst mi je slomljen. Tri nedelje gipsa. | Prst me je slomljen. Tri nedelje gipsa. | Bolnica.
-say sluzbenica: Imate li uput? = Do you have a referral? -> Imam, izvolite. I knjižica. | Imam, izvoli. I knjižica. | Red.
+say lidija: Šta je rekao lekar? = What did the doctor say? -> Prst mi je slomljen. Tri nedelje gipsa. | Prst me je slomljen. Tri nedelje gipsa. | Zato što imate dobar tim i zanimljiv posao.
+say sluzbenica: Imate li uput? = Do you have a referral? -> Imam, izvolite. I knjižica. | Imam, izvoli. I knjižica. | Dirljiva je! Ostao sam bez reči.
 fill: Treba mi uput za ___. = I need a referral to a specialist. -> specijalistu | specijalista | specijaliste
 hint: health-system
 match: uput = referral; hitna = casualty; kost = bone; nokat = nail; kičma = spine; pluća = lungs
@@ -135,7 +135,7 @@ s listen: Moja zdravstvena knjižica je kod kuće! = My health card's at home!
 s pick: Bez osiguranja se plaća sve. = Without insurance you pay for everything.
 s type: Imam osiguranje. = I have insurance.
 s tiles-en: Otišla je privatno, da ne čeka. = She went private, so as not to wait.
-say sluzbenica: Vaša zdravstvena knjižica, molim. = Your health card, please. -> Izvolite. Važi do maja. | Izvoli. Važi do maja. | Broj.
+say sluzbenica: Vaša zdravstvena knjižica, molim. = Your health card, please. -> Izvolite. Važi do maja. | Izvoli. Važi do maja. | Dobar je, ali zaplet je čudan.
 s listen: Da li moje osiguranje plaća zubara? = Does my insurance pay for the dentist?
 s type-en: Imam osiguranje. = I have insurance / I've got insurance / I'm insured
 match: osiguranje = insurance; osiguranja = insurance (genitive); zdravstvena knjižica = health card; privatno = privately; uputa = referral (genitive)
@@ -147,7 +147,7 @@ s listen: Bez uputa ne možete kod specijaliste. = Without a referral you can't 
 s pick: Specijalista za kičmu radi samo sredom. = The back specialist only works on Wednesdays.
 s type: Treba mi uput. = I need a referral.
 s tiles-en: Čekam specijalistu već dva meseca. = I've been waiting for a specialist for two months.
-say lekar: Kako mogu da pomognem? = How can I help? -> Boli me kičma, treba mi uput. | Bole me kičma, treba mi uput. | Lekar.
+say lekar: Kako mogu da pomognem? = How can I help? -> Boli me kičma, treba mi uput. | Bole me kičma, treba mi uput. | U ovu kantu, komšinice.
 s listen: Idi privatno ako nećeš da čekaš. = Go private if you don't want to wait.
 s type-en: Treba mi uput za specijalistu. = I need a referral to a specialist / I need a referral for a specialist / I need a specialist referral
 match: uput = referral; specijalista = specialist; specijalistu = specialist (object); specijaliste = specialist (genitive); kičma = spine
@@ -159,7 +159,7 @@ s listen: Operacija traje dva sata. = The operation takes two hours.
 s pick: Koliko dugo ležiš u bolnici? = How long have you been in hospital?
 s type: Operisali su ga juče. = They operated on him yesterday.
 s tiles-en: Pred operaciju se ne jede. = You don't eat before an operation.
-say ana: Kako je tvoj kolega? = How's your colleague? -> Operisali su ga, sad je bolje. | Operisali su on, sad je bolje. | Bolnica.
+say ana: Kako je tvoj kolega? = How's your colleague? -> Operisali su ga, sad je bolje. | Operisali su on, sad je bolje. | U velikoj sali, u deset.
 s listen: Sestra mi je dala injekciju. = The nurse gave me an injection.
 s type-en: Operisali su ga juče. = They operated on him yesterday / He was operated on yesterday / He had surgery yesterday
 match: operacija = operation; operaciju = operation (object); operisali su = they operated on; injekcija = injection; injekciju = injection (object); ležiš = you're lying down
@@ -171,7 +171,7 @@ s listen: Čekao sam tri sata u hitnoj. = I waited three hours in casualty.
 s pick: Hitna stiže za pet minuta. = The ambulance will be here in five minutes.
 s type: Zovi hitnu! = Call an ambulance!
 s tiles-en: Čekaonica je bila puna, a lekar jedan. = The waiting room was full, and there was only one doctor.
-say vesna: Pala sam! Ne mogu da ustanem! = I've fallen! I can't get up! -> Polako! Zovem hitnu! | Polako! Zovem hitna! | Lift.
+say vesna: Pala sam! Ne mogu da ustanem! = I've fallen! I can't get up! -> Polako! Zovem hitnu! | Polako! Zovem hitna! | Povuci ovde, polako.
 s listen: U čekaonici smo popili tri kafe. = We drank three coffees in the waiting room.
 s type-en: Zovi hitnu! = Call an ambulance! / Call the ambulance! / Call emergency!
 match: hitnu = ambulance (object); u hitnoj = in casualty; čekaonica = waiting room; čekaonici = waiting room (location); zavoj = bandage
@@ -183,7 +183,7 @@ s listen: Kad stižu nalazi? = When do the results come?
 s pick: Pluća su čista, kaže rendgen. = The lungs are clear, says the X-ray.
 s type: Nalazi su dobri. = The results are good.
 s tiles-en: Lekar još nema dijagnozu, čeka nalaze. = The doctor hasn't got a diagnosis yet, he's waiting for the results.
-say lekar: Vaš nalaz je stigao. = Your test result has arrived. -> I? Je l' dobar? | I? Je l' dobri? | Papir.
+say lekar: Vaš nalaz je stigao. = Your test result has arrived. -> I? Je l' dobar? | I? Je l' dobri? | Boli me kičma, treba mi uput.
 s listen: Dijagnoza: umoran, treba mu more! = Diagnosis: tired, he needs the seaside!
 s type-en: Nalazi su dobri. = The results are good / The test results are good / The results are fine
 match: nalaz = test result; nalazi = test results; nalaze = test results (object); dijagnoza = diagnosis; dijagnozu = diagnosis (object); rendgen = X-ray
@@ -195,7 +195,7 @@ s listen: Oporavak traje mesec dana. = Recovery takes a month.
 s pick: Dok se ne oporaviš, nema posla. = Until you recover, no work.
 s type: Ruka mi je u gipsu. = My arm is in plaster.
 s tiles-en: Kosti mi više nisu mlade! = My bones aren't young any more!
-say stefan: Šta je to na ruci? = What's that on your hand? -> Gips. Prst mi je slomljen. | Gips. Prst me je slomljen. | Posao.
+say stefan: Šta je to na ruci? = What's that on your hand? -> Gips. Prst mi je slomljen. | Gips. Prst me je slomljen. | Zbog inflacije, kažu.
 s listen: Čim se oporaviš, idemo na planinu. = As soon as you recover, we're going to the mountains.
 s type-en: Ruka mi je u gipsu. = My arm is in plaster / My arm's in plaster / My arm is in a cast / My arm's in a cast
 match: gips = plaster cast; gipsu = plaster cast (location); slomljen = broken (m); kosti = bones; oporavak = recovery; oporaviš = you recover

@@ -83,8 +83,8 @@ you: Onda dolazim sutra. Bio sam u opštini, imam strpljenja! = Then I'll come t
 qe: What's wrong with the trainers? -> They fell apart | They're too small | They're the wrong colour
 qe: What does the shop assistant offer first? -> A repair in a month | All the money back today | New trainers in another colour
 qe: What will Alberto do about the manager? -> Come back tomorrow | Write a complaint | Give up
-say prodavacica: O čemu se radi? = What's it about? -> Imam reklamaciju. Patike su se raspale. | Imam reklamacija. Patike su se raspale. | Patike.
-say prodavacica: Nažalost, ne mogu da vratim novac. = Unfortunately, I can't give you your money back. -> Onda bih hteo da razgovaram sa šefom. | Onda bih hteo da razgovaram sa šef. | Novac.
+say prodavacica: O čemu se radi? = What's it about? -> Imam reklamaciju. Patike su se raspale. | Imam reklamacija. Patike su se raspale. | Pet hiljada. A čarapa je bila moja.
+say prodavacica: Nažalost, ne mogu da vratim novac. = Unfortunately, I can't give you your money back. -> Onda bih hteo da razgovaram sa šefom. | Onda bih hteo da razgovaram sa šef. | Odlično! Direktorka je bila fina.
 fill: Želim da mi ___ novac. = I want you to give me my money back. -> vratite | vratim | vratiti
 hint: want-you-to
 match: reklamacija = complaint; garancija = guarantee; oštećen = damaged (m); nezadovoljan = dissatisfied (m); kupac = customer
@@ -96,7 +96,7 @@ s listen: Hteo bih da vratim ovu jaknu. = I'd like to return this jacket.
 s pick: Majica je oštećena. = The T-shirt's damaged.
 s type: Imam reklamaciju. = I have a complaint.
 s tiles-en: Telefon je oštećen, ne radi ekran. = The phone's damaged, the screen doesn't work.
-say prodavacica: Šta nije u redu? = What's wrong? -> Patike su se raspale. | Patike je se raspale. | Patike.
+say prodavacica: Šta nije u redu? = What's wrong? -> Patike su se raspale. | Patike je se raspale. | Do kraja dana.
 s listen: Hoćete li zamenu ili novac? = Do you want an exchange or your money back?
 s type-en: Imam reklamaciju. = I have a complaint / I'd like to make a complaint
 match: reklamaciju = complaint (object); zamenu = exchange (object); oštećena = damaged (f); raspale = fell apart (pl.)
@@ -108,7 +108,7 @@ s listen: Naručili smo ribu, a ovo je meso. = We ordered fish, and this is meat
 s pick: Supa je hladna. = The soup's cold.
 s type: Supa je hladna. = The soup's cold.
 s tiles-en: Pogrešno ste razumeli, hteo sam čaj. = You misunderstood, I wanted tea.
-say konobar: Izvolite, dve kafe! = Here you are, two coffees! -> Izvinite, naručili smo sok i pivo. | Izvinite, naručio smo sok i pivo. | Kafa.
+say konobar: Izvolite, dve kafe! = Here you are, two coffees! -> Izvinite, naručili smo sok i pivo. | Izvinite, naručio smo sok i pivo. | Sa njim, sa starim drugom.
 s listen: Izvinite, račun nije u redu. = Excuse me, the bill isn't right.
 s type-en: Nismo ovo naručili. = We didn't order this / This isn't what we ordered
 match: naručili = ordered (pl.); pogrešno = wrongly; hladna = cold (f); supa = soup
@@ -120,7 +120,7 @@ s listen: Nezadovoljan sam. = I'm not satisfied.
 s pick: Usluga nije bila dobra. = The service wasn't good.
 s type: Čekamo već sat vremena. = We've been waiting for an hour.
 s tiles-en: Ne volim da se žalim, ali supa je hladna. = I don't like complaining, but the soup's cold.
-say una: Kako je bilo u restoranu? = How was the restaurant? -> Nezadovoljan sam, čekali smo sat vremena. | Nezadovoljan si, čekali su sat vremena. | Restoran.
+say una: Kako je bilo u restoranu? = How was the restaurant? -> Nezadovoljan sam, čekali smo sat vremena. | Nezadovoljan si, čekali su sat vremena. | Kasnije, još sam u kancelariji.
 s listen: Ne žalim se, samo kažem. = I'm not complaining, I'm just saying.
 s type-en: Čekamo već sat vremena. = We've been waiting for an hour / We've been waiting an hour
 match: žalim = I complain; žalba = complaint (formal); nezadovoljan = dissatisfied (m); kupac = customer
@@ -132,7 +132,7 @@ s listen: Razumem Vas, ali ovo je pokvareno. = I understand you, but this is bro
 s pick: Znam da to nije Vaš problem, ali ovo nije u redu. = I know it isn't your problem, but this isn't right.
 s type: Ovo nije u redu. = This isn't right.
 s tiles-en: Meso je pokvareno, ne mogu ovo da jedem. = The meat's gone off, I can't eat this.
-say konobar: Je l' sve u redu? = Is everything all right? -> Izvinite, ali supa je hladna. | Izvini, ali supa je hladan. | Supa.
+say konobar: Je l' sve u redu? = Is everything all right? -> Izvinite, ali supa je hladna. | Izvini, ali supa je hladan. | Deci iz zgrade.
 s listen: Hvala, to je baš ljubazno. = Thank you, that's very kind.
 s type-en: Izvinite, ali ovo nije u redu. = Excuse me, but this isn't right / I'm sorry, but this isn't right / Excuse me, but this is not OK
 match: pokvareno = broken; oštećen = damaged (m); nije u redu = isn't right; garanciju = guarantee (object)
@@ -143,7 +143,7 @@ grammar: want-you-to
 s listen: Gde se piše žalba? = Where do I write a complaint?
 s pick: Možete li da pozovete šefa? = Can you call the manager?
 s type: Hteo bih da razgovaram sa šefom. = I'd like to speak to the manager.
-say prodavacica: Šef nije tu. = The manager isn't here. -> Kad će doći? Čekaću. | Kad ću doći? Čekam. | Šef.
+say prodavacica: Šef nije tu. = The manager isn't here. -> Kad će doći? Čekaću. | Kad ću doći? Čekam. | Deci iz zgrade.
 s listen: Kupac je uvek u pravu! = The customer's always right!
 s type-en: Hteo bih da razgovaram sa šefom. = I'd like to speak to the manager / I'd like to talk to the manager / I'd like to speak to the boss
 match: žalba = complaint (formal); kupac = customer; zamenite = replace!; vratite = give back!
@@ -154,7 +154,7 @@ grammar: want-you-to
 s listen: Garancija je dve godine. = The guarantee's two years.
 s pick: Zamenite mi patike, molim Vas. = Please replace my trainers.
 s type: Želim da mi vratite novac. = I want you to give me my money back.
-say prodavacica: Šta želite da uradimo? = What would you like us to do? -> Želim da mi vratite novac. | Želim da ti vratite novac. | Novac.
+say prodavacica: Šta želite da uradimo? = What would you like us to do? -> Želim da mi vratite novac. | Želim da ti vratite novac. | Zato što radite i u Italiji.
 s type-en: Želim da mi vratite novac. = I want you to give me my money back / I want my money back
 match: vratite = give back!; zamenite = replace!; garancija = guarantee; reklamacija = complaint
 

@@ -78,8 +78,8 @@ you: Svaka čast! Pravo čudo! = Well done! A real miracle!
 qe: What happened on Monday? -> Stefan's car broke down | Stefan met a girl on the bus | Stefan lost his keys
 qe: Where did he meet the girl? -> At the garage | On the motorway | At work
 qe: What are they doing tomorrow? -> Going out for dinner | Staying at home, resting | Fixing Stefan's car
-say stefan: Pokvario mi se auto. = My car broke down. -> Kakav baksuz! | Svaka čast! | Auto.
-say stefan: Upoznao sam jednu devojku. = I met a girl. -> Ma nemoj! Pričaj! | Kakav baksuz! Pričaj! | Devojka.
+say stefan: Pokvario mi se auto. = My car broke down. -> Kakav baksuz! | Svaka čast! | Pouzdan i duhovit.
+say stefan: Upoznao sam jednu devojku. = I met a girl. -> Ma nemoj! Pričaj! | Kakav baksuz! Pričaj! | Devojka sa kojom Una radi.
 fill: Izgubio je ključeve? ___! = He lost his keys? What bad luck! -> Kakav baksuz | Svaka čast | Sjajno
 match: baksuz = bad luck; haos = chaos; katastrofa = disaster; čudo = miracle; sjajno = brilliant
 
@@ -90,7 +90,7 @@ s listen: Ne verujem! Ozbiljno? = I don't believe it! Seriously?
 s pick: To je neverovatno! = That's incredible!
 s type: Ne verujem! = I don't believe it!
 s tiles-en: Bio sam u šoku. = I was in shock.
-say ana: Marko je naučio da kuva! = Marko's learnt to cook! -> Ma nemoj! Ne verujem! | Kakav baksuz! Ne verujem! | Kuvati.
+say ana: Marko je naučio da kuva! = Marko's learnt to cook! -> Ma nemoj! Ne verujem! | Kakav baksuz! Ne verujem! | Ja! Marko mi je dao bušilicu.
 s listen: Kakav šok! = What a shock!
 s type-en: Ma nemoj! = No way! / You don't say!
 match: šok = shock; neverovatno = incredible; neverovatan = incredible (m); bože = God
@@ -102,7 +102,7 @@ s listen: Kakav baksuz! = What bad luck!
 s pick: Bože, kakva katastrofa. = God, what a disaster.
 s type: Kakav baksuz! = What bad luck!
 s tiles-en: Žao mi je, to je užasno. = I'm sorry, that's awful.
-say jelena: Izgubila sam posao. = I've lost my job. -> Jao, baš mi je žao. | Svaka čast, baš mi je žao. | Posao.
+say jelena: Izgubila sam posao. = I've lost my job. -> Jao, baš mi je žao. | Svaka čast, baš mi je žao. | Tara nije ništa rekla, stvarno!
 s listen: Ja sam pravi baksuz! = I'm a real jinx!
 s type-en: Baš mi je žao. = I'm really sorry / I'm so sorry
 match: baksuz = bad luck; katastrofa = disaster; haos = chaos; servisu = garage (location)
@@ -114,7 +114,7 @@ s listen: Šališ se? = Are you joking?
 s pick: To je ludo! = That's crazy!
 s type: To je ludo! = That's crazy!
 s tiles-en: Ti si lud! = You're crazy!
-say tara: Položila sam sve ispite! = I've passed all my exams! -> Ne verujem! Svaka čast! | Ne verujem! Kakav baksuz! | Ispit.
+say tara: Položila sam sve ispite! = I've passed all my exams! -> Ne verujem! Svaka čast! | Ne verujem! Kakav baksuz! | Pametna je i duhovita.
 s listen: Nemoguće! = Impossible!
 s type-en: Ti si lud! = You're crazy! / You're mad!
 match: lud = crazy (m); ludo = crazy; čudo = miracle; neverovatan = incredible (m)
@@ -126,7 +126,7 @@ s listen: Kako smešno! = How funny!
 s pick: Mnogo sam se smejao. = I laughed a lot.
 s type: Kako smešno! = How funny!
 s tiles-en: Ne mogu da prestanem da se smejem. = I can't stop laughing.
-say marko: Telefon mi je pao u more! = My phone fell into the sea! -> Kakav baksuz! Ali je smešno. | Svaka čast! Ali je smešno. | More.
+say marko: Telefon mi je pao u more! = My phone fell into the sea! -> Kakav baksuz! Ali je smešno. | Svaka čast! Ali je smešno. | Niko! Samo sam te video u kafiću.
 s listen: Smejao sam se ceo dan. = I was laughing all day.
 s type-en: Kako smešno! = How funny! / That's so funny!
 match: smejao = laughed (m); sjajno = brilliant; šok = shock; lud = crazy (m)
@@ -138,7 +138,7 @@ s listen: Stvarno? Pričaj sve! = Really? Tell me everything!
 s pick: I onda? = And then?
 s type: Pa šta je bilo posle? = So what happened next?
 s tiles-en: Kako se završilo? = How did it end?
-say stefan: I onda sam je pozvao na večeru… = And then I asked her out to dinner… -> I? Šta je rekla? | I? Šta je rekao? | Večera.
+say stefan: I onda sam je pozvao na večeru… = And then I asked her out to dinner… -> I? Šta je rekla? | I? Šta je rekao? | Tara nije ništa rekla, stvarno!
 s listen: Pa? Šta ti je rekla? = So? What did she say to you?
 s type-en: I onda? = And then? / And then what?
 match: baksuz = bad luck; čudo = miracle; haos = chaos; servisu = garage (location)
@@ -150,7 +150,7 @@ s listen: Desilo mi se nešto neverovatno. = Something incredible happened to me
 s pick: Bio je to pravi haos. = It was absolute chaos.
 s type: Nećeš verovati! = You won't believe it!
 s tiles-en: Na kraju je sve bilo sjajno. = In the end everything was brilliant.
-say una: Šta ti se desilo? = What happened to you? -> Nećeš verovati: zaglavio sam se u liftu! | Ne verujem ti! | Lift.
+say una: Šta ti se desilo? = What happened to you? -> Nećeš verovati: zaglavio sam se u liftu! | Ne verujem ti! | Da bih razgovarao sa Uninim roditeljima.
 s listen: To je bilo pravo čudo. = It was a real miracle.
 s type-en: Nećeš verovati! = You won't believe it! / You won't believe this!
 match: neverovatno = incredible; sjajno = brilliant; katastrofa = disaster; ludo = crazy
@@ -174,7 +174,7 @@ roleplay: Your turn: react to Stefan's week
 + Sjajno! Srećno! -> end
 - Jao, baš mi je žao. :: Good news: *Svaka čast!*
 
-say vesna: Moja ćerka se udaje! = My daughter's getting married! -> Ma nemoj! Svaka čast! | Ma nemoj! Kakav baksuz! | Ćerka.
+say vesna: Moja ćerka se udaje! = My daughter's getting married! -> Ma nemoj! Svaka čast! | Ma nemoj! Kakav baksuz! | Liči na neku glumicu.
 s type: Bio sam u šoku. = I was in shock.
 s tiles: Kakva katastrofa! = What a disaster!
 s listen: Sve je bio jedan veliki haos. = It was all one big mess.

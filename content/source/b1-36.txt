@@ -86,7 +86,7 @@ qe: Why couldn't Tara live in the village? -> There's nothing there | It's too e
 qe: What does Duda like about the village? -> Peace, nature and clean air | The new cinema and the cafés | The traffic, because it's livelier
 qe: What's Alberto's verdict? -> The city, but the country at weekends | The village, always and in every season | He doesn't answer, he changes the subject
 say tara: Šta bi ti izabrao? = What would you choose? -> Ipak bih izabrao grad. | Ipak bi izabrao grad. | Grad, izabrala.
-say duda: Je l' lepo ovde, sine? = Is it nice here, dear? -> Jeste, vazduh je čist i ima mira. | Jeste, vazduh je čista i ima mira. | Vazduh.
+say duda: Je l' lepo ovde, sine? = Is it nice here, dear? -> Jeste, vazduh je čist i ima mira. | Jeste, vazduh je čista i ima mira. | Bilo je kasno, i sedeli smo u kafiću.
 fill: Prednost je ___ nema buke. = The advantage is that there's no noise. -> što | da | kako
 hint: advantages
 match: prednost = advantage; mana = disadvantage; vazduh = air; troškovi = costs; zagađenje = pollution
@@ -98,7 +98,7 @@ s listen: Prednost je što nema gužve. = The advantage is that there's no traff
 s pick: Selo ima svoje prednosti. = The country has its advantages.
 s type: Prednost je što je jeftino. = The advantage is that it's cheap.
 s tiles-en: Dobro je što imamo baštu. = It's good that we have a garden.
-say una: Zašto voliš naš stan? = Why do you like our flat? -> Prednost je što smo blizu centra. | Prednost je što sam blizu centar. | Stan.
+say una: Zašto voliš naš stan? = Why do you like our flat? -> Prednost je što smo blizu centra. | Prednost je što sam blizu centar. | Tara nije ništa rekla, stvarno!
 s listen: Za mene je prednost mir. = For me the advantage is the peace and quiet.
 s type-en: Prednost je što je jeftino. = The advantage is that it's cheap / The advantage is it's cheap
 match: prednost = advantage; prednosti = advantages; prirodi = nature (location); mira = peace (genitive)
@@ -110,7 +110,7 @@ s listen: Problem je što nema autobusa. = The problem is that there's no bus.
 s pick: Jedini nedostatak je buka. = The only drawback is the noise.
 s type: Mana je što je skupo. = The disadvantage is that it's expensive.
 s tiles-en: Svaki grad ima svoje mane. = Every city has its disadvantages.
-say marko: Kako vam se čini naš stan? = What do you think of our flat? -> Super, mana je što nema lifta. | Super, mana je što nema lift. | Mana.
+say marko: Kako vam se čini naš stan? = What do you think of our flat? -> Super, mana je što nema lifta. | Super, mana je što nema lift. | Preporučujem ti centar, ako voliš kafu i ljude.
 s listen: Troškovi su veliki. = The costs are high.
 s type-en: Mana je što je daleko. = The disadvantage is that it's far away / The downside is that it's far
 match: mana = disadvantage; mane = disadvantages; nedostatak = drawback; troškovi = costs
@@ -122,7 +122,7 @@ s listen: Na selu sve ide sporije. = Everything goes more slowly in the country.
 s pick: Tišina na selu je neverovatna. = The silence in the country is incredible.
 s type: Vazduh je čist. = The air's clean.
 s tiles-en: Kvalitet života je bolji na selu. = The quality of life is better in the country.
-say nenad: Šta ti najviše smeta u gradu? = What bothers you most in the city? -> Zagađenje i buka. | Tišina i vazduh. | Grad.
+say nenad: Šta ti najviše smeta u gradu? = What bothers you most in the city? -> Zagađenje i buka. | Tišina i vazduh. | Zato što spavam premalo.
 s listen: Zimi je u Beogradu veliko zagađenje. = In winter there's a lot of pollution in Belgrade.
 s type-en: Na selu je tišina. = It's quiet in the country / There's silence in the country
 match: vazduh = air; tišina = silence; zagađenje = pollution; brže = faster; kvalitet = quality
@@ -134,7 +134,7 @@ s listen: Osim toga, priroda je divna. = Besides, the countryside's lovely.
 s pick: Pre svega, restorani su bolji. = First of all, the restaurants are better.
 s type: Osim toga, vazduh je čist. = Besides, the air's clean.
 s tiles-en: Pre svega, u gradu ima posla. = First of all, there's work in the city.
-say una: Zašto baš taj stan? = Why that flat? -> Pre svega, jeftin je. Osim toga, svetao je. | Pre svega, jeftina je. Osim toga, svetla je. | Stan.
+say una: Zašto baš taj stan? = Why that flat? -> Pre svega, jeftin je. Osim toga, svetao je. | Pre svega, jeftina je. Osim toga, svetla je. | Čini mi se da je bolje da iznajmljujemo.
 s listen: Osim toga, sve prijatelje imamo ovde. = Besides, all our friends are here.
 s type-en: Osim toga, jeftino je. = Besides, it's cheap / What's more, it's cheap
 match: priroda = nature; restorani = restaurants; života = life (genitive); bolnice = hospital (genitive)
@@ -146,7 +146,7 @@ s listen: Ja mislim suprotno. = I think the opposite.
 s pick: Dobro, ali nisi me ubedio. = Fine, but you haven't convinced me.
 s type: Ja mislim suprotno. = I think the opposite.
 s tiles-en: Za mene je tišina prednost, a ne mana. = For me silence is an advantage, not a disadvantage.
-say tara: Na selu je samo dosada! = There's only boredom in the country! -> Ja mislim suprotno, meni je lepo. | Ja misliš suprotno, meni je lepo. | Dosada.
+say tara: Na selu je samo dosada! = There's only boredom in the country! -> Ja mislim suprotno, meni je lepo. | Ja misliš suprotno, meni je lepo. | Niko! Samo sam te video u kafiću.
 s listen: Una me je ubedila. = Una convinced me.
 s type-en: Nisi me ubedio. = You haven't convinced me / You didn't convince me
 match: suprotno = the opposite; ubedio = convinced (m); ubedila = convinced (f); dosada = boredom
@@ -158,7 +158,7 @@ s listen: Što se mene tiče, selo je bolje. = As far as I'm concerned, the coun
 s pick: Sve u svemu, zadovoljan sam. = All in all, I'm satisfied.
 s type: Ipak bih izabrao grad. = I'd still choose the city.
 s tiles-en: Što se mene tiče, možemo da idemo. = As far as I'm concerned, we can go.
-say duda: I, šta kažeš na kraju? = So, what's your final word? -> Sve u svemu, selo je bolje. | Sve u svemu, selo je bolja. | Kraj.
+say duda: I, šta kažeš na kraju? = So, what's your final word? -> Sve u svemu, selo je bolje. | Sve u svemu, selo je bolja. | Zato što spavam premalo.
 s listen: Sve u svemu, bio je lep dan. = All in all, it was a nice day.
 s type-en: Sve u svemu… = All in all…
 match: sve u svemu = all in all; što se mene tiče = as far as I'm concerned; suprotno = the opposite; nedostatak = drawback

@@ -88,8 +88,8 @@ una: Ti si jedini koji zna da pravi sarmu! = You're the only one who knows how t
 
 qe: Who are the two extra guests? -> Una's old school friends | Alberto's colleagues | Una's cousins
 qe: Why is Alberto cooking? -> He's the only one who can make sarma | Una can't cook and is hungry | Lidija is busy and asked him to
-say una: Koga zovemo? = Who shall we invite? -> Sve naše prijatelje! | Svi naši prijatelji je! | Koga.
-say una: Obe su drage. = Both are nice. -> Super, neka dođu obe! | Super, neka dođu oba! | Obe.
+say una: Koga zovemo? = Who shall we invite? -> Sve naše prijatelje! | Svi naši prijatelji je! | Sutra ujutru, ako može.
+say una: Obe su drage. = Both are nice. -> Super, neka dođu obe! | Super, neka dođu oba! | Stare prijatelje.
 q: “Everyone came”: -> Svi su došli. | Svako su došli. | Sve je došao.
 match: neki = some (m pl.); mnogi = many; ostali = the others; oba = both (m); jedini = the only (m)
 
@@ -113,7 +113,7 @@ s listen: Svaki dan učim srpski. = Every day I study Serbian.
 s pick: Svaka nedelja je dosadna? Ne! = Is every week boring? No!
 s type: Svako donosi nešto. = Everyone brings something.
 s tiles-en: Idemo kod babe svake nedelje. = We go to granny's every week.
-say marko: Ideš u teretanu? = Are you going to the gym? -> Svaki dan! | Svaka dan! | Svako.
+say marko: Ideš u teretanu? = Are you going to the gym? -> Svaki dan! | Svaka dan! | Stari prijatelji sa fakulteta.
 s listen: Svaka žurka kod nas je super. = Every party at ours is great.
 s type-en: Svaki dan. = Every day
 match: svaka = every (f); svake = every (f, after a preposition); svaka čast = well done!; svoje = one's own
@@ -125,7 +125,7 @@ s listen: Neke komšije su fine. = Some neighbours are nice.
 s pick: Ostali su otišli. = The others have left.
 s type: Mnogi ljudi žive u centru. = Many people live in the centre.
 s tiles-en: Ostale su u kuhinji. = The others (women) are in the kitchen.
-say una: Gde su ostali? = Where are the others? -> Otišli su kući. | Otišli je kući. | Ostali.
+say una: Gde su ostali? = Where are the others? -> Otišli su kući. | Otišli je kući. | Zbog posla.
 s listen: Neki dolaze kasnije. = Some are coming later.
 s type-en: Neki ljudi. = Some people
 match: neki ljudi = some people; neke = some (f pl.); mnogi ljudi = many people; ostale = the others (f)
@@ -162,7 +162,7 @@ s listen: Niko nije došao na vreme. = Nobody came on time.
 s pick: Svi su znali osim mene! = Everyone knew except me!
 s type: Niko ne zna kad dolaze. = Nobody knows when they're coming.
 s tiles-en: Svi ili niko! = Everyone or no one!
-say ana: Ko zna recept? = Who knows the recipe? -> Niko osim Une. | Niko osim Una. | Sve.
+say ana: Ko zna recept? = Who knows the recipe? -> Niko osim Une. | Niko osim Una. | Otišli su kući.
 s listen: Niko nije hteo da ide kući. = Nobody wanted to go home.
 s type-en: Niko nije znao. = Nobody knew / No one knew
 match: svi su došli = everyone came; svake = every (f, after a preposition); mnogi = many; neki = some
@@ -186,7 +186,7 @@ roleplay: Your turn: make the guest list with Una
 + Dobro, ja kuvam! -> end
 - Ja sam jedina. :: You're a man: *jedini*.
 
-say lidija: Koliko gostiju dolazi? = How many guests are coming? -> Svi naši prijatelji, oko petnaest. | Sve naše prijatelji, oko petnaest. | Gosti.
+say lidija: Koliko gostiju dolazi? = How many guests are coming? -> Svi naši prijatelji, oko petnaest. | Sve naše prijatelji, oko petnaest. | Stari prijatelji sa fakulteta.
 s type: Neki prijatelji ne mogu da dođu. = Some friends can't come.
 s tiles: Mnogi kažu da je Beograd lep. = Many say Belgrade is beautiful.
 s listen: Svaka čast! = Well done! (lit. every honour)

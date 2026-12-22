@@ -125,8 +125,8 @@ you: To su… začini! Sedi, čim ocedim krompir, jedemo. = It's… the spices! 
 qe: When should Alberto put the potatoes in? -> As soon as the water boils | After the meat is completely done | When Una comes home from work
 qe: How long does the soup cook? -> Until it's thick | For an hour | For ten minutes
 qe: What went wrong? -> The meat burnt | The soup's too salty | The water didn't boil
-say duda: Kad da staviš krompir? = When should you put the potatoes in? -> Čim voda proključa. | Čim će voda proključati. | Krompir.
-say una: Dolaziš? = Are you coming? -> Ne idem dok ne završim. | Ne idem dok završim. | Dolazak.
+say duda: Kad da staviš krompir? = When should you put the potatoes in? -> Čim voda proključa. | Čim će voda proključati. | Kroz park, pa prema reci.
+say una: Dolaziš? = Are you coming? -> Ne idem dok ne završim. | Ne idem dok završim. | Na kraju je sve bilo u redu.
 fill: Čekaj ___ ne dođem. = Wait until I come. -> dok | čim | kad
 hint: until
 match: lonac = pot; poklopac = lid; brašno = flour; testo = dough; dim = smoke; začini = spices
@@ -138,7 +138,7 @@ s listen: Čim voda proključa, stavi testeninu. = As soon as the water boils, p
 s pick: Čim je voda proključala, stavio sam poklopac. = As soon as the water boiled, I put the lid on.
 s type: Čim završim, idem kući. = As soon as I finish, I'm going home.
 s tiles-en: Čim je probala, rekla je: treba soli! = As soon as she tasted it, she said: it needs salt!
-say una: Kad ćeš da me zoveš? = When will you call me? -> Čim izađem s posla. | Čim ću da izađem s posla. | Telefon.
+say una: Kad ćeš da me zoveš? = When will you call me? -> Čim izađem s posla. | Čim ću da izađem s posla. | Poslao sam Vam ga mejlom.
 s listen: Čim testo bude gotovo, zovi me. = As soon as the dough's ready, call me.
 s type-en: Čim stignem, javiću ti. = As soon as I arrive, I'll let you know / I'll let you know as soon as I arrive / As soon as I get there, I'll let you know
 match: proključa = comes to the boil; lonac = pot; poklopac = lid; testo = dough; ocedi = drain!
@@ -150,7 +150,7 @@ s listen: Dok se krompir kuva, seckam luk. = While the potatoes are cooking, I c
 s pick: Dok ja seckam, ti umuti jaja. = While I chop, you beat the eggs.
 s type: Dok čekam, čitam. = While I wait, I read.
 s tiles-en: Dok si ti spavao, meso je zagorelo. = While you were asleep, the meat burnt.
-say una: Šta radiš dok ja kuvam? = What are you doing while I cook? -> Gledam i učim! | Gledam i učiš! | Kuhinja.
+say una: Šta radiš dok ja kuvam? = What are you doing while I cook? -> Gledam i učim! | Gledam i učiš! | Čim izađem s posla.
 s listen: Ne pričaj dok jedeš! = Don't talk while you're eating!
 s type-en: Dok ti kuvaš, ja perem sudove. = While you cook, I wash the dishes / While you're cooking, I'm washing the dishes / While you cook, I do the dishes
 match: seckaj = chop!; umuti = beat!; beli luk = garlic; čen = clove; kašičica = teaspoon
@@ -162,7 +162,7 @@ s listen: Čekaj dok se pita ne ispeče. = Wait until the pie's baked.
 s pick: Ostani dok ne prestane kiša. = Stay until the rain stops.
 s type: Čekaj dok ne dođem. = Wait until I come.
 s tiles-en: Sve dok ima dima, prozor je otvoren. = As long as there's smoke, the window's open.
-say duda: Je l' gotova pita, sine? = Is the pie ready, dear? -> Nije, čekam dok se ne ispeče. | Nije, čekam dok se ispeče ne. | Pita.
+say duda: Je l' gotova pita, sine? = Is the pie ready, dear? -> Nije, čekam dok se ne ispeče. | Nije, čekam dok se ispeče ne. | Tara nije ništa rekla, stvarno!
 s listen: Čorba je gusta, dodaj malo vode. = The soup's thick, add a bit of water.
 s type-en: Ne idem dok ne završim. = I'm not going until I finish / I'm not leaving until I finish / I'm not going until I'm done
 match: ispeče = bakes; gust = thick (m); gusta = thick (f); sve dok = as long as; strpljenje = patience
@@ -174,7 +174,7 @@ s listen: Otkako živim u Srbiji, jedem beli luk. = Since I've lived in Serbia, 
 s pick: Otkako radi od kuće, Una više kuva. = Since she's been working from home, Una cooks more.
 s type: Otkako te znam, srećan sam. = Since I've known you, I've been happy.
 s tiles-en: Otkako je baba ispekla prvu pitu, prošlo je sedamdeset godina. = It's been seventy years since Granny baked her first pie.
-say jelena: Jesi li dugo ovde? = Have you been here long? -> Otkako sam upoznao Unu. | Otkako sam upoznala Unu. | Dugo.
+say jelena: Jesi li dugo ovde? = Have you been here long? -> Otkako sam upoznao Unu. | Otkako sam upoznala Unu. | Prelepa je u venčanici!
 s listen: Otkako se znamo, stalno se smejemo. = Ever since we've known each other, we've been laughing all the time.
 s type-en: Otkako te znam, srećan sam. = Since I've known you, I've been happy / Ever since I've known you, I've been happy / I've been happy since I met you
 match: otkako = ever since; ispekla = baked (f); belog luka = garlic (genitive); prstohvat = pinch
@@ -186,7 +186,7 @@ s listen: Pre nego što umutiš jaja, operi ruke. = Before you beat the eggs, wa
 s pick: Nakon što smo jeli, pričali smo do ponoći. = After we'd eaten, we talked till midnight.
 s type: Tek kad sam stigao, shvatio sam. = It was only when I arrived that I understood.
 s tiles-en: Tek kad je pica zagorela, setio sam se. = Not until the pizza burnt did I remember.
-say una: Jesi li probao supu? = Have you tasted the soup? -> Nisam, čekam tebe pre nego što probam. | Nisam, čekam ti pre nego što probao. | Supa.
+say una: Jesi li probao supu? = Have you tasted the soup? -> Nisam, čekam tebe pre nego što probam. | Nisam, čekam ti pre nego što probao. | Nezadovoljan sam, čekali smo sat vremena.
 s listen: Ocedi testeninu čim je gotova. = Drain the pasta as soon as it's ready.
 s type-en: Pre nego što odeš, ugasi svetlo. = Before you go, turn off the light / Before you leave, turn off the light / Turn off the light before you go
 match: pre nego što = before; nakon što = after; tek kad = only when; zagorela = burnt (f); loncu = pot (location)
@@ -198,7 +198,7 @@ s listen: Kad god kuvam, svuda je brašno. = Whenever I cook, there's flour ever
 s pick: Kad god dođem kod babe, jedem za troje. = Whenever I go to Granny's, I eat for three.
 s type: Dođi kad god hoćeš. = Come whenever you want.
 s tiles-en: Ajvar je ljut, treba mi voda! = The ajvar's hot, I need water!
-say duda: Kad mogu da vas zovem? = When can I call you? -> Kad god hoćete, baba! | Kad god hoću, baba! | Telefon.
+say duda: Kad mogu da vas zovem? = When can I call you? -> Kad god hoćete, baba! | Kad god hoću, baba! | Na trafici na uglu.
 s listen: Kad god ima strpljenja, Alberto odlično kuva. = Whenever he has the patience, Alberto cooks very well.
 s type-en: Zovi me kad god hoćeš. = Call me whenever you want / Call me any time you want / Call me whenever you like
 match: kad god = whenever; ljut = hot, spicy (m); začini = spices; dima = smoke (genitive); brašna = flour (genitive)

@@ -99,8 +99,8 @@ you: S jedne strane, centar je lep. S druge strane, ako hoćeš mir, idi na Novi
 qe: What's close to Alberto's flat? -> The bakery, the market, the chemist's | The airport and the motorway | A big park, a school and a gym
 qe: When is it noisy? -> At night, on Fridays and Saturdays | Every morning, because of the school | Never, it's the quietest street in town
 qe: What's the bad thing about the centre? -> High rents | No transport | No shops
-say jelena: Kakav je kraj? = What's the area like? -> Miran je i sve je blizu. | Mirna je i sve je blizu. | Kraj.
-say jelena: A prevoz? = And transport? -> Dobro je povezano. | Dobro je povezan. | Prevoz.
+say jelena: Kakav je kraj? = What's the area like? -> Miran je i sve je blizu. | Mirna je i sve je blizu. | Silazim, odmah sam dole!
+say jelena: A prevoz? = And transport? -> Dobro je povezano. | Dobro je povezan. | Pouzdan i duhovit.
 fill: Ima mnogo ___. = There's lots of greenery. -> zelenila | zelenilo | buka
 match: buka = noise; prevoz = transport; trafika = kiosk; naselje = neighbourhood; deo = part
 
@@ -111,7 +111,7 @@ s listen: Živimo na petom spratu, a Vesna živi iznad nas. = We live on the fif
 s pick: Komšije odozdo imaju psa. = The neighbours downstairs have a dog.
 s type: Kraj je miran. = The area is quiet.
 s tiles-en: Iza zgrade je mali park. = Behind the building there's a little park.
-say vesna: Ko živi u prizemlju? = Who lives on the ground floor? -> Ne znam, nikad ih nisam video. | Ne znam, nikad ih nisi video. | Komšija.
+say vesna: Ko živi u prizemlju? = Who lives on the ground floor? -> Ne znam, nikad ih nisam video. | Ne znam, nikad ih nisi video. | Nije loš, ali je malo sebičan.
 s listen: Jelena bi volela stan u potkrovlju. = Jelena would like an attic flat.
 s type-en: Kraj je miran. = The area is quiet / The neighbourhood is quiet
 match: prizemlju = ground floor (location); potkrovlju = attic flat (location); zgrade = building (genitive); naselju = area (location)
@@ -123,7 +123,7 @@ s listen: Karte za autobus kupujem na trafici. = I buy bus tickets at the kiosk.
 s pick: Frizer je odmah pored pekare. = The hairdresser's right next to the bakery.
 s type: Sve je blizu. = Everything's close.
 s tiles-en: Dom zdravlja je u ulici pored. = The health centre's in the next street.
-say jelena: Gde mogu da kupim novine? = Where can I buy a paper? -> Na trafici na uglu. | Na trafika na uglu. | Novine.
+say jelena: Gde mogu da kupim novine? = Where can I buy a paper? -> Na trafici na uglu. | Na trafika na uglu. | Miran je i sve je blizu.
 s listen: Trafika radi do ponoći. = The kiosk is open till midnight.
 s type-en: Sve je blizu. = Everything's close / Everything is nearby
 match: trafika = kiosk; trafici = kiosk (location); frizer = hairdresser; dom zdravlja = health centre
@@ -135,7 +135,7 @@ s listen: Ima mnogo buke od kafića. = There's a lot of noise from the cafés.
 s pick: Buka me ne smeta. = The noise doesn't bother me.
 s type: Ima mnogo buke. = There's a lot of noise.
 s tiles-en: Komšija je svirao gitaru celu noć. = The neighbour played the guitar all night.
-say una: Ko to svira u ponoć? = Who's that playing at midnight? -> Neki muzičar, novi komšija. | Neka muzičar, novi komšija. | Muzičar.
+say una: Ko to svira u ponoć? = Who's that playing at midnight? -> Neki muzičar, novi komšija. | Neka muzičar, novi komšija. | Na trafici na uglu.
 s listen: Pas komšija odozdo laje svako jutro. = The downstairs neighbours' dog barks every morning.
 s type-en: Bučno je noću. = It's noisy at night
 match: buka = noise; buke = noise (genitive); bučno = noisy; muzičar = musician
@@ -147,7 +147,7 @@ s listen: Novi Beograd je novi deo grada i ima mnogo zelenila. = New Belgrade is
 s pick: Ulice u centru su male. = The streets in the centre are small.
 s type: To je stari deo grada. = That's the old part of town.
 s tiles-en: Kalemegdan je najlepši deo grada. = Kalemegdan is the most beautiful part of town.
-say jelena: Gde je lepše, u centru ili na Novom Beogradu? = Where is nicer, the centre or New Belgrade? -> Centar je lepši, ali ima više buke. | Centar je lepša, ali ima više buka. | Centar.
+say jelena: Gde je lepše, u centru ili na Novom Beogradu? = Where is nicer, the centre or New Belgrade? -> Centar je lepši, ali ima više buke. | Centar je lepša, ali ima više buka. | Nije loš, ali je malo sebičan.
 s listen: Mlade porodice žive u naselju blizu nas. = Young families live in the area near us.
 s type-en: Stari deo grada. = The old part of town / The old town
 match: deo = part; naselje = neighbourhood; zelenila = greenery (genitive); opštini = town hall (location)
@@ -159,7 +159,7 @@ s listen: Loša strana je buka. = The bad thing is the noise.
 s pick: S jedne strane je skupo, s druge strane je lepo. = On the one hand it's expensive, on the other it's nice.
 s type: Loša strana je buka. = The bad thing is the noise.
 s tiles-en: Dobra strana je što imamo Vesnu. = The good thing is that we've got Vesna.
-say ana: Šta je loše u kraju gde živite? = What's bad about the area where you live? -> Buka i kirije. | Buke i kirije. | Kraj.
+say ana: Šta je loše u kraju gde živite? = What's bad about the area where you live? -> Buka i kirije. | Buke i kirije. | Visok, ćelav, sa bradom.
 s listen: Prevoz je dobar, ali gužva je užasna. = Transport is good, but the traffic is awful.
 s type-en: S jedne strane. = On the one hand
 match: prevoz = transport; povezano = connected; bučno = noisy; trafika = kiosk
@@ -171,7 +171,7 @@ s listen: Ako hoćeš mir, idi na Novi Beograd. = If you want peace and quiet, g
 s pick: Ovaj kraj je dobro povezan sa centrom. = This area is well connected with the centre.
 s type: Dobro je povezano. = It's well connected.
 s tiles-en: Za studente preporučujem centar. = For students I'd recommend the centre.
-say jelena: Gde da tražim stan? = Where should I look for a flat? -> Preporučujem ti centar, ako voliš kafu i ljude. | Preporučuješ mi centar. | Stan.
+say jelena: Gde da tražim stan? = Where should I look for a flat? -> Preporučujem ti centar, ako voliš kafu i ljude. | Preporučuješ mi centar. | Miran je i sve je blizu.
 s listen: Moraš da se prijaviš u opštini. = You have to register at the town hall.
 s type-en: Preporučujem ti ovaj kraj. = I'd recommend this area / I recommend this neighbourhood
 match: opštini = town hall (location); dom zdravlja = health centre; frizer = hairdresser; svirao = played
@@ -195,7 +195,7 @@ roleplay: Your turn: sell your neighbourhood to Jelena
 + Preporučujem ti centar! -> end
 - Preporučuješ mi centar. :: That's "you recommend". You: *Preporučujem ti…*
 
-say vesna: Znate li za novog komšiju? = Do you know about the new neighbour? -> Nismo, ko je? | Nisam, ko si? | Komšija.
+say vesna: Znate li za novog komšiju? = Do you know about the new neighbour? -> Nismo, ko je? | Nisam, ko si? | Na Vas, naravno!
 s type: Ima mnogo zelenila. = There's lots of greenery.
 s tiles: Stanujem u prizemlju. = I live on the ground floor.
 s listen: Volim naš kraj. = I love our area.

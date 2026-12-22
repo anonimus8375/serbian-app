@@ -87,8 +87,8 @@ sluzbenica: Svi štede, a sve je skuplje i skuplje. = Everyone's saving, and eve
 qe: What kind of account does Alberto open? -> Both dinar and foreign-currency | Only dinar, without a card | Only foreign-currency, for savings
 qe: Where's the nearest cash machine? -> In front of the bank | On the second floor | At the exchange office
 qe: Why does he ask about interest? -> He's just asking | He's buying a flat today | Una sent him
-say sluzbenica: Izvolite? = How can I help? -> Hteo bih da otvorim račun. | Hteo bi da otvorim račun. | Račun.
-say sluzbenica: Dinarski ili devizni račun? = Dinar or foreign-currency account? -> Oba, ako može. | Obojica, ako može. | Račun.
+say sluzbenica: Izvolite? = How can I help? -> Hteo bih da otvorim račun. | Hteo bi da otvorim račun. | Ja sam zadužen za sudove!
+say sluzbenica: Dinarski ili devizni račun? = Dinar or foreign-currency account? -> Oba, ako može. | Obojica, ako može. | Sto dvadeset.
 fill: Kakav ___ kurs danas? = What's the exchange rate today? -> je | su | sam
 hint: bank
 match: bankomat = cash machine; kurs = exchange rate; kamata = interest; provizija = fee; rata = instalment
@@ -100,7 +100,7 @@ s listen: Treba mi devizni račun. = I need a foreign-currency account.
 s pick: Koliko imam na računu? = How much have I got in my account?
 s type: Hteo bih da otvorim račun. = I'd like to open an account.
 s tiles-en: Plata je na računu! = My salary's in the account!
-say sluzbenica: Šta želite? = What would you like? -> Hteo bih da uplatim pare na račun. | Hteo bi da uplatim pare na račun. | Pare.
+say sluzbenica: Šta želite? = What would you like? -> Hteo bih da uplatim pare na račun. | Hteo bi da uplatim pare na račun. | Kasnije, još sam u kancelariji.
 s listen: Imam dinarski i devizni račun. = I've got a dinar account and a foreign-currency account.
 s type-en: Hteo bih da otvorim račun. = I'd like to open an account / I'd like to open a bank account
 match: računu = account (location); dinarski = in dinars; devizni = foreign-currency; uplatiti = pay in; službenica = clerk
@@ -112,7 +112,7 @@ s listen: Moram da podignem pare. = I have to withdraw some money.
 s pick: Bankomat ne radi. = The cash machine isn't working.
 s type: Gde je najbliži bankomat? = Where's the nearest cash machine?
 s tiles-en: Podigao sam sto evra. = I withdrew a hundred euros.
-say konobar: Kartica ne radi. = The card isn't working. -> Imam gotovinu. | Imam gotovina. | Kartica.
+say konobar: Kartica ne radi. = The card isn't working. -> Imam gotovinu. | Imam gotovina. | Skoro je gotov.
 s listen: Provizija je trista dinara! = The fee's three hundred dinars!
 s type-en: Gde je najbliži bankomat? = Where's the nearest cash machine? / Where's the nearest ATM?
 match: podignem = (that) I withdraw; podigao = withdrew (m); gotovinu = cash (object); provizija = fee
@@ -124,7 +124,7 @@ s listen: U menjačnici je kurs bolji. = The rate's better at the exchange offic
 s pick: Hteo bih da promenim sto evra. = I'd like to change a hundred euros.
 s type: Kakav je kurs? = What's the exchange rate?
 s tiles-en: Gde mogu da promenim evre? = Where can I change euros?
-say sluzbenica: Imate evre ili dinare? = Do you have euros or dinars? -> Imam samo evre. | Imam samo evro. | Evro.
+say sluzbenica: Imate evre ili dinare? = Do you have euros or dinars? -> Imam samo evre. | Imam samo evro. | Samo Anu i Marka.
 s listen: Menjačnica je na uglu. = The exchange office is on the corner.
 s type-en: Hteo bih da promenim sto evra. = I'd like to change a hundred euros / I'd like to exchange a hundred euros
 match: kurs = exchange rate; menjačnica = exchange office; evre = euros (object); dinare = dinars (object); promeniti = exchange
@@ -135,7 +135,7 @@ grammar: rising-prices
 s listen: Teško je štediti u Beogradu. = It's hard to save in Belgrade.
 s pick: Plaćam kola na rate. = I'm paying for the car in instalments.
 s type: Štedimo za stan. = We're saving for a flat.
-say una: Da kupimo novi krevet? = Shall we buy a new bed? -> Može, na rate! | Može, na rata! | Krevet.
+say una: Da kupimo novi krevet? = Shall we buy a new bed? -> Može, na rate! | Može, na rata! | Nas četvoro, molim.
 s listen: Rata je dvesta evra mesečno. = The instalment's two hundred euros a month.
 s type-en: Štedimo za stan. = We're saving for a flat / We're saving up for a flat
 match: štediti = save; uštedeo = saved (m); mesečno = per month; rata = instalment
@@ -147,7 +147,7 @@ s listen: Ovde su cene jako dobre. = The prices are very good here.
 s pick: Kafa je opet skuplja. = Coffee's more expensive again.
 s type: Sve je poskupelo. = Everything's gone up.
 s tiles-en: Mleko je poskupelo, a plata nije. = Milk's gone up, but my salary hasn't.
-say vesna: Jeste li videli cene u prodavnici? = Have you seen the prices in the shop? -> Jesam! Sve je poskupelo. | Jesam! Svi je poskupelo. | Cena.
+say vesna: Jeste li videli cene u prodavnici? = Have you seen the prices in the shop? -> Jesam! Sve je poskupelo. | Jesam! Svi je poskupelo. | Ja sam zadužen za njega.
 s listen: Kad je bio popust, kupio sam jaknu. = I bought the jacket when there was a discount.
 s type-en: Sve je poskupelo. = Everything's gone up / Everything has got more expensive
 match: cene = prices; poskupelo = went up; dinare = dinars (object); mesečno = per month
@@ -157,7 +157,7 @@ s tiles: Nemam para do plate. = I've got no money until payday.
 grammar: rising-prices
 s type: Nemam para. = I've got no money.
 s tiles-en: Ja plaćam, sledeći put ti! = I'm paying, next time it's you!
-say marko: Kolika ti je plata? = What's your salary? -> Dobra je, hvala. A kako si ti? | Dobar je, hvala. A kako si ti? | Plata.
+say marko: Kolika ti je plata? = What's your salary? -> Dobra je, hvala. A kako si ti? | Dobar je, hvala. A kako si ti? | Odlično! Direktorka je bila fina.
 s listen: Smem li da pitam kolika je kirija? = May I ask how much the rent is?
 s type-en: Nemam para do plate. = I've got no money until payday / I have no money until payday
 match: kamata = interest; krediti = mortgages; gotovinu = cash (object); kurs = exchange rate

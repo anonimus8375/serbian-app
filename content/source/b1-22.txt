@@ -67,8 +67,8 @@ jelena: To je ono što sam htela da čujem! = That's what I wanted to hear!
 qe: What does Alberto love most about Belgrade? -> The people | The food | The weather
 qe: What's the only thing he doesn't like? -> The traffic | The coffee | The noise
 qe: What happened on the day he arrived? -> He tried burek for the first time | He met Jelena at the airport | He got lost in the centre
-say jelena: Šta ti se najviše sviđa? = What do you like most? -> Ono što najviše volim su ljudi. | Ono koji najviše volim su ljudi. | Sviđa.
-say jelena: Šta ti se ne sviđa? = What don't you like? -> Jedino što ne volim je gužva. | Jedino koja ne volim je gužva. | Gužva.
+say jelena: Šta ti se najviše sviđa? = What do you like most? -> Ono što najviše volim su ljudi. | Ono koji najviše volim su ljudi. | Da bih stigao na posao.
+say jelena: Šta ti se ne sviđa? = What don't you like? -> Jedino što ne volim je gužva. | Jedino koja ne volim je gužva. | Da bih razgovarao sa Uninim roditeljima.
 fill: To je ono ___ sam hteo da kažem. = That's what I wanted to say. -> što | koji | koje
 match: ono što = what (the thing that); sve što = everything that; poenta = the point; glavno = the main thing; jedino = the only thing
 
@@ -92,7 +92,7 @@ s listen: Kafić gde pijem kafu je preko puta. = The café where I have my coffe
 s pick: Grad gde sam rođen je mali. = The town where I was born is small.
 s type: Mesto gde radim je u centru. = The place where I work is in the centre.
 s tiles-en: Gde god da idem, nosim telefon. = Wherever I go, I take my phone.
-say una: Gde ćemo na večeru? = Where shall we go for dinner? -> Gde god hoćeš. | Gde god hoćemo juče. | Večera.
+say una: Gde ćemo na večeru? = Where shall we go for dinner? -> Gde god hoćeš. | Gde god hoćemo juče. | Nedelju dana.
 s listen: To je plaža gde sam upoznao Unu. = That's the beach where I met Una.
 s type-en: Gde god hoćeš. = Wherever you like / Wherever you want
 match: gde god = wherever; ko god = whoever; onaj ko = the one who; glavno = the main thing
@@ -104,7 +104,7 @@ s listen: Sećam se dana kad smo se upoznali. = I remember the day we met.
 s pick: To je bio dan kad je padala kiša. = It was a day when it was raining.
 s type: Dan kad sam stigao u Beograd. = The day I arrived in Belgrade.
 s tiles-en: Volim jutro kad je sve mirno. = I love the morning when everything's quiet.
-say tara: Kad si prvi put probao rakiju? = When did you first try rakija? -> Kod Nenada, naravno! | Kod Nenad, naravno! | Rakija.
+say tara: Kad si prvi put probao rakiju? = When did you first try rakija? -> Kod Nenada, naravno! | Kod Nenad, naravno! | Neko koga ne poznajem.
 s listen: Nekad ništa ne ide. = Sometimes nothing goes right.
 s type-en: Dan kad sam stigao. = The day I arrived / The day when I arrived
 match: smisao = meaning; jedino = the only thing; sve što = everything that; ono što = what
@@ -116,7 +116,7 @@ s listen: Hvala za sve što si uradio. = Thanks for everything you've done.
 s pick: Pojeo je sve što je bilo na stolu. = He ate everything that was on the table.
 s type: Sve što ti treba. = Everything you need.
 s tiles-en: Nema ništa što ne bih uradio za tebe. = There's nothing I wouldn't do for you.
-say lidija: Jesi li našao sve što ti treba? = Have you found everything you need? -> Jesam, hvala, imam sve. | Jesam, hvala, imam koje. | Sve.
+say lidija: Jesi li našao sve što ti treba? = Have you found everything you need? -> Jesam, hvala, imam sve. | Jesam, hvala, imam koje. | Ona koja ide do reke.
 s listen: Imam nešto što voliš. = I've got something you love.
 s type-en: Sve što ti treba. = Everything you need / All you need
 match: sve što = everything that; energija = energy; poenta = the point; ko god = whoever
@@ -128,7 +128,7 @@ s listen: Ko god dođe, dobro je došao. = Whoever comes is welcome.
 s pick: Onaj ko radi, taj i greši. = Only those who work make mistakes.
 s type: Ko god hoće, može da dođe. = Whoever wants to can come.
 s tiles-en: Ko ne zna, neka pita. = Whoever doesn't know should ask.
-say marko: Ko plaća večeras? = Who's paying tonight? -> Onaj ko je poslednji stigao! | Onaj ko sam poslednji stigao! | Piće.
+say marko: Ko plaća večeras? = Who's paying tonight? -> Onaj ko je poslednji stigao! | Onaj ko sam poslednji stigao! | Gde god hoćeš.
 s listen: Ko god da zove, nisam kod kuće. = Whoever's calling, I'm not at home.
 s type-en: Ko god dođe. = Whoever comes
 match: onaj ko = the one who; ko god = whoever; gde god = wherever; jedino = the only thing
@@ -140,7 +140,7 @@ s listen: Glavno je da smo zdravi. = The main thing is that we're healthy.
 s pick: Jedino što ne volim je gužva. = The only thing I don't like is the traffic.
 s type: Glavno je da smo zajedno. = The main thing is that we're together.
 s tiles-en: Nema smisla da se svađamo. = There's no point in arguing.
-say ana: Šta je poenta? = What's the point? -> Poenta je da treba da pričamo. | Poenta je da treba da pričali. | Poenta.
+say ana: Šta je poenta? = What's the point? -> Poenta je da treba da pričamo. | Poenta je da treba da pričali. | Da bih razgovarao sa vama.
 s listen: Ovaj grad ima mnogo energije. = This city has lots of energy.
 s type-en: Glavno je da smo zdravi. = The main thing is that we're healthy / The main thing is we're healthy
 match: poenta = the point; smisao = sense; glavno = the main thing; energija = energy
@@ -164,7 +164,7 @@ roleplay: Your turn: tell Jelena what you think of Belgrade
 + Malo. Ali glavno je da smo Una i ja zajedno. -> end
 - Poenta je koji sam srećan. :: *Poenta je da…*
 
-say una: Šta hoćeš za rođendan? = What do you want for your birthday? -> Bilo šta što si ti izabrala. | Bilo šta koji si ti izabrala. | Rođendan.
+say una: Šta hoćeš za rođendan? = What do you want for your birthday? -> Bilo šta što si ti izabrala. | Bilo šta koji si ti izabrala. | Da bih stigao na posao.
 s type: Ono što mi treba je kafa. = What I need is a coffee.
 s tiles: Mesto gde smo se upoznali. = The place where we met.
 s listen: Sve što znam naučio sam od Une. = Everything I know I learnt from Una.

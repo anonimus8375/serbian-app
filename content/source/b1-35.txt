@@ -92,8 +92,8 @@ nenad: Može, može. Od sutra! = Sure, sure. From tomorrow!
 qe: Why is Nenad on a diet? -> He has high blood pressure | He wants to buy new clothes | Alberto bet he couldn't do it
 qe: What does Alberto do after work? -> He goes to the gym | He smokes | He goes running with Nenad
 qe: When did Alberto quit smoking? -> Five years ago | Just yesterday | He never smoked
-say nenad: Šta radiš da budeš u kondiciji? = What do you do to stay in shape? -> Idem u teretanu posle posla. | Ideš u teretanu posle posla. | Teretana.
-say lidija: Pušiš li, Alberto? = Do you smoke, Alberto? -> Ne, prestao sam pre pet godina. | Ne, prestala sam pre pet godina. | Cigarete.
+say nenad: Šta radiš da budeš u kondiciji? = What do you do to stay in shape? -> Idem u teretanu posle posla. | Ideš u teretanu posle posla. | Zbog posla, izvini.
+say lidija: Pušiš li, Alberto? = Do you smoke, Alberto? -> Ne, prestao sam pre pet godina. | Ne, prestala sam pre pet godina. | Niko! Samo sam te video u kafiću.
 fill: Prestao sam da ___. = I've stopped smoking. -> pušim | pušiti | pušio
 hint: quitting
 match: ishrana = diet (how you eat); dijeta = slimming diet; pritisak = blood pressure; zdravlje = health; stres = stress
@@ -105,7 +105,7 @@ s listen: Jedem manje mesa i više povrća. = I eat less meat and more vegetable
 s pick: Dobra ishrana je pola zdravlja. = A good diet is half your health.
 s type: Na dijeti sam. = I'm on a diet.
 s tiles-en: Ovo je previše masno. = This is too greasy.
-say lidija: Još malo mesa, sine? = A bit more meat, dear? -> Ne, hvala, na dijeti sam. | Ne, hvala, na dijeta sam. | Meso.
+say lidija: Još malo mesa, sine? = A bit more meat, dear? -> Ne, hvala, na dijeti sam. | Ne, hvala, na dijeta sam. | Pošten, ali malo tvrdoglav.
 s listen: Treba da jedeš manje slatkiša. = You should eat fewer sweets.
 fill: Jedem manje ___. = I eat less meat. -> mesa | meso
 hint: more-less
@@ -119,7 +119,7 @@ s listen: Vežbam tri puta nedeljno. = I work out three times a week.
 s pick: Treba vežbati redovno. = You should exercise regularly.
 s type: Treba više da se krećem. = I need to get more exercise.
 s tiles-en: Trčanje je dobro za zdravlje. = Running is good for your health.
-say stefan: Kako si u tako dobroj kondiciji? = How come you're in such good shape? -> Vežbam skoro svaki dan. | Vežbaš skoro svaki dan. | Teretana.
+say stefan: Kako si u tako dobroj kondiciji? = How come you're in such good shape? -> Vežbam skoro svaki dan. | Vežbaš skoro svaki dan. | Odmah ispred kafića.
 s listen: Nisam u dobroj kondiciji. = I'm not in good shape.
 s type-en: Vežbam tri puta nedeljno. = I work out three times a week / I exercise three times a week
 match: vežbati = exercise; krećem = I move; trčanje = running; kondiciji = shape (location)
@@ -131,7 +131,7 @@ s listen: Idem u krevet previše kasno. = I go to bed too late.
 s pick: Treba spavati osam sati. = You should sleep eight hours.
 s type: Spavam premalo. = I sleep too little.
 s tiles-en: Pokušavam da spavam osam sati. = I'm trying to sleep eight hours.
-say una: Zašto si stalno umoran? = Why are you always tired? -> Zato što spavam premalo. | Zato što spavaš premalo. | San.
+say una: Zašto si stalno umoran? = Why are you always tired? -> Zato što spavam premalo. | Zato što spavaš premalo. | Mislim da su to makaze.
 s listen: San je dobar za zdravlje. = Sleep is good for your health.
 s type-en: Spavam premalo. = I sleep too little / I don't sleep enough
 match: zdravlje = health; pokušavam = I'm trying; naviku = habit (object); stres = stress
@@ -143,7 +143,7 @@ s listen: Teško je prestati. = It's hard to quit.
 s pick: Ovde je zabranjeno pušiti. = Smoking is forbidden here.
 s type: Prestao sam da pušim. = I've stopped smoking.
 s tiles-en: Cigarete su opet skuplje. = Cigarettes are more expensive again.
-say marko: Idem napolje da pušim. Hoćeš i ti? = I'm going out for a smoke. Coming? -> Ne, hvala, prestao sam. | Ne, hvala, prestala sam. | Cigarete.
+say marko: Idem napolje da pušim. Hoćeš i ti? = I'm going out for a smoke. Coming? -> Ne, hvala, prestao sam. | Ne, hvala, prestala sam. | Mali i miran, blizu mora.
 s pick: Nikad nisam pušio. = I've never smoked.
 s listen: Prestao je da kupuje cigarete. = He's stopped buying cigarettes.
 s type-en: Prestao sam da pušim. = I've stopped smoking / I quit smoking / I stopped smoking
@@ -156,7 +156,7 @@ s listen: Stres nije dobar za pritisak. = Stress isn't good for your blood press
 s pick: Odmori se, previše radiš. = Have a rest, you work too much.
 s type: Imam previše posla. = I have too much work.
 s tiles-en: Kad imam stres, jedem slatkiše. = When I'm stressed, I eat sweets.
-say una: Izgledaš umorno. Šta ti je? = You look tired. What's the matter? -> Ništa, samo stres na poslu. | Ništa, samo stresa na poslu. | Posao.
+say una: Izgledaš umorno. Šta ti je? = You look tired. What's the matter? -> Ništa, samo stres na poslu. | Ništa, samo stresa na poslu. | Sad je šest i petnaest.
 s listen: Čika Bora ima visok pritisak. = Čika Bora has high blood pressure.
 s type-en: To je samo stres. = It's just stress
 match: stres = stress; pritisak = blood pressure; slatkiše = sweets (object); zdravije = more healthily
@@ -168,7 +168,7 @@ s listen: Ugojio sam se pet kila! = I've put on five kilos!
 s pick: Hoću da smršam pre leta. = I want to lose weight before the summer.
 s type: Moram da smršam. = I have to lose weight.
 s tiles-en: Nenad je smršao dva kila. = Nenad has lost two kilos.
-say tara: Brate, jesi li se ti ugojio? = Bro, have you put on weight? -> Malo! Lidija previše dobro kuva. | Malo! Lidija previše dobro kuvam. | Kila.
+say tara: Brate, jesi li se ti ugojio? = Bro, have you put on weight? -> Malo! Lidija previše dobro kuva. | Malo! Lidija previše dobro kuvam. | Taksista, on je duhovit.
 s listen: Kafa posle ponoći je loša navika. = Coffee after midnight is a bad habit.
 fill: Marko se ___ posle odmora. = Marko put on weight after the holiday. -> ugojio | smršao | pušio
 s type-en: Ugojio sam se. = I've put on weight / I put on weight

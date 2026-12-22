@@ -76,8 +76,8 @@ you: Rekla je da sve prenesem. Evo, sad sam ti preneo! = She said to pass it all
 qe: Why can't Una come to the phone? -> She's in the shower | She's asleep already | She's out with Tara
 qe: What does Lidija want? -> Lunch on Sunday, and Una to buy wine | A lift to the village, and some money | Money for wine, and Tara's new number
 qe: Who's coming with Tara? -> Sara | Miloš | Jelena
-say lidija: Je l' Una tu? = Is Una there? -> Jeste, ali je u kupatilu. | Jesam, ali je u kupatilu. | Tu.
-say una: Šta je rekla mama? = What did Mum say? -> Rekla je da dođemo u nedelju. | Rekla je da dolazili smo u nedelju. | Mama.
+say lidija: Je l' Una tu? = Is Una there? -> Jeste, ali je u kupatilu. | Jesam, ali je u kupatilu. | Pošten, ali malo tvrdoglav.
+say una: Šta je rekla mama? = What did Mum say? -> Rekla je da dođemo u nedelju. | Rekla je da dolazili smo u nedelju. | Kupio bih kuću na moru.
 fill: Rekla je da ___. = She said she's late. -> kasni | kasnim | kasniš
 match: pozdravlja = sends regards; prenesi = pass on; tvrdi = claims; priznao = admitted; šapnula = whispered
 
@@ -101,7 +101,7 @@ s listen: Rekao je da je bio na moru. = He said he'd been to the seaside.
 s pick: Rekli su da su umorni. = They said they were tired.
 s type: Rekao je da će doći. = He said he'd come.
 s tiles-en: Jelena je rekla da dolazi u Beograd. = Jelena said she was coming to Belgrade.
-say una: Šta je rekao Marko? = What did Marko say? -> Rekao je da kasni pola sata. | Rekao je da kasnio je pola sata. | Marko.
+say una: Šta je rekao Marko? = What did Marko say? -> Rekao je da kasni pola sata. | Rekao je da kasnio je pola sata. | Da bih živeo sa Unom.
 s listen: Ana mi je ispričala sve. = Ana told me everything.
 s type-en: Rekla je da će doći. = She said she'd come / She said she would come
 match: rekli = said (pl.); ispričala = told (f); ispričao = told (m); pitala = asked (f)
@@ -126,7 +126,7 @@ s listen: Rekao mi je da ti kažem da kasni. = He told me to tell you he's late.
 s pick: Hoćeš da prenesem nešto? = Do you want me to pass anything on?
 s type: Prenesi mu poruku. = Pass the message on to him.
 s tiles-en: Pozdravi Unu od mene! = Say hi to Una from me!
-say vesna: Ako vidite Unu, prenesite joj da je kod mene čeka kolač. = If you see Una, tell her there's a cake waiting for her at mine. -> Važi, preneću joj. | Važi, prenesi joj. | Kolač.
+say vesna: Ako vidite Unu, prenesite joj da je kod mene čeka kolač. = If you see Una, tell her there's a cake waiting for her at mine. -> Važi, preneću joj. | Važi, prenesi joj. | Vesni, kao i uvek.
 s listen: Nenad te pozdravlja. = Nenad says hi.
 s type-en: Prenesi joj poruku. = Pass the message on to her / Give her the message
 match: prenesi = pass on; prenesem = I pass on; šapnula = whispered (f); viknula = shouted (f)
@@ -140,7 +140,7 @@ fill: Kaže da ___ hleb. = He says you should buy bread. -> kupiš | kupi | kupi
 hint: A request: *da* + present, *da kupiš*.
 s type: Kaže da dođeš. = She says you should come.
 s tiles-en: Lekar je rekao da pijem više vode. = The doctor said I should drink more water.
-say una: Šta je rekao šef? = What did the boss say? -> Rekao je da dođem ranije. | Rekao je da dođi ranije. | Šef.
+say una: Šta je rekao šef? = What did the boss say? -> Rekao je da dođem ranije. | Rekao je da dođi ranije. | Učio bih više.
 s listen: Lidija je viknula da je ručak gotov. = Lidija shouted that lunch was ready.
 s type-en: Rekao je da dođeš. = He said you should come / He told you to come
 match: viknula = shouted (f); priznao = admitted (m); pitao = asked (m); pitala = asked (f)
@@ -152,7 +152,7 @@ s listen: Priznao je da je pogrešio. = He admitted he'd made a mistake.
 s pick: Tvrdi da nije bio kod kuće. = He claims he wasn't at home.
 s type: Priznao je sve. = He admitted everything.
 s tiles-en: Tara tvrdi da je položila ispit. = Tara claims she's passed the exam.
-say marko: Šta ti je šapnula Ana? = What did Ana whisper to you? -> Da ti je spremila iznenađenje! | Da sam ti spremila iznenađenje! | Ana.
+say marko: Šta ti je šapnula Ana? = What did Ana whisper to you? -> Da ti je spremila iznenađenje! | Da sam ti spremila iznenađenje! | Da bih razgovarao sa Uninim roditeljima.
 s listen: Baba je pitala da li jedeš dovoljno. = Granny asked whether you're eating enough.
 s type-en: Priznao je sve. = He admitted everything / He confessed everything
 match: šapnula = whispered (f); tvrdi = claims; priznao = admitted; rekli = said (pl.)
@@ -176,7 +176,7 @@ roleplay: Your turn: relay between Lidija and Una
 + Rekla je da sve prenesem. -> end
 - Rekla je da je kupila vino. :: She asked *you* to buy it: *da kupiš vino*.
 
-say tara: Šta kaže mama? = What does Mum say? -> Kaže da dođeš sa Sarom u nedelju. | Kaže da dođi sa Sarom u nedelju. | Mama.
+say tara: Šta kaže mama? = What does Mum say? -> Kaže da dođeš sa Sarom u nedelju. | Kaže da dođi sa Sarom u nedelju. | Da bih razgovarao sa vama.
 s type: Rekli su da će kasniti. = They said they'd be late.
 s tiles: Ispričao mi je celu priču. = He told me the whole story.
 s listen: Rekla je da te voli. = She said she loves you.

@@ -90,7 +90,7 @@ you: Tačno, putujemo često. = Right, we travel often.
 qe: When does Alberto play football? -> On Saturdays | Every day | Never
 qe: What does Tara never do? -> Swim | Run | Go out
 say tara: Šta radiš u slobodno vreme? = What do you do in your free time? -> Igram fudbal i plivam. | Slobodno vreme. | Igraš fudbal.
-say tara: Izlaziš li često? = Do you go out often? -> Ne, retko izlazim. | Ne, nikad izlazim. | Izlaziš.
+say tara: Izlaziš li često? = Do you go out often? -> Ne, retko izlazim. | Ne, nikad izlazim. | Ja sam Unin dečko.
 q: “I never swim”: -> Nikad ne plivam. | Nikad plivam. | Ne nikad plivam.
 match: sport = sport; fudbal = football; tenis = tennis; često = often; nikad = never
 
@@ -114,7 +114,7 @@ s listen: Plivam subotom. = I swim on Saturdays.
 s pick: Volim da šetam. = I like to go for walks.
 s type: Ponekad trčim. = Sometimes I run.
 s tiles-en: Una pliva često. = Una swims often.
-say ana: Trčiš li? = Do you run? -> Ponekad. A ti? | Trčiš. | Nikad trčim.
+say ana: Trčiš li? = Do you run? -> Ponekad. A ti? | Zove se Luka. | Nikad trčim.
 s listen: Šetam sa Unom. = I go for walks with Una.
 s type-en: Volim da plivam. = I like to swim / I like swimming
 match: trčim = I run; plivam = I swim; šetam = I walk; volim da šetam = I like to go for walks
@@ -162,7 +162,7 @@ match: nikad = never; ne = not; ništa = nothing; često = often
 s tiles: Volim da putujem. = I love to travel.
 s listen: Putuješ li često? = Do you travel often?
 s pick: Putujem u Italiju. = I'm travelling to Italy.
-say tara: Putuješ li? = Do you travel? -> Da, često putujem. | Putuješ. | Nikad putujem.
+say tara: Putuješ li? = Do you travel? -> Da, često putujem. | Polako, molim vas. | Nikad putujem.
 s type: Putujemo zajedno. = We travel together.
 s tiles-en: Ponekad putujem sa Unom. = Sometimes I travel with Una.
 s listen: Volim more i planinu. = I love the sea and the mountains.
@@ -188,7 +188,7 @@ roleplay: Your turn: talk about your free time
 + Ne mogu u subotu. Drugi put? -> end
 - Igraš fudbal. :: Answer the invitation: *Može!*
 
-say una: Šta radiš subotom? = What do you do on Saturdays? -> Obično igram fudbal. | Obično igraš fudbal. | Obično.
+say una: Šta radiš subotom? = What do you do on Saturdays? -> Obično igram fudbal. | Obično igraš fudbal. | U pola osam.
 s type: Ponekad izlazimo petkom. = Sometimes we go out on Fridays.
 s tiles: Nikad ne igram košarku. = I never play basketball.
 s listen: Igraš li često tenis? = Do you often play tennis?

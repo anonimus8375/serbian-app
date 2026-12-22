@@ -103,7 +103,7 @@ grammar: li-questions
 s listen: Govorite li engleski? = Do you speak English? (polite)
 q: Ask Una's father if he speaks English: -> Govorite li engleski? | Govoriš li engleski?
 grammar: ti-vi
-say ana: Govoriš li nemački? = Do you speak German? -> Ne baš. | Ne govoriš. | Odličan.
+say ana: Govoriš li nemački? = Do you speak German? -> Ne baš. | Ne govoriš. | To je Marko.
 s pick: Da li govoriš italijanski? = Do you speak Italian?
 s type: Govoriš li francuski? = Do you speak French?
 fill: Govoriš ___ španski? = Do you speak Spanish? -> li | da
@@ -176,7 +176,7 @@ roleplay: Your turn: keep the party in Serbian
 + Govorim italijanski, engleski i malo srpski. -> end
 - Italija i Srbija. :: Those are countries. Languages: *italijanski, engleski, španski*.
 
-say ana: Govorite li vi nemački? = Do you all speak German? -> Ne baš. | Odličan. | Nemački.
+say ana: Govorite li vi nemački? = Do you all speak German? -> Ne baš. | To je Marko. | Zove se Marko.
 s type: Govorim italijanski i malo srpski. = I speak Italian and a little Serbian.
 s tiles: Da li Una govori italijanski? = Does Una speak Italian?
 s listen: Stvarno pričaš srpski! = You really speak Serbian!

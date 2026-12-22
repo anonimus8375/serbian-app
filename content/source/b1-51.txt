@@ -85,7 +85,7 @@ qe: What does the first red egg do? -> It protects the house | You eat it before
 qe: Who wins the egg contest in the end? -> Duda | Tara | Alberto
 qe: When is Christmas in Serbia? -> On the seventh of January | On the twenty-fifth of December | On the first of January
 say duda: Hristos vaskrse! = Christ is risen! -> Vaistinu vaskrse! | Vaistinu se rodi! | Hvala, takođe!
-say tara: Tvoje jaje se razbilo! = Your egg broke! -> Dobro, ti si pobedila. | Dobro, ti si pobedio. | Jaje.
+say tara: Tvoje jaje se razbilo! = Your egg broke! -> Dobro, ti si pobedila. | Dobro, ti si pobedio. | Taksista, on je duhovit.
 fill: Božić je ___ januara. = Christmas is on the seventh of January. -> sedmog | sedam
 hint: two-calendars
 match: badnjak = oak branch; česnica = Christmas bread; novčić = coin; praznici = holidays; crveno = red
@@ -109,7 +109,7 @@ s listen: Uveče gori badnjak. = In the evening the oak branch burns.
 s pick: Nenad je kupio badnjak na pijaci. = Nenad bought the oak branch at the market.
 s type: Danas je Badnji dan. = Today's Christmas Eve.
 s tiles-en: Na Badnji dan cela porodica večera zajedno. = On Christmas Eve the whole family has dinner together.
-say una: Zašto nema mesa? = Why is there no meat? -> Zato što je danas post. | Zato što je danas praznici. | Meso.
+say una: Zašto nema mesa? = Why is there no meat? -> Zato što je danas post. | Zato što je danas praznici. | Jako mi se svidela!
 s listen: Baba posti petkom. = Granny fasts on Fridays.
 s type-en: Danas je Badnji dan. = Today's Christmas Eve / Today is Christmas Eve / It's Christmas Eve today
 match: badnji dan = Christmas Eve; badnjak = oak branch; posti = fasts; postim = I fast
@@ -121,7 +121,7 @@ s listen: Česnica se jede na Božić. = The česnica's eaten at Christmas.
 s pick: Ko je našao novčić? = Who found the coin?
 s type: Našao sam novčić! = I found the coin!
 s tiles-en: Česnica je hleb za Božić. = The česnica is a bread for Christmas.
-say tara: Pa, ko ima novčić? = So, who's got the coin? -> Ja! Biće to dobra godina. | Ja! Biće to dobar godina. | Novčić.
+say tara: Pa, ko ima novčić? = So, who's got the coin? -> Ja! Biće to dobra godina. | Ja! Biće to dobar godina. | Mi u Italiji nemamo slavu.
 s listen: Bio sam srećan, novčić je bio moj. = I was happy, the coin was mine.
 s type-en: Ko je našao novčić? = Who found the coin? / Who's found the coin?
 match: česnica = Christmas bread; novčić = coin; srećni = happy (pl.); praznike = holidays (object)
@@ -133,7 +133,7 @@ s listen: Prvo jaje je uvek crveno. = The first egg's always red.
 s pick: Baba zna najbolje farbati jaja. = Granny's the best at dyeing eggs.
 s type: Farbamo jaja. = We're dyeing eggs.
 s tiles-en: Moje jaje se razbilo. = My egg broke.
-say duda: Hristos vaskrse, deco! = Christ is risen, children! -> Vaistinu vaskrse, baba! | Vaistinu se rodi, baba! | Jaja.
+say duda: Hristos vaskrse, deco! = Christ is risen, children! -> Vaistinu vaskrse, baba! | Vaistinu se rodi, baba! | Ja! Biće to dobra godina.
 s listen: Igramo se sa jajima. = We're playing with the eggs.
 s type-en: Farbamo jaja. = We're dyeing eggs / We dye eggs / We're painting eggs
 match: farbamo = we dye; farbati = dye; jajima = eggs (with); razbilo = broke (n); pobedio = won (m); pobedila = won (f)
@@ -145,7 +145,7 @@ s listen: Post traje četrdeset dana. = The fast lasts forty days.
 s pick: Ja ne postim, a Duda posti. = I don't fast, but Duda does.
 s type: Ja ne postim. = I don't fast.
 s tiles-en: Srbi su većinom pravoslavni. = Serbs are mostly Orthodox.
-say duda: Hoćeš sa mnom na liturgiju? = Will you come to church with me? -> Hoću, baba. U koliko sati? | Hoćeš, baba. U koliko sati? | Crkva.
+say duda: Hoćeš sa mnom na liturgiju? = Will you come to church with me? -> Hoću, baba. U koliko sati? | Hoćeš, baba. U koliko sati? | Ja! Biće to dobra godina.
 s listen: Moji roditelji su katolici. = My parents are Catholics.
 s type-en: Ja ne postim. = I don't fast / I'm not fasting
 match: liturgiju = church service (object); postim = I fast; katolici = Catholics; pravoslavni = Orthodox
@@ -157,7 +157,7 @@ s listen: Srećna Nova godina! = Happy New Year!
 s pick: Kako provodiš praznike? = How are you spending the holidays?
 s type: Srećni praznici! = Happy holidays!
 s tiles-en: Za praznike idemo kod babe. = For the holidays we're going to Granny's.
-say vesna: Srećni praznici! = Happy holidays! -> Hvala, takođe! | Vaistinu vaskrse! | Praznik.
+say vesna: Srećni praznici! = Happy holidays! -> Hvala, takođe! | Vaistinu vaskrse! | Sto dvadeset.
 s listen: Hristos vaskrse, Vesna! = Christ is risen, Vesna!
 s type-en: Srećni praznici! = Happy holidays! / Season's greetings!
 match: praznici = holidays; praznike = holidays (object); srećni = happy (pl.); hristos vaskrse = Christ is risen

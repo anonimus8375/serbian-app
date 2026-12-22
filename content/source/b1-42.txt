@@ -88,8 +88,8 @@ you: Hajde, dosta je za danas. Oboje ste umorni. = Come on, that's enough for to
 qe: How many children are coming with Ana's brothers? -> Five | Three | Two
 qe: How much does the wedding cost per person, on average? -> Thirty euros | A hundred euros | Ten euros
 qe: What do ninety per cent of the guests do? -> Drink rakija | Eat no meat | Come from Novi Sad
-say ana: Koliko nas je ukupno? = How many of us are there in total? -> Sto dvadeset. | Sto dvadeset posto. | Gosti.
-say marko: Moj drug ima dvoje dece. A tvoj brat? = My mate has two children. And your brother? -> Moj brat nema dece. | Moj brat nema deca. | Brat.
+say ana: Koliko nas je ukupno? = How many of us are there in total? -> Sto dvadeset. | Sto dvadeset posto. | U malim kafićima.
+say marko: Moj drug ima dvoje dece. A tvoj brat? = My mate has two children. And your brother? -> Moj brat nema dece. | Moj brat nema deca. | Sa njim, sa starim drugom.
 fill: Ana i Marko su ___ umorni. = Ana and Marko are both tired. -> oboje | obojica | obe
 hint: collective-numbers
 match: polovina = half; trećina = a third; četvrtina = a quarter; prosek = average; ukupno = in total
@@ -113,7 +113,7 @@ grammar: collective-numbers
 s listen: Luka i Stefan su obojica visoki. = Luka and Stefan are both tall.
 s pick: Oboje ste u pravu. = You're both right.
 s type: Oboje smo umorni. = We're both tired.
-say lidija: Jeste li ti i Una umorni? = Are you and Una tired? -> Jesmo, oboje! | Jesmo, dvoje! | Una.
+say lidija: Jeste li ti i Una umorni? = Are you and Una tired? -> Jesmo, oboje! | Jesmo, dvoje! | Sto dvadeset.
 s listen: Una i ja oboje volimo more. = Una and I both love the sea.
 s type-en: Oboje smo umorni. = We're both tired / Both of us are tired
 match: obojica = both (men); dvojica = two (men); trojica = three (men); umorni = tired (pl.)
@@ -125,7 +125,7 @@ s listen: Trojica mojih drugova igraju košarku. = Three of my mates play basket
 s pick: Nas četvoro idemo na more. = The four of us are going to the seaside.
 s type: Nas dvoje idemo sutra. = The two of us are going tomorrow.
 s tiles-en: Bila su samo njih dvojica. = It was just the two of them.
-say konobar: Koliko vas je? = How many of you are there? -> Nas četvoro, molim. | Nas četvrtina, molim. | Sto.
+say konobar: Koliko vas je? = How many of you are there? -> Nas četvoro, molim. | Nas četvrtina, molim. | Niz ulicu, pa kroz park.
 fill: Marko, Luka i ja: nas ___. = Marko, Luka and I: the three of us. -> trojica | troje | trećina
 hint: collective-numbers
 s type-en: Nas dvoje idemo sutra. = The two of us are going tomorrow / We're both going tomorrow
@@ -138,7 +138,7 @@ s listen: Trećina para ide na stan. = A third of the money goes on the flat.
 s pick: Kasnim samo deset posto vremena! = I'm only late ten per cent of the time!
 s type: Pedeset posto. = Fifty per cent.
 s tiles-en: Četvrtina torte je za mene. = A quarter of the cake is for me.
-say marko: Da li si siguran? = Are you sure? -> Sto posto! | Sto osoba! | Siguran.
+say marko: Da li si siguran? = Are you sure? -> Sto posto! | Sto osoba! | Nas četvoro, molim.
 s listen: Koliki je procenat? = What's the percentage?
 s type-en: Sto posto! = A hundred per cent! / One hundred percent!
 match: polovina = half; trećina = a third; četvrtina = a quarter; posto = per cent; procenat = percentage
@@ -150,7 +150,7 @@ s listen: To košta dva i po miliona dinara. = That costs two and a half million
 s pick: Milijarda evra! Šta bi ti uradio? = A billion euros! What would you do?
 s type: Dva i po sata. = Two and a half hours.
 s tiles-en: Milijarda je hiljadu miliona. = A billion is a thousand million.
-say una: Koliko traje film? = How long is the film? -> Dva i po sata. | Dva i pola sata je film. | Film.
+say una: Koliko traje film? = How long is the film? -> Dva i po sata. | Dva i pola sata je film. | Niz ulicu, pa kroz park.
 s type-en: Dva i po sata. = Two and a half hours
 match: milijarda = billion; milion = million; prosek = average; ukupno = in total
 
@@ -161,7 +161,7 @@ s listen: Ukupno sto evra, molim. = A hundred euros in total, please.
 s pick: Koliko košta po osobi? = How much is it per person?
 s type: Koliko je to ukupno? = How much is that in total?
 s tiles-en: Spavam u proseku šest sati. = I sleep six hours on average.
-say ana: Koliko nas košta večera? = How much is the dinner costing us? -> Dvadeset evra po osobi. | Dvadeset evra po osoba. | Večera.
+say ana: Koliko nas košta večera? = How much is the dinner costing us? -> Dvadeset evra po osobi. | Dvadeset evra po osoba. | Una mi ga je poklonila.
 s listen: U proseku pijem tri kafe dnevno. = I drink three coffees a day on average.
 s type-en: Koliko je to ukupno? = How much is that in total? / How much is that altogether?
 match: po osobi = per person; u proseku = on average; ukupno = in total; umorni = tired (pl.)

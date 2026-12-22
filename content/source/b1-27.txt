@@ -66,8 +66,8 @@ you: Nisi, ali sad znam. = You didn't, but now I know.
 qe: What did Marko ask Alberto? -> Whether he's free on Saturday | Where Una is this weekend | Whether he likes chocolate cake
 qe: What did Lidija ask? -> What cake he likes | When his birthday is | Whether he's ill
 qe: What does Alberto suspect? -> A surprise for his birthday | Tara is moving to another town | Una is ill and won't tell him
-say tara: O čemu pričaš? = What are you talking about? -> Pitam se šta Una sprema. | Pitam se šta Una sprema juče. | Una.
-say marko: Da li si slobodan u subotu? = Are you free on Saturday? -> Mislim da jesam. Zašto pitaš? | Mislim da si. Zašto pitaš? | Subota.
+say tara: O čemu pričaš? = What are you talking about? -> Pitam se šta Una sprema. | Pitam se šta Una sprema juče. | Devojka sa kojom Una radi.
+say marko: Da li si slobodan u subotu? = Are you free on Saturday? -> Mislim da jesam. Zašto pitaš? | Mislim da si. Zašto pitaš? | Onaj ko je poslednji stigao!
 fill: Pitao je ___ sam slobodan. = He asked whether I was free. -> da li | ako | što
 match: saznam = I find out; proverim = I check; tajna = secret; zbunjen = confused; čudan = strange
 
@@ -91,7 +91,7 @@ s listen: Ne znam gde sam ostavio ključeve. = I don't know where I left my keys
 s pick: Znaš li gde je Una? = Do you know where Una is?
 s type: Ne znam gde je Una. = I don't know where Una is.
 s tiles-en: Ne znam kad počinje film. = I don't know when the film starts.
-say una: Gde je moj telefon? = Where's my phone? -> Ne znam gde je, proveri u torbi. | Ne znam gde si, proveri u torbi. | Telefon.
+say una: Gde je moj telefon? = Where's my phone? -> Ne znam gde je, proveri u torbi. | Ne znam gde si, proveri u torbi. | Nije loš, ali je malo sebičan.
 s listen: Proveri gde je stanica. = Check where the stop is.
 s type-en: Ne znam gde je. = I don't know where it is / I don't know where he is
 match: proverim = I check; proveri = check; informaciju = information (object); čudan = strange
@@ -103,7 +103,7 @@ s listen: Ne znam ko ti je to rekao. = I don't know who told you that.
 s pick: Pitam se ko je pojeo moj kolač. = I wonder who ate my cake.
 s type: Ne znam ko je to. = I don't know who that is.
 s tiles-en: Znaš li ko dolazi večeras? = Do you know who's coming tonight?
-say vesna: Ko je onaj momak koji svira gitaru? = Who's that guy playing the guitar? -> Mislim da je to Miloš, novi komšija. | Mislim da sam to Miloš, novi komšija. | Vesna.
+say vesna: Ko je onaj momak koji svira gitaru? = Who's that guy playing the guitar? -> Mislim da je to Miloš, novi komšija. | Mislim da sam to Miloš, novi komšija. | Centar je lepši, ali ima više buke.
 s listen: Hoću da saznam ko je to uradio. = I want to find out who did it.
 s type-en: Ne znam ko je zvao. = I don't know who called / I don't know who rang
 match: tajna = secret; tajnu = secret (object); zbunjen = confused; saznam = I find out
@@ -115,7 +115,7 @@ s listen: Pitam se da li je sve u redu. = I wonder whether everything's all righ
 s pick: Ne znam da li da idem. = I don't know whether to go.
 s type: Pitam se šta Una sprema. = I wonder what Una's planning.
 s tiles-en: Pitam se zašto ne odgovara. = I wonder why she isn't answering.
-say jelena: Zašto si tako zbunjen? = Why are you so confused? -> Pitam se šta se dešava. | Zbunjen sam juče. | Zbunjen.
+say jelena: Zašto si tako zbunjen? = Why are you so confused? -> Pitam se šta se dešava. | Zbunjen sam juče. | Liči na neku glumicu.
 s listen: Sve je nekako čudno ove nedelje. = Everything's somehow strange this week.
 s type-en: Pitam se šta radi. = I wonder what he's doing / I wonder what she's doing
 match: zbunjen = confused; čudan = strange; tajna = secret; proveri = check
@@ -127,7 +127,7 @@ s listen: Da li biste mi rekli kad polazi autobus? = Would you tell me when the 
 s pick: Znate li možda koliko košta? = Do you happen to know how much it costs?
 s type: Znate li možda gde je pošta? = Do you happen to know where the post office is?
 s tiles-en: Da li znate da li je apoteka otvorena? = Do you know whether the chemist's is open?
-say turista: Izvinite, znate li možda gde je Kalemegdan? = Excuse me, do you happen to know where Kalemegdan is? -> Pravo, pa levo, deset minuta peške. | Pravo, pa levo, juče. | Kalemegdan.
+say turista: Izvinite, znate li možda gde je Kalemegdan? = Excuse me, do you happen to know where Kalemegdan is? -> Pravo, pa levo, deset minuta peške. | Pravo, pa levo, juče. | Pošten, ali malo tvrdoglav.
 s listen: Treba mi jedna informacija. = I need some information.
 s type-en: Znate li možda koliko košta? = Do you happen to know how much it costs?
 match: informaciju = information (object); otkrijem = I discover; saznao = found out (m); čudan = strange
@@ -139,7 +139,7 @@ s listen: Saznao sam šta Una sprema! = I've found out what Una's planning!
 s pick: Kako si otkrio? = How did you find out?
 s type: Saznao sam sve. = I've found out everything.
 s tiles-en: To je tajna, ne govori ništa. = It's a secret, don't say anything.
-say una: Kako si saznao? = How did you find out? -> Tara nije ništa rekla, stvarno! | Tara nisam ništa rekla, stvarno! | Tajna.
+say una: Kako si saznao? = How did you find out? -> Tara nije ništa rekla, stvarno! | Tara nisam ništa rekla, stvarno! | Pravo, pa levo, deset minuta peške.
 s listen: Moram da proverim da li je sve spremno. = I've got to check whether everything's ready.
 s type-en: Saznao sam sve. = I've found out everything / I found out everything
 match: saznam = I find out; otkrijem = I discover; proverim = I check; tajnu = secret (object)
@@ -163,7 +163,7 @@ roleplay: Your turn: question Tara
 + Dobro, dobro, neću više da pitam. -> end
 - Nisam rekla ništa. :: That's Tara's line. You: *Nisi, ali sad znam.*
 
-say lidija: Koju tortu voliš? = What cake do you like? -> Volim čokoladnu. Zašto pitate? | Volim čokoladnu. Zašto pitaš? | Torta.
+say lidija: Koju tortu voliš? = What cake do you like? -> Volim čokoladnu. Zašto pitate? | Volim čokoladnu. Zašto pitaš? | Ima oko pedeset, mislim.
 s type: Ne znam ko je to. = I don't know who that is.
 s tiles: Pitala je da li dolazimo. = She asked whether we're coming.
 s listen: Znaš li možda kad počinje utakmica? = Do you happen to know when the match starts?

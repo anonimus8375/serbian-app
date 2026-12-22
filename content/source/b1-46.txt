@@ -81,8 +81,8 @@ you: Čekajte, da se nije zvao Miloš? = Wait, his name wasn't Miloš, was it?
 qe: Who is the flat for? -> Jelena | Alberto and Una | Miloš
 qe: What isn't included in the rent? -> The bills | The furniture | The washing machine
 qe: Why was the landlord unhappy with the last tenant? -> He played the guitar | He kept three cats in the flat | He never paid the rent on time
-say stanodavac: Kirija je četiristo evra. = The rent's four hundred euros. -> Da li su režije uključene? | Da li su režije uključena? | Kirija.
-say stanodavac: Imate li još pitanja? = Any more questions? -> Da. Može li sa ljubimcem? | Da. Može li sa ljubimac? | Pitanje.
+say stanodavac: Kirija je četiristo evra. = The rent's four hundred euros. -> Da li su režije uključene? | Da li su režije uključena? | Dvadeset evra po osobi.
+say stanodavac: Imate li još pitanja? = Any more questions? -> Da. Može li sa ljubimcem? | Da. Može li sa ljubimac? | Sa njim, sa starim drugom.
 fill: ___ je kirija? = How much is the rent? -> Kolika | Koliki | Koliko
 hint: koliki
 match: stanodavac = landlord; stanar = tenant; režije = bills; grejanje = heating; ljubimac = pet
@@ -94,7 +94,7 @@ s listen: Stan ima pedeset kvadrata. = The flat's fifty square metres.
 s pick: Video sam vaš oglas za stan. = I saw your advert for the flat.
 s type: Da li je namešten? = Is it furnished?
 s tiles-en: Stan je mali, ali ima veliku terasu. = The flat's small, but it has a big balcony.
-say stanodavac: Dobar dan, izvolite? = Good afternoon, yes? -> Zovem zbog stana. Da li je još slobodan? | Zovem zbog stan. Da li je još slobodan? | Stan.
+say stanodavac: Dobar dan, izvolite? = Good afternoon, yes? -> Zovem zbog stana. Da li je još slobodan? | Zovem zbog stan. Da li je još slobodan? | Brzo učim i dobro radim u timu.
 s listen: Koliko kvadrata ima dnevna soba? = How many square metres is the living room?
 s type-en: Da li je namešten? = Is it furnished?
 match: oglas = advert; kvadrata = square metres; namešten = furnished (m); spavaća soba = bedroom
@@ -119,7 +119,7 @@ s listen: Režije su sto evra mesečno. = The bills are a hundred euros a month.
 s pick: Struja nije uključena. = Electricity isn't included.
 s type: Da li su režije uključene? = Are the bills included?
 s tiles-en: Grejanje je skupo zimi. = Heating's expensive in winter.
-say jelena: A režije? = And the bills? -> Nisu uključene. | Nije uključene. | Kirija.
+say jelena: A režije? = And the bills? -> Nisu uključene. | Nije uključene. | Dva i po sata.
 s listen: Voda je uključena u kiriju. = Water's included in the rent.
 s type-en: Da li su režije uključene? = Are the bills included? / Are bills included? / Are utilities included?
 match: režije = bills; uključene = included (pl.); uključena = included (f); grejanje = heating; veš mašina = washing machine
@@ -131,7 +131,7 @@ s listen: Naš stanodavac je fin čovek. = Our landlord's a nice man.
 s pick: Prošli stanar je svirao gitaru. = The last tenant played the guitar.
 s type: Može li sa ljubimcem? = Are pets allowed?
 s tiles-en: Stanodavac ne voli buku. = The landlord doesn't like noise.
-say stanodavac: Je l' to veliki pas? = Is it a big dog? -> Nije pas, nego mala mačka. | Nije pas, nego malo mačka. | Pas.
+say stanodavac: Je l' to veliki pas? = Is it a big dog? -> Nije pas, nego mala mačka. | Nije pas, nego malo mačka. | Ja sam zadužen za sudove!
 s listen: Moj ljubimac je jako miran. = My pet's very quiet.
 s type-en: Može li sa ljubimcem? = Are pets allowed? / Can I have a pet?
 match: ljubimac = pet; ljubimcem = pet (with); stanar = tenant; mirno = quiet
@@ -143,7 +143,7 @@ s listen: Ugovor je na godinu dana. = The contract's for a year.
 s pick: Ovde treba Vaš potpis. = We need your signature here.
 s type: Gde je ugovor? = Where's the contract?
 s tiles-en: Plaćam kiriju unapred. = I pay the rent in advance.
-say una: Je l' ugovor u redu? = Is the contract OK? -> Jeste, pročitao sam sve. | Jeste, pročitao si sve. | Ugovor.
+say una: Je l' ugovor u redu? = Is the contract OK? -> Jeste, pročitao sam sve. | Jeste, pročitao si sve. | Ja sam zadužen za njega.
 s type-en: Ugovor je na godinu dana. = The contract's for a year / It's a one-year contract / The contract is for one year
 match: za izdavanje = to let; izdaje = lets (izdaje se: to let); useli = moves in; oglas = advert
 
@@ -154,7 +154,7 @@ s listen: Ovaj stan se izdaje. = This flat is to let.
 s pick: Ovde je noću jako mirno. = It's very quiet here at night.
 s type: Ovaj stan se izdaje. = This flat is to let.
 s tiles-en: Može da se useli odmah. = She can move in right away.
-say jelena: Pa, kakav je stan? = So, what's the flat like? -> Odličan! Svetao i namešten. | Odlična! Svetao i namešten. | Stan.
+say jelena: Pa, kakav je stan? = So, what's the flat like? -> Odličan! Svetao i namešten. | Odlična! Svetao i namešten. | U novom stanu, blizu crkve.
 s listen: Imam dobre vesti: stan je tvoj! = I've got good news: the flat's yours!
 s type-en: Kad može da se useli? = When can she move in? / When can he move in?
 match: spavaća soba = bedroom; veš mašina = washing machine; četiristo = four hundred; mirno = quiet

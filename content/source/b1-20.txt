@@ -94,8 +94,8 @@ you: Hvala! Mnogo ste ljubazni. = Thanks! You're very kind.
 
 qe: What's Alberto fixing? -> A shelf that fell off the wall | A door that doesn't close any more | A bike with a broken wheel
 qe: What does the shop assistant suggest instead of glue? -> A drill and screws | A hammer and nails | A roll of strong tape
-say prodavacica: Izvolite? = Can I help you? -> Treba mi ona stvar koja služi za šrafove. | Treba mi ona stvar koji služi za šrafove. | Alat.
-say prodavacica: Šta još? = What else? -> Ona stvar koju koristiš za eksere. | Ona stvar koja koristiš za eksere. | Čekić.
+say prodavacica: Izvolite? = Can I help you? -> Treba mi ona stvar koja služi za šrafove. | Treba mi ona stvar koji služi za šrafove. | Izgubio sam se, ali Marko me je vodio.
+say prodavacica: Šta još? = What else? -> Ona stvar koju koristiš za eksere. | Ona stvar koja koristiš za eksere. | Da bih stigao na posao.
 fill: Treba mi ona stvar ___ otvara flaše. = I need that thing that opens bottles. -> koja | koji | koju
 match: šrafciger = screwdriver; čekić = hammer; lepak = glue; makaze = scissors; alat = tools
 
@@ -119,7 +119,7 @@ s listen: Kako se zove ona stvar koja seče papir? = What do you call that thing
 s pick: Otvarač je u kuhinji. = The opener's in the kitchen.
 s type: Treba mi otvarač. = I need an opener.
 s tiles-en: Makaze su na stolu. = The scissors are on the table.
-say una: Šta tražiš? = What are you looking for? -> Onu stvar koja otvara flaše. | Ona stvar koji otvara flaše. | Flaša.
+say una: Šta tražiš? = What are you looking for? -> Onu stvar koja otvara flaše. | Ona stvar koji otvara flaše. | Da bih živeo sa Unom.
 s listen: Gde su makaze? = Where are the scissors?
 s type-en: Treba mi otvarač. = I need an opener / I need a bottle opener
 match: otvarač = opener; makaze = scissors; flašu = bottle (object); papir = paper
@@ -133,7 +133,7 @@ fill: To je stvar ___ koristim svaki dan. = It's a thing I use every day. -> koj
 hint: The thing is the object: *koju*.
 s type: Za šta služi ovo? = What's this for?
 s tiles-en: Ovo služi za flaše. = This is for bottles.
-say marko: Šta je ovo? = What's this? -> To je alat koji služi za šrafove. | To je alat koja služi za šrafove. | Alat.
+say marko: Šta je ovo? = What's this? -> To je alat koji služi za šrafove. | To je alat koja služi za šrafove. | Da bih razgovarao sa vama.
 s listen: Daj mi traku, molim te. = Give me the tape, please.
 s type-en: Za šta služi ovo? = What's this for? / What is this used for?
 match: lepak = glue; traku = tape (object); eksere = nails (object); šrafove = screws (object)
@@ -145,7 +145,7 @@ s listen: Žena koja radi u pekari zna moje ime. = The woman who works at the ba
 s pick: Devojka koju sam video juče je Jelena. = The girl I saw yesterday is Jelena.
 s type: Čovek koji radi u gvožđari. = The man who works at the hardware shop.
 s tiles-en: Ljudi koji žive ovde su dobri. = The people who live here are nice.
-say vesna: Ko je onaj čovek? = Who's that man? -> To je čovek koji živi dole. | To je čovek koja živi dole. | Čovek.
+say vesna: Ko je onaj čovek? = Who's that man? -> To je čovek koji živi dole. | To je čovek koja živi dole. | Silazim, odmah sam dole!
 s listen: Kako se zove onaj koji uvek kasni? = What's the name of the one who's always late?
 s type-en: Čovek koji radi u gvožđari. = The man who works at the hardware shop
 match: gvožđari = hardware shop (location); gvožđaru = hardware shop (object); uređaj = device; alat = tools
@@ -157,7 +157,7 @@ s listen: Kafić koji je na uglu je odličan. = The café on the corner is excel
 s pick: Grad koji mi se najviše sviđa je Novi Sad. = The city I like best is Novi Sad.
 s type: Idem u gvožđaru. = I'm going to the hardware shop.
 s tiles-en: Restoran koji Ana voli je dobar. = The restaurant Ana loves is good.
-say jelena: Koja ti je omiljena ulica? = What's your favourite street? -> Ona koja ide do reke. | Ona koji ide do reke. | Ulica.
+say jelena: Koja ti je omiljena ulica? = What's your favourite street? -> Ona koja ide do reke. | Ona koji ide do reke. | Da bih živeo sa Unom.
 s listen: To je kraj koji volim. = It's a neighbourhood I love.
 s type-en: Idem u gvožđaru. = I'm going to the hardware shop
 match: koju = which (f. object); drveta = wood (genitive); seče = cuts; popravim = I fix
@@ -169,7 +169,7 @@ s listen: Služi za zid i šrafove. Šta je to? Bušilica! = It's for walls and 
 s pick: Ova stolica je od drveta. = This chair is made of wood.
 s type: Služi za papir. = It's for paper.
 s tiles-en: Koristi se u kuhinji, a seče hleb. = It's used in the kitchen and cuts bread.
-say tara: Kako se kaže ono što seče papir? = What's the word for the thing that cuts paper? -> Mislim da su to makaze. | Mislim da je to makaze. | Papir.
+say tara: Kako se kaže ono što seče papir? = What's the word for the thing that cuts paper? -> Mislim da su to makaze. | Mislim da je to makaze. | Sleteli smo, čekamo kofer.
 s listen: Imaš li bušilicu? = Have you got a drill?
 s type-en: To je nešto kao lepak. = It's something like glue
 match: bušilicu = drill (object); čekić = hammer; šrafciger = screwdriver; otvarač = opener
@@ -193,7 +193,7 @@ roleplay: Your turn: get what you need without the words
 + Hvala, mnogo ste ljubazni! -> end
 - Bušilica imam. :: Object: *bušilicu*.
 
-say ana: Ko je popravio policu? = Who fixed the shelf? -> Ja! Marko mi je dao bušilicu. | Ja! Marko mi je dao bušilica. | Polica.
+say ana: Ko je popravio policu? = Who fixed the shelf? -> Ja! Marko mi je dao bušilicu. | Ja! Marko mi je dao bušilica. | Mislim da su to makaze.
 s type: Gde je alat? = Where are the tools?
 s tiles: Treba mi alat da popravim policu. = I need tools to fix the shelf.
 s listen: Moj tata ima alat za sve. = My dad's got a tool for everything.

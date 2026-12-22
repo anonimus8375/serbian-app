@@ -128,8 +128,8 @@ nenad: Ja glasam za tortu! = I vote for the cake!
 qe: Why doesn't Alberto vote in Serbia? -> He's a foreigner | He doesn't like any party | He forgot to register
 qe: How does Alberto get Nenad to calm down? -> He asks what it was like for him | He changes the subject to football | He leaves the table
 qe: What do they all finally agree on? -> The cake | The government | History
-say nenad: Šta misliš o našoj vladi? = What do you think of our government? -> Ne znam dovoljno o tome. A Vi? | Ne znam dovoljno o to. A Vi? | Vlada.
-say tara: Hoćeš li da pričamo o politici? = Do you want to talk about politics? -> Ne bih o tome, ako može. | Ne biste o tome, ako može. | Politika.
+say nenad: Šta misliš o našoj vladi? = What do you think of our government? -> Ne znam dovoljno o tome. A Vi? | Ne znam dovoljno o to. A Vi? | Zato što razmišljam o ponudi.
+say tara: Hoćeš li da pričamo o politici? = Do you want to talk about politics? -> Ne bih o tome, ako može. | Ne biste o tome, ako može. | Izgledate deset godina mlađe!
 fill: Ne bih ___ tome. = I'd rather not talk about it. -> o | od | na
 hint: stepping-out
 match: izbori = elections; vlada = government; zakon = law; vera = religion; mir = peace; granica = border
@@ -141,7 +141,7 @@ s listen: Slušam te, nastavi. = I'm listening, go on.
 s pick: Svako ima svoje viđenje. = Everyone sees it their own way.
 s type: Slušam te. = I'm listening.
 s tiles-en: Poštujem te, ali ne slažem se. = I respect you, but I don't agree.
-say stefan: Moja porodica je došla kao izbeglice. = My family came as refugees. -> Nisam to znao. Pričaj mi, ako hoćeš. | Nisam to zna. Pričaj mi, ako hoće. | Porodica.
+say stefan: Moja porodica je došla kao izbeglice. = My family came as refugees. -> Nisam to znao. Pričaj mi, ako hoćeš. | Nisam to zna. Pričaj mi, ako hoće. | Veći je i ima terasu.
 s listen: Ko sluša, ne sudi. = Someone who listens doesn't judge.
 s type-en: Svako ima svoje viđenje. = Everyone sees it their own way / Everybody has their own view / Everyone has their own view / Everyone has their own opinion
 match: slušam te = I'm listening; sudi = judges; sudim = I judge; poštujem = I respect; svako ima svoje viđenje = everyone sees it their own way
@@ -153,7 +153,7 @@ s listen: Kako ti to vidiš? = How do you see it?
 s pick: Je l' vlada ista kao pre? = Is the government the same as before?
 s type: Kako ti to vidiš? = How do you see it?
 s tiles-en: Zašto toliko ljudi ne glasa? = Why do so many people not vote?
-say nenad: Ti ne razumeš naš narod! = You don't understand our people! -> Možda. Možete li da mi objasnite? | Možda. Možeš li da mi objasnite? | Narod.
+say nenad: Ti ne razumeš naš narod! = You don't understand our people! -> Možda. Možete li da mi objasnite? | Možda. Možeš li da mi objasnite? | Izgledate deset godina mlađe!
 s listen: Kad su izbori? = When are the elections?
 s type-en: Kako je to bilo za vas? = What was that like for you? / What was it like for you? / How was that for you?
 match: narod = people, nation; stranka = party (political); stranke = parties (political); glasaš = you vote; glasao = voted (m)
@@ -165,7 +165,7 @@ s listen: Po meni, svaki političar priča isto. = In my opinion, every politici
 s pick: To je velika nepravda. = That's a great injustice.
 s type: Možda grešim, ali… = I may be wrong, but…
 s tiles-en: Svi imamo predrasude, i ja. = We all have prejudices, me too.
-say una: Jesu li svi političari isti? = Are all politicians the same? -> Možda grešim, ali mislim da nisu. | Možda grešim, ali misliš da nisu. | Političar.
+say una: Jesu li svi političari isti? = Are all politicians the same? -> Možda grešim, ali mislim da nisu. | Možda grešim, ali misliš da nisu. | Izgledate deset godina mlađe!
 s listen: Običan čovek hoće samo mir. = An ordinary person just wants peace.
 s type-en: Zakon treba da bude isti za sve. = The law should be the same for everybody / The law should be the same for everyone / The law should be the same for all
 match: političar = politician; političari = politicians; predrasuda = prejudice; predrasude = prejudices; nepravda = injustice; zakon = law
@@ -177,7 +177,7 @@ s listen: Ne bih o tome za stolom. = I'd rather not talk about it at the table.
 s pick: Osetljiva tema, ne bih sad. = A sensitive subject, I'd rather not now.
 s type: Ne bih o tome. = I'd rather not talk about it.
 s tiles-en: Kad smo kod torte, ko hoće još? = Speaking of cake, who wants more?
-say tara: A šta misliš o izborima? = And what do you think about the elections? -> Ajde da pričamo o nečem lepšem! | Ajde da pričamo o nešto lepše! | Izbori.
+say tara: A šta misliš o izborima? = And what do you think about the elections? -> Ajde da pričamo o nečem lepšem! | Ajde da pričamo o nešto lepše! | Mi u Italiji nemamo slavu.
 s listen: Dosta politike! = Enough politics!
 s type-en: Ne bih o tome. = I'd rather not talk about it / I'd rather not talk about that / I'd rather not discuss it / I'd rather not
 match: ne bih o tome = I'd rather not talk about it; o nečem lepšem = about something nicer; tema = topic; osetljiva = sensitive (f); izborima = elections (location)
@@ -189,7 +189,7 @@ s listen: U Italiji je svake godine nova vlada. = In Italy there's a new governm
 s pick: Kao stranac, vidim neke stvari drukčije. = As a foreigner, I see some things differently.
 s type: Ja sam stranac. = I'm a foreigner.
 s tiles-en: Na granici smo čekali tri sata. = We waited three hours at the border.
-say zoran: A kako je kod vas, u Italiji? = And what's it like in your country, in Italy? -> Isto, verujte mi! | Isto, veruj te! | Italija.
+say zoran: A kako je kod vas, u Italiji? = And what's it like in your country, in Italy? -> Isto, verujte mi! | Isto, veruj te! | Tobože u biblioteci!
 s listen: Strani pasoš i srpsko srce! = A foreign passport and a Serbian heart!
 s type-en: Ja sam stranac. = I'm a foreigner / I am a foreigner
 match: stranac = foreigner; strani = foreign (m); granica = border; granice = borders; izbeglice = refugees; izbeglica = refugee
@@ -201,7 +201,7 @@ s listen: O veri i politici ne pričam na poslu. = I don't talk about religion a
 s pick: Nisam vernik, ali poštujem običaje. = I'm not a believer, but I respect the customs.
 s type: Ne znam dovoljno o tome. = I don't know enough about it.
 s tiles-en: Treba poštovati običaje. = You should respect customs.
-say vesna: Jeste li Vi vernik? = Are you religious? -> To je lično pitanje, ne bih o tome. | To je lično pitanje, ne bih o to. | Vera.
+say vesna: Jeste li Vi vernik? = Are you religious? -> To je lično pitanje, ne bih o tome. | To je lično pitanje, ne bih o to. | Nemoj da se uvrediš, ali malo je previše.
 s listen: To je njihova stvar. = That's their business.
 s type-en: Ne znam dovoljno o tome. = I don't know enough about it / I don't know enough about that
 match: vera = religion; veri = religion (location); vernik = believer; poštovati = respect; mira = peace (genitive)

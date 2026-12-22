@@ -75,7 +75,9 @@ a question followed by a correction, or English that covers only half the line, 
 `scripts/source-lines.test.ts` enforces this: a Serbian line with more sentence breaks than
 its English fails the tests.
 One exercise per line. In option lists the **first option is the right one** (the app
-shuffles them); `+` marks another right option.
+shuffles them); `+` marks another right option. The app adds its own near misses to tiles, listening, gaps and replies,
+so write wrong options that are plausible: a whole sentence rather than a single word, about as long as the right one,
+and never something that could be said there.
 
 | Line | Exercise |
 | --- | --- |

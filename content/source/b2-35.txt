@@ -116,8 +116,8 @@ ana: Ne spava ona, Alberto. Marko spava. = She isn't asleep, Alberto. Marko is.
 qe: What's the dragon like? -> Hungry | Wicked | Very old
 qe: What does the princess have instead of a sword? -> A magic pot | A magic horse | A golden apple
 qe: Who falls asleep? -> Marko | The little girl | Alberto
-say ana: Kako počinje bajka? = How does a fairy tale begin? -> Bio jednom jedan car… | Bila jednom jedan car… | Kraj.
-say marko: A kraj bajke? = And the end of the tale? -> I živeli su srećno do kraja života. | I živeli su srećan do kraj života. | Početak.
+say ana: Kako počinje bajka? = How does a fairy tale begin? -> Bio jednom jedan car… | Bila jednom jedan car… | Kad budem znao, reći ću ti.
+say marko: A kraj bajke? = And the end of the tale? -> I živeli su srećno do kraja života. | I živeli su srećan do kraj života. | Ljubav na prvi pogled, bar moja!
 fill: ___ jednom jedna princeza. = Once upon a time there was a princess. -> Bila | Bio | Bilo
 hint: tale-openings
 match: zmaj = dragon; princeza = princess; car = emperor; dvorac = castle; kula = tower; mač = sword
@@ -129,7 +129,7 @@ s listen: Bila jednom jedna princeza. = Once upon a time there was a princess.
 s pick: Živela je preko sedam gora i sedam mora. = She lived over seven mountains and seven seas.
 s type: Bio jednom jedan car. = Once upon a time there was an emperor.
 s tiles-en: Car je imao tri sina i jednu kćer. = The emperor had three sons and one daughter.
-say duda: Hoćeš li bajku ili vesti? = Do you want a fairy tale or the news? -> Bajku! Dosta mi je vesti. | Bajka! Dosta mi je vesti. | Radio.
+say duda: Hoćeš li bajku ili vesti? = Do you want a fairy tale or the news? -> Bajku! Dosta mi je vesti. | Bajka! Dosta mi je vesti. | Povuci ovde, polako.
 s listen: Bio jednom jedan stari dvorac. = Once upon a time there was an old castle.
 s type-en: Bila jednom jedna princeza. = Once upon a time there was a princess / There was once a princess / Once there was a princess
 match: bio jednom = once there was (m); bila jednom = once there was (f); bajka = fairy tale; sedam gora = seven mountains; sedam mora = seven seas; kći = daughter
@@ -141,7 +141,7 @@ s listen: Zla veštica živi u kuli. = The wicked witch lives in the tower.
 s pick: Zmaj čuva zlatnu jabuku. = The dragon guards the golden apple.
 s type: Junak ima čarobni mač. = The hero has a magic sword.
 s tiles-en: Car je bio zao, a carica dobra. = The emperor was wicked, and the empress was good.
-say tara: Ko je junak tvoje bajke? = Who's the hero of your fairy tale? -> Princeza! Zmaj samo hoće da jede. | Princezu! Zmaj samo hoće da jede. | Bajka.
+say tara: Ko je junak tvoje bajke? = Who's the hero of your fairy tale? -> Princeza! Zmaj samo hoće da jede. | Princezu! Zmaj samo hoće da jede. | U jednoj firmi u centru.
 s listen: Spasi me od zmaja! = Save me from the dragon!
 s type-en: Zla veštica živi u kuli. = The wicked witch lives in the tower / The evil witch lives in the tower / A wicked witch lives in the tower / The wicked witch lives in a tower
 match: junak = hero; hrabri = brave (m); zla = wicked (f); zao = wicked (m); spasao = saved (m); spasi = save!
@@ -164,7 +164,7 @@ s listen: Junak uze mač i ode u dvorac. = The hero took his sword and went to t
 s pick: U dvorcu nije bilo nikoga, samo mačka. = There was nobody in the castle, only a cat.
 s type: Dođe zmaj! = Along came a dragon!
 s tiles-en: Bori se mačem tri dana i tri noći. = He fights with his sword for three days and three nights.
-say ana: A onda? = And then? -> Onda je junak spasao cara, i kraj. | Onda je junak spasao car, i kraj. | Onda.
+say ana: A onda? = And then? -> Onda je junak spasao cara, i kraj. | Onda je junak spasao car, i kraj. | Princeza! Zmaj samo hoće da jede.
 s listen: Čarobna reč je "molim". = The magic word is "please".
 s type-en: Junak ima čarobni mač. = The hero has a magic sword / The hero's got a magic sword / The hero has the magic sword
 match: mačem = with a sword; dvorcu = castle (location); zmaju = dragon (dative); zmaja = dragon (object); čarobni = magic (m); čarobna = magic (f)
@@ -174,7 +174,7 @@ s listen: Lidija peva pesmu o caru i devojci. = Lidija's singing a song about an
 grammar: tale-openings
 s tiles: Svaka pesma ima svoju bajku. = Every song has a fairy tale of its own.
 s pick: "Zlatna moja, zlatna…" Šta to Zoran peva? = "My golden one, my golden one…" What's that Zoran's singing?
-say lidija: Znaš li ovu pesmu, Alberto? = Do you know this song, Alberto? -> Ne znam reči, ali pevam! | Ne zna reči, ali peva! | Bajka.
+say lidija: Znaš li ovu pesmu, Alberto? = Do you know this song, Alberto? -> Ne znam reči, ali pevam! | Ne zna reči, ali peva! | Princeza! Zmaj samo hoće da jede.
 s listen: Stare pesme pričaju bajke. = Old songs tell fairy tales.
 s type: Znam ovu pesmu! = I know this song!
 s type-en: Svaka pesma ima svoju bajku. = Every song has its own fairy tale / Every song has a fairy tale of its own / Each song has its own fairy tale
@@ -187,7 +187,7 @@ s listen: Bio jednom jedan Italijan u Beogradu. = Once upon a time there was an 
 s pick: Nije imao mač, ali je imao telefon. = He didn't have a sword, but he had a phone.
 s type: I živeli su srećno. = And they lived happily.
 s tiles-en: Išao je preko sedam mora zbog ljubavi. = He went over seven seas because of love.
-say una: A princeza, kakva je? = And the princess, what's she like? -> Pametna, i uvek kasni. | Pametan, i uvek kasni. | Princeza.
+say una: A princeza, kakva je? = And the princess, what's she like? -> Pametna, i uvek kasni. | Pametan, i uvek kasni. | Vraćajući se sa posla.
 s listen: Zmaj se zvao "padeži". = The dragon was called "cases".
 s type-en: I živeli su srećno do kraja života. = And they lived happily ever after / And they lived happily to the end of their lives / They lived happily ever after
 match: živeli su srećno = they lived happily; do kraja života = ever after; princezu = princess (object); kuli = tower (location); čarobni = magic (m)

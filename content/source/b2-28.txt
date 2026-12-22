@@ -124,8 +124,8 @@ duda: Ma, pusti. Skidam kapu psu: on je prvi probao! = Oh, forget it. I take my 
 qe: What does Alberto think of Rada's pie? -> It'll do, but the crust's dry | It's the best he's ever eaten | It's much too salty for him
 qe: What's Rada's secret, according to Duda? -> She buys the filo | She uses her mother's recipe | She bakes all night
 qe: What happened to Alberto's piece of pie? -> The dog ate it | Una ate it | The judges took it
-say duda: Dobila sam prvu nagradu! = I've won first prize! -> Svaka čast, baba! | Svako, baba! | Pita.
-say una: Miloš kaže da je najbolji na svetu. = Miloš says he's the best in the world. -> Ma, samo priča! | Ma, samo pričam! | Muzika.
+say duda: Dobila sam prvu nagradu! = I've won first prize! -> Svaka čast, baba! | Svako, baba! | Pritisnite dugme i pričajte, baba!
+say una: Miloš kaže da je najbolji na svetu. = Miloš says he's the best in the world. -> Ma, samo priča! | Ma, samo pričam! | Jako je vruće.
 fill: ___ čast na torti! = Hats off for the cake! -> Svaka | Svako | Svaki
 hint: praise-scale
 match: nagrada = prize; žiri = judges; medalja = medal; testo = dough; pečurke = mushrooms; pavlaka = sour cream
@@ -137,7 +137,7 @@ s listen: Položio si? Svaka čast! = You passed? Well done!
 s pick: Uradila je to kao od šale. = She did it effortlessly.
 s type: Svaka čast! = Well done!
 s tiles-en: Dobili smo veliki aplauz. = We got a big round of applause.
-say tara: Položila sam sve ispite! = I've passed all my exams! -> Svaka čast! Idemo da slavimo! | Svaka čast! Slavimo jeste! | Ispit.
+say tara: Položila sam sve ispite! = I've passed all my exams! -> Svaka čast! Idemo da slavimo! | Svaka čast! Slavimo jeste! | Ja ću Vas dodati, Lidija.
 s listen: Nenad ima zlatne ruke. = Nenad's very good with his hands.
 s type-en: Svaka čast! = Well done! / Hats off! / Congratulations! / Bravo!
 match: svaka čast = well done; kao od šale = effortlessly; zlatne ruke = golden hands; aplauz = applause; takmičenje = competition
@@ -148,7 +148,7 @@ grammar: praise-scale
 s listen: Una sve radi odlično, skidam kapu. = Una does everything brilliantly, I take my hat off.
 s pick: Sara je dobila medalju na takmičenju. = Sara won a medal at the competition.
 s type: Skidam kapu! = Hats off!
-say lidija: Kakva je supa? = How's the soup? -> Skidam kapu, Lidija! | Lupa gluposti, Lidija! | Supa.
+say lidija: Kakva je supa? = How's the soup? -> Skidam kapu, Lidija! | Lupa gluposti, Lidija! | Vesna, gledajte svoja posla!
 s listen: Stefan je dobar kao hleb. = Stefan's as good as gold.
 s type-en: Skidam kapu! = Hats off! / I take my hat off! / I take my hat off to you!
 match: skidam kapu = I take my hat off; medalju = medal (object); takmičenju = competition (location); dobar kao hleb = good as gold; ukusna = tasty (f)
@@ -160,7 +160,7 @@ s listen: Gleda me kao da nije ni luk jeo. = He's looking at me as if he had not
 s pick: Miloš se pravi lud kad treba da vrati lovu. = Miloš plays dumb when he has to give money back.
 s type: Ne pravi se lud! = Don't play dumb!
 s tiles-en: Pas je pojeo pitu, a gleda nas ni luk jeo ni luk mirisao! = The dog's eaten the pie, and he's looking at us as innocent as can be!
-say una: Ko je pojeo kolač? = Who ate the cake? -> Pitaj Taru, pravi se lud. | Pitaj Taru, pravim se lud. | Kolač.
+say una: Ko je pojeo kolač? = Who ate the cake? -> Pitaj Taru, pravi se lud. | Pitaj Taru, pravim se lud. | Skidam kapu, Lidija!
 s listen: Nenad se pravi lud: "Kakva dijeta?" = Nenad plays dumb: "What diet?"
 s type-en: Ne pravi se lud! = Don't play dumb! / Don't act dumb! / Don't pretend you don't know!
 match: ni luk jeo = has nothing to do with it; pravi se lud = plays dumb; ukusno = tasty; pečuraka = mushrooms (genitive); testa = dough (genitive)
@@ -172,7 +172,7 @@ s listen: Političar lupa gluposti. = The politician's talking nonsense.
 s pick: Sat vremena lupa gluposti! = He's been talking nonsense for an hour!
 s type: On samo priča. = He's all talk.
 s tiles-en: Taj portal lupa gluposti, ne veruj mu. = That news site talks nonsense, don't believe it.
-say stefan: Kakav je bio sastanak? = How was the meeting? -> Dosadan. Direktor lupa gluposti. | Dosadan. Direktor samo pričaju. | Sastanak.
+say stefan: Kakav je bio sastanak? = How was the meeting? -> Dosadan. Direktor lupa gluposti. | Dosadan. Direktor samo pričaju. | Vesna, gledajte svoja posla!
 s listen: Rada samo priča, a Duda pravi pitu. = Rada's all talk, and Duda makes the pie.
 s type-en: Ne lupaj gluposti! = Don't talk nonsense! / Don't talk rubbish! / Stop talking nonsense!
 match: samo priča = is all talk; lupa gluposti = talks nonsense; slama = straw; slamu = straw (object); nije loše = not bad
@@ -184,7 +184,7 @@ s listen: Vesna se hvali novom frizurom. = Vesna's boasting about her new hairst
 s pick: Ne pravi se važan, i ja to znam! = Don't show off, I know that too!
 s type: On se pravi važan. = He's showing off.
 s tiles-en: Ona se pravi važna, a ne zna ništa. = She shows off, and she doesn't know anything.
-say milos: Svirao sam pred hiljadu ljudi! = I've played in front of a thousand people! -> Ne pravi se važan, bilo nas je trideset! | Ne pravi se važna, bilo nas je trideset! | Muzika.
+say milos: Svirao sam pred hiljadu ljudi! = I've played in front of a thousand people! -> Ne pravi se važan, bilo nas je trideset! | Ne pravi se važna, bilo nas je trideset! | Pet hiljada. A čarapa je bila moja.
 s listen: Ko se mnogo hvali, malo radi. = Those who boast a lot do little.
 s type-en: On se pravi važan. = He's showing off / He's acting important / He shows off
 match: pravi se važan = shows off (m); pravi se važna = shows off (f); hvali = praises; nagradu = prize (object); žiri = judges
@@ -196,7 +196,7 @@ s listen: Nije loše, ali treba još soli. = Not bad, but it needs more salt.
 s pick: Testo je dobro, ali pečuraka je malo. = The dough's good, but there aren't many mushrooms.
 s type: Može da prođe. = It'll do.
 s tiles-en: Kad Nenad kaže "nije loše", to je kompliment! = When Nenad says "not bad", it's a compliment!
-say una: Kakva je moja supa? = What's my soup like? -> Iskreno? Nije loše! | Iskreno? Nije te loše! | Supa.
+say una: Kakva je moja supa? = What's my soup like? -> Iskreno? Nije loše! | Iskreno? Nije te loše! | Kuliraj, još pet minuta.
 s listen: Dodaj pavlaku, biće ukusno. = Add sour cream, it'll be tasty.
 s type-en: Može da prođe. = It'll do / It's passable / It's OK / It will do
 match: može da prođe = it'll do; nije loše = not bad; pavlaku = sour cream (object); šargarepa = carrot; kore = filo sheets; prsti = fingers

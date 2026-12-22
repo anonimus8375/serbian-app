@@ -117,8 +117,8 @@ you: Znači, pomirili smo se? Možeš li sad da pevaš? = So we've made up? Can 
 qe: Why is Una angry? -> Alberto joked about her singing | Alberto forgot her birthday | Alberto was late for dinner
 qe: How does Alberto apologise? -> He admits he went too far | He says she's too sensitive | He says nothing
 qe: What does Una want? -> A week of dishes and flowers | A song, sung in front of everybody | A new shower and a lock
-say una: Povredio si me. = You hurt me. -> Izvini, nisam tako mislio. | Izvini, nisi tako mislio. | Šala.
-say marko: Kasnim, izvini, brate! = I'm late, sorry, mate! -> Nije strašno. | Nije se brini. | Sat.
+say una: Povredio si me. = You hurt me. -> Izvini, nisam tako mislio. | Izvini, nisi tako mislio. | Mojim kolima!
+say marko: Kasnim, izvini, brate! = I'm late, sorry, mate! -> Nije strašno. | Nije se brini. | Mog brata, Luke.
 fill: Žao mi je ___ sam te povredio. = I'm sorry I hurt you. -> što | da | kako
 hint: real-apology
 match: tišina = silence; glas = voice; ruža = rose; lale = tulips; buket = bouquet; ponos = pride
@@ -130,7 +130,7 @@ s listen: Nisam bio u pravu. = I was wrong.
 s pick: On nikad ne priznaje grešku. = He never admits a mistake.
 s type: Preterao sam. = I went too far.
 s tiles-en: Znam da sam te uvredio. = I know I offended you.
-say ana: Vikao si na mene! = You shouted at me! -> Znam, preterao sam. | Znam, preterala sam. | Glas.
+say ana: Vikao si na mene! = You shouted at me! -> Znam, preterao sam. | Znam, preterala sam. | Za mene!
 s listen: Ostavi ponos i zovi je. = Forget your pride and call her.
 s type-en: Preterao sam. = I went too far / I overdid it / I've gone too far
 match: preterao = went too far (m); preterala = went too far (f); priznaje = admits; uvredio = offended (m); ponos = pride
@@ -142,7 +142,7 @@ s listen: Izvini, nisam tako mislila. = I'm sorry, I didn't mean it like that.
 s pick: Bez izgovora: ja sam kriv. = No excuses: it's my fault.
 s type: Nisam tako mislio. = I didn't mean it like that.
 s tiles-en: Bacio sam tvoje novine greškom. = I threw away your newspaper by mistake.
-say jelena: Rekao si da sam lenja! = You said I was lazy! -> Izvini, nisam tako mislio. | Izvini ako si lenja. | Lenja.
+say jelena: Rekao si da sam lenja! = You said I was lazy! -> Izvini, nisam tako mislio. | Izvini ako si lenja. | Po mom mišljenju, Ana.
 s listen: Greškom sam uzeo tvoje ključeve. = I took your keys by mistake.
 s type-en: Nisam tako mislio. = I didn't mean it like that / I didn't mean it that way / That's not what I meant
 match: nisam tako mislio = I didn't mean it like that (m); nisam tako mislila = I didn't mean it like that (f); greškom = by mistake; osramotio = embarrassed (m); pametnjaković = smart alec
@@ -154,7 +154,7 @@ s listen: Oprosti mi, molim te. = Forgive me, please.
 s pick: Izvinite, stvarno mi je žao. = Excuse me, I'm really sorry.
 s type: Oprosti mi. = Forgive me.
 s tiles-en: Ne ljuti se, molim te. = Don't be angry, please.
-say una: Još sam uvređena. = I'm still offended. -> Žao mi je što sam te povredio. | Žao mi je da sam te povredila. | Tišina.
+say una: Još sam uvređena. = I'm still offended. -> Žao mi je što sam te povredio. | Žao mi je da sam te povredila. | Miran je. Komšije su fine.
 s listen: Reci joj to tihim glasom. = Tell her that in a quiet voice.
 s type-en: Žao mi je što sam te povredio. = I'm sorry I hurt you / I'm sorry that I hurt you / Sorry I hurt you
 match: oprosti = forgive me!; povredio = hurt (m); povredila = hurt (f); ne ljuti se = don't be angry; uvređena = offended (f)
@@ -166,7 +166,7 @@ s listen: Opraštam ti, ali ovo je poslednji put. = I forgive you, but this is t
 s pick: Sve je u redu, ne brini. = It's all right, don't worry.
 s type: Opraštam ti. = I forgive you.
 s tiles-en: Una mu je oprostila posle dva dana. = Una forgave him after two days.
-say stefan: Izvini, zaboravio sam tvoj rođendan! = I'm sorry, I forgot your birthday! -> Nije strašno, ima ga i dogodine. | Strašno ti je, ima ga i dogodine. | Rođendan.
+say stefan: Izvini, zaboravio sam tvoj rođendan! = I'm sorry, I forgot your birthday! -> Nije strašno, ima ga i dogodine. | Strašno ti je, ima ga i dogodine. | Nije loš, ali je malo sebičan.
 s listen: Još sam uvređen, ali proći će. = I'm still offended, but it'll pass.
 s type-en: Opraštam ti. = I forgive you
 match: opraštam = I forgive; oprostila = forgave (f); uvređen = offended (m); idemo dalje = let's move on; ljutiš = you're angry
@@ -178,7 +178,7 @@ s listen: Ovaj buket je za tebe. = This bouquet's for you.
 s pick: Hoću da se iskupim, reci mi kako. = I want to make up for it, tell me how.
 s type: Kako da se iskupim? = How can I make it up to you?
 s tiles-en: Cveće pomaže, ali sudovi pomažu više. = Flowers help, but the dishes help more.
-say una: Zaboravio si moj rođendan! = You forgot my birthday! -> Oprosti! Vodim te na večeru. | Oprosti! Vodim ti na večeru. | Večera.
+say una: Zaboravio si moj rođendan! = You forgot my birthday! -> Oprosti! Vodim te na večeru. | Oprosti! Vodim ti na večeru. | Onaj ko je poslednji stigao!
 s listen: Moraš se nekako iskupiti! = You have to make up for it somehow!
 s type-en: Kako da se iskupim? = How can I make it up to you? / How can I make up for it? / How do I make it up to you?
 match: iskupim = (that) I make up for it; iskupiti = make up for it; ruže = roses; cveće = flowers; buket = bouquet
@@ -190,7 +190,7 @@ s listen: Pomirili su se posle pet minuta. = They made up after five minutes.
 s pick: Daj, zagrli me. = Come on, give me a hug.
 s type: Hajde da se pomirimo. = Let's make up.
 s tiles-en: Šta je bilo, bilo je, idemo dalje. = What's done is done, let's move on.
-say una: Je l' smo se pomirili? = Have we made up? -> Jesmo. Dođi da te zagrlim! | Jeste. Dođi da te zagrlim! | Tišina.
+say una: Je l' smo se pomirili? = Have we made up? -> Jesmo. Dođi da te zagrlim! | Jeste. Dođi da te zagrlim! | Niz ulicu, pa kroz park.
 s listen: Zagrlio sam je i sve je prošlo. = I hugged her and it all passed.
 s type-en: Hajde da se pomirimo. = Let's make up / Let's make peace
 match: pomirimo = (that) we make up; pomirili = made up (pl.); zagrli = hug!; zagrlio = hugged (m); tišini = silence (location)

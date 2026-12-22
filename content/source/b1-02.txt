@@ -88,7 +88,7 @@ you: Ne brini, popraviću ga. Danas sam majstor! = Don't worry, I'll fix it. Tod
 
 qe: What did Alberto fix? -> The washing machine | His old laptop | The neighbour's bike
 qe: What happened to Una's laptop? -> It fell off the table | Nothing, she just lost it | It was stolen on the bus
-say una: Jesi li uspeo? = Did you manage? -> Jesam, prodao sam ga! | Jesam, prodavao sam ga! | Uspeti.
+say una: Jesi li uspeo? = Did you manage? -> Jesam, prodao sam ga! | Jesam, prodavao sam ga! | Moji prijatelji.
 say una: Pokvarila sam laptop. = I broke the laptop. -> Ne brini, popraviću ga. | Ne brini, popravio si ga. | Laptop je.
 aspect: Konačno sam ___ mašinu! = I've finally fixed the machine! -> *popravio | popravljao :: It works now, the result: *popravio*.
 match: popravio = fixed; pokvario = broke; prodao = sold; dobio = got; potpisao = signed
@@ -100,7 +100,7 @@ s listen: Popravio sam mašinu. = I've fixed the machine.
 s pick: Una je popravila bicikl. = Una fixed the bike.
 s type: Konačno sam završio. = I've finally finished.
 s tiles-en: Rešio sam problem. = I've solved the problem.
-say stefan: Jesi li završio projekat? = Have you finished the project? -> Jesam, konačno! | Jesi, konačno! | Završiti.
+say stefan: Jesi li završio projekat? = Have you finished the project? -> Jesam, konačno! | Jesi, konačno! | Niko osim Une.
 s listen: Una je završila posao rano. = Una finished work early.
 s type-en: Popravio sam ga. = I've fixed it / I fixed it
 match: popravio = fixed (m); popravila = fixed (f); završio = finished; rešio = solved
@@ -160,7 +160,7 @@ s listen: Popravio sam mašinu, prodao bicikl i potpisao ugovor. = I fixed the m
 s pick: Mašina se pokvarila opet. = The machine broke down again.
 s type: Šta si uradio danas? = What did you get done today?
 s tiles-en: Ništa nisam završio. = I didn't finish anything.
-say una: Šta si uradio danas? = What did you get done today? -> Sve sam uradio! | Sve sam radio je! | Uradio.
+say una: Šta si uradio danas? = What did you get done today? -> Sve sam uradio! | Sve sam radio je! | Nedavno, pre mesec dana.
 s listen: Danas sam majstor! = Today I'm a handyman!
 s type-en: Danas sam uradio sve. = Today I got everything done / I did everything today
 match: mašina = machine; prodao = sold; promenio = changed; dobio = got
@@ -184,7 +184,7 @@ roleplay: Your turn: tell Una about your day
 + Kako? Popraviću ga, ne brini. -> end
 - Pokvario sam ga. :: Una broke it, not you. Say *Popraviću ga*.
 
-say tara: Šta je bilo sa autom? = What happened with the car? -> Pokvario se, ali sam ga popravio. | Pokvario je, ali sam popravio je. | Auto.
+say tara: Šta je bilo sa autom? = What happened with the car? -> Pokvario se, ali sam ga popravio. | Pokvario je, ali sam popravio je. | Kasno, imam puno posla.
 s type: Prodao sam stari telefon. = I sold my old phone.
 s tiles: Dobio sam poklon od Une. = I got a present from Una.
 s listen: Promenila je posao! = She's changed jobs!

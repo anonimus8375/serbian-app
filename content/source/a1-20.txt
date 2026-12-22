@@ -90,8 +90,8 @@ you: Može! = Sure!
 
 qe: What kind of burek does Una have? -> With cheese | With meat | With nothing
 qe: What does Alberto adore? -> Kajmak | Ajvar | Yoghurt
-say una: Hoćeš burek? = Do you want burek? -> Može! Sa sirom. | Sa sirom je ljuto. | Previše.
-say konobar: Izvolite, pljeskavica. = Here you are, pljeskavica. -> Hvala! Je l' ljuto? | Hvala! Ljuto je? Ne. | Pljeskavica.
+say una: Hoćeš burek? = Do you want burek? -> Može! Sa sirom. | Sa sirom je ljuto. | Zove se Luka.
+say konobar: Izvolite, pljeskavica. = Here you are, pljeskavica. -> Hvala! Je l' ljuto? | Hvala! Ljuto je? Ne. | Ja sam Alberto, novi komšija.
 q: “It's really delicious!”: -> Baš je ukusno! | Baš je ukusan! | Baš ukusno je!
 match: burek = burek; sir = cheese; kajmak = kajmak; ajvar = ajvar; pasulj = bean stew
 
@@ -102,7 +102,7 @@ s listen: Burek sa mesom. = Burek with meat.
 s pick: Burek i jogurt. = Burek and yoghurt.
 s type: Ja ću burek sa sirom. = I'll have a burek with cheese.
 s tiles-en: Obožavam burek! = I adore burek!
-say una: Sa sirom ili sa mesom? = With cheese or with meat? -> Sa sirom. | Sa sir. | Sir.
+say una: Sa sirom ili sa mesom? = With cheese or with meat? -> Sa sirom. | Sa sir. | Ima dvadeset četiri godine.
 s listen: Jogurt je dobar. = The yoghurt is good.
 s type-en: Burek sa sirom je ukusan. = The cheese burek is tasty / Burek with cheese is tasty
 match: sa sirom = with cheese; sa mesom = with meat; jogurt = yoghurt; burek = burek
@@ -162,7 +162,7 @@ s tiles: Je l' ljuto? = Is it spicy?
 grammar: taste
 s listen: Previše je ljuto! = It's too spicy!
 s pick: Malo je ljuto. = It's a bit spicy.
-say konobar: Ajvar? = Ajvar? -> Je l' ljuto? | Ljuto sam. | Previše.
+say konobar: Ajvar? = Ajvar? -> Je l' ljuto? | Ljuto sam. | Petsto evra.
 s type: Ljuto je, ali je ukusno. = It's spicy, but it's tasty.
 s tiles-en: Previše je slano. = It's too salty.
 s listen: Una ne voli ljuto. = Una doesn't like spicy food.

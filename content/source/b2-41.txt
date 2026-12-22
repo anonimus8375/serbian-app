@@ -120,8 +120,8 @@ you: Nerešeno. Savršeno za ručak u nedelju. = A draw. Perfect for Sunday lunc
 qe: Which team does Nenad support? -> Zvezda | Partizan | Neither
 qe: Who scored the last goal? -> Zvezda's own goalkeeper | The referee, by accident | A Partizan striker, with his head
 qe: Why's Alberto glad about the draw? -> Nobody will argue at lunch | He'd bet some money on it | He wants to watch extra time
-say nenad: Je l' bio penal?! = Was that a penalty?! -> Bio je penal, naravno! | Bila je penal, naravno! | Lopta.
-say tara: Za koga navijaš? = Who do you support? -> Za sve koji dele semenke. | Za svi koji dele semenke. | Sudija.
+say nenad: Je l' bio penal?! = Was that a penalty?! -> Bio je penal, naravno! | Bila je penal, naravno! | Za sve koji dele semenke.
+say tara: Za koga navijaš? = Who do you support? -> Za sve koji dele semenke. | Za svi koji dele semenke. | U velikoj sali, u deset.
 fill: Navijam za ___. = I support Zvezda. -> Zvezdu | Zvezda | Zvezde
 hint: at-the-match
 match: golman = goalkeeper; navijač = fan; stadion = stadium; faul = foul; penal = penalty; trener = coach
@@ -133,7 +133,7 @@ s listen: Dobio je crveni karton! = He got a red card!
 s pick: Korner za nas, svi napred! = A corner for us, everybody forward!
 s type: Ko je dao gol? = Who scored?
 s tiles-en: Prvo poluvreme je bilo dosadno. = The first half was boring.
-say ana: Zašto svi viču? = Why's everybody shouting? -> Dobili smo korner! | Dobio smo korner! | Fudbal.
+say ana: Zašto svi viču? = Why's everybody shouting? -> Dobili smo korner! | Dobio smo korner! | Za sve koji dele semenke.
 s listen: U drugom poluvremenu smo bili bolji. = We were better in the second half.
 s type-en: Ko je dao gol? = Who scored? / Who scored the goal? / Who scored a goal?
 match: korner = corner; ofsajd = offside; crveni karton = red card; karton = card; poluvreme = half-time; poluvremenu = half (location)
@@ -145,7 +145,7 @@ s listen: Pobedili smo za jedan koš. = We won by one basket.
 s pick: Košarka je naš sport. = Basketball's our sport.
 s type: Pobedili smo za jedan koš. = We won by one basket.
 s tiles-en: Luka igra košarku na terenu iza škole. = Luka plays basketball on the court behind the school.
-say tara: Kakva trojka! Jesi li video? = What a three-pointer! Did you see? -> Video sam! Pravo u koš! | Video sam! Prava u koš! | Lopta.
+say tara: Kakva trojka! Jesi li video? = What a three-pointer! Did you see? -> Video sam! Pravo u koš! | Video sam! Prava u koš! | Za sve koji dele semenke.
 s listen: Utakmica ide u produžetak! = The match is going to extra time!
 s type-en: Pobedili smo za jedan koš. = We won by one basket / We won by a basket
 match: koš = basket; trojka = three-pointer; trojku = three-pointer (object); teren = court; terenu = court (location); produžetak = extra time
@@ -157,7 +157,7 @@ s listen: Kakav servis! = What a serve!
 s pick: Finale je u nedelju u tri. = The final's on Sunday at three.
 s type: Finale je u nedelju. = The final is on Sunday.
 s tiles-en: Bio je ljut i razbio je reket. = He was angry and smashed his racket.
-say duda: Tiho, igra se finale! = Quiet, it's the final! -> Ko vodi, baba? | Ko vodim, baba? | Tenis.
+say duda: Tiho, igra se finale! = Quiet, it's the final! -> Ko vodi, baba? | Ko vodim, baba? | Za sve koji dele semenke.
 s listen: Kad je finale, grad je prazan. = When it's the final, the city's empty.
 s type-en: Finale je u nedelju. = The final is on Sunday / The final's on Sunday
 match: reket = racket; servis = serve; finale = final; finalu = final (location); pobeda = victory; pobedu = victory (object)
@@ -180,7 +180,7 @@ s listen: To nije bio faul! = That wasn't a foul!
 s pick: Bio je ofsajd, svi su videli. = It was offside, everybody saw it.
 s type: Bio je penal! = That was a penalty!
 s tiles-en: Nije sudija slep, nego smo mi loši. = The referee isn't blind, we're just bad.
-say nenad: Bio je ofsajd! = It was offside! -> Ma kakav ofsajd! Čist gol! | Ma kakva ofsajd! Čista gol! | Sudija.
+say nenad: Bio je ofsajd! = It was offside! -> Ma kakav ofsajd! Čist gol! | Ma kakva ofsajd! Čista gol! | Smor, bukvalno sam spavao.
 s listen: Slep si kao sudija! = You're as blind as a referee!
 s type-en: Sudija je slep! = The referee's blind! / The referee is blind! / The ref's blind! / The ref is blind!
 match: slep = blind; bio je penal = that was a penalty; faul = foul; ofsajd = offside; derbi = derby
@@ -192,7 +192,7 @@ s listen: Slavimo pobedu do jutra! = We're celebrating the victory till morning!
 s pick: Jedan poraz nije kraj sveta. = One defeat isn't the end of the world.
 s type: Bilo je nerešeno. = It was a draw.
 s tiles-en: Na stadionu je bilo trideset hiljada navijača. = There were thirty thousand fans at the stadium.
-say nenad: Izgubili smo… Nemoj ništa da mi kažeš. = We lost… Don't say anything to me. -> Dobro, Nenade. Hoćeš pivo? | Dobro, Nenade. Hoćete pivo? | Poraz.
+say nenad: Izgubili smo… Nemoj ništa da mi kažeš. = We lost… Don't say anything to me. -> Dobro, Nenade. Hoćeš pivo? | Dobro, Nenade. Hoćete pivo? | Za sve koji dele semenke.
 s listen: Nosi isti dres od prošle godine. = He's been wearing the same shirt since last year.
 s type-en: Bilo je nerešeno. = It was a draw / It was a tie / It ended in a draw
 match: poraz = defeat; poraza = defeat (genitive); pobedu = victory (object); dres = sports shirt; semenke = sunflower seeds; stadionu = stadium (location)

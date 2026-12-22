@@ -89,8 +89,8 @@ luka: Sad znam zašto živiš u ovom gradu. = Now I know why you live in this ci
 qe: What's in the old building among the houses? -> The kafana where Nenad worked | A museum of old photographs | The school Una went to
 qe: Where do they go after the kafana? -> Down the street, towards the river | Up the hill, towards the fortress | Straight home, by the first bus
 qe: What do Alberto and Una do every Sunday? -> They walk along the river | They go to the kafana | They visit Duda
-say luka: Gde idemo? = Where are we going? -> Kroz park, pa prema reci. | Kroz parka, pa prema reka. | Park.
-say luka: Uz brdo? Peške? = Up the hill? On foot? -> Nemaš valjda ništa protiv! | Nemaš valjda ništa među! | Brdo.
+say luka: Gde idemo? = Where are we going? -> Kroz park, pa prema reci. | Kroz parka, pa prema reka. | Kaže da će ih vratiti sutra.
+say luka: Uz brdo? Peške? = Up the hill? On foot? -> Nemaš valjda ništa protiv! | Nemaš valjda ništa među! | Sa drugovima.
 fill: Idemo prema ___. = We're going towards the river. -> reci | reka | reku
 hint: prepositions-cases
 match: kroz = through; uz = up, along; niz = down; među = among; protiv = against
@@ -115,7 +115,7 @@ s listen: Idemo na more sa dobrim prijateljima. = We're going to the seaside wit
 s pick: Sanjam o velikoj kući. = I dream of a big house.
 s type: Sedimo u staroj kafani. = We're sitting in an old kafana.
 s tiles-en: U našoj ulici nema mesta. = There's no room in our street.
-say vesna: Gde sad živi Marko? = Where does Marko live now? -> U novom stanu, blizu crkve. | U staroj stanu, blizu crkve. | Marko.
+say vesna: Gde sad živi Marko? = Where does Marko live now? -> U novom stanu, blizu crkve. | U staroj stanu, blizu crkve. | Kaže da će ih vratiti sutra.
 s listen: Upoznali su se u lepom gradu na moru. = They met in a beautiful town by the sea.
 s type-en: Sedimo u staroj kafani. = We're sitting in an old kafana / We're in an old kafana
 match: lepom = beautiful (m, location); našoj = our (f, location); kafani = kafana (location); tvrđavi = fortress (location)
@@ -127,7 +127,7 @@ s listen: Pričao sam sa njim juče. = I talked to him yesterday.
 s pick: Ne mogu bez tebe. = I can't do without you.
 s type: Idem sa njim. = I'm going with him.
 s tiles-en: Sve sam to uradio zbog nje. = I did all that because of her.
-say una: Hoćeš li sa mnom na pijacu? = Coming to the market with me? -> Hoću, idem sa tobom. | Hoću, idem sa ti. | Pijaca.
+say una: Hoćeš li sa mnom na pijacu? = Coming to the market with me? -> Hoću, idem sa tobom. | Hoću, idem sa ti. | Deci iz zgrade.
 s listen: Među nama je sve u redu. = Everything's fine between us.
 s type-en: Idem sa njom. = I'm going with her / I'm coming with her
 match: njom = her (with); njim = him (with); među = among; protiv = against
@@ -139,7 +139,7 @@ s listen: Idi niz ulicu, pa levo. = Go down the street, then left.
 s pick: Trčim uz brdo svako jutro. = I run up the hill every morning.
 s type: Nemam ništa protiv. = I've got nothing against it.
 s tiles-en: Idemo prema moru. = We're heading towards the sea.
-say marko: Pica večeras? = Pizza tonight? -> Nemam ništa protiv! | Nemam ništa među! | Pica.
+say marko: Pica večeras? = Pizza tonight? -> Nemam ništa protiv! | Nemam ništa među! | Ona koja ide do reke.
 s listen: Šetamo uz reku. = We're walking along the river.
 s type-en: Nemam ništa protiv. = I've got nothing against it / I don't mind / I have nothing against it
 match: ka = towards; kroz = through; niz = down; brdo = hill; reku = river (object)
@@ -156,7 +156,7 @@ hint: prepositions-cases
 fill: Živimo u ___ ulici. = We live in an old street. -> staroj | starom | stara
 hint: case-table
 s type: Idem ka centru. = I'm going towards the centre.
-say una: Sa kim si pričao? = Who were you talking to? -> Sa njim, sa starim drugom. | Sa njega, sa stari drug. | Drug.
+say una: Sa kim si pričao? = Who were you talking to? -> Sa njim, sa starim drugom. | Sa njega, sa stari drug. | U novom stanu, blizu crkve.
 s listen: Danas igramo protiv vas! = Today we're playing against you!
 match: velikoj = big (f, location); novom = new (location); ulicom = street (along); stazom = path (along)
 
@@ -165,7 +165,7 @@ s tiles: Idemo starom stazom prema tvrđavi. = We're taking the old path towards
 grammar: prepositions-cases
 s listen: Sa tvrđave se vidi cela reka. = From the fortress you can see the whole river.
 s type: Šetamo uz reku. = We're walking along the river.
-say jelena: Kako da dođem do vas? = How do I get to your place? -> Niz ulicu, pa kroz park. | Niz ulica, pa kroz parka. | Kuća.
+say jelena: Kako da dođem do vas? = How do I get to your place? -> Niz ulicu, pa kroz park. | Niz ulica, pa kroz parka. | Una mi ga je poklonila.
 s listen: Iza kuće je malo brdo. = Behind the house there's a little hill.
 s type-en: Šetamo uz reku. = We're walking along the river / We walk along the river
 match: reci = river (location); tvrđavi = fortress (location); uz = up, along; protiv = against

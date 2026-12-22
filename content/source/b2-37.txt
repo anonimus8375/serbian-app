@@ -114,8 +114,8 @@ you: Hvala Vam… Hvala ti! Omaklo mi se! = Thank you… Thank you! It slipped o
 qe: What does Nenad propose? -> That Alberto call him *ti* | That Alberto find a new job | A football bet
 qe: What is respect, according to Lidija? -> Doing the washing-up | Saying *Vi* to everybody | Wearing a tie at lunch
 qe: How does Alberto manage? -> He keeps slipping back to *Vi* | He refuses and leaves the room | He's perfect at it from the first day
-say stefan: Zašto mi persiraš? Drugari smo! = Why are you saying *Vi* to me? We're mates! -> Izvini, omaklo mi se! | Izvinite, omaklo mi se! | Posao.
-say direktorka: Slobodno me zovite po imenu. = Feel free to call me by my first name. -> Hvala Vam, Marija. | Hvala ti, prezime. | Ime.
+say stefan: Zašto mi persiraš? Drugari smo! = Why are you saying *Vi* to me? We're mates! -> Izvini, omaklo mi se! | Izvinite, omaklo mi se! | Sa "Poštovani".
+say direktorka: Slobodno me zovite po imenu. = Feel free to call me by my first name. -> Hvala Vam, Marija. | Hvala ti, prezime. | Sa "Poštovani".
 fill: Možemo li da ___ na ti? = Can we switch to *ti*? -> pređemo | pređem | pređi
 hint: offering-ti
 match: navika = habit; poštovanje = respect; prezime = surname; kravata = tie; drugar = mate; pristojan = polite (m)
@@ -127,7 +127,7 @@ s listen: Zašto mu persiraš? On ima deset godina! = Why are you saying *Vi* to
 s pick: Lekaru se kaže "Vi". = You say *Vi* to a doctor.
 s type: Da li ste Vi Alberto? = Are you Alberto? (formal)
 s tiles-en: Persiraj joj dok ti ne kaže drugačije. = Say *Vi* to her until she tells you otherwise.
-say una: Kako da pričam sa tvojim šefom? = How should I speak to your boss? -> Na Vi, dok ona ne predloži "ti". | Na ti, dok ona ne predloži "ti". | Šef.
+say una: Kako da pričam sa tvojim šefom? = How should I speak to your boss? -> Na Vi, dok ona ne predloži "ti". | Na ti, dok ona ne predloži "ti". | Iz jednog grada na moru.
 s listen: Persiranje mi je bilo teško na početku. = Saying *Vi* was hard for me at first.
 s type-en: Zašto mi persiraš? = Why are you saying Vi to me? / Why are you being so formal with me? / Why are you being formal with me?
 match: persiranje = saying *Vi*; persiraš = you say *Vi*; persiram = I say *Vi*; persiraj = say *Vi*!; starijima = to older people; stariji = older (m)
@@ -139,7 +139,7 @@ s listen: Slobodno me zovite po imenu. = Feel free to call me by my first name.
 s pick: Hajde da pređemo na ti, lakše je. = Let's switch to *ti*, it's easier.
 s type: Možemo li da pređemo na ti? = Can we switch to *ti*?
 s tiles-en: Mi smo na ti već godinama. = We've been on first-name terms for years.
-say direktorka: Možemo li da pređemo na ti? = Can we switch to *ti*? -> Naravno, drago mi je! | Naravno, drago Vam je! | Vi.
+say direktorka: Možemo li da pređemo na ti? = Can we switch to *ti*? -> Naravno, drago mi je! | Naravno, drago Vam je! | Bio jednom jedan car…
 s listen: Na ti smo, ne moraš tako. = We're on first-name terms, you don't have to do that.
 s type-en: Možemo li da pređemo na ti? = Can we switch to ti? / Can we use ti? / Shall we switch to first names? / Can we switch to first names?
 match: da pređemo na ti = (that) we switch to *ti*; na ti smo = we're on first-name terms; na Vi smo = we're on formal terms; po imenu = by first name; naviknem = (that) I get used to
@@ -151,7 +151,7 @@ s listen: Službeno, ja sam gospodin Petrović. = Officially, I'm Mr Petrović.
 s pick: Direktorka je na sastanku mnogo ozbiljnija. = The manager's much more serious at a meeting.
 s type: Službeno smo na Vi. = Officially we're on *Vi*.
 s tiles-en: Zove me po prezimenu samo kad je ljut. = He only calls me by my surname when he's angry.
-say stefan: Zašto me zoveš "gospodine Stefane"? = Why are you calling me "Mr Stefan"? -> Šef nas sluša! Budi ozbiljan. | Šef nas slušaš! Budi ozbiljan. | Gospodin.
+say stefan: Zašto me zoveš "gospodine Stefane"? = Why are you calling me "Mr Stefan"? -> Šef nas sluša! Budi ozbiljan. | Šef nas slušaš! Budi ozbiljan. | Na Vi, dok ona ne predloži "ti".
 s listen: Na Vi smo već deset godina. = We've been on formal terms for ten years.
 s type-en: Na poslu smo na Vi. = At work we're on formal terms / At work we say Vi to each other / At work we say Vi / We're on formal terms at work
 match: službeno = officially; drugari = mates; kravata = tie; prezimenu = surname (location); ozbiljnija = more serious (f)
@@ -163,7 +163,7 @@ s listen: Navikneš se posle nedelju dana. = You get used to it after a week.
 s pick: Nenade, hoćeš li još kafe? = Nenad, would you like more coffee?
 s type: Treba mi vremena da se naviknem. = I need time to get used to it.
 s tiles-en: Još uvek imam naviku da kažem "Vi". = I still have the habit of saying *Vi*.
-say lidija: Zašto mi opet kažeš "Vi"? = Why are you saying *Vi* to me again? -> Navika, Lidija! Izvini. | Naviku, Lidija! Izvini. | Vi.
+say lidija: Zašto mi opet kažeš "Vi"? = Why are you saying *Vi* to me again? -> Navika, Lidija! Izvini. | Naviku, Lidija! Izvini. | Pametna, i uvek kasni.
 s listen: Sad sam i sa Mirom na ti. = Now I'm on first-name terms with Mira too.
 s type-en: Treba mi vremena da se naviknem. = I need time to get used to it / I need some time to get used to it / It'll take me time to get used to it
 match: navika = habit; naviku = habit (object); navikneš = (that) you get used to; poštovanje = respect; poštovanja = respect (genitive)
@@ -175,7 +175,7 @@ s listen: Gospodine, dajte mi Vaše prezime. = Sir, give me your surname.
 s pick: Reci policajcu "Vi", uvek! = Say *Vi* to a policeman, always!
 s type: Izvinite, da li se mi znamo? = Excuse me, have we met?
 s tiles-en: Kako Vam je prezime? = What's your surname?
-say sluzbenica: Prezime? = Surname? -> Izvolite pasoš, sve piše. | Izvoli pasoš, sve piše. | Broj.
+say sluzbenica: Prezime? = Surname? -> Izvolite pasoš, sve piše. | Izvoli pasoš, sve piše. | "Srdačan pozdrav", i ime.
 s listen: Čiko, dajte nam loptu! = Mister, give us our ball!
 s type-en: Izvinite, da li se mi znamo? = Excuse me, have we met? / Excuse me, do we know each other? / Sorry, do we know each other?
 match: da li se mi znamo = have we met?; prezime = surname; čiko = mister; pristojno = polite (n); nepristojno = rude (n)
@@ -187,7 +187,7 @@ s listen: Izvinite, omaklo mi se! = Sorry, it slipped out!
 s pick: To je bilo malo nepristojno. = That was a bit rude.
 s type: Omaklo mi se. = It slipped out.
 s tiles-en: Nije nepristojno, samo je smešno. = It isn't rude, it's just funny.
-say vesna: Rekli ste mi "ti"! = You said *ti* to me! -> Izvinite, Vesna, omaklo mi se! | Izvini, Vesna, omaklo mi se! | Lift.
+say vesna: Rekli ste mi "ti"! = You said *ti* to me! -> Izvinite, Vesna, omaklo mi se! | Izvini, Vesna, omaklo mi se! | Na Vi, dok ona ne predloži "ti".
 s listen: Deca me zovu "čiko". Star sam! = Children call me "mister". I'm old!
 s type-en: Omaklo mi se. = It slipped out / It just slipped out
 match: omaklo mi se = it slipped out; nepristojno = rude (n); pristojan = polite (m); drugar = mate; slobodno me zovite po imenu = feel free to call me by my first name

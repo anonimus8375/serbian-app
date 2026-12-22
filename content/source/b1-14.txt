@@ -86,8 +86,8 @@ marko: Možda… = Maybe…
 qe: What would Ana like? -> To travel more | A bigger flat | To sleep
 qe: What does Alberto wish for? -> To speak Serbian like Una | To find a better job in Belgrade | To buy a new car
 qe: What is Marko's real wish? -> To marry Ana | To sleep all January | To travel
-say marko: Šta bi ti voleo? = What would you like? -> Voleo bih da govorim srpski bolje. | Voleo bi da govorim srpski bolje. | Kafa.
-say ana: Bilo bi lepo! = That would be nice! -> Jeste, bilo bi super! | Jeste, bila sam super! | Lepo.
+say marko: Šta bi ti voleo? = What would you like? -> Voleo bih da govorim srpski bolje. | Voleo bi da govorim srpski bolje. | Zato što je moja devojka odavde.
+say ana: Bilo bi lepo! = That would be nice! -> Jeste, bilo bi super! | Jeste, bila sam super! | Bilo je lepo!
 fill: Ja ___ voleo da putujem. = I'd like to travel. -> bih | bi | bismo
 match: bih = would (I); bismo = would (we); najradije = most of all; san = dream; želju = wish (object)
 
@@ -123,7 +123,7 @@ s listen: Najradije bih spavao ceo dan. = I'd much rather sleep all day.
 s pick: Bilo bi super da dođeš. = It would be great if you came.
 s type: Najradije bih ostao kod kuće. = I'd much rather stay at home.
 s tiles-en: Voleo bih da živim na moru. = I'd love to live by the sea.
-say una: Hoćeš u bioskop ili kod kuće? = Do you want to go to the cinema or stay at home? -> Najradije bih ostao kod kuće. | Najradije bi ostao kod kuće. | Bioskop.
+say una: Hoćeš u bioskop ili kod kuće? = Do you want to go to the cinema or stay at home? -> Najradije bih ostao kod kuće. | Najradije bi ostao kod kuće. | Izlaz pet, ukrcavanje je u deset.
 s listen: Najradije bih putovao oko sveta. = Most of all I'd like to travel around the world.
 s type-en: Bilo bi lepo. = That would be nice / It would be nice
 match: najradije = most of all; sveta = world (genitive); godinu = year (object); sledeće = next (f. genitive)
@@ -147,7 +147,7 @@ s listen: Mama bi volela da je zovem svaki dan. = Mum would like me to call her 
 s pick: Voleli bismo da dođete kod nas. = We'd love you to come to ours.
 s type: Imam jednu želju. = I've got one wish.
 s tiles-en: Srećna Nova godina! = Happy New Year!
-say ana: Koja je tvoja želja? = What's your wish? -> Da budemo svi zdravi. | Da bismo budemo zdravi. | Želja.
+say ana: Koja je tvoja želja? = What's your wish? -> Da budemo svi zdravi. | Da bismo budemo zdravi. | Ima nas pet.
 s listen: Una bi volela da Tara završi fakultet. = Una would like Tara to finish university.
 s type-en: Imam jednu želju. = I've got one wish / I have one wish
 match: želju = wish (object); venčamo = we get married; doček = New Year's Eve party; mogli = could (pl.)
@@ -159,7 +159,7 @@ s listen: Sinoć sam sanjao Italiju. = Last night I dreamt about Italy.
 s pick: To je moj san. = That's my dream.
 s type: Sanjam o moru. = I dream of the sea.
 s tiles-en: Kad bih mogao, živeo bih na moru. = If I could, I'd live by the sea.
-say una: O čemu maštaš? = What do you daydream about? -> O kući na moru. | O kuća na moru. | Maštam.
+say una: O čemu maštaš? = What do you daydream about? -> O kući na moru. | O kuća na moru. | Odvešću te ja.
 s listen: Šta si sanjao? = What did you dream about?
 s type-en: To je moj san. = That's my dream / It's my dream
 match: maštam = I daydream; san = dream; sanjam = I dream; kuću = house (object)
@@ -183,7 +183,7 @@ roleplay: Your turn: make a wish on New Year's Eve
 + Ozbiljno? Svaka čast! -> end
 - Venčali smo se. :: That's "we got married". Congratulate him: *Bravo!*
 
-say tara: Šta bi voleo za rođendan? = What would you like for your birthday? -> Voleo bih novu knjigu. | Voleo bi novu knjigu. | Rođendan.
+say tara: Šta bi voleo za rođendan? = What would you like for your birthday? -> Voleo bih novu knjigu. | Voleo bi novu knjigu. | Dvadesetog marta.
 s type: Voleli bismo da putujemo. = We'd like to travel.
 s tiles: Voleo bih da imam više vremena. = I'd like to have more time.
 s listen: Volela bih da živim u kući sa terasom. = I'd love to live in a house with a terrace.

@@ -73,8 +73,8 @@ marko: Znači, svi su je imali, samo ja ne! = So everyone's had it except me!
 qe: Who did Una lend the drill to? -> Ana | Marko | Miloš
 qe: Why did Miloš give the drill to Vesna? -> She said she needed it | He was moving to a new flat | Marko told him to do it
 qe: Where's the drill now? -> In a box at Una's | On the shelf at Vesna's | Nobody knows, it's lost
-say marko: Gde je moja bušilica? = Where's my drill? -> Vratio sam ti je u subotu. | Vratio sam je ti u subotu. | Bušilica.
-say ana: Je l' ti Una dala kutiju? = Did Una give you the box? -> Da, dala mi ju je. | Da, dala je mi ju. | Kutija.
+say marko: Gde je moja bušilica? = Where's my drill? -> Vratio sam ti je u subotu. | Vratio sam je ti u subotu. | Divna, ali malo tvrdoglava.
+say ana: Je l' ti Una dala kutiju? = Did Una give you the box? -> Da, dala mi ju je. | Da, dala je mi ju. | Samo Anu i Marka.
 fill: Dao sam ___ ga. = I gave it to him. -> mu | njega | on
 hint: clitic-order
 match: nestala = disappeared (f); pozajmila = lent (f); redosled = order; pismo = letter; kome = to whom
@@ -99,7 +99,7 @@ s listen: Ja sam joj ga poklonio. = I gave it to her as a present.
 s pick: Poslao sam vam ga juče. = I sent it to you yesterday.
 s type: Dao sam mu ga. = I gave it to him.
 s tiles-en: Hoću da ti ga kupim. = I want to buy it for you.
-say una: Jesi li dao Marku ključ? = Did you give Marko the key? -> Jesam, dao sam mu ga. | Jesam, dao sam ga mu. | Ključ.
+say una: Jesi li dao Marku ključ? = Did you give Marko the key? -> Jesam, dao sam mu ga. | Jesam, dao sam ga mu. | Samo Anu i Marka.
 s listen: Doneo sam ti ga. = I've brought it for you.
 s type-en: Dao sam mu ga. = I gave it to him / I gave him it
 match: kome = to whom; kutiji = box (location); bušilice = drill (genitive); pismo = letter
@@ -111,7 +111,7 @@ s listen: On mi ga je dao. = He gave it to me.
 s pick: Ana mi ga je poklonila. = Ana gave it to me as a present.
 s type: Dala mi ga je. = She gave it to me.
 s tiles-en: Nenad nam ga je objasnio. = Nenad explained it to us.
-say marko: Odakle ti taj sat? = Where did you get that watch? -> Una mi ga je poklonila. | Una je mi ga poklonila. | Sat.
+say marko: Odakle ti taj sat? = Where did you get that watch? -> Una mi ga je poklonila. | Una je mi ga poklonila. | Pametna je i duhovita.
 fill: Una mi ga ___ dala. = Una gave it to me. -> je | sam | si
 hint: clitic-je
 s type-en: Pokazala mi ga je. = She showed it to me / She showed me it
@@ -124,7 +124,7 @@ s listen: Film mi se svideo. = I liked the film.
 s pick: Muzika mi se svidela. = I liked the music.
 s type: Svidelo mi se. = I liked it.
 s tiles-en: Jako mi se svidela plaža. = I really liked the beach.
-say lidija: Kako ti se svidela torta? = How did you like the cake? -> Jako mi se svidela! | Jako se mi svidela! | Torta.
+say lidija: Kako ti se svidela torta? = How did you like the cake? -> Jako mi se svidela! | Jako se mi svidela! | Una mi ga je poklonila.
 s listen: Čini mi se da spava. = I think he's asleep.
 s type-en: Svidelo mi se. = I liked it
 match: svidelo = was liked (n); svidela = was liked (f); pozajmio = borrowed (m); vratila = gave back (f)
@@ -136,7 +136,7 @@ s listen: Da li si joj ga dao? = Did you give it to her?
 s pick: Jesi li mu ga vratio? = Did you give it back to him?
 s type: Da li ti se sviđa? = Do you like it?
 s tiles-en: Hoćeš li mi ga dati? = Will you give it to me?
-say una: Da li si joj poslao poruku? = Did you send her the message? -> Jesam, poslao sam joj je. | Jesam, poslao sam je joj. | Poruka.
+say una: Da li si joj poslao poruku? = Did you send her the message? -> Jesam, poslao sam joj je. | Jesam, poslao sam je joj. | Sa prijateljima i kolegama.
 s listen: Je l' ti se svidela knjiga? = Did you like the book?
 s type-en: Da li si mi ga poslao? = Did you send it to me? / Have you sent it to me?
 match: kome = to whom; nestala = disappeared (f); poslala = sent (f); redosled = order
@@ -148,7 +148,7 @@ s listen: Objasnila mi ga je. = She explained it to me.
 s pick: Rekao bih ti. = I'd tell you.
 s type: Vratiću ti ga. = I'll give it back to you.
 s tiles-en: Vratila mi ga je juče. = She gave it back to me yesterday.
-say marko: Pozajmio sam ti sto evra! = I lent you a hundred euros! -> Vratio sam ti ih! | Vratio sam ih ti! | Evro.
+say marko: Pozajmio sam ti sto evra! = I lent you a hundred euros! -> Vratio sam ti ih! | Vratio sam ih ti! | Jako mi se svidela!
 s listen: Pošalji mi ga. = Send it to me.
 s type-en: Vratiću ti ga sutra. = I'll give it back to you tomorrow / I'll return it to you tomorrow
 match: pozajmio = lent (m); pozajmila = lent (f); vratila = gave back (f); pokazao = showed (m)

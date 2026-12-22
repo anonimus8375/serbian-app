@@ -122,8 +122,8 @@ you: E, sad je kufer stvarno pun. = Well, now the suitcase really is full.
 qe: What happened when the boss asked why she was irritable? -> She snapped | She cried | She laughed
 qe: What did Una find on her car? -> A parking fine | A note from Vesna | A cat
 qe: How does the evening get worse? -> Jam on her white shirt | The lift stops again | There are no eggs
-say una: Hoćeš li ti da kuvaš? = Do you want to cook? -> Mrzi me. Hajde da naručimo! | Mrzim me. Hajde da naručimo! | Večera.
-say marko: Idemo na piće? = Shall we go for a drink? -> Nije mi do toga večeras. | Nisam mi do toga večeras. | Piće.
+say una: Hoćeš li ti da kuvaš? = Do you want to cook? -> Mrzi me. Hajde da naručimo! | Mrzim me. Hajde da naručimo! | Ja ću Vas dodati, Lidija.
+say marko: Idemo na piće? = Shall we go for a drink? -> Nije mi do toga večeras. | Nisam mi do toga večeras. | Pritisnite dugme i pričajte, baba!
 fill: Ova muzika mi ide na ___ . = This music's getting on my nerves. -> živce | živci | glava
 hint: emotion-idioms
 match: sekira = axe; kufer = suitcase; koža = skin; džem = jam; tegla = jar; puter = butter
@@ -135,7 +135,7 @@ s listen: Pala mi je sekira: dobio sam kaznu. = My heart sank: I got a fine.
 s pick: Od te priče mi se diže kosa na glavi! = That story makes my hair stand on end!
 s type: Pala mi je sekira. = My heart sank.
 s tiles-en: Kazna je sto evra! = The fine's a hundred euros!
-say una: Zašto si tako tužan? = Why are you so sad? -> Pala mi je sekira: let je otkazan. | Pao mi je sekira: let je otkazan. | Sekira.
+say una: Zašto si tako tužan? = Why are you so sad? -> Pala mi je sekira: let je otkazan. | Pao mi je sekira: let je otkazan. | Pritisnite dugme i pričajte, baba!
 s listen: Deda traži svoju sekiru. = Grandad's looking for his axe.
 s type-en: Pala mi je sekira. = My heart sank / I was crushed / I was gutted
 match: pala mi je sekira = my heart sank; kosa na glavi = hair on one's head; kazna = fine; kaznu = fine (object); sekiru = axe (object)
@@ -147,7 +147,7 @@ s listen: Nerviraš me kad kasniš. = You annoy me when you're late.
 s pick: Vesna mi ide na živce. = Vesna gets on my nerves.
 s type: Ideš mi na živce! = You're getting on my nerves!
 s tiles-en: Nervira me kad neko guta slogove. = It annoys me when somebody swallows syllables.
-say vesna: Kad će svadba? = When's the wedding? -> Vesna, gledajte svoja posla! | Vesna, gledajte svoj posao! | Svadba.
+say vesna: Kad će svadba? = When's the wedding? -> Vesna, gledajte svoja posla! | Vesna, gledajte svoj posao! | Ja ću Vas dodati, Lidija.
 s listen: Gledaj svoja posla! = Mind your own business!
 s type-en: Ova muzika mi ide na živce. = This music's getting on my nerves / This music gets on my nerves
 match: ide mi na živce = gets on my nerves; nervira = annoys; nerviraš = you annoy; gledaj svoja posla = mind your own business; živce = nerves
@@ -159,7 +159,7 @@ s listen: Dosta mi je kiše. = I've had enough of the rain.
 s pick: Dosta mi je svega, idem na more. = I've had enough of everything, I'm going to the seaside.
 s type: Pun mi je kufer! = I'm fed up!
 s tiles-en: Pun mi je kufer ovog posla. = I'm fed up with this job.
-say stefan: Opet radimo vikendom. = We're working at the weekend again. -> Pun mi je kufer! | Puna mi je kofer! | Vikend.
+say stefan: Opet radimo vikendom. = We're working at the weekend again. -> Pun mi je kufer! | Puna mi je kofer! | Od mog ćaleta.
 s listen: Dosta mi je, ne mogu više. = I've had enough, I can't take any more.
 s type-en: Pun mi je kufer! = I'm fed up! / I've had enough! / I've had it!
 match: pun mi je kufer = I'm fed up; dosta mi je = I've had enough; dosta mi je svega = I've had enough of everything; kufer = suitcase; besna = furious (f)
@@ -171,7 +171,7 @@ s listen: Mrzi me da ustanem. = I can't be bothered to get up.
 s pick: Taru mrzi da pere sudove. = Tara can't be bothered to do the dishes.
 s type: Nije mi do toga. = I'm not in the mood for that.
 s tiles-en: Mrzi me da kuvam, imamo puter i džem. = I can't be bothered to cook, we've got butter and jam.
-say marko: Idemo na trčanje? = Shall we go for a run? -> Mrzi me, hladno je. | Mrzi ti, hladno je. | Trčanje.
+say marko: Idemo na trčanje? = Shall we go for a run? -> Mrzi me, hladno je. | Mrzi ti, hladno je. | Ja ću Vas dodati, Lidija.
 s listen: Nije joj do priče, pusti je. = She's not in the mood to talk, leave her.
 s type-en: Mrzi me da ustanem. = I can't be bothered to get up / I can't be bothered getting up / I don't feel like getting up
 match: mrzi me = I can't be bothered; nije mi do toga = I'm not in the mood for that; nije mi do = I'm not in the mood for; puter = butter; teglu = jar (object)
@@ -183,7 +183,7 @@ s listen: Nenad je bio besan zbog utakmice. = Nenad was furious about the match.
 s pick: Izašao je iz kože kad je video račun. = He went out of his mind when he saw the bill.
 s type: Pukao mi je film! = I snapped!
 s tiles-en: Una je besna, ne pričaj sad. = Una's furious, don't talk now.
-say stefan: Zašto si vikao na šefa? = Why did you shout at the boss? -> Pukao mi je film. | Pukla mi je film. | Šef.
+say stefan: Zašto si vikao na šefa? = Why did you shout at the boss? -> Pukao mi je film. | Pukla mi je film. | Pa, ono, kao, nije loš.
 s listen: Kad sam nervozan, jedem čokoladu. = When I'm irritable, I eat chocolate.
 s type-en: Pukao mi je film! = I snapped! / I lost it! / I lost my temper!
 match: pukao mi je film = I snapped; iz kože = out of one's skin; besan = furious (m); nervozan = irritable (m); nervozna = irritable (f)
@@ -195,7 +195,7 @@ s listen: Diši, sve će biti u redu. = Breathe, everything will be all right.
 s pick: Una se smirila posle čaja. = Una calmed down after some tea.
 s type: Smiri se! = Calm down!
 s tiles-en: Kad se smirila, smejali smo se. = Once she'd calmed down, we laughed.
-say una: Ne mogu više! = I can't take any more! -> Diši duboko. Hoćeš li čaj? | Dišem duboko. Hoćeš li čaj? | Čaj.
+say una: Ne mogu više! = I can't take any more! -> Diši duboko. Hoćeš li čaj? | Dišem duboko. Hoćeš li čaj? | Pritisnite dugme i pričajte, baba!
 s listen: Spavao sam duboko. = I slept deeply.
 s type-en: Smiri se i diši. = Calm down and breathe
 match: smiri se = calm down!; smirila = calmed down (f); diši = breathe!; duboko = deeply; džema = jam (genitive)

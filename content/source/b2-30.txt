@@ -128,8 +128,8 @@ una: Dobro jutro! Zašto guska spava na mom krevetu? = Good morning! Why's the g
 qe: What time is it? -> Six in the morning | Ten in the morning | Four in the afternoon
 qe: What do they think happened to the goose? -> The fox took it | It flew away | Tara cooked it
 qe: Where is the goose really? -> On Una's bed | In the garden | In the fox's den
-say duda: Opet spavaš do deset! = You're sleeping till ten again! -> Znam, baba: ko rano rani… | Znam, baba: gde ima dima… | Krevet.
-say marko: Čekam taj posao već mesec dana. = I've been waiting for that job for a month. -> Strpljen, spašen. | Kratke noge. | Lisica.
+say duda: Opet spavaš do deset! = You're sleeping till ten again! -> Znam, baba: ko rano rani… | Znam, baba: gde ima dima… | Kao po loju! Gotov je sutra.
+say marko: Čekam taj posao već mesec dana. = I've been waiting for that job for a month. -> Strpljen, spašen. | Kratke noge. | Sto dvadeset.
 fill: Bez ___ nema nauke. = No pain, no gain. -> muke | muka | nauka
 hint: proverbs-work
 match: petao = rooster; kokoška = hen; guska = goose; patka = duck; golub = pigeon; lisica = fox
@@ -141,7 +141,7 @@ s listen: Bez muke nema nauke. = No pain, no gain.
 s pick: Naš petao peva u četiri. = Our rooster crows at four.
 s type: Bez muke nema nauke. = No pain, no gain.
 s tiles-en: Kakva muka, opet nema struje! = What a pain, no power again!
-say tara: Učim već tri sata! = I've been studying for three hours! -> Bez muke nema nauke! | Gde ima dima, nema vatre! | Škola.
+say tara: Učim već tri sata! = I've been studying for three hours! -> Bez muke nema nauke! | Gde ima dima, nema vatre! | Dosadan. Direktor lupa gluposti.
 s listen: Ko rano rani, prvi pije kafu. = Whoever gets up early has the first coffee.
 s type-en: Bez muke nema nauke. = No pain, no gain
 match: ko rano rani = the early bird; dve sreće grabi = catches the worm; bez muke nema nauke = no pain, no gain; muka = trouble; rani = gets up early
@@ -153,7 +153,7 @@ s listen: Jedna lasta ne čini proleće. = One swallow doesn't make a summer.
 s pick: Laste se vraćaju u aprilu. = The swallows come back in April.
 s type: Strpljen, spašen. = Patience pays off.
 s tiles-en: Stigao si! Bolje ikad nego nikad. = You've arrived! Better late than never.
-say marko: Pobedili smo jednom, idemo na prvo mesto! = We've won once, we're heading for first place! -> Jedna lasta ne čini proleće. | Jedna lasta čini proleće ne. | Lasta.
+say marko: Pobedili smo jednom, idemo na prvo mesto! = We've won once, we're heading for first place! -> Jedna lasta ne čini proleće. | Jedna lasta čini proleće ne. | Kao po loju! Gotov je sutra.
 s listen: Lasta ima gnezdo na terasi. = A swallow has a nest on the balcony.
 s type-en: Jedna lasta ne čini proleće. = One swallow doesn't make a summer / One swallow does not make a summer / One swallow doesn't make a spring
 match: strpljen = patient; spašen = saved; lasta = swallow; laste = swallows; gnezdo = nest; gnezdu = nest (location)
@@ -165,7 +165,7 @@ s listen: Sara je tiha, ali tiha voda breg roni. = Sara's quiet, but still water
 s pick: Ne znaš gde je? Ko pita, ne skita! = You don't know where it is? If you ask, you won't get lost!
 s type: Tiha voda breg roni. = Still waters run deep.
 s tiles-en: Golubovi lete u jatu. = Pigeons fly in a flock.
-say ana: Prvi put idem sama u Niš. = I'm going to Niš alone for the first time. -> Samo pitaj: ko pita, ne skita! | Jedna lasta ne čini proleće! | Niš.
+say ana: Prvi put idem sama u Niš. = I'm going to Niš alone for the first time. -> Samo pitaj: ko pita, ne skita! | Jedna lasta ne čini proleće! | Pitaj Taru, pravi se lud.
 s listen: Vrabac je mali, ali hrabar. = The sparrow's small but brave.
 s type-en: Tiha voda breg roni. = Still waters run deep / Quiet water wears away the hill
 match: tiha voda breg roni = still waters run deep; jatu = flock (location); golubovi = pigeons; vrabac = sparrow; krila = wings; krilo = wing
@@ -177,7 +177,7 @@ s listen: Gde ima dima, ima i vatre. = Where there's smoke, there's fire.
 s pick: Uzmi jaknu, bolje sprečiti nego lečiti! = Take a jacket, better safe than sorry!
 s type: U laži su kratke noge. = Lies have short legs.
 s tiles-en: Rekao je da je bolestan, a bio je na utakmici. U laži su kratke noge! = He said he was ill, and he was at the match. Lies have short legs!
-say vesna: Priča se da se Ana i Marko sele. = They say Ana and Marko are moving. -> Pa, gde ima dima, ima i vatre. | Pa, gde ima vatre, nema i dima. | Vesti.
+say vesna: Priča se da se Ana i Marko sele. = They say Ana and Marko are moving. -> Pa, gde ima dima, ima i vatre. | Pa, gde ima vatre, nema i dima. | Kao bubreg u loju! Mama kuva.
 s listen: Videla sam lisicu, ima kratke noge. = I saw the fox, it's got short legs.
 s type-en: Gde ima dima, ima i vatre. = Where there's smoke, there's fire / There's no smoke without fire
 match: gde ima dima = where there's smoke; skita = wanders about; kratke noge = short legs; bolje sprečiti nego lečiti = better safe than sorry; lisicu = fox (object)
@@ -189,7 +189,7 @@ s listen: Kod nas je bila ljubav na prvi pogled. = With us it was love at first 
 s pick: Za nju je to bilo na treći pogled. = For her it was at third sight.
 s type: Ljubav na prvi pogled! = Love at first sight!
 s tiles-en: Ljubav ulazi kroz stomak, kaže baba. = "Love comes in through the stomach," says Granny.
-say marko: Kako ste se ti i Una sreli? = How did you and Una meet? -> Ljubav na prvi pogled, bar moja! | Ljubav na prvu pogled, bar moja! | Una.
+say marko: Kako ste se ti i Una sreli? = How did you and Una meet? -> Ljubav na prvi pogled, bar moja! | Ljubav na prvu pogled, bar moja! | Kod kuće, pretpostavljam. Spavao sam.
 s type-en: To je bila ljubav na prvi pogled. = It was love at first sight
 match: ljubav na prvi pogled = love at first sight; golub = pigeon; pero = feather; guske = geese; patke = ducks
 
@@ -200,7 +200,7 @@ s listen: Ima dobra izreka za to. = There's a good saying for that.
 s pick: To je samo izreka, ne ljuti se. = It's only a saying, don't be angry.
 s type: Kako kaže moja baba… = As my granny says…
 s tiles-en: Duda ima izreke za svaki dan. = Duda has sayings for every day.
-say jelena: Još čekam odgovor za posao… = I'm still waiting for an answer about the job… -> Strpljen, spašen, Jelena. | Kratke noge, Jelena. | Posao.
+say jelena: Još čekam odgovor za posao… = I'm still waiting for an answer about the job… -> Strpljen, spašen, Jelena. | Kratke noge, Jelena. | Skidam kapu, Lidija!
 s listen: Izreke su stare, ali tačne. = Sayings are old, but true.
 s type-en: Kako kaže moja baba… = As my granny says / As my grandma says / As my grandmother says / Like my granny says
 match: izreka = saying; izreke = sayings; petla = rooster (object); kokoške = hens; patka = duck; guska = goose

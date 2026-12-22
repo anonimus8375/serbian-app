@@ -112,7 +112,7 @@ s listen: Treba nam kiseli kupus i meso. = We need sauerkraut and meat.
 s pick: Imamo luk, ali nemamo ulja. = We have onions, but we have no oil.
 s type: Ovo je babin recept. = This is granny's recipe.
 s tiles-en: Kupus je iz sela. = The cabbage is from the village.
-say una: Šta nam treba za sarmu? = What do we need for sarma? -> Kupus, meso i pirinač. | Kupus, meso je. | Sarma.
+say una: Šta nam treba za sarmu? = What do we need for sarma? -> Kupus, meso i pirinač. | Kupus, meso je. | Nedavno, pre mesec dana.
 s listen: Recept nije težak. = The recipe isn't hard.
 s type-en: Ovo je recept. = This is the recipe / Here's the recipe
 match: recept = recipe; sastojci = ingredients; kiseli kupus = sauerkraut; listove = leaves (object)
@@ -137,7 +137,7 @@ s listen: Sipaj ulje u tiganj. = Pour the oil into the pan.
 s pick: Stavi sve u šerpu. = Put everything into the pot.
 s type: Sipaj malo vode u šerpu. = Pour a little water into the pot.
 s tiles-en: Stavi tortu u rernu. = Put the cake in the oven.
-say lidija: Gde je tiganj? = Where's the frying pan? -> Na šporetu. | Na šporet je. | Tiganj.
+say lidija: Gde je tiganj? = Where's the frying pan? -> Na šporetu. | Na šporet je. | Samo jednom.
 s listen: Prži meso, pa dodaj luk. = Fry the meat, then add the onion.
 s type-en: Sipaj ulje. = Pour the oil / Pour in the oil
 match: prži = fry; sipaj = pour; ulje = oil; šerpa = pot; u šerpu = into the pot
@@ -149,7 +149,7 @@ s listen: Neka se kuva pola sata. = Let it cook for half an hour.
 s pick: Kuvaj deset minuta. = Cook for ten minutes.
 s type: Neka se kuva sat vremena. = Let it cook for an hour.
 s tiles-en: Torta je u rerni četrdeset minuta. = The cake is in the oven for forty minutes.
-say una: Koliko dugo? = How long? -> Neka se kuva sat vremena. | Neka se kuvam sat. | Dugo.
+say una: Koliko dugo? = How long? -> Neka se kuva sat vremena. | Neka se kuvam sat. | Idi pravo, pa skreni levo.
 s listen: Neka stoji preko noći. = Let it stand overnight.
 s type-en: Neka se kuva. = Let it cook / Let it simmer
 match: neka se kuva = let it cook; neka se kuva tri sata = let it cook for three hours; u rernu = into the oven; tiganj = frying pan
@@ -195,7 +195,7 @@ roleplay: Your turn: cook sarma with Lidija
 + Važi, imamo vremena! -> end
 - Kuva tri sat. :: *Tri sata*.
 
-say una: Šta kuvaš? = What are you cooking? -> Sarmu, mamin recept! | Sarma, mamin recept je. | Kuvaš.
+say una: Šta kuvaš? = What are you cooking? -> Sarmu, mamin recept! | Sarma, mamin recept je. | Došao sam u dva.
 s type: Stavi meso u listove kupusa. = Put the meat into the cabbage leaves.
 s tiles: Prži luk, pa dodaj meso. = Fry the onion, then add the meat.
 s listen: Gde je šerpa? = Where's the pot?

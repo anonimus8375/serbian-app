@@ -130,8 +130,8 @@ tara: Da skratim: nikad više. Do sledećeg vikenda. = To cut it short: never ag
 qe: What did Miloš forget? -> The tent | The guitar | The food
 qe: What did Tara hear all night? -> Frogs | Miloš's guitar | The neighbours
 qe: Why did Miloš scream? -> There was a spider in his sleeping bag | Lightning hit the car next to his tent | Sara scared him with a torch in the dark
-say tara: Nema signala, nema šatora, kapiraš? = No signal, no tent, you get it? -> Kapiram. Bukvalno katastrofa! | Kapiraš. Bukvalno katastrofa! | Šator.
-say sara: Znači, ono, kao, idemo ili ne? = So, like, are we going or not? -> Mislim da idemo. | Misliš da idemo. | Jezero.
+say tara: Nema signala, nema šatora, kapiraš? = No signal, no tent, you get it? -> Kapiram. Bukvalno katastrofa! | Kapiraš. Bukvalno katastrofa! | Taksista, on je duhovit.
+say sara: Znači, ono, kao, idemo ili ne? = So, like, are we going or not? -> Mislim da idemo. | Misliš da idemo. | Mojim kolima!
 fill: Umro sam od ___ ! = I died laughing! -> smeha | smehu | smešno
 hint: fillers
 match: komarac = mosquito; muva = fly; pauk = spider; pčela = bee; žaba = frog; munja = lightning
@@ -143,7 +143,7 @@ s listen: Znači, dolaziš u osam? = So you're coming at eight?
 s pick: Znači, to je to. = So that's that.
 s type: Znači, ovako… = So, it's like this…
 s tiles-en: Znači, opet ništa od kampovanja! = So, no camping again!
-say una: Kako se to desilo? = How did it happen? -> Znači, ovako: bila je noć… | Znači ovaj: bila je noć… | Noć.
+say una: Kako se to desilo? = How did it happen? -> Znači, ovako: bila je noć… | Znači ovaj: bila je noć… | U ovu kantu, komšinice.
 s listen: Znači, on je kriv, a ja plaćam? = So he's to blame, and I'm paying?
 s type-en: Znači, to je to. = So that's that / So, that's it / That's it, then
 match: ovako = like this; da skratim = to cut it short; i tako to = and so on; muve = flies; komarci = mosquitoes
@@ -155,7 +155,7 @@ s listen: On kao uči, a u stvari spava. = He's "studying", and actually he's as
 s pick: Treba mi nešto tipa kutija. = I need something like a box.
 s type: Bilo je, ono, super. = It was, like, great.
 s tiles-en: Kupi nešto tipa sok, voda i tako to. = Buy something like juice, water and stuff.
-say sara: Kakav je bio film? = How was the film? -> Pa, ono, kao, nije loš. | Pa, ona, kako, nije loš. | Film.
+say sara: Kakav je bio film? = How was the film? -> Pa, ono, kao, nije loš. | Pa, ona, kako, nije loš. | U Srbiji, pre rata.
 s listen: Kupi voće, tipa jabuke ili kruške. = Buy fruit, like apples or pears.
 s type-en: On kao uči. = He's supposedly studying / He's "studying" / He's pretending to study
 match: kao = like, sort of; tipa = like, such as; nešto tipa = something like; vreća = bag, sack; vreći = bag (location)
@@ -167,7 +167,7 @@ s listen: Bukvalno nisam spavao ni minut. = I literally didn't sleep a minute.
 s pick: Bilo je bukvalno sto komaraca! = There were literally a hundred mosquitoes!
 s type: Umro sam od smeha! = I died laughing!
 s tiles-en: Pauk je bukvalno bio na jastuku. = The spider was literally on the pillow.
-say una: Je l' bilo smešno? = Was it funny? -> Umro sam od smeha! | Umro sam na smehu! | Komedija.
+say una: Je l' bilo smešno? = Was it funny? -> Umro sam od smeha! | Umro sam na smehu! | Povuci ovde, polako.
 s listen: Vrisnula sam kad sam videla pauka. = I screamed when I saw the spider.
 s type-en: Bukvalno sam umro od smeha. = I literally died laughing / I literally died of laughter
 match: bukvalno = literally; umro sam od smeha = I died laughing; smeha = laughter (genitive); vrisnula = screamed (f); vrisnuo = screamed (m)
@@ -179,7 +179,7 @@ s listen: U stvari, nisam ni bio tamo. = Actually, I wasn't even there.
 s pick: Hoću da kažem, nije on loš čovek. = What I mean is, he isn't a bad person.
 s type: Hoću da kažem… = What I'm trying to say is…
 s tiles-en: U stvari, pčele su dobre, komarci su loši. = Actually, bees are good, mosquitoes are bad.
-say ana: Znači, ne sviđa ti se? = So you don't like it? -> Mislim, sviđa mi se, ali… | Misli, sviđa mi se, ali… | Boja.
+say ana: Znači, ne sviđa ti se? = So you don't like it? -> Mislim, sviđa mi se, ali… | Misli, sviđa mi se, ali… | Znači, ovako: bila je noć…
 s listen: Mislim, nije da mi smeta… = I mean, it's not that it bothers me…
 s type-en: U stvari, nisam ni bio tamo. = Actually, I wasn't even there / In fact, I wasn't even there
 match: hoću da kažem = what I'm trying to say is; pčela = bee; pčele = bees; mravi = ants; mrava = ants (genitive)
@@ -191,7 +191,7 @@ s listen: Kapiraš li ti šta on priča? = Do you get what he's saying?
 s pick: U tome je fora! = That's the trick!
 s type: Ne kapiram. = I don't get it.
 s tiles-en: To je bio samo fazon, bre! = It was only a joke, man!
-say tara: Kapiraš taj fazon? = Do you get that joke? -> Kapiram, ali nije smešno. | Kapiraš, ali nije smešno. | Fazon.
+say tara: Kapiraš taj fazon? = Do you get that joke? -> Kapiram, ali nije smešno. | Kapiraš, ali nije smešno. | Jako je vruće.
 s listen: Koja je fora s tim kampovanjem? = What's the big deal about camping?
 s type-en: Ne kapiram. = I don't get it / I don't understand
 match: kapiraš = you get it; kapiram = I get it; ne kapiram = I don't get it; fora = trick, joke; fazon = joke, prank
@@ -203,7 +203,7 @@ s listen: A ja kažem: "Je l' ti to ozbiljno?" = And I say: "Are you serious?"
 s pick: On u fazonu: "Nema šanse!" = He's like: "No way!"
 s type: I tako to. = And so on.
 s tiles-en: A Miloš u fazonu: "To nije moj pauk!" = And Miloš is like: "That isn't my spider!"
-say sara: I šta je on rekao? = And what did he say? -> On u fazonu: "Baš me briga!" | On u fazon: "Baš me briga!" | Pauk.
+say sara: I šta je on rekao? = And what did he say? -> On u fazonu: "Baš me briga!" | On u fazon: "Baš me briga!" | Zato što je danas post.
 s listen: Da skratim: zakasnili smo. = To cut it short: we were late.
 s type-en: A ona u fazonu: "Molim?!" = And she's like: "Excuse me?!" / And she was like: "Excuse me?!" / And she goes: "Excuse me?!"
 match: u fazonu = like (reporting a reaction); grom = thunder; munja = lightning; žabe = frogs; pauka = spider (object); komaraca = mosquitoes (genitive)

@@ -98,7 +98,7 @@ you: Važi! Posle sastanka… = OK! After the meeting…
 
 qe: When is the deadline? -> On Friday | Today | Next week
 qe: Why is Stefan changing jobs? -> Better pay and no overtime | He doesn't like Alberto | He's moving to Italy
-say stefan: Imaš li vremena? = Do you have time? -> Ne baš, imam sastanak. | Ne baš, imaš sastanak. | Vremena.
+say stefan: Imaš li vremena? = Do you have time? -> Ne baš, imam sastanak. | Ne baš, imaš sastanak. | Drugi, jeftiniji je.
 say stefan: Menjam posao! = I'm changing jobs! -> Ozbiljno? Bravo! | Ozbiljno? Menjam. | Posao je.
 q: “The boss (a woman) is on leave”: -> Šefica je na godišnjem. | Šefica je na posao. | Šef je na godišnjem odmor.
 match: rok = deadline; projekat = project; zadatak = task; klijent = client; plata = salary
@@ -110,7 +110,7 @@ s listen: Radimo zajedno u firmi. = We work together in the company.
 s pick: Kolege su u kancelariji. = The colleagues are in the office.
 s type: Ko je u kancelariji? = Who's in the office?
 s tiles-en: Ona je nova koleginica. = She's the new colleague.
-say stefan: Ko je nova koleginica? = Who's the new colleague? -> Ne znam, pitaj šefa. | Ne znam, pitaj šef. | Koleginica.
+say stefan: Ko je nova koleginica? = Who's the new colleague? -> Ne znam, pitaj šefa. | Ne znam, pitaj šef. | Isto kao kod vas.
 s listen: Radim u firmi od prošle godine. = I've worked in the company since last year.
 s type-en: U kancelariji. = In the office / At the office
 match: u kancelariji = in the office; u firmi = in the company; šefica = boss (f); laptop = laptop
@@ -134,7 +134,7 @@ s listen: Sastanak je sa klijentom. = The meeting is with a client.
 s pick: Ne mogu, na sastanku sam. = I can't, I'm in a meeting.
 s type: Sastanak je bio dosadan. = The meeting was boring.
 s tiles-en: Klijent je zadovoljan. = The client is happy.
-say stefan: Gde si bio? = Where were you? -> Na sastanku. | U sastanak. | Sastanak.
+say stefan: Gde si bio? = Where were you? -> Na sastanku. | U sastanak. | Slični vama!
 s listen: Kada Vam odgovara sastanak? = When does a meeting suit you?
 s type-en: Na sastanku sam. = I'm in a meeting
 match: imam sastanak u deset = I have a meeting at ten; klijent = client; na sastanku = in a meeting; zadatak = task
@@ -158,7 +158,7 @@ s listen: Moj laptop je spor. = My laptop is slow.
 s pick: Imam sastanak sa klijentom. = I have a meeting with a client.
 s type: Danas radim od kuće. = Today I'm working from home.
 s tiles-en: Kod kuće radim više. = At home I work more.
-say una: Radiš li danas od kuće? = Are you working from home today? -> Radim, petak je! | Radiš, petak je! | Kuće.
+say una: Radiš li danas od kuće? = Are you working from home today? -> Radim, petak je! | Radiš, petak je! | Danas je peti jul.
 s listen: Una radi u kancelariji, a ja kod kuće. = Una works in the office, and I work at home.
 s type-en: Radim od kuće. = I work from home / I'm working from home
 match: laptop = laptop; projekat = project; menja posao = is changing jobs; plata = salary
@@ -169,7 +169,7 @@ s listen: Posle posla idem u teretanu. = After work I go to the gym.
 s pick: Plata je u petak! = Payday is on Friday!
 s type: Posle posla sam umoran. = After work I'm tired.
 s tiles-en: Stefan menja posao. = Stefan is changing jobs.
-say stefan: Idemo na pivo posle posla? = Shall we go for a beer after work? -> Važi, u šest! | Važi, u šest je! | Posle.
+say stefan: Idemo na pivo posle posla? = Shall we go for a beer after work? -> Važi, u šest! | Važi, u šest je! | Za mene!
 s listen: Bolja plata, manje posla. = Better pay, less work.
 s type-en: Idemo na piće posle posla? = Shall we go for a drink after work? / Drinks after work?
 match: idemo na piće posle posla = shall we go for a drink after work?; plata = salary; menja posao = is changing jobs; godišnji odmor = annual leave

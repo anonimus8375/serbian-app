@@ -83,8 +83,8 @@ stefan: Vidiš? A sad, idemo na pauzu. Cela ekipa pije kafu u kuhinji. = You see
 qe: When is the report due? -> By the end of the day | By the end of the week | On Friday morning
 qe: What's already finished? -> The presentation | The whole report | The meeting with the boss
 qe: When's the meeting now? -> On Friday | Tomorrow | Today
-say stefan: Ko je zadužen za izveštaj? = Who's in charge of the report? -> Ja sam zadužen za njega. | Ja sam zadužena za njega. | Izveštaj.
-say direktorka: Kako ide izveštaj? = How's the report coming along? -> Skoro je gotov. | Skoro je gotova. | Izveštaj.
+say stefan: Ko je zadužen za izveštaj? = Who's in charge of the report? -> Ja sam zadužen za njega. | Ja sam zadužena za njega. | Skoro je gotov.
+say direktorka: Kako ide izveštaj? = How's the report coming along? -> Skoro je gotov. | Skoro je gotova. | Dva i po sata.
 fill: Poslaću ti to do ___ dana. = I'll send you that by the end of the day. -> kraja | kraj | kraju
 hint: deadlines
 match: izveštaj = report; prezentacija = presentation; odeljenje = department; budžet = budget; rokovi = deadlines
@@ -95,7 +95,7 @@ grammar: deadlines
 s listen: Sastanak je pomeren za petak. = The meeting's been moved to Friday.
 s pick: Posle sastanka idemo na kafu. = After the meeting we're going for a coffee.
 s type: Možemo li da pomerimo sastanak? = Can we move the meeting?
-say stefan: Je l' može sastanak u tri? = Is a meeting at three OK? -> Zauzet sam. Možemo li da ga pomerimo? | Zauzeta sam. Možemo li da ga pomerimo? | Sastanak.
+say stefan: Je l' može sastanak u tri? = Is a meeting at three OK? -> Zauzet sam. Možemo li da ga pomerimo? | Zauzeta sam. Možemo li da ga pomerimo? | Odlično! Direktorka je bila fina.
 s type-en: Sastanak je pomeren. = The meeting's been moved / The meeting has been rescheduled
 match: pomeriti = reschedule; pomerimo = (that) we move; pomeren = moved (m); odložiti = postpone
 
@@ -106,7 +106,7 @@ s listen: Poslaću ti prezentaciju mejlom. = I'll send you the presentation by e
 s pick: Prezentacija je u prilogu. = The presentation's attached.
 s type: Izveštaj je u prilogu. = The report's attached.
 s tiles-en: Zvao je klijent zbog projekta. = A client called about the project.
-say direktorka: Gde je izveštaj? = Where's the report? -> Poslao sam Vam ga mejlom. | Poslao sam ga Vam mejlom. | Mejl.
+say direktorka: Gde je izveštaj? = Where's the report? -> Poslao sam Vam ga mejlom. | Poslao sam ga Vam mejlom. | Nas četvoro, molim.
 s listen: Nisam dobio tvoj mejl. = I haven't got your email.
 s type-en: Izveštaj je u prilogu. = The report's attached / The report is attached
 match: prilogu = attachment (location); izveštaj = report; prezentaciju = presentation (object); projekta = project (genitive)
@@ -117,7 +117,7 @@ grammar: deadlines
 s listen: Rok je u petak. = The deadline's on Friday.
 s pick: Moram da završim do roka. = I have to finish by the deadline.
 s type: Kad je rok? = When's the deadline?
-say direktorka: Kada će biti spremno? = When will it be ready? -> Do kraja dana. | Do kraj dana. | Rok.
+say direktorka: Kada će biti spremno? = When will it be ready? -> Do kraja dana. | Do kraj dana. | Ja sam zadužen za njega.
 s listen: Izveštaj mora da bude gotov do petka. = The report has to be finished by Friday.
 s type-en: Do kraja dana. = By the end of the day
 match: do kraja dana = by the end of the day; roka = deadline (genitive); rokovi = deadlines; gotov = finished (m); gotova = finished (f)
@@ -129,7 +129,7 @@ s listen: Ana je zadužena za muziku. = Ana's in charge of the music.
 s pick: Ja sam odgovoran za budžet. = I'm responsible for the budget.
 s type: Ko je zadužen za ovo? = Who's in charge of this?
 s tiles-en: U odeljenju radi deset ljudi. = Ten people work in the department.
-say una: Ko kod nas pere sudove? = Who does the dishes in this house? -> Ja sam zadužen za sudove! | Ja sam zadužen o sudove! | Sudovi.
+say una: Ko kod nas pere sudove? = Who does the dishes in this house? -> Ja sam zadužen za sudove! | Ja sam zadužen o sudove! | Poslao sam Vam ga mejlom.
 s listen: Naše odeljenje nema budžet za to. = Our department hasn't got the budget for that.
 s type-en: Ko je zadužen za ovo? = Who's in charge of this? / Who's responsible for this?
 match: zadužen = in charge (m); zadužena = in charge (f); odgovoran = responsible (m); odeljenju = department (location)
@@ -140,7 +140,7 @@ grammar: deadlines
 s listen: Čuo si? Maja je dobila unapređenje! = Have you heard? Maja's got a promotion!
 s type: Idemo na pauzu? = Shall we take a break?
 s tiles-en: Cela ekipa je u kuhinji. = The whole gang's in the kitchen.
-say stefan: Kafa? = Coffee? -> Može! Treba mi pauza. | Može! Treba mi pauzu. | Kafa.
+say stefan: Kafa? = Coffee? -> Može! Treba mi pauza. | Može! Treba mi pauzu. | Ja sam zadužen za sudove!
 s listen: Kafa na poslu je gora nego kod kuće. = Coffee at work is worse than at home.
 s type-en: Idemo na pauzu? = Shall we take a break? / Are we going on a break?
 match: ekipa = the gang; unapređenje = promotion; kancelariji = office (location); sastanci = meetings
@@ -151,7 +151,7 @@ grammar: deadlines
 s listen: Ostajem u kancelariji do sedam. = I'm staying in the office until seven.
 s pick: Danas radim prekovremeno. = I'm working overtime today.
 s type: Ideš li na piće posle posla? = Are you coming for a drink after work?
-say una: Kad dolaziš kući? = When are you coming home? -> Kasnije, još sam u kancelariji. | Kasnije, još sam u kancelarija. | Kuća.
+say una: Kad dolaziš kući? = When are you coming home? -> Kasnije, još sam u kancelariji. | Kasnije, još sam u kancelarija. | Brzo učim i dobro radim u timu.
 s listen: Hoću unapređenje, a ne kafu! = I want a promotion, not a coffee!
 s type-en: Još sam u kancelariji. = I'm still at the office / I'm still in the office
 match: odeljenje = department; budžet = budget; unapređenje = promotion; ekipa = the gang

@@ -99,8 +99,8 @@ ana: Dogovoreno. Pravimo žurku za useljenje u subotu! = Deal. We're having a ho
 qe: What do they carry first? -> The boxes | The sofa | The bed
 qe: What's in the heavy box? -> Books | Plates | Clothes
 qe: What's the problem with the new flat? -> There's no lift | It's small and dark | It has no terrace
-say ana: Pazi, teško je! = Careful, it's heavy! -> Polako… Gde da ga stavim? | Polako… Gde ga je stavio? | Teško.
-say marko: Pravimo useljenje u subotu! = We're having a housewarming on Saturday! -> Super, doći ćemo! | Super, iselili smo se! | Subota.
+say ana: Pazi, teško je! = Careful, it's heavy! -> Polako… Gde da ga stavim? | Polako… Gde ga je stavio? | Ja sam platio.
+say marko: Pravimo useljenje u subotu! = We're having a housewarming on Saturday! -> Super, doći ćemo! | Super, iselili smo se! | Po mom mišljenju, Ana.
 match: kombi = van; nameštaj = furniture; kutije = boxes; orman = wardrobe; useljenje = housewarming
 
 ## lesson Packing [parts]
@@ -110,7 +110,7 @@ s listen: Kada se seliš? = When are you moving?
 s pick: Marko i Ana se sele u veći stan. = Marko and Ana are moving to a bigger flat.
 s type: Selimo se. = We're moving.
 s tiles-en: Stavi knjige u kutije. = Put the books in boxes.
-say jelena: Kada se seliš? = When are you moving? -> U subotu, i treba mi pomoć! | U subotu, i seliš se! | Stan.
+say jelena: Kada se seliš? = When are you moving? -> U subotu, i treba mi pomoć! | U subotu, i seliš se! | Izađi na sledećoj stanici.
 s listen: Imamo previše kutija! = We've got too many boxes!
 s type-en: Kada se seliš? = When are you moving?
 match: seliš = you're moving; sele = they're moving; kutije = boxes; terasom = terrace (instr.)
@@ -122,7 +122,7 @@ s listen: Imamo kombi za ceo dan. = We've got the van for the whole day.
 s pick: Nosi kutije iz kombija. = Carry the boxes out of the van.
 s type: Gde je kombi? = Where's the van?
 s tiles-en: Ima još mesta u kombiju. = There's still room in the van.
-say marko: Ima li još mesta u kombiju? = Is there any more room in the van? -> Ima, ali malo. | Ima, ali kombija. | Kombi.
+say marko: Ima li još mesta u kombiju? = Is there any more room in the van? -> Ima, ali malo. | Ima, ali kombija. | Mali, ali lep.
 s listen: Vozač čeka u kombiju. = The driver's waiting in the van.
 s type-en: Kombi je dole. = The van's downstairs / The van is downstairs
 match: kombi = van; kombija = van (genitive); nameštaja = furniture (genitive); kauča = sofa (genitive)
@@ -134,7 +134,7 @@ s listen: Ne mogu sam da nosim orman. = I can't carry the wardrobe on my own.
 s pick: Nosimo kauč na četvrti sprat. = We're carrying the sofa up to the fourth floor.
 s type: Polako, polako! = Easy, easy!
 s tiles-en: Imaju mnogo nameštaja. = They've got a lot of furniture.
-say ana: Možeš li da mi pomogneš? Treba da nosimo orman. = Can you help me? We need to carry the wardrobe. -> Mogu, čekaj malo. | Mogu, orman je. | Orman.
+say ana: Možeš li da mi pomogneš? Treba da nosimo orman. = Can you help me? We need to carry the wardrobe. -> Mogu, čekaj malo. | Mogu, orman je. | Mala, ali čista.
 s listen: Novi nameštaj je lep, ali skup. = The new furniture is nice, but expensive.
 s type-en: Pazi, teško je! = Careful, it's heavy! / Watch out, it's heavy!
 match: orman = wardrobe; nameštaj = furniture; stolice = chairs; polica = shelf
@@ -146,7 +146,7 @@ s listen: Uselili smo se u subotu. = We moved in on Saturday.
 s pick: Iselili smo se iz starog stana. = We've moved out of the old flat.
 s type: Uselili smo se! = We've moved in!
 s tiles-en: To je stan sa terasom. = It's a flat with a terrace.
-say una: Kakav je novi stan? = What's the new flat like? -> Veći je i ima terasu. | Veći je i iselili smo se. | Stan.
+say una: Kakav je novi stan? = What's the new flat like? -> Veći je i ima terasu. | Veći je i iselili smo se. | Ispred kuće, u osam.
 s listen: Stari stan je bio mali. = The old flat was small.
 s type-en: Uselili smo se. = We've moved in / We moved in
 match: uselili = moved in; iselili = moved out; zid = wall; zidu = wall (location)
@@ -171,7 +171,7 @@ s listen: Pozvali su nas na useljenje u subotu. = They've invited us to a housew
 s pick: Šta da ponesemo na useljenje? = What shall we take to the housewarming?
 s type: Srećno useljenje! = Happy housewarming!
 s tiles-en: Kupili smo im lampu za useljenje. = We bought them a lamp for the housewarming.
-say ana: Dobro došli! Uđite! = Welcome! Come in! -> Srećno useljenje! Lep stan! | Srećno useljenje! Iselili smo se! | Stan.
+say ana: Dobro došli! Uđite! = Welcome! Come in! -> Srećno useljenje! Lep stan! | Srećno useljenje! Iselili smo se! | Veći je i ima terasu.
 s listen: Posle useljenja je bilo puno posla. = After the housewarming there was lots of work.
 s type-en: Srećno useljenje! = Happy housewarming! / Congratulations on the new place!
 match: useljenje = housewarming; useljenja = housewarming (gen.); sliku = picture (object); policu = shelf (object)
@@ -195,7 +195,7 @@ roleplay: Your turn: help Marko and Ana move
 + Odlično! Šta da donesemo? -> end
 - Srećan rođendan! :: Wrong party! *Super, doći ćemo!*
 
-say una: Šta da kupimo Marku i Ani za useljenje? = What shall we get Marko and Ana for the housewarming? -> Jednu lepu lampu. | Jednu lepu lampa. | Useljenje.
+say una: Šta da kupimo Marku i Ani za useljenje? = What shall we get Marko and Ana for the housewarming? -> Jednu lepu lampu. | Jednu lepu lampa. | Posle pet.
 s type: Gde da stavim policu? = Where shall I put the shelf?
 s tiles: Stavi stolice na terasu. = Put the chairs on the terrace.
 s listen: Polica je pala! = The shelf's fallen down!

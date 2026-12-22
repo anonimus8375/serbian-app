@@ -113,8 +113,8 @@ you: Samo zbog jedne stvari: da sam znao, došao bih ranije. = Just about one th
 qe: What does Alberto say he might have become? -> A chef | A pilot | A lawyer
 qe: Why was Alberto still at the party where he met Una? -> He'd missed his bus | Marko asked him to stay | He was working there
 qe: What does he regret? -> Not coming earlier | Leaving Italy so early | Not having more money
-say una: Zašto nisi došao na žurku? = Why didn't you come to the party? -> Da sam znao, došao bih! | Ako sam znao, doći ću! | Žurka.
-say marko: Da li da prihvatim posao? = Should I accept the job? -> Da sam na tvom mestu, prihvatio bih. | Da sam na tvom mestu, prihvatim bih. | Posao.
+say una: Zašto nisi došao na žurku? = Why didn't you come to the party? -> Da sam znao, došao bih! | Ako sam znao, doći ću! | Neko koga ne poznajem.
+say marko: Da li da prihvatim posao? = Should I accept the job? -> Da sam na tvom mestu, prihvatio bih. | Da sam na tvom mestu, prihvatim bih. | Mislim da su to makaze.
 fill: Da ___ znao, došao bih. = If I had known, I would have come. -> sam | bih | ću
 hint: unreal-past
 match: kuvar = chef; advokat = lawyer; pisac = writer; zubar = dentist; vatrogasac = firefighter; slikar = painter
@@ -126,7 +126,7 @@ s listen: Da si me pozvala, pomogao bih ti. = If you had called me, I'd have hel
 s pick: Da smo krenuli ranije, izbegli bismo gužvu. = If we'd set off earlier, we'd have avoided the traffic.
 s type: Da sam znao, došao bih. = If I had known, I would have come.
 s tiles-en: Da nisam bio umoran, izašao bih. = If I hadn't been tired, I would have gone out.
-say ana: Stajali smo dva sata u gužvi! = We were stuck in traffic for two hours! -> Da ste krenuli ranije, izbegli biste to. | Da ste krenuli ranije, izbegli ćete to. | Gužva.
+say ana: Stajali smo dva sata u gužvi! = We were stuck in traffic for two hours! -> Da ste krenuli ranije, izbegli biste to. | Da ste krenuli ranije, izbegli ćete to. | Čini mi se da je bolje da iznajmljujemo.
 s listen: Da nije padala kiša, uzeli bismo čamac. = If it hadn't been raining, we'd have taken the boat.
 s type-en: Da sam znao, došao bih. = If I had known, I would have come / If I'd known, I would have come / If I'd known, I'd have come / Had I known, I would have come
 match: izbegli = avoided (pl.); izbegao = avoided (m); čamac = small boat; brod = ship; spasio = saved (m)
@@ -138,7 +138,7 @@ s listen: Da sam milioner, kupio bih ostrvo. = If I were a millionaire, I'd buy 
 s pick: Da sam na tvom mestu, rekao bih joj istinu. = If I were you, I'd tell her the truth.
 s type: Da imam vremena, putovao bih. = If I had time, I'd travel.
 s tiles-en: Da znam odgovor, rekao bih ti. = If I knew the answer, I'd tell you.
-say jelena: Da kupim ovaj stan? = Should I buy this flat? -> Da sam na tvom mestu, kupio bih ga. | Da sam na tvom mestu, kupiću ga. | Stan.
+say jelena: Da kupim ovaj stan? = Should I buy this flat? -> Da sam na tvom mestu, kupio bih ga. | Da sam na tvom mestu, kupiću ga. | Čini mi se da je jako fina.
 s listen: Da nije tebe, ne bih znao šta da radim. = If it weren't for you, I wouldn't know what to do.
 s type-en: Da imam vremena, putovao bih. = If I had time, I'd travel / If I had time, I would travel
 match: milioner = millionaire; ostrvo = island; ostrvu = island (location); mašta = imagination; da sam na tvom mestu = if I were you
@@ -150,7 +150,7 @@ s listen: Da je učila, sad bi bila advokat. = If she'd studied, she'd be a lawy
 s pick: Da smo kupili taj stan, sad bismo bili bogati. = If we'd bought that flat, we'd be rich now.
 s type: Da sam ostao, sad bih bio pilot. = If I'd stayed, I'd be a pilot now.
 s tiles-en: Da je nasledio kuću, ne bi plaćao kiriju. = If he'd inherited a house, he wouldn't be paying rent.
-say marko: Zakasnili smo zbog tebe! = We're late because of you! -> Da si me probudio, ne bismo zakasnili! | Ako si me probudio, nismo zakasnili! | Sat.
+say marko: Zakasnili smo zbog tebe! = We're late because of you! -> Da si me probudio, ne bismo zakasnili! | Ako si me probudio, nismo zakasnili! | Ja sam zadužen za sudove!
 s listen: Da nisam naučio srpski, ne bih razumeo babu. = If I hadn't learned Serbian, I wouldn't understand Granny.
 s type-en: Da sam ostao, sad bih bio pilot. = If I'd stayed, I'd be a pilot now / If I had stayed, I would be a pilot now / If I had stayed, I'd be a pilot now
 match: pilot = pilot; nasledio = inherited (m); postao = became (m); postala = became (f); drukčije = differently
@@ -162,7 +162,7 @@ s listen: Moj deda je bio slikar. = My grandfather was a painter.
 s pick: Zubar mi je rekao: manje slatkiša! = The dentist told me: fewer sweets!
 s type: Hteo sam da budem pisac. = I wanted to be a writer.
 s tiles-en: Miloš misli da je pevač. = Miloš thinks he's a singer.
-say tara: Šta si hteo da budeš? = What did you want to be? -> Pilot! A postao sam programer. | Pilot! A postala sam programer. | Avion.
+say tara: Šta si hteo da budeš? = What did you want to be? -> Pilot! A postao sam programer. | Pilot! A postala sam programer. | Zato što sam se navikao na Beograd.
 s listen: Pisac je izmislio celu priču. = The writer made up the whole story.
 s type-en: Hteo sam da budem pisac. = I wanted to be a writer
 match: vatrogasac = firefighter; pevač = singer (m); pevačica = singer (f); kuvar = chef; izmislio = made up (m)
@@ -174,7 +174,7 @@ s listen: Kajem se što nisam učio. = I regret not studying.
 s pick: Kaješ li se što si došao? = Do you regret coming?
 s type: Ne kajem se. = I have no regrets.
 s tiles-en: Danas bih to uradio drukčije. = Today I'd do it differently.
-say stefan: Kaješ li se zbog Milana? = Do you regret Milan? -> Ne kajem se, ali nije lako. | Ne kaješ se, ali nije lako. | Milano.
+say stefan: Kaješ li se zbog Milana? = Do you regret Milan? -> Ne kajem se, ali nije lako. | Ne kaješ se, ali nije lako. | Nije loš, ali je malo sebičan.
 s listen: Da mogu ponovo, sve bih uradio isto. = If I could do it again, I'd do it all the same.
 s type-en: Ne kajem se. = I have no regrets / I don't regret it / I'm not sorry
 match: kajem = I regret; kaješ = you regret; u suprotnom = otherwise; slučajnost = coincidence; spasila = saved (f)
@@ -186,7 +186,7 @@ s listen: Šta bi uradio da izgubiš posao? = What would you do if you lost your
 s pick: Spasila si mi život! = You saved my life!
 s type: Šta bi bilo da nisam došao? = What would have happened if I hadn't come?
 s tiles-en: Da nije bilo tebe, zakasnio bih na avion. = If it hadn't been for you, I'd have missed the plane.
-say una: Šta bi uradio na ostrvu, sam? = What would you do on an island, alone? -> Naučio bih da pevam! | Naučio ću da pevam! | More.
+say una: Šta bi uradio na ostrvu, sam? = What would you do on an island, alone? -> Naučio bih da pevam! | Naučio ću da pevam! | Čim izađem s posla.
 s listen: Vatrogasac je spasio mačku. = The firefighter rescued the cat.
 s type-en: Šta bi bilo da nisam došao? = What would have happened if I hadn't come? / What would've happened if I hadn't come? / What if I hadn't come?
 match: da nije bilo tebe = if it hadn't been for you; bila bih = I would be (f); spasio = saved (m); maštu = imagination (object); advokat = lawyer

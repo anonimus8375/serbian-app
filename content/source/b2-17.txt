@@ -126,8 +126,8 @@ you: Ali žena je tako ljubazna… = But she's such a kind lady…
 qe: How does Lidija get the lowest price? -> She takes a whole crate | She pays by card | She threatens to leave
 qe: What does Alberto do wrong? -> He offers more than the price | He asks for a bag and then leaves | He only speaks Italian to them
 qe: What does he buy? -> Cherries | Plums | A melon
-say prodavacica: Trista dinara kilo. = Three hundred dinars a kilo. -> Može li malo jeftinije? | Mogu li malo jeftinije? | Kilo.
-say lidija: Pitaj koliko koštaju jagode. = Ask how much the strawberries are. -> Dobar dan, pošto su jagode? | Dobar dan, pošto je jagode? | Jagode.
+say prodavacica: Trista dinara kilo. = Three hundred dinars a kilo. -> Može li malo jeftinije? | Mogu li malo jeftinije? | Mojim kolima!
+say lidija: Pitaj koliko koštaju jagode. = Ask how much the strawberries are. -> Dobar dan, pošto su jagode? | Dobar dan, pošto je jagode? | Dvadeset evra po osobi.
 fill: Dajte mi kilo ___ . = Give me a kilo of cherries. -> trešanja | trešnje | šljive
 hint: fruit-genitive
 match: trešnje = cherries; jagode = strawberries; breskve = peaches; kruške = pears; šljive = plums; maline = raspberries
@@ -139,7 +139,7 @@ s listen: Koja je poslednja cena? = What's the final price?
 s pick: Spustite malo cenu, uzeću dva. = Lower the price a bit, I'll take two.
 s type: Može li malo jeftinije? = Could it be a bit cheaper?
 s tiles-en: Uzeo sam ga džabe, za pet evra! = I got it dirt cheap, for five euros!
-say prodavacica: Ova dinja je petsto dinara. = This melon's five hundred dinars. -> A može li za četiristo? | A mogu li za četiristo? | Dinja.
+say prodavacica: Ova dinja je petsto dinara. = This melon's five hundred dinars. -> A može li za četiristo? | A mogu li za četiristo? | Sa prijateljima i kolegama.
 s listen: Una se cenka bolje od mene. = Una bargains better than me.
 s type-en: Koja je poslednja cena? = What's the final price? / What's your final price? / What is the final price? / What's your best price?
 match: poslednja cena = final price; džabe = dirt cheap; spustite = lower! (Vi); cenkaš = you bargain; cenka = bargains; ponuda = offer
@@ -151,7 +151,7 @@ s listen: Uzeo sam celu gajbu bresaka. = I got a whole crate of peaches.
 s pick: Kilo šljiva i dva kila krušaka. = A kilo of plums and two kilos of pears.
 s type: Dajte mi kilo jagoda. = Give me a kilo of strawberries.
 s tiles-en: Jedna gajba je dosta za nas. = One crate's enough for us.
-say prodavacica: Koliko trešanja hoćete? = How many cherries would you like? -> Pola kile, molim. | Pola kilo, molim. | Trešnje.
+say prodavacica: Koliko trešanja hoćete? = How many cherries would you like? -> Pola kile, molim. | Pola kilo, molim. | Gde god hoćeš!
 s listen: Orasi su skupi ove godine. = Walnuts are expensive this year.
 s type-en: Dajte mi kilo trešanja. = Give me a kilo of cherries / Can I have a kilo of cherries?
 match: trešanja = cherries (genitive); jagoda = strawberries (genitive); bresaka = peaches (genitive); krušaka = pears (genitive); gajba = crate; orasi = walnuts
@@ -163,7 +163,7 @@ s listen: Gramofon je star, ali ispravan. = The record player's old, but it work
 s pick: Je l' ispravan ovaj sat? = Does this watch work?
 s type: Je l' ispravan? = Does it work?
 s tiles-en: Buvlja pijaca radi samo vikendom. = The flea market's only open at weekends.
-say prodavacica: Trideset evra za gramofon. = Thirty euros for the record player. -> Dajem dvadeset, i nosim ga odmah. | Daj dvadeset, i nosim ga odmah. | Muzika.
+say prodavacica: Trideset evra za gramofon. = Thirty euros for the record player. -> Dajem dvadeset, i nosim ga odmah. | Daj dvadeset, i nosim ga odmah. | Neki muzičar, novi komšija.
 s listen: Na pijaci se cenkaš, u prodavnici ne. = At the market you bargain, in a shop you don't.
 s type-en: Je l' ispravan? = Does it work? / Is it working? / Is it in working order?
 match: buvlja pijaca = flea market; buvljoj pijaci = flea market (location); gramofon = record player; ispravan = in working order; kvalitet = quality
@@ -175,7 +175,7 @@ s listen: Mogu da platim tri meseca unapred. = I can pay three months in advance
 s pick: Depozit je jedna kirija. = The deposit's one month's rent.
 s type: Plaćam unapred. = I pay in advance.
 s tiles-en: Ako platim godinu unapred, je l' može jeftinije? = If I pay a year in advance, can it be cheaper?
-say stanodavac: Petsto evra, i depozit. = Five hundred euros, and a deposit. -> Hajde da se dogovorimo: četiristo pedeset. | Hajde da se dogovoreno: četiristo pedeset. | Stan.
+say stanodavac: Petsto evra, i depozit. = Five hundred euros, and a deposit. -> Hajde da se dogovorimo: četiristo pedeset. | Hajde da se dogovoreno: četiristo pedeset. | Vesni, kao i uvek.
 s listen: Ne mogu više spustiti cenu. = I can't lower the price any more.
 s type-en: Plaćam unapred. = I pay in advance / I'm paying in advance / I'll pay in advance
 match: unapred = in advance; depozit = deposit; na rate = in instalments; spustiti = lower; hajde da se dogovorimo = let's come to an agreement
@@ -187,7 +187,7 @@ s listen: Ti hoćeš planinu, ja more: idemo na jezero! = You want the mountains
 s pick: Ja kuvam, ti pereš sudove. Važi? = I cook, you do the dishes. OK?
 s type: Hajde da se dogovorimo. = Let's come to an agreement.
 s tiles-en: Ponudi im pola, videćeš šta će reći. = Offer them half, you'll see what they say.
-say una: Ja bih u bioskop, a ti bi kući… = I'd like the cinema, and you'd like to go home… -> Na pola puta: film kod kuće! | Na pola put: film kod kuće! | Film.
+say una: Ja bih u bioskop, a ti bi kući… = I'd like the cinema, and you'd like to go home… -> Na pola puta: film kod kuće! | Na pola put: film kod kuće! | Kod nas se ljubi dva puta.
 s listen: To je dobra ponuda, razmisli. = That's a good offer, think about it.
 s type-en: Naći ćemo se na pola puta. = We'll meet halfway / We'll meet in the middle / Let's meet halfway
 match: na pola puta = halfway; ponudi = offer!; ponudu = offer (object); spusti = lower!; dogovoreno = deal
@@ -199,7 +199,7 @@ s listen: Prihvatam ponudu. = I accept the offer.
 s pick: Kupili smo televizor na rate. = We bought the television in instalments.
 s type: Dogovoreno! = Deal!
 s tiles-en: Dogovoreno: ti plaćaš piće, ja večeru. = Agreed: you pay for the drinks, I'll pay for dinner.
-say marko: Ti nosiš pivo, a ja meso? = You bring the beer, and I bring the meat? -> Važi, dogovoreno! | Važi, na pola puta ja! | Pivo.
+say marko: Ti nosiš pivo, a ja meso? = You bring the beer, and I bring the meat? -> Važi, dogovoreno! | Važi, na pola puta ja! | Mojim kolima!
 s listen: Odlična cena, uzimam! = Great price, I'll take it!
 s type-en: Važi, dogovoreno! = OK, deal! / OK, agreed! / Deal! / OK, it's a deal!
 match: gajbu = crate (object); dinju = melon (object); zrele = ripe (f pl.); zrela = ripe (f); dinja = melon

@@ -118,8 +118,8 @@ tara: Znaš šta? Imaš pravo. Zovi ga na cugu! = You know what? You're right. I
 qe: Why can't Tara pay for lunch? -> She's broke | She forgot her wallet | She's paying next time
 qe: What does Tara think of Miloš? -> She likes him | He's boring | He's too old
 qe: What's the new flatmate really doing? -> Watching series | Studying for exams | Sleeping all day
-say tara: Idemo na klopu? = Shall we go for some food? -> Može, ali nemam love! | Može, ali nemam lova! | Klopa.
-say sara: Kakav je Stefan? = What's Stefan like? -> Baš je dobar lik. | Baš je dobra lik. | Posao.
+say tara: Idemo na klopu? = Shall we go for some food? -> Može, ali nemam love! | Može, ali nemam lova! | Baš je dobar lik.
+say sara: Kakav je Stefan? = What's Stefan like? -> Baš je dobar lik. | Baš je dobra lik. | Tobože u biblioteci!
 fill: Nemam ___ , plati ti! = I'm broke, you pay! -> love | lova | lovu
 hint: slang-map
 match: lova = money (slang); klopa = food (slang); cuga = drink (slang); keva = mum (slang); ćale = dad (slang); cimer = flatmate
@@ -131,7 +131,7 @@ s listen: Moj cimer kuva odlično. = My flatmate cooks brilliantly.
 s pick: Gde si, matori? = What's up, mate?
 s type: Baš je dobar lik. = He's a really good guy.
 s tiles-en: Ko su ovi likovi? = Who are these guys?
-say marko: Kakav je Miloš? = What's Miloš like? -> Gotivan lik! | Gotivna lik! | Miloš.
+say marko: Kakav je Miloš? = What's Miloš like? -> Gotivan lik! | Gotivna lik! | Gde god hoćeš!
 s listen: Klinci igraju fudbal ispred zgrade. = The kids are playing football in front of the building.
 s type-en: Baš je dobar lik. = He's a really good guy / He's a great guy / He's such a good guy
 match: baš je dobar lik = he's a really good guy; cimer = flatmate; burazer = bro; klinac = kid; klinci = kids; matori = old man, mate
@@ -143,7 +143,7 @@ s listen: Idem kod ćaleta na ručak. = I'm going to Dad's for lunch.
 s pick: Zovi kevu, čeka te. = Call Mum, she's waiting for you.
 s type: Keva me zove. = Mum's calling me.
 s tiles-en: Moj burazer živi u Italiji. = My brother lives in Italy.
-say tara: Čiji je ovo auto? = Whose car is this? -> Od mog ćaleta. | Od moj ćale. | Auto.
+say tara: Čiji je ovo auto? = Whose car is this? -> Od mog ćaleta. | Od moj ćale. | Gotivan lik!
 s listen: Ćale kaže da nema lovu. = Dad says he hasn't got the money.
 s type-en: Keva me zove. = Mum's calling me / My mum's calling me / Mom's calling me / My mom's calling me
 match: keva = mum (slang); kevu = mum (slang, object); ćale = dad (slang); ćaleta = dad (slang, genitive); cimeru = flatmate (dative)
@@ -155,7 +155,7 @@ s listen: To košta dva soma. = That costs two thousand.
 s pick: Posao je dosadan, ali lova je dobra. = The job's boring, but the money's good.
 s type: Nemam love. = I'm broke.
 s tiles-en: Dugujem cimeru pet soma. = I owe my flatmate five thousand.
-say milos: Matori, imaš li lovu za kiriju? = Mate, have you got the money for the rent? -> Nemam love, brate. | Nemam lova, brate. | Kirija.
+say milos: Matori, imaš li lovu za kiriju? = Mate, have you got the money for the rent? -> Nemam love, brate. | Nemam lova, brate. | Od mog ćaleta.
 s listen: Vrati mi lovu kad možeš. = Give me the money back when you can.
 s type-en: Nemam love. = I'm broke / I've got no money / I have no money / I don't have money / I don't have any money / I haven't got any money
 match: lova = money (slang); lovu = money (slang, object); love = money (slang, genitive); soma = thousand (after numbers)
@@ -167,7 +167,7 @@ s listen: Večeras sam na gajbi, dođi. = I'm at home tonight, come over.
 s pick: Klopa je bila odlična! = The food was great!
 s type: Idemo na klopu? = Shall we go for some food?
 s tiles-en: Blejimo na gajbi i gledamo film. = We're hanging out at home, watching a film.
-say marko: Šta radiš? = What are you doing? -> Ništa, blejim na gajbi. | Ništa, blejim na gajba. | Kuća.
+say marko: Šta radiš? = What are you doing? -> Ništa, blejim na gajbi. | Ništa, blejim na gajba. | Čim izađem s posla.
 s listen: Donesi neku cugu, klopu imamo. = Bring something to drink, we've got the food.
 s type-en: Idemo na klopu? = Shall we go for some food? / Shall we go and eat? / Shall we grab some food? / Shall we get some food?
 match: klopa = food; klopu = food (object); cuga = drink; gajbi = place, home (location); blejimo = we hang out; blejim = I hang out
@@ -179,7 +179,7 @@ s listen: Kakav smor! = What a drag!
 s pick: Film je bez veze. = The film's rubbish.
 s type: Kakav smor! = What a drag!
 s tiles-en: Kul ti je majica! = Your T-shirt's cool!
-say sara: Kakav je bio sastanak? = What was the meeting like? -> Smor, bukvalno sam spavao. | Kul, ali kakav smor. | Posao.
+say sara: Kakav je bio sastanak? = What was the meeting like? -> Smor, bukvalno sam spavao. | Kul, ali kakav smor. | Kod kuće, pretpostavljam. Spavao sam.
 s listen: Ovo je ludilo, ima i bazen! = This is amazing, there's even a pool!
 s type-en: Kakav smor! = What a drag! / What a bore! / How boring!
 match: kul = cool; smor = a drag; ludilo = amazing; bez veze = rubbish, pointless; kakav smor = what a drag
@@ -191,7 +191,7 @@ s listen: Smaraš me, pusti me da radim. = You're bugging me, let me work.
 s pick: Kuliraj, biće sve u redu. = Chill, everything will be fine.
 s type: Gotivim ga. = I like him.
 s tiles-en: Čekao sam sat vremena, ispalio me je. = I waited an hour, he stood me up.
-say tara: Izvini što smaram, ali kad jedemo? = Sorry to bug you, but when are we eating? -> Kuliraj, još pet minuta. | Kul je, pre pet minuta. | Klopa.
+say tara: Izvini što smaram, ali kad jedemo? = Sorry to bug you, but when are we eating? -> Kuliraj, još pet minuta. | Kul je, pre pet minuta. | Smor, bukvalno sam spavao.
 s listen: Brzo sam ga provalio. = I figured him out quickly.
 s type-en: Gotivim ga. = I like him / I really like him / I'm fond of him
 match: gotivim = I like; gotivi = likes; smaram = I bore, I bug; smaraš = you're bugging; provalio = figured out; ispalio = stood somebody up

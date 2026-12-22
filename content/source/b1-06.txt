@@ -84,7 +84,7 @@ nenad: To je lepo sećanje! = That's a lovely memory!
 qe: How did Nenad get to school? -> He walked five kilometres | He took the first bus | He rode his father's bike
 qe: Where did Alberto grow up? -> By the sea | In a village | In Belgrade
 say nenad: Gde si odrastao? = Where did you grow up? -> Odrastao sam na moru. | Odrastao si na moru. | Na moru je.
-say nenad: Šta ste radili leti? = What did you do in summer? -> Plivali smo i igrali loptu. | Idemo na more sutra. | Leto.
+say nenad: Šta ste radili leti? = What did you do in summer? -> Plivali smo i igrali loptu. | Idemo na more sutra. | Čim završim posao.
 aspect: Kad sam bio mali, svako leto smo ___ na more. = When I was little, every summer we went to the seaside. -> *išli | otišli :: Every summer, a habit: *išli*.
 match: škola = school; selu = village (location); moru = sea (location); raspust = school holidays; sećanje = memory
 
@@ -120,7 +120,7 @@ s listen: Leti smo plivali po ceo dan. = In summer we swam all day long.
 s pick: Za raspust sam uvek bio kod babe. = In the holidays I was always at granny's.
 s type: Leti smo bili na moru. = In summer we were at the seaside.
 s tiles-en: Na moru smo bili svako leto. = We were at the seaside every summer.
-say tara: Šta si radio za raspust? = What did you do during the school holidays? -> Bio sam na moru. | Idem na more sutra. | Raspust.
+say tara: Šta si radio za raspust? = What did you do during the school holidays? -> Bio sam na moru. | Idem na more sutra. | Čim završim posao.
 s listen: Za raspust smo uvek išli na selo. = For the holidays we always went to the village.
 s type-en: Svako leto smo išli kod babe. = Every summer we went to granny's / We went to granny's every summer
 match: raspust = school holidays; plivali = swam; moru = sea (location); selu = village (location)
@@ -132,7 +132,7 @@ s listen: Moje igračke su bile stare. = My toys were old.
 s pick: Igrali smo se napolju do mraka. = We played outside till dark.
 s type: Igrali smo loptu. = We played ball.
 s tiles-en: Moje igračke su još kod mame. = My toys are still at Mum's.
-say una: Šta si voleo da igraš? = What did you like to play? -> Fudbal, svaki dan! | Fudbal, jednom! | Igram.
+say una: Šta si voleo da igraš? = What did you like to play? -> Fudbal, svaki dan! | Fudbal, jednom! | Za par minuta.
 s listen: Igračke su bile drugačije. = Toys were different.
 s type-en: Igrali smo loptu. = We played ball / We used to play ball
 match: igračke = toys; loptu = ball; pomagao = helped; kvart = neighbourhood
@@ -144,7 +144,7 @@ s listen: Sećaš li se kad smo bili na Zlatiboru? = Do you remember when we wer
 s pick: Ne sećam se. = I don't remember.
 s type: Sećam se babe. = I remember granny.
 s tiles-en: Sećam se da je uvek bilo sunčano. = I remember it was always sunny.
-say una: Sećaš li se kad smo se upoznali? = Do you remember when we met? -> Kako da ne! Na plaži, u Italiji. | Kako da ne! U Beogradu, juče. | Sećanje.
+say una: Sećaš li se kad smo se upoznali? = Do you remember when we met? -> Kako da ne! Na plaži, u Italiji. | Kako da ne! U Beogradu, juče. | Mali i miran, blizu mora.
 s listen: To je moje najlepše sećanje. = That's my most beautiful memory.
 s type-en: Ne sećam se. = I don't remember / I can't remember
 match: sećanje = memory; tog = that (genitive); drugo vreme = a different time; škola = school
@@ -156,7 +156,7 @@ s listen: Nekada smo se igrali napolju, a sad svi stalno gledaju u telefon. = We
 s pick: Deca danas ne igraju napolju. = Kids today don't play outside.
 s type: Nekada je bilo drugačije. = It used to be different.
 s tiles-en: Kad sam bio mali, Beograd je bio manji. = When I was little, Belgrade was smaller.
-say nenad: Je l' bilo bolje nekada? = Was it better in the old days? -> Ne znam, bilo je drugo vreme. | Ne znam, biće drugo vreme. | Nekada.
+say nenad: Je l' bilo bolje nekada? = Was it better in the old days? -> Ne znam, bilo je drugo vreme. | Ne znam, biće drugo vreme. | Bio sam kod babe. Bilo je lepo.
 s listen: Nenad je stalno pomagao mami. = Nenad was always helping his mum.
 s type-en: Bilo je to drugo vreme. = It was a different time / Those were different times
 match: pomagao = helped; plivali = swam; igračke = toys; raspust = school holidays
@@ -180,7 +180,7 @@ roleplay: Your turn: tell Nenad about your childhood
 + Jeste, bilo je to drugo vreme. -> end
 - Sećam se tog dana sutra. :: Mixed up. Try *Sećam se da je uvek bilo sunčano.*
 
-say lidija: Sećaš li se kad si prvi put došao kod nas? = Do you remember when you first came to us? -> Sećam se, bio sam jako nervozan! | Sećaš se, bio si nervozan! | Došao.
+say lidija: Sećaš li se kad si prvi put došao kod nas? = Do you remember when you first came to us? -> Sećam se, bio sam jako nervozan! | Sećaš se, bio si nervozan! | Odrastao sam na moru.
 s type: Odrastao sam u malom gradu. = I grew up in a small town.
 s tiles: Kad sam bio mali, mnogo sam čitao. = When I was little, I read a lot.
 s listen: Kad je bila mala, Una je htela da bude lekar. = When she was little, Una wanted to be a doctor.

@@ -78,8 +78,8 @@ duda: Ćuti i jedi. = Hush and eat.
 qe: Why does Alberto study Serbian? -> To talk to Una's parents and understand Duda | To get a better job at a big Serbian company | To pass an exam at the university in Belgrade
 qe: How long does he practise every day? -> Fifteen minutes | About an hour | Never, only on Sundays
 qe: Why are Alberto and Una saving? -> For a trip to Greece | For a flat in the centre | For a new car
-say duda: Zašto toliko učiš? = Why do you study so much? -> Da bih razgovarao sa Uninim roditeljima. | Da sam razgovarao sa Uninim roditeljima. | Učim.
-say duda: Kako učiš? = How do you study? -> Svaki dan vežbam malo. | Svaki dan vežbaš malo. | Učiti.
+say duda: Zašto toliko učiš? = Why do you study so much? -> Da bih razgovarao sa Uninim roditeljima. | Da sam razgovarao sa Uninim roditeljima. | Svaki dan vežbam malo.
+say duda: Kako učiš? = How do you study? -> Svaki dan vežbam malo. | Svaki dan vežbaš malo. | Kupio bih kuću na moru.
 fill: Učim srpski ___ razgovaram sa Unom. = I'm learning Serbian to talk with Una. -> da | jer | ako
 match: cilj = goal; razlog = reason; štedim = I'm saving; napredujem = I'm making progress; vežbam = I practise
 
@@ -116,7 +116,7 @@ s listen: Hoću da razgovaram sa Uninim roditeljima bez problema. = I want to ta
 s pick: Polako napredujem. = I'm slowly making progress.
 s type: Vežbam svaki dan. = I practise every day.
 s tiles-en: Razgovarao sam sa Nenadom ceo sat. = I talked with Nenad for a whole hour.
-say lidija: Zašto učiš srpski? = Why are you learning Serbian? -> Da bih razgovarao sa vama. | Da bi razgovarao sa vama. | Srpski.
+say lidija: Zašto učiš srpski? = Why are you learning Serbian? -> Da bih razgovarao sa vama. | Da bi razgovarao sa vama. | Svaki dan vežbam malo.
 s listen: Napredak je spor, ali siguran. = Progress is slow but sure.
 s type-en: Polako napredujem. = I'm slowly making progress / I'm slowly getting better
 match: napredujem = I'm making progress; napredak = progress; razgovaram = I talk; cilj = goal
@@ -128,7 +128,7 @@ s listen: Imam jedan cilj: da razumem sve. = I've got one goal: to understand ev
 s pick: Potrudiću se. = I'll do my best.
 s type: Potrudiću se, obećavam. = I'll do my best, I promise.
 s tiles-en: Koji je tvoj cilj? = What's your goal?
-say una: Koji je tvoj cilj za ovu godinu? = What's your goal for this year? -> Da pričam srpski bolje. | Da sam pričao srpski bolje. | Cilj.
+say una: Koji je tvoj cilj za ovu godinu? = What's your goal for this year? -> Da pričam srpski bolje. | Da sam pričao srpski bolje. | Nedelju dana.
 s listen: Potrudiću se da stignem na vreme. = I'll do my best to get there on time.
 s type-en: Potrudiću se. = I'll do my best / I'll try my best
 match: cilj = goal; potrudiću se = I'll do my best; razloga = reason (genitive); odmora = holiday (genitive)
@@ -140,7 +140,7 @@ s listen: Štedim za novi telefon. = I'm saving for a new phone.
 s pick: Uštedeli smo dosta para. = We've saved up a fair bit of money.
 s type: Štedimo za odmor. = We're saving for a holiday.
 s tiles-en: Ne idemo u restoran, štedimo. = We're not going to restaurants, we're saving.
-say marko: Idemo na večeru? = Shall we go out for dinner? -> Ne možemo, štedimo za odmor. | Ne možemo, uštedeli smo sve. | Večera.
+say marko: Idemo na večeru? = Shall we go out for dinner? -> Ne možemo, štedimo za odmor. | Ne možemo, uštedeli smo sve. | Da pričam srpski bolje.
 s listen: Posle odmora nemamo para. = After the holiday we've got no money.
 s type-en: Štedimo za odmor. = We're saving for a holiday / We're saving up for a holiday
 match: štedim = I'm saving; štedimo = we're saving; uštedeli = saved up; odmora = holiday (genitive)
@@ -152,7 +152,7 @@ s listen: Preselio sam se iz jednog razloga: zbog Une. = I moved for one reason:
 s pick: Koji je razlog? = What's the reason?
 s type: Imam dobar razlog. = I've got a good reason.
 s tiles-en: Zašto si došao? Da te vidim. = Why have you come? To see you.
-say jelena: Zašto si došao u Beograd? = Why did you come to Belgrade? -> Da bih živeo sa Unom. | Da sam živeo sa Unom. | Beograd.
+say jelena: Zašto si došao u Beograd? = Why did you come to Belgrade? -> Da bih živeo sa Unom. | Da sam živeo sa Unom. | Svaki dan vežbam malo.
 s listen: Zbog toga sam ovde. = That's why I'm here.
 s type-en: Iz dva razloga. = For two reasons
 match: razloga = reason (genitive); razlog = reason; cilj = goal; uninim = Una's (pl. dative)
@@ -176,7 +176,7 @@ roleplay: Your turn: tell Duda why you study
 + Hvala, baba, sami ćemo. -> end
 - Daj više! :: Not very polite with granny! *Hvala, baba, ali nema potrebe.*
 
-say nenad: Zašto si ustao tako rano? = Why did you get up so early? -> Da bih stigao na posao. | Da bi stigao na posao. | Rano.
+say nenad: Zašto si ustao tako rano? = Why did you get up so early? -> Da bih stigao na posao. | Da bi stigao na posao. | Kolege s posla.
 s type: Učim da bih razumeo. = I study so that I understand.
 s tiles: Zvala sam da ti kažem nešto lepo. = I called to tell you something nice.
 s listen: Idem u teretanu da bih bio zdrav. = I go to the gym to stay healthy.

@@ -122,7 +122,7 @@ s listen: Sa trećeg perona. = From platform three.
 s pick: Autobus za Novi Sad je na trećem peronu. = The bus to Novi Sad is at platform three.
 s type: Gde je peron tri? = Where's platform three?
 s tiles-en: Peron je tamo, levo. = The platform is over there, on the left.
-say vesna: Izvinite, sa kog perona polazi za Niš? = Excuse me, which platform for Niš? -> Sa trećeg, mislim. | Sa tri peron. | Peron.
+say vesna: Izvinite, sa kog perona polazi za Niš? = Excuse me, which platform for Niš? -> Sa trećeg, mislim. | Sa tri peron. | Novi Sad, naravno!
 s listen: Na autobuskoj stanici je gužva. = It's crowded at the bus station.
 s type-en: Sa kog perona? = From which platform? / Which platform?
 match: sa kog perona = from which platform?; sa trećeg perona = from platform three; peron = platform; autobuska stanica = bus station
@@ -146,7 +146,7 @@ s listen: Ovo je moje sedište. = This is my seat.
 s pick: Gde da stavim prtljag? = Where should I put the luggage?
 s type: Imam samo mali prtljag. = I only have small luggage.
 s tiles-en: Sedište broj dvadeset. = Seat number twenty.
-say vesna: Izvinite, ovo je moje sedište. = Excuse me, this is my seat. -> Izvinite, nisam znao! | Izvinite, nisam znao je! | Sedište.
+say vesna: Izvinite, ovo je moje sedište. = Excuse me, this is my seat. -> Izvinite, nisam znao! | Izvinite, nisam znao je! | Puno posla, ali dobro.
 s listen: Prtljag je težak! = The luggage is heavy!
 s type-en: Ovo je moje sedište. = This is my seat
 match: sedište = seat; prtljag = luggage; na autobuskoj stanici = at the bus station; povratnu = return (object)
@@ -157,7 +157,7 @@ s listen: Da li je direktan ili ima presedanje? = Is it direct or is there a cha
 s pick: Direktan je, bez presedanja. = It's direct, no change.
 s type: Dolazak je u podne. = Arrival is at noon.
 s tiles-en: Javiću ti kad stignemo. = I'll let you know when we arrive.
-say jelena: Gde ste? = Where are you? -> Stigli smo na stanicu! | Stigli smo na stanica! | Stanica.
+say jelena: Gde ste? = Where are you? -> Stigli smo na stanicu! | Stigli smo na stanica! | Kasno, imam puno posla.
 s listen: Presedanje je u Novom Sadu. = The change is in Novi Sad.
 s type-en: Stigli smo! = We've arrived! / We're here!
 match: direktan = direct; presedanje = change; dolazak = arrival; polazak = departure
@@ -181,7 +181,7 @@ roleplay: Your turn: at the ticket office
 + Sa trećeg, hvala. -> end
 - Sa treći. :: *Sa trećeg (perona)*.
 
-say marko: Kako ste putovali? = How did you travel? -> Autobusom, direktno. | Autobus, direktno. | Putovali.
+say marko: Kako ste putovali? = How did you travel? -> Autobusom, direktno. | Autobus, direktno. | Stigli smo na stanicu!
 s type: Kada polazi poslednji autobus? = When does the last bus leave?
 s tiles: Kupio sam povratnu kartu. = I bought a return ticket.
 s listen: Polazak za deset minuta! = Departure in ten minutes!

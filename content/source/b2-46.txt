@@ -112,8 +112,8 @@ you: Živeli! I uzmite još, ima još u kuhinji! = Cheers! And have some more, t
 qe: Who's cooking tonight? -> Alberto | Una | Lidija
 qe: How many pies did Alberto bake? -> Three | One | Two
 qe: Who's the last guest? -> Deda Sveta | Vesna's son | Marko's boss
-say lidija: Mogu li da pomognem? = Can I help? -> Ne, ne! Vi ste gosti. Izvolite, sedite! | Ne, ne! Vi ste gost. Izvolite, sedi! | Kuhinja.
-say nenad: Hvala, pun sam! = Thanks, I'm full! -> Ma hajde, samo malo! Ima još! | Ma hajde, samo mala! Ima još! | Tanjir.
+say lidija: Mogu li da pomognem? = Can I help? -> Ne, ne! Vi ste gosti. Izvolite, sedite! | Ne, ne! Vi ste gost. Izvolite, sedi! | Boli me kičma, treba mi uput.
+say nenad: Hvala, pun sam! = Thanks, I'm full! -> Ma hajde, samo malo! Ima još! | Ma hajde, samo mala! Ima još! | "Danas ću govoriti o…"
 fill: Osećajte ___ kao kod kuće. = Make yourselves at home. -> se | si | vas
 hint: hosting
 match: stolnjak = tablecloth; činija = bowl; tava = frying pan; kecelja = apron; sirće = vinegar; prase = piglet
@@ -125,7 +125,7 @@ s listen: Pozvali smo celu porodicu. = We've invited the whole family.
 s pick: Dolaze prvi put kod nas. = They're coming to our place for the first time.
 s type: Dođite u subotu! = Come on Saturday!
 s tiles-en: Imamo osam gostiju, a šest stolica. = We've got eight guests, and six chairs.
-say mira: Šta da donesemo? = What shall we bring? -> Ništa, samo dođite! | Ništa, samo dođete! | Subota.
+say mira: Šta da donesemo? = What shall we bring? -> Ništa, samo dođite! | Ništa, samo dođete! | Zbog inflacije, kažu.
 s listen: Vi ste prvi put kod nas, izvolite! = It's your first time at our place, please come in!
 s type-en: Dođite u subotu! = Come on Saturday! / Come over on Saturday! / Come round on Saturday!
 match: domaćin = host; domaćina = host (object); domaćica = hostess; prvi put kod nas = at our place for the first time
@@ -137,7 +137,7 @@ s listen: Stavi paprike i sirće u činiju. = Put the peppers and vinegar in the
 s pick: Testenina se kuva deset minuta. = Pasta cooks for ten minutes.
 s type: Šta kuvamo? = What are we cooking?
 s tiles-en: Kuvanje za osam ljudi nije šala. = Cooking for eight people is no joke.
-say una: Je l' imamo sve za salatu? = Do we have everything for the salad? -> Fali nam jedna paprika i sirće. | Fali me jedna paprika i sirće. | Činija.
+say una: Je l' imamo sve za salatu? = Do we have everything for the salad? -> Fali nam jedna paprika i sirće. | Fali me jedna paprika i sirće. | "Danas ću govoriti o…"
 s type-en: Šta kuvamo? = What are we cooking? / What are we making?
 match: pršuta = prosciutto; testenina = pasta; testeninu = pasta (object); paprika = pepper; paprike = peppers; testo = dough
 
@@ -148,7 +148,7 @@ s listen: Izvolite, uđite, hladno je napolju! = Please come in, it's cold outsi
 s pick: Ne morate da skidate cipele. = You don't have to take your shoes off.
 s type: Osećajte se kao kod kuće. = Make yourselves at home.
 s tiles-en: Domaćica traži novi stolnjak. = The hostess is looking for the new tablecloth.
-say zoran: Doneli smo malo rakije. = We've brought a bit of rakija. -> Niste morali! Hvala vam. | Nisi morali! Hvala vam. | Flaša.
+say zoran: Doneli smo malo rakije. = We've brought a bit of rakija. -> Niste morali! Hvala vam. | Nisi morali! Hvala vam. | "Danas ću govoriti o…"
 s listen: Osećajte se kao kod kuće! Kafa ili sok? = Make yourselves at home! Coffee or juice?
 s type-en: Osećajte se kao kod kuće. = Make yourselves at home / Make yourself at home / Feel at home
 match: osećajte se kao kod kuće = make yourselves at home; stolnjak = tablecloth; kecelju = apron (object); činiju = bowl (object); domaćica = hostess
@@ -160,7 +160,7 @@ s listen: Ko nije probao prase? = Who hasn't tried the piglet?
 s pick: Sve sam sam skuvao! = I cooked everything myself!
 s type: Uzmite još malo! = Have a little more!
 s tiles-en: Ostalo je malo mesa u tavi. = There's a little meat left in the pan.
-say mira: Ko je skuvao ovu testeninu? = Who cooked this pasta? -> Ja! Je l' vam se dopada? | Mene! Je l' vam se dopada? | Činija.
+say mira: Ko je skuvao ovu testeninu? = Who cooked this pasta? -> Ja! Je l' vam se dopada? | Mene! Je l' vam se dopada? | "Danas ću govoriti o…"
 s listen: Probajte ovu pršutu, iz Italije je! = Try this prosciutto, it's from Italy!
 s type-en: Uzmite još malo! = Have a little more! / Have a bit more! / Take a little more!
 match: uzmite još malo = have a little more; ima još = there's more; skuvao = cooked (m); skuvala = cooked (f); ispekao = baked (m); tavi = frying pan (location)
@@ -172,7 +172,7 @@ s listen: Hvala vam što ste večeras sa nama. = Thank you for being with us ton
 s pick: Hajde da nazdravimo za Dudu! = Let's drink to Duda!
 s type: U zdravlje domaćina! = To the host's health!
 s tiles-en: Ova porodica je sad i moja. = This family's mine now too.
-say nenad: Alberto, reč ima domaćin! = Alberto, the host has the floor! -> Hvala vam svima što ste ovde. Živeli! | Hvala vas što ste ovde. Živeli! | Čaša.
+say nenad: Alberto, reč ima domaćin! = Alberto, the host has the floor! -> Hvala vam svima što ste ovde. Živeli! | Hvala vas što ste ovde. Živeli! | Lepa je, ali ništa nisam razumeo.
 s listen: Da nazdravimo za ljubav i dobru hranu! = Let's drink to love and good food!
 s type-en: U zdravlje domaćina! = To the host's health! / To the host! / To the health of the host!
 match: da nazdravimo = let's drink a toast; nazdravimo = (that) we toast; u zdravlje domaćina = to the host's health; prase = piglet; pršutu = prosciutto (object)
@@ -184,7 +184,7 @@ s listen: Srećan put, javite se kad stignete! = Have a good trip, let us know w
 s pick: Spremio sam vam malo pite za put. = I've prepared a bit of pie for you to take.
 s type: Hvala što ste došli! = Thank you for coming!
 s tiles-en: Sledeći put kod nas! = Next time at our place!
-say lidija: Bilo je divno, sine. Hvala! = It was wonderful, son. Thank you! -> Hvala vama što ste došli! | Hvala vas što ste došli! | Vrata.
+say lidija: Bilo je divno, sine. Hvala! = It was wonderful, son. Thank you! -> Hvala vama što ste došli! | Hvala vas što ste došli! | Bilo koji, hvala.
 s listen: Gosti stoje na vratima već pola sata! = The guests have been standing at the door for half an hour!
 s type-en: Hvala što ste došli! = Thank you for coming! / Thanks for coming!
 match: hvala što ste došli = thank you for coming; srećan put = have a good trip; spremio = prepared (m); kuvanje = cooking

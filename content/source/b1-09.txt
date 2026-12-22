@@ -80,8 +80,8 @@ una: Hvala, ljubavi! Doneću ti kafu. = Thanks, love! I'll bring you a coffee.
 
 qe: Who fetches granny Duda? -> Alberto, in the morning | Nenad, after lunch | Una, in the evening
 qe: Who's making the cakes? -> Lidija | Una | Granny Duda
-say una: Možeš li da odeš po babu? = Can you go and fetch granny? -> Mogu, pokupiću je ujutru. | Mogu, doneću je ujutru. | Baba.
-say una: Doneću ti kafu. = I'll bring you a coffee. -> Hvala, ljubavi! | Hvala, odneću ti! | Kafa.
+say una: Možeš li da odeš po babu? = Can you go and fetch granny? -> Mogu, pokupiću je ujutru. | Mogu, doneću je ujutru. | Baba, sve je domaće.
+say una: Doneću ti kafu. = I'll bring you a coffee. -> Hvala, ljubavi! | Hvala, odneću ti! | Slični vama!
 fill: ___ babu kući posle ručka. = Take granny home after lunch. -> Odvedi | Odnesi | Donesi
 match: donesi = bring (a thing); odnesi = take away; dovedi = bring (a person); odvedi = take (a person); pokupi = pick up
 
@@ -92,7 +92,7 @@ s listen: Nosim dve kese. = I'm carrying two bags.
 s pick: Ne mogu sve da nosim sam. = I can't carry everything on my own.
 s type: Nosim ranac. = I'm carrying a backpack.
 s tiles-en: Ko nosi kutiju? = Who's carrying the box?
-say una: Teško je? = Is it heavy? -> Jeste, ali nosim ga. | Jeste, ali odnesi ga. | Nositi.
+say una: Teško je? = Is it heavy? -> Jeste, ali nosim ga. | Jeste, ali odnesi ga. | Una ide sa mnom.
 s listen: Uvek nosiš previše stvari! = You always carry too many things!
 s type-en: Šta nosiš? = What are you carrying?
 match: nositi = to carry; nosiš = you carry; ranac = backpack; kese = bags
@@ -104,7 +104,7 @@ s listen: Odnesi ovo u kuhinju, molim te. = Take this to the kitchen, please.
 s pick: Una je donela kolače. = Una brought the cakes.
 s type: Odneću kutiju dole. = I'll take the box downstairs.
 s tiles-en: Ko je odneo moj ranac? = Who took my backpack?
-say lidija: Šta ste doneli? = What have you brought? -> Doneli smo vino. | Odnesi vino. | Doneti.
+say lidija: Šta ste doneli? = What have you brought? -> Doneli smo vino. | Odnesi vino. | Došao sam u dva.
 s listen: Una je odnela kese u auto. = Una took the bags to the car.
 s type-en: Doneću ti kafu. = I'll bring you a coffee / I'll get you a coffee
 match: donela = brought (f); odnesi = take away; odneću = I'll take away; odneo = took away (m)
@@ -129,7 +129,7 @@ s listen: Odvedi babu kući posle slave. = Take granny home after the slava.
 s pick: Nenad je odveo Taru na utakmicu. = Nenad took Tara to the match.
 s type: Odvešću babu kući. = I'll take granny home.
 s tiles-en: Odvešću decu u park. = I'll take the kids to the park.
-say jelena: Kasno je, kako ću kući? = It's late, how will I get home? -> Odvešću te ja. | Odneću te ja. | Kuća.
+say jelena: Kasno je, kako ću kući? = It's late, how will I get home? -> Odvešću te ja. | Odneću te ja. | Uzeo sam ih.
 s listen: Odvedi me na večeru! = Take me out to dinner!
 s type-en: Odvešću te kući. = I'll take you home / I'll drive you home
 match: odvedi = take (a person); odvešću = I'll take (a person); odveo = took (a person); slave = slava (genitive)
@@ -141,7 +141,7 @@ s listen: Pokupi me ispred kuće. = Pick me up in front of the house.
 s pick: Usput ću kupiti hleb. = I'll buy bread on the way.
 s type: Pokupiću te. = I'll pick you up.
 s tiles-en: Možeš li da me pokupiš posle posla? = Can you pick me up after work?
-say marko: Gde da te pokupim? = Where shall I pick you up? -> Ispred kuće, u osam. | Ispred kuće, odnesi me. | Kuća.
+say marko: Gde da te pokupim? = Where shall I pick you up? -> Ispred kuće, u osam. | Ispred kuće, odnesi me. | Odvešću te ja.
 s listen: Usput sam svratio do Vesne. = On the way I dropped in at Vesna's.
 s type-en: Pokupiću te u osam. = I'll pick you up at eight
 match: pokupi = pick up; pokupiću = I'll pick up; usput = on the way; kutiju = box (object)
@@ -152,7 +152,7 @@ s listen: Usput kupi vino i odnesi kolače kod mojih. = On the way buy wine and 
 s pick: Kod mojih je slava. = There's a slava at my parents'.
 s type: Idemo na slavu. = We're going to the slava.
 s tiles-en: Posle slave odvešću babu kući. = After the slava I'll take granny home.
-say una: Jesi li doneo vino? = Did you bring the wine? -> Jesam, i hleb. | Jesam, i odneo sam ga. | Vino.
+say una: Jesi li doneo vino? = Did you bring the wine? -> Jesam, i hleb. | Jesam, i odneo sam ga. | Odvešću te ja.
 s listen: Marko i Ana dolaze sami. = Marko and Ana are coming on their own.
 s type-en: Idem po babu. = I'm going to fetch granny / I'm going to get granny
 match: slavu = slava (object); mojih = my (gen. pl.); sami = by themselves; usput = on the way
@@ -176,7 +176,7 @@ roleplay: Your turn: plan the slava with Una
 + Važi, odvešću je ja. -> end
 - Odnesi babu kući. :: People are taken, not carried: *odvedi*, *odvešću*.
 
-say duda: Sine, šta nosiš? = Son, what are you carrying? -> Vino za slavu, baba. | Vino, baba, odnesi ga. | Nositi.
+say duda: Sine, šta nosiš? = Son, what are you carrying? -> Vino za slavu, baba. | Vino, baba, odnesi ga. | Sećam se, bio sam jako nervozan!
 s type: Donesi mi vode, molim te. = Bring me some water, please.
 s tiles: Odnesi kese u kuhinju. = Take the bags to the kitchen.
 s listen: Dovedi i decu! = Bring the kids too!

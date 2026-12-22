@@ -117,7 +117,7 @@ s listen: U Beogradu vozi Una, a ja vozim na autoputu. = In Belgrade Una drives,
 s pick: Ko je za volanom? = Who's driving?
 s type: Vozi sporo, molim te. = Drive slowly, please.
 s tiles-en: Retko vozim u Beogradu. = I rarely drive in Belgrade.
-say una: Hoćeš ti da voziš? = Do you want to drive? -> Hoću, ja ću za volanom. | Hoću, ti si za volanom. | Auto.
+say una: Hoćeš ti da voziš? = Do you want to drive? -> Hoću, ja ću za volanom. | Hoću, ti si za volanom. | Isto, svi loše!
 s listen: Una vozi sporo, ali sigurno. = Una drives slowly, but safely.
 s type-en: Ja sam za volanom. = I'm driving / I'm behind the wheel
 match: za volanom = behind the wheel; sporo = slowly; vozio = drove (m); vozili = drove (pl.)
@@ -129,7 +129,7 @@ s listen: Kasnimo zbog gužve. = We're late because of the traffic.
 s pick: Saobraćaj je užasan u pet. = The traffic is awful at five.
 s type: Kasnim zbog gužve. = I'm late because of the traffic.
 s tiles-en: Čekamo na semaforu. = We're waiting at the lights.
-say marko: Gde ste? = Where are you? -> U gužvi smo, kasnimo malo. | U gužve smo, kasnimo malo. | Saobraćaj.
+say marko: Gde ste? = Where are you? -> U gužvi smo, kasnimo malo. | U gužve smo, kasnimo malo. | U subotu, i treba mi pomoć!
 s listen: Zbog kiše ima mnogo gužve. = Because of the rain there's a lot of traffic.
 s type-en: Kakva gužva! = What a traffic jam! / So much traffic!
 match: saobraćaj = traffic; gužve = traffic jam (genitive); semaforu = lights (location); kiše = rain (genitive)
@@ -141,7 +141,7 @@ s listen: Ima parking iza kafića. = There's a car park behind the café.
 s pick: Ne smeš da parkiraš ovde. = You can't park here.
 s type: Gde da parkiramo? = Where shall we park?
 s tiles-en: Parking je pun. = The car park's full.
-say jelena: Gde si parkirao? = Where did you park? -> Odmah ispred kafića. | Parkiraš ispred kafića. | Parking.
+say jelena: Gde si parkirao? = Where did you park? -> Odmah ispred kafića. | Parkiraš ispred kafića. | Veći je i ima terasu.
 s listen: Parkirao sam auto ispred kafića. = I parked the car in front of the café.
 s type-en: Gde mogu da parkiram? = Where can I park?
 match: parkiram = I park; parkiramo = we park; parking = car park; auta = car (genitive)
@@ -153,7 +153,7 @@ s listen: Treba mi benzin. = I need petrol.
 s pick: Na pumpi je gužva. = There's a queue at the petrol station.
 s type: Nemamo benzina. = We're out of petrol.
 s tiles-en: Ovaj auto ide na dizel. = This car runs on diesel.
-say radnik: Benzin ili dizel? = Petrol or diesel? -> Dizel, napunite, molim Vas. | Dizel, napuni rezervoar je. | Pumpa.
+say radnik: Benzin ili dizel? = Petrol or diesel? -> Dizel, napunite, molim Vas. | Dizel, napuni rezervoar je. | Za petog jula, molim.
 s listen: Na autoputu se plaća putarina. = On the motorway you pay a toll.
 s type-en: Napunite rezervoar. = Fill it up / Fill up the tank
 match: benzina = petrol (genitive); dizel = diesel; pumpi = petrol station (location); putarinu = toll (object)
@@ -165,7 +165,7 @@ s listen: Policajac me je zaustavio na autoputu. = A policeman stopped me on the
 s pick: Da li sam nešto pogrešio? = Did I do something wrong?
 s type: Platio sam kaznu. = I paid a fine.
 s tiles-en: Kazna je bila velika. = The fine was big.
-say policajac: Znate li koliko ste vozili? = Do you know how fast you were going? -> Izvinite, mislim da sam vozio brzo. | Izvinite, vozili smo sutra. | Kazna.
+say policajac: Znate li koliko ste vozili? = Do you know how fast you were going? -> Izvinite, mislim da sam vozio brzo. | Izvinite, vozili smo sutra. | Izašla je iz autobusa, dolazi.
 s listen: Nemoj da pretičeš ovde! = Don't overtake here!
 s type-en: Da li sam nešto pogrešio? = Did I do something wrong? / Have I done something wrong?
 match: vozačku = driving licence; saobraćajnu = registration; kaznu = fine (object); pretičeš = you overtake
@@ -176,7 +176,7 @@ s listen: Na autoputu sam vozio sto dvadeset. = On the motorway I was doing a hu
 s pick: Autoput je bio prazan. = The motorway was empty.
 s type: Vozili smo ceo dan. = We drove all day.
 s tiles-en: Na pumpi pijemo kafu. = We're having a coffee at the petrol station.
-say una: Hoćeš pauzu? = Do you want a break? -> Hoću, stani na sledećoj pumpi. | Hoću, stani na sledećoj pumpa. | Pumpa.
+say una: Hoćeš pauzu? = Do you want a break? -> Hoću, stani na sledećoj pumpi. | Hoću, stani na sledećoj pumpa. | Drugi, jeftiniji je.
 s listen: Izašli smo iz auta i prošetali. = We got out of the car and went for a walk.
 s type-en: Vozili smo ceo dan. = We drove all day
 match: autoputu = motorway (location); autoput = motorway; rezervoar = tank; pogrešio = made a mistake
@@ -200,7 +200,7 @@ roleplay: Your turn: the drive to Novi Sad
 + Hvala Vam, izvinite! -> end
 - Hvala, vozi polako! :: Don't give the policeman orders! *Hvala, hoću!*
 
-say jelena: Kako je bilo na putu? = How was the journey? -> Dobro, samo malo gužve u Beogradu. | Dobro, samo malo gužva u Beogradu. | Put.
+say jelena: Kako je bilo na putu? = How was the journey? -> Dobro, samo malo gužve u Beogradu. | Dobro, samo malo gužva u Beogradu. | Za stolom, sa tatom.
 s type: Ima gužve na autoputu. = There's traffic on the motorway.
 s tiles: Kasnim zbog posla. = I'm late because of work.
 s listen: Saobraćaj je bolji posle osam. = The traffic's better after eight.

@@ -125,8 +125,8 @@ una: Potpiši, Alberto, pre nego što se predomisli! = Sign it, Alberto, before 
 qe: How long is the notice period? -> One month | One week | Three months
 qe: What does article seven forbid? -> Singing in the shower after eight | Having a dog bigger than a cat | Using a drill on Sundays
 qe: Who complained? -> Vesna | Miloš | The landlord's wife
-say stanodavac: Samo potpišite, sve je isto! = Just sign, it's all the same! -> Moram prvo da pročitam sitna slova. | Moram prvo da pročitam sitna slova su. | Ugovor.
-say una: Koliki je otkazni rok? = How long is the notice period? -> Mesec dana. | Mesec dan. | Kirija.
+say stanodavac: Samo potpišite, sve je isto! = Just sign, it's all the same! -> Moram prvo da pročitam sitna slova. | Moram prvo da pročitam sitna slova su. | Princeza! Zmaj samo hoće da jede.
+say una: Koliki je otkazni rok? = How long is the notice period? -> Mesec dana. | Mesec dan. | Sa "Poštovani".
 fill: Šta tačno znači ___ stavka? = What exactly does this clause mean? -> ova | ovaj | ovo
 hint: asking-meaning
 match: stavka = clause; član = article; zakup = lease; sapun = soap; šampon = shampoo; sunđer = sponge
@@ -138,7 +138,7 @@ s listen: Zakupac plaća struju i vodu. = The tenant pays for electricity and wa
 s pick: Zakupodavac plaća popravke. = The landlord pays for repairs.
 s type: Otkazni rok je mesec dana. = The notice period is one month.
 s tiles-en: Kirija se plaća mesec dana unapred. = The rent's paid a month in advance.
-say stanodavac: Imate li pitanja o ugovoru? = Do you have questions about the contract? -> Imam: koliki je depozit? | Imam: kolika je depozit? | Ugovor.
+say stanodavac: Imate li pitanja o ugovoru? = Do you have questions about the contract? -> Imam: koliki je depozit? | Imam: kolika je depozit? | "Srdačan pozdrav", i ime.
 s listen: Cena zakupa je ista kao prošle godine. = The cost of the lease is the same as last year.
 s type-en: Otkazni rok je mesec dana. = The notice period is one month / The notice period is a month
 match: otkazni rok = notice period; zakup = lease; zakupa = lease (genitive); zakupac = tenant; zakupodavac = landlord; unapred = in advance
@@ -150,7 +150,7 @@ s listen: Poslodavac plaća bolovanje. = The employer pays for sick leave.
 s pick: Zaposleni ima dvadeset dana odmora. = An employee has twenty days' holiday.
 s type: Probni rad traje tri meseca. = The trial period lasts three months.
 s tiles-en: Stefan je na bolovanju, ima temperaturu. = Stefan's on sick leave, he's got a temperature.
-say tara: Potpisala sam prvi ugovor! = I've signed my first contract! -> Čestitam! Koliko traje probni rad? | Čestitam! Koliko traje narukvica? | Ugovor.
+say tara: Potpisala sam prvi ugovor! = I've signed my first contract! -> Čestitam! Koliko traje probni rad? | Čestitam! Koliko traje narukvica? | Ljubav na prvi pogled, bar moja!
 s listen: Imam dobrog poslodavca. = I've got a good employer.
 s type-en: Probni rad traje tri meseca. = The trial period lasts three months / The trial period is three months / The probation period lasts three months
 match: probni rad = trial period; zaposleni = employee; poslodavac = employer; poslodavca = employer (object); bolovanje = sick leave; bolovanju = sick leave (location)
@@ -162,7 +162,7 @@ s listen: Kod njih su sitna slova važna. = With them, the small print is import
 s pick: Sve je u skladu sa ugovorom. = Everything's in accordance with the contract.
 s type: Pročitaj sitna slova. = Read the small print.
 s tiles-en: Ne razumem ove dve stavke. = I don't understand these two clauses.
-say marko: Kupio sam telefon, a plaćam ga tri godine! = I've bought a phone, and I'm paying for it for three years! -> Nisi pročitao sitna slova? | Nisi pročitala sitna slova? | Telefon.
+say marko: Kupio sam telefon, a plaćam ga tri godine! = I've bought a phone, and I'm paying for it for three years! -> Nisi pročitao sitna slova? | Nisi pročitala sitna slova? | "Srdačan pozdrav", i ime.
 s listen: Radimo u skladu sa planom. = We're working in accordance with the plan.
 s type-en: Uvek čitaj sitna slova. = Always read the small print / Always read the fine print
 match: sitna slova = the small print; u skladu sa = in accordance with; stavke = clauses; stavku = clause (object); stavka = clause
@@ -174,7 +174,7 @@ s listen: Član pet kaže da je pušenje zabranjeno. = Article five says smoking
 s pick: Dva člana ugovora su nova. = Two articles of the contract are new.
 s type: Pušenje je zabranjeno. = Smoking is forbidden.
 s tiles-en: Pismo je službeno, ali nije strašno. = The letter's official, but it isn't scary.
-say una: Stiglo ti je pismo iz opštine! = A letter's come for you from the town hall! -> Joj! Otvori ga ti, molim te. | Joj! Otvori ga ja, molim te. | Pismo.
+say una: Stiglo ti je pismo iz opštine! = A letter's come for you from the town hall! -> Joj! Otvori ga ti, molim te. | Joj! Otvori ga ja, molim te. | "Srdačan pozdrav", i ime.
 s listen: Svaki član porodice ima ključ. = Every member of the family has a key.
 s type-en: Stiglo je pismo od poslodavca. = A letter's come from the employer / A letter has come from the employer / A letter arrived from the employer
 match: član = member, article; člana = member (genitive); pevanje = singing; pevanja = singing (genitive); narukvica = bracelet
@@ -186,7 +186,7 @@ s listen: Šta tačno znači "zaposleni"? = What exactly does "zaposleni" mean?
 s pick: Možete li da mi objasnite ovu stavku? = Can you explain this clause to me?
 s type: Šta tačno znači ova stavka? = What exactly does this clause mean?
 s tiles-en: Možemo li ovu stavku da izbrišemo? = Can we take this clause out?
-say stanodavac: Član devet je normalan. = Article nine is normal. -> Možda, ali šta tačno znači? | Možda, ali šta tačno znači stavku? | Devet.
+say stanodavac: Član devet je normalan. = Article nine is normal. -> Možda, ali šta tačno znači? | Možda, ali šta tačno znači stavku? | Kad je to čula, nasmejala se.
 s listen: Šta ako se predomislim? = What if I change my mind?
 s type-en: Šta tačno znači ova stavka? = What exactly does this clause mean? / What does this clause mean exactly? / What precisely does this clause mean?
 match: šta tačno znači = what exactly does … mean; zakupac = tenant; stavku = clause (object); bolovanje = sick leave; zakup = lease
@@ -198,7 +198,7 @@ s listen: Potpiši ovde i ovde. = Sign here and here.
 s pick: Potpisuje se samo druga strana. = Only the second page is signed.
 s type: Gde treba da potpišem? = Where do I need to sign?
 s tiles-en: Treba mi dan ili dva pre nego što potpišem. = I need a day or two before I sign.
-say sluzbenica: Fali potpis na drugoj strani. = There's a signature missing on the second page. -> Izvinite! Gde da potpišem? | Izvinite! Gde da potpiši? | Strana.
+say sluzbenica: Fali potpis na drugoj strani. = There's a signature missing on the second page. -> Izvinite! Gde da potpišem? | Izvinite! Gde da potpiši? | Pametna, i uvek kasni.
 s listen: Ona nikad ne potpisuje odmah. = She never signs straight away.
 s type-en: Gde treba da potpišem? = Where do I need to sign? / Where should I sign? / Where do I sign?
 match: potpišem = (that) I sign; potpiši = sign!; potpisuje = signs; unapred = in advance; zaposleni = employee

@@ -75,8 +75,8 @@ una: Hoću! Čim dođeš kući, počinjemo. = Yes! As soon as you get home, we s
 
 qe: Why can't Alberto go shopping right away? -> He has to finish an email | He has to go to the gym first | He's tired and wants to sleep
 qe: Who's coming tonight? -> Marko and Ana | Tara | Lidija and Nenad
-say una: Kad završiš, zovi me. = When you finish, call me. -> Važi, zvaću te. | Važi, zovem te svaki dan. | Završiš.
-say una: Hoćeš da ti pomognem? = Do you want me to help you? -> Hoću, hvala! | Hoću da pomažeš svaki dan. | Pomogneš.
+say una: Kad završiš, zovi me. = When you finish, call me. -> Važi, zvaću te. | Važi, zovem te svaki dan. | Jedan poznanik.
+say una: Hoćeš da ti pomognem? = Do you want me to help you? -> Hoću, hvala! | Hoću da pomažeš svaki dan. | Drugi, jeftiniji je.
 aspect: Hoću da ___ patike. = I want to buy trainers. -> kupujem | *kupim :: One purchase after *hoću da*: *kupim*.
 match: kažem = I tell; javi = let me know; čim = as soon as; dok = while; čekaću = I'll wait
 
@@ -100,7 +100,7 @@ s listen: Kad završiš, zovi me. = When you finish, call me.
 s pick: Čim dođem, počinjemo. = As soon as I arrive, we start.
 s type: Javi kad stigneš. = Let me know when you arrive.
 s tiles-en: Ako vidiš Unu, reci joj da kasnim. = If you see Una, tell her I'm late.
-say marko: Kad dolaziš? = When are you coming? -> Čim završim posao. | Čim završavam posao. | Završim.
+say marko: Kad dolaziš? = When are you coming? -> Čim završim posao. | Čim završavam posao. | Kolege s posla.
 s listen: Čim završiš, idemo. = As soon as you finish, we're off.
 s type-en: Javi kad stigneš. = Let me know when you arrive / Let me know when you get there
 match: čim = as soon as; javi = let me know; završiš = you finish; javim = I let know
@@ -150,7 +150,7 @@ s listen: Kad stignem kući, spremiću večeru. = When I get home, I'll make din
 s pick: Ako bude kiša, ostaćemo kod kuće. = If it rains, we'll stay at home.
 s type: Ako stignem ranije, javiću ti. = If I get there earlier, I'll let you know.
 s tiles-en: Kad dođeš, pozvaću Marka. = When you come, I'll call Marko.
-say una: Kad ćeš kupiti vino? = When are you going to buy the wine? -> Čim završim posao. | Čim završavam posao svaki dan. | Kupim.
+say una: Kad ćeš kupiti vino? = When are you going to buy the wine? -> Čim završim posao. | Čim završavam posao svaki dan. | Uzeo sam ih.
 s listen: Kad završim, zvaću te. = When I finish, I'll call you.
 s type-en: Javiću ti. = I'll let you know
 match: spremim = I prepare; javi = let me know; čim = as soon as; probaću = I'll try
@@ -174,7 +174,7 @@ roleplay: Your turn: plan the day with Una
 + Čim dođem kući, pomoći ću ti. -> end
 - Hoćeš da ti pomažem jednom? :: One offer of help: *da ti pomognem*.
 
-say ana: Šta da donesem večeras? = What shall I bring tonight? -> Ništa, samo dođi! | Ništa, samo donosim! | Doneti.
+say ana: Šta da donesem večeras? = What shall I bring tonight? -> Ništa, samo dođi! | Ništa, samo donosim! | Čim završim posao.
 s type: Hoću da kupim nove patike. = I want to buy new trainers.
 s tiles: Uvek donosim vino kad idem kod prijatelja. = I always bring wine when I go to friends'.
 s listen: Hoću da ti kažem istinu. = I want to tell you the truth.

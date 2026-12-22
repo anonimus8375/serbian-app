@@ -100,8 +100,8 @@ jelena: Čekaj, bolje da dođem po tebe! = Wait, better if I come and get you!
 
 qe: Which bus does Alberto take? -> Number four | Number three | Number two
 qe: What does Jelena decide at the end? -> To come and get him | To take a taxi home | To wait for him at home
-say jelena: Gde si? = Where are you? -> Na stanici sam. | Na stanica sam. | Stanici.
-say jelena: Siđi na trećoj stanici. = Get off at the third stop. -> Na trećoj, važi. | Na treći, važi. | Siđi.
+say jelena: Gde si? = Where are you? -> Na stanici sam. | Na stanica sam. | Dosadno mi je.
+say jelena: Siđi na trećoj stanici. = Get off at the third stop. -> Na trećoj, važi. | Na treći, važi. | To je tatin kum.
 q: To a stranger: “Cross the street”: -> Pređite ulicu. | Pređi ulicu. | Prođite ulicu.
 match: pešački prelaz = pedestrian crossing; kružni tok = roundabout; znak = sign; ulicu = street (object); stanici = stop (after na)
 
@@ -127,7 +127,7 @@ s listen: Pređite ulicu na pešačkom prelazu. = Cross the road at the pedestri
 s pick: Prođi pored banke. = Go past the bank.
 s type: Nastavi pravo. = Keep going straight.
 s tiles-en: Nastavite pravo do kružnog toka. = Carry on straight to the roundabout.
-say una: Gde da skrenem? = Where should I turn? -> Skreni levo kod banke. | Skrenite levo kod banke. | Skrenem.
+say una: Gde da skrenem? = Where should I turn? -> Skreni levo kod banke. | Skrenite levo kod banke. | Dvadesetog marta.
 s listen: Pređi ulicu, pa skreni desno. = Cross the street, then turn right.
 s type-en: Pređi ulicu. = Cross the street / Cross the road
 match: pređi = cross (friend); pređite = cross (polite); pređi ulicu = cross the street; prođi = go past; nastavi = carry on
@@ -151,7 +151,7 @@ s listen: Skrenimo levo, tamo je kafić. = Let's turn left, there's a café ther
 s pick: Idimo kući. = Let's go home.
 s type: Idimo u grad! = Let's go into town!
 s tiles-en: Ajde, idimo! = Come on, let's go!
-say jelena: Gde idemo? = Where are we going? -> Idimo na kafu! | Idemo na kafu je! | Gde.
+say jelena: Gde idemo? = Where are we going? -> Idimo na kafu! | Idemo na kafu je! | Nedelju dana.
 s listen: Skrenimo ovde, bolje je. = Let's turn here, it's better.
 s type-en: Idimo! = Let's go!
 match: idimo = let's go; skrenimo = let's turn; čekaj = wait; prođi = go past
@@ -174,7 +174,7 @@ s listen: Izvinite, kako da dođem do centra? = Excuse me, how do I get to the c
 s pick: Pratite znakove, nije daleko. = Follow the signs, it's not far.
 s type: Pređite ulicu i idite pravo. = Cross the street and go straight on.
 s tiles-en: Pet minuta peške, pravo pa levo. = Five minutes on foot, straight on then left.
-say vesna: Kako da dođem do stanice? = How do I get to the station? -> Idite pravo, pa desno. | Ide pravo, pa desno. | Stanica.
+say vesna: Kako da dođem do stanice? = How do I get to the station? -> Idite pravo, pa desno. | Ide pravo, pa desno. | Čekam u redu, ima mnogo ljudi.
 s listen: Na pešačkom prelazu čekajte zeleno svetlo. = At the crossing wait for the green light.
 s type-en: Idite pravo. = Go straight on / Go straight ahead
 match: pešački prelaz = pedestrian crossing; čekajte = wait (polite); pratite znakove = follow the signs; nastavite = carry on (polite)
@@ -198,7 +198,7 @@ roleplay: Your turn: Jelena guides you
 + Hvala! Ako se izgubim, zovem te. -> end
 - Skrenite levo. :: She said it. Answer *Super, stižem!*
 
-say marko: Kuda da idem? = Which way do I go? -> Idi pravo, pa skreni levo. | Idite pravo, pa skreni levo. | Kuda.
+say marko: Kuda da idem? = Which way do I go? -> Idi pravo, pa skreni levo. | Idite pravo, pa skreni levo. | Došao sam u dva.
 s type: Čekaj me na stanici. = Wait for me at the station.
 s tiles: Nastavi pravo, blizu si. = Keep going straight, you're close.
 s listen: Prođi pored pekare i eto ga. = Go past the bakery and there it is.

@@ -131,8 +131,8 @@ una: Kako god! Kasnimo! = Whatever! We're late!
 qe: What did Alberto want to wear? -> A checked shirt and trainers | Pyjamas and slippers, as a joke | A black suit and a tie
 qe: What's missing from the jacket? -> A button | A pocket | A sleeve
 qe: Where is the belt? -> Behind the mirror | In the wardrobe | Under the bed
-say una: Šta hoćeš da jedeš? = What do you want to eat? -> Bilo šta, gladan sam. | Bilo ko, gladan sam. | Hrana.
-say una: Kad da dođem? = When should I come? -> Kad god hoćeš. | Kad god hoću. | Kasno.
+say una: Šta hoćeš da jedeš? = What do you want to eat? -> Bilo šta, gladan sam. | Bilo ko, gladan sam. | Kad god hoćeš.
+say una: Kad da dođem? = When should I come? -> Kad god hoćeš. | Kad god hoću. | Gde god hoćeš.
 fill: Da li je ___ video moje ključeve? = Has anyone seen my keys? -> iko | niko | ko god
 hint: iko-ista
 match: odelo = suit; dugme = button; džep = pocket; kaiš = belt; ogledalo = mirror; šešir = hat
@@ -144,7 +144,7 @@ s listen: Daj mi bilo šta, žedan sam. = Give me anything, I'm thirsty.
 s pick: Možemo da jedemo bilo gde. = We can eat anywhere.
 s type: Bilo šta! = Anything!
 s tiles-en: Uzmi bilo koju majicu. = Take any T-shirt.
-say konobar: Koji sok želite? = Which juice would you like? -> Bilo koji, hvala. | Bilo koju, hvala. | Sok.
+say konobar: Koji sok želite? = Which juice would you like? -> Bilo koji, hvala. | Bilo koju, hvala. | Kad god hoćeš.
 s listen: Zovi me bilo kad. = Call me any time.
 s type-en: Bilo ko može to da nauči. = Anyone can learn that / Anybody can learn that / Anyone can learn it
 match: bilo ko = anyone; bilo šta = anything; bilo gde = anywhere; bilo kad = any time; bilo koji = any (m)
@@ -156,7 +156,7 @@ s listen: Uradi šta god hoćeš. = Do whatever you want.
 s pick: Šta god kuva baba, ukusno je. = Whatever Granny cooks, it's tasty.
 s type: Šta god hoćeš. = Whatever you want.
 s tiles-en: Kupi šta god ti treba. = Buy whatever you need.
-say una: Šta da ti kupim, rukavice ili šešir? = What should I buy you, gloves or a hat? -> Šta god hoćeš, ljubavi. | Šta god hoću, ljubavi. | Šešir.
+say una: Šta da ti kupim, rukavice ili šešir? = What should I buy you, gloves or a hat? -> Šta god hoćeš, ljubavi. | Šta god hoću, ljubavi. | Kad god hoćete, baba!
 s listen: Šta god da radim, mislim na tebe. = Whatever I'm doing, I think of you.
 s type-en: Uradi šta god hoćeš. = Do whatever you want / Do what you like / Do whatever you like
 match: šta god = whatever; rukavice = gloves; kockasta = checked (f); prugasta = striped (f); pidžama = pyjamas
@@ -168,7 +168,7 @@ s listen: Gde god živiš, zovi nas za slavu. = Wherever you live, invite us for
 s pick: Kad god ima sastanak, Una nosi sako. = Whenever she has a meeting, Una wears a blazer.
 s type: Gde god hoćeš. = Wherever you want.
 s tiles-en: Sedi gde god ima mesta. = Sit wherever there's room.
-say marko: Gde da sednem? = Where should I sit? -> Gde god hoćeš! | Gde god hoću! | Stolica.
+say marko: Gde da sednem? = Where should I sit? -> Gde god hoćeš! | Gde god hoću! | Kad god hoćeš.
 s listen: Ključ je uvek u džepu, gde god da idem. = The key's always in my pocket, wherever I go.
 s type-en: Gde god hoćeš. = Wherever you want / Wherever you like / Anywhere you want
 match: gde god = wherever; džepu = pocket (location); sako = jacket, blazer; rukav = sleeve; pertle = shoelaces
@@ -180,7 +180,7 @@ s listen: Uradi to kako god umeš. = Do it however you can.
 s pick: Kako god okreneš, kasnimo. = Whichever way you look at it, we're late.
 s type: Kako god hoćeš. = However you like.
 s tiles-en: Ukus je ukus, obuci se kako god voliš. = Taste is taste, dress however you like.
-say una: Idemo peške ili autobusom? = Shall we walk or take the bus? -> Kako god ti je lakše. | Kako god ti je lako si. | Autobus.
+say una: Idemo peške ili autobusom? = Shall we walk or take the bus? -> Kako god ti je lakše. | Kako god ti je lako si. | Bilo koji, hvala.
 s listen: Kako god se zove, taj momak je simpatičan. = Whatever his name is, that guy's nice.
 s type-en: Kako god hoćeš. = However you like / As you like / However you want / As you wish
 match: kako god = however; ukus = taste; savršeno = perfectly; opeglao = ironed (m); stoje = they suit
@@ -192,7 +192,7 @@ s listen: Ima li igde mesta za parking? = Is there a parking space anywhere?
 s pick: Da li si išta jeo danas? = Have you eaten anything today?
 s type: Da li je iko zvao? = Has anyone called?
 s tiles-en: Kaže li on ikad išta? = Does he ever say anything?
-say marko: Je l' iko gladan? = Is anyone hungry? -> Niko nije gladan. | Iko nije gladan. | Gladan.
+say marko: Je l' iko gladan? = Is anyone hungry? -> Niko nije gladan. | Iko nije gladan. | Bilo koji, hvala.
 s listen: Sumnjam da iko zna odgovor. = I doubt anyone knows the answer.
 s type-en: Da li je iko zvao? = Has anyone called? / Did anyone call? / Has anybody called?
 match: iko = anyone (question); išta = anything (question); igde = anywhere (question); ogledalu = mirror (location); dugme = button
@@ -204,7 +204,7 @@ s listen: Ko god da zove, nisam tu. = Whoever's calling, I'm not in.
 s pick: Ko god hoće, neka dođe. = Whoever wants to can come.
 s type: Kako god! = Whatever!
 s tiles-en: Ko god je opeglao ovu košulju, svaka čast. = Whoever ironed this shirt, well done.
-say jelena: Kockasta košulja ili prugasta? = The checked shirt or the striped one? -> Kako god, obe ti lepo stoje. | Kako god, obe ti lepo stoji. | Košulja.
+say jelena: Kockasta košulja ili prugasta? = The checked shirt or the striped one? -> Kako god, obe ti lepo stoje. | Kako god, obe ti lepo stoji. | Ukratko: skupo, ali lepo.
 s listen: U pidžami? Kako god, samo dođi! = In your pyjamas? Whatever, just come!
 s type-en: Kako god! = Whatever!
 match: šešir = hat; kaiš = belt; pidžami = pyjamas (location); odelu = suit (location); savršeno = perfectly

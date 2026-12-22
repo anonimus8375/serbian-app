@@ -78,7 +78,7 @@ marko: Može. Ako ne, ništa, vidimo se u bioskopu! = Sure. If not, never mind, 
 qe: What will they do if it's nice? -> Go to the mountain | Go to the cinema | Stay at home
 qe: When is Una coming? -> If she finishes work | At nine, as always | Never, she's ill
 say marko: A ako pada kiša? = And if it rains? -> Onda idemo u bioskop. | Onda idemo u bioskopu. | Ako kiša.
-say marko: Hoćeš li doći? = Will you come? -> Ako uspem. | Ako uspeš. | Uspem.
+say marko: Hoćeš li doći? = Will you come? -> Ako uspem. | Ako uspeš. | Pola kile, molim.
 q: “If it's nice, we'll go”: -> Ako bude lepo, idemo. | Ako je bude lepo, idemo. | Bude lepo ako, idemo.
 match: ako = if; inače = otherwise; zavisi = it depends; ako uspem = if I manage; kad stigneš = when you arrive
 
@@ -126,7 +126,7 @@ s listen: Javiću ti kad stignem. = I'll let you know when I arrive.
 s pick: Kad stignemo, idemo na plažu. = When we arrive, we'll go to the beach.
 s type: Kad stigneš kući, zovi me. = When you get home, call me.
 s tiles-en: Kad stignem, biće kasno. = When I arrive, it'll be late.
-say luka: Stižem u šest. = I'm arriving at six. -> Kad stigneš, javi se. | Kad stignem, javi se. | Stigneš.
+say luka: Stižem u šest. = I'm arriving at six. -> Kad stigneš, javi se. | Kad stignem, javi se. | Odmah mi se svidela!
 s listen: Zovi me kad stigneš u Beograd. = Call me when you get to Belgrade.
 s type-en: Kad stigneš, javi se. = When you arrive, let me know / Let me know when you get there
 match: kad stigneš = when you arrive; stigneš = (you) arrive; stignem = (I) arrive; javi se = get in touch
@@ -172,7 +172,7 @@ roleplay: Your turn: plan Saturday with Marko
 + Može, vidimo se! -> end
 - Ako ne uspeš, zvaću te. :: That's his line. Say *Važi!*
 
-say una: Hoćeš da ideš sa nama? = Do you want to come with us? -> Ako budem imao vremena. | Ako budem imala vremena. | Budem.
+say una: Hoćeš da ideš sa nama? = Do you want to come with us? -> Ako budem imao vremena. | Ako budem imala vremena. | Tri puta.
 s type: Ako hoćeš, idemo u šetnju. = If you want, let's go for a walk.
 s tiles: Ako bude lepo, kupaćemo se. = If it's nice, we'll swim.
 s listen: Kad stigneš na more, javi se. = When you get to the seaside, let me know.

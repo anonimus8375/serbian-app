@@ -118,8 +118,8 @@ ana: Marko, naučio je od tebe. Gotovo je! = Marko, he's learned from you. It's 
 qe: How can you tell Marko's joking? -> One eyebrow goes up | He starts laughing first | He winks at Una
 qe: What did Marko say he'd sold? -> Alberto's car | Alberto's phone | His own flat
 qe: Does Alberto really not get the joke? -> He does, he's teasing | No, he's completely lost | Yes, and he's angry
-say marko: Tvoj brat je opet izgubio pasoš. = Your brother's lost his passport again. -> Zezaš me? | Zezam te? | Pasoš.
-say una: Ti si najgori kuvar na svetu! = You're the worst cook in the world! -> Baš si duhovita! | Baš si duhovit! | Večera.
+say marko: Tvoj brat je opet izgubio pasoš. = Your brother's lost his passport again. -> Zezaš me? | Zezam te? | Dosadan. Direktor lupa gluposti.
+say una: Ti si najgori kuvar na svetu! = You're the worst cook in the world! -> Baš si duhovita! | Baš si duhovit! | Skidam kapu, Lidija!
 fill: Ne ljuti se, zezam ___ ! = Don't be angry, I'm kidding! -> te | ti | tebi
 hint: teasing
 match: vic = joke; čelo = forehead; usta = mouth; obrva = eyebrow; obraz = cheek; klovn = clown
@@ -131,7 +131,7 @@ s listen: Zezaš me? Stvarno dolaziš? = Are you kidding me? You're really comin
 s pick: U ovoj porodici je zezanje normalno. = Teasing's normal in this family.
 s type: Zezam te! = I'm kidding!
 s tiles-en: Ne zezaj, stvarno si položio? = No kidding, you really passed?
-say tara: Alberto, tvoj srpski je kao moj italijanski. = Alberto, your Serbian's like my Italian. -> Ti ne znaš italijanski! Zezaš me? | Ti ne znaš italijanski! Zezam te? | Jezik.
+say tara: Alberto, tvoj srpski je kao moj italijanski. = Alberto, your Serbian's like my Italian. -> Ti ne znaš italijanski! Zezaš me? | Ti ne znaš italijanski! Zezam te? | Ljubav na prvi pogled, bar moja!
 s listen: Dosta zezanja, idemo! = Enough messing around, let's go!
 s type-en: Ne ljuti se, zezam te! = Don't be angry, I'm kidding! / Don't be angry, I'm teasing you! / Don't be mad, I'm kidding!
 match: zezam te = I'm kidding; zezaš me = you're kidding me; zezaj = kid!; zezanje = teasing; bezobrazan = cheeky (m)
@@ -143,7 +143,7 @@ s listen: Samo ti nastavi! = Just you carry on!
 s pick: To je bila ironija, ne kompliment. = That was irony, not a compliment.
 s type: Baš si duhovit. = You're so funny.
 s tiles-en: Baš lepo, razbio si i drugu čašu. = Oh, great, you've broken the other glass too.
-say una: Baš lepo, pojeo si celu tortu. = Oh, great, you've eaten the whole cake. -> Izvini! Kupiću novu. | Hvala! I ti meni. | Torta.
+say una: Baš lepo, pojeo si celu tortu. = Oh, great, you've eaten the whole cake. -> Izvini! Kupiću novu. | Hvala! I ti meni. | Sto dvadeset.
 s listen: Namiguje, znači šali se. = He's winking, so he's joking.
 s type-en: Samo ti nastavi! = Just you carry on! / Just keep going! / You just carry on!
 match: ironija = irony; baš si duhovit = you're so funny; duhovit = witty (m); duhovita = witty (f); namiguje = winks
@@ -155,7 +155,7 @@ s listen: Ozbiljno ti kažem, nije zezanje. = I'm telling you seriously, I'm not
 s pick: Sarkazam boli više od istine. = Sarcasm hurts more than the truth.
 s type: Ozbiljno? = Seriously?
 s tiles-en: Nije duhovit, nego bezobrazan. = He isn't witty, he's rude.
-say stefan: Super, radimo i u subotu. Baš lepo. = Great, we're working on Saturday too. Lovely. -> Čujem ja taj sarkazam! | Čuješ ja taj sarkazam! | Subota.
+say stefan: Super, radimo i u subotu. Baš lepo. = Great, we're working on Saturday too. Lovely. -> Čujem ja taj sarkazam! | Čuješ ja taj sarkazam! | Ljubav na prvi pogled, bar moja!
 s listen: Ta poruka je bila bezobrazna. = That message was rude.
 s type-en: Ozbiljno? = Seriously? / Really? / Are you serious?
 match: sarkazam = sarcasm; ozbiljno = seriously; ozbiljan = serious (m); bezobrazna = rude (f); obrvu = eyebrow (object)
@@ -167,7 +167,7 @@ s listen: Ispričaj nam neki vic! = Tell us a joke!
 s pick: Nenad priča iste viceve trideset godina. = Nenad's been telling the same jokes for thirty years.
 s type: Znaš li neki dobar vic? = Do you know a good joke?
 s tiles-en: Uđe klovn kod lekara i kaže: "Nešto mi je smešno." = A clown walks into a doctor's and says: "I feel funny."
-say marko: I onda magarac kaže: "To je moj auto!" = And then the donkey says: "That's my car!" -> Umro sam od smeha! | Umro je od smeha! | Magarac.
+say marko: I onda magarac kaže: "To je moj auto!" = And then the donkey says: "That's my car!" -> Umro sam od smeha! | Umro je od smeha! | Ljubav na prvi pogled, bar moja!
 s listen: Nasmejao si me, hvala. = You've made me laugh, thanks.
 s type-en: Da ti ispričam jedan vic. = Let me tell you a joke / I'll tell you a joke / Let me tell you one joke
 match: vic = joke; viceve = jokes (object); vicevi = jokes; ispričam = (that) I tell; ispričaj = tell!; pijanac = drunk
@@ -178,7 +178,7 @@ grammar: irony
 s listen: Naš humor je crn kao kafa. = Our humour's as black as coffee.
 s type: To je crni humor. = That's black humour.
 s tiles-en: Deda kaže: "Zdrav sam, samo sam star i bolestan." = Grandad says: "I'm healthy, I'm just old and ill."
-say nenad: Lekar kaže: još sto godina, ako ne jedem. = The doctor says: another hundred years, if I don't eat. -> Crni humor, Nenade! | Crna humor, Nenade! | Lekar.
+say nenad: Lekar kaže: još sto godina, ako ne jedem. = The doctor says: another hundred years, if I don't eat. -> Crni humor, Nenade! | Crna humor, Nenade! | Dosadan. Direktor lupa gluposti.
 s listen: Stefan me je nasmejao i na najgori dan. = Stefan made me laugh even on the worst day.
 s type-en: To je crni humor. = That's black humour / That's black humor / That's dark humour / That's dark humor / It's black humour
 match: crni humor = black humour; humor = humour; nasmejao = made laugh (m); nasmejala = made laugh (f); čelu = forehead (location)
@@ -190,7 +190,7 @@ s listen: Ne pričaj gluposti. = Don't talk nonsense.
 s pick: Dosta, ozbiljno ti kažem. = Enough, I'm serious.
 s type: Ne pričaj gluposti! = Don't talk nonsense!
 s tiles-en: Vidiš joj na čelu: nije joj do šale. = You can see it on her forehead: she's not in the mood for jokes.
-say ana: Dosta, to više nije smešno. = Enough, that isn't funny any more. -> Izvini, bila je to glupost. | Izvini, bio je to glupost. | Šala.
+say ana: Dosta, to više nije smešno. = Enough, that isn't funny any more. -> Izvini, bila je to glupost. | Izvini, bio je to glupost. | Kao po loju! Gotov je sutra.
 s listen: Ima crvene obraze i ćuti: uvređena je. = Her cheeks are red and she's silent: she's offended.
 s type-en: Ne pričaj gluposti! = Don't talk nonsense! / Don't talk rubbish! / Stop talking nonsense!
 match: glupost = nonsense; gluposti = stupid things; obraze = cheeks (object); usta = mouth; ustima = mouth (location)

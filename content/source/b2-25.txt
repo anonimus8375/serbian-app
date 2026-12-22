@@ -114,8 +114,8 @@ una: Eto, naučio je! = There, he's learned!
 qe: Why does Alberto ask the waiter to slow down? -> It's noisy | He doesn't like him | He's on the phone
 qe: What does Una tell Marko? -> He swallows syllables | He's always late | He eats much too fast
 qe: What does Alberto order? -> Scrambled eggs and coffee | Pancakes and a cold juice | Only a glass of water
-say konobar: Oćete još nešto? = Would you like anything else? -> Ne, hvala, to je sve. | Neš, hvala, to je sve. | Kajgana.
-say marko: Štaš da piješ? = What do you want to drink? -> Pivo, kao i ti. | Pivo, štaš. | Kafana.
+say konobar: Oćete još nešto? = Would you like anything else? -> Ne, hvala, to je sve. | Neš, hvala, to je sve. | Pa, ono, kao, nije loš.
+say marko: Štaš da piješ? = What do you want to drink? -> Pivo, kao i ti. | Pivo, štaš. | Od mog ćaleta.
 fill: Ajde, dođi ___ ! = Come on, come here! -> vamo | tu ne | neš
 hint: fast-map
 match: štaš = what do you want?; neš = you won't; oćeš = do you want?; moš = you can; ajmo = let's go!; vamo = here
@@ -127,7 +127,7 @@ s pick: Oću, al' bez šećera. = I do, but without sugar.
 s pick: Dođi vamo, da ti kažem nešto. = Come here, I'll tell you something.
 s type: Ajmo! = Let's go!
 s tiles-en: Ajmo kući, kasno je. = Let's go home, it's late.
-say marko: Oćeš na utakmicu? = Do you want to go to the match? -> Hoću, kad je? | Hoćeš, kad je? | Fudbal.
+say marko: Oćeš na utakmicu? = Do you want to go to the match? -> Hoću, kad je? | Hoćeš, kad je? | Gotivan lik!
 s pick: Oćete račun? = Would you like the bill?
 s tiles-en: Oćeš kafu? = Do you want some coffee? / Do you want coffee? / Do you want a coffee?
 match: oću = I want; oćeš = do you want?; oćete = do you want? (Vi); al = but; il = or; ček = wait!
@@ -139,7 +139,7 @@ s pick: Neš verovati ko me je zvao! = You won't believe who called me!
 s pick: Moš li malo tiše? = Can you be a bit quieter?
 s tiles-en: Štaš da jedeš? = What do you want to eat?
 s tiles-en: Neš verovati! = You won't believe it!
-say tara: Neš verovati, položila sam! = You won't believe it, I passed! -> Ma daj! Bravo! | Ma daj! Neš! | Ispit.
+say tara: Neš verovati, položila sam! = You won't believe it, I passed! -> Ma daj! Bravo! | Ma daj! Neš! | Baš je dobar lik.
 s pick: Moš da dođeš kad oćeš. = You can come whenever you want.
 s pick: Jede ko vuk. = He eats like a wolf.
 match: štaš = what can you do?; neš = you won't; moš = you can; ko = like, as; nek = let, may; jel = is it? right?
@@ -151,7 +151,7 @@ s listen: Gotovo je? = Is it done?
 s pick: Gotovo je. = It's done.
 s type: Dolaziš večeras? = Are you coming tonight?
 s tiles-en: Ti si to uradio, jel' tako? = You did that, right?
-say una: Umoran si? = Are you tired? -> Malo, ali nije strašno. | Malo, ali nisi strašno. | Krevet.
+say una: Umoran si? = Are you tired? -> Malo, ali nije strašno. | Malo, ali nisi strašno. | Pa, ono, kao, nije loš.
 s listen: Imaš lep naglasak. = You have a nice accent.
 s type-en: Ti si to uradio, jel' tako? = You did that, right? / You did it, didn't you? / You did that, didn't you? / It was you, right?
 match: jel = is it? right?; naglasak = accent; slog = syllable; slogove = syllables (object); gutaš = you swallow
@@ -163,7 +163,7 @@ s listen: Možeš li to da ponoviš sporije? = Can you repeat that more slowly?
 s pick: Ajde, brže, voz polazi! = Come on, faster, the train's leaving!
 s type: Sporije, molim te. = More slowly, please.
 s tiles-en: Kad šapućeš, ništa ne čujem. = When you whisper, I can't hear anything.
-say sluzbenica: Peron tri, za pet minuta. = Platform three, in five minutes. -> Možete li da ponovite sporije? | Možete li ponovo sporije da? | Voz.
+say sluzbenica: Peron tri, za pet minuta. = Platform three, in five minutes. -> Možete li da ponovite sporije? | Možete li ponovo sporije da? | Smor, bukvalno sam spavao.
 s listen: Zvučnik ne radi, ništa se ne čuje. = The loudspeaker isn't working, you can't hear a thing.
 s type-en: Sporije, molim te. = More slowly, please / Slower, please / Slow down, please
 match: sporije = more slowly; brže = faster; razgovetno = clearly; šapuće = whispers; peron = platform; kolosek = track
@@ -175,7 +175,7 @@ s listen: Čujemo se, ajde, ćao! = Talk to you later, bye!
 s pick: E, ček, ne čujem te, buka je. = Hey, wait, I can't hear you, it's noisy.
 s type: Čujemo se! = Talk to you later!
 s tiles-en: Oćeš da dođem po tebe il' neš? = Do you want me to pick you up or not?
-say marko: Đe si, bre? = Hey, where are you? -> Tu sam, ispred perona dva. | Tu si, ispred perona dva. | Peron.
+say marko: Đe si, bre? = Hey, where are you? -> Tu sam, ispred perona dva. | Tu si, ispred perona dva. | Znači, ovako: bila je noć…
 s pick: Nek' dođe i Miloš. = Let Miloš come too.
 s tiles-en: Čujemo se posle, ajde! = Talk to you later, bye!
 match: đe = where (dialect); nek = let, may; ček = wait!; perona = platform (genitive); buka = noise; buke = noise (genitive)
@@ -187,7 +187,7 @@ s listen: Gazirana ili obična? = Sparkling or still?
 s pick: Oćete kajganu il' omlet? = Do you want scrambled eggs or an omelette?
 s type: Ne čujem te od buke! = I can't hear you with this noise!
 s tiles-en: Konobar guta slogove. = The waiter swallows syllables.
-say konobarica: Voda? Gazirana? = Water? Sparkling? -> Gazirana, molim. | Gazirana, nema na čemu. | Čaša.
+say konobarica: Voda? Gazirana? = Water? Sparkling? -> Gazirana, molim. | Gazirana, nema na čemu. | Baš je dobar lik.
 s listen: Una šapuće, a Marko viče. = Una's whispering, and Marko's shouting.
 s type-en: Ne čujem te od buke! = I can't hear you with this noise! / I can't hear you because of the noise! / I can't hear you over the noise!
 match: gazirana = sparkling (f); kajgana = scrambled eggs; kajganu = scrambled eggs (object); guta = swallows; šapućeš = you whisper; zvučnik = loudspeaker

@@ -82,8 +82,8 @@ you: Drži se. Tu sam ako ti nešto treba. = Hang in there. I'm here if you need
 qe: Who has died? -> Stefan's grandfather | Stefan's father, after an illness | Stefan's old boss
 qe: When is the funeral? -> Tomorrow at noon | On Sunday morning | Tonight at eight
 qe: What does Alberto tell Stefan not to worry about? -> Work | Money | The flowers
-say stefan: Deda je preminuo sinoć. = Granddad passed away last night. -> Moje saučešće, Stefane. | Svaka čast, Stefane. | Deda.
-say stefan: Ne moraš da dolaziš. = You don't have to come. -> Naravno da dolazim. | Naravno da dolaziš. | Sahrana.
+say stefan: Deda je preminuo sinoć. = Granddad passed away last night. -> Moje saučešće, Stefane. | Svaka čast, Stefane. | Ja sam.
+say stefan: Ne moraš da dolaziš. = You don't have to come. -> Naravno da dolazim. | Naravno da dolaziš. | Skoro je gotov.
 fill: Žao mi je zbog tvog ___. = I'm sorry for your loss. -> gubitka | gubitak
 hint: condolences
 match: saučešće = condolences; sahrana = funeral; groblje = cemetery; gubitak = loss; podrška = support
@@ -95,7 +95,7 @@ s listen: Imao je operaciju juče. = He had an operation yesterday.
 s pick: Oporavi se brzo! = Get well soon!
 s type: Oporavi se! = Get well!
 s tiles-en: Baba je bila bolesna, ali je sad dobro. = Granny was ill, but she's fine now.
-say una: Mama je u bolnici. = Mum's in hospital. -> Šta se desilo? Da li je ozbiljno? | Šta se desilo? Da li si ozbiljno? | Bolnica.
+say una: Mama je u bolnici. = Mum's in hospital. -> Šta se desilo? Da li je ozbiljno? | Šta se desilo? Da li si ozbiljno? | Mali i miran, blizu mora.
 s listen: Oporavio sam se, ne brini. = I've recovered, don't worry.
 s type-en: Oporavi se brzo! = Get well soon! / Recover soon!
 match: bolnici = hospital (location); operaciju = operation (object); bolest = illness; oporavi = get well!; oporavio = recovered (m)
@@ -107,7 +107,7 @@ s listen: Njegova baba je umrla. = His grandmother's died.
 s pick: Preminula je u ponedeljak. = She passed away on Monday.
 s type: Imam loše vesti. = I've got bad news.
 s tiles-en: Bolest je bila duga i teška. = The illness was long and hard.
-say vesna: Čuli ste? Umro je komšija sa trećeg sprata. = Have you heard? The neighbour from the third floor has died. -> Strašno! Nisam znao. | Strašno! Nisi znao. | Sprat.
+say vesna: Čuli ste? Umro je komšija sa trećeg sprata. = Have you heard? The neighbour from the third floor has died. -> Strašno! Nisam znao. | Strašno! Nisi znao. | Ona koja ide do reke.
 s listen: Umro je mlad. = He died young.
 s type-en: Imam loše vesti. = I've got bad news / I have bad news
 match: umro = died (m); umrla = died (f); preminuo = passed away (m); preminula = passed away (f)
@@ -119,7 +119,7 @@ s listen: Žao mi je zbog tvog gubitka. = I'm sorry for your loss.
 s pick: Bog da mu dušu prosti. = May God rest his soul.
 s type: Moje saučešće. = My condolences.
 s tiles-en: Gubitak je veliki za sve nas. = It's a great loss for all of us.
-say zoran: Umro mi je dobar prijatelj. = A good friend of mine has died. -> Moje saučešće, Zorane. | Moja saučešće, Zorane. | Prijatelj.
+say zoran: Umro mi je dobar prijatelj. = A good friend of mine has died. -> Moje saučešće, Zorane. | Moja saučešće, Zorane. | Moji prijatelji.
 s listen: Izrazi mu saučešće. = Give him your condolences.
 s type-en: Žao mi je zbog tvog gubitka. = I'm sorry for your loss / I'm sorry about your loss
 match: saučešće = condolences; gubitak = loss; gubitka = loss (genitive); izrazi = express!; tvog = your (genitive)
@@ -131,7 +131,7 @@ s listen: Kupio sam cveće za groblje. = I've bought flowers for the cemetery.
 s pick: Svi idemo na sahranu. = We're all going to the funeral.
 s type: Sahrana je sutra. = The funeral's tomorrow.
 s tiles-en: Groblje je blizu crkve. = The cemetery's near the church.
-say una: Ideš li na sahranu? = Are you going to the funeral? -> Idem, zbog Stefana. | Idem, zbog Stefan. | Groblje.
+say una: Ideš li na sahranu? = Are you going to the funeral? -> Idem, zbog Stefana. | Idem, zbog Stefan. | Samo Anu i Marka.
 s listen: Cela firma ide na sahranu. = The whole company's going to the funeral.
 s type-en: Kad je sahrana? = When's the funeral? / When is the funeral?
 match: sahrana = funeral; sahranu = funeral (object); groblje = cemetery; bog da mu dušu prosti = may God rest his soul
@@ -143,7 +143,7 @@ s listen: Drži se, brate. = Hang in there, bro.
 s pick: Tvoja podrška mi mnogo znači. = Your support means a lot to me.
 s type: Tu sam ako ti nešto treba. = I'm here if you need anything.
 s tiles-en: Nedostaje mi svaki dan. = I miss him every day.
-say stefan: Nedostaje mi deda. = I miss Granddad. -> Znam. Tu sam. | Znaš. Tu si. | Deda.
+say stefan: Nedostaje mi deda. = I miss Granddad. -> Znam. Tu sam. | Znaš. Tu si. | Ja sam.
 s listen: Zagrli je, treba joj podrška. = Hug her, she needs support.
 s type-en: Drži se. = Hang in there / Be strong / Stay strong
 match: podrška = support; tuga = grief; drži se = hang in there; zagrli = hug!; nedostaje = is missed
@@ -155,7 +155,7 @@ s listen: Ne moraš ništa da kažeš, samo ga zagrli. = You don't have to say a
 s pick: Tuga traži vreme. = Grief takes time.
 s type: Ne znam šta da kažem. = I don't know what to say.
 s tiles-en: Nemoj da kažeš: znam kako ti je. = Don't say: I know how you feel.
-say una: Šta da kažem Stefanu? = What should I say to Stefan? -> Samo: moje saučešće. | Samo: sve najbolje. | Stefan.
+say una: Šta da kažem Stefanu? = What should I say to Stefan? -> Samo: moje saučešće. | Samo: sve najbolje. | Zato što je danas post.
 s listen: Reci samo par reči. = Just say a couple of words.
 s type-en: Ne znam šta da kažem. = I don't know what to say
 match: gubitak = loss; bolest = illness; tuga = grief; preminuo = passed away (m)

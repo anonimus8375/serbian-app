@@ -100,8 +100,8 @@ marko: Da, pokvaren je. Čekaj, silazim! = Yes, it's broken. Wait, I'm coming do
 qe: What can Alberto see on the left? -> A church | A bakery | The bridge
 qe: Where is Marko's building? -> Number seven, on the corner | At the start of the street | Behind the park
 qe: Why does Marko come down? -> The intercom is broken | Alberto has the cake | The lift is broken
-say marko: Šta vidiš? = What can you see? -> Vidim neku crkvu sa leve strane. | Vidim neka crkva sa leve strane. | Crkva.
-say marko: Pozvoni na interfon. = Ring the intercom. -> Interfon ne radi! | Interfon ne radim! | Interfon.
+say marko: Šta vidiš? = What can you see? -> Vidim neku crkvu sa leve strane. | Vidim neka crkva sa leve strane. | Sećam se, bio sam jako nervozan!
+say marko: Pozvoni na interfon. = Ring the intercom. -> Interfon ne radi! | Interfon ne radim! | Svi osim Stefana.
 match: strane = side (genitive); kraju = end (location); interfon = intercom; pozvoni = ring; uglu = corner (location)
 
 ## lesson Where am I? [parts]
@@ -111,7 +111,7 @@ s listen: Ne znam gde sam. = I don't know where I am.
 s pick: Izgubili smo se u centru. = We got lost in the centre.
 s type: Izgubio sam se! = I'm lost!
 s tiles-en: Vidi na mapi gde smo. = Look on the map where we are.
-say una: Gde si? = Where are you? -> Ne znam, izgubio sam se. | Ne znam, izgubila sam se. | Ništa.
+say una: Gde si? = Where are you? -> Ne znam, izgubio sam se. | Ne znam, izgubila sam se. | Odlično! Svidela mi se.
 s listen: Na mapi piše da smo blizu. = The map says we're close.
 s type-en: Izgubio sam se. = I'm lost / I got lost
 match: mapi = map (location); telefonu = phone (location); adresu = address (object); okreni = turn round
@@ -123,7 +123,7 @@ s listen: Sa desne strane je jedan park. = On the right there's a park.
 s pick: Ima neka pekara na uglu. = There's some bakery on the corner.
 s type: Vidim neku crkvu. = I can see a church.
 s tiles-en: Iza crkve je mala ulica. = Behind the church there's a little street.
-say marko: Šta je preko puta? = What's opposite? -> Jedan park i neka pekara. | Jedan park i neku crkvu. | Preko.
+say marko: Šta je preko puta? = What's opposite? -> Jedan park i neka pekara. | Jedan park i neku crkvu. | U subotu, i treba mi pomoć!
 s listen: Deca se igraju u parku. = The kids are playing in the park.
 s type-en: Sa leve strane. = On the left / On the left-hand side
 match: crkvu = church (object); neku = some (f. object); parku = park (location); strane = side (genitive)
@@ -135,7 +135,7 @@ s listen: Izvinite, gde je ova adresa? = Excuse me, where's this address?
 s pick: Možete li da ponovite, molim Vas? = Could you say that again, please?
 s type: Tražim ovu adresu. = I'm looking for this address.
 s tiles-en: Izvinite, da li znate gde je broj sedam? = Excuse me, do you know where number seven is?
-say turista: Gde je centar? = Where's the centre? -> Pravo, pa u prvu ulicu levo. | Pravo, pa u prva ulica levo. | Centar.
+say turista: Gde je centar? = Where's the centre? -> Pravo, pa u prvu ulicu levo. | Pravo, pa u prva ulica levo. | Tri puta dnevno, posle jela.
 s listen: Imam adresu, ali ne znam ulicu. = I've got the address, but I don't know the street.
 s type-en: Koliko još ima? = How much further is it? / How far is it still?
 match: adresu = address (object); prvu = first (f. object); drugu = second (f. object); putokaz = signpost
@@ -147,7 +147,7 @@ s listen: Pekara je na početku ulice. = The bakery's at the start of the street
 s pick: Naš stan je u sredini ulice. = Our flat's in the middle of the street.
 s type: Idi pravo do kraja ulice. = Go straight to the end of the street.
 s tiles-en: Pređi na drugu stranu ulice. = Cross to the other side of the street.
-say jelena: Gde je kafić? = Where's the café? -> Na uglu, kod crkve. | Na uglu, kod crkva. | Kafić.
+say jelena: Gde je kafić? = Where's the café? -> Na uglu, kod crkve. | Na uglu, kod crkva. | Sve bolje i bolje!
 s listen: Ulaz je sa leve strane. = The entrance is on the left.
 s type-en: Na kraju ulice. = At the end of the street
 match: kraju = end (location); početku = beginning (location); sredini = middle (location); stranu = side (object)
@@ -171,7 +171,7 @@ s listen: Okreni se, vidiš li crkvu? = Turn round, can you see the church?
 s pick: Čekam te kod ulaza. = I'm waiting for you by the entrance.
 s type: Pozvoni na interfon. = Ring the intercom.
 s tiles-en: Interfon je pokvaren, zovi me na telefon. = The intercom's broken, call me on my phone.
-say marko: Vidiš li zgradu? = Can you see the building? -> Vidim, ispred sam ulaza. | Vidim, ispred sam ulaz. | Zgrada.
+say marko: Vidiš li zgradu? = Can you see the building? -> Vidim, ispred sam ulaza. | Vidim, ispred sam ulaz. | Sve naše prijatelje!
 s listen: Na telefonu mi piše da sam stigao. = My phone says I've arrived.
 s type-en: Pozvoni na interfon. = Ring the intercom / Buzz the intercom
 match: interfon = intercom; pozvoni = ring; ulaza = entrance (genitive); pokvaren = broken
@@ -195,7 +195,7 @@ roleplay: Your turn: guide yourself to Marko's
 + Niko ne otvara! -> end
 - Pozvoni ti! :: You're the one at the door: *Interfon ne radi!*
 
-say ana: Kako si nas našao? = How did you find us? -> Izgubio sam se, ali Marko me je vodio. | Izgubila sam se, ali Marko me je vodio. | Ništa.
+say ana: Kako si nas našao? = How did you find us? -> Izgubio sam se, ali Marko me je vodio. | Izgubila sam se, ali Marko me je vodio. | Čekam u redu, ima mnogo ljudi.
 s type: Skreni u drugu ulicu levo. = Take the second street on the left.
 s tiles: Ulaz je kod parka. = The entrance is by the park.
 s listen: Ne mogu da nađem ulaz. = I can't find the entrance.

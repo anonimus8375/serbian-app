@@ -119,8 +119,8 @@ you: I živi sto godina. To je velika odgovornost! = And it lives a hundred year
 qe: What does Una want? -> A dog | A hamster | A bigger flat
 qe: What's Alberto's first argument? -> They work all day | Dogs are expensive | Una's allergic
 qe: Which animal once bit Alberto? -> A hamster | A dog | A tortoise
-say una: Pas nije skup! = A dog isn't expensive! -> Razumem tvoj stav, ali stan je mali. | Razumem tvoj stav, ali stan je mala. | Pas.
-say una: I još nešto hoću da kažem… = And there's something else I want to say… -> Dozvoli da ja prvo završim. | Dozvoli da ja prvo završio. | Kraj.
+say una: Pas nije skup! = A dog isn't expensive! -> Razumem tvoj stav, ali stan je mali. | Razumem tvoj stav, ali stan je mala. | Čini mi se da je bolje da iznajmljujemo.
+say una: I još nešto hoću da kažem… = And there's something else I want to say… -> Dozvoli da ja prvo završim. | Dozvoli da ja prvo završio. | Na kraju je sve bilo u redu.
 fill: Stvar je u tome ___ nemamo vremena. = The thing is that we don't have time. -> što | da | jer
 hint: arguing
 match: štene = puppy; mačić = kitten; kornjača = tortoise; hrčak = hamster; papagaj = parrot; zec = rabbit
@@ -132,7 +132,7 @@ s listen: Moj stav je jasan: nema psa. = My position's clear: no dog.
 s pick: Stvar je u tome što se bojim pasa. = The thing is that I'm afraid of dogs.
 s type: Ne slažem se sasvim. = I don't entirely agree.
 s tiles-en: Poenta je da pas nije igračka. = The point is that a dog isn't a toy.
-say marko: Pa udomite psa iz azila! = Well, adopt a dog from the shelter! -> Stvar je u tome što nemamo mesta. | Stvar je u tome što nema mesto. | Pas.
+say marko: Pa udomite psa iz azila! = Well, adopt a dog from the shelter! -> Stvar je u tome što nemamo mesta. | Stvar je u tome što nema mesto. | Izgrađena je pre rata, valjda.
 s listen: Nisi razumeo moju poentu. = You didn't understand my point.
 s type-en: Stvar je u tome što nemamo vremena. = The thing is that we don't have time / The thing is we don't have time / The thing is, we don't have time
 match: stvar je u tome što = the thing is that; poenta = point; poentu = point (object); azil = animal shelter; udomimo = (that) we adopt
@@ -144,7 +144,7 @@ s listen: Mačka je mirna, a s druge strane, ne sluša te. = A cat's calm, and o
 s pick: Papagaj je lep, ali mnogo priča. = A parrot's beautiful, but it talks a lot.
 s type: S druge strane, imaš pravo. = On the other hand, you're right.
 s tiles-en: Pas je velika odgovornost. = A dog's a big responsibility.
-say jelena: Mačka je bolja od psa. = A cat's better than a dog. -> S druge strane, pas je dobar drug. | S druga strana, pas je dobar drug. | Mačka.
+say jelena: Mačka je bolja od psa. = A cat's better than a dog. -> S druge strane, pas je dobar drug. | S druga strana, pas je dobar drug. | Sa njim, sa starim drugom.
 s listen: Kod veterinara je uvek gužva. = It's always crowded at the vet's.
 s type-en: Pas je velika odgovornost. = A dog is a big responsibility / A dog's a big responsibility
 match: s druge strane = on the other hand; odgovornost = responsibility; veterinar = vet; veterinara = vet (genitive); povodac = leash
@@ -156,7 +156,7 @@ s listen: Dozvoli da završim. = Let me finish.
 s pick: Stalno me prekidaš! = You keep interrupting me!
 s type: Dozvoli da završim. = Let me finish.
 s tiles-en: Ne prekidaj me kad pričam. = Don't interrupt me when I'm talking.
-say una: Pas, pas, pas! I samo pas! = A dog, a dog, a dog! Nothing but a dog! -> Čekaj, nisam završio! | Čekaj, nisam završila! | Pas.
+say una: Pas, pas, pas! I samo pas! = A dog, a dog, a dog! Nothing but a dog! -> Čekaj, nisam završio! | Čekaj, nisam završila! | Pritisni dugme i čekaj.
 s listen: Samo da kažem nešto. = Let me just say something.
 s type-en: Izvini što te prekidam. = Sorry to interrupt / Sorry to interrupt you / I'm sorry to interrupt / Sorry for interrupting
 match: dozvoli da = let me; prekidaš = you interrupt; prekidam = I interrupt; prekidaj = interrupt!; laje = barks
@@ -168,7 +168,7 @@ s listen: Možeš da pričaš ceo dan, ostajem pri svom. = You can talk all day,
 s pick: Nisam sebičan, samo se bojim. = I'm not selfish, I'm just afraid.
 s type: Ostajem pri svom. = I'm sticking to my view.
 s tiles-en: Strah od pasa nije smešan! = Being afraid of dogs isn't funny!
-say una: Zar te ovo štene ne gleda lepo? = Doesn't this puppy look at you sweetly? -> Gleda, ali ostajem pri svom. | Gleda, ali ostajem ne. | Štene.
+say una: Zar te ovo štene ne gleda lepo? = Doesn't this puppy look at you sweetly? -> Gleda, ali ostajem pri svom. | Gleda, ali ostajem ne. | Lepo. Ceo dan napolju!
 s listen: Komšijin pas laje celu noć. = The neighbour's dog barks all night.
 s type-en: Ostajem pri svom. = I'm sticking to my view / I stick to my view / I'm sticking to my opinion / I'm holding my ground
 match: ostajem pri svom = I'm sticking to my view; sebičan = selfish (m); sebična = selfish (f); strah = fear; ujeda = bites
@@ -180,7 +180,7 @@ s listen: U pravu si, ali ko će ga šetati? = You're right, but who's going to 
 s pick: Priznajem, to je dobra poenta. = I admit, that's a good point.
 s type: Dobro, u pravu si. = All right, you're right.
 s tiles-en: Slažem se, mačić bi bio bolji. = I agree, a kitten would be better.
-say una: Trebalo bi da udomimo mačića! = We should adopt a kitten! -> U pravu si, ali ne ove godine. | U pravu sam, ali ne ove godine. | Mačka.
+say una: Trebalo bi da udomimo mačića! = We should adopt a kitten! -> U pravu si, ali ne ove godine. | U pravu sam, ali ne ove godine. | Ja! Biće to dobra godina.
 s listen: Bolje je udomiti nego kupiti. = It's better to adopt than to buy.
 s type-en: U pravu si, ali nije lako. = You're right, but it isn't easy / You're right, but it's not easy
 match: poenta = point; udomiti = adopt; mačića = kitten (object); usamljen = lonely (m); usamljena = lonely (f)
@@ -192,7 +192,7 @@ s listen: Ne moramo da se složimo oko svega. = We don't have to agree on everyt
 s pick: Razmislićemo još malo. = We'll think about it a bit more.
 s type: Hajde da nađemo rešenje. = Let's find a solution.
 s tiles-en: Možemo prvo da čuvamo Jeleninu mačku. = We can look after Jelena's cat first.
-say una: Znači, ništa od šteneta? = So no puppy, then? -> Ne kažem ne, kažem: ne sad. | Ne kažem ne, kažeš: ne sad. | Štene.
+say una: Znači, ništa od šteneta? = So no puppy, then? -> Ne kažem ne, kažem: ne sad. | Ne kažem ne, kažeš: ne sad. | Mislim da su to makaze.
 s listen: Dobro, kornjaču mogu da prihvatim. = All right, I can accept a tortoise.
 s type-en: Hajde da nađemo rešenje. = Let's find a solution
 match: šteneta = puppy (genitive); kornjaču = tortoise (object); papagaja = parrot (object); azila = animal shelter (genitive); ujeo = bit (m)

@@ -87,7 +87,7 @@ sluzbenica: Svaka čast! Dođite sutra po potvrdu. = Well done! Come back tomorr
 qe: What does Alberto need the certificate for? -> His new job | His flat | His car
 qe: What's missing? -> The stamp | The photocopy | The fee
 qe: When will the certificate be ready? -> Tomorrow | Today | On Friday
-say vesna: Ko je poslednji? = Who's last? -> Ja sam. | Ja si. | Red.
+say vesna: Ko je poslednji? = Who's last? -> Ja sam. | Ja si. | Ispod mašine.
 say sluzbenica: Izvolite? = Yes? -> Potrebna mi je potvrda. | Potreban mi je potvrda. | Potvrda li.
 fill: ___ mi je pečat. = I need a stamp. -> Potreban | Potrebna | Potrebno
 hint: potreban
@@ -112,7 +112,7 @@ s listen: Potrebna je lična karta. = An ID card is needed.
 s pick: Fotokopija mora biti overena. = The photocopy has to be certified.
 s type: Šta mi je sve potrebno? = What do I need?
 s tiles-en: Dokumenta su mi u torbi. = My documents are in my bag.
-say sluzbenica: Gde je fotokopija pasoša? = Where's the photocopy of your passport? -> Evo je. Šta još treba? | Evo ga. Šta još treba? | Pasoš.
+say sluzbenica: Gde je fotokopija pasoša? = Where's the photocopy of your passport? -> Evo je. Šta još treba? | Evo ga. Šta još treba? | Pet hiljada. A čarapa je bila moja.
 s listen: Fali jedna fotokopija. = One photocopy's missing.
 s type-en: Šta mi je sve potrebno? = What do I need? / What all do I need?
 match: dokumenta = documents; lična karta = ID card; fotokopija = photocopy; overena = certified (f); uverenje = certificate
@@ -124,7 +124,7 @@ s listen: Potpišite obrazac ovde. = Sign the form here.
 s pick: Zahtev mora da ima pečat. = The application must have a stamp.
 s type: Potreban mi je pečat. = I need a stamp.
 s tiles-en: Već sam popunio taj obrazac. = I've already filled in that form.
-say sluzbenica: Fali Vaš potpis. = Your signature's missing. -> Izvinite, gde treba? | Izvini, gde treba? | Potpis.
+say sluzbenica: Fali Vaš potpis. = Your signature's missing. -> Izvinite, gde treba? | Izvini, gde treba? | Ja sam.
 s listen: Potrebna mi je potvrda. = I need a certificate.
 s type-en: Potreban mi je pečat. = I need a stamp
 match: obrazac = form; zahtev = application; pečat = stamp; taksu = fee (object)
@@ -136,7 +136,7 @@ s listen: Imam privremeni boravak. = I have temporary residence.
 s pick: Za pasoš i boravak ideš u MUP. = For a passport and a permit you go to the MUP.
 s type: Imam privremeni boravak. = I have temporary residence.
 s tiles-en: Hteo bih stalni boravak. = I'd like permanent residence.
-say stefan: Da li imaš stalni boravak? = Do you have permanent residence? -> Ne još, imam privremeni. | Ne još, imaš privremeni. | Boravak.
+say stefan: Da li imaš stalni boravak? = Do you have permanent residence? -> Ne još, imam privremeni. | Ne još, imaš privremeni. | Ja sam.
 s type-en: Moj boravak uskoro ističe. = My permit expires soon / My residence permit expires soon
 match: privremeni = temporary; stalni = permanent; ističe = expires; MUP = police administration
 
@@ -147,7 +147,7 @@ s listen: Dođite sutra po potvrdu. = Come tomorrow for the certificate.
 s pick: Gde treba da predam dokumenta? = Where should I hand in the documents?
 s type: Kad će biti gotovo? = When will it be ready?
 s tiles-en: Dobio sam potvrdu iz prve! = I got the certificate first time!
-say sluzbenica: Zahtev još nije rešen. = The application hasn't been processed yet. -> A kad će biti gotovo? | A kad ću biti gotovo? | Zahtev.
+say sluzbenica: Zahtev još nije rešen. = The application hasn't been processed yet. -> A kad će biti gotovo? | A kad ću biti gotovo? | Pet hiljada. A čarapa je bila moja.
 s listen: Možete da predate zahtev preko interneta. = You can hand in the application online.
 s type-en: Kad će biti gotovo? = When will it be ready? / When will it be done?
 match: predam = (that) I hand in; predate = (that) you hand in; potvrdu = certificate (object); overiti = certify
@@ -159,7 +159,7 @@ s listen: Polako, sve će biti u redu. = Take it easy, everything will be fine.
 s pick: Idem od šaltera do šaltera! = I'm going from counter to counter!
 s type: Nemam više strpljenja. = I've run out of patience.
 s tiles-en: Izvinite, ali čekam od jutros. = Excuse me, but I've been waiting since this morning.
-say vesna: Dva sata čekam! = I've been waiting two hours! -> Polako, Vesna, još malo. | Polako, Vesna, još mali. | Red.
+say vesna: Dva sata čekam! = I've been waiting two hours! -> Polako, Vesna, još malo. | Polako, Vesna, još mali. | O svojim komšijama.
 s type-en: Nemam više strpljenja. = I've run out of patience / I have no more patience / I don't have any patience left
 match: strpljenja = patience (genitive); strpljenje = patience; šaltera = counter (genitive); poslednja = last (f)
 

@@ -113,8 +113,8 @@ you: Tamo, ispod jastuka. Ne pitaj zašto. = There, under the pillow. Don't ask 
 qe: Why doesn't Una want to go out? -> She's sleepy | She's ill | She has work
 qe: What changes her mind? -> A chocolate cake | Marko's call | The red dress
 qe: What does Alberto feel like doing, unusually? -> Dancing | Cooking | Sleeping
-say una: Hoćeš li da gledamo film? = Do you want to watch a film? -> Ne, spava mi se. | Ne, spavam mi se. | Film.
-say marko: Idemo na piće? = Shall we go for a drink? -> Ne ide mi se nigde večeras. | Ne idem mi se nigde večeras. | Piće.
+say una: Hoćeš li da gledamo film? = Do you want to watch a film? -> Ne, spava mi se. | Ne, spavam mi se. | Izgrađena je pre rata, valjda.
+say marko: Idemo na piće? = Shall we go for a drink? -> Ne ide mi se nigde večeras. | Ne idem mi se nigde večeras. | Izgrađena je pre rata, valjda.
 fill: Ne ___ mi se da kuvam. = I can't be bothered to cook. -> da | dam | daje
 hint: ne-da-mi-se
 match: ćebe = blanket; jastuk = pillow; pidžama = pyjamas; haljina = dress; štikle = high heels; kokice = popcorn
@@ -126,7 +126,7 @@ s listen: Spava mi se, idem u krevet. = I'm sleepy, I'm going to bed.
 s pick: Uni se uvek spava posle ručka. = Una's always sleepy after lunch.
 s type: Spava mi se. = I'm sleepy.
 s tiles-en: Kad pada kiša, samo mi se spava. = When it rains, I just feel like sleeping.
-say una: Zašto još nisi u krevetu? = Why aren't you in bed yet? -> Ne spava mi se. | Ne spavam mi se. | Krevet.
+say una: Zašto još nisi u krevetu? = Why aren't you in bed yet? -> Ne spava mi se. | Ne spavam mi se. | Lepo. Ceo dan napolju!
 s listen: Daj mi još jedno ćebe, hladno mi je. = Give me another blanket, I'm cold.
 s type-en: Ne spava mi se. = I don't feel like sleeping / I'm not sleepy / I am not sleepy
 match: spava mi se = I'm sleepy; ćebetom = blanket (with, under); jastuka = pillow (genitive); pidžami = pyjamas (location); papuče = slippers
@@ -138,7 +138,7 @@ s listen: Pije mi se hladno pivo. = I fancy a cold beer.
 s pick: Pije ti se kafa? = Do you fancy a coffee?
 s type: Jede mi se nešto slatko. = I feel like eating something sweet.
 s tiles-en: Ne jede mi se ništa. = I don't feel like eating anything.
-say lidija: Hoćeš li još sarme? = Would you like some more sarma? -> Hvala, više mi se ne jede. | Hvala, više me se ne jede. | Sarma.
+say lidija: Hoćeš li još sarme? = Would you like some more sarma? -> Hvala, više mi se ne jede. | Hvala, više me se ne jede. | Kod nas se ljubi dva puta.
 s listen: Jedu mi se kokice! = I fancy some popcorn!
 s type-en: Pije mi se kafa. = I fancy a coffee / I feel like a coffee / I feel like having a coffee / I feel like drinking coffee
 match: jede mi se = I feel like eating; pije mi se = I feel like drinking; grickalice = snacks; kokice = popcorn; volje = will, mood
@@ -150,7 +150,7 @@ s listen: Ne da mi se. = I can't be bothered.
 s pick: Tari se ne da da uči. = Tara can't be bothered to study.
 s type: Ne da mi se. = I can't be bothered.
 s tiles-en: Danas sam lenj, ništa mi se ne radi. = I'm lazy today, I don't feel like doing anything.
-say una: Hoćeš li ti da opereš sudove? = Will you do the dishes? -> Ne da mi se, sutra ću. | Ne dam mi se, sutra ću. | Sudovi.
+say una: Hoćeš li ti da opereš sudove? = Will you do the dishes? -> Ne da mi se, sutra ću. | Ne dam mi se, sutra ću. | Pritisni dugme i čekaj.
 s listen: To nije umor, to je lenjost. = That isn't tiredness, it's laziness.
 s type-en: Ne da mi se da kuvam. = I can't be bothered to cook / I can't be bothered cooking / I don't feel like cooking
 match: ne da mi se = I can't be bothered; lenja = lazy (f); lenj = lazy (m); lenjost = laziness; radi mi se = I feel like working
@@ -162,7 +162,7 @@ s listen: Nešto mi se ne radi danas. = I somehow don't feel like working today.
 s pick: Ne gleda mi se taj film. = I don't feel like watching that film.
 s type: Ne ide mi se nigde. = I don't feel like going anywhere.
 s tiles-en: Idi ti, meni se ne ide. = You go, I don't feel like going.
-say jelena: Dolaziš li večeras? = Are you coming tonight? -> Nešto mi se ne izlazi. | Nešto me se ne izlazi. | Večeras.
+say jelena: Dolaziš li večeras? = Are you coming tonight? -> Nešto mi se ne izlazi. | Nešto me se ne izlazi. | Kolege s posla.
 s listen: Kad je ovako lepo, putuje mi se. = When it's this lovely, I feel like travelling.
 s type-en: Ne ide mi se nigde. = I don't feel like going anywhere / I don't want to go anywhere
 match: ide mi se = I feel like going; gleda mi se = I feel like watching; putuje mi se = I feel like travelling; igra mi se = I feel like dancing; obuci = put on!
@@ -174,7 +174,7 @@ s listen: Od te pesme mi se plače. = That song makes me feel like crying.
 s pick: Tako sam srećan da mi se peva! = I'm so happy I feel like singing!
 s type: Nisam raspoložen za šale. = I'm not in the mood for jokes.
 s tiles-en: Una je danas raspoložena, pitaj je sad! = Una's in a good mood today, ask her now!
-say ana: Šta ti je? = What's the matter? -> Ništa, nisam baš raspoložen. | Ništa, nisam baš raspoložena. | Dobro.
+say ana: Šta ti je? = What's the matter? -> Ništa, nisam baš raspoložen. | Ništa, nisam baš raspoložena. | Ne zna se, bend kasni.
 s listen: Nemam volje ni za šta. = I'm not in the mood for anything.
 s type-en: Danas sam dobre volje. = I'm in a good mood today / Today I'm in a good mood
 match: plače mi se = I feel like crying; peva mi se = I feel like singing; raspoložena = in a good mood (f); raspoložen = in a good mood (m); ustani = get up!
@@ -186,7 +186,7 @@ s listen: Obuci nešto lepo i idemo. = Put on something nice and let's go.
 s pick: Ova ogrlica ide uz crvenu haljinu. = This necklace goes with the red dress.
 s type: Ustani, lenja si! = Get up, you're lazy!
 s tiles-en: Ne igra mi se u štiklama. = I don't feel like dancing in heels.
-say una: Ne ide mi se. = I don't feel like going. -> Daj, samo na sat vremena! | Dam, samo na sat vremena! | Sat.
+say una: Ne ide mi se. = I don't feel like going. -> Daj, samo na sat vremena! | Dam, samo na sat vremena! | Izgrađena je pre rata, valjda.
 s listen: Gde je moja ogrlica? = Where's my necklace?
 s type-en: Obuci nešto lepo. = Put on something nice / Wear something nice / Put something nice on
 match: haljinu = dress (object); ogrlicu = necklace (object); štiklama = heels (in heels); ogrlica = necklace; ćebe = blanket

@@ -127,8 +127,8 @@ direktorka: Naučili ste! Pre dve godine biste rekli: "nema problema". = You've 
 qe: How often will Alberto go to Milan? -> One week a month at most | Two weeks a month at least | Every day, by plane
 qe: What does he ask for? -> Travel expenses and a raise | A company car and a phone | A flat in the centre of Milan
 qe: Why does he want it in writing? -> Just in case | The manager asked him to | For Una
-say direktorka: Pristajete li? = Do you accept? -> Pristajem, pod uslovom da radim od kuće. | Pristajem, pod uslov da radim od kuće. | Uslov.
-say una: Idemo li sutra na jezero? = Are we going to the lake tomorrow? -> Idemo, osim ako pada kiša. | Idemo, iako pada kiša ne. | Jezero.
+say direktorka: Pristajete li? = Do you accept? -> Pristajem, pod uslovom da radim od kuće. | Pristajem, pod uslov da radim od kuće. | Brzo učim i dobro radim u timu.
+say una: Idemo li sutra na jezero? = Are we going to the lake tomorrow? -> Idemo, osim ako pada kiša. | Idemo, iako pada kiša ne. | Ukratko: skupo, ali lepo.
 fill: Idem samo ___ ideš i ti. = I'm going only if you're going too. -> ako | da | što
 hint: conditions
 match: uslov = condition; povišica = raise; pregovori = negotiations; zamenik = deputy; troškovi = expenses
@@ -140,7 +140,7 @@ s listen: Možeš da uzmeš auto, pod uslovom da voziš polako. = You can take t
 s pick: Pod jednim uslovom: ti pereš sudove. = On one condition: you do the dishes.
 s type: Pod jednim uslovom! = On one condition!
 s tiles-en: Koji su uslovi? = What are the terms?
-say milos: Mogu li da sviram večeras? = Can I play tonight? -> Možeš, pod uslovom da staneš u deset. | Možeš, pod uslov da staneš u deset. | Uslov.
+say milos: Mogu li da sviram večeras? = Can I play tonight? -> Možeš, pod uslovom da staneš u deset. | Možeš, pod uslov da staneš u deset. | Mislim da je to Miloš, novi komšija.
 s listen: Uslovi su dobri, ali povišica je mala. = The terms are good, but the raise is small.
 s type-en: Pristajem pod jednim uslovom. = I accept on one condition / I agree on one condition
 match: pod uslovom da = provided that; pristajem = I agree to it; pristao = agreed to it (m); uslovi = terms; obe strane = both sides
@@ -152,7 +152,7 @@ s listen: Stižem u osam, osim ako kasni voz. = I'm arriving at eight, unless th
 s pick: Ne zovi me, osim ako je hitno. = Don't call me unless it's urgent.
 s type: Dolazim, osim ako radim. = I'm coming, unless I'm working.
 s tiles-en: Najmanje dva sata, osim ako je gužva. = At least two hours, unless there's traffic.
-say stefan: Radiš li u subotu? = Are you working on Saturday? -> Ne, osim ako moram. | Ne, osim moram ako. | Subota.
+say stefan: Radiš li u subotu? = Are you working on Saturday? -> Ne, osim ako moram. | Ne, osim moram ako. | Ukratko: prodaja raste.
 s listen: Osim ako imaš bolji plan, ostajemo kod kuće. = Unless you've got a better plan, we're staying at home.
 s type-en: Ne zovi me, osim ako je hitno. = Don't call me unless it's urgent / Don't call me, unless it's urgent
 match: osim ako = unless; najmanje = at least; najviše = at most; rizično = risky
@@ -164,7 +164,7 @@ s listen: U slučaju da zakasnim, počnite bez mene. = In case I'm late, start w
 s pick: Imam rezervni plan. = I've got a backup plan.
 s type: Za svaki slučaj. = Just in case.
 s tiles-en: U tom slučaju, idemo taksijem. = In that case, we'll take a taxi.
-say una: Zašto nosiš jaknu? Vruće je! = Why are you taking a jacket? It's hot! -> Za svaki slučaj. | U svaki slučaj. | Jakna.
+say una: Zašto nosiš jaknu? Vruće je! = Why are you taking a jacket? It's hot! -> Za svaki slučaj. | U svaki slučaj. | Ukratko: skupo, ali lepo.
 s listen: Kakav slučaj! I ti si ovde? = What a coincidence! You're here too?
 s type-en: Za svaki slučaj. = Just in case
 match: u slučaju da = in case; u tom slučaju = in that case; za svaki slučaj = just in case; rezervni plan = backup plan; padobran = parachute
@@ -176,7 +176,7 @@ s listen: Pevaću samo ako svi pevaju. = I'll sing only if everyone sings.
 s pick: Letim samo ako imam padobran! = I'll only fly if I have a parachute!
 s type: Samo ako i ti dođeš. = Only if you come too.
 s tiles-en: Popustio sam samo jednom, i to je bila greška. = I gave in only once, and that was a mistake.
-say marko: Hoćeš li da voziš? = Will you drive? -> Samo ako ti platiš benzin. | Samo ako ti platiti benzin. | Benzin.
+say marko: Hoćeš li da voziš? = Will you drive? -> Samo ako ti platiš benzin. | Samo ako ti platiti benzin. | Ukratko: skupo, ali lepo.
 s listen: Nenad nije popustio. = Nenad didn't give in.
 s type-en: Idem samo ako ideš i ti. = I'm going only if you're going too / I'll only go if you go too / I'm only going if you go too / I'll go only if you go too
 match: samo ako = only if; popustim = I give in; popustio = gave in (m); slučaj = case; pregovarati = negotiate
@@ -188,7 +188,7 @@ s listen: Firma plaća putne troškove. = The company pays travel expenses.
 s pick: Tražim povišicu već godinu dana. = I've been asking for a raise for a year.
 s type: Tražim povišicu. = I'm asking for a raise.
 s tiles-en: Moj zamenik radi dok sam na odmoru. = My deputy works while I'm on holiday.
-say direktorka: Šta Vam je važno? = What matters to you? -> Fleksibilno radno vreme. | Fleksibilan radno vreme. | Šef.
+say direktorka: Šta Vam je važno? = What matters to you? -> Fleksibilno radno vreme. | Fleksibilan radno vreme. | Zato što razmišljam o ponudi.
 s listen: Ukoliko zakasnite, javite se. = If you're late, let us know.
 s type-en: Tražim povišicu. = I'm asking for a raise / I want a raise / I'm asking for a pay rise / I'm looking for a raise
 match: ukoliko = if (formal); zamenik = deputy; povišicu = raise (object); fleksibilno = flexible (n); putne troškove = travel expenses (object)
@@ -200,7 +200,7 @@ s listen: Pregovori su trajali tri sata. = The negotiations lasted three hours.
 s pick: Obe strane su zadovoljne. = Both sides are happy.
 s type: Pristajem! = I accept!
 s tiles-en: Dogovorili smo se usmeno, a sad to hoću pismeno. = We agreed verbally, and now I want it in writing.
-say direktorka: Najviše dve nedelje. = Two weeks at most. -> U tom slučaju, pristajem. | U tom slučaju, pristao sam ti. | Nedelja.
+say direktorka: Najviše dve nedelje. = Two weeks at most. -> U tom slučaju, pristajem. | U tom slučaju, pristao sam ti. | Ukratko: prodaja raste.
 s listen: Volim da pregovaram na pijaci. = I like haggling at the market.
 s type-en: Ovi uslovi mi ne odgovaraju. = These terms don't suit me / These conditions don't suit me
 match: pregovori = negotiations; pregovaram = I'm negotiating; pismeno = in writing; usmeno = verbally; pristajete = you agree (Vi)

@@ -85,8 +85,8 @@ you: Zaista hvala, mnogo ste ljubazni. = Thank you so much, you're very kind.
 qe: Why is Alberto at the office? -> To renew his residence permit | To get a driving licence | To pay a fine
 qe: What's missing? -> A copy of his passport | His signature on the form | A photo for the card
 qe: When will he come back? -> Tomorrow, to counter three | Next week, to counter five | Never, he gives up
-say sluzbenica: Pasoš i formular, molim. = Passport and form, please. -> Izvolite. Da li biste mogli da mi objasnite formular? | Izvoli. Objasni mi formular. | Formular.
-say sluzbenica: Imate li kopiju pasoša? = Have you got a copy of your passport? -> Nažalost, nemam. Doneću je sutra. | Nažalost, imam. Doneću je juče. | Kopija.
+say sluzbenica: Pasoš i formular, molim. = Passport and form, please. -> Izvolite. Da li biste mogli da mi objasnite formular? | Izvoli. Objasni mi formular. | Izgubio sam se, ali Marko me je vodio.
+say sluzbenica: Imate li kopiju pasoša? = Have you got a copy of your passport? -> Nažalost, nemam. Doneću je sutra. | Nažalost, imam. Doneću je juče. | Da budemo svi zdravi.
 match: formular = form; potpis = signature; šalter = counter; boravak = residence permit; nažalost = unfortunately
 
 ## lesson Formal requests [parts]
@@ -96,7 +96,7 @@ s listen: Da li biste mogli da ponovite? = Could you repeat that?
 s pick: Da li biste mogli da govorite sporije? = Could you speak more slowly?
 s type: Da li biste mogli da mi pomognete? = Could you help me?
 s tiles-en: Da li biste mogli da mi objasnite? = Could you explain to me?
-say turista: Izvinite, da li biste mogli da nas slikate? = Excuse me, could you take a photo of us? -> Naravno, nema problema. | Nažalost, nema problema. | Slika.
+say turista: Izvinite, da li biste mogli da nas slikate? = Excuse me, could you take a photo of us? -> Naravno, nema problema. | Nažalost, nema problema. | Sa Unom, naravno!
 s listen: Objasnite mi, molim Vas. = Explain it to me, please.
 s type-en: Da li biste mogli da ponovite? = Could you repeat that? / Could you say that again?
 match: da li biste mogli = could you; objasnite = explain (Vi); razumeo = understood; čekate = you wait (Vi)
@@ -108,7 +108,7 @@ s listen: Bio bih Vam zahvalan ako mi pomognete. = I'd be grateful if you helped
 s pick: Ako nije problem, doneću to sutra. = If it's no trouble, I'll bring it tomorrow.
 s type: Izvinite što smetam. = Sorry to bother you.
 s tiles-en: Ne bih da smetam, ali imam jedno pitanje. = I don't want to bother you, but I have a question.
-say vesna: Izvinite što smetam, imate li malo kafe? = Sorry to bother you, have you got a bit of coffee? -> Naravno, uđite! | Nažalost, uđite! | Smetam.
+say vesna: Izvinite što smetam, imate li malo kafe? = Sorry to bother you, have you got a bit of coffee? -> Naravno, uđite! | Nažalost, uđite! | Marko, naravno.
 s listen: Zaista mi je žao. = I'm really sorry.
 s type-en: Izvinite što smetam. = Sorry to bother you / Sorry to disturb you
 match: smetam = I'm bothering; zaista = really; ljubazno = kindly; nažalost = unfortunately
@@ -120,7 +120,7 @@ s listen: Potpišite ovde. = Sign here.
 s pick: Treba mi kopija pasoša i jedna fotografija. = I need a copy of the passport and one photo.
 s type: Popunio sam formular. = I've filled in the form.
 s tiles-en: Koji šalter? Šalter tri. = Which counter? Counter three.
-say sluzbenica: Potpišite ovde, molim. = Sign here, please. -> Evo. Da li je to sve? | Evo. Potpisao sam juče. | Potpis.
+say sluzbenica: Potpišite ovde, molim. = Sign here, please. -> Evo. Da li je to sve? | Evo. Potpisao sam juče. | Izgubio sam se, ali Marko me je vodio.
 s listen: Gde je potpis? Fali potpis. = Where's the signature? It's missing a signature.
 s type-en: Popunite formular. = Fill in the form / Please fill in the form
 match: popunite = fill in (Vi); popunio = filled in (m); potpišite = sign (Vi); šalteru = counter (location)
@@ -132,7 +132,7 @@ s listen: Doktore, da li bi bilo moguće da dođem sutra? = Doctor, would it be 
 s pick: Bio bih Vam zahvalan ako mi objasnite šta da radim. = I'd be grateful if you explained what to do.
 s type: Nisam razumeo, izvinite. = I didn't understand, sorry.
 s tiles-en: Da li biste mogli da mi napišete to? = Could you write that down for me?
-say lekar: Uzimajte ovo dva puta dnevno. = Take this twice a day. -> Izvinite, nisam razumeo. Koliko puta? | Izvinite, razumeo sam. Koliko puta? | Lek.
+say lekar: Uzimajte ovo dva puta dnevno. = Take this twice a day. -> Izvinite, nisam razumeo. Koliko puta? | Izvinite, razumeo sam. Koliko puta? | Tri puta dnevno, posle jela.
 s listen: Hvala, doktore, zaista ste ljubazni. = Thank you, doctor, you're really kind.
 s type-en: Nisam razumeo. = I didn't understand / I don't understand
 match: razumeo = understood; fotografiju = photo (object); kopiju = copy (object); pasoša = passport (genitive)
@@ -144,7 +144,7 @@ s listen: Gospođo Lidija, da li biste mogli da mi napišete recept za sarmu? = 
 s pick: Da li bi ti smetalo da sednem ovde? = Would you mind if I sat here?
 s type: Ne, nema problema. = No, no problem.
 s tiles-en: Ako Vam ne smeta, ja bih išao. = If you don't mind, I'd be off.
-say lidija: Hoćeš još malo? = Would you like a bit more? -> Hvala, ali zaista ne mogu više. | Hvala, ali zaista ne mogu manje. | Sarma.
+say lidija: Hoćeš još malo? = Would you like a bit more? -> Hvala, ali zaista ne mogu više. | Hvala, ali zaista ne mogu manje. | Stari prijatelji sa fakulteta.
 s listen: Nenade, da li biste mi pomogli sa autom? = Nenad, would you help me with the car?
 s type-en: Da li bi Vam smetalo? = Would you mind?
 match: smetalo = would bother; zaista = really; boravak = permit; redu = turn (location)
@@ -156,7 +156,7 @@ s listen: Zaista bih voleo, ali radim. = I'd really like to, but I'm working.
 s pick: Hvala, ali ne bih. = Thanks, but I'd rather not.
 s type: Možda neki drugi put. = Maybe another time.
 s tiles-en: Nažalost, sutra ne mogu, ali u petak mogu. = Unfortunately I can't tomorrow, but I can on Friday.
-say marko: Hoćeš na utakmicu u nedelju? = Do you want to go to the match on Sunday? -> Zaista bih voleo, ali idemo kod Uninih. | Zaista bi voleo, ali idemo kod Uninih. | Utakmica.
+say marko: Hoćeš na utakmicu u nedelju? = Do you want to go to the match on Sunday? -> Zaista bih voleo, ali idemo kod Uninih. | Zaista bi voleo, ali idemo kod Uninih. | Izgubio sam se, ali Marko me je vodio.
 s listen: Žao mi je, nažalost ne stižem. = I'm sorry, unfortunately I won't make it.
 s type-en: Nažalost, ne mogu. = Unfortunately I can't / I'm afraid I can't
 match: nažalost = unfortunately; zaista = really; čekate = you wait (Vi); ljubazno = kindly
@@ -180,7 +180,7 @@ roleplay: Your turn: renew your residence permit
 + Hvala Vam puno! Doviđenja. -> end
 - Hvala ti! :: To the clerk, *Vi*: *Hvala Vam!*
 
-say lidija: Da li bi ti smetalo da Nenad sedi pored tebe? = Would you mind Nenad sitting next to you? -> Ne, nema problema! | Da, nema problema! | Lidija.
+say lidija: Da li bi ti smetalo da Nenad sedi pored tebe? = Would you mind Nenad sitting next to you? -> Ne, nema problema! | Da, nema problema! | Stare prijatelje.
 s type: Bio bih Vam zahvalan. = I'd be grateful.
 s tiles: Da li biste mogli da sačekate malo? = Could you wait a little?
 s listen: Ako nije problem, ja bih platio karticom. = If it's no trouble, I'd pay by card.
