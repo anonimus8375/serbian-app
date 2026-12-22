@@ -1,4 +1,5 @@
 // Every Serbian text the app can speak, so scripts/make-audio.ts can record it.
+import type { CyrillicModule } from '../content/cyrillic.ts';
 import type { Course } from '../content/course.ts';
 import { spokenLines } from '../content/texts.ts';
 import type { NeuralVoice } from './clipKey.ts';
@@ -13,7 +14,7 @@ export interface SpokenText {
 }
 
 /** Every phrase with the voice it is recorded in. */
-export function allSpokenTexts(course: Course): SpokenText[] {
+export function allSpokenTexts(course: Course, cyrillic?: CyrillicModule): SpokenText[] {
   const out: SpokenText[] = [
     { text: VOICE_SAMPLE, voice: 'nicholas' },
     { text: VOICE_SAMPLE, voice: 'sophie' },
@@ -32,6 +33,11 @@ export function allSpokenTexts(course: Course): SpokenText[] {
     for (const card of unit.grammar) {
       for (const b of card.blocks) if (b.type === 'examples') b.items.forEach((i) => plain(i.sr));
     }
+  }
+  // The Ćirilica module reads each text aloud after the answer.
+  for (const lesson of cyrillic?.lessons ?? []) {
+    lesson.letters.forEach((l) => plain(l.example));
+    for (const i of lesson.items) if ('text' in i) plain(i.text);
   }
   return out;
 }

@@ -15,8 +15,8 @@ import { existsSync, mkdirSync, readdirSync, unlinkSync, writeFileSync } from 'n
 import { join } from 'node:path';
 import { clipKey } from '../src/audio/clipKey.ts';
 import { allSpokenTexts } from '../src/audio/texts.ts';
-import { loadCourseFromDisk } from './load-course.ts';
-import { toCyrillic } from './cyrillic.ts';
+import { loadCourseFromDisk, loadCyrillicFromDisk } from './load-course.ts';
+import { toCyrillic } from '../src/engine/cyrillic.ts';
 
 const VOICES = {
   sophie: 'sr-RS-SophieNeural',
@@ -54,7 +54,7 @@ async function main() {
   }
   // Each phrase is recorded once per voice that says it (not in every voice).
   const wanted = new Map<string, Set<keyof typeof VOICES>>();
-  for (const { text, voice } of allSpokenTexts(loadCourseFromDisk())) {
+  for (const { text, voice } of allSpokenTexts(loadCourseFromDisk(), loadCyrillicFromDisk())) {
     const key = clipKey(text);
     if (!key) continue;
     if (!wanted.has(key)) wanted.set(key, new Set());

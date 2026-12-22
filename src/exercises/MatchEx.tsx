@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { sfx } from '../audio/sfx.ts';
+import { hasCyrillic } from '../engine/cyrillic.ts';
 import { glossKey } from '../engine/gloss.ts';
 import { shuffle } from '../engine/random.ts';
 import { useGloss } from '../ui/GlossText.tsx';
@@ -15,10 +16,12 @@ export function MatchEx({ ex, onComplete }: ExerciseProps<'match'>) {
   const [wrong, setWrong] = useState<string | null>(null);
   const [mistakes, setMistakes] = useState(0);
   const { isNew } = useGloss();
+  const cyrillic = ex.pairs.some(([sr]) => hasCyrillic(sr));
 
   const tap = (side: 'l' | 'r', pair: number, index: number, text: string) => {
     if (matched.has(pair)) return;
-    if (side === 'l') say(text);
+    // Hearing a Cyrillic word would give the answer away.
+    if (side === 'l' && !cyrillic) say(text);
     if (!sel || sel.side === side) {
       setSel({ side, pair, index });
       return;
@@ -47,7 +50,7 @@ export function MatchEx({ ex, onComplete }: ExerciseProps<'match'>) {
 
   return (
     <div className="match-ex">
-      <div className="match-col" lang="sr-Latn">
+      <div className={cyrillic ? 'match-col cyr' : 'match-col'} lang={cyrillic ? 'sr-Cyrl' : 'sr-Latn'}>
         {left.map((l, i) => (
           <button key={i} className={cls('l', l.pair, i)} disabled={matched.has(l.pair)} onClick={() => tap('l', l.pair, i, l.text)}>
             {l.text}

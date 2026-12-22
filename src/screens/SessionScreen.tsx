@@ -16,6 +16,7 @@ import { FillEx } from '../exercises/FillEx.tsx';
 import { ListenEx } from '../exercises/ListenEx.tsx';
 import { MatchEx } from '../exercises/MatchEx.tsx';
 import { RoleplayEx } from '../exercises/RoleplayEx.tsx';
+import { SpeakButton } from '../exercises/SpeakButton.tsx';
 import { TilesEx } from '../exercises/TilesEx.tsx';
 import { TypeEx } from '../exercises/TypeEx.tsx';
 import {
@@ -59,7 +60,7 @@ export function SessionScreen({ session, onClose }: Props) {
   const [solved, setSolved] = useState(0);
   const [quitAsk, setQuitAsk] = useState(false);
   const [reporting, setReporting] = useState(false);
-  const [card, setCard] = useState<GrammarCard | null>(null);
+  const [card, setCard] = useState<GrammarCard | null>(session.intro ?? null);
   const [finished, setFinished] = useState<null | { xp: number; accuracy: number; passed: boolean }>(null);
   const started = useRef(Date.now());
   const step = queue[pos];
@@ -178,6 +179,10 @@ export function SessionScreen({ session, onClose }: Props) {
       }
       const results: ItemResult[] = [...items].map(([id, correct]) => ({ id, correct }));
       updateProgress((p, today) => finishLesson(p, { lessonId, xp, accuracy, items: results }, today));
+    } else if (session.cyrillicId) {
+      const lessonId = session.cyrillicId;
+      xp = sessionXp('cyrillic', { perfect, repeat: !!progress.lessons[lessonId] });
+      updateProgress((p, today) => finishLesson(p, { lessonId, xp, accuracy, items: [] }, today));
     } else {
       passed = accuracy >= PASS_ACCURACY;
       xp = sessionXp(session.kind, { perfect });
@@ -223,7 +228,7 @@ export function SessionScreen({ session, onClose }: Props) {
     const perfect = accuracy === 100;
     const kind = session.kind;
     const heading =
-      kind === 'lesson'
+      kind === 'lesson' || kind === 'cyrillic'
         ? perfect
           ? 'Perfect lesson!'
           : 'Lesson complete!'
@@ -241,7 +246,9 @@ export function SessionScreen({ session, onClose }: Props) {
         ? `You need ${PASS_ACCURACY}% right at the first try. Practise a little and try again.`
         : perfect
           ? 'No mistakes. Bravo!'
-          : 'Mistakes will come back in your reviews.';
+          : kind === 'cyrillic'
+            ? 'Take it again whenever you like: reading comes with practice.'
+            : 'Mistakes will come back in your reviews.';
     return (
       <LessonComplete
         xp={xp}
@@ -301,7 +308,7 @@ export function SessionScreen({ session, onClose }: Props) {
           )}
         </header>
 
-        <main key={step.key + pos} className="lesson-body" data-step={step.key}>
+        <main key={step.key + pos} className={`lesson-body${step.cyrillic?.handwritten ? ' handwritten' : ''}`} data-step={step.key}>
           <h2 className="instruction">{ex.instruction ?? defaultInstruction(ex, course.characters[speakerOf(ex) ?? '']?.name)}</h2>
           {step.recycled && (
             <p className="new-tag recycled-tag">
@@ -329,7 +336,7 @@ export function SessionScreen({ session, onClose }: Props) {
               </span>
               <div>
                 <h2>{feedback.correct ? praise : hasSingleAnswer(ex) ? 'Not quite' : 'Done, with some mistakes'}</h2>
-                {!feedback.correct && feedback.expected && (
+                {!feedback.correct && feedback.expected && feedback.expected !== step.cyrillic?.reading && (
                   <p>
                     Correct answer: <strong lang="sr-Latn">{feedback.expected}</strong>
                   </p>
@@ -337,6 +344,12 @@ export function SessionScreen({ session, onClose }: Props) {
                 {feedback.accentsOff && (
                   <p>
                     Watch the accents: <strong lang="sr-Latn">{feedback.expected}</strong>
+                  </p>
+                )}
+                {step.cyrillic?.reading && (
+                  <p className="reading">
+                    <SpeakButton text={step.cyrillic.reading} small />
+                    <strong lang="sr-Latn">{step.cyrillic.reading}</strong>
                   </p>
                 )}
                 {extra && (
@@ -363,12 +376,12 @@ export function SessionScreen({ session, onClose }: Props) {
           <div className="sheet-backdrop" onClick={() => setQuitAsk(false)}>
             <div className="sheet" onClick={(e) => e.stopPropagation()}>
               <h2>Wait, don’t go!</h2>
-              <p className="muted">You’ll lose your progress in this {isLesson ? 'lesson' : 'session'}.</p>
+              <p className="muted">You’ll lose your progress in this {isLesson || session.cyrillicId ? 'lesson' : 'session'}.</p>
               <Button block onClick={() => setQuitAsk(false)}>
                 Keep learning
               </Button>
               <Button block variant="ghost" className="danger-text" onClick={onClose}>
-                End {isLesson ? 'lesson' : 'session'}
+                End {isLesson || session.cyrillicId ? 'lesson' : 'session'}
               </Button>
             </div>
           </div>
@@ -378,9 +391,9 @@ export function SessionScreen({ session, onClose }: Props) {
 
         {card && (
           <div className="sheet-backdrop" onClick={closeCard}>
-            <div className="sheet grammar-sheet" onClick={(e) => e.stopPropagation()}>
+            <div className={`sheet grammar-sheet${step.cyrillic?.handwritten ? ' handwritten' : ''}`} onClick={(e) => e.stopPropagation()}>
               <p className="sheet-kicker">
-                <Icon name="book" size={18} /> Grammar
+                <Icon name="book" size={18} /> {session.intro ? 'Ćirilica' : 'Grammar'}
               </p>
               <GrammarCardView card={card} />
               <Button block onClick={closeCard}>

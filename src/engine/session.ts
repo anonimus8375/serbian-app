@@ -1,7 +1,7 @@
 // Builds the list of exercises for a lesson, a unit review, a test-out or a review
 // session, and says which spaced-repetition items each exercise grades.
 import { glossaryUpTo, type Course } from '../content/course.ts';
-import type { Exercise, ExerciseType, Lesson, Unit } from '../content/schema.ts';
+import type { Exercise, ExerciseType, GrammarCard, Lesson, Unit } from '../content/schema.ts';
 import { serbianTexts, spokenLines } from '../content/texts.ts';
 import { grammarItem, isWordItem, itemKey, wordItem, type Progress } from '../progress/progress.ts';
 import { dayNumber } from '../progress/dates.ts';
@@ -20,9 +20,11 @@ export interface SessionStep {
   targets: string[];
   /** Brought back from an earlier lesson to practise known words again. */
   recycled?: boolean;
+  /** A Cyrillic text (Ćirilica module): how it reads in Latin, shown after the answer. */
+  cyrillic?: { reading?: string; handwritten: boolean };
 }
 
-export type SessionKind = 'lesson' | 'unit-review' | 'test-out' | 'checkpoint' | 'review' | 'weak' | 'listening';
+export type SessionKind = 'lesson' | 'unit-review' | 'test-out' | 'checkpoint' | 'review' | 'weak' | 'listening' | 'cyrillic';
 
 export interface Session {
   kind: SessionKind;
@@ -31,6 +33,9 @@ export interface Session {
   /** For lessons: the lesson being taken. */
   lesson?: Lesson;
   unit?: Unit;
+  /** Ćirilica module: the lesson id under which it is saved, and its opening card. */
+  cyrillicId?: string;
+  intro?: GrammarCard;
 }
 
 /** Spaced-repetition items an exercise contains: its words and chunks, and its grammar card. */
@@ -296,6 +301,7 @@ export function sessionXp(kind: SessionKind, opts: { perfect: boolean; repeat?: 
   const bonus = opts.perfect ? 5 : 0;
   switch (kind) {
     case 'lesson':
+    case 'cyrillic':
       return (opts.repeat ? 5 : 10) + bonus;
     case 'unit-review':
       return 15 + bonus;

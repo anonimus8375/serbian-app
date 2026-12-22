@@ -1,6 +1,6 @@
-// Latin → Cyrillic Serbian, used only when asking the neural voices to read a phrase:
-// they were trained on Cyrillic, so they read it most reliably. The app never shows
-// Cyrillic; this output only goes to the speech service.
+// Latin → Cyrillic Serbian. Used when asking the neural voices to read a phrase (they
+// were trained on Cyrillic, so they read it most reliably) and to show the texts of the
+// optional Ćirilica module. Nowhere else does the app show Cyrillic.
 
 const PAIRS: [string, string][] = [
   ['lj', 'љ'], ['nj', 'њ'], ['dž', 'џ'],
@@ -29,4 +29,25 @@ function convertWord(word: string): string {
 
 export function toCyrillic(text: string): string {
   return text.normalize('NFC').replace(/\p{L}+/gu, convertWord);
+}
+
+/** True when the text has any Cyrillic letter in it. */
+export const hasCyrillic = (text: string) => /[\u0400-\u052f]/.test(text);
+
+/** The 30 letters in Latin script, in the order of the Cyrillic alphabet. */
+export const AZBUKA = 'a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split(' ');
+
+/** Splits a Latin text into the letters of the alphabet above ("njiva" → nj i v a). */
+export function lettersOf(text: string): string[] {
+  const back = new Map(PAIRS.map(([lat, cyr]) => [cyr, lat]));
+  return [...toCyrillic(text.toLowerCase())].flatMap((c) => back.get(c) ?? []);
+}
+
+/**
+ * Handwritten Serbian shapes of the four small letters that change most. Fonts only have
+ * the Russian ones (т like m, п like n), so they are built from look-alikes, in italics.
+ */
+export function handwritten(cyrillic: string): string {
+  const shapes: Record<string, string> = { г: 'ı\u0304', д: 'ɡ', п: 'ӣ', т: 'ш\u0304' };
+  return cyrillic.replace(/[гдпт]/g, (c) => shapes[c]);
 }

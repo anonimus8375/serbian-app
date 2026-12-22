@@ -19,6 +19,9 @@ npm run unreviewed   # list content not yet checked by the native reviewer
 ## Content
 
 - `content/units/<id>.json`: one file per unit (for example `a1-01.json`).
+- `content/source/<id>.txt`: what is actually written; `npm run content` compiles it into the unit files
+  and the vocabulary list.
+- `content/cyrillic.json`: the optional *Ćirilica* reading module (stored in Latin script, shown in Cyrillic).
 - `content/vocab.json`: master vocabulary list.
 - Every item has `reviewed: false` until the native reviewer approves it.
 - `npm run validate` fails on malformed content, duplicate ids or any Cyrillic text.

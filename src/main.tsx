@@ -14,6 +14,9 @@ import './styles/exercises.css';
 // iOS Safari only applies :active styles (the button "press") when a touch listener exists.
 document.addEventListener('touchstart', () => {}, { passive: true });
 
+// The path scrolls to the current lesson itself; the browser must not put it back elsewhere.
+history.scrollRestoration = 'manual';
+
 initSpeech();
 requestPersistence();
 onSpeechProblem(toast);

@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import { UpdateBanner } from './components/UpdateBanner.tsx';
-import { loadCourse } from './content/bundled.ts';
+import { loadCourse, loadCyrillic } from './content/bundled.ts';
 import type { Unit } from './content/schema.ts';
+import { cyrillicSession } from './engine/cyrillicSession.ts';
 import { currentUnit, pathNodes, reachedUnits, type PathNode } from './engine/path.ts';
 import {
   checkpointSession,
@@ -16,6 +17,7 @@ import { dayKey } from './progress/dates.ts';
 import { stats } from './progress/progress.ts';
 import { isWeak } from './progress/srs.ts';
 import { getProgress, useProgress } from './progress/store.ts';
+import { CyrillicCard, CyrillicScreen } from './screens/CyrillicScreen.tsx';
 import { GrammarScreen } from './screens/GrammarScreen.tsx';
 import { LearnScreen } from './screens/LearnScreen.tsx';
 import { MeScreen } from './screens/MeScreen.tsx';
@@ -38,16 +40,21 @@ const TABS: { id: Tab; label: string; icon: IconName }[] = [
 
 export function App() {
   const course = useMemo(loadCourse, []);
+  const cyrillic = useMemo(loadCyrillic, []);
   const progress = useProgress();
   const [tab, setTab] = useState<Tab>('learn');
   const [session, setSession] = useState<Session | null>(null);
   const [guide, setGuide] = useState<Unit | null>(null);
+  const [alphabet, setAlphabet] = useState(false);
   const [testOut, setTestOut] = useState<Unit | null>(null);
 
   const today = dayKey();
   const s = stats(progress, today);
   const nodes = pathNodes(course, progress);
   const level = currentUnit(course, progress)?.level ?? 'a1';
+  // Optional, so it never blocks the path: open from the first B2 unit on.
+  const cyrillicOpen = level === 'b2';
+  const cyrillicCard = <CyrillicCard module={cyrillic} progress={progress} open={cyrillicOpen} onOpen={() => setAlphabet(true)} />;
   const reached = new Set(reachedUnits(course, progress).map((u) => u.id));
   const weak = Object.values(progress.cards).filter(isWeak).length;
 
@@ -84,12 +91,13 @@ export function App() {
               onStart={start}
               onTestOut={setTestOut}
               onGuide={setGuide}
+              extra={cyrillicCard}
             />
           )}
           {tab === 'review' && (
             <ReviewScreen due={s.due} weak={weak} learned={s.wordsLearned} accuracy={s.reviewAccuracy} onStart={startReview} />
           )}
-          {tab === 'grammar' && <GrammarScreen reached={reached} />}
+          {tab === 'grammar' && <GrammarScreen reached={reached} extra={cyrillicCard} />}
           {tab === 'me' && <MeScreen level={level} />}
         </div>
 
@@ -98,7 +106,10 @@ export function App() {
             <button
               key={t.id}
               className={t.id === tab ? 'tab active' : 'tab'}
-              onClick={() => setTab(t.id)}
+              onClick={() => {
+                setTab(t.id);
+                window.scrollTo(0, 0); // Learn then scrolls to the current lesson itself
+              }}
               aria-current={t.id === tab ? 'page' : undefined}
             >
               <Icon name={t.icon} size={26} />
@@ -109,6 +120,15 @@ export function App() {
         </nav>
 
         {guide && <UnitGuide unit={guide} onClose={() => setGuide(null)} />}
+
+        {alphabet && (
+          <CyrillicScreen
+            module={cyrillic}
+            progress={progress}
+            onStart={(lesson) => setSession(cyrillicSession(cyrillic, lesson))}
+            onClose={() => setAlphabet(false)}
+          />
+        )}
 
         {testOut && (
           <div className="sheet-backdrop" onClick={() => setTestOut(null)}>

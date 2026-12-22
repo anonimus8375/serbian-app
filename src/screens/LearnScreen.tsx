@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import { Fragment, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import type { Unit } from '../content/schema.ts';
 import type { PathNode } from '../engine/path.ts';
 import { Button } from '../ui/Button.tsx';
@@ -18,9 +18,11 @@ interface Props {
   onStart: (node: PathNode) => void;
   onTestOut: (unit: Unit) => void;
   onGuide: (unit: Unit) => void;
+  /** The card of the optional Cyrillic module, shown where it unlocks (before B2). */
+  extra?: ReactNode;
 }
 
-export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart, onTestOut, onGuide }: Props) {
+export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart, onTestOut, onGuide, extra }: Props) {
   const [open, setOpen] = useState<number | null>(null);
   const currentRef = useRef<HTMLDivElement>(null);
 
@@ -44,7 +46,9 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
         const unitLocked = unitNodes.every(({ node }) => node.state === 'locked');
         const number = Number(unit.id.slice(3));
         return (
-          <section key={unit.id} className={`unit c-${COLORS[u % COLORS.length]}`}>
+          <Fragment key={unit.id}>
+          {unit.id === 'b2-01' && extra}
+          <section className={`unit c-${COLORS[u % COLORS.length]}`}>
             <header className="unit-banner">
               <div>
                 <p className="unit-kicker">
@@ -142,15 +146,16 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
               })}
             </div>
           </section>
+          </Fragment>
         );
       })}
 
       <div className="card coming-soon">
-        <Icon name="star" size={28} />
+        <Icon name="trophy" size={28} />
         <p>
-          <strong>More units are on the way.</strong>
+          <strong>The end of the path, for now.</strong>
           <br />
-          <span className="muted">New units appear here as they are written and checked by Una.</span>
+          <span className="muted">After B2, keep going with your reviews, the stories and real people.</span>
         </p>
       </div>
     </div>

@@ -1,6 +1,8 @@
 // The course bundled into the app by Vite (scripts build it from disk instead).
 import charactersJson from '../../content/characters.json';
+import cyrillicJson from '../../content/cyrillic.json';
 import { buildCourse, type Course } from './course.ts';
+import { CyrillicModule } from './cyrillic.ts';
 import { Characters, Unit } from './schema.ts';
 
 let cached: Course | undefined;
@@ -12,3 +14,7 @@ export function loadCourse(): Course {
   cached = buildCourse(units, Characters.parse(charactersJson));
   return cached;
 }
+
+let cachedCyrillic: CyrillicModule | undefined;
+
+export const loadCyrillic = (): CyrillicModule => (cachedCyrillic ??= CyrillicModule.parse(cyrillicJson));

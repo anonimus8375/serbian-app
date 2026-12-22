@@ -268,3 +268,25 @@ December 2026:
   a new form of an older word needs one. That frees places for new words. The JSON schema is the
   same (it uses the existing `vocab` link).
 - **Open:** how to close the rest of the gap (for example extra vocabulary lessons in A2 and B1).
+
+## B2 complete, and the Ćirilica module (22 December 2026)
+
+- **All four levels are written:** 198 units, 1,944 lessons, about 17,850 exercises, 430 grammar cards,
+  33 section stories. Everything is still `reviewed: false`, waiting for Una.
+- **Vocabulary is below the plan:** 2,584 dictionary words and about 1,190 set phrases; the plan was about
+  4,550 and 1,500. Open: how to close the gap (extra vocabulary lessons, or a smaller target).
+- **Swear words** (B2-24) carry a strength label and are taught to be understood first.
+- **Register:** Dragan and Gordana move to *ti* with Alberto in B2-37. Mira, Zoran, Vesna and the manager
+  stay on *Vi*, so both forms keep being practised.
+- **No proposal scene:** Alberto and Una are real people, so B2-47 talks about the future and leaves it open.
+- **New speakers:** the downstairs neighbour (Goran), Deda Sveta, a TV reporter.
+- **Apostrophes don't matter** in typed answers: "dont" is accepted for "don't".
+- **Ćirilica is its own file and format** (`content/cyrillic.json`), so the unit format is unchanged. Its texts
+  are stored in Latin script and the app turns them into Cyrillic: letters can't be mistyped, and the rule
+  "no Cyrillic in content" needs no exception after all. The validator checks that every word is taught in the
+  course and that no letter appears before its lesson.
+- It has nine lessons instead of the eight planned: seventeen new shapes in one lesson were too many.
+- Reading only: it gives XP but adds nothing to the reviews. It sits before B2-01 on the path and on top of
+  the Grammar tab.
+- **Handwriting** shows the Serbian shapes of *g, d, p, t*, built from look-alike characters, because phone fonts
+  only have the Russian ones.

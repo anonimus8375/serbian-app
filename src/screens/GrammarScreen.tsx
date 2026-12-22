@@ -1,11 +1,11 @@
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { GrammarCard, Unit } from '../content/schema.ts';
 import { GrammarCardView } from '../ui/GrammarCardView.tsx';
 import { Icon } from '../ui/Icon.tsx';
 import { useCourse } from '../ui/CourseContext.tsx';
 
 /** Every grammar card; those of units not reached yet are locked. */
-export function GrammarScreen({ reached }: { reached: Set<string> }) {
+export function GrammarScreen({ reached, extra }: { reached: Set<string>; extra?: ReactNode }) {
   const course = useCourse();
   const [open, setOpen] = useState<GrammarCard | null>(null);
 
@@ -27,6 +27,7 @@ export function GrammarScreen({ reached }: { reached: Set<string> }) {
     <div className="screen">
       <h1 className="screen-title">Grammar</h1>
       <p className="muted">Short notes with tables and examples. New ones unlock as you reach their unit.</p>
+      {extra}
       {[...byUnit].map(([unit, cards]) => {
         const locked = !reached.has(unit.id);
         return (

@@ -30,3 +30,6 @@ export function loadContent(): ContentFiles {
     units: unitNames.map((n) => load(join(unitDir, n))),
   };
 }
+
+/** The optional Ćirilica module, stored in Latin script. */
+export const loadCyrillic = (): ContentFile => load(join(CONTENT, 'cyrillic.json'));
