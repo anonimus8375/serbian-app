@@ -62,6 +62,12 @@ contradict them. Add a line here whenever a unit states a new fact.
   Saturday, Gordana asks what cake he likes (chocolate); Nikola nearly gives it away.
 - Gordana calls while Una is in the shower; Alberto relays: lunch on Sunday, Una to buy
   wine, Nikola coming with Sara (B1-26).
+- The surprise party (B1-28): Marko took Alberto for a beer while Una texted him; at home
+  the lights came on and everyone shouted *Iznenađenje!*: Gordana, Dragan, Nikola with Sara
+  (and his guitar), Marko, Ana, Jelena, even Vesna. Chocolate cake; Alberto cried a bit.
+- B1-29: Stefan's terrible week (car broke down, lost his keys, a day at the garage) ends
+  with a date with a girl he met at the garage. Vesna's daughter is getting married. Jelena
+  has lost her job (and is thinking of moving to Belgrade, B1-25). Nikola passed all his exams.
 - Brother Luka, 24, a university student in Italy (A1-13, A1-15); plays basketball.
   Visits in summer, arriving by plane; comes to Greece with them (A2-15 to A2-24).
 - Birthday: 20 March. Una's birthday: 12 October. Anniversary: July. Una's family slava:
