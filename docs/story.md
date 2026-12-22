@@ -77,6 +77,8 @@ contradict them. Add a line here whenever a unit states a new fact.
   hundred times). Story *Najčudniji dan*: Vesna and Miloš get stuck in the lift (she shouts,
   he sings); then Luka turns up unannounced to see Marko and Ana before the wedding, and
   ends up at Vesna's eating sarma.
+- Rent or buy (B1-32): Una is convinced buying pays off; Gordana warns about mortgages;
+  Alberto first prefers renting, then changes his mind ("Una's right").
 - Brother Luka, 24, a university student in Italy (A1-13, A1-15); plays basketball.
   Visits in summer, arriving by plane; comes to Greece with them (A2-15 to A2-24).
 - Birthday: 20 March. Una's birthday: 12 October. Anniversary: July. Una's family slava:
