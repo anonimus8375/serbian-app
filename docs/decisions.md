@@ -313,3 +313,21 @@ Una read the conversations and answered the open language questions. Applied eve
 - She accepted the list of 2,073 extra words with six changes (*trafika, minđuša, soliter* preferred; *đus,
   marmelada* dropped).
 - To confirm with her: the replacements above that she hasn't seen, and *Vi* to Duda in the early units.
+
+## Rounds: every word lesson is taken more than once (22 December 2026)
+
+Asked for by Alberto, after Duolingo's lessons within lessons: a word seen once is a word forgotten.
+
+- A word lesson now has **two rounds** before the path moves on, and a third, optional one that turns it gold.
+  Round 1 teaches, as before. Round 2 asks each of the lesson's words from memory (pick, type, say what it means,
+  pairs) and brings its sentences back in a harder form: typing instead of picking, listening instead of reading.
+  Gold is all typing. Conversations and "your turn" lessons keep one round, plus gold.
+- **Built by the app** from the existing lessons (`src/engine/rounds.ts`): the content format is unchanged and new
+  lessons get rounds for free. Every word a unit teaches belongs to one of its word lessons, so none is left out.
+- Rounds are counted from the times a lesson was done, so saved progress stays valid and finished units stay finished.
+- New answers are single words or gaps, never whole new sentences: Serbian word order is too free to mark those fairly.
+- **Only real practice counts.** Ruling out a word as a wrong option no longer counts as having practised it.
+- The unit review goes for the words least known instead of a random pick, and a lesson ends with an offer to refresh
+  older words when twelve or more are due.
+- Measured on a learner doing four sessions a day, 85% right, never opening Review: each word comes back on 9
+  different days (median), and never on fewer than 2. A test keeps it so.

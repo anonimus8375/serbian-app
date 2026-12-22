@@ -6,9 +6,9 @@ import { cyrillicSession } from './engine/cyrillicSession.ts';
 import { currentUnit, pathNodes, reachedUnits, type PathNode } from './engine/path.ts';
 import {
   checkpointSession,
-  lessonSession,
   listeningSession,
   reviewSession,
+  roundSession,
   testOutSession,
   unitReviewSession,
   type Session,
@@ -61,10 +61,10 @@ export function App() {
   const start = (node: PathNode) =>
     setSession(
       node.kind === 'lesson'
-        ? lessonSession(course, node.unit, node.lesson, getProgress(), dayKey())
+        ? roundSession(course, node.unit, node.lesson, getProgress(), dayKey())
         : node.kind === 'checkpoint'
           ? checkpointSession(course, node.unit)
-          : unitReviewSession(course, node.unit),
+          : unitReviewSession(course, node.unit, Math.random, getProgress()),
     );
 
   const startReview = (mode: 'review' | 'weak' | 'listening') =>
@@ -154,7 +154,7 @@ export function App() {
           </div>
         )}
 
-        {session && <SessionScreen key={session.title + session.steps.length} session={session} onClose={() => setSession(null)} />}
+        {session && <SessionScreen key={`${session.kind} ${session.title} ${session.round ?? ''} ${session.steps[0]?.key}`} session={session} onClose={() => setSession(null)} onReview={() => startReview('review')} />}
       </div>
     </CourseProvider>
   );

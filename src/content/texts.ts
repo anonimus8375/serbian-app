@@ -50,3 +50,30 @@ export function spokenLines(ex: Exercise): SpokenLine[] {
 }
 
 export const serbianTexts = (ex: Exercise): string[] => spokenLines(ex).map((l) => l.text);
+
+/**
+ * The Serbian worth remembering in an exercise: what is said, asked for or right. Wrong
+ * options and extra tiles are left out, so ruling out a word doesn't count as knowing it.
+ */
+export function taughtTexts(ex: Exercise): string[] {
+  switch (ex.type) {
+    case 'dialogue':
+      return [ex.line, ...[ex.correct, ...(ex.alsoCorrect ?? [])].map((i) => ex.options[i])];
+    case 'tiles':
+      return ex.direction === 'to-sr' ? [ex.accepted[0]] : [ex.prompt];
+    case 'type':
+      return ex.direction === 'to-sr' ? [ex.accepted[0]] : [ex.prompt];
+    case 'listen':
+      return [ex.text];
+    case 'fill':
+      return [fillGap(ex.text, ex.accepted[0])];
+    case 'aspect':
+      return [fillGap(ex.text, ex.options[ex.correct])];
+    case 'choice':
+      return ex.optionsLang === 'sr' ? [ex.options[ex.correct]] : [];
+    case 'roleplay':
+      return Object.values(ex.nodes).flatMap((n) => [n.line, ...n.replies.filter((r) => !r.wrong).map((r) => r.text)]);
+    default:
+      return serbianTexts(ex);
+  }
+}

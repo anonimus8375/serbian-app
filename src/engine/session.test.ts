@@ -5,7 +5,9 @@ import { emptyProgress, finishLesson, completeUnit, wordItem } from '../progress
 import { evaluate } from './evaluate.ts';
 import { pathNodes } from './path.ts';
 import { seeded } from './random.ts';
-import { itemsIn, lessonSession, listeningSession, reviewSession, unitReviewSession } from './session.ts';
+import { shortMeaning } from './meaning.ts';
+import { requiredRounds, roundsDone, wordExercise } from './rounds.ts';
+import { itemsIn, lessonSession, listeningSession, reviewSession, roundSession, unitReviewSession } from './session.ts';
 
 const D = '2026-12-21';
 
@@ -62,6 +64,9 @@ describe('path', () => {
   it('moves on as lessons and units are done', () => {
     let p = finishLesson(emptyProgress(D), { lessonId: 'a1-01-l1', xp: 10, accuracy: 100, items: [] }, D);
     p = finishLesson(p, { lessonId: 'a1-01-l2', xp: 10, accuracy: 100, items: [] }, D);
+    // A word lesson takes two rounds, a "your turn" lesson one.
+    expect(pathNodes(course, p).map((n) => n.state)).toEqual(['current', 'done', 'locked', 'locked', 'locked']);
+    p = finishLesson(p, { lessonId: 'a1-01-l1', xp: 10, accuracy: 100, items: [] }, D);
     expect(pathNodes(course, p).map((n) => n.state)).toEqual(['done', 'done', 'current', 'locked', 'locked']);
     p = completeUnit(p, { unitId: 'a1-01', lessonIds: [], itemIds: [] }, D);
     expect(pathNodes(course, p).map((n) => n.state)).toEqual(['done', 'done', 'done', 'current', 'locked']);
@@ -72,7 +77,8 @@ describe('sessions', () => {
   it('a lesson keeps its order and grades words, chunks and grammar', () => {
     const s = lessonSession(course, unit1, unit1.lessons[0]);
     expect(s.steps.map((x) => x.ex.id)).toEqual(['e1', 'e2']);
-    expect(s.steps[0].targets.sort()).toEqual(['w:laku noć', 'w:zdravo', 'w:ćao']);
+    // "Laku noć!" is a wrong option there: ruling it out doesn't count as practice.
+    expect(s.steps[0].targets.sort()).toEqual(['w:zdravo', 'w:ćao']);
     expect(s.steps[1].targets).toEqual(['w:dobro jutro', 'g:greetings']);
   });
 
@@ -82,7 +88,7 @@ describe('sessions', () => {
     const s = lessonSession(course, unit2, unit2.lessons[0], p, D, seeded(5));
     const recycled = s.steps.filter((x) => x.recycled);
     expect(recycled.length).toBeGreaterThan(0);
-    expect(recycled[0].targets).toContain('w:zdravo'); // the due one comes first
+    expect(recycled.flatMap((r) => r.targets)).toContain('w:zdravo'); // the due one is among them
     expect(recycled.every((r) => r.lessonId !== 'a1-02-l1')).toBe(true);
     expect(s.steps.filter((x) => !x.recycled).map((x) => x.ex.id)).toEqual(['e1', 'e2']);
     expect(new Set(s.steps.map((x) => x.key)).size).toBe(s.steps.length);
@@ -121,7 +127,7 @@ describe('sessions', () => {
     const p = finishLesson(emptyProgress(D), { lessonId: 'a1-01-l2', xp: 10, accuracy: 0, items: [{ id: wordItem('ćao'), correct: false }] }, D);
     const s = reviewSession(course, p, D, 'weak', seeded(3));
     expect(s.steps).toHaveLength(1);
-    expect(['choice', 'listen']).toContain(s.steps[0].ex.type);
+    expect(['choice', 'type']).toContain(s.steps[0].ex.type);
   });
 
   it('listening uses other people’s lines from finished lessons only', () => {
@@ -129,6 +135,47 @@ describe('sessions', () => {
     const s = listeningSession(course, p, seeded(4));
     expect(s.steps.map((x) => (x.ex as { text: string }).text)).toEqual(['Zdravo!']);
   });
+});
+
+describe('rounds', () => {
+  const lesson = unit1.lessons[0];
+  const after = (times: number) => {
+    let p = emptyProgress(D);
+    for (let i = 0; i < times; i++) p = finishLesson(p, { lessonId: lesson.id, xp: 10, accuracy: 100, items: [] }, D);
+    return p;
+  };
+
+  it('counts rounds up to gold', () => {
+    expect([0, 1, 2, 3, 4].map((n) => roundsDone(after(n), unit1, lesson))).toEqual([0, 1, 2, 3, 3]);
+  });
+
+  it('a unit finished before rounds existed stays finished, with gold still open', () => {
+    const p = completeUnit(after(1), { unitId: 'a1-01', lessonIds: ['a1-01-l1', 'a1-01-l2'], itemIds: [] }, D);
+    expect(roundsDone(p, unit1, lesson)).toBe(requiredRounds(lesson));
+    expect(pathNodes(course, p)[0].state).toBe('done');
+  });
+
+  it('round 1 teaches as written, round 2 asks the words from memory', () => {
+    expect(roundSession(course, unit1, lesson, after(0), D, seeded(1)).steps.map((s) => s.ex.id)).toEqual(['e1', 'e2']);
+    const second = roundSession(course, unit1, lesson, after(1), D, seeded(1));
+    expect(second.round).toBe(2);
+    expect(second.steps.some((s) => s.recall)).toBe(true);
+  });
+
+  it('accepts every word with the meaning asked for', () => {
+    const ex = wordExercise(course, 'zdravo', 'type', 0, seeded(1));
+    expect(ex.type === 'type' && ex.accepted).toEqual(['zdravo', 'ćao']);
+  });
+});
+
+describe('short meanings', () => {
+  it.each([
+    ['fine (as object): platio sam kaznu', 'fine (as object)'],
+    ['yes; also “to” before a verb', 'yes'],
+    ['mum (as object: ličim na mamu)', 'mum (as object)'],
+    ['times (dva puta = twice)', 'times'],
+    ['bread', 'bread'],
+  ])('%s → %s', (en, short) => expect(shortMeaning(en)).toBe(short));
 });
 
 describe('evaluate', () => {

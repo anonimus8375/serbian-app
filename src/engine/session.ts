@@ -2,12 +2,14 @@
 // session, and says which spaced-repetition items each exercise grades.
 import { glossaryUpTo, type Course } from '../content/course.ts';
 import type { Exercise, ExerciseType, GrammarCard, Lesson, Unit } from '../content/schema.ts';
-import { serbianTexts, spokenLines } from '../content/texts.ts';
+import { spokenLines, taughtTexts } from '../content/texts.ts';
 import { grammarItem, isWordItem, itemKey, wordItem, type Progress } from '../progress/progress.ts';
 import { dayNumber } from '../progress/dates.ts';
 import { isWeak, weakness } from '../progress/srs.ts';
 import { glossKey, keysIn } from './gloss.ts';
 import { pick, shuffle, type Rng } from './random.ts';
+import { goldRounds, harder, lessonWords, requiredRounds, wordExercise, type WordTask } from './rounds.ts';
+import { shortMeaning } from './meaning.ts';
 
 export interface SessionStep {
   /** Unique within the session (exercise ids repeat across lessons). */
@@ -20,6 +22,8 @@ export interface SessionStep {
   targets: string[];
   /** Brought back from an earlier lesson to practise known words again. */
   recycled?: boolean;
+  /** A single word asked from memory: tapping it must not show the answer. */
+  recall?: boolean;
   /** A Cyrillic text (Ćirilica module): how it reads in Latin, shown after the answer. */
   cyrillic?: { reading?: string; handwritten: boolean };
 }
@@ -32,6 +36,8 @@ export interface Session {
   steps: SessionStep[];
   /** For lessons: the lesson being taken. */
   lesson?: Lesson;
+  /** For lessons: which round this is, from 1 (see rounds.ts). */
+  round?: number;
   unit?: Unit;
   /** Ćirilica module: the lesson id under which it is saved, and its opening card. */
   cyrillicId?: string;
@@ -41,7 +47,7 @@ export interface Session {
 /** Spaced-repetition items an exercise contains: its words and chunks, and its grammar card. */
 export function itemsIn(ex: Exercise, glossary: Map<string, unknown>): string[] {
   const has = (k: string) => glossary.has(k);
-  const words = serbianTexts(ex).flatMap((t) => keysIn(t, has));
+  const words = taughtTexts(ex).flatMap((t) => keysIn(t, has));
   const ids = [...new Set(words)].map(wordItem);
   return ex.grammar ? [...ids, grammarItem(ex.grammar)] : ids;
 }
@@ -56,6 +62,107 @@ const step = (ex: Exercise, unit: Unit, lesson: Lesson | undefined, targets: str
 
 /** Exercises from earlier lessons mixed into each lesson, like Duolingo does. */
 export const RECYCLED_PER_LESSON = 3;
+
+/** The session for the next round of a lesson. */
+export function roundSession(course: Course, unit: Unit, lesson: Lesson, progress: Progress, today: string, rng: Rng = Math.random): Session {
+  const round = Math.min(goldRounds(lesson), (progress.lessons[lesson.id]?.times ?? 0) + 1);
+  if (round === 1 || lesson.kind !== 'parts') return { ...lessonSession(course, unit, lesson, progress, today, rng), round };
+  return recallSession(course, unit, lesson, progress, today, round, rng);
+}
+
+/** Words asked one by one in a recall round; the rest of the lesson's words go into the pairs. */
+const RECALL_WORDS = 5;
+const RECALL_SENTENCES = 4;
+/** A recall round is topped up with earlier words and more sentences to about this size. */
+const RECALL_SIZE = 12;
+
+/**
+ * Round 2 and 3 of a word lesson. Every word of the lesson is asked from memory, then its
+ * sentences come back in a harder form, together with words due from earlier lessons.
+ */
+function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Progress, today: string, round: number, rng: Rng): Session {
+  const glossary = glossaryUpTo(course, unit.id);
+  const has = (k: string) => glossary.has(k);
+  const gold = round > requiredRounds(lesson);
+  const reps = (k: string) => progress.cards[wordItem(k)]?.reps ?? 0;
+  // The least known words first; words of several forms (šuma, šumu) keep their turn.
+  const words = shuffle(lessonWords(course, unit, lesson), rng).sort((a, b) => reps(a) - reps(b));
+  const wanted = new Set(words);
+  let n = 0;
+  const key = (id: string) => `${lesson.id}/round${round}/${id}/${n++}`;
+
+  const tasks: WordTask[] = gold ? ['type'] : ['pick', 'type', 'meaning'];
+  // Words of the unit's other lessons already taken, the least known first.
+  const met = unit.lessons
+    .filter((l) => l.id !== lesson.id && progress.lessons[l.id])
+    .flatMap((l) => lessonWords(course, unit, l))
+    .sort((a, b) => reps(a) - reps(b));
+  const wordCount = gold ? RECALL_WORDS + 2 : RECALL_WORDS;
+  const asked = [...words, ...met].slice(0, wordCount);
+  const wordSteps = asked.map((k, i): SessionStep => {
+    const ex = wordExercise(course, k, tasks[i % tasks.length], i, rng);
+    return { key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: [wordItem(k)], recall: true };
+  });
+
+  const own = unitPool(course, unit).filter((p) => p.lesson.id === lesson.id && p.ex.type !== 'match');
+  const earlierSteps = recycle(course, lesson, progress, dayNumber(today), rng);
+  const sentences = Math.max(RECALL_SENTENCES, RECALL_SIZE - 1 - asked.length - earlierSteps.length);
+  const sentenceSteps = cover(own, sentences, (id) => (wanted.has(itemKey(id)) ? 3 : 1), rng).map((p): SessionStep => {
+    const ex = harder(p.ex, wanted, has, rng);
+    return { key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: p.items };
+  });
+
+  const earlier = earlierSteps.map((s): SessionStep => {
+    const ex = harder(s.ex, new Set(s.targets.filter(isWordItem).map(itemKey)), has, rng);
+    return { ...s, key: key(s.key), ex };
+  });
+
+  // Pairs: the lesson's other words, topped up with the unit's words met so far.
+  const pairSteps: SessionStep[] = [];
+  let left = words.slice(asked.length);
+  const extra = met.filter((k) => !asked.includes(k)).slice(0, 12);
+  do {
+    const pairs: [string, string][] = [];
+    const add = (k: string) => {
+      const meaning = shortMeaning(course.glossary.get(k)!.en);
+      if (pairs.length < 6 && !pairs.some(([w, m]) => w === k || m === meaning)) pairs.push([k, meaning]);
+      else return false;
+      return true;
+    };
+    left = left.filter((k) => !add(k));
+    for (const k of [...shuffle(extra, rng), ...asked]) add(k);
+    if (pairs.length < 3) break;
+    const ex: Exercise = { id: `pairs-${pairSteps.length}`, type: 'match', reviewed: true, pairs };
+    pairSteps.push({ key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: pairs.map(([k]) => wordItem(k)), recall: true });
+  } while (left.length && pairSteps.length < 4);
+
+  // Pairs warm up; then words and sentences take turns, with the earlier material in between.
+  const steps: SessionStep[] = [...pairSteps.slice(0, 1)];
+  const rest = [wordSteps, sentenceSteps, earlier, pairSteps.slice(1)].map((s) => [...s]);
+  for (let turn = 0; rest.some((s) => s.length); turn++) {
+    for (const [i, list] of rest.entries()) if (list.length && (i !== 2 || turn % 2 === 1 || !rest[0].length)) steps.push(list.shift()!);
+  }
+  return { kind: 'lesson', title: lesson.title, lesson, unit, steps, round };
+}
+
+/** Picks exercises that together bring back as many of the words that matter as possible. */
+function cover(entries: readonly PoolEntry[], count: number, weight: (id: string) => number, rng: Rng): PoolEntry[] {
+  const left = shuffle(entries, rng);
+  const seen = new Set<string>();
+  const out: PoolEntry[] = [];
+  while (out.length < count && left.length) {
+    let best = 0;
+    let bestScore = -1;
+    left.forEach((e, i) => {
+      const score = e.items.reduce((sum, id) => sum + (seen.has(id) ? 0 : weight(id)), 0);
+      if (score > bestScore) [best, bestScore] = [i, score];
+    });
+    const [chosen] = left.splice(best, 1);
+    chosen.items.forEach((id) => seen.add(id));
+    out.push(chosen);
+  }
+  return out;
+}
 
 /**
  * A lesson: its own exercises in order, plus a few from lessons already done, chosen
@@ -145,9 +252,14 @@ const startedUnits = (course: Course, progress: Progress): Unit[] =>
   course.units.filter((u) => u.lessons.some((l) => progress.lessons[l.id]));
 
 /** The trophy: a mix of the whole unit, plus a few items from earlier units. */
-export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.random): Session {
+export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.random, progress?: Progress): Session {
   const index = course.units.indexOf(unit);
-  const own = shuffle(pool(course, [unit]), rng).slice(0, 15);
+  // Words got wrong or seldom practised weigh more, so the review goes where it is needed.
+  const weight = (id: string) => {
+    const c = progress?.cards[id];
+    return !c ? 1 : 1 + (isWeak(c) ? 2 : 0) + (c.reps < 3 ? 1 : 0);
+  };
+  const own = cover(pool(course, [unit]), 15, weight, rng);
   const earlier = shuffle(pool(course, course.units.slice(0, index)), rng).slice(0, 3);
   const finale = unit.lessons.flatMap((l) => l.exercises.filter((e) => e.type === 'roleplay').map((ex) => ({ ex, lesson: l })));
   const steps = [...shuffle([...own, ...earlier], rng)].map((p, i) => step(p.ex, p.unit, p.lesson, p.items, i));
@@ -191,37 +303,6 @@ export const PASS_ACCURACY = 80;
 
 const REVIEW_SIZE = 12;
 
-/** A quick flashcard for a word with no exercise left to reuse. */
-function flashcard(course: Course, key: string, n: number, rng: Rng): Exercise {
-  const meaning = course.glossary.get(key)!.en;
-  const others = shuffle(
-    [...course.glossary].filter(([k, g]) => k !== key && g.en !== meaning),
-    rng,
-  ).slice(0, 3);
-  if (n % 2 === 0 || others.length < 2) {
-    const options = shuffle([meaning, ...others.map(([, g]) => g.en)], rng);
-    return {
-      id: `card-${n}`,
-      type: 'choice',
-      reviewed: true,
-      instruction: 'What does it mean?',
-      question: key,
-      optionsLang: 'en',
-      options,
-      correct: options.indexOf(meaning),
-    };
-  }
-  return {
-    id: `card-${n}`,
-    type: 'listen',
-    reviewed: true,
-    text: key,
-    translation: meaning,
-    answer: 'pick',
-    options: shuffle([key, ...others.map(([k]) => k)], rng),
-  };
-}
-
 /**
  * Review: due items first (or weak ones), each practised with a real exercise from
  * a lesson already done when possible, otherwise with a flashcard.
@@ -256,7 +337,8 @@ export function reviewSession(
       steps.push(step(c.ex, c.unit, c.lesson, [item], n));
     } else if (isWordItem(item) && course.glossary.has(itemKey(item))) {
       const unit = course.units.find((u) => u.id === course.glossary.get(itemKey(item))!.unit)!;
-      steps.push(step(flashcard(course, itemKey(item), n, rng), unit, undefined, [item], n));
+      const task = (['pick', 'type', 'meaning'] as const)[n % 3];
+      steps.push({ ...step(wordExercise(course, itemKey(item), task, n, rng), unit, undefined, [item], n), recall: true });
     }
   });
   return { kind: mode, title: mode === 'weak' ? 'Weak items' : 'Review', steps: shuffle(steps, rng) };

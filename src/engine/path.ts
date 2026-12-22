@@ -3,11 +3,19 @@
 import type { Course } from '../content/course.ts';
 import type { Lesson, Unit } from '../content/schema.ts';
 import type { Progress } from '../progress/progress.ts';
+import { goldRounds, requiredRounds, roundsDone } from './rounds.ts';
 
 export type NodeState = 'done' | 'current' | 'locked';
 
+/** Rounds of a lesson: done so far, needed to move on, and needed for gold. */
+export interface Rounds {
+  done: number;
+  required: number;
+  gold: number;
+}
+
 export type PathNode =
-  | { kind: 'lesson'; unit: Unit; lesson: Lesson; index: number; state: NodeState }
+  | { kind: 'lesson'; unit: Unit; lesson: Lesson; index: number; state: NodeState; rounds: Rounds }
   | { kind: 'review'; unit: Unit; state: NodeState }
   | { kind: 'checkpoint'; unit: Unit; state: NodeState };
 
@@ -23,7 +31,8 @@ export function pathNodes(course: Course, progress: Progress): PathNode[] {
   course.units.forEach((unit, i) => {
     const unitDone = !!progress.units[unit.id];
     unit.lessons.forEach((lesson, index) => {
-      nodes.push({ kind: 'lesson', unit, lesson, index, state: state(unitDone || !!progress.lessons[lesson.id]) });
+      const rounds = { done: roundsDone(progress, unit, lesson), required: requiredRounds(lesson), gold: goldRounds(lesson) };
+      nodes.push({ kind: 'lesson', unit, lesson, index, state: state(unitDone || rounds.done >= rounds.required), rounds });
     });
     nodes.push({ kind: 'review', unit, state: state(unitDone) });
     if (unit.checkpoint) {

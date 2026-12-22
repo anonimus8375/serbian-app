@@ -6,7 +6,8 @@ import { glossaryUpTo } from '../content/course.ts';
 import type { Exercise, GrammarCard } from '../content/schema.ts';
 import { spokenLines } from '../content/texts.ts';
 import { evaluate, hasSingleAnswer, type Feedback } from '../engine/evaluate.ts';
-import { keysIn } from '../engine/gloss.ts';
+import { glossKey, keysIn } from '../engine/gloss.ts';
+import { goldRounds, requiredRounds } from '../engine/rounds.ts';
 import { itemsIn, PASS_ACCURACY, sessionXp, type Session, type SessionStep } from '../engine/session.ts';
 import { AspectEx } from '../exercises/AspectEx.tsx';
 import { ChoiceEx } from '../exercises/ChoiceEx.tsx';
@@ -23,14 +24,17 @@ import {
   addReport,
   answerReview,
   completeUnit,
+  dueItems,
   finishLesson,
   finishReview,
   isWordItem,
   itemKey,
   markGrammarSeen,
   passCheckpoint,
+  wordItem,
   type ItemResult,
 } from '../progress/progress.ts';
+import { dayKey } from '../progress/dates.ts';
 import { getProgress, updateProgress } from '../progress/store.ts';
 import { Button } from '../ui/Button.tsx';
 import { useCourse } from '../ui/CourseContext.tsx';
@@ -47,9 +51,14 @@ const PRAISE = ['Odlično!', 'Bravo!', 'Super!', 'Tačno!', 'Svaka čast!'];
 interface Props {
   session: Session;
   onClose: () => void;
+  /** Starts a review of the words due today. */
+  onReview: () => void;
 }
 
-export function SessionScreen({ session, onClose }: Props) {
+/** Enough due words to suggest a review at the end of a lesson. */
+const REVIEW_NUDGE = 12;
+
+export function SessionScreen({ session, onClose, onReview }: Props) {
   const course = useCourse();
   const [queue, setQueue] = useState(session.steps);
   const [pos, setPos] = useState(0);
@@ -82,8 +91,9 @@ export function SessionScreen({ session, onClose }: Props) {
     return [...new Set(keys)].map(itemKey);
   });
   const glossValue = useMemo(
-    () => ({ sr: gloss, en: course.glossaryEn, isNew: (k: string) => newKeys.includes(k) }),
-    [gloss, course, newKeys],
+    // Asked for a word from memory: no tap hints until it is answered.
+    () => (step?.recall && !feedback ? { sr: {}, en: {}, isNew: () => false } : { sr: gloss, en: course.glossaryEn, isNew: (k: string) => newKeys.includes(k) }),
+    [gloss, course, newKeys, step, feedback],
   );
 
   // Download the session's recorded audio up front: instant playback, offline too.
@@ -171,7 +181,7 @@ export function SessionScreen({ session, onClose }: Props) {
 
     if (isLesson && session.lesson) {
       const lessonId = session.lesson.id;
-      xp = sessionXp('lesson', { perfect, repeat: !!progress.lessons[lessonId] });
+      xp = sessionXp('lesson', { perfect, repeat: (progress.lessons[lessonId]?.times ?? 0) >= goldRounds(session.lesson) });
       // An item counts as right only if every exercise with it was right first time.
       const items = new Map<string, boolean>();
       for (const s of session.steps) {
@@ -198,7 +208,12 @@ export function SessionScreen({ session, onClose }: Props) {
               {
                 unitId: u.id,
                 lessonIds: u.lessons.map((l) => l.id),
-                itemIds: [...new Set(u.lessons.flatMap((l) => l.exercises.flatMap((e: Exercise) => itemsIn(e, glossary))))],
+                itemIds: [
+                  ...new Set([
+                    ...u.lessons.flatMap((l) => l.exercises.flatMap((e: Exercise) => itemsIn(e, glossary))),
+                    ...Object.keys(u.glossary).map((k) => wordItem(glossKey(k))),
+                  ]),
+                ],
                 testedOut: session.kind === 'test-out',
               },
               today,
@@ -229,7 +244,9 @@ export function SessionScreen({ session, onClose }: Props) {
     const kind = session.kind;
     const heading =
       kind === 'lesson' || kind === 'cyrillic'
-        ? perfect
+        ? session.round && session.lesson && session.round > 1 && session.round === goldRounds(session.lesson)
+          ? 'Gold lesson!'
+          : perfect
           ? 'Perfect lesson!'
           : 'Lesson complete!'
         : kind === 'unit-review' || kind === 'test-out' || kind === 'checkpoint'
@@ -241,10 +258,15 @@ export function SessionScreen({ session, onClose }: Props) {
                 : 'Unit complete!'
             : 'Almost there'
           : 'Review done!';
+    const due = dueItems(getProgress(), dayKey()).length;
+    const required = session.lesson ? requiredRounds(session.lesson) : 1;
+    const moreRounds = kind === 'lesson' && !!session.round && session.round < required;
     const message =
       (kind === 'unit-review' || kind === 'test-out' || kind === 'checkpoint') && !passed
         ? `You need ${PASS_ACCURACY}% right at the first try. Practise a little and try again.`
-        : perfect
+        : moreRounds
+          ? `Round ${session.round} of ${required}. Next: the same words, from memory.`
+          : perfect
           ? 'No mistakes. Bravo!'
           : kind === 'cyrillic'
             ? 'Take it again whenever you like: reading comes with practice.'
@@ -259,6 +281,8 @@ export function SessionScreen({ session, onClose }: Props) {
         message={message}
         celebrate={passed}
         newWords={newKeys.map((k) => ({ word: k, meaning: gloss[k] ?? '' }))}
+        due={due >= REVIEW_NUDGE ? due : 0}
+        onReview={onReview}
         onContinue={onClose}
       />
     );
@@ -316,7 +340,13 @@ export function SessionScreen({ session, onClose }: Props) {
               From an earlier lesson
             </p>
           )}
-          {exHasNew && (
+          {step.recall && !step.recycled && (
+            <p className="new-tag recall-tag">
+              <span>★ From memory</span>
+              Words you have already met
+            </p>
+          )}
+          {exHasNew && !step.recall && (
             <p className="new-tag">
               <span>✦ New words</span>
               Tap a word to see what it means

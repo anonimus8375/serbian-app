@@ -190,12 +190,35 @@
 }
 
 .node-row.has-start {
-  margin-top: 40px;
+  margin: 60px 0 14px;
 }
 
 .node-row > .node,
 .node-row > .node-start {
   transform: translateX(var(--x));
+}
+
+/* One arc per round around the current lesson. */
+.round-ring {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  width: 104px;
+  height: 104px;
+  margin-left: -52px;
+  transform: translateX(var(--x));
+  pointer-events: none;
+}
+
+.round-ring circle {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+
+.round-ring circle.on {
+  stroke: var(--gold);
 }
 
 .node {
@@ -253,7 +276,7 @@
 
 .node-start {
   position: absolute;
-  bottom: calc(100% + 14px);
+  bottom: calc(100% + 24px);
   padding: 7px 14px;
   border: 2px solid var(--line);
   border-radius: 12px;

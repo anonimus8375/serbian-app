@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import type { Unit } from '../content/schema.ts';
-import type { PathNode } from '../engine/path.ts';
+import type { PathNode, Rounds } from '../engine/path.ts';
 import { Button } from '../ui/Button.tsx';
 import { Icon } from '../ui/Icon.tsx';
 import { StatsBar } from './StatsBar.tsx';
@@ -20,6 +20,38 @@ interface Props {
   onGuide: (unit: Unit) => void;
   /** The card of the optional Cyrillic module, shown where it unlocks (before B2). */
   extra?: ReactNode;
+}
+
+/** The ring around the current lesson: one piece per round, filled as they are done. */
+function RoundRing({ rounds }: { rounds: Rounds }) {
+  const r = 47;
+  const all = 2 * Math.PI * r;
+  const gap = rounds.required > 1 ? 14 : 0;
+  const piece = all / rounds.required - gap;
+  return (
+    <svg className="round-ring" viewBox="0 0 104 104" aria-hidden="true">
+      {Array.from({ length: rounds.required }, (_, i) => (
+        <circle
+          key={i}
+          className={i < rounds.done ? 'on' : undefined}
+          cx="52"
+          cy="52"
+          r={r}
+          strokeDasharray={`${piece} ${all - piece}`}
+          strokeDashoffset={-(i * (piece + gap) + gap / 2)}
+          transform="rotate(-90 52 52)"
+        />
+      ))}
+    </svg>
+  );
+}
+
+/** What the next round of a lesson is about. */
+function roundText({ done, required, gold }: Rounds): string {
+  if (done >= gold) return 'Gold! Practise it again whenever you like.';
+  if (done >= required) return 'Done. One more round, all from memory, turns it gold.';
+  if (required === 1) return '';
+  return done === 0 ? `Round 1 of ${required}: learn the new words.` : `Round ${done + 1} of ${required}: the same words, now from memory.`;
 }
 
 export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart, onTestOut, onGuide, extra }: Props) {
@@ -88,6 +120,8 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                 const isCheckpoint = node.kind === 'checkpoint';
                 const x = WAVE[(i + u * 2) % WAVE.length];
                 const lessons = unit.lessons.length;
+                const rounds = node.kind === 'lesson' ? node.rounds : undefined;
+                const isGold = !!rounds && rounds.done >= rounds.gold;
                 return (
                   <div
                     key={i}
@@ -96,16 +130,17 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                     ref={state === 'current' ? currentRef : undefined}
                   >
                     {state === 'current' && open !== i && <div className="node-start">Start</div>}
+                    {rounds && state === 'current' && <RoundRing rounds={rounds} />}
                     <button
-                      className={`node ${state}${isTrophy ? ' trophy' : ''}${isCheckpoint ? ' checkpoint' : ''}`}
-                      aria-label={`${unit.title}, ${isCheckpoint ? 'section checkpoint' : isTrophy ? 'unit review' : `lesson ${node.index + 1}`}, ${state}`}
+                      className={`node ${state}${isTrophy || isGold ? ' trophy' : ''}${isCheckpoint ? ' checkpoint' : ''}`}
+                      aria-label={`${unit.title}, ${isCheckpoint ? 'section checkpoint' : isTrophy ? 'unit review' : `lesson ${node.index + 1}`}, ${isGold ? 'gold' : state}${rounds && state === 'current' ? `, round ${rounds.done + 1} of ${rounds.required}` : ''}`}
                       onClick={(e) => {
                         e.stopPropagation();
                         setOpen(open === i ? null : i);
                       }}
                     >
                       <Icon
-                        name={state === 'locked' ? 'lock' : isCheckpoint ? 'flag' : isTrophy ? 'trophy' : state === 'done' ? 'check' : 'star'}
+                        name={state === 'locked' ? 'lock' : isCheckpoint ? 'flag' : isTrophy ? 'trophy' : state === 'done' && !isGold ? 'check' : 'star'}
                         size={state === 'locked' ? 28 : 34}
                       />
                     </button>
@@ -125,7 +160,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                               ? `A story, then a test on all of section ${unit.section}. Get 80% to move on.`
                               : node.kind === 'review'
                               ? 'The whole unit, mixed. Get 80% right to complete it.'
-                              : `Lesson ${node.index + 1} of ${lessons}`}
+                              : `Lesson ${node.index + 1} of ${lessons}. ${rounds ? roundText(rounds) : ''}`}
                         </p>
                         {state !== 'locked' && (
                           <Button
@@ -136,7 +171,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                               onStart(node);
                             }}
                           >
-                            {state === 'done' ? 'Practise again +5 XP' : isCheckpoint ? 'Start +20 XP' : isTrophy ? 'Start +15 XP' : 'Start +10 XP'}
+                            {state === 'done' ? (rounds && !isGold ? 'Go for gold +10 XP' : 'Practise again +5 XP') : isCheckpoint ? 'Start +20 XP' : isTrophy ? 'Start +15 XP' : 'Start +10 XP'}
                           </Button>
                         )}
                       </div>

@@ -1,0 +1,189 @@
+// Rounds: every word lesson is taken more than once, like the rings around Duolingo's
+// lessons. Round 1 teaches; round 2 asks for the same words from memory, in harder
+// exercises; the last, optional round (gold) is all recall and typing.
+//
+// Rounds are counted from `progress.lessons[id].times`, so saved progress stays valid.
+import type { Course } from '../content/course.ts';
+import { GAP, type Exercise, type Lesson, type Unit } from '../content/schema.ts';
+import { serbianTexts, taughtTexts } from '../content/texts.ts';
+import type { Progress } from '../progress/progress.ts';
+import { glossKey, keysIn, segment } from './gloss.ts';
+import { bareParts, meaningParts, shortMeaning } from './meaning.ts';
+import { shuffle, type Rng } from './random.ts';
+
+/** Rounds needed before the path moves on. */
+export const requiredRounds = (lesson: Lesson): number => (lesson.kind === 'parts' ? 2 : 1);
+
+/** One more round, optional, turns the lesson gold. */
+export const goldRounds = (lesson: Lesson): number => requiredRounds(lesson) + 1;
+
+/** Rounds done so far. A finished or skipped unit counts as having its required rounds. */
+export function roundsDone(progress: Progress, unit: Unit, lesson: Lesson): number {
+  const times = progress.lessons[lesson.id]?.times ?? 0;
+  return Math.min(goldRounds(lesson), progress.units[unit.id] ? Math.max(times, requiredRounds(lesson)) : times);
+}
+
+// ---------- Which words belong to which lesson ----------
+
+const wordsCache = new WeakMap<Unit, Map<string, string[]>>();
+
+/**
+ * Every word a unit teaches, shared out over its word lessons: each one goes to the first
+ * that practises it. So recalling each lesson's words leaves none of the unit's out.
+ */
+export function lessonWords(course: Course, unit: Unit, lesson: Lesson): string[] {
+  let shared = wordsCache.get(unit);
+  if (!shared) {
+    shared = new Map(unit.lessons.map((l) => [l.id, []]));
+    const own = new Set(Object.keys(unit.glossary).map(glossKey).filter((k) => course.glossary.get(k)?.unit === unit.id));
+    const parts = unit.lessons.filter((l) => l.kind === 'parts');
+    const has = (k: string) => course.glossary.has(k);
+    const uses = (texts: (ex: Exercise) => string[]) =>
+      parts.map((l) => {
+        const keys = l.exercises.flatMap((ex) => texts(ex).flatMap((t) => keysIn(t, has)));
+        return new Set(keys.flatMap((k) => [k, ...k.split(' ')]));
+      });
+    const taught = uses(taughtTexts);
+    const seen = uses(serbianTexts);
+    let next = 0;
+    for (const key of own) {
+      let i = taught.findIndex((s) => s.has(key));
+      if (i < 0) i = seen.findIndex((s) => s.has(key));
+      if (i < 0 && parts.length) i = next++ % parts.length; // only met in the conversations
+      if (i >= 0) shared.get(parts[i].id)!.push(key);
+    }
+    wordsCache.set(unit, shared);
+  }
+  return shared.get(lesson.id) ?? [];
+}
+
+// ---------- Exercises about one word ----------
+
+export type WordTask = 'meaning' | 'pick' | 'type';
+
+interface WordInfo {
+  key: string;
+  unit: string;
+  chunk: boolean;
+  meaning: string;
+  /** Meanings without and with their form label ("forest", "forest|object"). */
+  bare: string[];
+  parts: string[];
+}
+
+const infoCache = new WeakMap<Course, { list: WordInfo[]; at: Map<string, number>; byPart: Map<string, WordInfo[]> }>();
+
+/** The glossary in teaching order with its meanings taken apart: slow to work out, so once. */
+function wordInfo(course: Course) {
+  let info = infoCache.get(course);
+  if (!info) {
+    const list = [...course.glossary].map(
+      ([key, g]): WordInfo => ({
+        key,
+        unit: g.unit,
+        chunk: key.includes(' '),
+        meaning: shortMeaning(g.en),
+        bare: bareParts(g.en),
+        parts: meaningParts(g.en),
+      }),
+    );
+    const byPart = new Map<string, WordInfo[]>();
+    for (const w of list) for (const p of w.parts) byPart.set(p, [...(byPart.get(p) ?? []), w]);
+    infoCache.set(course, (info = { list, at: new Map(list.map((w, i) => [w.key, i])), byPart }));
+  }
+  return info;
+}
+
+/** Short enough, and with a clear enough meaning, to be asked for by itself. */
+const canType = (w: WordInfo) => w.key.split(' ').length <= 3 && w.meaning.length <= 42 && !w.meaning.includes(' = ');
+
+/** An exercise on a single word: what it means, which word it is, or how to write it. */
+export function wordExercise(course: Course, key: string, task: WordTask, n: number, rng: Rng): Exercise {
+  const { list, at, byPart } = wordInfo(course);
+  const index = at.get(key)!;
+  const word = list[index];
+  const { meaning } = word;
+  const base = { id: `word-${n}`, reviewed: true };
+
+  if (task === 'type' && canType(word)) {
+    // Any word taught so far with this meaning, in the same form, is right.
+    const same = word.parts.flatMap((p) => byPart.get(p) ?? []).filter((w) => w !== word && w.unit <= word.unit);
+    return { ...base, type: 'type', direction: 'to-sr', prompt: meaning, accepted: [key, ...new Set(same.map((w) => w.key))], instruction: 'Write this in Serbian' };
+  }
+
+  // Wrong options: words taught around the same time, the ones easily mixed up.
+  const near: WordInfo[] = [];
+  const consider = (w: WordInfo | undefined) => {
+    if (w && w !== word && w.unit <= word.unit && w.chunk === word.chunk && w.meaning !== meaning && !w.bare.some((p) => word.bare.includes(p))) near.push(w);
+  };
+  for (let d = 1; near.length < 40 && d < list.length; d++) {
+    consider(list[index - d]);
+    consider(list[index + d]);
+  }
+  const wrong = shuffle(near, rng);
+  if (task === 'meaning') {
+    const options = shuffle([meaning, ...new Set(wrong.map((w) => w.meaning))].slice(0, 4), rng);
+    return { ...base, type: 'choice', instruction: 'What does it mean?', question: key, optionsLang: 'en', options, correct: options.indexOf(meaning) };
+  }
+  const options = shuffle([key, ...wrong.slice(0, 3).map((w) => w.key)], rng);
+  return { ...base, type: 'choice', instruction: 'Which one means this?', question: `“${meaning}”`, optionsLang: 'sr', options, correct: options.indexOf(key) };
+}
+
+// ---------- Harder versions of a lesson's sentences ----------
+
+const wordCount = (text: string) => text.split(/\s+/).length;
+
+/** Takes a word out of a sentence, to be typed from memory; a wanted word if there is one. */
+function gapped(ex: Exercise, sentence: string, translation: string, wanted: Set<string>, has: (k: string) => boolean, rng: Rng): Exercise | null {
+  const pieces = segment(sentence, has);
+  const usable = pieces.filter((p) => p.key && p.key.length >= 3 && p.key.split(' ').length <= 3);
+  if (pieces.length < 2 || !usable.length) return null;
+  const wantedPieces = usable.filter((p) => wanted.has(p.key!));
+  const [target] = shuffle(wantedPieces.length ? wantedPieces : usable, rng);
+  if (target.text.length === sentence.replace(/[.!?…]/g, '').trim().length) return null; // the whole sentence
+  const text = pieces.map((p) => (p === target ? GAP : p.text)).join('');
+  return {
+    id: ex.id,
+    reviewed: ex.reviewed,
+    grammar: ex.grammar,
+    note: ex.note,
+    type: 'fill',
+    text,
+    translation,
+    accepted: [target.text],
+    instruction: 'Type the missing word',
+    hint: `Starts with “${target.text.slice(0, 2)}”, ${target.text.length} letters`,
+  };
+}
+
+/** The same sentence, asked for in a harder way: from picking to typing, from reading to listening. */
+export function harder(ex: Exercise, wanted: Set<string>, has: (k: string) => boolean, rng: Rng): Exercise {
+  const dictation = (text: string, translation: string): Exercise => ({
+    id: ex.id,
+    reviewed: ex.reviewed,
+    grammar: ex.grammar,
+    note: ex.note,
+    type: 'listen',
+    text,
+    translation,
+    answer: 'type',
+  });
+  const hearOrFill = (text: string, translation: string): Exercise => {
+    const fill = translation ? gapped(ex, text, translation, wanted, has, rng) : null;
+    if (wordCount(text) <= 7 && (!fill || rng() < 0.45)) return dictation(text, translation);
+    return fill ?? ex;
+  };
+  switch (ex.type) {
+    case 'listen':
+      return hearOrFill(ex.text, ex.translation);
+    case 'tiles':
+      return ex.direction === 'to-sr' ? (gapped(ex, ex.accepted[0], ex.prompt, wanted, has, rng) ?? ex) : hearOrFill(ex.prompt, ex.accepted[0]);
+    case 'type':
+      return ex.direction === 'to-sr' ? ex : hearOrFill(ex.prompt, ex.accepted[0]);
+    case 'fill':
+      // Typed instead of picked; the choices are one tap away.
+      return ex.options ? { ...ex, options: undefined, hint: `One of these: ${shuffle(ex.options, rng).join(', ')}` } : ex;
+    default:
+      return ex;
+  }
+}

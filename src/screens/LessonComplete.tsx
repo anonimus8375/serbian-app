@@ -44,10 +44,13 @@ interface Props {
   message: string;
   /** Confetti and trophy; off when a unit review was not passed. */
   celebrate?: boolean;
+  /** Words due today; 0 hides the offer to review them. */
+  due?: number;
+  onReview?: () => void;
   onContinue: () => void;
 }
 
-export function LessonComplete({ xp, accuracy, seconds, perfect, newWords, heading, message, celebrate = true, onContinue }: Props) {
+export function LessonComplete({ xp, accuracy, seconds, perfect, newWords, heading, message, celebrate = true, due = 0, onReview, onContinue }: Props) {
   const xpShown = useCountUp(xp, 500);
   const accShown = useCountUp(accuracy, 650);
   const time = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
@@ -121,6 +124,11 @@ export function LessonComplete({ xp, accuracy, seconds, perfect, newWords, headi
         <Button block onClick={onContinue}>
           Continue
         </Button>
+        {due > 0 && onReview && (
+          <Button block variant="ghost" onClick={onReview}>
+            Refresh {due > 99 ? '99+' : due} older words first
+          </Button>
+        )}
       </footer>
     </div>
   );
