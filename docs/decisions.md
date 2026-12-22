@@ -329,8 +329,10 @@ Asked for by Alberto, after Duolingo's lessons within lessons: a word seen once 
 - **Only real practice counts.** Ruling out a word as a wrong option no longer counts as having practised it.
 - The unit review goes for the words least known instead of a random pick, and a lesson ends with an offer to refresh
   older words when twelve or more are due.
-- Measured on a learner doing four sessions a day, 85% right, never opening Review: each word comes back on 9
-  different days (median), and never on fewer than 2. A test keeps it so.
+- Measured on a learner doing four sessions a day, 85% right, never opening Review: each word comes back on 10
+  different days (median), and never on fewer than 3. A test keeps it so.
+- Round 2 also asks the two words from earlier lessons that are longest overdue, so nothing slips away even if
+  Review is never opened (`OVERDUE_WORDS` in `src/engine/session.ts`).
 
 ## The vocabulary gap is closed: extra word lessons (22 December 2026)
 
