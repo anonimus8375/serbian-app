@@ -29,6 +29,13 @@ contradict them. Add a line here whenever a unit states a new fact.
   hour late, the airline loses their suitcase, Luka picks them up (B1-12).
 - Renews his residence permit (*boravak*) in January; forgets the passport copy, comes back
   the next day to counter three (B1-15).
+- Practises Serbian fifteen minutes a day; learns to talk with Una's parents and understand
+  Desa. He and Una save for another summer trip to Greece; Desa offers money (B1-17).
+- Una wants a bigger flat; compromise: they stay until the autumn, then look (B1-18).
+  Gordana keeps asking when they'll get married ("We'll see"); one day they'd like children.
+- Nikola fails a history exam again and thinks of quitting; Alberto advises him to talk to
+  the professor and tell his parents (B1-19). Story *Šta bi bilo kad bi bilo*: Alberto and
+  Una imagine living in Italy and decide they're fine in Belgrade, for now.
 - Goes to the gym after work. Likes hiking. Afraid of dogs (A2-39). Supports no football team (A2-25). Goes to bed late.
 - Lives with Una in a new, small flat in the centre of Belgrade (A1-34, A1-39); the
   kitchen is old and ugly. Fifth floor (A2-23). Neighbour: Vesna, who lives above them.
