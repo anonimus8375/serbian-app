@@ -77,6 +77,62 @@
   },
   "pitate": {
    "en": "you ask (Vi)"
+  },
+  "zagonetka": {
+   "en": "riddle",
+   "vocab": "zagonetka"
+  },
+  "zagonetku": {
+   "en": "riddle (as object)",
+   "vocab": "zagonetka"
+  },
+  "pogađati": {
+   "en": "to guess",
+   "vocab": "pogadjati"
+  },
+  "pogađaj": {
+   "en": "guess",
+   "vocab": "pogadjati"
+  },
+  "pogoditi": {
+   "en": "to guess, to hit",
+   "vocab": "pogoditi"
+  },
+  "pogodila": {
+   "en": "guessed (woman)",
+   "vocab": "pogoditi"
+  },
+  "nagađati": {
+   "en": "to speculate",
+   "vocab": "nagadjati"
+  },
+  "nagađam": {
+   "en": "I speculate",
+   "vocab": "nagadjati"
+  },
+  "interesovanje": {
+   "en": "interest",
+   "vocab": "interesovanje"
+  },
+  "na interesovanju": {
+   "en": "for your interest",
+   "vocab": "interesovanje"
+  },
+  "ispitivati": {
+   "en": "to question",
+   "vocab": "ispitivati"
+  },
+  "ispituješ": {
+   "en": "you question",
+   "vocab": "ispitivati"
+  },
+  "nedoumica": {
+   "en": "doubt, uncertainty",
+   "vocab": "nedoumica"
+  },
+  "u nedoumici": {
+   "en": "in doubt",
+   "vocab": "nedoumica"
   }
  },
  "glossaryEn": {
@@ -1393,6 +1449,233 @@
      "type": "listen",
      "text": "Čuvam ključ od stana u torbi.",
      "translation": "I keep the flat key in my bag.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-27-l12",
+   "title": "Guess!",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zagonetka",
+       "riddle"
+      ],
+      [
+       "pogađati",
+       "to guess"
+      ],
+      [
+       "pogoditi",
+       "to guess, to hit"
+      ],
+      [
+       "nagađati",
+       "to speculate"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imam zagonetku za tebe.",
+     "accepted": [
+      "I have a riddle for you."
+     ],
+     "distractors": [
+      "much",
+      "tomorrow"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hajde, pogađaj!",
+     "translation": "Go on, guess!",
+     "answer": "pick",
+     "options": [
+      "U nedoumici sam.",
+      "Hajde, pogađaj!",
+      "Imam zagonetku za tebe."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pogodila si!",
+     "accepted": [
+      "You guessed it!"
+     ],
+     "distractors": [
+      "never",
+      "that's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mogu samo da nagađam.",
+     "translation": "I can only speculate.",
+     "answer": "pick",
+     "options": [
+      "Mogu samo da nagađam.",
+      "Imam zagonetku za tebe.",
+      "Hajde, pogađaj!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam zagonetku za tebe.",
+     "translation": "I have a riddle for you.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Go on, guess!",
+     "accepted": [
+      "Hajde, pogađaj!"
+     ],
+     "distractors": [
+      "sviram",
+      "elegantna"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pogodila si!",
+     "translation": "You guessed it!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I can only speculate.",
+     "accepted": [
+      "Mogu samo da nagađam."
+     ],
+     "distractors": [
+      "planinarenje",
+      "zadovoljna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-27-l13",
+   "title": "Questions",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "interesovanje",
+       "interest"
+      ],
+      [
+       "ispitivati",
+       "to question"
+      ],
+      [
+       "nedoumica",
+       "doubt, uncertainty"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hvala na interesovanju.",
+     "accepted": [
+      "Thank you for your interest."
+     ],
+     "distractors": [
+      "stop",
+      "don't"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zašto me ispituješ?",
+     "translation": "Why are you questioning me?",
+     "answer": "pick",
+     "options": [
+      "Mogu samo da nagađam.",
+      "Imam zagonetku za tebe.",
+      "Zašto me ispituješ?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "U nedoumici sam.",
+     "accepted": [
+      "I'm in two minds."
+     ],
+     "distractors": [
+      "keep",
+      "say"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hvala na interesovanju.",
+     "translation": "Thank you for your interest.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Why are you questioning me?",
+     "accepted": [
+      "Zašto me ispituješ?"
+     ],
+     "distractors": [
+      "muzeja",
+      "često"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U nedoumici sam.",
+     "translation": "I'm in two minds.",
      "answer": "type"
     }
    ]

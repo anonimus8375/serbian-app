@@ -86,6 +86,30 @@
   },
   "gde je toalet": {
    "en": "where's the toilet?"
+  },
+  "benzinska stanica": {
+   "en": "petrol station",
+   "vocab": "benzinska-stanica"
+  },
+  "opera": {
+   "en": "opera",
+   "vocab": "opera"
+  },
+  "operu": {
+   "en": "opera (as object)",
+   "vocab": "opera"
+  },
+  "ambasada": {
+   "en": "embassy",
+   "vocab": "ambasada"
+  },
+  "fontana": {
+   "en": "fountain",
+   "vocab": "fontana"
+  },
+  "kod fontane": {
+   "en": "at the fountain",
+   "vocab": "fontana"
   }
  },
  "glossaryEn": {
@@ -397,7 +421,7 @@
       "Ja sam u parku."
      ],
      "distractors": [
-      "italijan",
+      "Italijan",
       "brata"
      ],
      "grammar": "locative"
@@ -1163,6 +1187,136 @@
        "pijaca",
        "market"
       ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-30-l9",
+   "title": "Out and about",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "benzinska stanica",
+       "petrol station"
+      ],
+      [
+       "opera",
+       "opera"
+      ],
+      [
+       "ambasada",
+       "embassy"
+      ],
+      [
+       "fontana",
+       "fountain"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Benzinska stanica je blizu.",
+     "accepted": [
+      "The petrol station is near.",
+      "The petrol station is nearby."
+     ],
+     "distractors": [
+      "small",
+      "country"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Večeras idemo u operu.",
+     "translation": "Tonight we're going to the opera.",
+     "answer": "pick",
+     "options": [
+      "Vidimo se kod fontane.",
+      "Benzinska stanica je blizu.",
+      "Večeras idemo u operu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Izvinite, gde je ambasada?",
+     "accepted": [
+      "Excuse me, where is the embassy?"
+     ],
+     "distractors": [
+      "we're",
+      "street"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vidimo se kod fontane.",
+     "translation": "See you at the fountain.",
+     "answer": "pick",
+     "options": [
+      "Benzinska stanica je blizu.",
+      "Vidimo se kod fontane.",
+      "Večeras idemo u operu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Benzinska stanica je blizu.",
+     "translation": "The petrol station is near.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Tonight we're going to the opera.",
+     "accepted": [
+      "Večeras idemo u operu."
+     ],
+     "distractors": [
+      "nemam",
+      "užina"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izvinite, gde je ambasada?",
+     "translation": "Excuse me, where is the embassy?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "See you at the fountain.",
+     "accepted": [
+      "Vidimo se kod fontane."
+     ],
+     "distractors": [
+      "jaje",
+      "junetina"
      ]
     }
    ]

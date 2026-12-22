@@ -119,6 +119,54 @@
   },
   "venčate": {
    "en": "(that) you get married (plural, Vi)"
+  },
+  "izlet": {
+   "en": "trip, outing",
+   "vocab": "izlet"
+  },
+  "raspored": {
+   "en": "schedule",
+   "vocab": "raspored"
+  },
+  "uklopiti": {
+   "en": "to fit in",
+   "vocab": "uklopiti"
+  },
+  "uklopimo": {
+   "en": "we fit in",
+   "vocab": "uklopiti"
+  },
+  "sugestija": {
+   "en": "suggestion",
+   "vocab": "sugestija"
+  },
+  "sugestiju": {
+   "en": "suggestion (as object)",
+   "vocab": "sugestija"
+  },
+  "spontan": {
+   "en": "spontaneous",
+   "vocab": "spontan"
+  },
+  "spontana": {
+   "en": "spontaneous (feminine)",
+   "vocab": "spontan"
+  },
+  "spontano": {
+   "en": "spontaneously",
+   "vocab": "spontano"
+  },
+  "uklopiti se": {
+   "en": "to fit in, to blend in",
+   "vocab": "uklopiti-se"
+  },
+  "uklopio": {
+   "en": "fitted in (man)",
+   "vocab": "uklopiti-se"
+  },
+  "ljubitelj": {
+   "en": "fan, lover (of)",
+   "vocab": "ljubitelj"
   }
  },
  "glossaryEn": {
@@ -1635,6 +1683,264 @@
       "Dobro, razmisliću.",
       "Treba nam kombi za selidbu.",
       "Predlažem da idemo odmah."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-18-l13",
+   "title": "Plan a trip",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "izlet",
+       "trip, outing"
+      ],
+      [
+       "raspored",
+       "schedule"
+      ],
+      [
+       "uklopiti",
+       "to fit in"
+      ],
+      [
+       "sugestija",
+       "suggestion"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "U nedelju idemo na izlet.",
+     "accepted": [
+      "On Sunday we're going on a trip."
+     ],
+     "distractors": [
+      "we've",
+      "know"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kakav ti je raspored?",
+     "translation": "What's your schedule like?",
+     "answer": "pick",
+     "options": [
+      "U nedelju idemo na izlet.",
+      "Una je spontana.",
+      "Kakav ti je raspored?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Možemo da uklopimo i ručak.",
+     "accepted": [
+      "We can fit in lunch too."
+     ],
+     "distractors": [
+      "don't",
+      "shared"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaš li neku sugestiju?",
+     "translation": "Do you have a suggestion?",
+     "answer": "pick",
+     "options": [
+      "Una je spontana.",
+      "Imaš li neku sugestiju?",
+      "U nedelju idemo na izlet."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U nedelju idemo na izlet.",
+     "translation": "On Sunday we're going on a trip.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What's your schedule like?",
+     "accepted": [
+      "Kakav ti je raspored?"
+     ],
+     "distractors": [
+      "babu",
+      "prestala"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možemo da uklopimo i ručak.",
+     "translation": "We can fit in lunch too.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Do you have a suggestion?",
+     "accepted": [
+      "Imaš li neku sugestiju?"
+     ],
+     "distractors": [
+      "stižem",
+      "devetnaestog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-18-l14",
+   "title": "Just like that",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "spontan",
+       "spontaneous"
+      ],
+      [
+       "spontano",
+       "spontaneously"
+      ],
+      [
+       "uklopiti se",
+       "to fit in, to blend in"
+      ],
+      [
+       "ljubitelj",
+       "fan, lover (of)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Una je spontana.",
+     "accepted": [
+      "Una is spontaneous."
+     ],
+     "distractors": [
+      "there's",
+      "pizza"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sve je bilo spontano.",
+     "translation": "It was all spontaneous.",
+     "answer": "pick",
+     "options": [
+      "Sve je bilo spontano.",
+      "Imaš li neku sugestiju?",
+      "Možemo da uklopimo i ručak."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Brzo si se uklopio u društvo.",
+     "accepted": [
+      "You fitted into the group quickly."
+     ],
+     "distractors": [
+      "wait",
+      "there's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nisam ljubitelj planine.",
+     "translation": "I'm not a mountain lover.",
+     "answer": "pick",
+     "options": [
+      "Nisam ljubitelj planine.",
+      "Kakav ti je raspored?",
+      "U nedelju idemo na izlet."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Una je spontana.",
+     "translation": "Una is spontaneous.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It was all spontaneous.",
+     "accepted": [
+      "Sve je bilo spontano."
+     ],
+     "distractors": [
+      "crnu",
+      "padneš"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Brzo si se uklopio u društvo.",
+     "translation": "You fitted into the group quickly.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm not a mountain lover.",
+     "accepted": [
+      "Nisam ljubitelj planine."
+     ],
+     "distractors": [
+      "imamo",
+      "brata"
      ]
     }
    ]

@@ -241,6 +241,138 @@
   "cenama": {
    "en": "prices (location)",
    "vocab": "cena"
+  },
+  "štampa": {
+   "en": "press",
+   "vocab": "stampa"
+  },
+  "dnevnik": {
+   "en": "evening news, diary",
+   "vocab": "dnevnik"
+  },
+  "nedeljnik": {
+   "en": "weekly magazine",
+   "vocab": "nedeljnik"
+  },
+  "četvrtkom": {
+   "en": "on Thursdays",
+   "vocab": "nedeljnik"
+  },
+  "urednik": {
+   "en": "editor",
+   "vocab": "urednik"
+  },
+  "dopisnik": {
+   "en": "correspondent",
+   "vocab": "dopisnik"
+  },
+  "prenos uživo": {
+   "en": "live broadcast",
+   "vocab": "prenos-uzivo"
+  },
+  "izveštavati": {
+   "en": "to report",
+   "vocab": "izvestavati"
+  },
+  "izveštavaju": {
+   "en": "they report",
+   "vocab": "izvestavati"
+  },
+  "poplavi": {
+   "en": "flood (about)",
+   "vocab": "poplava"
+  },
+  "saopštenje": {
+   "en": "press release, announcement",
+   "vocab": "saopstenje"
+  },
+  "policije": {
+   "en": "of the police",
+   "vocab": "policija"
+  },
+  "zemljotres": {
+   "en": "earthquake",
+   "vocab": "zemljotres"
+  },
+  "eksplozija": {
+   "en": "explosion",
+   "vocab": "eksplozija"
+  },
+  "vanredno stanje": {
+   "en": "state of emergency",
+   "vocab": "vanredno-stanje"
+  },
+  "privreda": {
+   "en": "economy",
+   "vocab": "privreda"
+  },
+  "ekonomski": {
+   "en": "economic",
+   "vocab": "ekonomski"
+  },
+  "ekonomsko": {
+   "en": "economic (neuter)",
+   "vocab": "ekonomski"
+  },
+  "kriza": {
+   "en": "crisis",
+   "vocab": "kriza"
+  },
+  "poskupljenje": {
+   "en": "price rise",
+   "vocab": "poskupljenje"
+  },
+  "pojeftiniti": {
+   "en": "to get cheaper",
+   "vocab": "pojeftiniti"
+  },
+  "pojeftinilo": {
+   "en": "got cheaper (neuter)",
+   "vocab": "pojeftiniti"
+  },
+  "ministarstvo": {
+   "en": "ministry",
+   "vocab": "ministarstvo"
+  },
+  "u ministarstvu": {
+   "en": "at the ministry",
+   "vocab": "ministarstvo"
+  },
+  "međunarodni": {
+   "en": "international",
+   "vocab": "medjunarodni"
+  },
+  "penzioner": {
+   "en": "pensioner",
+   "vocab": "penzioner"
+  },
+  "miruje": {
+   "en": "sits still",
+   "vocab": "penzioner"
+  },
+  "sindikat": {
+   "en": "trade union",
+   "vocab": "sindikat"
+  },
+  "veće": {
+   "en": "bigger, higher (plural)",
+   "vocab": "veci"
+  },
+  "propaganda": {
+   "en": "propaganda",
+   "vocab": "propaganda"
+  },
+  "cenzura": {
+   "en": "censorship",
+   "vocab": "cenzura"
+  },
+  "cenzure": {
+   "en": "of censorship",
+   "vocab": "cenzura"
+  },
+  "novinari": {
+   "en": "journalists",
+   "vocab": "cenzura"
   }
  },
  "glossaryEn": {
@@ -1632,6 +1764,688 @@
       "Izbori su u nedelju.",
       "Danas je na sudu.",
       "Grad ima dva miliona građana."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-40-l11",
+   "title": "Who reports it?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "štampa",
+       "press"
+      ],
+      [
+       "dnevnik",
+       "evening news, diary"
+      ],
+      [
+       "nedeljnik",
+       "weekly magazine"
+      ],
+      [
+       "urednik",
+       "editor"
+      ],
+      [
+       "dopisnik",
+       "correspondent"
+      ],
+      [
+       "prenos uživo",
+       "live broadcast"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Štampa piše o tome.",
+     "accepted": [
+      "The press is writing about it."
+     ],
+     "distractors": [
+      "tonight",
+      "because"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Deda gleda dnevnik u pola osam.",
+     "translation": "Grandpa watches the evening news at half past seven.",
+     "answer": "pick",
+     "options": [
+      "Naš dopisnik je u Rimu.",
+      "Deda gleda dnevnik u pola osam.",
+      "Urednik nije bio zadovoljan."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovaj nedeljnik izlazi četvrtkom.",
+     "accepted": [
+      "This weekly comes out on Thursdays."
+     ],
+     "distractors": [
+      "inflation",
+      "watch"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Urednik nije bio zadovoljan.",
+     "translation": "The editor wasn't satisfied.",
+     "answer": "pick",
+     "options": [
+      "Sindikat traži veće plate.",
+      "Opet neka kriza.",
+      "Urednik nije bio zadovoljan."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Naš dopisnik je u Rimu.",
+     "accepted": [
+      "Our correspondent is in Rome."
+     ],
+     "distractors": [
+      "was",
+      "work"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gledamo prenos uživo.",
+     "translation": "We're watching the live broadcast.",
+     "answer": "pick",
+     "options": [
+      "Ona radi u ministarstvu.",
+      "Gledamo prenos uživo.",
+      "Opet neka kriza."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Štampa piše o tome.",
+     "translation": "The press is writing about it.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Grandpa watches the evening news at half past seven.",
+     "accepted": [
+      "Deda gleda dnevnik u pola osam."
+     ],
+     "distractors": [
+      "muzika",
+      "vidim"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj nedeljnik izlazi četvrtkom.",
+     "translation": "This weekly comes out on Thursdays.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The editor wasn't satisfied.",
+     "accepted": [
+      "Urednik nije bio zadovoljan."
+     ],
+     "distractors": [
+      "plaćam",
+      "svoje"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Naš dopisnik je u Rimu.",
+     "translation": "Our correspondent is in Rome.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're watching the live broadcast.",
+     "accepted": [
+      "Gledamo prenos uživo."
+     ],
+     "distractors": [
+      "doneli",
+      "publika"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-40-l12",
+   "title": "Breaking news",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "izveštavati",
+       "to report"
+      ],
+      [
+       "saopštenje",
+       "press release, announcement"
+      ],
+      [
+       "zemljotres",
+       "earthquake"
+      ],
+      [
+       "eksplozija",
+       "explosion"
+      ],
+      [
+       "vanredno stanje",
+       "state of emergency"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Svi izveštavaju o poplavi.",
+     "accepted": [
+      "Everybody's reporting on the flood."
+     ],
+     "distractors": [
+      "rain",
+      "or"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čekamo saopštenje policije.",
+     "translation": "We're waiting for the police announcement.",
+     "answer": "pick",
+     "options": [
+      "U gradu je vanredno stanje.",
+      "Deda je penzioner, ali ne miruje.",
+      "Čekamo saopštenje policije."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Bio je mali zemljotres.",
+     "accepted": [
+      "There was a small earthquake."
+     ],
+     "distractors": [
+      "fifth",
+      "faster"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čula se eksplozija.",
+     "translation": "An explosion was heard.",
+     "answer": "pick",
+     "options": [
+      "Čula se eksplozija.",
+      "To je ekonomsko pitanje.",
+      "Deda je penzioner, ali ne miruje."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "U gradu je vanredno stanje.",
+     "accepted": [
+      "There's a state of emergency in the city."
+     ],
+     "distractors": [
+      "new",
+      "salaries"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Svi izveštavaju o poplavi.",
+     "translation": "Everybody's reporting on the flood.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're waiting for the police announcement.",
+     "accepted": [
+      "Čekamo saopštenje policije."
+     ],
+     "distractors": [
+      "donosio",
+      "svirao"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bio je mali zemljotres.",
+     "translation": "There was a small earthquake.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "An explosion was heard.",
+     "accepted": [
+      "Čula se eksplozija."
+     ],
+     "distractors": [
+      "adrenalin",
+      "veruje"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U gradu je vanredno stanje.",
+     "translation": "There's a state of emergency in the city.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-40-l13",
+   "title": "The economy",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "privreda",
+       "economy"
+      ],
+      [
+       "ekonomski",
+       "economic"
+      ],
+      [
+       "kriza",
+       "crisis"
+      ],
+      [
+       "poskupljenje",
+       "price rise"
+      ],
+      [
+       "pojeftiniti",
+       "to get cheaper"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Privreda polako raste.",
+     "accepted": [
+      "The economy is growing slowly."
+     ],
+     "distractors": [
+      "why",
+      "everybody"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je ekonomsko pitanje.",
+     "translation": "That's an economic question.",
+     "answer": "pick",
+     "options": [
+      "Naš dopisnik je u Rimu.",
+      "Privreda polako raste.",
+      "To je ekonomsko pitanje."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Opet neka kriza.",
+     "accepted": [
+      "Yet another crisis."
+     ],
+     "distractors": [
+      "nobody's",
+      "was"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stiže novo poskupljenje struje.",
+     "translation": "Another electricity price rise is coming.",
+     "answer": "pick",
+     "options": [
+      "Ovaj nedeljnik izlazi četvrtkom.",
+      "To je ekonomsko pitanje.",
+      "Stiže novo poskupljenje struje."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Konačno je nešto pojeftinilo!",
+     "accepted": [
+      "Something has finally got cheaper!"
+     ],
+     "distractors": [
+      "snow",
+      "tomorrow"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Privreda polako raste.",
+     "translation": "The economy is growing slowly.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's an economic question.",
+     "accepted": [
+      "To je ekonomsko pitanje."
+     ],
+     "distractors": [
+      "poplave",
+      "srećni"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Opet neka kriza.",
+     "translation": "Yet another crisis.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Another electricity price rise is coming.",
+     "accepted": [
+      "Stiže novo poskupljenje struje."
+     ],
+     "distractors": [
+      "uspela",
+      "ćebe"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Konačno je nešto pojeftinilo!",
+     "translation": "Something has finally got cheaper!",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-40-l14",
+   "title": "State and people",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "ministarstvo",
+       "ministry"
+      ],
+      [
+       "međunarodni",
+       "international"
+      ],
+      [
+       "penzioner",
+       "pensioner"
+      ],
+      [
+       "sindikat",
+       "trade union"
+      ],
+      [
+       "propaganda",
+       "propaganda"
+      ],
+      [
+       "cenzura",
+       "censorship"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ona radi u ministarstvu.",
+     "accepted": [
+      "She works at the ministry."
+     ],
+     "distractors": [
+      "politics",
+      "story"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je međunarodni let.",
+     "translation": "This is an international flight.",
+     "answer": "pick",
+     "options": [
+      "Ovo je međunarodni let.",
+      "Deda gleda dnevnik u pola osam.",
+      "Čula se eksplozija."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Deda je penzioner, ali ne miruje.",
+     "accepted": [
+      "Grandpa's a pensioner, but he doesn't sit still."
+     ],
+     "distractors": [
+      "south",
+      "again"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sindikat traži veće plate.",
+     "translation": "The union is asking for higher pay.",
+     "answer": "pick",
+     "options": [
+      "Sindikat traži veće plate.",
+      "Bio je mali zemljotres.",
+      "Stiže novo poskupljenje struje."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To nije vest, to je propaganda.",
+     "accepted": [
+      "That's not news, that's propaganda."
+     ],
+     "distractors": [
+      "salaries",
+      "bus"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Novinari su protiv cenzure.",
+     "translation": "Journalists are against censorship.",
+     "answer": "pick",
+     "options": [
+      "Ovo je međunarodni let.",
+      "Privreda polako raste.",
+      "Novinari su protiv cenzure."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ona radi u ministarstvu.",
+     "translation": "She works at the ministry.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This is an international flight.",
+     "accepted": [
+      "Ovo je međunarodni let."
+     ],
+     "distractors": [
+      "kad",
+      "narukvica"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Deda je penzioner, ali ne miruje.",
+     "translation": "Grandpa's a pensioner, but he doesn't sit still.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The union is asking for higher pay.",
+     "accepted": [
+      "Sindikat traži veće plate."
+     ],
+     "distractors": [
+      "ljubičastu",
+      "otvoreni"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To nije vest, to je propaganda.",
+     "translation": "That's not news, that's propaganda.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Journalists are against censorship.",
+     "accepted": [
+      "Novinari su protiv cenzure."
+     ],
+     "distractors": [
+      "opet",
+      "ranac"
      ]
     }
    ]

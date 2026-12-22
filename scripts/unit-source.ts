@@ -5,7 +5,9 @@
 // from the course's own words.
 import { glossKey } from '../src/engine/gloss.ts';
 import type { Exercise, GrammarBlock, GrammarCard, Lesson, Unit, VocabEntry } from '../src/content/schema.ts';
+import { written } from '../src/content/names.ts';
 import { tileWords } from '../src/content/texts.ts';
+import { shortMeaning } from '../src/engine/meaning.ts';
 
 export class SourceError extends Error {}
 
@@ -75,6 +77,15 @@ export interface CompileContext {
 export interface Compiled {
   unit: Unit;
   vocab: VocabEntry[];
+  /** Keys of the glossary taught in `## extra` lessons. */
+  extraKeys: Set<string>;
+}
+
+/** One line of an `## extra` lesson: a new word with the sentence that shows it. */
+interface ExtraWord {
+  word: string;
+  meaning: string;
+  sentence: Sentence;
 }
 
 const split = (s: string, sep: string) => s.split(sep).map((x) => x.trim()).filter(Boolean);
@@ -149,6 +160,48 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
     }
   }
 
+  /** Adds a word (or another form of one) to the glossary, from `## words` or `## extra`. */
+  const addWord = (text: string, n: number, formOf?: string): string => {
+    // "word = meaning [pos extra… lemma]", e.g. [n f], [v impf živeti], [adj]
+    const m = text.match(/^(.*?) = (.*?)(?:\s*\[([^\]]+)\])?$/);
+    if (!m) throw new SourceError(`line ${n}: expected "word = meaning [pos gender]"`);
+    const [, left, en, tags] = m;
+    if (en.includes('[')) throw new SourceError(`line ${n}: put the [part of speech] at the end of the line`);
+    // "šumu ~ šuma = forest (object)" is another form of a word already in the vocabulary.
+    const [word, tilde] = left.split(' ~ ').map((x) => x.trim());
+    const base = tilde ?? (tags ? undefined : formOf);
+    const key = glossKey(word);
+    const entry: Unit['glossary'][string] = { en };
+    if (base && tags) throw new SourceError(`line ${n}: a form (~) takes its part of speech from "${base}"`);
+    if (base) entry.vocab = vocabId(base);
+    if (tags) {
+      const [pos, ...rest] = tags.trim().split(/\s+/);
+      if (!POS[pos]) throw new SourceError(`line ${n}: unknown part of speech "${pos}"`);
+      let lemma = word;
+      let gender: VocabEntry['gender'];
+      let aspect: VocabEntry['aspect'];
+      const lemmaParts: string[] = [];
+      for (const t of rest) {
+        if (t === 'm' || t === 'f' || t === 'n') gender = t;
+        else if (t === 'impf') aspect = 'imperfective';
+        else if (t === 'pf') aspect = 'perfective';
+        else lemmaParts.push(t);
+      }
+      if (lemmaParts.length) lemma = lemmaParts.join(' ');
+      const vid = vocabId(lemma);
+      entry.vocab = vid;
+      const v: VocabEntry = { id: vid, lemma, english: en.replace(/\s*\(.*?\)\s*/g, ' ').trim() || en, pos: POS[pos], unit: id as Unit['id'], reviewed: reviewed() };
+      if (gender) v.gender = gender;
+      if (aspect) v.aspect = aspect;
+      vocab.push(v);
+    }
+    glossary[key] = entry;
+    return key;
+  };
+
+  const extras: { title: string; line: number; words: ExtraWord[] }[] = [];
+  const extraKeys = new Set<string>();
+
   let card: GrammarCard | null = null;
   let story: Lesson | null = null;
   let lesson: Lesson | null = null;
@@ -165,7 +218,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
         ? [...unitWords(), ...ctx.earlierWords]
         : sentences.flatMap((s) => tileWords(s.en[0]));
     const options = [...new Set(pool.map((w) => (lang === 'sr' ? w : w.toLowerCase())))].filter((w) => !avoid.has(glossKey(w)));
-    return shuffle(options, rng).slice(0, n);
+    return shuffle(options, rng).slice(0, n).map((w) => (lang === 'sr' ? written(w) : w));
   };
 
   const add = (ex: Exercise) => {
@@ -176,7 +229,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
   const nextId = () => `e${(lesson?.exercises.length ?? 0) + 1}`;
   const base = () => ({ id: nextId(), reviewed: reviewed() });
 
-  const sentenceExercise = (s: Sentence, mode: SentenceMode): Exercise => {
+  const sentenceExercise = (s: Sentence, mode: SentenceMode, pool: readonly Sentence[] = sentences): Exercise => {
     // Seeded by the sentence itself, so editing one line never reshuffles the others.
     const rng = seeded(id + s.sr[0] + mode);
     switch (mode) {
@@ -194,9 +247,9 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
         // Same shuffle as always; a sentence that occurs twice in the unit is skipped
         // the second time, so the options are always three different sentences.
         const others = [
-          ...new Set(shuffle(sentences.filter((o) => o.sr[0] !== s.sr[0]).map((o) => o.sr[0]), rng)),
+          ...new Set(shuffle(pool.filter((o) => o.sr[0] !== s.sr[0]).map((o) => o.sr[0]), rng)),
         ].slice(0, 2);
-        if (others.length < 2) return sentenceExercise(s, 'listen');
+        if (others.length < 2) return sentenceExercise(s, 'listen', pool);
         return { ...base(), type: 'listen', text: s.sr[0], translation: s.en[0], answer: 'pick', options: shuffle([s.sr[0], ...others], rng) };
       }
     }
@@ -234,6 +287,9 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
         const [cid, ctitle, summary] = split(head.slice(8), '|');
         card = { id: cid, title: ctitle, summary: summary ?? ctitle, reviewed: reviewed(), blocks: [] };
         grammar.push(card);
+      } else if (head.startsWith('extra ')) {
+        section = 'extra';
+        extras.push({ title: head.slice(6).trim(), line: n, words: [] });
       } else if (head.startsWith('story ')) {
         section = 'lesson';
         story = { id: `${id}-story`, title: head.slice(6).trim(), kind: 'parts', reviewed: reviewed(), exercises: [] };
@@ -258,39 +314,22 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
     }
 
     if (section === 'words') {
-      // "word = meaning [pos extra… lemma]", e.g. [n f], [v impf živeti], [adj]
-      const m = line.match(/^(.*?) = (.*?)(?:\s*\[([^\]]+)\])?$/);
-      if (!m) throw new SourceError(`line ${n}: expected "word = meaning [pos gender]"`);
-      const [, left, en, tags] = m;
-      if (en.includes('[')) throw new SourceError(`line ${n}: put the [part of speech] at the end of the line`);
-      // "šumu ~ šuma = forest (object)" is another form of a word already in the vocabulary.
-      const [word, base] = left.split(' ~ ').map((x) => x.trim());
-      const key = glossKey(word);
-      const entry: Unit['glossary'][string] = { en };
-      if (base && tags) throw new SourceError(`line ${n}: a form (~) takes its part of speech from "${base}"`);
-      if (base) entry.vocab = vocabId(base);
-      if (tags) {
-        const [pos, ...rest] = tags.trim().split(/\s+/);
-        if (!POS[pos]) throw new SourceError(`line ${n}: unknown part of speech "${pos}"`);
-        let lemma = word;
-        let gender: VocabEntry['gender'];
-        let aspect: VocabEntry['aspect'];
-        const lemmaParts: string[] = [];
-        for (const t of rest) {
-          if (t === 'm' || t === 'f' || t === 'n') gender = t;
-          else if (t === 'impf') aspect = 'imperfective';
-          else if (t === 'pf') aspect = 'perfective';
-          else lemmaParts.push(t);
-        }
-        if (lemmaParts.length) lemma = lemmaParts.join(' ');
-        const vid = vocabId(lemma);
-        entry.vocab = vid;
-        const v: VocabEntry = { id: vid, lemma, english: en.replace(/\s*\(.*?\)\s*/g, ' ').trim() || en, pos: POS[pos], unit: id as Unit['id'], reviewed: reviewed() };
-        if (gender) v.gender = gender;
-        if (aspect) v.aspect = aspect;
-        vocab.push(v);
-      }
-      glossary[key] = entry;
+      addWord(line, n);
+      return;
+    }
+
+    if (section === 'extra') {
+      // "word = meaning [pos] | Sentence. = Translation. | form = meaning; form ~ other = meaning"
+      const [head, sentence, forms, more] = line.split(' | ').map((x) => x.trim());
+      if (!sentence || more) throw new SourceError(`line ${n}: expected "word = meaning [pos] | Sentence. = Translation."`);
+      const left = head.split(' = ')[0].split(' ~ ');
+      const word = left[0].trim();
+      const key = addWord(head, n);
+      extraKeys.add(key);
+      const lemma = vocab.find((v) => v.id === glossary[key].vocab)?.lemma ?? left[1]?.trim();
+      for (const f of split(forms ?? '', ';')) extraKeys.add(addWord(f, n, lemma));
+      const [sr, en] = pair(sentence, n);
+      extras[extras.length - 1].words.push({ word, meaning: shortMeaning(glossary[key].en), sentence: { sr: split(sr, '||'), en: split(en, ' / ') } });
       return;
     }
 
@@ -432,9 +471,9 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
           const words = Object.entries(glossary).filter(([k]) => !k.includes(' '));
           pairs = shuffle(words, seeded(id + (lesson?.id ?? '')))
             .slice(0, 5)
-            .map(([k, g]) => [k, g.en.replace(/\s*\(.*?\)/g, '').split(/[;,]/)[0].trim()]);
+            .map(([k, g]) => [written(k), g.en.replace(/\s*\(.*?\)/g, '').split(/[;,]/)[0].trim()]);
         } else {
-          pairs = split(rest, ';').map((p) => pair(p, n));
+          pairs = split(rest, ';').map((p) => pair(p, n)).map(([sr, en]) => [written(sr), en]);
         }
         add({ ...base(), type: 'match', pairs });
         return;
@@ -461,6 +500,22 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
 
   splitLongLessons(id, lessons);
 
+  // Word lessons go before the unit's last lesson and take the next free numbers, so the
+  // ids of the other lessons (and the progress saved under them) never change.
+  for (const { title, line, words } of extras) {
+    if (words.length < 3 || words.length > 6) throw new SourceError(`line ${line}: an extra lesson has 3 to 6 words, not ${words.length}`);
+    const extra: Lesson = { id: `${id}-l${lessons.length + 1}`, title, kind: 'parts', reviewed: reviewed(), exercises: [] };
+    lesson = extra;
+    const pool = extras.flatMap((e) => e.words.map((w) => w.sentence));
+    const pairs = words.map((w): [string, string] => [w.word, w.meaning]);
+    if (new Set(pairs.map((p) => p[1])).size < pairs.length) throw new SourceError(`line ${line}: two words with the same meaning in one lesson`);
+    add({ ...base(), type: 'match', pairs });
+    // Each sentence comes twice, first to understand and later to build or write down.
+    words.forEach((w, i) => add(sentenceExercise(w.sentence, i % 2 ? 'pick' : 'tiles-en', pool)));
+    words.forEach((w, i) => add(sentenceExercise(w.sentence, i % 2 ? 'tiles' : 'listen', pool)));
+    lessons.splice(lessons.length - 1, 0, extra);
+  }
+
   const unit: Unit = {
     id: id as Unit['id'],
     level: (meta.level ?? id.slice(0, 2)) as Unit['level'],
@@ -475,5 +530,5 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
     lessons,
   };
   if (story) unit.checkpoint = { title: (story as Lesson).title, exercises: (story as Lesson).exercises };
-  return { unit, vocab };
+  return { unit, vocab, extraKeys };
 }

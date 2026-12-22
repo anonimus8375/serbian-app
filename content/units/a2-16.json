@@ -84,6 +84,58 @@
   "valjda": {
    "en": "I suppose, hopefully",
    "vocab": "valjda"
+  },
+  "pripremati": {
+   "en": "to prepare",
+   "vocab": "pripremati"
+  },
+  "pripremamo": {
+   "en": "we prepare",
+   "vocab": "pripremati"
+  },
+  "žurku": {
+   "en": "party (as object)",
+   "vocab": "zurka"
+  },
+  "pripremiti": {
+   "en": "to prepare (finish)",
+   "vocab": "pripremiti"
+  },
+  "pripremiću": {
+   "en": "I'll prepare",
+   "vocab": "pripremiti"
+  },
+  "priprema": {
+   "en": "preparation",
+   "vocab": "priprema"
+  },
+  "organizovati": {
+   "en": "to organise",
+   "vocab": "organizovati"
+  },
+  "snaći se": {
+   "en": "to manage, to find one's way",
+   "vocab": "snaci-se"
+  },
+  "snaći": {
+   "en": "to manage (with “se”)",
+   "vocab": "snaci-se"
+  },
+  "pobrinuti se": {
+   "en": "to take care of",
+   "vocab": "pobrinuti-se"
+  },
+  "pobrinuti": {
+   "en": "to take care of (with “se”)",
+   "vocab": "pobrinuti-se"
+  },
+  "čekirati": {
+   "en": "to check in",
+   "vocab": "cekirati"
+  },
+  "čekiram": {
+   "en": "I check in",
+   "vocab": "cekirati"
   }
  },
  "glossaryEn": {
@@ -1251,6 +1303,233 @@
       "Biće super.",
       "Radićeš u subotu?"
      ]
+    }
+   ]
+  },
+  {
+   "id": "a2-16-l10",
+   "title": "Getting ready",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pripremati",
+       "to prepare"
+      ],
+      [
+       "pripremiti",
+       "to prepare (finish)"
+      ],
+      [
+       "priprema",
+       "preparation"
+      ],
+      [
+       "organizovati",
+       "to organise"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Već pripremamo žurku.",
+     "accepted": [
+      "We're already preparing the party."
+     ],
+     "distractors": [
+      "we",
+      "with"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pripremiću sve za večeru.",
+     "translation": "I'll get everything ready for dinner.",
+     "answer": "pick",
+     "options": [
+      "Već pripremamo žurku.",
+      "Dobra priprema je sve.",
+      "Pripremiću sve za večeru."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dobra priprema je sve.",
+     "accepted": [
+      "Good preparation is everything."
+     ],
+     "distractors": [
+      "sleep",
+      "watch"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ja ću organizovati žurku.",
+     "translation": "I'll organise the party.",
+     "answer": "pick",
+     "options": [
+      "Hoću da čekiram kartu.",
+      "Ja ću organizovati žurku.",
+      "Ja ću se pobrinuti za poklon."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Već pripremamo žurku.",
+     "translation": "We're already preparing the party.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'll get everything ready for dinner.",
+     "accepted": [
+      "Pripremiću sve za večeru."
+     ],
+     "distractors": [
+      "rekla",
+      "izgledaš"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dobra priprema je sve.",
+     "translation": "Good preparation is everything.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'll organise the party.",
+     "accepted": [
+      "Ja ću organizovati žurku."
+     ],
+     "distractors": [
+      "dodajte",
+      "na"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-16-l11",
+   "title": "I'll manage",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "snaći se",
+       "to manage, to find one's way"
+      ],
+      [
+       "pobrinuti se",
+       "to take care of"
+      ],
+      [
+       "čekirati",
+       "to check in"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne brini, snaći ću se.",
+     "accepted": [
+      "Don't worry, I'll manage."
+     ],
+     "distractors": [
+      "kitchen",
+      "tomorrow"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ja ću se pobrinuti za poklon.",
+     "translation": "I'll take care of the present.",
+     "answer": "pick",
+     "options": [
+      "Ja ću organizovati žurku.",
+      "Ja ću se pobrinuti za poklon.",
+      "Dobra priprema je sve."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoću da čekiram kartu.",
+     "accepted": [
+      "I want to check in my ticket."
+     ],
+     "distractors": [
+      "late",
+      "bye"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne brini, snaći ću se.",
+     "translation": "Don't worry, I'll manage.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'll take care of the present.",
+     "accepted": [
+      "Ja ću se pobrinuti za poklon."
+     ],
+     "distractors": [
+      "koštaju",
+      "tačno"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću da čekiram kartu.",
+     "translation": "I want to check in my ticket.",
+     "answer": "type"
     }
    ]
   },

@@ -122,6 +122,46 @@
   "prodavnicu": {
    "en": "shop (object; where to): idem u prodavnicu",
    "vocab": "prodavnica"
+  },
+  "tepsija": {
+   "en": "baking tray",
+   "vocab": "tepsija"
+  },
+  "u tepsiji": {
+   "en": "in the baking tray",
+   "vocab": "tepsija"
+  },
+  "mikrotalasna": {
+   "en": "microwave",
+   "vocab": "mikrotalasna"
+  },
+  "mikrotalasnu": {
+   "en": "microwave (as object)",
+   "vocab": "mikrotalasna"
+  },
+  "ormarić": {
+   "en": "small cupboard",
+   "vocab": "ormaric"
+  },
+  "u ormariću": {
+   "en": "in the small cupboard",
+   "vocab": "ormaric"
+  },
+  "fotelja": {
+   "en": "armchair",
+   "vocab": "fotelja"
+  },
+  "u fotelji": {
+   "en": "in the armchair",
+   "vocab": "fotelja"
+  },
+  "ćilim": {
+   "en": "woven rug",
+   "vocab": "cilim"
+  },
+  "vešalica": {
+   "en": "hanger",
+   "vocab": "vesalica"
   }
  },
  "glossaryEn": {
@@ -1309,6 +1349,194 @@
       "Ko pere sudove danas?",
       "Stolica je na terasi.",
       "Gde je moj ključ?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-35-l10",
+   "title": "In the cupboard",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "tepsija",
+       "baking tray"
+      ],
+      [
+       "mikrotalasna",
+       "microwave"
+      ],
+      [
+       "ormarić",
+       "small cupboard"
+      ],
+      [
+       "fotelja",
+       "armchair"
+      ],
+      [
+       "ćilim",
+       "woven rug"
+      ],
+      [
+       "vešalica",
+       "hanger"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Burek je u tepsiji.",
+     "accepted": [
+      "The burek is in the baking tray."
+     ],
+     "distractors": [
+      "to",
+      "key"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemamo mikrotalasnu.",
+     "translation": "We don't have a microwave.",
+     "answer": "pick",
+     "options": [
+      "Nemamo mikrotalasnu.",
+      "Mačka spava u fotelji.",
+      "Šećer je u ormariću."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Šećer je u ormariću.",
+     "accepted": [
+      "The sugar is in the cupboard.",
+      "The sugar is in the small cupboard."
+     ],
+     "distractors": [
+      "table",
+      "balcony"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mačka spava u fotelji.",
+     "translation": "The cat is sleeping in the armchair.",
+     "answer": "pick",
+     "options": [
+      "Treba mi vešalica.",
+      "Nemamo mikrotalasnu.",
+      "Mačka spava u fotelji."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovaj ćilim je star.",
+     "accepted": [
+      "This rug is old.",
+      "This woven rug is old."
+     ],
+     "distractors": [
+      "here",
+      "door"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba mi vešalica.",
+     "translation": "I need a hanger.",
+     "answer": "pick",
+     "options": [
+      "Mačka spava u fotelji.",
+      "Burek je u tepsiji.",
+      "Treba mi vešalica."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Burek je u tepsiji.",
+     "translation": "The burek is in the baking tray.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We don't have a microwave.",
+     "accepted": [
+      "Nemamo mikrotalasnu."
+     ],
+     "distractors": [
+      "samo",
+      "sata"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šećer je u ormariću.",
+     "translation": "The sugar is in the cupboard.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The cat is sleeping in the armchair.",
+     "accepted": [
+      "Mačka spava u fotelji."
+     ],
+     "distractors": [
+      "častim",
+      "mali"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj ćilim je star.",
+     "translation": "This rug is old.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I need a hanger.",
+     "accepted": [
+      "Treba mi vešalica."
+     ],
+     "distractors": [
+      "planove",
+      "zauzeta"
      ]
     }
    ]

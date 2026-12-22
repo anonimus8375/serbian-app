@@ -160,6 +160,98 @@
   },
   "srpsku": {
    "en": "Serbian (feminine, as object)"
+  },
+  "prestonica": {
+   "en": "capital",
+   "vocab": "prestonica"
+  },
+  "zastava": {
+   "en": "flag",
+   "vocab": "zastava"
+  },
+  "himna": {
+   "en": "anthem",
+   "vocab": "himna"
+  },
+  "čujemo": {
+   "en": "we hear",
+   "vocab": "cuti"
+  },
+  "himnu": {
+   "en": "anthem (as object)",
+   "vocab": "himna"
+  },
+  "stanovnik": {
+   "en": "inhabitant",
+   "vocab": "stanovnik"
+  },
+  "stanovnika": {
+   "en": "of inhabitants",
+   "vocab": "stanovnik"
+  },
+  "zvaničan": {
+   "en": "official",
+   "vocab": "zvanican"
+  },
+  "zvanični": {
+   "en": "official",
+   "vocab": "zvanican"
+  },
+  "nacionalni": {
+   "en": "national",
+   "vocab": "nacionalni"
+  },
+  "gostoprimstvo": {
+   "en": "hospitality",
+   "vocab": "gostoprimstvo"
+  },
+  "na gostoprimstvu": {
+   "en": "for your hospitality",
+   "vocab": "gostoprimstvo"
+  },
+  "tačnost": {
+   "en": "punctuality",
+   "vocab": "tacnost"
+  },
+  "važna": {
+   "en": "important (feminine)",
+   "vocab": "vazno"
+  },
+  "temperament": {
+   "en": "temperament",
+   "vocab": "temperament"
+  },
+  "mentalitet": {
+   "en": "mentality",
+   "vocab": "mentalitet"
+  },
+  "stereotip": {
+   "en": "stereotype",
+   "vocab": "stereotip"
+  },
+  "tradicionalan": {
+   "en": "traditional",
+   "vocab": "tradicionalan"
+  },
+  "tradicionalna": {
+   "en": "traditional (feminine)",
+   "vocab": "tradicionalan"
+  },
+  "dijalekt": {
+   "en": "dialect",
+   "vocab": "dijalekt"
+  },
+  "ponašanje": {
+   "en": "behaviour",
+   "vocab": "ponasanje"
+  },
+  "ponašati se": {
+   "en": "to behave",
+   "vocab": "ponasati-se"
+  },
+  "ponašaš": {
+   "en": "you behave (with “se”)",
+   "vocab": "ponasati-se"
   }
  },
  "glossaryEn": {
@@ -1639,6 +1731,476 @@
       "Una kuva srpsku hranu.",
       "Ljudi su ovde otvoreni.",
       "Beograd mi je kao druga kuća."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-45-l13",
+   "title": "Flags and capitals",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "prestonica",
+       "capital"
+      ],
+      [
+       "zastava",
+       "flag"
+      ],
+      [
+       "himna",
+       "anthem"
+      ],
+      [
+       "stanovnik",
+       "inhabitant"
+      ],
+      [
+       "zvaničan",
+       "official"
+      ],
+      [
+       "nacionalni",
+       "national"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Beograd je prestonica Srbije.",
+     "accepted": [
+      "Belgrade is the capital of Serbia."
+     ],
+     "distractors": [
+      "special",
+      "life"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Italijanska zastava je zelena, bela i crvena.",
+     "translation": "The Italian flag is green, white and red.",
+     "answer": "pick",
+     "options": [
+      "Moja porodica je tradicionalna.",
+      "Imamo sličan temperament.",
+      "Italijanska zastava je zelena, bela i crvena."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pre utakmice čujemo himnu.",
+     "accepted": [
+      "Before the match we hear the anthem."
+     ],
+     "distractors": [
+      "coffee",
+      "you're"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koliko stanovnika ima Beograd?",
+     "translation": "How many inhabitants does Belgrade have?",
+     "answer": "pick",
+     "options": [
+      "Koliko stanovnika ima Beograd?",
+      "Imamo sličan temperament.",
+      "Pre utakmice čujemo himnu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Srpski je zvanični jezik.",
+     "accepted": [
+      "Serbian is the official language."
+     ],
+     "distractors": [
+      "are",
+      "thank"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je nacionalni praznik.",
+     "translation": "It's a national holiday.",
+     "answer": "pick",
+     "options": [
+      "Italijanska zastava je zelena, bela i crvena.",
+      "Zašto se tako ponašaš?",
+      "To je nacionalni praznik."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Beograd je prestonica Srbije.",
+     "translation": "Belgrade is the capital of Serbia.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The Italian flag is green, white and red.",
+     "accepted": [
+      "Italijanska zastava je zelena, bela i crvena."
+     ],
+     "distractors": [
+      "auto",
+      "budiš"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pre utakmice čujemo himnu.",
+     "translation": "Before the match we hear the anthem.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "How many inhabitants does Belgrade have?",
+     "accepted": [
+      "Koliko stanovnika ima Beograd?"
+     ],
+     "distractors": [
+      "gledaj",
+      "zašto"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Srpski je zvanični jezik.",
+     "translation": "Serbian is the official language.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's a national holiday.",
+     "accepted": [
+      "To je nacionalni praznik."
+     ],
+     "distractors": [
+      "vetar",
+      "tradicionalna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-45-l14",
+   "title": "How people are",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "gostoprimstvo",
+       "hospitality"
+      ],
+      [
+       "tačnost",
+       "punctuality"
+      ],
+      [
+       "temperament",
+       "temperament"
+      ],
+      [
+       "mentalitet",
+       "mentality"
+      ],
+      [
+       "stereotip",
+       "stereotype"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hvala na gostoprimstvu!",
+     "accepted": [
+      "Thank you for your hospitality!"
+     ],
+     "distractors": [
+      "we",
+      "then"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tačnost je ovde važna.",
+     "translation": "Punctuality is important here.",
+     "answer": "pick",
+     "options": [
+      "Beograd je prestonica Srbije.",
+      "Moja porodica je tradicionalna.",
+      "Tačnost je ovde važna."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imamo sličan temperament.",
+     "accepted": [
+      "We have a similar temperament."
+     ],
+     "distractors": [
+      "gives",
+      "serbs"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mentalitet je drugačiji.",
+     "translation": "The mentality is different.",
+     "answer": "pick",
+     "options": [
+      "Mentalitet je drugačiji.",
+      "Hvala na gostoprimstvu!",
+      "Izvini za moje ponašanje."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je samo stereotip.",
+     "accepted": [
+      "That's just a stereotype."
+     ],
+     "distractors": [
+      "then",
+      "this"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hvala na gostoprimstvu!",
+     "translation": "Thank you for your hospitality!",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Punctuality is important here.",
+     "accepted": [
+      "Tačnost je ovde važna."
+     ],
+     "distractors": [
+      "pljeskavica",
+      "engleski"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imamo sličan temperament.",
+     "translation": "We have a similar temperament.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The mentality is different.",
+     "accepted": [
+      "Mentalitet je drugačiji."
+     ],
+     "distractors": [
+      "glavni",
+      "obećavaš"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je samo stereotip.",
+     "translation": "That's just a stereotype.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-45-l15",
+   "title": "Tradition and manners",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "tradicionalan",
+       "traditional"
+      ],
+      [
+       "dijalekt",
+       "dialect"
+      ],
+      [
+       "ponašanje",
+       "behaviour"
+      ],
+      [
+       "ponašati se",
+       "to behave"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moja porodica je tradicionalna.",
+     "accepted": [
+      "My family is traditional."
+     ],
+     "distractors": [
+      "headache",
+      "slowly"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Deda govori dijalekt.",
+     "translation": "Grandpa speaks a dialect.",
+     "answer": "pick",
+     "options": [
+      "Pre utakmice čujemo himnu.",
+      "Deda govori dijalekt.",
+      "Zašto se tako ponašaš?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Izvini za moje ponašanje.",
+     "accepted": [
+      "Sorry for my behaviour."
+     ],
+     "distractors": [
+      "work",
+      "we're"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zašto se tako ponašaš?",
+     "translation": "Why are you behaving like that?",
+     "answer": "pick",
+     "options": [
+      "Pre utakmice čujemo himnu.",
+      "Zašto se tako ponašaš?",
+      "Srpski je zvanični jezik."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja porodica je tradicionalna.",
+     "translation": "My family is traditional.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Grandpa speaks a dialect.",
+     "accepted": [
+      "Deda govori dijalekt."
+     ],
+     "distractors": [
+      "želiš",
+      "dolaziš"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izvini za moje ponašanje.",
+     "translation": "Sorry for my behaviour.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Why are you behaving like that?",
+     "accepted": [
+      "Zašto se tako ponašaš?"
+     ],
+     "distractors": [
+      "prijateljem",
+      "gost"
      ]
     }
    ]

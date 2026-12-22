@@ -104,6 +104,70 @@
   },
   "nađeš": {
    "en": "(that) you find"
+  },
+  "obuti se": {
+   "en": "to put one's shoes on",
+   "vocab": "obuti-se"
+  },
+  "obuj": {
+   "en": "put on (shoes, with “se”)",
+   "vocab": "obuti-se"
+  },
+  "izuti se": {
+   "en": "to take one's shoes off",
+   "vocab": "izuti-se"
+  },
+  "izuj": {
+   "en": "take off (shoes, with “se”)",
+   "vocab": "izuti-se"
+  },
+  "zakopčati": {
+   "en": "to button up",
+   "vocab": "zakopcati"
+  },
+  "zakopčaj": {
+   "en": "button up",
+   "vocab": "zakopcati"
+  },
+  "otkopčati": {
+   "en": "to undo",
+   "vocab": "otkopcati"
+  },
+  "otkopčaj": {
+   "en": "undo",
+   "vocab": "otkopcati"
+  },
+  "svući se": {
+   "en": "to get undressed",
+   "vocab": "svuci-se"
+  },
+  "svuci": {
+   "en": "get undressed (with “se”)",
+   "vocab": "svuci-se"
+  },
+  "skloniti": {
+   "en": "to move away, to put away",
+   "vocab": "skloniti"
+  },
+  "skloni": {
+   "en": "put away",
+   "vocab": "skloniti"
+  },
+  "dohvatiti": {
+   "en": "to reach, to pass",
+   "vocab": "dohvatiti"
+  },
+  "dohvati": {
+   "en": "pass",
+   "vocab": "dohvatiti"
+  },
+  "požurivati": {
+   "en": "to hurry (somebody)",
+   "vocab": "pozurivati"
+  },
+  "požuruješ": {
+   "en": "you hurry",
+   "vocab": "pozurivati"
   }
  },
  "glossaryEn": {
@@ -425,7 +489,7 @@
       "Daj mi to!"
      ],
      "distractors": [
-      "grčku",
+      "Grčku",
       "red"
      ],
      "grammar": "irregular-imp"
@@ -1366,6 +1430,259 @@
       "Dođi ovamo!",
       "Gde da stavim kofer?"
      ]
+    }
+   ]
+  },
+  {
+   "id": "a2-31-l11",
+   "title": "Coats and shoes",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "obuti se",
+       "to put one's shoes on"
+      ],
+      [
+       "izuti se",
+       "to take one's shoes off"
+      ],
+      [
+       "zakopčati",
+       "to button up"
+      ],
+      [
+       "otkopčati",
+       "to undo"
+      ],
+      [
+       "svući se",
+       "to get undressed"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Obuj se, kasnimo!",
+     "accepted": [
+      "Put your shoes on, we're late!"
+     ],
+     "distractors": [
+      "it",
+      "careful"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izuj se, molim te.",
+     "translation": "Take your shoes off, please.",
+     "answer": "pick",
+     "options": [
+      "Nemoj da me požuruješ!",
+      "Otkopčaj kaput.",
+      "Izuj se, molim te."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zakopčaj jaknu, hladno je!",
+     "accepted": [
+      "Button up your jacket, it's cold!"
+     ],
+     "distractors": [
+      "suitcase",
+      "coffee"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Otkopčaj kaput.",
+     "translation": "Undo your coat.",
+     "answer": "pick",
+     "options": [
+      "Skloni telefon, jedemo!",
+      "Zakopčaj jaknu, hladno je!",
+      "Otkopčaj kaput."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Svuci se i idi da spavaš.",
+     "accepted": [
+      "Get undressed and go to sleep."
+     ],
+     "distractors": [
+      "you're",
+      "up"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Obuj se, kasnimo!",
+     "translation": "Put your shoes on, we're late!",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Take your shoes off, please.",
+     "accepted": [
+      "Izuj se, molim te."
+     ],
+     "distractors": [
+      "verovatno",
+      "jaja"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zakopčaj jaknu, hladno je!",
+     "translation": "Button up your jacket, it's cold!",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Undo your coat.",
+     "accepted": [
+      "Otkopčaj kaput."
+     ],
+     "distractors": [
+      "obuj",
+      "gledam"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Svuci se i idi da spavaš.",
+     "translation": "Get undressed and go to sleep.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-31-l12",
+   "title": "Move it, pass it",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "skloniti",
+       "to move away, to put away"
+      ],
+      [
+       "dohvatiti",
+       "to reach, to pass"
+      ],
+      [
+       "požurivati",
+       "to hurry (somebody)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Skloni telefon, jedemo!",
+     "accepted": [
+      "Put your phone away, we're eating!"
+     ],
+     "distractors": [
+      "car",
+      "find"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dohvati mi so.",
+     "translation": "Pass me the salt.",
+     "answer": "pick",
+     "options": [
+      "Dohvati mi so.",
+      "Zakopčaj jaknu, hladno je!",
+      "Nemoj da me požuruješ!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemoj da me požuruješ!",
+     "accepted": [
+      "Don't hurry me!"
+     ],
+     "distractors": [
+      "when",
+      "leaves"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Skloni telefon, jedemo!",
+     "translation": "Put your phone away, we're eating!",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Pass me the salt.",
+     "accepted": [
+      "Dohvati mi so."
+     ],
+     "distractors": [
+      "letovanje",
+      "četvrt"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemoj da me požuruješ!",
+     "translation": "Don't hurry me!",
+     "answer": "type"
     }
    ]
   },

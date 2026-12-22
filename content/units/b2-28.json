@@ -196,6 +196,102 @@
   "gluposti": {
    "en": "nonsense, rubbish",
    "vocab": "glupost"
+  },
+  "pohvala": {
+   "en": "praise",
+   "vocab": "pohvala"
+  },
+  "na pohvali": {
+   "en": "for the praise",
+   "vocab": "pohvala"
+  },
+  "pohvaliti": {
+   "en": "to praise",
+   "vocab": "pohvaliti"
+  },
+  "pohvalila": {
+   "en": "praised (woman)",
+   "vocab": "pohvaliti"
+  },
+  "zaslužiti": {
+   "en": "to deserve",
+   "vocab": "zasluziti"
+  },
+  "zaslužila": {
+   "en": "deserved (woman)",
+   "vocab": "zasluziti"
+  },
+  "zasluga": {
+   "en": "credit, merit",
+   "vocab": "zasluga"
+  },
+  "vrlina": {
+   "en": "virtue",
+   "vocab": "vrlina"
+  },
+  "talenat": {
+   "en": "talent",
+   "vocab": "talenat"
+  },
+  "talentovan": {
+   "en": "talented",
+   "vocab": "talentovan"
+  },
+  "talentovana": {
+   "en": "talented (feminine)",
+   "vocab": "talentovan"
+  },
+  "dar": {
+   "en": "gift",
+   "vocab": "dar"
+  },
+  "genije": {
+   "en": "genius",
+   "vocab": "genije"
+  },
+  "genijalan": {
+   "en": "brilliant",
+   "vocab": "genijalan"
+  },
+  "genijalnu": {
+   "en": "brilliant (feminine, as object)",
+   "vocab": "genijalan"
+  },
+  "vešt": {
+   "en": "skilled",
+   "vocab": "vest"
+  },
+  "sa alatom": {
+   "en": "with tools",
+   "vocab": "vest"
+  },
+  "hvalisavac": {
+   "en": "show-off",
+   "vocab": "hvalisavac"
+  },
+  "hvalisati se": {
+   "en": "to boast",
+   "vocab": "hvalisati-se"
+  },
+  "hvališe": {
+   "en": "boasts (with “se”)",
+   "vocab": "hvalisati-se"
+  },
+  "zavideti": {
+   "en": "to envy",
+   "vocab": "zavideti"
+  },
+  "zavidim": {
+   "en": "I envy",
+   "vocab": "zavideti"
+  },
+  "na strpljenju": {
+   "en": "for your patience",
+   "vocab": "zavideti"
+  },
+  "izuzetno": {
+   "en": "exceptionally",
+   "vocab": "izuzetno"
   }
  },
  "glossaryEn": {
@@ -1676,6 +1772,476 @@
      "text": "Ne lupaj, nije bilo tako.",
      "translation": "Don't talk rubbish, it wasn't like that.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-28-l12",
+   "title": "Well done!",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pohvala",
+       "praise"
+      ],
+      [
+       "pohvaliti",
+       "to praise"
+      ],
+      [
+       "zaslužiti",
+       "to deserve"
+      ],
+      [
+       "zasluga",
+       "credit, merit"
+      ],
+      [
+       "vrlina",
+       "virtue"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hvala na pohvali!",
+     "accepted": [
+      "Thanks for the compliment!"
+     ],
+     "distractors": [
+      "doesn't",
+      "on"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šefica me je pohvalila.",
+     "translation": "My boss praised me.",
+     "answer": "pick",
+     "options": [
+      "Šefica me je pohvalila.",
+      "Ti si baš talentovana.",
+      "Imam genijalnu ideju!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zaslužila si odmor.",
+     "accepted": [
+      "You deserve a rest."
+     ],
+     "distractors": [
+      "compliment",
+      "dough"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je tvoja zasluga.",
+     "translation": "The credit is yours.",
+     "answer": "pick",
+     "options": [
+      "To je tvoja zasluga.",
+      "Ti si genije!",
+      "To je pravi dar."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Strpljenje je vrlina.",
+     "accepted": [
+      "Patience is a virtue."
+     ],
+     "distractors": [
+      "dress",
+      "was"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hvala na pohvali!",
+     "translation": "Thanks for the compliment!",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My boss praised me.",
+     "accepted": [
+      "Šefica me je pohvalila."
+     ],
+     "distractors": [
+      "pokušati",
+      "jajima"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zaslužila si odmor.",
+     "translation": "You deserve a rest.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The credit is yours.",
+     "accepted": [
+      "To je tvoja zasluga."
+     ],
+     "distractors": [
+      "kupamo",
+      "mrvica"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Strpljenje je vrlina.",
+     "translation": "Patience is a virtue.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-28-l13",
+   "title": "Talent",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "talenat",
+       "talent"
+      ],
+      [
+       "talentovan",
+       "talented"
+      ],
+      [
+       "dar",
+       "gift"
+      ],
+      [
+       "genije",
+       "genius"
+      ],
+      [
+       "genijalan",
+       "brilliant"
+      ],
+      [
+       "vešt",
+       "skilled"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ima talenat za jezike.",
+     "accepted": [
+      "She has a talent for languages."
+     ],
+     "distractors": [
+      "nenad",
+      "like"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ti si baš talentovana.",
+     "translation": "You're really talented.",
+     "answer": "pick",
+     "options": [
+      "Ti si baš talentovana.",
+      "Ima talenat za jezike.",
+      "Šefica me je pohvalila."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je pravi dar.",
+     "accepted": [
+      "That's a real gift."
+     ],
+     "distractors": [
+      "ever",
+      "well"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ti si genije!",
+     "translation": "You're a genius!",
+     "answer": "pick",
+     "options": [
+      "On je običan hvalisavac.",
+      "Ti si genije!",
+      "Strpljenje je vrlina."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imam genijalnu ideju!",
+     "accepted": [
+      "I have a brilliant idea!"
+     ],
+     "distractors": [
+      "grow",
+      "nothing"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zoran je vešt sa alatom.",
+     "translation": "Zoran is skilled with tools.",
+     "answer": "pick",
+     "options": [
+      "Zoran je vešt sa alatom.",
+      "Stalno se hvališe.",
+      "Hvala na pohvali!"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ima talenat za jezike.",
+     "translation": "She has a talent for languages.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You're really talented.",
+     "accepted": [
+      "Ti si baš talentovana."
+     ],
+     "distractors": [
+      "papuče",
+      "školi"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je pravi dar.",
+     "translation": "That's a real gift.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You're a genius!",
+     "accepted": [
+      "Ti si genije!"
+     ],
+     "distractors": [
+      "molbu",
+      "drama"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam genijalnu ideju!",
+     "translation": "I have a brilliant idea!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Zoran is skilled with tools.",
+     "accepted": [
+      "Zoran je vešt sa alatom."
+     ],
+     "distractors": [
+      "nov",
+      "preporučujem"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-28-l14",
+   "title": "Show-offs",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "hvalisavac",
+       "show-off"
+      ],
+      [
+       "hvalisati se",
+       "to boast"
+      ],
+      [
+       "zavideti",
+       "to envy"
+      ],
+      [
+       "izuzetno",
+       "exceptionally"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "On je običan hvalisavac.",
+     "accepted": [
+      "He's just a show-off."
+     ],
+     "distractors": [
+      "judges",
+      "dog's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stalno se hvališe.",
+     "translation": "He's always boasting.",
+     "answer": "pick",
+     "options": [
+      "Stalno se hvališe.",
+      "Imam genijalnu ideju!",
+      "Zoran je vešt sa alatom."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zavidim ti na strpljenju.",
+     "accepted": [
+      "I envy your patience."
+     ],
+     "distractors": [
+      "pies",
+      "anything"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izuzetno sam ponosna na tebe.",
+     "translation": "I'm exceptionally proud of you.",
+     "answer": "pick",
+     "options": [
+      "Zavidim ti na strpljenju.",
+      "Izuzetno sam ponosna na tebe.",
+      "Ti si baš talentovana."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "On je običan hvalisavac.",
+     "translation": "He's just a show-off.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He's always boasting.",
+     "accepted": [
+      "Stalno se hvališe."
+     ],
+     "distractors": [
+      "obaveza",
+      "ići"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zavidim ti na strpljenju.",
+     "translation": "I envy your patience.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm exceptionally proud of you.",
+     "accepted": [
+      "Izuzetno sam ponosna na tebe."
+     ],
+     "distractors": [
+      "prati",
+      "časti"
+     ]
     }
    ]
   },

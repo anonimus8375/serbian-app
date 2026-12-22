@@ -106,6 +106,30 @@
   },
   "po": {
    "en": "for (to fetch: idem po hleb = I'm going for bread); around (po gradu)"
+  },
+  "jutarnji": {
+   "en": "morning (adj)",
+   "vocab": "jutarnji"
+  },
+  "večernji": {
+   "en": "evening (adj)",
+   "vocab": "vecernji"
+  },
+  "noćni": {
+   "en": "night (adj)",
+   "vocab": "nocni"
+  },
+  "pešačiti": {
+   "en": "to walk (a distance)",
+   "vocab": "pesaciti"
+  },
+  "pešačim": {
+   "en": "I walk",
+   "vocab": "pesaciti"
+  },
+  "rastojanje": {
+   "en": "distance",
+   "vocab": "rastojanje"
   }
  },
  "glossaryEn": {
@@ -1310,6 +1334,161 @@
       "Pre ručka popijem kafu.",
       "Idemo u šetnju?"
      ]
+    }
+   ]
+  },
+  {
+   "id": "a2-10-l10",
+   "title": "Morning, evening, night",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "jutarnji",
+       "morning (adj)"
+      ],
+      [
+       "večernji",
+       "evening (adj)"
+      ],
+      [
+       "noćni",
+       "night (adj)"
+      ],
+      [
+       "pešačiti",
+       "to walk (a distance)"
+      ],
+      [
+       "rastojanje",
+       "distance"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moj jutarnji autobus kasni.",
+     "accepted": [
+      "My morning bus is late."
+     ],
+     "distractors": [
+      "dinner",
+      "bread"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ima li večernji voz?",
+     "translation": "Is there an evening train?",
+     "answer": "pick",
+     "options": [
+      "Moj jutarnji autobus kasni.",
+      "Noćni autobus ide do centra.",
+      "Ima li večernji voz?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Noćni autobus ide do centra.",
+     "accepted": [
+      "The night bus goes to the centre."
+     ],
+     "distractors": [
+      "were",
+      "hundred"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Od kuće do posla pešačim.",
+     "translation": "I walk from home to work.",
+     "answer": "pick",
+     "options": [
+      "Ima li večernji voz?",
+      "Rastojanje od stana do posla nije veliko.",
+      "Od kuće do posla pešačim."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Rastojanje od stana do posla nije veliko.",
+     "accepted": [
+      "The distance from the flat to work isn't great."
+     ],
+     "distractors": [
+      "except",
+      "that's"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj jutarnji autobus kasni.",
+     "translation": "My morning bus is late.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Is there an evening train?",
+     "accepted": [
+      "Ima li večernji voz?"
+     ],
+     "distractors": [
+      "duga",
+      "nedelja"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Noćni autobus ide do centra.",
+     "translation": "The night bus goes to the centre.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I walk from home to work.",
+     "accepted": [
+      "Od kuće do posla pešačim."
+     ],
+     "distractors": [
+      "muž",
+      "konobar"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Rastojanje od stana do posla nije veliko.",
+     "translation": "The distance from the flat to work isn't great.",
+     "answer": "type"
     }
    ]
   },

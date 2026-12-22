@@ -261,6 +261,42 @@
   "bacila": {
    "en": "threw (away) (woman)",
    "vocab": "baciti"
+  },
+  "iluzija": {
+   "en": "illusion",
+   "vocab": "iluzija"
+  },
+  "razočarati": {
+   "en": "to disappoint",
+   "vocab": "razocarati"
+  },
+  "razočaraš": {
+   "en": "you disappoint",
+   "vocab": "razocarati"
+  },
+  "razočaranje": {
+   "en": "disappointment",
+   "vocab": "razocaranje"
+  },
+  "nedostupan": {
+   "en": "unavailable",
+   "vocab": "nedostupan"
+  },
+  "mećava": {
+   "en": "blizzard",
+   "vocab": "mecava"
+  },
+  "grudva": {
+   "en": "snowball",
+   "vocab": "grudva"
+  },
+  "grudvati se": {
+   "en": "to have a snowball fight",
+   "vocab": "grudvati-se"
+  },
+  "grudvamo": {
+   "en": "we throw snowballs (with “se”)",
+   "vocab": "grudvati-se"
   }
  },
  "glossaryEn": {
@@ -861,7 +897,7 @@
       "Žao mi je što te nisam poslušao."
      ],
      "distractors": [
-      "dunav",
+      "Dunav",
       "smejali"
      ],
      "grammar": "pity-that"
@@ -1566,6 +1602,233 @@
    ]
   },
   {
+   "id": "b2-10-l11",
+   "title": "Expectations",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "iluzija",
+       "illusion"
+      ],
+      [
+       "razočarati",
+       "to disappoint"
+      ],
+      [
+       "razočaranje",
+       "disappointment"
+      ],
+      [
+       "nedostupan",
+       "unavailable"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je samo iluzija.",
+     "accepted": [
+      "It's just an illusion."
+     ],
+     "distractors": [
+      "win",
+      "missed"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemoj da me razočaraš.",
+     "translation": "Don't disappoint me.",
+     "answer": "pick",
+     "options": [
+      "Film je bio veliko razočaranje.",
+      "Nemoj da me razočaraš.",
+      "Hajde da se grudvamo!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Film je bio veliko razočaranje.",
+     "accepted": [
+      "The film was a big disappointment."
+     ],
+     "distractors": [
+      "forget",
+      "said"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Broj je trenutno nedostupan.",
+     "translation": "The number is currently unavailable.",
+     "answer": "pick",
+     "options": [
+      "To je samo iluzija.",
+      "Broj je trenutno nedostupan.",
+      "Pogodila me je grudva!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je samo iluzija.",
+     "translation": "It's just an illusion.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Don't disappoint me.",
+     "accepted": [
+      "Nemoj da me razočaraš."
+     ],
+     "distractors": [
+      "liturgiju",
+      "prognoze"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Film je bio veliko razočaranje.",
+     "translation": "The film was a big disappointment.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The number is currently unavailable.",
+     "accepted": [
+      "Broj je trenutno nedostupan."
+     ],
+     "distractors": [
+      "probajte",
+      "izgledala"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-10-l12",
+   "title": "Snow day",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "mećava",
+       "blizzard"
+      ],
+      [
+       "grudva",
+       "snowball"
+      ],
+      [
+       "grudvati se",
+       "to have a snowball fight"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Napolju je prava mećava.",
+     "accepted": [
+      "There's a real blizzard outside."
+     ],
+     "distractors": [
+      "this",
+      "his"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pogodila me je grudva!",
+     "translation": "A snowball hit me!",
+     "answer": "pick",
+     "options": [
+      "Hajde da se grudvamo!",
+      "Film je bio veliko razočaranje.",
+      "Pogodila me je grudva!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hajde da se grudvamo!",
+     "accepted": [
+      "Let's have a snowball fight!"
+     ],
+     "distractors": [
+      "that",
+      "calm"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Napolju je prava mećava.",
+     "translation": "There's a real blizzard outside.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "A snowball hit me!",
+     "accepted": [
+      "Pogodila me je grudva!"
+     ],
+     "distractors": [
+      "predomislio",
+      "stresa"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hajde da se grudvamo!",
+     "translation": "Let's have a snowball fight!",
+     "answer": "type"
+    }
+   ]
+  },
+  {
    "id": "b2-10-l8",
    "title": "Your turn: the album",
    "kind": "your-turn",
@@ -1947,8 +2210,8 @@
      "Uzmi mu broj telefona!"
     ],
     "distractors": [
-     "umro",
-     "odustaj"
+     "izmislio",
+     "uslugu"
     ]
    },
    {

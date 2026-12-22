@@ -115,6 +115,66 @@
   },
   "još malo": {
    "en": "a little more"
+  },
+  "punjene paprike": {
+   "en": "stuffed peppers",
+   "vocab": "punjene-paprike"
+  },
+  "prebranac": {
+   "en": "baked beans",
+   "vocab": "prebranac"
+  },
+  "kobasica": {
+   "en": "sausage",
+   "vocab": "kobasica"
+  },
+  "slanina": {
+   "en": "bacon",
+   "vocab": "slanina"
+  },
+  "proja": {
+   "en": "cornbread",
+   "vocab": "proja"
+  },
+  "lepinja": {
+   "en": "flatbread",
+   "vocab": "lepinja"
+  },
+  "kifla": {
+   "en": "crescent roll",
+   "vocab": "kifla"
+  },
+  "kiflu": {
+   "en": "crescent roll (as object)",
+   "vocab": "kifla"
+  },
+  "đevrek": {
+   "en": "bagel-like ring",
+   "vocab": "djevrek"
+  },
+  "krofna": {
+   "en": "doughnut",
+   "vocab": "krofna"
+  },
+  "krofnu": {
+   "en": "doughnut (as object)",
+   "vocab": "krofna"
+  },
+  "baklava": {
+   "en": "baklava",
+   "vocab": "baklava"
+  },
+  "slatka": {
+   "en": "sweet (feminine)",
+   "vocab": "slatko"
+  },
+  "kriška": {
+   "en": "slice",
+   "vocab": "kriska"
+  },
+  "hleba": {
+   "en": "of bread",
+   "vocab": "hleb"
   }
  },
  "glossaryEn": {
@@ -1237,6 +1297,350 @@
       "bit",
       "no"
      ]
+    }
+   ]
+  },
+  {
+   "id": "a1-20-l10",
+   "title": "On the plate",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "punjene paprike",
+       "stuffed peppers"
+      ],
+      [
+       "prebranac",
+       "baked beans"
+      ],
+      [
+       "kobasica",
+       "sausage"
+      ],
+      [
+       "slanina",
+       "bacon"
+      ],
+      [
+       "proja",
+       "cornbread"
+      ],
+      [
+       "lepinja",
+       "flatbread"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Obožavam punjene paprike!",
+     "accepted": [
+      "I love stuffed peppers!",
+      "I adore stuffed peppers!"
+     ],
+     "distractors": [
+      "cooking",
+      "or"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li je prebranac ljut?",
+     "translation": "Are the baked beans hot?",
+     "answer": "pick",
+     "options": [
+      "Baklava je baš slatka.",
+      "Još jedna kobasica, molim.",
+      "Da li je prebranac ljut?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Još jedna kobasica, molim.",
+     "accepted": [
+      "One more sausage, please.",
+      "Another sausage, please."
+     ],
+     "distractors": [
+      "gibanica",
+      "it"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kobasica ili slanina?",
+     "translation": "Sausage or bacon?",
+     "answer": "pick",
+     "options": [
+      "Kobasica ili slanina?",
+      "Ja ću kiflu i jogurt.",
+      "Jedan đevrek sa sirom, molim."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Proja i kajmak, molim.",
+     "accepted": [
+      "Cornbread and kajmak, please."
+     ],
+     "distractors": [
+      "are",
+      "is"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ćevapi, lepinja i luk, molim.",
+     "translation": "Ćevapi, flatbread and onion, please.",
+     "answer": "pick",
+     "options": [
+      "Ćevapi, lepinja i luk, molim.",
+      "Hoćeš krofnu?",
+      "Da li je prebranac ljut?"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Obožavam punjene paprike!",
+     "translation": "I love stuffed peppers!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Are the baked beans hot?",
+     "accepted": [
+      "Da li je prebranac ljut?"
+     ],
+     "distractors": [
+      "koliko",
+      "dedu"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Još jedna kobasica, molim.",
+     "translation": "One more sausage, please.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Sausage or bacon?",
+     "accepted": [
+      "Kobasica ili slanina?"
+     ],
+     "distractors": [
+      "moji",
+      "majka"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Proja i kajmak, molim.",
+     "translation": "Cornbread and kajmak, please.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Ćevapi, flatbread and onion, please.",
+     "accepted": [
+      "Ćevapi, lepinja i luk, molim."
+     ],
+     "distractors": [
+      "vi",
+      "radi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-20-l11",
+   "title": "From the bakery",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kifla",
+       "crescent roll"
+      ],
+      [
+       "đevrek",
+       "bagel-like ring"
+      ],
+      [
+       "krofna",
+       "doughnut"
+      ],
+      [
+       "baklava",
+       "baklava"
+      ],
+      [
+       "kriška",
+       "slice"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ja ću kiflu i jogurt.",
+     "accepted": [
+      "I'll have a crescent roll and a yoghurt."
+     ],
+     "distractors": [
+      "bit",
+      "good"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Jedan đevrek sa sirom, molim.",
+     "translation": "One đevrek with cheese, please.",
+     "answer": "pick",
+     "options": [
+      "Baklava je baš slatka.",
+      "Proja i kajmak, molim.",
+      "Jedan đevrek sa sirom, molim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoćeš krofnu?",
+     "accepted": [
+      "Do you want a doughnut?"
+     ],
+     "distractors": [
+      "not",
+      "can"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Baklava je baš slatka.",
+     "translation": "The baklava is really sweet.",
+     "answer": "pick",
+     "options": [
+      "Obožavam punjene paprike!",
+      "Ćevapi, lepinja i luk, molim.",
+      "Baklava je baš slatka."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Može još jedna kriška hleba?",
+     "accepted": [
+      "Can I have another slice of bread?",
+      "Can I have one more slice of bread?"
+     ],
+     "distractors": [
+      "do",
+      "it's"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ja ću kiflu i jogurt.",
+     "translation": "I'll have a crescent roll and a yoghurt.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "One đevrek with cheese, please.",
+     "accepted": [
+      "Jedan đevrek sa sirom, molim."
+     ],
+     "distractors": [
+      "jedeš",
+      "pričam"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoćeš krofnu?",
+     "translation": "Do you want a doughnut?",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The baklava is really sweet.",
+     "accepted": [
+      "Baklava je baš slatka."
+     ],
+     "distractors": [
+      "sam",
+      "gotovinom"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Može još jedna kriška hleba?",
+     "translation": "Can I have another slice of bread?",
+     "answer": "type"
     }
    ]
   },

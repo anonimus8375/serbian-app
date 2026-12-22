@@ -113,5 +113,21 @@ roleplay: Your turn
 + Laku noć! -> end
 ```
 
+### Extra word lessons
+
+```
+## extra Raw or fried?
+sirov = raw [adj] | Ovo meso je sirovo! = This meat is raw! | sirovo = raw (neuter)
+jaje = egg [n n] | Hoću dva jaja. = I want two eggs. | jaja = eggs
+```
+
+3 to 6 words, one per line: `word = meaning [pos] | sentence = English | other forms in it`. No other lines are
+needed: the compiler makes a matching exercise of the words and uses each sentence twice, first to understand and
+then to write or build. A form belongs to the word of its line unless `~ word` or its own `[pos]` says otherwise.
+These lessons go before the unit's last lesson and take new lesson numbers, so saved progress is untouched.
+
+Names and other words always written with a capital go in `content/names.json`; the app and the compiler use it
+wherever a word stands by itself.
+
 A blank line ends a conversation or roleplay. Lines starting with `//` are comments.
 Speakers are the ids in `content/characters.json`.

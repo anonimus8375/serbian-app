@@ -94,6 +94,66 @@
   },
   "čekali": {
    "en": "waited (we, you, they)"
+  },
+  "neispravan": {
+   "en": "faulty",
+   "vocab": "neispravan"
+  },
+  "oštetiti": {
+   "en": "to damage",
+   "vocab": "ostetiti"
+  },
+  "oštetio": {
+   "en": "damaged (man)",
+   "vocab": "ostetiti"
+  },
+  "oštećenje": {
+   "en": "damage",
+   "vocab": "ostecenje"
+  },
+  "prigovor": {
+   "en": "complaint, objection",
+   "vocab": "prigovor"
+  },
+  "povraćaj novca": {
+   "en": "refund",
+   "vocab": "povracaj-novca"
+  },
+  "priznanica": {
+   "en": "receipt",
+   "vocab": "priznanica"
+  },
+  "priznanicu": {
+   "en": "receipt (as object)",
+   "vocab": "priznanica"
+  },
+  "nadoknaditi": {
+   "en": "to make up for, to compensate",
+   "vocab": "nadoknaditi"
+  },
+  "nadoknadite": {
+   "en": "you make up for",
+   "vocab": "nadoknaditi"
+  },
+  "neuslužan": {
+   "en": "unhelpful",
+   "vocab": "neusluzan"
+  },
+  "potrošač": {
+   "en": "consumer",
+   "vocab": "potrosac"
+  },
+  "inspekcija": {
+   "en": "inspection",
+   "vocab": "inspekcija"
+  },
+  "inspekciju": {
+   "en": "inspection (as object)",
+   "vocab": "inspekcija"
+  },
+  "inspektor": {
+   "en": "inspector",
+   "vocab": "inspektor"
   }
  },
  "glossaryEn": {
@@ -1297,6 +1357,362 @@
    ]
   },
   {
+   "id": "b1-49-l11",
+   "title": "It's broken",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "neispravan",
+       "faulty"
+      ],
+      [
+       "oštetiti",
+       "to damage"
+      ],
+      [
+       "oštećenje",
+       "damage"
+      ],
+      [
+       "prigovor",
+       "complaint, objection"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Punjač je neispravan.",
+     "accepted": [
+      "The charger is faulty."
+     ],
+     "distractors": [
+      "replace",
+      "fish"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Neko mi je oštetio auto.",
+     "translation": "Somebody damaged my car.",
+     "answer": "pick",
+     "options": [
+      "Kako ćete to da nadoknadite?",
+      "Inspektor dolazi sutra.",
+      "Neko mi je oštetio auto."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Oštećenje je malo.",
+     "accepted": [
+      "The damage is small."
+     ],
+     "distractors": [
+      "i'd",
+      "speak"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam prigovor na račun.",
+     "translation": "I have a complaint about the bill.",
+     "answer": "pick",
+     "options": [
+      "Izgubila sam priznanicu.",
+      "Imam prigovor na račun.",
+      "Oštećenje je malo."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Punjač je neispravan.",
+     "translation": "The charger is faulty.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Somebody damaged my car.",
+     "accepted": [
+      "Neko mi je oštetio auto."
+     ],
+     "distractors": [
+      "glasni",
+      "med"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Oštećenje je malo.",
+     "translation": "The damage is small.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have a complaint about the bill.",
+     "accepted": [
+      "Imam prigovor na račun."
+     ],
+     "distractors": [
+      "oštećenje",
+      "dobrog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-49-l12",
+   "title": "I want my money back",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "povraćaj novca",
+       "refund"
+      ],
+      [
+       "priznanica",
+       "receipt"
+      ],
+      [
+       "nadoknaditi",
+       "to make up for, to compensate"
+      ],
+      [
+       "neuslužan",
+       "unhelpful"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoću povraćaj novca.",
+     "accepted": [
+      "I want a refund."
+     ],
+     "distractors": [
+      "order",
+      "excellent"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izgubila sam priznanicu.",
+     "translation": "I lost the receipt.",
+     "answer": "pick",
+     "options": [
+      "Hoću povraćaj novca.",
+      "Zvaću inspekciju!",
+      "Izgubila sam priznanicu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kako ćete to da nadoknadite?",
+     "accepted": [
+      "How will you make up for that?"
+     ],
+     "distractors": [
+      "very",
+      "trainers"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prodavac je bio neuslužan.",
+     "translation": "The salesman was unhelpful.",
+     "answer": "pick",
+     "options": [
+      "Prodavac je bio neuslužan.",
+      "Oštećenje je malo.",
+      "Inspektor dolazi sutra."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću povraćaj novca.",
+     "translation": "I want a refund.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I lost the receipt.",
+     "accepted": [
+      "Izgubila sam priznanicu."
+     ],
+     "distractors": [
+      "ukrali",
+      "mestu"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kako ćete to da nadoknadite?",
+     "translation": "How will you make up for that?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The salesman was unhelpful.",
+     "accepted": [
+      "Prodavac je bio neuslužan."
+     ],
+     "distractors": [
+      "liči",
+      "povrća"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-49-l13",
+   "title": "Your rights",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "potrošač",
+       "consumer"
+      ],
+      [
+       "inspekcija",
+       "inspection"
+      ],
+      [
+       "inspektor",
+       "inspector"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Svaki potrošač to zna.",
+     "accepted": [
+      "Every consumer knows that."
+     ],
+     "distractors": [
+      "contract",
+      "kind"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zvaću inspekciju!",
+     "translation": "I'll call the inspectors!",
+     "answer": "pick",
+     "options": [
+      "Imam prigovor na račun.",
+      "Zvaću inspekciju!",
+      "Hoću povraćaj novca."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Inspektor dolazi sutra.",
+     "accepted": [
+      "The inspector is coming tomorrow."
+     ],
+     "distractors": [
+      "back",
+      "soup's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Svaki potrošač to zna.",
+     "translation": "Every consumer knows that.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'll call the inspectors!",
+     "accepted": [
+      "Zvaću inspekciju!"
+     ],
+     "distractors": [
+      "klima",
+      "vrlo"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Inspektor dolazi sutra.",
+     "translation": "The inspector is coming tomorrow.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
    "id": "b1-49-l8",
    "title": "Your turn: the running shoes",
    "kind": "your-turn",
@@ -1695,8 +2111,8 @@
      "Stanodavac je rekao da je sve novo."
     ],
     "distractors": [
-     "odlazim",
-     "odustaneš"
+     "trista",
+     "zagađenje"
     ]
    },
    {

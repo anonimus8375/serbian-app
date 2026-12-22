@@ -92,6 +92,74 @@
   "zaglavio": {
    "en": "got stuck (man): zaglavio sam se",
    "vocab": "zaglaviti-se"
+  },
+  "zapanjen": {
+   "en": "astonished",
+   "vocab": "zapanjen"
+  },
+  "zapanjena": {
+   "en": "astonished (feminine)",
+   "vocab": "zapanjen"
+  },
+  "ostala": {
+   "en": "stayed, was left (woman)",
+   "vocab": "ostati"
+  },
+  "šokiran": {
+   "en": "shocked",
+   "vocab": "sokiran"
+  },
+  "šokirani": {
+   "en": "shocked (plural)",
+   "vocab": "sokiran"
+  },
+  "zgroziti se": {
+   "en": "to be horrified",
+   "vocab": "zgroziti-se"
+  },
+  "zgrozila": {
+   "en": "was horrified (woman, with “se”)",
+   "vocab": "zgroziti-se"
+  },
+  "užas": {
+   "en": "horror",
+   "vocab": "uzas"
+  },
+  "bruka": {
+   "en": "disgrace",
+   "vocab": "bruka"
+  },
+  "strava": {
+   "en": "awesome, horror",
+   "vocab": "strava"
+  },
+  "oduševiti": {
+   "en": "to thrill",
+   "vocab": "oduseviti"
+  },
+  "oduševio": {
+   "en": "thrilled (man)",
+   "vocab": "oduseviti"
+  },
+  "oduševljenje": {
+   "en": "enthusiasm",
+   "vocab": "odusevljenje"
+  },
+  "neviđen": {
+   "en": "never seen before",
+   "vocab": "nevidjen"
+  },
+  "neviđena": {
+   "en": "never seen before (feminine)",
+   "vocab": "nevidjen"
+  },
+  "uzdahnuti": {
+   "en": "to sigh",
+   "vocab": "uzdahnuti"
+  },
+  "uzdahnula": {
+   "en": "sighed (woman)",
+   "vocab": "uzdahnuti"
   }
  },
  "glossaryEn": {
@@ -1481,6 +1549,316 @@
       "I onda?",
       "Pao sam od smeha."
      ]
+    }
+   ]
+  },
+  {
+   "id": "b1-29-l12",
+   "title": "Shocked",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zapanjen",
+       "astonished"
+      ],
+      [
+       "šokiran",
+       "shocked"
+      ],
+      [
+       "zgroziti se",
+       "to be horrified"
+      ],
+      [
+       "užas",
+       "horror"
+      ],
+      [
+       "bruka",
+       "disgrace"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ostala sam zapanjena.",
+     "accepted": [
+      "I was astonished."
+     ],
+     "distractors": [
+      "it",
+      "look"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Svi smo šokirani.",
+     "translation": "We're all shocked.",
+     "answer": "pick",
+     "options": [
+      "Svi smo šokirani.",
+      "Baba je samo uzdahnula.",
+      "Ostala sam zapanjena."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zgrozila sam se kad sam to videla.",
+     "accepted": [
+      "I was horrified when I saw it."
+     ],
+     "distractors": [
+      "fell",
+      "are"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kakav užas!",
+     "translation": "How awful!",
+     "answer": "pick",
+     "options": [
+      "Svi smo šokirani.",
+      "To je neviđena gužva!",
+      "Kakav užas!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je bruka!",
+     "accepted": [
+      "This is a disgrace!"
+     ],
+     "distractors": [
+      "everything",
+      "the"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ostala sam zapanjena.",
+     "translation": "I was astonished.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're all shocked.",
+     "accepted": [
+      "Svi smo šokirani."
+     ],
+     "distractors": [
+      "predivan",
+      "dodajte"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zgrozila sam se kad sam to videla.",
+     "translation": "I was horrified when I saw it.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "How awful!",
+     "accepted": [
+      "Kakav užas!"
+     ],
+     "distractors": [
+      "greška",
+      "velik"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je bruka!",
+     "translation": "This is a disgrace!",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-29-l13",
+   "title": "Thrilled",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "strava",
+       "awesome, horror"
+      ],
+      [
+       "oduševiti",
+       "to thrill"
+      ],
+      [
+       "oduševljenje",
+       "enthusiasm"
+      ],
+      [
+       "neviđen",
+       "never seen before"
+      ],
+      [
+       "uzdahnuti",
+       "to sigh"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koncert je bio strava!",
+     "accepted": [
+      "The concert was awesome!"
+     ],
+     "distractors": [
+      "luck",
+      "laughed"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Grad me je oduševio.",
+     "translation": "The city thrilled me.",
+     "answer": "pick",
+     "options": [
+      "Ovo je bruka!",
+      "Grad me je oduševio.",
+      "Svi smo šokirani."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kakvo oduševljenje!",
+     "accepted": [
+      "What enthusiasm!"
+     ],
+     "distractors": [
+      "whole",
+      "it"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je neviđena gužva!",
+     "translation": "I've never seen such a crowd!",
+     "answer": "pick",
+     "options": [
+      "Kakav užas!",
+      "Zgrozila sam se kad sam to videla.",
+      "To je neviđena gužva!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Baba je samo uzdahnula.",
+     "accepted": [
+      "Grandma just sighed."
+     ],
+     "distractors": [
+      "true",
+      "waiting"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koncert je bio strava!",
+     "translation": "The concert was awesome!",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The city thrilled me.",
+     "accepted": [
+      "Grad me je oduševio."
+     ],
+     "distractors": [
+      "loptu",
+      "crkvu"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kakvo oduševljenje!",
+     "translation": "What enthusiasm!",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I've never seen such a crowd!",
+     "accepted": [
+      "To je neviđena gužva!"
+     ],
+     "distractors": [
+      "peć",
+      "ručak"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Baba je samo uzdahnula.",
+     "translation": "Grandma just sighed.",
+     "answer": "type"
     }
    ]
   },

@@ -37,7 +37,8 @@ export function compileAll(): { units: number; words: number } {
       vocabIds.add(v.id);
       vocab.push(v);
     }
-    earlierWords.push(...Object.keys(unit.glossary).filter((k) => !k.includes(' ')));
+    // Extra words stay out, so that adding some doesn't change the exercises of later units.
+    earlierWords.push(...Object.keys(unit.glossary).filter((k) => !k.includes(' ') && !compiled.extraKeys.has(k)));
   }
 
   // Units are generated from sources only: drop JSON whose source is gone.

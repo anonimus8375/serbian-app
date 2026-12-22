@@ -227,6 +227,102 @@
   "jadna": {
    "en": "poor (to be pitied, feminine)",
    "vocab": "jadan"
+  },
+  "pljačka": {
+   "en": "robbery",
+   "vocab": "pljacka"
+  },
+  "opljačkati": {
+   "en": "to rob",
+   "vocab": "opljackati"
+  },
+  "opljačkali": {
+   "en": "robbed (plural)",
+   "vocab": "opljackati"
+  },
+  "provala": {
+   "en": "break-in",
+   "vocab": "provala"
+  },
+  "provalnik": {
+   "en": "burglar",
+   "vocab": "provalnik"
+  },
+  "lopovluk": {
+   "en": "thievery, daylight robbery",
+   "vocab": "lopovluk"
+  },
+  "plen": {
+   "en": "loot, prey",
+   "vocab": "plen"
+  },
+  "sirena": {
+   "en": "siren",
+   "vocab": "sirena"
+  },
+  "sirenu": {
+   "en": "siren (as object)",
+   "vocab": "sirena"
+  },
+  "patrola": {
+   "en": "patrol",
+   "vocab": "patrola"
+  },
+  "potraga": {
+   "en": "search",
+   "vocab": "potraga"
+  },
+  "bežati": {
+   "en": "to run away",
+   "vocab": "bezati"
+  },
+  "beži": {
+   "en": "runs away",
+   "vocab": "bezati"
+  },
+  "bekstvo": {
+   "en": "escape",
+   "vocab": "bekstvo"
+  },
+  "zatvora": {
+   "en": "of prison",
+   "vocab": "bekstvo"
+  },
+  "uspelo": {
+   "en": "succeeded (neuter)",
+   "vocab": "uspeti"
+  },
+  "lisice": {
+   "en": "handcuffs",
+   "vocab": "lisice"
+  },
+  "stavili": {
+   "en": "put (plural)",
+   "vocab": "lisice"
+  },
+  "hapšenje": {
+   "en": "arrest",
+   "vocab": "hapsenje"
+  },
+  "prikazano": {
+   "en": "shown (neuter)",
+   "vocab": "hapsenje"
+  },
+  "zatvorenik": {
+   "en": "prisoner",
+   "vocab": "zatvorenik"
+  },
+  "svedočenje": {
+   "en": "testimony",
+   "vocab": "svedocenje"
+  },
+  "kriminal": {
+   "en": "crime",
+   "vocab": "kriminal"
+  },
+  "kriminalac": {
+   "en": "criminal",
+   "vocab": "kriminalac"
   }
  },
  "glossaryEn": {
@@ -1606,6 +1702,533 @@
      "text": "Jadan pas, ceo dan je na kiši.",
      "translation": "Poor dog, he's been in the rain all day.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-33-l11",
+   "title": "Robbed",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pljačka",
+       "robbery"
+      ],
+      [
+       "opljačkati",
+       "to rob"
+      ],
+      [
+       "provala",
+       "break-in"
+      ],
+      [
+       "provalnik",
+       "burglar"
+      ],
+      [
+       "lopovluk",
+       "thievery, daylight robbery"
+      ],
+      [
+       "plen",
+       "loot, prey"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pljačka je bila u podne.",
+     "accepted": [
+      "The robbery was at noon."
+     ],
+     "distractors": [
+      "woke",
+      "empty"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Opljačkali su banku!",
+     "translation": "They robbed a bank!",
+     "answer": "pick",
+     "options": [
+      "Čula sam sirenu.",
+      "Opljačkali su banku!",
+      "U zgradi je bila provala."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "U zgradi je bila provala.",
+     "accepted": [
+      "There was a break-in in the building."
+     ],
+     "distractors": [
+      "sugar",
+      "fast"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Provalnik je ušao kroz prozor.",
+     "translation": "The burglar got in through the window.",
+     "answer": "pick",
+     "options": [
+      "On nije kriminalac!",
+      "Provalnik je ušao kroz prozor.",
+      "Opljačkali su banku!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ova cena je lopovluk!",
+     "accepted": [
+      "This price is daylight robbery!"
+     ],
+     "distractors": [
+      "put",
+      "lorry"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Našli su plen u podrumu.",
+     "translation": "They found the loot in the cellar.",
+     "answer": "pick",
+     "options": [
+      "Našli su plen u podrumu.",
+      "Čula sam sirenu.",
+      "Stavili su mu lisice."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pljačka je bila u podne.",
+     "translation": "The robbery was at noon.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They robbed a bank!",
+     "accepted": [
+      "Opljačkali su banku!"
+     ],
+     "distractors": [
+      "zvučnik",
+      "vrat"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U zgradi je bila provala.",
+     "translation": "There was a break-in in the building.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The burglar got in through the window.",
+     "accepted": [
+      "Provalnik je ušao kroz prozor."
+     ],
+     "distractors": [
+      "vrata",
+      "plakao"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova cena je lopovluk!",
+     "translation": "This price is daylight robbery!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They found the loot in the cellar.",
+     "accepted": [
+      "Našli su plen u podrumu."
+     ],
+     "distractors": [
+      "mislio",
+      "krilo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-33-l12",
+   "title": "The chase",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "sirena",
+       "siren"
+      ],
+      [
+       "patrola",
+       "patrol"
+      ],
+      [
+       "potraga",
+       "search"
+      ],
+      [
+       "bežati",
+       "to run away"
+      ],
+      [
+       "bekstvo",
+       "escape"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Čula sam sirenu.",
+     "accepted": [
+      "I heard a siren."
+     ],
+     "distractors": [
+      "airport",
+      "wasn't"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Patrola je stigla za pet minuta.",
+     "translation": "The patrol arrived in five minutes.",
+     "answer": "pick",
+     "options": [
+      "Patrola je stigla za pet minuta.",
+      "U zgradi je bila provala.",
+      "Lopov beži!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Potraga je trajala celu noć.",
+     "accepted": [
+      "The search went on all night."
+     ],
+     "distractors": [
+      "police",
+      "kind"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Lopov beži!",
+     "translation": "The thief is getting away!",
+     "answer": "pick",
+     "options": [
+      "Lopov beži!",
+      "Pljačka je bila u podne.",
+      "Provalnik je ušao kroz prozor."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Bekstvo iz zatvora nije uspelo.",
+     "accepted": [
+      "The prison escape didn't succeed."
+     ],
+     "distractors": [
+      "and",
+      "on"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čula sam sirenu.",
+     "translation": "I heard a siren.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The patrol arrived in five minutes.",
+     "accepted": [
+      "Patrola je stigla za pet minuta."
+     ],
+     "distractors": [
+      "aerodrom",
+      "sedamsto"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Potraga je trajala celu noć.",
+     "translation": "The search went on all night.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The thief is getting away!",
+     "accepted": [
+      "Lopov beži!"
+     ],
+     "distractors": [
+      "šrafove",
+      "likom"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bekstvo iz zatvora nije uspelo.",
+     "translation": "The prison escape didn't succeed.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-33-l13",
+   "title": "Behind bars",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "lisice",
+       "handcuffs"
+      ],
+      [
+       "hapšenje",
+       "arrest"
+      ],
+      [
+       "zatvorenik",
+       "prisoner"
+      ],
+      [
+       "svedočenje",
+       "testimony"
+      ],
+      [
+       "kriminal",
+       "crime"
+      ],
+      [
+       "kriminalac",
+       "criminal"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Stavili su mu lisice.",
+     "accepted": [
+      "They put handcuffs on him."
+     ],
+     "distractors": [
+      "this",
+      "belgrade"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hapšenje je prikazano na televiziji.",
+     "translation": "The arrest was shown on TV.",
+     "answer": "pick",
+     "options": [
+      "Pljačka je bila u podne.",
+      "Patrola je stigla za pet minuta.",
+      "Hapšenje je prikazano na televiziji."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zatvorenik piše pismo.",
+     "accepted": [
+      "The prisoner is writing a letter."
+     ],
+     "distractors": [
+      "owner",
+      "poor"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Njeno svedočenje je važno.",
+     "translation": "Her testimony is important.",
+     "answer": "pick",
+     "options": [
+      "Njeno svedočenje je važno.",
+      "U zgradi je bila provala.",
+      "Zatvorenik piše pismo."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kriminal se ne isplati.",
+     "accepted": [
+      "Crime doesn't pay."
+     ],
+     "distractors": [
+      "knowing",
+      "price"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "On nije kriminalac!",
+     "translation": "He's not a criminal!",
+     "answer": "pick",
+     "options": [
+      "Bekstvo iz zatvora nije uspelo.",
+      "On nije kriminalac!",
+      "Ova cena je lopovluk!"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stavili su mu lisice.",
+     "translation": "They put handcuffs on him.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The arrest was shown on TV.",
+     "accepted": [
+      "Hapšenje je prikazano na televiziji."
+     ],
+     "distractors": [
+      "srećom",
+      "o"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zatvorenik piše pismo.",
+     "translation": "The prisoner is writing a letter.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Her testimony is important.",
+     "accepted": [
+      "Njeno svedočenje je važno."
+     ],
+     "distractors": [
+      "napiši",
+      "saobraćajnu"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kriminal se ne isplati.",
+     "translation": "Crime doesn't pay.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He's not a criminal!",
+     "accepted": [
+      "On nije kriminalac!"
+     ],
+     "distractors": [
+      "koze",
+      "recimo"
+     ]
     }
    ]
   },

@@ -199,6 +199,102 @@
   "siti": {
    "en": "full (plural)",
    "vocab": "sit"
+  },
+  "kraljica": {
+   "en": "queen",
+   "vocab": "kraljica"
+  },
+  "kraljevstvo": {
+   "en": "kingdom",
+   "vocab": "kraljevstvo"
+  },
+  "kraljevstvu": {
+   "en": "kingdom (in)",
+   "vocab": "kraljevstvo"
+  },
+  "dalekom": {
+   "en": "faraway (in)",
+   "vocab": "kraljevstvo"
+  },
+  "presto": {
+   "en": "throne",
+   "vocab": "presto"
+  },
+  "na prestolu": {
+   "en": "on the throne",
+   "vocab": "presto"
+  },
+  "kruna": {
+   "en": "crown",
+   "vocab": "kruna"
+  },
+  "vitez": {
+   "en": "knight",
+   "vocab": "vitez"
+  },
+  "čarobnjak": {
+   "en": "wizard",
+   "vocab": "carobnjak"
+  },
+  "začaran": {
+   "en": "enchanted",
+   "vocab": "zacaran"
+  },
+  "džin": {
+   "en": "giant",
+   "vocab": "dzin"
+  },
+  "patuljak": {
+   "en": "dwarf",
+   "vocab": "patuljak"
+  },
+  "patuljaka": {
+   "en": "of dwarfs",
+   "vocab": "patuljak"
+  },
+  "borba": {
+   "en": "fight, struggle",
+   "vocab": "borba"
+  },
+  "bitka": {
+   "en": "battle",
+   "vocab": "bitka"
+  },
+  "bitku": {
+   "en": "battle (as object)",
+   "vocab": "bitka"
+  },
+  "boriti se": {
+   "en": "to fight",
+   "vocab": "boriti-se"
+  },
+  "borio": {
+   "en": "fought (man, with “se”)",
+   "vocab": "boriti-se"
+  },
+  "izazvati": {
+   "en": "to challenge, to cause",
+   "vocab": "izazvati"
+  },
+  "izazvao": {
+   "en": "caused (man)",
+   "vocab": "izazvati"
+  },
+  "zamka": {
+   "en": "trap",
+   "vocab": "zamka"
+  },
+  "pohlepan": {
+   "en": "greedy",
+   "vocab": "pohlepan"
+  },
+  "poslušan": {
+   "en": "obedient",
+   "vocab": "poslusan"
+  },
+  "neposlušan": {
+   "en": "disobedient",
+   "vocab": "neposlusan"
   }
  },
  "glossaryEn": {
@@ -1543,6 +1639,543 @@
    ]
   },
   {
+   "id": "b2-35-l11",
+   "title": "Once upon a time",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kraljica",
+       "queen"
+      ],
+      [
+       "kraljevstvo",
+       "kingdom"
+      ],
+      [
+       "presto",
+       "throne"
+      ],
+      [
+       "kruna",
+       "crown"
+      ],
+      [
+       "vitez",
+       "knight"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kraljica nije imala dece.",
+     "accepted": [
+      "The queen had no children."
+     ],
+     "distractors": [
+      "then",
+      "princesses"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U dalekom kraljevstvu živeo je kralj.",
+     "translation": "In a faraway kingdom there lived a king.",
+     "answer": "pick",
+     "options": [
+      "Borio se kao lav.",
+      "Borba je trajala tri dana.",
+      "U dalekom kraljevstvu živeo je kralj."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kralj je sedeo na prestolu.",
+     "accepted": [
+      "The king was sitting on the throne."
+     ],
+     "distractors": [
+      "man",
+      "and"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kruna je bila od zlata.",
+     "translation": "The crown was made of gold.",
+     "answer": "pick",
+     "options": [
+      "Kruna je bila od zlata.",
+      "Čarobnjak živi u šumi.",
+      "Borba je trajala tri dana."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Vitez je spasao princezu.",
+     "accepted": [
+      "The knight saved the princess."
+     ],
+     "distractors": [
+      "way",
+      "called"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kraljica nije imala dece.",
+     "translation": "The queen had no children.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "In a faraway kingdom there lived a king.",
+     "accepted": [
+      "U dalekom kraljevstvu živeo je kralj."
+     ],
+     "distractors": [
+      "koža",
+      "ugovoru"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kralj je sedeo na prestolu.",
+     "translation": "The king was sitting on the throne.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The crown was made of gold.",
+     "accepted": [
+      "Kruna je bila od zlata."
+     ],
+     "distractors": [
+      "zagrlim",
+      "stavi"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vitez je spasao princezu.",
+     "translation": "The knight saved the princess.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-35-l12",
+   "title": "Magic",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "čarobnjak",
+       "wizard"
+      ],
+      [
+       "začaran",
+       "enchanted"
+      ],
+      [
+       "džin",
+       "giant"
+      ],
+      [
+       "patuljak",
+       "dwarf"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Čarobnjak živi u šumi.",
+     "accepted": [
+      "The wizard lives in the forest."
+     ],
+     "distractors": [
+      "tales",
+      "me"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dvorac je bio začaran.",
+     "translation": "The castle was enchanted.",
+     "answer": "pick",
+     "options": [
+      "Dvorac je bio začaran.",
+      "Ko je izazvao problem?",
+      "Kao dete sam bio neposlušan."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Džin je bio dobar i tužan.",
+     "accepted": [
+      "The giant was good and sad."
+     ],
+     "distractors": [
+      "girl",
+      "listen"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bilo je sedam patuljaka.",
+     "translation": "There were seven dwarfs.",
+     "answer": "pick",
+     "options": [
+      "Izgubili su bitku.",
+      "Dvorac je bio začaran.",
+      "Bilo je sedam patuljaka."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čarobnjak živi u šumi.",
+     "translation": "The wizard lives in the forest.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The castle was enchanted.",
+     "accepted": [
+      "Dvorac je bio začaran."
+     ],
+     "distractors": [
+      "pregovaram",
+      "majke"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Džin je bio dobar i tužan.",
+     "translation": "The giant was good and sad.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There were seven dwarfs.",
+     "accepted": [
+      "Bilo je sedam patuljaka."
+     ],
+     "distractors": [
+      "laste",
+      "košarka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-35-l13",
+   "title": "Battle",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "borba",
+       "fight, struggle"
+      ],
+      [
+       "bitka",
+       "battle"
+      ],
+      [
+       "boriti se",
+       "to fight"
+      ],
+      [
+       "izazvati",
+       "to challenge, to cause"
+      ],
+      [
+       "zamka",
+       "trap"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Borba je trajala tri dana.",
+     "accepted": [
+      "The fight lasted three days."
+     ],
+     "distractors": [
+      "wicked",
+      "once"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izgubili su bitku.",
+     "translation": "They lost the battle.",
+     "answer": "pick",
+     "options": [
+      "Dvorac je bio začaran.",
+      "Izgubili su bitku.",
+      "Borba je trajala tri dana."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Borio se kao lav.",
+     "accepted": [
+      "He fought like a lion."
+     ],
+     "distractors": [
+      "up",
+      "now"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je izazvao problem?",
+     "translation": "Who caused the problem?",
+     "answer": "pick",
+     "options": [
+      "Čarobnjak živi u šumi.",
+      "Kralj je sedeo na prestolu.",
+      "Ko je izazvao problem?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pazi, to je zamka!",
+     "accepted": [
+      "Careful, it's a trap!"
+     ],
+     "distractors": [
+      "over",
+      "programmer"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Borba je trajala tri dana.",
+     "translation": "The fight lasted three days.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They lost the battle.",
+     "accepted": [
+      "Izgubili su bitku."
+     ],
+     "distractors": [
+      "grozno",
+      "autoput"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Borio se kao lav.",
+     "translation": "He fought like a lion.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Who caused the problem?",
+     "accepted": [
+      "Ko je izazvao problem?"
+     ],
+     "distractors": [
+      "stajati",
+      "troškovi"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pazi, to je zamka!",
+     "translation": "Careful, it's a trap!",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-35-l14",
+   "title": "Good and greedy",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pohlepan",
+       "greedy"
+      ],
+      [
+       "poslušan",
+       "obedient"
+      ],
+      [
+       "neposlušan",
+       "disobedient"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kralj je bio pohlepan.",
+     "accepted": [
+      "The king was greedy."
+     ],
+     "distractors": [
+      "una",
+      "good"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj pas je poslušan.",
+     "translation": "My dog is obedient.",
+     "answer": "pick",
+     "options": [
+      "Borio se kao lav.",
+      "Vitez je spasao princezu.",
+      "Moj pas je poslušan."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kao dete sam bio neposlušan.",
+     "accepted": [
+      "As a child I was disobedient."
+     ],
+     "distractors": [
+      "be",
+      "flowers"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kralj je bio pohlepan.",
+     "translation": "The king was greedy.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My dog is obedient.",
+     "accepted": [
+      "Moj pas je poslušan."
+     ],
+     "distractors": [
+      "šetati",
+      "rukavi"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kao dete sam bio neposlušan.",
+     "translation": "As a child I was disobedient.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
    "id": "b2-35-l8",
    "title": "Your turn: finish the story",
    "kind": "your-turn",
@@ -1919,8 +2552,8 @@
      "I živeli su srećno do kraja života."
     ],
     "distractors": [
-     "prugasta",
-     "jesam"
+     "moguće",
+     "volimo"
     ]
    },
    {

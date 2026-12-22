@@ -112,6 +112,42 @@
   "uzimam": {
    "en": "I'll take, I'm taking",
    "vocab": "uzimati"
+  },
+  "toalet papir": {
+   "en": "toilet paper",
+   "vocab": "toalet-papir"
+  },
+  "deterdžent": {
+   "en": "detergent",
+   "vocab": "deterdzent"
+  },
+  "prašak": {
+   "en": "powder, washing powder",
+   "vocab": "prasak"
+  },
+  "pasta za zube": {
+   "en": "toothpaste",
+   "vocab": "pasta-za-zube"
+  },
+  "korpa": {
+   "en": "basket",
+   "vocab": "korpa"
+  },
+  "vaga": {
+   "en": "scales",
+   "vocab": "vaga"
+  },
+  "konzerva": {
+   "en": "tin, can",
+   "vocab": "konzerva"
+  },
+  "konzervu": {
+   "en": "tin, can (as object)",
+   "vocab": "konzerva"
+  },
+  "pakovanje": {
+   "en": "pack",
+   "vocab": "pakovanje"
   }
  },
  "glossaryEn": {
@@ -1269,6 +1305,268 @@
      "text": "Uzimam jednu jabuku.",
      "translation": "I'll take one apple.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a1-21-l10",
+   "title": "For the house",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "toalet papir",
+       "toilet paper"
+      ],
+      [
+       "deterdžent",
+       "detergent"
+      ],
+      [
+       "prašak",
+       "powder, washing powder"
+      ],
+      [
+       "pasta za zube",
+       "toothpaste"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imate li toalet papir?",
+     "accepted": [
+      "Do you have toilet paper?",
+      "Do you have any toilet paper?"
+     ],
+     "distractors": [
+      "no",
+      "cucumber"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dajte mi ovaj deterdžent.",
+     "translation": "Give me this detergent.",
+     "answer": "pick",
+     "options": [
+      "Gde je vaga za voće?",
+      "Dajte mi ovaj deterdžent.",
+      "Korpa je tamo."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovaj prašak je jeftin.",
+     "accepted": [
+      "This washing powder is cheap.",
+      "This powder is cheap."
+     ],
+     "distractors": [
+      "i",
+      "shop"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je pasta za zube?",
+     "translation": "Where is the toothpaste?",
+     "answer": "pick",
+     "options": [
+      "Gde je pasta za zube?",
+      "Uzimam ovu konzervu.",
+      "Koliko košta ovo pakovanje?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imate li toalet papir?",
+     "translation": "Do you have toilet paper?",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Give me this detergent.",
+     "accepted": [
+      "Dajte mi ovaj deterdžent."
+     ],
+     "distractors": [
+      "konzervu",
+      "deca"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj prašak je jeftin.",
+     "translation": "This washing powder is cheap.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Where is the toothpaste?",
+     "accepted": [
+      "Gde je pasta za zube?"
+     ],
+     "distractors": [
+      "ćao",
+      "par"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-21-l11",
+   "title": "Basket and scales",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "korpa",
+       "basket"
+      ],
+      [
+       "vaga",
+       "scales"
+      ],
+      [
+       "konzerva",
+       "tin, can"
+      ],
+      [
+       "pakovanje",
+       "pack"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Korpa je tamo.",
+     "accepted": [
+      "The basket is there.",
+      "The basket is over there."
+     ],
+     "distractors": [
+      "in",
+      "ten"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je vaga za voće?",
+     "translation": "Where are the scales for fruit?",
+     "answer": "pick",
+     "options": [
+      "Uzimam ovu konzervu.",
+      "Gde je vaga za voće?",
+      "Korpa je tamo."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Uzimam ovu konzervu.",
+     "accepted": [
+      "I'll take this tin.",
+      "I'm taking this tin."
+     ],
+     "distractors": [
+      "don't",
+      "please"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koliko košta ovo pakovanje?",
+     "translation": "How much is this pack?",
+     "answer": "pick",
+     "options": [
+      "Gde je vaga za voće?",
+      "Koliko košta ovo pakovanje?",
+      "Imate li toalet papir?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Korpa je tamo.",
+     "translation": "The basket is there.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Where are the scales for fruit?",
+     "accepted": [
+      "Gde je vaga za voće?"
+     ],
+     "distractors": [
+      "piletinu",
+      "trista"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uzimam ovu konzervu.",
+     "translation": "I'll take this tin.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "How much is this pack?",
+     "accepted": [
+      "Koliko košta ovo pakovanje?"
+     ],
+     "distractors": [
+      "vodu",
+      "sam"
+     ]
     }
    ]
   },

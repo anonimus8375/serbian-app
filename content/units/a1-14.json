@@ -154,6 +154,26 @@
   },
   "starija": {
    "en": "older (feminine)"
+  },
+  "četrnaest": {
+   "en": "fourteen",
+   "vocab": "cetrnaest"
+  },
+  "šesnaest": {
+   "en": "sixteen",
+   "vocab": "sesnaest"
+  },
+  "osamnaest": {
+   "en": "eighteen",
+   "vocab": "osamnaest"
+  },
+  "devetnaest": {
+   "en": "nineteen",
+   "vocab": "devetnaest"
+  },
+  "tinejdžer": {
+   "en": "teenager",
+   "vocab": "tinejdzer"
   }
  },
  "glossaryEn": {
@@ -1423,6 +1443,164 @@
      "type": "listen",
      "text": "Moj brat je mlađi.",
      "translation": "My brother is younger.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a1-14-l10",
+   "title": "The other teens",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "četrnaest",
+       "fourteen"
+      ],
+      [
+       "šesnaest",
+       "sixteen"
+      ],
+      [
+       "osamnaest",
+       "eighteen"
+      ],
+      [
+       "devetnaest",
+       "nineteen"
+      ],
+      [
+       "tinejdžer",
+       "teenager"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moj brat ima četrnaest godina.",
+     "accepted": [
+      "My brother is fourteen.",
+      "My brother is fourteen years old."
+     ],
+     "distractors": [
+      "ana",
+      "thirteen"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ona ima šesnaest godina.",
+     "translation": "She's sixteen.",
+     "answer": "pick",
+     "options": [
+      "Imam osamnaest godina.",
+      "Ona ima šesnaest godina.",
+      "Moja sestra ima devetnaest godina."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imam osamnaest godina.",
+     "accepted": [
+      "I'm eighteen.",
+      "I'm eighteen years old."
+     ],
+     "distractors": [
+      "years",
+      "una's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja sestra ima devetnaest godina.",
+     "translation": "My sister is nineteen.",
+     "answer": "pick",
+     "options": [
+      "Ona ima šesnaest godina.",
+      "Moj brat ima četrnaest godina.",
+      "Moja sestra ima devetnaest godina."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tvoj brat nije tinejdžer.",
+     "accepted": [
+      "Your brother isn't a teenager.",
+      "Your brother is not a teenager."
+     ],
+     "distractors": [
+      "tara",
+      "and"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj brat ima četrnaest godina.",
+     "translation": "My brother is fourteen.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She's sixteen.",
+     "accepted": [
+      "Ona ima šesnaest godina."
+     ],
+     "distractors": [
+      "prijatelj",
+      "tamo"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam osamnaest godina.",
+     "translation": "I'm eighteen.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My sister is nineteen.",
+     "accepted": [
+      "Moja sestra ima devetnaest godina."
+     ],
+     "distractors": [
+      "nisam",
+      "tinejdžer"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tvoj brat nije tinejdžer.",
+     "translation": "Your brother isn't a teenager.",
      "answer": "type"
     }
    ]

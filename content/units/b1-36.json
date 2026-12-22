@@ -106,6 +106,98 @@
   },
   "vikendom": {
    "en": "at weekends"
+  },
+  "gradski": {
+   "en": "city (adj), urban",
+   "vocab": "gradski"
+  },
+  "seoski": {
+   "en": "village (adj), rural",
+   "vocab": "seoski"
+  },
+  "trka": {
+   "en": "race",
+   "vocab": "trka"
+  },
+  "večita": {
+   "en": "eternal (feminine)",
+   "vocab": "trka"
+  },
+  "jurnjava": {
+   "en": "rush, hustle",
+   "vocab": "jurnjava"
+  },
+  "jurnjave": {
+   "en": "of the rush",
+   "vocab": "jurnjava"
+  },
+  "samoća": {
+   "en": "solitude",
+   "vocab": "samoca"
+  },
+  "samoću": {
+   "en": "solitude (as object)",
+   "vocab": "samoca"
+  },
+  "prostor": {
+   "en": "space",
+   "vocab": "prostor"
+  },
+  "prostora": {
+   "en": "of space",
+   "vocab": "prostor"
+  },
+  "prostran": {
+   "en": "spacious",
+   "vocab": "prostran"
+  },
+  "prostrana": {
+   "en": "spacious (feminine)",
+   "vocab": "prostran"
+  },
+  "udaljen": {
+   "en": "distant",
+   "vocab": "udaljen"
+  },
+  "udaljeno": {
+   "en": "distant (neuter)",
+   "vocab": "udaljen"
+  },
+  "udaljenost": {
+   "en": "distance",
+   "vocab": "udaljenost"
+  },
+  "blizina": {
+   "en": "closeness, vicinity",
+   "vocab": "blizina"
+  },
+  "u blizini": {
+   "en": "nearby",
+   "vocab": "blizina"
+  },
+  "priuštiti": {
+   "en": "to afford",
+   "vocab": "priustiti"
+  },
+  "priuštimo": {
+   "en": "we afford",
+   "vocab": "priustiti"
+  },
+  "pristupačan": {
+   "en": "affordable, accessible",
+   "vocab": "pristupacan"
+  },
+  "pristupačne": {
+   "en": "affordable (plural)",
+   "vocab": "pristupacan"
+  },
+  "pogodnost": {
+   "en": "convenience, perk",
+   "vocab": "pogodnost"
+  },
+  "pogodnosti": {
+   "en": "perks",
+   "vocab": "pogodnost"
   }
  },
  "glossaryEn": {
@@ -1307,6 +1399,414 @@
      "accepted": [
       "Sve u svemu, dobro je."
      ]
+    }
+   ]
+  },
+  {
+   "id": "b1-36-l10",
+   "title": "City or village?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "gradski",
+       "city (adj), urban"
+      ],
+      [
+       "seoski",
+       "village (adj), rural"
+      ],
+      [
+       "trka",
+       "race"
+      ],
+      [
+       "jurnjava",
+       "rush, hustle"
+      ],
+      [
+       "samoća",
+       "solitude"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Volim gradski život.",
+     "accepted": [
+      "I love city life."
+     ],
+     "distractors": [
+      "way",
+      "too"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Seoski život je miran.",
+     "translation": "Village life is quiet.",
+     "answer": "pick",
+     "options": [
+      "Seoski život je miran.",
+      "Udaljenost nije problem.",
+      "Umorna sam od jurnjave."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Život u gradu je večita trka.",
+     "accepted": [
+      "Life in the city is an endless race."
+     ],
+     "distractors": [
+      "food",
+      "weekends"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Umorna sam od jurnjave.",
+     "translation": "I'm tired of the rush.",
+     "answer": "pick",
+     "options": [
+      "Udaljenost nije problem.",
+      "Umorna sam od jurnjave.",
+      "Ima li prodavnica u blizini?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nekad volim samoću.",
+     "accepted": [
+      "Sometimes I like solitude."
+     ],
+     "distractors": [
+      "first",
+      "lovely"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Volim gradski život.",
+     "translation": "I love city life.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Village life is quiet.",
+     "accepted": [
+      "Seoski život je miran."
+     ],
+     "distractors": [
+      "izgledaš",
+      "obaveza"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Život u gradu je večita trka.",
+     "translation": "Life in the city is an endless race.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm tired of the rush.",
+     "accepted": [
+      "Umorna sam od jurnjave."
+     ],
+     "distractors": [
+      "zakazaću",
+      "rado"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nekad volim samoću.",
+     "translation": "Sometimes I like solitude.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-36-l11",
+   "title": "Space and distance",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "prostor",
+       "space"
+      ],
+      [
+       "prostran",
+       "spacious"
+      ],
+      [
+       "udaljen",
+       "distant"
+      ],
+      [
+       "udaljenost",
+       "distance"
+      ],
+      [
+       "blizina",
+       "closeness, vicinity"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovde ima više prostora.",
+     "accepted": [
+      "There's more space here."
+     ],
+     "distractors": [
+      "boring",
+      "that"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kuća je svetla i prostrana.",
+     "translation": "The house is bright and spacious.",
+     "answer": "pick",
+     "options": [
+      "Cene su pristupačne.",
+      "Kuća je svetla i prostrana.",
+      "Seoski život je miran."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Selo je udaljeno sat vremena.",
+     "accepted": [
+      "The village is an hour away."
+     ],
+     "distractors": [
+      "advantage",
+      "train"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Udaljenost nije problem.",
+     "translation": "Distance isn't a problem.",
+     "answer": "pick",
+     "options": [
+      "Grad ima svoje pogodnosti.",
+      "Udaljenost nije problem.",
+      "Volim gradski život."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ima li prodavnica u blizini?",
+     "accepted": [
+      "Is there a shop nearby?"
+     ],
+     "distractors": [
+      "slowly",
+      "the"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovde ima više prostora.",
+     "translation": "There's more space here.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The house is bright and spacious.",
+     "accepted": [
+      "Kuća je svetla i prostrana."
+     ],
+     "distractors": [
+      "banane",
+      "veruješ"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Selo je udaljeno sat vremena.",
+     "translation": "The village is an hour away.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Distance isn't a problem.",
+     "accepted": [
+      "Udaljenost nije problem."
+     ],
+     "distractors": [
+      "pili",
+      "odsto"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ima li prodavnica u blizini?",
+     "translation": "Is there a shop nearby?",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-36-l12",
+   "title": "Can we afford it?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "priuštiti",
+       "to afford"
+      ],
+      [
+       "pristupačan",
+       "affordable, accessible"
+      ],
+      [
+       "pogodnost",
+       "convenience, perk"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne možemo to da priuštimo.",
+     "accepted": [
+      "We can't afford that."
+     ],
+     "distractors": [
+      "silence",
+      "countryside's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Cene su pristupačne.",
+     "translation": "The prices are affordable.",
+     "answer": "pick",
+     "options": [
+      "Ima li prodavnica u blizini?",
+      "Kuća je svetla i prostrana.",
+      "Cene su pristupačne."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Grad ima svoje pogodnosti.",
+     "accepted": [
+      "The city has its perks."
+     ],
+     "distractors": [
+      "at",
+      "ok"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne možemo to da priuštimo.",
+     "translation": "We can't afford that.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The prices are affordable.",
+     "accepted": [
+      "Cene su pristupačne."
+     ],
+     "distractors": [
+      "Božić",
+      "čija"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Grad ima svoje pogodnosti.",
+     "translation": "The city has its perks.",
+     "answer": "type"
     }
    ]
   },

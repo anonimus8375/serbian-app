@@ -205,6 +205,130 @@
   "nedelje": {
    "en": "Sunday (genitive); weeks",
    "vocab": "nedelja"
+  },
+  "gluma": {
+   "en": "acting",
+   "vocab": "gluma"
+  },
+  "reditelj": {
+   "en": "director",
+   "vocab": "reditelj"
+  },
+  "balet": {
+   "en": "ballet",
+   "vocab": "balet"
+  },
+  "zavesa": {
+   "en": "curtain",
+   "vocab": "zavesa"
+  },
+  "gledalište": {
+   "en": "auditorium",
+   "vocab": "gledaliste"
+  },
+  "kritičar": {
+   "en": "critic",
+   "vocab": "kriticar"
+  },
+  "recenziju": {
+   "en": "review (as object)",
+   "vocab": "kriticar"
+  },
+  "portret": {
+   "en": "portrait",
+   "vocab": "portret"
+  },
+  "skulptura": {
+   "en": "sculpture",
+   "vocab": "skulptura"
+  },
+  "platno": {
+   "en": "canvas, screen",
+   "vocab": "platno"
+  },
+  "na platnu": {
+   "en": "on canvas",
+   "vocab": "platno"
+  },
+  "ram": {
+   "en": "frame",
+   "vocab": "ram"
+  },
+  "melodija": {
+   "en": "melody",
+   "vocab": "melodija"
+  },
+  "refren": {
+   "en": "chorus",
+   "vocab": "refren"
+  },
+  "stih": {
+   "en": "line of verse",
+   "vocab": "stih"
+  },
+  "kompozitor": {
+   "en": "composer",
+   "vocab": "kompozitor"
+  },
+  "dirigent": {
+   "en": "conductor",
+   "vocab": "dirigent"
+  },
+  "književnost": {
+   "en": "literature",
+   "vocab": "knjizevnost"
+  },
+  "književnik": {
+   "en": "writer, man of letters",
+   "vocab": "knjizevnik"
+  },
+  "ivo": {
+   "en": "Ivo (name)",
+   "vocab": "knjizevnik"
+  },
+  "andrić": {
+   "en": "Andrić (surname)",
+   "vocab": "knjizevnik"
+  },
+  "autor": {
+   "en": "author",
+   "vocab": "autor"
+  },
+  "pripovetka": {
+   "en": "short story",
+   "vocab": "pripovetka"
+  },
+  "pripovetku": {
+   "en": "short story (as object)",
+   "vocab": "pripovetka"
+  },
+  "kulturni": {
+   "en": "cultural",
+   "vocab": "kulturni"
+  },
+  "filmski": {
+   "en": "film (adj)",
+   "vocab": "filmski"
+  },
+  "festival": {
+   "en": "festival",
+   "vocab": "filmski"
+  },
+  "muzički": {
+   "en": "musical (adj)",
+   "vocab": "muzicki"
+  },
+  "inspiracija": {
+   "en": "inspiration",
+   "vocab": "inspiracija"
+  },
+  "inspirisati": {
+   "en": "to inspire",
+   "vocab": "inspirisati"
+  },
+  "inspiriše": {
+   "en": "inspires",
+   "vocab": "inspirisati"
   }
  },
  "glossaryEn": {
@@ -1575,6 +1699,760 @@
      "type": "listen",
      "text": "To je njegovo najbolje delo.",
      "translation": "That's his best work.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-42-l11",
+   "title": "On stage",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "gluma",
+       "acting"
+      ],
+      [
+       "reditelj",
+       "director"
+      ],
+      [
+       "balet",
+       "ballet"
+      ],
+      [
+       "zavesa",
+       "curtain"
+      ],
+      [
+       "gledalište",
+       "auditorium"
+      ],
+      [
+       "kritičar",
+       "critic"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gluma je bila odlična.",
+     "accepted": [
+      "The acting was excellent."
+     ],
+     "distractors": [
+      "picture",
+      "this"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je reditelj?",
+     "translation": "Who's the director?",
+     "answer": "pick",
+     "options": [
+      "Ivo Andrić je veliki književnik.",
+      "Kompozitor je iz Italije.",
+      "Ko je reditelj?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Vodim te na balet.",
+     "accepted": [
+      "I'm taking you to the ballet."
+     ],
+     "distractors": [
+      "contemporary",
+      "cheese"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zavesa pada.",
+     "translation": "The curtain falls.",
+     "answer": "pick",
+     "options": [
+      "Dirigent je bio odličan.",
+      "Ovo je portret moje babe.",
+      "Zavesa pada."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gledalište je bilo puno.",
+     "accepted": [
+      "The auditorium was full."
+     ],
+     "distractors": [
+      "song",
+      "this"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kritičar je napisao dobru recenziju.",
+     "translation": "The critic wrote a good review.",
+     "answer": "pick",
+     "options": [
+      "Ti si moja inspiracija.",
+      "Ovaj grad me inspiriše.",
+      "Kritičar je napisao dobru recenziju."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gluma je bila odlična.",
+     "translation": "The acting was excellent.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Who's the director?",
+     "accepted": [
+      "Ko je reditelj?"
+     ],
+     "distractors": [
+      "ljubimcem",
+      "ulica"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vodim te na balet.",
+     "translation": "I'm taking you to the ballet.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The curtain falls.",
+     "accepted": [
+      "Zavesa pada."
+     ],
+     "distractors": [
+      "izgrađena",
+      "riba"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gledalište je bilo puno.",
+     "translation": "The auditorium was full.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The critic wrote a good review.",
+     "accepted": [
+      "Kritičar je napisao dobru recenziju."
+     ],
+     "distractors": [
+      "predlažem",
+      "hiljadu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-42-l12",
+   "title": "In the gallery",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "portret",
+       "portrait"
+      ],
+      [
+       "skulptura",
+       "sculpture"
+      ],
+      [
+       "platno",
+       "canvas, screen"
+      ],
+      [
+       "ram",
+       "frame"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je portret moje babe.",
+     "accepted": [
+      "This is a portrait of my grandma."
+     ],
+     "distractors": [
+      "his",
+      "leading"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova skulptura mi se ne sviđa.",
+     "translation": "I don't like this sculpture.",
+     "answer": "pick",
+     "options": [
+      "Vodim te na balet.",
+      "Ova skulptura mi se ne sviđa.",
+      "Melodija mi je poznata."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je ulje na platnu.",
+     "accepted": [
+      "It's oil on canvas."
+     ],
+     "distractors": [
+      "five",
+      "excellent"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ram je lepši od slike!",
+     "translation": "The frame is nicer than the picture!",
+     "answer": "pick",
+     "options": [
+      "Ram je lepši od slike!",
+      "Zavesa pada.",
+      "Ko je autor ove knjige?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je portret moje babe.",
+     "translation": "This is a portrait of my grandma.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't like this sculpture.",
+     "accepted": [
+      "Ova skulptura mi se ne sviđa."
+     ],
+     "distractors": [
+      "dodajte",
+      "nedeljno"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je ulje na platnu.",
+     "translation": "It's oil on canvas.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The frame is nicer than the picture!",
+     "accepted": [
+      "Ram je lepši od slike!"
+     ],
+     "distractors": [
+      "plivaš",
+      "očekujem"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-42-l13",
+   "title": "Music",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "melodija",
+       "melody"
+      ],
+      [
+       "refren",
+       "chorus"
+      ],
+      [
+       "stih",
+       "line of verse"
+      ],
+      [
+       "kompozitor",
+       "composer"
+      ],
+      [
+       "dirigent",
+       "conductor"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Melodija mi je poznata.",
+     "accepted": [
+      "The melody sounds familiar."
+     ],
+     "distractors": [
+      "great",
+      "work"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Svi znaju refren.",
+     "translation": "Everybody knows the chorus.",
+     "answer": "pick",
+     "options": [
+      "Kompozitor je iz Italije.",
+      "Pročitala sam jednu pripovetku.",
+      "Svi znaju refren."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je moj omiljeni stih.",
+     "accepted": [
+      "This is my favourite line."
+     ],
+     "distractors": [
+      "art",
+      "thousand"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kompozitor je iz Italije.",
+     "translation": "The composer is from Italy.",
+     "answer": "pick",
+     "options": [
+      "Svi znaju refren.",
+      "Kompozitor je iz Italije.",
+      "Ovaj grad me inspiriše."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dirigent je bio odličan.",
+     "accepted": [
+      "The conductor was excellent."
+     ],
+     "distractors": [
+      "song",
+      "everybody"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Melodija mi je poznata.",
+     "translation": "The melody sounds familiar.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Everybody knows the chorus.",
+     "accepted": [
+      "Svi znaju refren."
+     ],
+     "distractors": [
+      "slobodno",
+      "vožnja"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je moj omiljeni stih.",
+     "translation": "This is my favourite line.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The composer is from Italy.",
+     "accepted": [
+      "Kompozitor je iz Italije."
+     ],
+     "distractors": [
+      "parkira",
+      "lale"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dirigent je bio odličan.",
+     "translation": "The conductor was excellent.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-42-l14",
+   "title": "Literature",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "književnost",
+       "literature"
+      ],
+      [
+       "književnik",
+       "writer, man of letters"
+      ],
+      [
+       "autor",
+       "author"
+      ],
+      [
+       "pripovetka",
+       "short story"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Čitam srpsku književnost.",
+     "accepted": [
+      "I read Serbian literature."
+     ],
+     "distractors": [
+      "pages",
+      "knows"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ivo Andrić je veliki književnik.",
+     "translation": "Ivo Andrić is a great writer.",
+     "answer": "pick",
+     "options": [
+      "Ova skulptura mi se ne sviđa.",
+      "Ram je lepši od slike!",
+      "Ivo Andrić je veliki književnik."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ko je autor ove knjige?",
+     "accepted": [
+      "Who's the author of this book?"
+     ],
+     "distractors": [
+      "speechless",
+      "boring"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pročitala sam jednu pripovetku.",
+     "translation": "I read a short story.",
+     "answer": "pick",
+     "options": [
+      "To je ulje na platnu.",
+      "Melodija mi je poznata.",
+      "Pročitala sam jednu pripovetku."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čitam srpsku književnost.",
+     "translation": "I read Serbian literature.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Ivo Andrić is a great writer.",
+     "accepted": [
+      "Ivo Andrić je veliki književnik."
+     ],
+     "distractors": [
+      "zrna",
+      "dam"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je autor ove knjige?",
+     "translation": "Who's the author of this book?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I read a short story.",
+     "accepted": [
+      "Pročitala sam jednu pripovetku."
+     ],
+     "distractors": [
+      "pušio",
+      "čips"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-42-l15",
+   "title": "Culture",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kulturni",
+       "cultural"
+      ],
+      [
+       "filmski",
+       "film (adj)"
+      ],
+      [
+       "muzički",
+       "musical (adj)"
+      ],
+      [
+       "inspiracija",
+       "inspiration"
+      ],
+      [
+       "inspirisati",
+       "to inspire"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je kulturni centar.",
+     "accepted": [
+      "This is a cultural centre."
+     ],
+     "distractors": [
+      "classics",
+      "most"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idemo na filmski festival.",
+     "translation": "We're going to a film festival.",
+     "answer": "pick",
+     "options": [
+      "Idemo na filmski festival.",
+      "Svi znaju refren.",
+      "Ram je lepši od slike!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ima muzički talenat.",
+     "accepted": [
+      "He has a musical talent."
+     ],
+     "distractors": [
+      "too",
+      "closed"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ti si moja inspiracija.",
+     "translation": "You're my inspiration.",
+     "answer": "pick",
+     "options": [
+      "To je ulje na platnu.",
+      "Ti si moja inspiracija.",
+      "Ivo Andrić je veliki književnik."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovaj grad me inspiriše.",
+     "accepted": [
+      "This city inspires me."
+     ],
+     "distractors": [
+      "contemporary",
+      "andrić's"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je kulturni centar.",
+     "translation": "This is a cultural centre.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're going to a film festival.",
+     "accepted": [
+      "Idemo na filmski festival."
+     ],
+     "distractors": [
+      "Nikolu",
+      "dosadna"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ima muzički talenat.",
+     "translation": "He has a musical talent.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You're my inspiration.",
+     "accepted": [
+      "Ti si moja inspiracija."
+     ],
+     "distractors": [
+      "slažemo",
+      "mlade"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj grad me inspiriše.",
+     "translation": "This city inspires me.",
      "answer": "type"
     }
    ]

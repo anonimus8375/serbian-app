@@ -106,6 +106,78 @@
   },
   "nikolu": {
    "en": "Nikola (object): Svetog Nikolu"
+  },
+  "pop": {
+   "en": "priest",
+   "vocab": "pop"
+  },
+  "ikona": {
+   "en": "icon",
+   "vocab": "ikona"
+  },
+  "na zidu": {
+   "en": "on the wall",
+   "vocab": "ikona"
+  },
+  "krst": {
+   "en": "cross",
+   "vocab": "krst"
+  },
+  "zlatni": {
+   "en": "gold",
+   "vocab": "krst"
+  },
+  "tamjan": {
+   "en": "incense",
+   "vocab": "tamjan"
+  },
+  "molitva": {
+   "en": "prayer",
+   "vocab": "molitva"
+  },
+  "moliti se": {
+   "en": "to pray",
+   "vocab": "moliti-se"
+  },
+  "moli": {
+   "en": "prays (with “se”)",
+   "vocab": "moliti-se"
+  },
+  "svečanost": {
+   "en": "ceremony, celebration",
+   "vocab": "svecanost"
+  },
+  "svečan": {
+   "en": "festive, formal",
+   "vocab": "svecan"
+  },
+  "svečanu": {
+   "en": "festive (feminine, as object)",
+   "vocab": "svecan"
+  },
+  "blagosloviti": {
+   "en": "to bless",
+   "vocab": "blagosloviti"
+  },
+  "blagoslovio": {
+   "en": "blessed (man)",
+   "vocab": "blagosloviti"
+  },
+  "blagoslov": {
+   "en": "blessing",
+   "vocab": "blagoslov"
+  },
+  "pravoslavac": {
+   "en": "Orthodox Christian",
+   "vocab": "pravoslavac"
+  },
+  "mrsan": {
+   "en": "with meat and dairy (not fasting)",
+   "vocab": "mrsan"
+  },
+  "mrsna": {
+   "en": "with meat and dairy (feminine)",
+   "vocab": "mrsan"
   }
  },
  "glossaryEn": {
@@ -1238,6 +1310,378 @@
      "text": "Žito se uzima prvo.",
      "translation": "You take the žito first.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-50-l10",
+   "title": "In church",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pop",
+       "priest"
+      ],
+      [
+       "ikona",
+       "icon"
+      ],
+      [
+       "krst",
+       "cross"
+      ],
+      [
+       "tamjan",
+       "incense"
+      ],
+      [
+       "molitva",
+       "prayer"
+      ],
+      [
+       "moliti se",
+       "to pray"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pop dolazi pre ručka.",
+     "accepted": [
+      "The priest comes before lunch."
+     ],
+     "distractors": [
+      "let's",
+      "festive"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na zidu je stara ikona.",
+     "translation": "There's an old icon on the wall.",
+     "answer": "pick",
+     "options": [
+      "Na zidu je stara ikona.",
+      "Molitva je kratka.",
+      "Kuća miriše na tamjan."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nosi mali zlatni krst.",
+     "accepted": [
+      "She wears a small gold cross."
+     ],
+     "distractors": [
+      "nenad",
+      "fasting"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kuća miriše na tamjan.",
+     "translation": "The house smells of incense.",
+     "answer": "pick",
+     "options": [
+      "Baba se moli svako veče.",
+      "Nosi mali zlatni krst.",
+      "Kuća miriše na tamjan."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Molitva je kratka.",
+     "accepted": [
+      "The prayer is short."
+     ],
+     "distractors": [
+      "know",
+      "meat"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Baba se moli svako veče.",
+     "translation": "Grandma prays every evening.",
+     "answer": "pick",
+     "options": [
+      "To je velika svečanost.",
+      "Pop je blagoslovio kuću.",
+      "Baba se moli svako veče."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pop dolazi pre ručka.",
+     "translation": "The priest comes before lunch.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There's an old icon on the wall.",
+     "accepted": [
+      "Na zidu je stara ikona."
+     ],
+     "distractors": [
+      "drugog",
+      "zavisi"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nosi mali zlatni krst.",
+     "translation": "She wears a small gold cross.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The house smells of incense.",
+     "accepted": [
+      "Kuća miriše na tamjan."
+     ],
+     "distractors": [
+      "smršam",
+      "smatraš"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Molitva je kratka.",
+     "translation": "The prayer is short.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Grandma prays every evening.",
+     "accepted": [
+      "Baba se moli svako veče."
+     ],
+     "distractors": [
+      "ova",
+      "venčali"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-50-l11",
+   "title": "The feast day",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "svečanost",
+       "ceremony, celebration"
+      ],
+      [
+       "svečan",
+       "festive, formal"
+      ],
+      [
+       "blagosloviti",
+       "to bless"
+      ],
+      [
+       "blagoslov",
+       "blessing"
+      ],
+      [
+       "pravoslavac",
+       "Orthodox Christian"
+      ],
+      [
+       "mrsan",
+       "with meat and dairy (not fasting)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je velika svečanost.",
+     "accepted": [
+      "It's a big celebration."
+     ],
+     "distractors": [
+      "has",
+      "which"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Obuci svečanu haljinu.",
+     "translation": "Put on a formal dress.",
+     "answer": "pick",
+     "options": [
+      "Imate moj blagoslov!",
+      "Obuci svečanu haljinu.",
+      "Pop dolazi pre ručka."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pop je blagoslovio kuću.",
+     "accepted": [
+      "The priest blessed the house."
+     ],
+     "distractors": [
+      "slava",
+      "which"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imate moj blagoslov!",
+     "translation": "You have my blessing!",
+     "answer": "pick",
+     "options": [
+      "Imate moj blagoslov!",
+      "Nosi mali zlatni krst.",
+      "Pop je blagoslovio kuću."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moj deda je pravoslavac.",
+     "accepted": [
+      "My grandpa is Orthodox."
+     ],
+     "distractors": [
+      "with",
+      "has"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ove godine je slava mrsna.",
+     "translation": "This year the slava isn't a fasting one.",
+     "answer": "pick",
+     "options": [
+      "To je velika svečanost.",
+      "Kuća miriše na tamjan.",
+      "Ove godine je slava mrsna."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je velika svečanost.",
+     "translation": "It's a big celebration.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Put on a formal dress.",
+     "accepted": [
+      "Obuci svečanu haljinu."
+     ],
+     "distractors": [
+      "tetovaže",
+      "idemo"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pop je blagoslovio kuću.",
+     "translation": "The priest blessed the house.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You have my blessing!",
+     "accepted": [
+      "Imate moj blagoslov!"
+     ],
+     "distractors": [
+      "popunite",
+      "hotel"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj deda je pravoslavac.",
+     "translation": "My grandpa is Orthodox.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This year the slava isn't a fasting one.",
+     "accepted": [
+      "Ove godine je slava mrsna."
+     ],
+     "distractors": [
+      "sviram",
+      "drugom"
+     ]
     }
    ]
   },

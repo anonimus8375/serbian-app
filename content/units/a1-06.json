@@ -90,6 +90,18 @@
   },
   "tara": {
    "en": "Tara (Una's sister)"
+  },
+  "osmeh": {
+   "en": "smile",
+   "vocab": "osmeh"
+  },
+  "predmet": {
+   "en": "object, thing",
+   "vocab": "predmet"
+  },
+  "dečak": {
+   "en": "boy",
+   "vocab": "decak"
   }
  },
  "glossaryEn": {
@@ -1273,6 +1285,105 @@
       "Nije loše."
      ],
      "correct": 0
+    }
+   ]
+  },
+  {
+   "id": "a1-06-l9",
+   "title": "A smile, a thing",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "osmeh",
+       "smile"
+      ],
+      [
+       "predmet",
+       "object, thing"
+      ],
+      [
+       "dečak",
+       "boy"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Vidi taj osmeh!",
+     "accepted": [
+      "Look at that smile!"
+     ],
+     "distractors": [
+      "over",
+      "my"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šta je ovaj predmet?",
+     "translation": "What is this object?",
+     "answer": "pick",
+     "options": [
+      "Vidi taj osmeh!",
+      "Ko je ovaj dečak?",
+      "Šta je ovaj predmet?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ko je ovaj dečak?",
+     "accepted": [
+      "Who is this boy?",
+      "Who's this boy?"
+     ],
+     "distractors": [
+      "yes",
+      "there"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vidi taj osmeh!",
+     "translation": "Look at that smile!",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What is this object?",
+     "accepted": [
+      "Šta je ovaj predmet?"
+     ],
+     "distractors": [
+      "momak",
+      "pica"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je ovaj dečak?",
+     "translation": "Who is this boy?",
+     "answer": "type"
     }
    ]
   },

@@ -112,6 +112,46 @@
   },
   "utakmicu": {
    "en": "match, game (as object)"
+  },
+  "provod": {
+   "en": "good time, night out",
+   "vocab": "provod"
+  },
+  "dosađivati se": {
+   "en": "to be bored",
+   "vocab": "dosadjivati-se"
+  },
+  "dosađivao": {
+   "en": "was bored (man, with “se”)",
+   "vocab": "dosadjivati-se"
+  },
+  "odmoriti": {
+   "en": "to rest",
+   "vocab": "odmoriti"
+  },
+  "odmorim": {
+   "en": "I rest",
+   "vocab": "odmoriti"
+  },
+  "sinoćnji": {
+   "en": "last night's",
+   "vocab": "sinocnji"
+  },
+  "jučerašnji": {
+   "en": "yesterday's",
+   "vocab": "jucerasnji"
+  },
+  "današnji": {
+   "en": "today's",
+   "vocab": "danasnji"
+  },
+  "sutrašnji": {
+   "en": "tomorrow's",
+   "vocab": "sutrasnji"
+  },
+  "prekjuče": {
+   "en": "the day before yesterday",
+   "vocab": "prekjuce"
   }
  },
  "glossaryEn": {
@@ -1360,6 +1400,264 @@
      "prompt": "Čitala sam ceo dan.",
      "accepted": [
       "I read all day"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-01-l10",
+   "title": "A good or a boring weekend",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "provod",
+       "good time, night out"
+      ],
+      [
+       "dosađivati se",
+       "to be bored"
+      ],
+      [
+       "odmoriti",
+       "to rest"
+      ],
+      [
+       "sinoćnji",
+       "last night's"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kakav provod, bilo je odlično!",
+     "accepted": [
+      "What a night out, it was excellent!"
+     ],
+     "distractors": [
+      "saturday",
+      "i'm"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ceo vikend sam se dosađivao.",
+     "translation": "I was bored all weekend.",
+     "answer": "pick",
+     "options": [
+      "Kakva žurka! Nisam spavao, gledao sam sinoćnji film.",
+      "Šta ima za današnji ručak?",
+      "Ceo vikend sam se dosađivao."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoću malo da odmorim.",
+     "accepted": [
+      "I want to rest a little."
+     ],
+     "distractors": [
+      "rested",
+      "we"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kakva žurka! Nisam spavao, gledao sam sinoćnji film.",
+     "translation": "What a party! I didn't sleep, I watched last night's film.",
+     "answer": "pick",
+     "options": [
+      "Hoću malo da odmorim.",
+      "Ceo vikend sam se dosađivao.",
+      "Kakva žurka! Nisam spavao, gledao sam sinoćnji film."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kakav provod, bilo je odlično!",
+     "translation": "What a night out, it was excellent!",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I was bored all weekend.",
+     "accepted": [
+      "Ceo vikend sam se dosađivao."
+     ],
+     "distractors": [
+      "obožavam",
+      "noć"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću malo da odmorim.",
+     "translation": "I want to rest a little.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What a party! I didn't sleep, I watched last night's film.",
+     "accepted": [
+      "Kakva žurka! Nisam spavao, gledao sam sinoćnji film."
+     ],
+     "distractors": [
+      "njegov",
+      "osamsto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-01-l11",
+   "title": "Today's, yesterday's, tomorrow's",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "jučerašnji",
+       "yesterday's"
+      ],
+      [
+       "današnji",
+       "today's"
+      ],
+      [
+       "sutrašnji",
+       "tomorrow's"
+      ],
+      [
+       "prekjuče",
+       "the day before yesterday"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hleb je jučerašnji.",
+     "accepted": [
+      "The bread is yesterday's."
+     ],
+     "distractors": [
+      "do",
+      "from"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šta ima za današnji ručak?",
+     "translation": "What's for today's lunch?",
+     "answer": "pick",
+     "options": [
+      "Kakva žurka! Nisam spavao, gledao sam sinoćnji film.",
+      "Šta ima za današnji ručak?",
+      "Kakav provod, bilo je odlično!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koji je tvoj sutrašnji plan?",
+     "accepted": [
+      "What's your plan for tomorrow?"
+     ],
+     "distractors": [
+      "watch",
+      "at"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prekjuče sam ceo dan spavao.",
+     "translation": "The day before yesterday I slept all day.",
+     "answer": "pick",
+     "options": [
+      "Prekjuče sam ceo dan spavao.",
+      "Hleb je jučerašnji.",
+      "Koji je tvoj sutrašnji plan?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hleb je jučerašnji.",
+     "translation": "The bread is yesterday's.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What's for today's lunch?",
+     "accepted": [
+      "Šta ima za današnji ručak?"
+     ],
+     "distractors": [
+      "košarku",
+      "šećer"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koji je tvoj sutrašnji plan?",
+     "translation": "What's your plan for tomorrow?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The day before yesterday I slept all day.",
+     "accepted": [
+      "Prekjuče sam ceo dan spavao."
+     ],
+     "distractors": [
+      "pišem",
+      "vozom"
      ]
     }
    ]

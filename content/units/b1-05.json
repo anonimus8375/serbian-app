@@ -109,6 +109,70 @@
   "pričaj": {
    "en": "talk! (to a friend): ne pričaj = don't talk",
    "vocab": "pricati"
+  },
+  "zapamtiti": {
+   "en": "to remember, to memorise",
+   "vocab": "zapamtiti"
+  },
+  "zapamti": {
+   "en": "remember",
+   "vocab": "zapamtiti"
+  },
+  "pamtiti": {
+   "en": "to remember",
+   "vocab": "pamtiti"
+  },
+  "pamtim": {
+   "en": "I remember",
+   "vocab": "pamtiti"
+  },
+  "imena": {
+   "en": "names",
+   "vocab": "ime"
+  },
+  "pamćenje": {
+   "en": "memory",
+   "vocab": "pamcenje"
+  },
+  "podsetiti": {
+   "en": "to remind",
+   "vocab": "podsetiti"
+  },
+  "podseti": {
+   "en": "remind",
+   "vocab": "podsetiti"
+  },
+  "podsećati": {
+   "en": "to remind (of)",
+   "vocab": "podsecati"
+  },
+  "podsećaš": {
+   "en": "you remind",
+   "vocab": "podsecati"
+  },
+  "podsetnik": {
+   "en": "reminder",
+   "vocab": "podsetnik"
+  },
+  "oprezan": {
+   "en": "careful",
+   "vocab": "oprezan"
+  },
+  "oprezno": {
+   "en": "carefully",
+   "vocab": "oprezno"
+  },
+  "oprez": {
+   "en": "caution",
+   "vocab": "oprez"
+  },
+  "prekinuti": {
+   "en": "to interrupt, to stop",
+   "vocab": "prekinuti"
+  },
+  "prekidam": {
+   "en": "I interrupt",
+   "vocab": "prekinuti"
   }
  },
  "glossaryEn": {
@@ -1409,6 +1473,321 @@
      "text": "Ne brinite za mene.",
      "translation": "Don't worry about me.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-05-l12",
+   "title": "Remember it",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zapamtiti",
+       "to remember, to memorise"
+      ],
+      [
+       "pamtiti",
+       "to remember"
+      ],
+      [
+       "pamćenje",
+       "memory"
+      ],
+      [
+       "podsetiti",
+       "to remind"
+      ],
+      [
+       "podsećati",
+       "to remind (of)"
+      ],
+      [
+       "podsetnik",
+       "reminder"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zapamti ovaj broj.",
+     "accepted": [
+      "Remember this number."
+     ],
+     "distractors": [
+      "little",
+      "there's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne pamtim imena.",
+     "translation": "I don't remember names.",
+     "answer": "pick",
+     "options": [
+      "Izvini što te prekidam.",
+      "Vozi oprezno!",
+      "Ne pamtim imena."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imaš odlično pamćenje.",
+     "accepted": [
+      "You have an excellent memory."
+     ],
+     "distractors": [
+      "know",
+      "take"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Podseti me sutra.",
+     "translation": "Remind me tomorrow.",
+     "answer": "pick",
+     "options": [
+      "Napravila sam podsetnik.",
+      "Podseti me sutra.",
+      "Oprez, pas!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Podsećaš me na sestru.",
+     "accepted": [
+      "You remind me of my sister."
+     ],
+     "distractors": [
+      "passport",
+      "drink"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Napravila sam podsetnik.",
+     "translation": "I made a reminder.",
+     "answer": "pick",
+     "options": [
+      "Zapamti ovaj broj.",
+      "Imaš odlično pamćenje.",
+      "Napravila sam podsetnik."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zapamti ovaj broj.",
+     "translation": "Remember this number.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't remember names.",
+     "accepted": [
+      "Ne pamtim imena."
+     ],
+     "distractors": [
+      "dvaput",
+      "bravo"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaš odlično pamćenje.",
+     "translation": "You have an excellent memory.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Remind me tomorrow.",
+     "accepted": [
+      "Podseti me sutra."
+     ],
+     "distractors": [
+      "napraviću",
+      "papuče"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Podsećaš me na sestru.",
+     "translation": "You remind me of my sister.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I made a reminder.",
+     "accepted": [
+      "Napravila sam podsetnik."
+     ],
+     "distractors": [
+      "polazak",
+      "loša"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-05-l13",
+   "title": "Careful!",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "oprezan",
+       "careful"
+      ],
+      [
+       "oprezno",
+       "carefully"
+      ],
+      [
+       "oprez",
+       "caution"
+      ],
+      [
+       "prekinuti",
+       "to interrupt, to stop"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Budi oprezan na putu.",
+     "accepted": [
+      "Be careful on the road."
+     ],
+     "distractors": [
+      "slice",
+      "you're"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vozi oprezno!",
+     "translation": "Drive carefully!",
+     "answer": "pick",
+     "options": [
+      "Budi oprezan na putu.",
+      "Podseti me sutra.",
+      "Vozi oprezno!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Oprez, pas!",
+     "accepted": [
+      "Beware of the dog!"
+     ],
+     "distractors": [
+      "least",
+      "worry"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izvini što te prekidam.",
+     "translation": "Sorry to interrupt you.",
+     "answer": "pick",
+     "options": [
+      "Izvini što te prekidam.",
+      "Budi oprezan na putu.",
+      "Zapamti ovaj broj."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Budi oprezan na putu.",
+     "translation": "Be careful on the road.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Drive carefully!",
+     "accepted": [
+      "Vozi oprezno!"
+     ],
+     "distractors": [
+      "jaka",
+      "ujutru"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Oprez, pas!",
+     "translation": "Beware of the dog!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Sorry to interrupt you.",
+     "accepted": [
+      "Izvini što te prekidam."
+     ],
+     "distractors": [
+      "dajte",
+      "napolju"
+     ]
     }
    ]
   },

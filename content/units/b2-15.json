@@ -198,6 +198,70 @@
   "komšijin": {
    "en": "the neighbour's (masculine)",
    "vocab": "komsijin"
+  },
+  "tvrdnja": {
+   "en": "claim",
+   "vocab": "tvrdnja"
+  },
+  "tačna": {
+   "en": "correct (feminine)",
+   "vocab": "tvrdnja"
+  },
+  "istaći": {
+   "en": "to point out, to highlight",
+   "vocab": "istaci"
+  },
+  "istaknem": {
+   "en": "I point out",
+   "vocab": "istaci"
+  },
+  "naglasiti": {
+   "en": "to emphasise",
+   "vocab": "naglasiti"
+  },
+  "naglasim": {
+   "en": "I emphasise",
+   "vocab": "naglasiti"
+  },
+  "obrazložiti": {
+   "en": "to give reasons for",
+   "vocab": "obrazloziti"
+  },
+  "obrazložiš": {
+   "en": "you give reasons",
+   "vocab": "obrazloziti"
+  },
+  "kritikovati": {
+   "en": "to criticise",
+   "vocab": "kritikovati"
+  },
+  "kritikuješ": {
+   "en": "you criticise",
+   "vocab": "kritikovati"
+  },
+  "kritičan": {
+   "en": "critical",
+   "vocab": "kritican"
+  },
+  "kritična": {
+   "en": "critical (feminine)",
+   "vocab": "kritican"
+  },
+  "sebi": {
+   "en": "oneself (to, about)",
+   "vocab": "kritican"
+  },
+  "osporiti": {
+   "en": "to dispute",
+   "vocab": "osporiti"
+  },
+  "ospori": {
+   "en": "disputes",
+   "vocab": "osporiti"
+  },
+  "dosledan": {
+   "en": "consistent",
+   "vocab": "dosledan"
   }
  },
  "glossaryEn": {
@@ -547,7 +611,7 @@
       "Stvar je u tome što nemamo vremena."
      ],
      "distractors": [
-      "zlatibor",
+      "Zlatibor",
       "jasno"
      ],
      "grammar": "arguing"
@@ -1581,6 +1645,264 @@
       "To je sasvim druga stvar.",
       "Bio je to sasvim normalan razgovor.",
       "Ostajem pri svom."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-15-l11",
+   "title": "Make your point",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "tvrdnja",
+       "claim"
+      ],
+      [
+       "istaći",
+       "to point out, to highlight"
+      ],
+      [
+       "naglasiti",
+       "to emphasise"
+      ],
+      [
+       "obrazložiti",
+       "to give reasons for"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ta tvrdnja nije tačna.",
+     "accepted": [
+      "That claim isn't correct."
+     ],
+     "distractors": [
+      "is",
+      "walking"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću da istaknem jednu stvar.",
+     "translation": "I want to point out one thing.",
+     "answer": "pick",
+     "options": [
+      "Moram to da naglasim.",
+      "Ta tvrdnja nije tačna.",
+      "Hoću da istaknem jednu stvar."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moram to da naglasim.",
+     "accepted": [
+      "I have to emphasise that."
+     ],
+     "distractors": [
+      "perfectly",
+      "finish"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možeš li to da obrazložiš?",
+     "translation": "Can you give reasons for that?",
+     "answer": "pick",
+     "options": [
+      "Moram to da naglasim.",
+      "Bar je dosledan.",
+      "Možeš li to da obrazložiš?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ta tvrdnja nije tačna.",
+     "translation": "That claim isn't correct.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I want to point out one thing.",
+     "accepted": [
+      "Hoću da istaknem jednu stvar."
+     ],
+     "distractors": [
+      "uglavnom",
+      "čitao"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moram to da naglasim.",
+     "translation": "I have to emphasise that.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Can you give reasons for that?",
+     "accepted": [
+      "Možeš li to da obrazložiš?"
+     ],
+     "distractors": [
+      "meseca",
+      "mnogi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-15-l12",
+   "title": "Criticise",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kritikovati",
+       "to criticise"
+      ],
+      [
+       "kritičan",
+       "critical"
+      ],
+      [
+       "osporiti",
+       "to dispute"
+      ],
+      [
+       "dosledan",
+       "consistent"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Stalno me kritikuješ!",
+     "accepted": [
+      "You're always criticising me!"
+     ],
+     "distractors": [
+      "garden",
+      "help"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Previše si kritična prema sebi.",
+     "translation": "You're too critical of yourself.",
+     "answer": "pick",
+     "options": [
+      "Previše si kritična prema sebi.",
+      "Možeš li to da obrazložiš?",
+      "Moram to da naglasim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To niko ne može da ospori.",
+     "accepted": [
+      "Nobody can dispute that."
+     ],
+     "distractors": [
+      "eaten",
+      "sticking"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bar je dosledan.",
+     "translation": "At least he's consistent.",
+     "answer": "pick",
+     "options": [
+      "Bar je dosledan.",
+      "Hoću da istaknem jednu stvar.",
+      "Previše si kritična prema sebi."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stalno me kritikuješ!",
+     "translation": "You're always criticising me!",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You're too critical of yourself.",
+     "accepted": [
+      "Previše si kritična prema sebi."
+     ],
+     "distractors": [
+      "uspeli",
+      "rukavi"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To niko ne može da ospori.",
+     "translation": "Nobody can dispute that.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "At least he's consistent.",
+     "accepted": [
+      "Bar je dosledan."
+     ],
+     "distractors": [
+      "keš",
+      "dokaz"
      ]
     }
    ]

@@ -145,6 +145,154 @@
   },
   "seriji": {
    "en": "series (location): u seriji = in the series"
+  },
+  "emisija": {
+   "en": "programme",
+   "vocab": "emisija"
+  },
+  "voditelj": {
+   "en": "presenter",
+   "vocab": "voditelj"
+  },
+  "voditeljka": {
+   "en": "presenter (woman)",
+   "vocab": "voditeljka"
+  },
+  "kviz": {
+   "en": "quiz",
+   "vocab": "kviz"
+  },
+  "rijaliti": {
+   "en": "reality show",
+   "vocab": "rijaliti"
+  },
+  "gledalac": {
+   "en": "viewer",
+   "vocab": "gledalac"
+  },
+  "gledalaca": {
+   "en": "of viewers",
+   "vocab": "gledalac"
+  },
+  "žanr": {
+   "en": "genre",
+   "vocab": "zanr"
+  },
+  "triler": {
+   "en": "thriller",
+   "vocab": "triler"
+  },
+  "horor": {
+   "en": "horror film",
+   "vocab": "horor"
+  },
+  "ljubavni": {
+   "en": "love (adj), romantic",
+   "vocab": "ljubavni"
+  },
+  "naučna fantastika": {
+   "en": "science fiction",
+   "vocab": "naucna-fantastika"
+  },
+  "naučnu fantastiku": {
+   "en": "science fiction (as object)",
+   "vocab": "naucna-fantastika"
+  },
+  "animirani": {
+   "en": "animated",
+   "vocab": "animirani"
+  },
+  "animirane": {
+   "en": "animated (plural, as object)",
+   "vocab": "animirani"
+  },
+  "snimati": {
+   "en": "to film, to record",
+   "vocab": "snimati"
+  },
+  "snimaju": {
+   "en": "they film",
+   "vocab": "snimati"
+  },
+  "snimanje": {
+   "en": "filming, recording",
+   "vocab": "snimanje"
+  },
+  "trajalo": {
+   "en": "lasted (neuter)",
+   "vocab": "snimanje"
+  },
+  "scenario": {
+   "en": "screenplay",
+   "vocab": "scenario"
+  },
+  "producent": {
+   "en": "producer",
+   "vocab": "producent"
+  },
+  "premijera": {
+   "en": "premiere",
+   "vocab": "premijera"
+  },
+  "sinhronizacija": {
+   "en": "dubbing",
+   "vocab": "sinhronizacija"
+  },
+  "sinhronizacije": {
+   "en": "of dubbing",
+   "vocab": "sinhronizacija"
+  },
+  "čitanje": {
+   "en": "reading",
+   "vocab": "citanje"
+  },
+  "opušta": {
+   "en": "relaxes",
+   "vocab": "opustati"
+  },
+  "čitalac": {
+   "en": "reader",
+   "vocab": "citalac"
+  },
+  "stranica": {
+   "en": "page",
+   "vocab": "stranica"
+  },
+  "stranici": {
+   "en": "page (on)",
+   "vocab": "stranica"
+  },
+  "poglavlje": {
+   "en": "chapter",
+   "vocab": "poglavlje"
+  },
+  "pročitala": {
+   "en": "read (woman)",
+   "vocab": "procitati"
+  },
+  "bestseler": {
+   "en": "bestseller",
+   "vocab": "bestseler"
+  },
+  "zbirka": {
+   "en": "collection (of stories)",
+   "vocab": "zbirka"
+  },
+  "junakinja": {
+   "en": "heroine",
+   "vocab": "junakinja"
+  },
+  "negativac": {
+   "en": "villain",
+   "vocab": "negativac"
+  },
+  "pripovedač": {
+   "en": "narrator",
+   "vocab": "pripovedac"
+  },
+  "nastavak": {
+   "en": "sequel, continuation",
+   "vocab": "nastavak"
   }
  },
  "glossaryEn": {
@@ -1570,6 +1718,879 @@
    ]
   },
   {
+   "id": "b1-31-l12",
+   "title": "What's on?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "emisija",
+       "programme"
+      ],
+      [
+       "voditelj",
+       "presenter"
+      ],
+      [
+       "voditeljka",
+       "presenter (woman)"
+      ],
+      [
+       "kviz",
+       "quiz"
+      ],
+      [
+       "rijaliti",
+       "reality show"
+      ],
+      [
+       "gledalac",
+       "viewer"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koja je tvoja omiljena emisija?",
+     "accepted": [
+      "What's your favourite programme?"
+     ],
+     "distractors": [
+      "series",
+      "asked"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Voditelj je bio smešan.",
+     "translation": "The presenter was funny.",
+     "answer": "pick",
+     "options": [
+      "Voditelj je bio smešan.",
+      "Čitanje me opušta.",
+      "Pročitala sam prvo poglavlje."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sviđa mi se nova voditeljka.",
+     "accepted": [
+      "I like the new presenter."
+     ],
+     "distractors": [
+      "do",
+      "too"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tata uvek gleda kviz.",
+     "translation": "Dad always watches the quiz.",
+     "answer": "pick",
+     "options": [
+      "Tata uvek gleda kviz.",
+      "Čitanje me opušta.",
+      "Negativac je najbolji lik."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne gledam rijaliti.",
+     "accepted": [
+      "I don't watch reality shows."
+     ],
+     "distractors": [
+      "anything",
+      "recommend"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Emisija ima puno gledalaca.",
+     "translation": "The programme has a lot of viewers.",
+     "answer": "pick",
+     "options": [
+      "Premijera je sutra uveče.",
+      "Emisija ima puno gledalaca.",
+      "Na kojoj si stranici?"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koja je tvoja omiljena emisija?",
+     "translation": "What's your favourite programme?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The presenter was funny.",
+     "accepted": [
+      "Voditelj je bio smešan."
+     ],
+     "distractors": [
+      "večeras",
+      "pomozi"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sviđa mi se nova voditeljka.",
+     "translation": "I like the new presenter.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Dad always watches the quiz.",
+     "accepted": [
+      "Tata uvek gleda kviz."
+     ],
+     "distractors": [
+      "preneo",
+      "boje"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne gledam rijaliti.",
+     "translation": "I don't watch reality shows.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The programme has a lot of viewers.",
+     "accepted": [
+      "Emisija ima puno gledalaca."
+     ],
+     "distractors": [
+      "zaboravi",
+      "raditi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-31-l13",
+   "title": "At the cinema",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "žanr",
+       "genre"
+      ],
+      [
+       "triler",
+       "thriller"
+      ],
+      [
+       "horor",
+       "horror film"
+      ],
+      [
+       "ljubavni",
+       "love (adj), romantic"
+      ],
+      [
+       "naučna fantastika",
+       "science fiction"
+      ],
+      [
+       "animirani",
+       "animated"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koji žanr voliš?",
+     "accepted": [
+      "What genre do you like?"
+     ],
+     "distractors": [
+      "who's",
+      "episodes"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Večeras gledamo triler.",
+     "translation": "Tonight we're watching a thriller.",
+     "answer": "pick",
+     "options": [
+      "Snimanje je trajalo mesec dana.",
+      "Večeras gledamo triler.",
+      "Obožavam naučnu fantastiku."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne smem da gledam horor.",
+     "accepted": [
+      "I don't dare watch a horror film."
+     ],
+     "distractors": [
+      "lot",
+      "subtitles"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je ljubavni film.",
+     "translation": "It's a romantic film.",
+     "answer": "pick",
+     "options": [
+      "Negativac je najbolji lik.",
+      "Pazi, snimaju nas!",
+      "To je ljubavni film."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Obožavam naučnu fantastiku.",
+     "accepted": [
+      "I love science fiction."
+     ],
+     "distractors": [
+      "recommend",
+      "sad"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Deca vole animirane filmove.",
+     "translation": "Children love animated films.",
+     "answer": "pick",
+     "options": [
+      "Deca vole animirane filmove.",
+      "Večeras gledamo triler.",
+      "Scenario je odličan."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koji žanr voliš?",
+     "translation": "What genre do you like?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Tonight we're watching a thriller.",
+     "accepted": [
+      "Večeras gledamo triler."
+     ],
+     "distractors": [
+      "zamisli",
+      "praznik"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne smem da gledam horor.",
+     "translation": "I don't dare watch a horror film.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's a romantic film.",
+     "accepted": [
+      "To je ljubavni film."
+     ],
+     "distractors": [
+      "upalio",
+      "sarma"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Obožavam naučnu fantastiku.",
+     "translation": "I love science fiction.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Children love animated films.",
+     "accepted": [
+      "Deca vole animirane filmove."
+     ],
+     "distractors": [
+      "stavim",
+      "neke"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-31-l14",
+   "title": "Behind the scenes",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "snimati",
+       "to film, to record"
+      ],
+      [
+       "snimanje",
+       "filming, recording"
+      ],
+      [
+       "scenario",
+       "screenplay"
+      ],
+      [
+       "producent",
+       "producer"
+      ],
+      [
+       "premijera",
+       "premiere"
+      ],
+      [
+       "sinhronizacija",
+       "dubbing"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pazi, snimaju nas!",
+     "accepted": [
+      "Careful, they're filming us!"
+     ],
+     "distractors": [
+      "hundred",
+      "plot's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Snimanje je trajalo mesec dana.",
+     "translation": "The filming took a month.",
+     "answer": "pick",
+     "options": [
+      "Ne gledam rijaliti.",
+      "Premijera je sutra uveče.",
+      "Snimanje je trajalo mesec dana."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Scenario je odličan.",
+     "accepted": [
+      "The screenplay is excellent."
+     ],
+     "distractors": [
+      "like",
+      "one"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je producent filma?",
+     "translation": "Who's the producer of the film?",
+     "answer": "pick",
+     "options": [
+      "Premijera je sutra uveče.",
+      "Pročitala sam prvo poglavlje.",
+      "Ko je producent filma?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Premijera je sutra uveče.",
+     "accepted": [
+      "The premiere is tomorrow evening."
+     ],
+     "distractors": [
+      "than",
+      "repairman"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kod nas nema sinhronizacije.",
+     "translation": "We don't have dubbing here.",
+     "answer": "pick",
+     "options": [
+      "Tata uvek gleda kviz.",
+      "Kod nas nema sinhronizacije.",
+      "Premijera je sutra uveče."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pazi, snimaju nas!",
+     "translation": "Careful, they're filming us!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The filming took a month.",
+     "accepted": [
+      "Snimanje je trajalo mesec dana."
+     ],
+     "distractors": [
+      "obe",
+      "tortu"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Scenario je odličan.",
+     "translation": "The screenplay is excellent.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Who's the producer of the film?",
+     "accepted": [
+      "Ko je producent filma?"
+     ],
+     "distractors": [
+      "poznanik",
+      "čitanje"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Premijera je sutra uveče.",
+     "translation": "The premiere is tomorrow evening.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We don't have dubbing here.",
+     "accepted": [
+      "Kod nas nema sinhronizacije."
+     ],
+     "distractors": [
+      "zauzeta",
+      "tečnosti"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-31-l15",
+   "title": "Between the pages",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "čitanje",
+       "reading"
+      ],
+      [
+       "čitalac",
+       "reader"
+      ],
+      [
+       "stranica",
+       "page"
+      ],
+      [
+       "poglavlje",
+       "chapter"
+      ],
+      [
+       "bestseler",
+       "bestseller"
+      ],
+      [
+       "zbirka",
+       "collection (of stories)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Čitanje me opušta.",
+     "accepted": [
+      "Reading relaxes me."
+     ],
+     "distractors": [
+      "i'm",
+      "taxi"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj čitalac dolazi svaki dan.",
+     "translation": "This reader comes every day.",
+     "answer": "pick",
+     "options": [
+      "Tata uvek gleda kviz.",
+      "Ovaj čitalac dolazi svaki dan.",
+      "Večeras gledamo triler."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Na kojoj si stranici?",
+     "accepted": [
+      "What page are you on?"
+     ],
+     "distractors": [
+      "asked",
+      "not"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pročitala sam prvo poglavlje.",
+     "translation": "I've read the first chapter.",
+     "answer": "pick",
+     "options": [
+      "Ne smem da gledam horor.",
+      "Pročitala sam prvo poglavlje.",
+      "Na kojoj si stranici?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ova knjiga je bestseler.",
+     "accepted": [
+      "This book is a bestseller."
+     ],
+     "distractors": [
+      "out",
+      "comedies"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je zbirka priča.",
+     "translation": "This is a collection of stories.",
+     "answer": "pick",
+     "options": [
+      "Ko je producent filma?",
+      "Koja je tvoja omiljena emisija?",
+      "Ovo je zbirka priča."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čitanje me opušta.",
+     "translation": "Reading relaxes me.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This reader comes every day.",
+     "accepted": [
+      "Ovaj čitalac dolazi svaki dan."
+     ],
+     "distractors": [
+      "struja",
+      "loš"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na kojoj si stranici?",
+     "translation": "What page are you on?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I've read the first chapter.",
+     "accepted": [
+      "Pročitala sam prvo poglavlje."
+     ],
+     "distractors": [
+      "igramo",
+      "žurka"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova knjiga je bestseler.",
+     "translation": "This book is a bestseller.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This is a collection of stories.",
+     "accepted": [
+      "Ovo je zbirka priča."
+     ],
+     "distractors": [
+      "plače",
+      "uradili"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-31-l16",
+   "title": "Heroes and villains",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "junakinja",
+       "heroine"
+      ],
+      [
+       "negativac",
+       "villain"
+      ],
+      [
+       "pripovedač",
+       "narrator"
+      ],
+      [
+       "nastavak",
+       "sequel, continuation"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Junakinja je iz Beograda.",
+     "accepted": [
+      "The heroine is from Belgrade."
+     ],
+     "distractors": [
+      "i",
+      "no"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Negativac je najbolji lik.",
+     "translation": "The villain is the best character.",
+     "answer": "pick",
+     "options": [
+      "Negativac je najbolji lik.",
+      "Ovo je zbirka priča.",
+      "To je ljubavni film."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ko je pripovedač?",
+     "accepted": [
+      "Who's the narrator?"
+     ],
+     "distractors": [
+      "family",
+      "that's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Jedva čekam nastavak!",
+     "translation": "I can't wait for the sequel!",
+     "answer": "pick",
+     "options": [
+      "Jedva čekam nastavak!",
+      "Ova knjiga je bestseler.",
+      "Ko je producent filma?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Junakinja je iz Beograda.",
+     "translation": "The heroine is from Belgrade.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The villain is the best character.",
+     "accepted": [
+      "Negativac je najbolji lik."
+     ],
+     "distractors": [
+      "glumi",
+      "priliku"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je pripovedač?",
+     "translation": "Who's the narrator?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I can't wait for the sequel!",
+     "accepted": [
+      "Jedva čekam nastavak!"
+     ],
+     "distractors": [
+      "ulici",
+      "mrzim"
+     ]
+    }
+   ]
+  },
+  {
    "id": "b1-31-l8",
    "title": "Your turn: movie night",
    "kind": "your-turn",
@@ -2006,8 +3027,8 @@
      "Ovo je bio najčudniji dan."
     ],
     "distractors": [
-     "kovrdžavu",
-     "smešan"
+     "kojim",
+     "ostavim"
     ]
    },
    {

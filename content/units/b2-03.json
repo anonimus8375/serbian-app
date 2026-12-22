@@ -198,6 +198,42 @@
   "pomozite": {
    "en": "help! (Vi, plural)",
    "vocab": "pomoci"
+  },
+  "trenutak": {
+   "en": "moment",
+   "vocab": "trenutak"
+  },
+  "istovremeno": {
+   "en": "at the same time",
+   "vocab": "istovremeno"
+  },
+  "telefonom": {
+   "en": "on the phone",
+   "vocab": "telefon"
+  },
+  "prethodni": {
+   "en": "previous",
+   "vocab": "prethodni"
+  },
+  "prethodno": {
+   "en": "previously",
+   "vocab": "prethodno"
+  },
+  "neprestano": {
+   "en": "constantly",
+   "vocab": "neprestano"
+  },
+  "trajno": {
+   "en": "permanently",
+   "vocab": "trajno"
+  },
+  "vratili": {
+   "en": "came back (plural, with “se”)",
+   "vocab": "trajno"
+  },
+  "beskrajan": {
+   "en": "endless",
+   "vocab": "beskrajan"
   }
  },
  "glossaryEn": {
@@ -1048,7 +1084,7 @@
        "baked (f)"
       ],
       [
-       "belog luka",
+       "belog Luka",
        "garlic (genitive)"
       ],
       [
@@ -1517,6 +1553,233 @@
       "Luk seckam ja, a ti plačeš.",
       "Volim gust jogurt."
      ]
+    }
+   ]
+  },
+  {
+   "id": "b2-03-l11",
+   "title": "In time",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "trenutak",
+       "moment"
+      ],
+      [
+       "istovremeno",
+       "at the same time"
+      ],
+      [
+       "prethodni",
+       "previous"
+      ],
+      [
+       "prethodno",
+       "previously"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Samo trenutak, molim vas.",
+     "accepted": [
+      "Just a moment, please."
+     ],
+     "distractors": [
+      "yogurt",
+      "lid"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kuva i istovremeno priča telefonom.",
+     "translation": "She cooks and talks on the phone at the same time.",
+     "answer": "pick",
+     "options": [
+      "Kiša neprestano pada.",
+      "Vratili su se trajno.",
+      "Kuva i istovremeno priča telefonom."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Prethodni stan je bio manji.",
+     "accepted": [
+      "The previous flat was smaller."
+     ],
+     "distractors": [
+      "for",
+      "realised"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prethodno sam radila u školi.",
+     "translation": "Previously I worked at a school.",
+     "answer": "pick",
+     "options": [
+      "Samo trenutak, molim vas.",
+      "Prethodno sam radila u školi.",
+      "Vratili su se trajno."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Samo trenutak, molim vas.",
+     "translation": "Just a moment, please.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She cooks and talks on the phone at the same time.",
+     "accepted": [
+      "Kuva i istovremeno priča telefonom."
+     ],
+     "distractors": [
+      "uzimam",
+      "rate"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prethodni stan je bio manji.",
+     "translation": "The previous flat was smaller.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Previously I worked at a school.",
+     "accepted": [
+      "Prethodno sam radila u školi."
+     ],
+     "distractors": [
+      "poljubac",
+      "odustaj"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-03-l12",
+   "title": "Endless",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "neprestano",
+       "constantly"
+      ],
+      [
+       "trajno",
+       "permanently"
+      ],
+      [
+       "beskrajan",
+       "endless"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kiša neprestano pada.",
+     "accepted": [
+      "It rains constantly."
+     ],
+     "distractors": [
+      "long",
+      "flour"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vratili su se trajno.",
+     "translation": "They came back for good.",
+     "answer": "pick",
+     "options": [
+      "Prethodni stan je bio manji.",
+      "Vratili su se trajno.",
+      "Samo trenutak, molim vas."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovaj sastanak je beskrajan.",
+     "accepted": [
+      "This meeting is endless."
+     ],
+     "distractors": [
+      "chopping",
+      "going"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kiša neprestano pada.",
+     "translation": "It rains constantly.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They came back for good.",
+     "accepted": [
+      "Vratili su se trajno."
+     ],
+     "distractors": [
+      "pao",
+      "zauzeto"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj sastanak je beskrajan.",
+     "translation": "This meeting is endless.",
+     "answer": "type"
     }
    ]
   },

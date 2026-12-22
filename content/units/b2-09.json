@@ -201,6 +201,118 @@
   "pretpostavljaš": {
    "en": "you suppose",
    "vocab": "pretpostavljati"
+  },
+  "indicija": {
+   "en": "clue",
+   "vocab": "indicija"
+  },
+  "indiciju": {
+   "en": "clue (as object)",
+   "vocab": "indicija"
+  },
+  "otisak": {
+   "en": "print, imprint",
+   "vocab": "otisak"
+  },
+  "prsta": {
+   "en": "of a finger",
+   "vocab": "prst"
+  },
+  "dokazati": {
+   "en": "to prove",
+   "vocab": "dokazati"
+  },
+  "dokažeš": {
+   "en": "you prove",
+   "vocab": "dokazati"
+  },
+  "nagađanje": {
+   "en": "speculation",
+   "vocab": "nagadjanje"
+  },
+  "slutnja": {
+   "en": "hunch",
+   "vocab": "slutnja"
+  },
+  "čudnu": {
+   "en": "strange (feminine, as object)",
+   "vocab": "cudno"
+  },
+  "slutnju": {
+   "en": "hunch (as object)",
+   "vocab": "slutnja"
+  },
+  "naslutiti": {
+   "en": "to sense",
+   "vocab": "naslutiti"
+  },
+  "naslutila": {
+   "en": "sensed (woman)",
+   "vocab": "naslutiti"
+  },
+  "istraga": {
+   "en": "investigation",
+   "vocab": "istraga"
+  },
+  "istražiti": {
+   "en": "to investigate",
+   "vocab": "istraziti"
+  },
+  "istražim": {
+   "en": "I investigate",
+   "vocab": "istraziti"
+  },
+  "istraživati": {
+   "en": "to research",
+   "vocab": "istrazivati"
+  },
+  "istražuje": {
+   "en": "researches",
+   "vocab": "istrazivati"
+  },
+  "istraživanje": {
+   "en": "research",
+   "vocab": "istrazivanje"
+  },
+  "sumnjičav": {
+   "en": "suspicious (of others)",
+   "vocab": "sumnjicav"
+  },
+  "sumnjičava": {
+   "en": "suspicious (feminine)",
+   "vocab": "sumnjicav"
+  },
+  "zločin": {
+   "en": "crime",
+   "vocab": "zlocin"
+  },
+  "zločinom": {
+   "en": "with a crime",
+   "vocab": "zlocin"
+  },
+  "zločinac": {
+   "en": "criminal",
+   "vocab": "zlocinac"
+  },
+  "ubistvo": {
+   "en": "murder",
+   "vocab": "ubistvo"
+  },
+  "ubica": {
+   "en": "murderer",
+   "vocab": "ubica"
+  },
+  "žrtva": {
+   "en": "victim",
+   "vocab": "zrtva"
+  },
+  "ubicu": {
+   "en": "murderer (as object)",
+   "vocab": "zrtva"
+  },
+  "poznavala": {
+   "en": "knew (woman)",
+   "vocab": "zrtva"
   }
  },
  "glossaryEn": {
@@ -1465,6 +1577,502 @@
       "Spavali smo na podu.",
       "Sigurno je zaboravio telefon."
      ]
+    }
+   ]
+  },
+  {
+   "id": "b2-09-l10",
+   "title": "Clues",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "indicija",
+       "clue"
+      ],
+      [
+       "otisak",
+       "print, imprint"
+      ],
+      [
+       "dokazati",
+       "to prove"
+      ],
+      [
+       "nagađanje",
+       "speculation"
+      ],
+      [
+       "slutnja",
+       "hunch"
+      ],
+      [
+       "naslutiti",
+       "to sense"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imamo samo jednu indiciju.",
+     "accepted": [
+      "We have only one clue."
+     ],
+     "distractors": [
+      "man's",
+      "moustache"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Našli su otisak prsta.",
+     "translation": "They found a fingerprint.",
+     "answer": "pick",
+     "options": [
+      "Baba je uvek sumnjičava.",
+      "Našli su otisak prsta.",
+      "Ubistvo se desilo noću."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne možeš to da dokažeš!",
+     "accepted": [
+      "You can't prove that!"
+     ],
+     "distractors": [
+      "to",
+      "me"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je samo nagađanje.",
+     "translation": "That's just speculation.",
+     "answer": "pick",
+     "options": [
+      "To je samo nagađanje.",
+      "Našli su otisak prsta.",
+      "Istraga još traje."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imam neku čudnu slutnju.",
+     "accepted": [
+      "I have a strange feeling."
+     ],
+     "distractors": [
+      "is",
+      "tracks"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Naslutila je istinu.",
+     "translation": "She sensed the truth.",
+     "answer": "pick",
+     "options": [
+      "Žrtva je poznavala ubicu.",
+      "Ko je zločinac?",
+      "Naslutila je istinu."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imamo samo jednu indiciju.",
+     "translation": "We have only one clue.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They found a fingerprint.",
+     "accepted": [
+      "Našli su otisak prsta."
+     ],
+     "distractors": [
+      "proveriš",
+      "klikni"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne možeš to da dokažeš!",
+     "translation": "You can't prove that!",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's just speculation.",
+     "accepted": [
+      "To je samo nagađanje."
+     ],
+     "distractors": [
+      "sečemo",
+      "Petrovaradin"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam neku čudnu slutnju.",
+     "translation": "I have a strange feeling.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She sensed the truth.",
+     "accepted": [
+      "Naslutila je istinu."
+     ],
+     "distractors": [
+      "lakše",
+      "ćeš"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-09-l11",
+   "title": "The investigation",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "istraga",
+       "investigation"
+      ],
+      [
+       "istražiti",
+       "to investigate"
+      ],
+      [
+       "istraživati",
+       "to research"
+      ],
+      [
+       "istraživanje",
+       "research"
+      ],
+      [
+       "sumnjičav",
+       "suspicious (of others)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Istraga još traje.",
+     "accepted": [
+      "The investigation is still going on."
+     ],
+     "distractors": [
+      "any",
+      "has"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moram to da istražim.",
+     "translation": "I have to look into that.",
+     "answer": "pick",
+     "options": [
+      "Sigurno je ubica komšija!",
+      "Žrtva je poznavala ubicu.",
+      "Moram to da istražim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Istražuje istoriju grada.",
+     "accepted": [
+      "She's researching the history of the city."
+     ],
+     "distractors": [
+      "after",
+      "following"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Istraživanje kaže suprotno.",
+     "translation": "Research says the opposite.",
+     "answer": "pick",
+     "options": [
+      "To je samo nagađanje.",
+      "Istraživanje kaže suprotno.",
+      "Istraga još traje."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Baba je uvek sumnjičava.",
+     "accepted": [
+      "Grandma is always suspicious."
+     ],
+     "distractors": [
+      "tell",
+      "mud"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Istraga još traje.",
+     "translation": "The investigation is still going on.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have to look into that.",
+     "accepted": [
+      "Moram to da istražim."
+     ],
+     "distractors": [
+      "biber",
+      "meseca"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Istražuje istoriju grada.",
+     "translation": "She's researching the history of the city.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Research says the opposite.",
+     "accepted": [
+      "Istraživanje kaže suprotno."
+     ],
+     "distractors": [
+      "budite",
+      "gledam"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Baba je uvek sumnjičava.",
+     "translation": "Grandma is always suspicious.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-09-l12",
+   "title": "A crime novel",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zločin",
+       "crime"
+      ],
+      [
+       "zločinac",
+       "criminal"
+      ],
+      [
+       "ubistvo",
+       "murder"
+      ],
+      [
+       "ubica",
+       "murderer"
+      ],
+      [
+       "žrtva",
+       "victim"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Priča počinje zločinom.",
+     "accepted": [
+      "The story begins with a crime."
+     ],
+     "distractors": [
+      "haven't",
+      "thief"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je zločinac?",
+     "translation": "Who's the criminal?",
+     "answer": "pick",
+     "options": [
+      "Naslutila je istinu.",
+      "Ko je zločinac?",
+      "Žrtva je poznavala ubicu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ubistvo se desilo noću.",
+     "accepted": [
+      "The murder happened at night."
+     ],
+     "distractors": [
+      "traffic",
+      "moustache"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sigurno je ubica komšija!",
+     "translation": "The murderer must be the neighbour!",
+     "answer": "pick",
+     "options": [
+      "Sigurno je ubica komšija!",
+      "Ne možeš to da dokažeš!",
+      "Ko je zločinac?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Žrtva je poznavala ubicu.",
+     "accepted": [
+      "The victim knew the murderer."
+     ],
+     "distractors": [
+      "i'm",
+      "somebody's"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Priča počinje zločinom.",
+     "translation": "The story begins with a crime.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Who's the criminal?",
+     "accepted": [
+      "Ko je zločinac?"
+     ],
+     "distractors": [
+      "znaju",
+      "kilo"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ubistvo se desilo noću.",
+     "translation": "The murder happened at night.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The murderer must be the neighbour!",
+     "accepted": [
+      "Sigurno je ubica komšija!"
+     ],
+     "distractors": [
+      "istraživanje",
+      "kijaš"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Žrtva je poznavala ubicu.",
+     "translation": "The victim knew the murderer.",
+     "answer": "type"
     }
    ]
   },

@@ -236,6 +236,42 @@
   "vodi": {
    "en": "leads, runs",
    "vocab": "voditi"
+  },
+  "rezime": {
+   "en": "summary",
+   "vocab": "rezime"
+  },
+  "rezimea": {
+   "en": "of the summary",
+   "vocab": "rezime"
+  },
+  "kratkog": {
+   "en": "short (of)",
+   "vocab": "rezime"
+  },
+  "značaj": {
+   "en": "significance",
+   "vocab": "znacaj"
+  },
+  "shvatam": {
+   "en": "I understand",
+   "vocab": "znacaj"
+  },
+  "značajan": {
+   "en": "significant",
+   "vocab": "znacajan"
+  },
+  "značajna": {
+   "en": "significant (feminine)",
+   "vocab": "znacajan"
+  },
+  "preduzeti": {
+   "en": "to undertake, to take (steps)",
+   "vocab": "preduzeti"
+  },
+  "preduzmemo": {
+   "en": "we undertake",
+   "vocab": "preduzeti"
   }
  },
  "glossaryEn": {
@@ -1536,6 +1572,135 @@
      "text": "Ne slažem se sa tim uslovima.",
      "translation": "I don't agree with those terms.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-04-l11",
+   "title": "In short",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "rezime",
+       "summary"
+      ],
+      [
+       "značaj",
+       "significance"
+      ],
+      [
+       "značajan",
+       "significant"
+      ],
+      [
+       "preduzeti",
+       "to undertake, to take (steps)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Evo kratkog rezimea.",
+     "accepted": [
+      "Here's a short summary."
+     ],
+     "distractors": [
+      "darling",
+      "terms"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Shvatam značaj toga.",
+     "translation": "I understand the significance of it.",
+     "answer": "pick",
+     "options": [
+      "Shvatam značaj toga.",
+      "Evo kratkog rezimea.",
+      "Moramo nešto da preduzmemo."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je značajna razlika.",
+     "accepted": [
+      "That's a significant difference."
+     ],
+     "distractors": [
+      "high",
+      "do"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moramo nešto da preduzmemo.",
+     "translation": "We have to do something about it.",
+     "answer": "pick",
+     "options": [
+      "Moramo nešto da preduzmemo.",
+      "Shvatam značaj toga.",
+      "Evo kratkog rezimea."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Evo kratkog rezimea.",
+     "translation": "Here's a short summary.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I understand the significance of it.",
+     "accepted": [
+      "Shvatam značaj toga."
+     ],
+     "distractors": [
+      "razmišljam",
+      "šapnula"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je značajna razlika.",
+     "translation": "That's a significant difference.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We have to do something about it.",
+     "accepted": [
+      "Moramo nešto da preduzmemo."
+     ],
+     "distractors": [
+      "starog",
+      "sjajno"
+     ]
     }
    ]
   },

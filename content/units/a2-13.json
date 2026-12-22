@@ -121,6 +121,62 @@
   },
   "torbu": {
    "en": "bag (as object)"
+  },
+  "izlog": {
+   "en": "shop window",
+   "vocab": "izlog"
+  },
+  "u izlogu": {
+   "en": "in the window",
+   "vocab": "izlog"
+  },
+  "rasprodaja": {
+   "en": "sale",
+   "vocab": "rasprodaja"
+  },
+  "ručni sat": {
+   "en": "wristwatch",
+   "vocab": "rucni-sat"
+  },
+  "vaučer": {
+   "en": "voucher",
+   "vocab": "vaucer"
+  },
+  "vaučerom": {
+   "en": "with a voucher",
+   "vocab": "vaucer"
+  },
+  "sitnica": {
+   "en": "little thing",
+   "vocab": "sitnica"
+  },
+  "upakovati": {
+   "en": "to wrap",
+   "vocab": "upakovati"
+  },
+  "upakujete": {
+   "en": "you wrap",
+   "vocab": "upakovati"
+  },
+  "pakovati": {
+   "en": "to pack, to wrap",
+   "vocab": "pakovati"
+  },
+  "pakujem": {
+   "en": "I pack, I wrap",
+   "vocab": "pakovati"
+  },
+  "poklone": {
+   "en": "presents (as object)",
+   "vocab": "poklon"
+  },
+  "ukrasni papir": {
+   "en": "wrapping paper",
+   "vocab": "ukrasni-papir"
+  },
+  "mašna": {
+   "en": "ribbon, bow",
+   "vocab": "masna"
   }
  },
  "glossaryEn": {
@@ -1371,6 +1427,290 @@
      "text": "Tražim nešto za taštu.",
      "translation": "I'm looking for something for my mother-in-law.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-13-l11",
+   "title": "In the shop window",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "izlog",
+       "shop window"
+      ],
+      [
+       "rasprodaja",
+       "sale"
+      ],
+      [
+       "ručni sat",
+       "wristwatch"
+      ],
+      [
+       "vaučer",
+       "voucher"
+      ],
+      [
+       "sitnica",
+       "little thing"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gledam patike u izlogu.",
+     "accepted": [
+      "I'm looking at the trainers in the window."
+     ],
+     "distractors": [
+      "of",
+      "doesn't"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Danas je velika rasprodaja.",
+     "translation": "There's a big sale today.",
+     "answer": "pick",
+     "options": [
+      "Crvena mašna je lepa.",
+      "Danas je velika rasprodaja.",
+      "Hteo bih ovaj ručni sat."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hteo bih ovaj ručni sat.",
+     "accepted": [
+      "I'd like this wristwatch."
+     ],
+     "distractors": [
+      "card",
+      "it's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mogu li da platim vaučerom?",
+     "translation": "Can I pay with a voucher?",
+     "answer": "pick",
+     "options": [
+      "Crvena mašna je lepa.",
+      "Mogu li da platim vaučerom?",
+      "Hteo bih ovaj ručni sat."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je samo mala sitnica.",
+     "accepted": [
+      "It's just a little thing."
+     ],
+     "distractors": [
+      "exchange",
+      "birthday"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gledam patike u izlogu.",
+     "translation": "I'm looking at the trainers in the window.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There's a big sale today.",
+     "accepted": [
+      "Danas je velika rasprodaja."
+     ],
+     "distractors": [
+      "kaput",
+      "pravo"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hteo bih ovaj ručni sat.",
+     "translation": "I'd like this wristwatch.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Can I pay with a voucher?",
+     "accepted": [
+      "Mogu li da platim vaučerom?"
+     ],
+     "distractors": [
+      "jabuku",
+      "šetali"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je samo mala sitnica.",
+     "translation": "It's just a little thing.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-13-l12",
+   "title": "Wrapping it up",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "upakovati",
+       "to wrap"
+      ],
+      [
+       "pakovati",
+       "to pack, to wrap"
+      ],
+      [
+       "ukrasni papir",
+       "wrapping paper"
+      ],
+      [
+       "mašna",
+       "ribbon, bow"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Možete li to da upakujete?",
+     "accepted": [
+      "Can you wrap it?"
+     ],
+     "distractors": [
+      "shopping",
+      "present"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ja uvek pakujem poklone.",
+     "translation": "I always wrap the presents.",
+     "answer": "pick",
+     "options": [
+      "Ja uvek pakujem poklone.",
+      "To je samo mala sitnica.",
+      "Danas je velika rasprodaja."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Treba mi ukrasni papir.",
+     "accepted": [
+      "I need wrapping paper."
+     ],
+     "distractors": [
+      "don't",
+      "by"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Crvena mašna je lepa.",
+     "translation": "The red ribbon is pretty.",
+     "answer": "pick",
+     "options": [
+      "Crvena mašna je lepa.",
+      "Možete li to da upakujete?",
+      "To je samo mala sitnica."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možete li to da upakujete?",
+     "translation": "Can you wrap it?",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I always wrap the presents.",
+     "accepted": [
+      "Ja uvek pakujem poklone."
+     ],
+     "distractors": [
+      "filmove",
+      "nosim"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba mi ukrasni papir.",
+     "translation": "I need wrapping paper.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The red ribbon is pretty.",
+     "accepted": [
+      "Crvena mašna je lepa."
+     ],
+     "distractors": [
+      "ništa",
+      "neće"
+     ]
     }
    ]
   },

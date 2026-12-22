@@ -97,6 +97,38 @@
   },
   "do semafora": {
    "en": "to the traffic lights"
+  },
+  "raskrsnica": {
+   "en": "crossroads",
+   "vocab": "raskrsnica"
+  },
+  "na raskrsnici": {
+   "en": "at the crossroads",
+   "vocab": "raskrsnica"
+  },
+  "ćošak": {
+   "en": "corner",
+   "vocab": "cosak"
+  },
+  "iza ćoška": {
+   "en": "round the corner",
+   "vocab": "cosak"
+  },
+  "prečica": {
+   "en": "short cut",
+   "vocab": "precica"
+  },
+  "prečicu": {
+   "en": "short cut (as object)",
+   "vocab": "precica"
+  },
+  "istok": {
+   "en": "east",
+   "vocab": "istok"
+  },
+  "zapad": {
+   "en": "west",
+   "vocab": "zapad"
   }
  },
  "glossaryEn": {
@@ -1075,6 +1107,162 @@
    ]
   },
   {
+   "id": "a1-31-l9",
+   "title": "Round the corner",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "raskrsnica",
+       "crossroads"
+      ],
+      [
+       "ćošak",
+       "corner"
+      ],
+      [
+       "prečica",
+       "short cut"
+      ],
+      [
+       "istok",
+       "east"
+      ],
+      [
+       "zapad",
+       "west"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Skrenite levo na raskrsnici.",
+     "accepted": [
+      "Turn left at the crossroads."
+     ],
+     "distractors": [
+      "it",
+      "are"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pekara je iza ćoška.",
+     "translation": "The bakery is round the corner.",
+     "answer": "pick",
+     "options": [
+      "Pekara je iza ćoška.",
+      "Skrenite levo na raskrsnici.",
+      "Istok je levo."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Znam prečicu!",
+     "accepted": [
+      "I know a short cut!"
+     ],
+     "distractors": [
+      "for",
+      "restaurant"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Istok je levo.",
+     "translation": "East is on the left.",
+     "answer": "pick",
+     "options": [
+      "Pekara je iza ćoška.",
+      "Skrenite levo na raskrsnici.",
+      "Istok je levo."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Idite pravo, na zapad.",
+     "accepted": [
+      "Go straight, to the west.",
+      "Go straight on, west."
+     ],
+     "distractors": [
+      "pharmacy",
+      "bridge"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Skrenite levo na raskrsnici.",
+     "translation": "Turn left at the crossroads.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The bakery is round the corner.",
+     "accepted": [
+      "Pekara je iza ćoška."
+     ],
+     "distractors": [
+      "sati",
+      "salatu"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Znam prečicu!",
+     "translation": "I know a short cut!",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "East is on the left.",
+     "accepted": [
+      "Istok je levo."
+     ],
+     "distractors": [
+      "platimo",
+      "prodavačica"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idite pravo, na zapad.",
+     "translation": "Go straight, to the west.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
    "id": "a1-31-l8",
    "title": "Your turn: asking the way",
    "kind": "your-turn",
@@ -1196,7 +1384,7 @@
      ],
      "distractors": [
       "naša",
-      "beogradu"
+      "Beogradu"
      ]
     },
     {

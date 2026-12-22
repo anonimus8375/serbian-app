@@ -205,6 +205,74 @@
   "potpisala": {
    "en": "signed (woman)",
    "vocab": "potpisati"
+  },
+  "zakonski": {
+   "en": "legal, statutory",
+   "vocab": "zakonski"
+  },
+  "zakonsko": {
+   "en": "legal (neuter)",
+   "vocab": "zakonski"
+  },
+  "nezakonit": {
+   "en": "illegal",
+   "vocab": "nezakonit"
+  },
+  "nezakonito": {
+   "en": "illegal (neuter)",
+   "vocab": "nezakonit"
+  },
+  "pravnik": {
+   "en": "lawyer (in-house)",
+   "vocab": "pravnik"
+  },
+  "pravni": {
+   "en": "legal, of law",
+   "vocab": "pravni"
+  },
+  "sporazum": {
+   "en": "agreement",
+   "vocab": "sporazum"
+  },
+  "potpisali": {
+   "en": "signed (plural)",
+   "vocab": "sporazum"
+  },
+  "sporazumno": {
+   "en": "by mutual agreement",
+   "vocab": "sporazumno"
+  },
+  "tužiti": {
+   "en": "to sue",
+   "vocab": "tuziti"
+  },
+  "tužiću": {
+   "en": "I'll sue",
+   "vocab": "tuziti"
+  },
+  "tužba": {
+   "en": "lawsuit",
+   "vocab": "tuzba"
+  },
+  "odbijena": {
+   "en": "rejected (feminine)",
+   "vocab": "tuzba"
+  },
+  "odšteta": {
+   "en": "damages",
+   "vocab": "odsteta"
+  },
+  "odštetu": {
+   "en": "damages (as object)",
+   "vocab": "odsteta"
+  },
+  "tumačiti": {
+   "en": "to interpret",
+   "vocab": "tumaciti"
+  },
+  "tumačim": {
+   "en": "I interpret",
+   "vocab": "tumaciti"
   }
  },
  "glossaryEn": {
@@ -1637,6 +1705,321 @@
    ]
   },
   {
+   "id": "b2-39-l12",
+   "title": "By law",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zakonski",
+       "legal, statutory"
+      ],
+      [
+       "nezakonit",
+       "illegal"
+      ],
+      [
+       "pravnik",
+       "lawyer (in-house)"
+      ],
+      [
+       "pravni",
+       "legal, of law"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je moje zakonsko pravo.",
+     "accepted": [
+      "That's my legal right."
+     ],
+     "distractors": [
+      "pictures",
+      "days'"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je nezakonito!",
+     "translation": "That's illegal!",
+     "answer": "pick",
+     "options": [
+      "Potpisali su sporazum.",
+      "Naš pravnik čita ugovor.",
+      "To je nezakonito!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Naš pravnik čita ugovor.",
+     "accepted": [
+      "Our lawyer is reading the contract."
+     ],
+     "distractors": [
+      "wet",
+      "comb"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba mi pravni savet.",
+     "translation": "I need legal advice.",
+     "answer": "pick",
+     "options": [
+      "Tužiću vas!",
+      "Treba mi pravni savet.",
+      "Naš pravnik čita ugovor."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je moje zakonsko pravo.",
+     "translation": "That's my legal right.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's illegal!",
+     "accepted": [
+      "To je nezakonito!"
+     ],
+     "distractors": [
+      "ruku",
+      "krevetu"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Naš pravnik čita ugovor.",
+     "translation": "Our lawyer is reading the contract.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I need legal advice.",
+     "accepted": [
+      "Treba mi pravni savet."
+     ],
+     "distractors": [
+      "strpljenje",
+      "tokom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-39-l13",
+   "title": "In dispute",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "sporazum",
+       "agreement"
+      ],
+      [
+       "sporazumno",
+       "by mutual agreement"
+      ],
+      [
+       "tužiti",
+       "to sue"
+      ],
+      [
+       "tužba",
+       "lawsuit"
+      ],
+      [
+       "odšteta",
+       "damages"
+      ],
+      [
+       "tumačiti",
+       "to interpret"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Potpisali su sporazum.",
+     "accepted": [
+      "They signed an agreement."
+     ],
+     "distractors": [
+      "read",
+      "present"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Razveli su se sporazumno.",
+     "translation": "They divorced by mutual agreement.",
+     "answer": "pick",
+     "options": [
+      "Tužba je odbijena.",
+      "Tužiću vas!",
+      "Razveli su se sporazumno."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tužiću vas!",
+     "accepted": [
+      "I'll sue you!"
+     ],
+     "distractors": [
+      "mean",
+      "which"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tužba je odbijena.",
+     "translation": "The lawsuit was rejected.",
+     "answer": "pick",
+     "options": [
+      "Razveli su se sporazumno.",
+      "Potpisali su sporazum.",
+      "Tužba je odbijena."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dobili su odštetu.",
+     "accepted": [
+      "They were awarded damages."
+     ],
+     "distractors": [
+      "of",
+      "she"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kako da tumačim ovaj član?",
+     "translation": "How should I interpret this article?",
+     "answer": "pick",
+     "options": [
+      "Kako da tumačim ovaj član?",
+      "Tužba je odbijena.",
+      "Naš pravnik čita ugovor."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Potpisali su sporazum.",
+     "translation": "They signed an agreement.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They divorced by mutual agreement.",
+     "accepted": [
+      "Razveli su se sporazumno."
+     ],
+     "distractors": [
+      "tečno",
+      "razmišljaš"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tužiću vas!",
+     "translation": "I'll sue you!",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The lawsuit was rejected.",
+     "accepted": [
+      "Tužba je odbijena."
+     ],
+     "distractors": [
+      "kod",
+      "proveriš"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dobili su odštetu.",
+     "translation": "They were awarded damages.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "How should I interpret this article?",
+     "accepted": [
+      "Kako da tumačim ovaj član?"
+     ],
+     "distractors": [
+      "uzimajte",
+      "promenio"
+     ]
+    }
+   ]
+  },
+  {
    "id": "b2-39-l8",
    "title": "Your turn: before you sign",
    "kind": "your-turn",
@@ -2023,8 +2406,8 @@
      "Sastanak je za pet minuta."
     ],
     "distractors": [
-     "česnica",
-     "zdravicu"
+     "kvartal",
+     "pantalone"
     ]
    },
    {

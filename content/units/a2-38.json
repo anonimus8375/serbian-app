@@ -94,6 +94,58 @@
   },
   "ovog": {
    "en": "this (masculine, as object: ovog čoveka)"
+  },
+  "primetiti": {
+   "en": "to notice",
+   "vocab": "primetiti"
+  },
+  "primetio": {
+   "en": "noticed (man)",
+   "vocab": "primetiti"
+  },
+  "prepoznati": {
+   "en": "to recognise",
+   "vocab": "prepoznati"
+  },
+  "prepoznala": {
+   "en": "recognised (woman)",
+   "vocab": "prepoznati"
+  },
+  "posmatrati": {
+   "en": "to watch, to observe",
+   "vocab": "posmatrati"
+  },
+  "posmatram": {
+   "en": "I watch",
+   "vocab": "posmatrati"
+  },
+  "mahati": {
+   "en": "to wave",
+   "vocab": "mahati"
+  },
+  "maše": {
+   "en": "is waving",
+   "vocab": "mahati"
+  },
+  "mahnuti": {
+   "en": "to wave (once)",
+   "vocab": "mahnuti"
+  },
+  "mahni": {
+   "en": "wave",
+   "vocab": "mahnuti"
+  },
+  "dodirnuti": {
+   "en": "to touch",
+   "vocab": "dodirnuti"
+  },
+  "dodirneš": {
+   "en": "you touch",
+   "vocab": "dodirnuti"
+  },
+  "dodir": {
+   "en": "touch",
+   "vocab": "dodir"
   }
  },
  "glossaryEn": {
@@ -1327,6 +1379,233 @@
      "text": "Ovog puta vozim ja.",
      "translation": "This time I'm driving.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-38-l11",
+   "title": "See and notice",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "primetiti",
+       "to notice"
+      ],
+      [
+       "prepoznati",
+       "to recognise"
+      ],
+      [
+       "posmatrati",
+       "to watch, to observe"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Jesi li primetio moju novu haljinu?",
+     "accepted": [
+      "Did you notice my new dress?"
+     ],
+     "distractors": [
+      "sit",
+      "home"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nisam te prepoznala!",
+     "translation": "I didn't recognise you!",
+     "answer": "pick",
+     "options": [
+      "Jesi li primetio moju novu haljinu?",
+      "Mahni babi!",
+      "Nisam te prepoznala!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sedim i posmatram grad.",
+     "accepted": [
+      "I sit and watch the city."
+     ],
+     "distractors": [
+      "who",
+      "not"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Jesi li primetio moju novu haljinu?",
+     "translation": "Did you notice my new dress?",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I didn't recognise you!",
+     "accepted": [
+      "Nisam te prepoznala!"
+     ],
+     "distractors": [
+      "riba",
+      "odrasla"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sedim i posmatram grad.",
+     "translation": "I sit and watch the city.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-38-l12",
+   "title": "Wave and touch",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "mahati",
+       "to wave"
+      ],
+      [
+       "mahnuti",
+       "to wave (once)"
+      ],
+      [
+       "dodirnuti",
+       "to touch"
+      ],
+      [
+       "dodir",
+       "touch"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ko nam to maše?",
+     "accepted": [
+      "Who's that waving to us?"
+     ],
+     "distractors": [
+      "yesterday",
+      "i"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mahni babi!",
+     "translation": "Wave to Grandma!",
+     "answer": "pick",
+     "options": [
+      "Možeš da ga dodirneš.",
+      "Mahni babi!",
+      "Njen dodir je nežan."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Možeš da ga dodirneš.",
+     "accepted": [
+      "You can touch him."
+     ],
+     "distractors": [
+      "place",
+      "please"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Njen dodir je nežan.",
+     "translation": "Her touch is gentle.",
+     "answer": "pick",
+     "options": [
+      "Njen dodir je nežan.",
+      "Jesi li primetio moju novu haljinu?",
+      "Možeš da ga dodirneš."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko nam to maše?",
+     "translation": "Who's that waving to us?",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Wave to Grandma!",
+     "accepted": [
+      "Mahni babi!"
+     ],
+     "distractors": [
+      "gledaš",
+      "Tarin"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možeš da ga dodirneš.",
+     "translation": "You can touch him.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Her touch is gentle.",
+     "accepted": [
+      "Njen dodir je nežan."
+     ],
+     "distractors": [
+      "rođen",
+      "iznenađenje"
+     ]
     }
    ]
   },

@@ -123,6 +123,170 @@
   },
   "zida": {
    "en": "wall (genitive): sa zida = off the wall"
+  },
+  "naprava": {
+   "en": "gadget, device",
+   "vocab": "naprava"
+  },
+  "čemu": {
+   "en": "what (for)",
+   "vocab": "sta"
+  },
+  "kabl": {
+   "en": "cable",
+   "vocab": "kabl"
+  },
+  "adapter": {
+   "en": "adapter",
+   "vocab": "adapter"
+  },
+  "prekidač": {
+   "en": "switch",
+   "vocab": "prekidac"
+  },
+  "žica": {
+   "en": "wire",
+   "vocab": "zica"
+  },
+  "metal": {
+   "en": "metal",
+   "vocab": "metal"
+  },
+  "oblik": {
+   "en": "shape",
+   "vocab": "oblik"
+  },
+  "oblika": {
+   "en": "of shape",
+   "vocab": "oblik"
+  },
+  "kakvog": {
+   "en": "what kind of (of)",
+   "vocab": "kakav"
+  },
+  "okrugao": {
+   "en": "round",
+   "vocab": "okrugao"
+  },
+  "četvrtast": {
+   "en": "square",
+   "vocab": "cetvrtast"
+  },
+  "četvrtasta": {
+   "en": "square (feminine)",
+   "vocab": "cetvrtast"
+  },
+  "drven": {
+   "en": "wooden",
+   "vocab": "drven"
+  },
+  "drveni": {
+   "en": "wooden",
+   "vocab": "drven"
+  },
+  "staklen": {
+   "en": "glass (adj)",
+   "vocab": "staklen"
+  },
+  "staklena": {
+   "en": "glass (feminine)",
+   "vocab": "staklen"
+  },
+  "metalan": {
+   "en": "metal (adj)",
+   "vocab": "metalan"
+  },
+  "metalna": {
+   "en": "metal (feminine)",
+   "vocab": "metalan"
+  },
+  "materijal": {
+   "en": "material",
+   "vocab": "materijal"
+  },
+  "materijala": {
+   "en": "of material",
+   "vocab": "materijal"
+  },
+  "kog": {
+   "en": "which (of)",
+   "vocab": "koji"
+  },
+  "pamuk": {
+   "en": "cotton",
+   "vocab": "pamuk"
+  },
+  "pamuka": {
+   "en": "of cotton",
+   "vocab": "pamuk"
+  },
+  "pamučan": {
+   "en": "cotton (adj)",
+   "vocab": "pamucan"
+  },
+  "pamučne": {
+   "en": "cotton (plural)",
+   "vocab": "pamucan"
+  },
+  "majice": {
+   "en": "T-shirts",
+   "vocab": "majica"
+  },
+  "vuna": {
+   "en": "wool",
+   "vocab": "vuna"
+  },
+  "vune": {
+   "en": "of wool",
+   "vocab": "vuna"
+  },
+  "svila": {
+   "en": "silk",
+   "vocab": "svila"
+  },
+  "svile": {
+   "en": "of silk",
+   "vocab": "svila"
+  },
+  "kožni": {
+   "en": "leather (adj)",
+   "vocab": "kozni"
+  },
+  "kožnu": {
+   "en": "leather (feminine, as object)",
+   "vocab": "kozni"
+  },
+  "igla": {
+   "en": "needle",
+   "vocab": "igla"
+  },
+  "konac": {
+   "en": "thread",
+   "vocab": "konac"
+  },
+  "heftalica": {
+   "en": "stapler",
+   "vocab": "heftalica"
+  },
+  "heftalicu": {
+   "en": "stapler (as object)",
+   "vocab": "heftalica"
+  },
+  "lenjir": {
+   "en": "ruler",
+   "vocab": "lenjir"
+  },
+  "vadičep": {
+   "en": "corkscrew",
+   "vocab": "vadicep"
+  },
+  "otirač": {
+   "en": "doormat",
+   "vocab": "otirac"
+  },
+  "otirača": {
+   "en": "of the doormat",
+   "vocab": "otirac"
   }
  },
  "glossaryEn": {
@@ -1498,6 +1662,750 @@
       "Čekić služi za eksere.",
       "Apoteka je zatvorena.",
       "Uzmi traku."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-20-l12",
+   "title": "Wires and switches",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "naprava",
+       "gadget, device"
+      ],
+      [
+       "kabl",
+       "cable"
+      ],
+      [
+       "adapter",
+       "adapter"
+      ],
+      [
+       "prekidač",
+       "switch"
+      ],
+      [
+       "žica",
+       "wire"
+      ],
+      [
+       "metal",
+       "metal"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Čemu služi ova naprava?",
+     "accepted": [
+      "What's this device for?"
+     ],
+     "distractors": [
+      "but",
+      "car"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je kabl za punjač?",
+     "translation": "Where's the charger cable?",
+     "answer": "pick",
+     "options": [
+      "Imaš li crni konac?",
+      "Gde je kabl za punjač?",
+      "Majica je od pamuka."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne mogu da nađem adapter.",
+     "accepted": [
+      "I can't find the adapter."
+     ],
+     "distractors": [
+      "café",
+      "corkscrew's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prekidač je pored vrata.",
+     "translation": "The switch is next to the door.",
+     "answer": "pick",
+     "options": [
+      "Od kog je materijala?",
+      "Sto je okrugao.",
+      "Prekidač je pored vrata."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pazi, žica!",
+     "accepted": [
+      "Careful, a wire!"
+     ],
+     "distractors": [
+      "chair",
+      "who's"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li je ovo metal?",
+     "translation": "Is this metal?",
+     "answer": "pick",
+     "options": [
+      "Da li je ovo metal?",
+      "Ključ je ispod otirača.",
+      "Pazi, žica!"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čemu služi ova naprava?",
+     "translation": "What's this device for?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Where's the charger cable?",
+     "accepted": [
+      "Gde je kabl za punjač?"
+     ],
+     "distractors": [
+      "ovo",
+      "terasa"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne mogu da nađem adapter.",
+     "translation": "I can't find the adapter.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The switch is next to the door.",
+     "accepted": [
+      "Prekidač je pored vrata."
+     ],
+     "distractors": [
+      "parkiram",
+      "venčali"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pazi, žica!",
+     "translation": "Careful, a wire!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Is this metal?",
+     "accepted": [
+      "Da li je ovo metal?"
+     ],
+     "distractors": [
+      "radimo",
+      "priča"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-20-l13",
+   "title": "Shapes and materials",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "oblik",
+       "shape"
+      ],
+      [
+       "okrugao",
+       "round"
+      ],
+      [
+       "četvrtast",
+       "square"
+      ],
+      [
+       "drven",
+       "wooden"
+      ],
+      [
+       "staklen",
+       "glass (adj)"
+      ],
+      [
+       "metalan",
+       "metal (adj)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kakvog je oblika?",
+     "accepted": [
+      "What shape is it?"
+     ],
+     "distractors": [
+      "dad's",
+      "fell"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sto je okrugao.",
+     "translation": "The table is round.",
+     "answer": "pick",
+     "options": [
+      "Ne mogu da nađem adapter.",
+      "Čemu služi ova naprava?",
+      "Sto je okrugao."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Torba je četvrtasta.",
+     "accepted": [
+      "The bag is square."
+     ],
+     "distractors": [
+      "doesn't",
+      "bread"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kupili smo drveni sto.",
+     "translation": "We bought a wooden table.",
+     "answer": "pick",
+     "options": [
+      "Prekidač je pored vrata.",
+      "Kupili smo drveni sto.",
+      "Haljina je od svile."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pazi, staklena vrata!",
+     "accepted": [
+      "Careful, a glass door!"
+     ],
+     "distractors": [
+      "knows",
+      "stronger"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kutija je metalna.",
+     "translation": "The box is metal.",
+     "answer": "pick",
+     "options": [
+      "Kutija je metalna.",
+      "Haljina je od svile.",
+      "Kupili smo drveni sto."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kakvog je oblika?",
+     "translation": "What shape is it?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The table is round.",
+     "accepted": [
+      "Sto je okrugao."
+     ],
+     "distractors": [
+      "donosim",
+      "mesta"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Torba je četvrtasta.",
+     "translation": "The bag is square.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We bought a wooden table.",
+     "accepted": [
+      "Kupili smo drveni sto."
+     ],
+     "distractors": [
+      "pređemo",
+      "muzikom"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pazi, staklena vrata!",
+     "translation": "Careful, a glass door!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The box is metal.",
+     "accepted": [
+      "Kutija je metalna."
+     ],
+     "distractors": [
+      "dobra",
+      "pošteno"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-20-l14",
+   "title": "Fabrics",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "materijal",
+       "material"
+      ],
+      [
+       "pamuk",
+       "cotton"
+      ],
+      [
+       "pamučan",
+       "cotton (adj)"
+      ],
+      [
+       "vuna",
+       "wool"
+      ],
+      [
+       "svila",
+       "silk"
+      ],
+      [
+       "kožni",
+       "leather (adj)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Od kog je materijala?",
+     "accepted": [
+      "What material is it made of?"
+     ],
+     "distractors": [
+      "shelf",
+      "excellent"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Majica je od pamuka.",
+     "translation": "The T-shirt is made of cotton.",
+     "answer": "pick",
+     "options": [
+      "Prekidač je pored vrata.",
+      "Torba je četvrtasta.",
+      "Majica je od pamuka."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Volim pamučne majice.",
+     "accepted": [
+      "I like cotton T-shirts."
+     ],
+     "distractors": [
+      "have",
+      "gave"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šal je od vune.",
+     "translation": "The scarf is made of wool.",
+     "answer": "pick",
+     "options": [
+      "Šal je od vune.",
+      "Čemu služi ova naprava?",
+      "Ključ je ispod otirača."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Haljina je od svile.",
+     "accepted": [
+      "The dress is made of silk."
+     ],
+     "distractors": [
+      "ana",
+      "kind"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hteo bih kožnu jaknu.",
+     "translation": "I'd like a leather jacket.",
+     "answer": "pick",
+     "options": [
+      "Ko je uzeo heftalicu?",
+      "Hteo bih kožnu jaknu.",
+      "Torba je četvrtasta."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Od kog je materijala?",
+     "translation": "What material is it made of?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The T-shirt is made of cotton.",
+     "accepted": [
+      "Majica je od pamuka."
+     ],
+     "distractors": [
+      "policija",
+      "dovešću"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Volim pamučne majice.",
+     "translation": "I like cotton T-shirts.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The scarf is made of wool.",
+     "accepted": [
+      "Šal je od vune."
+     ],
+     "distractors": [
+      "jakna",
+      "sunce"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Haljina je od svile.",
+     "translation": "The dress is made of silk.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'd like a leather jacket.",
+     "accepted": [
+      "Hteo bih kožnu jaknu."
+     ],
+     "distractors": [
+      "boja",
+      "apoteka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-20-l15",
+   "title": "In the drawer",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "igla",
+       "needle"
+      ],
+      [
+       "konac",
+       "thread"
+      ],
+      [
+       "heftalica",
+       "stapler"
+      ],
+      [
+       "lenjir",
+       "ruler"
+      ],
+      [
+       "vadičep",
+       "corkscrew"
+      ],
+      [
+       "otirač",
+       "doormat"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Treba mi igla.",
+     "accepted": [
+      "I need a needle."
+     ],
+     "distractors": [
+      "live",
+      "an"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaš li crni konac?",
+     "translation": "Do you have black thread?",
+     "answer": "pick",
+     "options": [
+      "Pazi, žica!",
+      "Kutija je metalna.",
+      "Imaš li crni konac?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ko je uzeo heftalicu?",
+     "accepted": [
+      "Who took the stapler?"
+     ],
+     "distractors": [
+      "is",
+      "nice"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dodaj mi lenjir.",
+     "translation": "Pass me the ruler.",
+     "answer": "pick",
+     "options": [
+      "Ko je uzeo heftalicu?",
+      "Kutija je metalna.",
+      "Dodaj mi lenjir."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kako se kaže “corkscrew”? Vadičep.",
+     "accepted": [
+      "How do you say “corkscrew”? Vadičep."
+     ],
+     "distractors": [
+      "corner",
+      "my"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ključ je ispod otirača.",
+     "translation": "The key is under the doormat.",
+     "answer": "pick",
+     "options": [
+      "Ključ je ispod otirača.",
+      "Sto je okrugao.",
+      "Gde je kabl za punjač?"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba mi igla.",
+     "translation": "I need a needle.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Do you have black thread?",
+     "accepted": [
+      "Imaš li crni konac?"
+     ],
+     "distractors": [
+      "slave",
+      "kupus"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je uzeo heftalicu?",
+     "translation": "Who took the stapler?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Pass me the ruler.",
+     "accepted": [
+      "Dodaj mi lenjir."
+     ],
+     "distractors": [
+      "prestala",
+      "poznaje"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kako se kaže “corkscrew”? Vadičep.",
+     "translation": "How do you say “corkscrew”? Vadičep.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The key is under the doormat.",
+     "accepted": [
+      "Ključ je ispod otirača."
+     ],
+     "distractors": [
+      "besan",
+      "njihov"
      ]
     }
    ]

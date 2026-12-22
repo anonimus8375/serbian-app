@@ -101,6 +101,106 @@
   "pričate": {
    "en": "you talk (Vi, plural)",
    "vocab": "pricati"
+  },
+  "postići": {
+   "en": "to achieve",
+   "vocab": "postici"
+  },
+  "postignem": {
+   "en": "I achieve",
+   "vocab": "postici"
+  },
+  "dostići": {
+   "en": "to reach",
+   "vocab": "dostici"
+  },
+  "dostigli": {
+   "en": "reached (plural)",
+   "vocab": "dostici"
+  },
+  "usavršiti": {
+   "en": "to perfect",
+   "vocab": "usavrsiti"
+  },
+  "usavršila": {
+   "en": "perfected (woman)",
+   "vocab": "usavrsiti"
+  },
+  "svrha": {
+   "en": "purpose",
+   "vocab": "svrha"
+  },
+  "posete": {
+   "en": "of the visit",
+   "vocab": "poseta"
+  },
+  "nagraditi": {
+   "en": "to reward",
+   "vocab": "nagraditi"
+  },
+  "nagradim": {
+   "en": "I reward",
+   "vocab": "nagraditi"
+  },
+  "trud": {
+   "en": "effort",
+   "vocab": "trud"
+  },
+  "na trudu": {
+   "en": "for the effort",
+   "vocab": "trud"
+  },
+  "uporan": {
+   "en": "persistent",
+   "vocab": "uporan"
+  },
+  "upornost": {
+   "en": "persistence",
+   "vocab": "upornost"
+  },
+  "neverovatna": {
+   "en": "incredible (feminine)",
+   "vocab": "upornost"
+  },
+  "motivacija": {
+   "en": "motivation",
+   "vocab": "motivacija"
+  },
+  "motivaciju": {
+   "en": "motivation (as object)",
+   "vocab": "motivacija"
+  },
+  "motivisan": {
+   "en": "motivated",
+   "vocab": "motivisan"
+  },
+  "motivisana": {
+   "en": "motivated (feminine)",
+   "vocab": "motivisan"
+  },
+  "disciplina": {
+   "en": "discipline",
+   "vocab": "disciplina"
+  },
+  "koristan": {
+   "en": "useful",
+   "vocab": "koristan"
+  },
+  "korisna": {
+   "en": "useful (feminine)",
+   "vocab": "koristan"
+  },
+  "beskoristan": {
+   "en": "useless",
+   "vocab": "beskoristan"
+  },
+  "uzalud": {
+   "en": "in vain",
+   "vocab": "uzalud"
+  },
+  "žurili": {
+   "en": "hurried (plural)",
+   "vocab": "zuriti"
   }
  },
  "glossaryEn": {
@@ -625,7 +725,7 @@
        "progress"
       ],
       [
-       "uninim",
+       "Uninim",
        "Una's (pl. dative)"
       ]
      ]
@@ -1120,7 +1220,7 @@
        "goal"
       ],
       [
-       "uninim",
+       "Uninim",
        "Una's (pl. dative)"
       ]
      ]
@@ -1504,6 +1604,445 @@
      "type": "listen",
      "text": "Jeste li razgovarali sa Tarom?",
      "translation": "Have you talked to Tara?",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-17-l12",
+   "title": "Reach your goal",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "postići",
+       "to achieve"
+      ],
+      [
+       "dostići",
+       "to reach"
+      ],
+      [
+       "usavršiti",
+       "to perfect"
+      ],
+      [
+       "svrha",
+       "purpose"
+      ],
+      [
+       "nagraditi",
+       "to reward"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoću nešto da postignem.",
+     "accepted": [
+      "I want to achieve something."
+     ],
+     "distractors": [
+      "work",
+      "saved"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dostigli smo cilj!",
+     "translation": "We reached the goal!",
+     "answer": "pick",
+     "options": [
+      "Dostigli smo cilj!",
+      "Hoću da te nagradim!",
+      "Tvoja upornost je neverovatna."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Učim da bih usavršila srpski.",
+     "accepted": [
+      "I study to perfect my Serbian."
+     ],
+     "distractors": [
+      "me",
+      "that"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koja je svrha posete?",
+     "translation": "What's the purpose of the visit?",
+     "answer": "pick",
+     "options": [
+      "Jesi li još motivisana?",
+      "Učim da bih usavršila srpski.",
+      "Koja je svrha posete?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoću da te nagradim!",
+     "accepted": [
+      "I want to reward you!"
+     ],
+     "distractors": [
+      "called",
+      "is"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću nešto da postignem.",
+     "translation": "I want to achieve something.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We reached the goal!",
+     "accepted": [
+      "Dostigli smo cilj!"
+     ],
+     "distractors": [
+      "zdrav",
+      "usluga"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Učim da bih usavršila srpski.",
+     "translation": "I study to perfect my Serbian.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What's the purpose of the visit?",
+     "accepted": [
+      "Koja je svrha posete?"
+     ],
+     "distractors": [
+      "noga",
+      "napunite"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću da te nagradim!",
+     "translation": "I want to reward you!",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-17-l13",
+   "title": "Keep going",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "trud",
+       "effort"
+      ],
+      [
+       "uporan",
+       "persistent"
+      ],
+      [
+       "upornost",
+       "persistence"
+      ],
+      [
+       "motivacija",
+       "motivation"
+      ],
+      [
+       "motivisan",
+       "motivated"
+      ],
+      [
+       "disciplina",
+       "discipline"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hvala na trudu.",
+     "accepted": [
+      "Thank you for the effort."
+     ],
+     "distractors": [
+      "there",
+      "film's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Budi uporan!",
+     "translation": "Be persistent!",
+     "answer": "pick",
+     "options": [
+      "Budi uporan!",
+      "Dostigli smo cilj!",
+      "To je korisna reč."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tvoja upornost je neverovatna.",
+     "accepted": [
+      "Your persistence is incredible."
+     ],
+     "distractors": [
+      "spend",
+      "she"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Danas nemam motivaciju.",
+     "translation": "I have no motivation today.",
+     "answer": "pick",
+     "options": [
+      "Koja je svrha posete?",
+      "Fali mi disciplina.",
+      "Danas nemam motivaciju."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Jesi li još motivisana?",
+     "accepted": [
+      "Are you still motivated?"
+     ],
+     "distractors": [
+      "there's",
+      "listen"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Fali mi disciplina.",
+     "translation": "I lack discipline.",
+     "answer": "pick",
+     "options": [
+      "Tvoja upornost je neverovatna.",
+      "Učim da bih usavršila srpski.",
+      "Fali mi disciplina."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hvala na trudu.",
+     "translation": "Thank you for the effort.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Be persistent!",
+     "accepted": [
+      "Budi uporan!"
+     ],
+     "distractors": [
+      "rade",
+      "najveći"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tvoja upornost je neverovatna.",
+     "translation": "Your persistence is incredible.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have no motivation today.",
+     "accepted": [
+      "Danas nemam motivaciju."
+     ],
+     "distractors": [
+      "piše",
+      "zanimljiva"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Jesi li još motivisana?",
+     "translation": "Are you still motivated?",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I lack discipline.",
+     "accepted": [
+      "Fali mi disciplina."
+     ],
+     "distractors": [
+      "osnovnu",
+      "majicu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-17-l14",
+   "title": "Useful or not?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "koristan",
+       "useful"
+      ],
+      [
+       "beskoristan",
+       "useless"
+      ],
+      [
+       "uzalud",
+       "in vain"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je korisna reč.",
+     "accepted": [
+      "That's a useful word."
+     ],
+     "distractors": [
+      "serbian",
+      "gym"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj ključ je beskoristan.",
+     "translation": "This key is useless.",
+     "answer": "pick",
+     "options": [
+      "Ovaj ključ je beskoristan.",
+      "Uzalud smo žurili.",
+      "Hoću nešto da postignem."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Uzalud smo žurili.",
+     "accepted": [
+      "We hurried in vain."
+     ],
+     "distractors": [
+      "understand",
+      "late"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je korisna reč.",
+     "translation": "That's a useful word.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This key is useless.",
+     "accepted": [
+      "Ovaj ključ je beskoristan."
+     ],
+     "distractors": [
+      "išli",
+      "smejala"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uzalud smo žurili.",
+     "translation": "We hurried in vain.",
      "answer": "type"
     }
    ]

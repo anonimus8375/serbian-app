@@ -233,6 +233,98 @@
   "brdu": {
    "en": "hill (location)",
    "vocab": "brdo"
+  },
+  "dobitak": {
+   "en": "gain, win",
+   "vocab": "dobitak"
+  },
+  "podelili": {
+   "en": "shared (plural)",
+   "vocab": "podeliti"
+  },
+  "srećnik": {
+   "en": "lucky man",
+   "vocab": "srecnik"
+  },
+  "imućan": {
+   "en": "well-off",
+   "vocab": "imucan"
+  },
+  "imućna": {
+   "en": "well-off (feminine)",
+   "vocab": "imucan"
+  },
+  "luksuz": {
+   "en": "luxury",
+   "vocab": "luksuz"
+  },
+  "luksuzan": {
+   "en": "luxurious",
+   "vocab": "luksuzan"
+  },
+  "luksuznom": {
+   "en": "luxurious (in)",
+   "vocab": "luksuzan"
+  },
+  "odseli": {
+   "en": "stayed (at a hotel, plural)",
+   "vocab": "luksuzan"
+  },
+  "bankrot": {
+   "en": "bankruptcy",
+   "vocab": "bankrot"
+  },
+  "pred bankrotom": {
+   "en": "on the brink of bankruptcy",
+   "vocab": "bankrot"
+  },
+  "bankrotirati": {
+   "en": "to go bankrupt",
+   "vocab": "bankrotirati"
+  },
+  "bankrotirao": {
+   "en": "went bankrupt (man)",
+   "vocab": "bankrotirati"
+  },
+  "imovina": {
+   "en": "property, assets",
+   "vocab": "imovina"
+  },
+  "imovinu": {
+   "en": "property (as object)",
+   "vocab": "imovina"
+  },
+  "svu": {
+   "en": "all (feminine, as object)",
+   "vocab": "imovina"
+  },
+  "dijamant": {
+   "en": "diamond",
+   "vocab": "dijamant"
+  },
+  "srebro": {
+   "en": "silver",
+   "vocab": "srebro"
+  },
+  "srebrn": {
+   "en": "silver (adj)",
+   "vocab": "srebrn"
+  },
+  "srebrni": {
+   "en": "silver",
+   "vocab": "srebrn"
+  },
+  "dragocen": {
+   "en": "precious",
+   "vocab": "dragocen"
+  },
+  "dragoceno": {
+   "en": "precious (neuter)",
+   "vocab": "dragocen"
+  },
+  "bezvredan": {
+   "en": "worthless",
+   "vocab": "bezvredan"
   }
  },
  "glossaryEn": {
@@ -1730,6 +1822,414 @@
       "Ne kupuj polovan telefon, to je mačka u džaku.",
       "Hotel na moru je skup kao suvo zlato."
      ]
+    }
+   ]
+  },
+  {
+   "id": "b2-29-l12",
+   "title": "Jackpot",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "dobitak",
+       "gain, win"
+      ],
+      [
+       "srećnik",
+       "lucky man"
+      ],
+      [
+       "imućan",
+       "well-off"
+      ],
+      [
+       "luksuz",
+       "luxury"
+      ],
+      [
+       "luksuzan",
+       "luxurious"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Podelili su dobitak.",
+     "accepted": [
+      "They shared the winnings."
+     ],
+     "distractors": [
+      "kidney's",
+      "eat"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ti si pravi srećnik!",
+     "translation": "You're a real lucky man!",
+     "answer": "pick",
+     "options": [
+      "Firma je pred bankrotom.",
+      "Ti si pravi srećnik!",
+      "Njihova porodica je imućna."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Njihova porodica je imućna.",
+     "accepted": [
+      "Their family is well-off."
+     ],
+     "distractors": [
+      "on",
+      "bank"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Slobodno vreme je luksuz.",
+     "translation": "Free time is a luxury.",
+     "answer": "pick",
+     "options": [
+      "Slobodno vreme je luksuz.",
+      "Baba mi je dala srebrni prsten.",
+      "Odseli su u luksuznom hotelu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Odseli su u luksuznom hotelu.",
+     "accepted": [
+      "They stayed in a luxury hotel."
+     ],
+     "distractors": [
+      "coat",
+      "buying"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Podelili su dobitak.",
+     "translation": "They shared the winnings.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You're a real lucky man!",
+     "accepted": [
+      "Ti si pravi srećnik!"
+     ],
+     "distractors": [
+      "sportski",
+      "zrele"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Njihova porodica je imućna.",
+     "translation": "Their family is well-off.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Free time is a luxury.",
+     "accepted": [
+      "Slobodno vreme je luksuz."
+     ],
+     "distractors": [
+      "zaposlio",
+      "zbog"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Odseli su u luksuznom hotelu.",
+     "translation": "They stayed in a luxury hotel.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-29-l13",
+   "title": "Bankrupt",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "bankrot",
+       "bankruptcy"
+      ],
+      [
+       "bankrotirati",
+       "to go bankrupt"
+      ],
+      [
+       "imovina",
+       "property, assets"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Firma je pred bankrotom.",
+     "accepted": [
+      "The company is on the brink of bankruptcy."
+     ],
+     "distractors": [
+      "in",
+      "a"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Njegov ujak je bankrotirao.",
+     "translation": "His uncle went bankrupt.",
+     "answer": "pick",
+     "options": [
+      "Ti si pravi srećnik!",
+      "Više volim srebro nego zlato.",
+      "Njegov ujak je bankrotirao."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Prodali su svu imovinu.",
+     "accepted": [
+      "They sold all their property."
+     ],
+     "distractors": [
+      "book",
+      "years"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Firma je pred bankrotom.",
+     "translation": "The company is on the brink of bankruptcy.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "His uncle went bankrupt.",
+     "accepted": [
+      "Njegov ujak je bankrotirao."
+     ],
+     "distractors": [
+      "meseca",
+      "očito"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prodali su svu imovinu.",
+     "translation": "They sold all their property.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-29-l14",
+   "title": "All that glitters",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "dijamant",
+       "diamond"
+      ],
+      [
+       "srebro",
+       "silver"
+      ],
+      [
+       "srebrn",
+       "silver (adj)"
+      ],
+      [
+       "dragocen",
+       "precious"
+      ],
+      [
+       "bezvredan",
+       "worthless"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li je to pravi dijamant?",
+     "accepted": [
+      "Is that a real diamond?"
+     ],
+     "distractors": [
+      "again",
+      "out"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Više volim srebro nego zlato.",
+     "translation": "I prefer silver to gold.",
+     "answer": "pick",
+     "options": [
+      "Da li je to pravi dijamant?",
+      "Odseli su u luksuznom hotelu.",
+      "Više volim srebro nego zlato."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Baba mi je dala srebrni prsten.",
+     "accepted": [
+      "Grandma gave me a silver ring."
+     ],
+     "distractors": [
+      "excellent",
+      "hitch"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tvoje vreme je dragoceno.",
+     "translation": "Your time is precious.",
+     "answer": "pick",
+     "options": [
+      "Ti si pravi srećnik!",
+      "Više volim srebro nego zlato.",
+      "Tvoje vreme je dragoceno."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sat je lep, ali bezvredan.",
+     "accepted": [
+      "The watch is pretty but worthless."
+     ],
+     "distractors": [
+      "going",
+      "stupid"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li je to pravi dijamant?",
+     "translation": "Is that a real diamond?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I prefer silver to gold.",
+     "accepted": [
+      "Više volim srebro nego zlato."
+     ],
+     "distractors": [
+      "budim",
+      "ikad"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Baba mi je dala srebrni prsten.",
+     "translation": "Grandma gave me a silver ring.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Your time is precious.",
+     "accepted": [
+      "Tvoje vreme je dragoceno."
+     ],
+     "distractors": [
+      "starom",
+      "srećo"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sat je lep, ali bezvredan.",
+     "translation": "The watch is pretty but worthless.",
+     "answer": "type"
     }
    ]
   },

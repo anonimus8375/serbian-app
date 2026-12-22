@@ -109,6 +109,62 @@
   },
   "za niš": {
    "en": "to Niš"
+  },
+  "kupe": {
+   "en": "compartment",
+   "vocab": "kupe"
+  },
+  "vagon": {
+   "en": "carriage",
+   "vocab": "vagon"
+  },
+  "šina": {
+   "en": "rail",
+   "vocab": "sina"
+  },
+  "šine": {
+   "en": "rails",
+   "vocab": "sina"
+  },
+  "prekid": {
+   "en": "interruption",
+   "vocab": "prekid"
+  },
+  "bez prekida": {
+   "en": "without a break",
+   "vocab": "prekid"
+  },
+  "povratak": {
+   "en": "return",
+   "vocab": "povratak"
+  },
+  "blagajna": {
+   "en": "ticket office",
+   "vocab": "blagajna"
+  },
+  "međugradski": {
+   "en": "intercity",
+   "vocab": "medjugradski"
+  },
+  "prtljažnik": {
+   "en": "boot, luggage hold",
+   "vocab": "prtljaznik"
+  },
+  "garderoba": {
+   "en": "left luggage, cloakroom",
+   "vocab": "garderoba"
+  },
+  "blagajne": {
+   "en": "of the ticket office",
+   "vocab": "blagajna"
+  },
+  "ukrcati se": {
+   "en": "to board",
+   "vocab": "ukrcati-se"
+  },
+  "ukrcamo": {
+   "en": "we board (with “se”)",
+   "vocab": "ukrcati-se"
   }
  },
  "glossaryEn": {
@@ -512,7 +568,7 @@
      ],
      "distractors": [
       "studentkinja",
-      "božić"
+      "Božić"
      ],
      "grammar": "delays"
     },
@@ -1327,6 +1383,316 @@
       "Karta je hiljadu šesto dinara.",
       "Autobus za Niš je pun."
      ]
+    }
+   ]
+  },
+  {
+   "id": "a2-47-l11",
+   "title": "On the train",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kupe",
+       "compartment"
+      ],
+      [
+       "vagon",
+       "carriage"
+      ],
+      [
+       "šina",
+       "rail"
+      ],
+      [
+       "prekid",
+       "interruption"
+      ],
+      [
+       "povratak",
+       "return"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kupe je pun ljudi.",
+     "accepted": [
+      "The compartment is full of people."
+     ],
+     "distractors": [
+      "small",
+      "novi"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koji je naš vagon?",
+     "translation": "Which is our carriage?",
+     "answer": "pick",
+     "options": [
+      "Ne idi na šine!",
+      "Koji je naš vagon?",
+      "Stavi kofer u prtljažnik."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne idi na šine!",
+     "accepted": [
+      "Don't go onto the rails!"
+     ],
+     "distractors": [
+      "i'm",
+      "every"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Putovali smo osam sati bez prekida.",
+     "translation": "We travelled eight hours without a break.",
+     "answer": "pick",
+     "options": [
+      "Stavi kofer u prtljažnik.",
+      "Putovali smo osam sati bez prekida.",
+      "Garderoba je pored blagajne."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Povratak je u nedelju.",
+     "accepted": [
+      "The return is on Sunday."
+     ],
+     "distractors": [
+      "luka",
+      "full"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kupe je pun ljudi.",
+     "translation": "The compartment is full of people.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Which is our carriage?",
+     "accepted": [
+      "Koji je naš vagon?"
+     ],
+     "distractors": [
+      "centar",
+      "šal"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne idi na šine!",
+     "translation": "Don't go onto the rails!",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We travelled eight hours without a break.",
+     "accepted": [
+      "Putovali smo osam sati bez prekida."
+     ],
+     "distractors": [
+      "tetka",
+      "kratku"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Povratak je u nedelju.",
+     "translation": "The return is on Sunday.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-47-l12",
+   "title": "At the coach station",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "blagajna",
+       "ticket office"
+      ],
+      [
+       "međugradski",
+       "intercity"
+      ],
+      [
+       "prtljažnik",
+       "boot, luggage hold"
+      ],
+      [
+       "garderoba",
+       "left luggage, cloakroom"
+      ],
+      [
+       "ukrcati se",
+       "to board"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Blagajna radi do osam.",
+     "accepted": [
+      "The ticket office is open until eight."
+     ],
+     "distractors": [
+      "platform",
+      "good"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je međugradski autobus.",
+     "translation": "This is an intercity bus.",
+     "answer": "pick",
+     "options": [
+      "Ovo je međugradski autobus.",
+      "Stavi kofer u prtljažnik.",
+      "Blagajna radi do osam."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Stavi kofer u prtljažnik.",
+     "accepted": [
+      "Put the suitcase in the boot."
+     ],
+     "distractors": [
+      "change",
+      "quarter"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Garderoba je pored blagajne.",
+     "translation": "The left luggage office is next to the ticket office.",
+     "answer": "pick",
+     "options": [
+      "Povratak je u nedelju.",
+      "Putovali smo osam sati bez prekida.",
+      "Garderoba je pored blagajne."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moramo da se ukrcamo.",
+     "accepted": [
+      "We have to board."
+     ],
+     "distractors": [
+      "arrival",
+      "please"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Blagajna radi do osam.",
+     "translation": "The ticket office is open until eight.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This is an intercity bus.",
+     "accepted": [
+      "Ovo je međugradski autobus."
+     ],
+     "distractors": [
+      "tražite",
+      "istinu"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stavi kofer u prtljažnik.",
+     "translation": "Put the suitcase in the boot.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The left luggage office is next to the ticket office.",
+     "accepted": [
+      "Garderoba je pored blagajne."
+     ],
+     "distractors": [
+      "li",
+      "košulja"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moramo da se ukrcamo.",
+     "translation": "We have to board.",
+     "answer": "type"
     }
    ]
   },

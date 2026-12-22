@@ -118,6 +118,30 @@
   "rerna": {
    "en": "oven",
    "vocab": "rerna"
+  },
+  "vetrovit": {
+   "en": "windy",
+   "vocab": "vetrovit"
+  },
+  "vetrovito": {
+   "en": "windy (weather)",
+   "vocab": "vetrovit"
+  },
+  "mraz": {
+   "en": "frost",
+   "vocab": "mraz"
+  },
+  "pahulja": {
+   "en": "snowflake",
+   "vocab": "pahulja"
+  },
+  "pahulje": {
+   "en": "snowflakes",
+   "vocab": "pahulja"
+  },
+  "vlažno": {
+   "en": "humid, damp",
+   "vocab": "vlazan"
   }
  },
  "glossaryEn": {
@@ -1251,6 +1275,136 @@
      "text": "Leto u Beogradu je jako vruće.",
      "translation": "Summer in Belgrade is really hot.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a1-41-l10",
+   "title": "Frost and wind",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "vetrovit",
+       "windy"
+      ],
+      [
+       "mraz",
+       "frost"
+      ],
+      [
+       "pahulja",
+       "snowflake"
+      ],
+      [
+       "vlažno",
+       "humid, damp"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Danas je vetrovito.",
+     "accepted": [
+      "It's windy today.",
+      "Today it's windy."
+     ],
+     "distractors": [
+      "t-shirt",
+      "day"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uzmi kaput, napolju je mraz!",
+     "translation": "Take your coat, there's frost outside!",
+     "answer": "pick",
+     "options": [
+      "Leti je vruće i vlažno.",
+      "Uzmi kaput, napolju je mraz!",
+      "Danas je vetrovito."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pada sneg! Vidi pahulje!",
+     "accepted": [
+      "It's snowing! Look at the snowflakes!"
+     ],
+     "distractors": [
+      "close",
+      "wearing"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Leti je vruće i vlažno.",
+     "translation": "In summer it's hot and humid.",
+     "answer": "pick",
+     "options": [
+      "Danas je vetrovito.",
+      "Leti je vruće i vlažno.",
+      "Uzmi kaput, napolju je mraz!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Danas je vetrovito.",
+     "translation": "It's windy today.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Take your coat, there's frost outside!",
+     "accepted": [
+      "Uzmi kaput, napolju je mraz!"
+     ],
+     "distractors": [
+      "pravo",
+      "voće"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pada sneg! Vidi pahulje!",
+     "translation": "It's snowing! Look at the snowflakes!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "In summer it's hot and humid.",
+     "accepted": [
+      "Leti je vruće i vlažno."
+     ],
+     "distractors": [
+      "posebno",
+      "priča"
+     ]
     }
    ]
   },

@@ -164,6 +164,170 @@
   },
   "krave": {
    "en": "cow (after bojati se, od…)"
+  },
+  "kapija": {
+   "en": "gate",
+   "vocab": "kapija"
+  },
+  "plot": {
+   "en": "wooden fence",
+   "vocab": "plot"
+  },
+  "na plotu": {
+   "en": "on the fence",
+   "vocab": "plot"
+  },
+  "bunar": {
+   "en": "well",
+   "vocab": "bunar"
+  },
+  "iz bunara": {
+   "en": "from the well",
+   "vocab": "bunar"
+  },
+  "hladna": {
+   "en": "cold (feminine)",
+   "vocab": "hladan"
+  },
+  "kokošinjac": {
+   "en": "henhouse",
+   "vocab": "kokosinjac"
+  },
+  "u kokošinjcu": {
+   "en": "in the henhouse",
+   "vocab": "kokosinjac"
+  },
+  "štala": {
+   "en": "stable, barn",
+   "vocab": "stala"
+  },
+  "u štali": {
+   "en": "in the barn",
+   "vocab": "stala"
+  },
+  "bik": {
+   "en": "bull",
+   "vocab": "bik"
+  },
+  "tele": {
+   "en": "calf",
+   "vocab": "tele"
+  },
+  "jagnje": {
+   "en": "lamb",
+   "vocab": "jagnje"
+  },
+  "ćurka": {
+   "en": "turkey",
+   "vocab": "curka"
+  },
+  "ćurke": {
+   "en": "turkeys",
+   "vocab": "curka"
+  },
+  "njiva": {
+   "en": "field",
+   "vocab": "njiva"
+  },
+  "na njivi": {
+   "en": "in the field",
+   "vocab": "njiva"
+  },
+  "polje": {
+   "en": "field, open land",
+   "vocab": "polje"
+  },
+  "u maju": {
+   "en": "in May",
+   "vocab": "maj"
+  },
+  "pšenica": {
+   "en": "wheat",
+   "vocab": "psenica"
+  },
+  "traktor": {
+   "en": "tractor",
+   "vocab": "traktor"
+  },
+  "kositi": {
+   "en": "to mow",
+   "vocab": "kositi"
+  },
+  "kosi": {
+   "en": "is mowing",
+   "vocab": "kositi"
+  },
+  "seljak": {
+   "en": "farmer, villager",
+   "vocab": "seljak"
+  },
+  "voćnjak": {
+   "en": "orchard",
+   "vocab": "vocnjak"
+  },
+  "vinograd": {
+   "en": "vineyard",
+   "vocab": "vinograd"
+  },
+  "berba": {
+   "en": "harvest (grapes, fruit)",
+   "vocab": "berba"
+  },
+  "u septembru": {
+   "en": "in September",
+   "vocab": "septembar"
+  },
+  "brati": {
+   "en": "to pick",
+   "vocab": "brati"
+  },
+  "beremo": {
+   "en": "we pick",
+   "vocab": "brati"
+  },
+  "saditi": {
+   "en": "to plant",
+   "vocab": "saditi"
+  },
+  "sadimo": {
+   "en": "we plant",
+   "vocab": "saditi"
+  },
+  "u aprilu": {
+   "en": "in April",
+   "vocab": "april"
+  },
+  "seme": {
+   "en": "seed",
+   "vocab": "seme"
+  },
+  "plastenik": {
+   "en": "greenhouse",
+   "vocab": "plastenik"
+  },
+  "u plasteniku": {
+   "en": "in the greenhouse",
+   "vocab": "plastenik"
+  },
+  "krastavci": {
+   "en": "cucumbers",
+   "vocab": "krastavac"
+  },
+  "ognjište": {
+   "en": "hearth",
+   "vocab": "ognjiste"
+  },
+  "ognjišta": {
+   "en": "of the hearth",
+   "vocab": "ognjiste"
+  },
+  "dimnjak": {
+   "en": "chimney",
+   "vocab": "dimnjak"
+  },
+  "seljanka": {
+   "en": "village woman",
+   "vocab": "seljanka"
   }
  },
  "glossaryEn": {
@@ -1627,6 +1791,791 @@
      "text": "Pričajte, molim Vas!",
      "translation": "Tell us, please!",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-51-l13",
+   "title": "In the yard",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kapija",
+       "gate"
+      ],
+      [
+       "plot",
+       "wooden fence"
+      ],
+      [
+       "bunar",
+       "well"
+      ],
+      [
+       "kokošinjac",
+       "henhouse"
+      ],
+      [
+       "štala",
+       "stable, barn"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kapija je otvorena.",
+     "accepted": [
+      "The gate is open."
+     ],
+     "distractors": [
+      "this",
+      "preserves"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mačka je na plotu.",
+     "translation": "The cat is on the fence.",
+     "answer": "pick",
+     "options": [
+      "Mačka je na plotu.",
+      "Deda je na njivi.",
+      "U aprilu sadimo paradajz."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Voda iz bunara je hladna.",
+     "accepted": [
+      "The water from the well is cold."
+     ],
+     "distractors": [
+      "this",
+      "don't"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Jaja su u kokošinjcu.",
+     "translation": "The eggs are in the henhouse.",
+     "answer": "pick",
+     "options": [
+      "Krava ima tele.",
+      "Kapija je otvorena.",
+      "Jaja su u kokošinjcu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Krave su u štali.",
+     "accepted": [
+      "The cows are in the barn."
+     ],
+     "distractors": [
+      "rakija",
+      "every"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kapija je otvorena.",
+     "translation": "The gate is open.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The cat is on the fence.",
+     "accepted": [
+      "Mačka je na plotu."
+     ],
+     "distractors": [
+      "grickalice",
+      "ostale"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Voda iz bunara je hladna.",
+     "translation": "The water from the well is cold.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The eggs are in the henhouse.",
+     "accepted": [
+      "Jaja su u kokošinjcu."
+     ],
+     "distractors": [
+      "koštaju",
+      "radiš"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Krave su u štali.",
+     "translation": "The cows are in the barn.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-51-l14",
+   "title": "Animals",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "bik",
+       "bull"
+      ],
+      [
+       "tele",
+       "calf"
+      ],
+      [
+       "jagnje",
+       "lamb"
+      ],
+      [
+       "ćurka",
+       "turkey"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pazi, bik!",
+     "accepted": [
+      "Watch out, a bull!"
+     ],
+     "distractors": [
+      "stove",
+      "youth"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Krava ima tele.",
+     "translation": "The cow has a calf.",
+     "answer": "pick",
+     "options": [
+      "Krava ima tele.",
+      "Jaja su u kokošinjcu.",
+      "Pazi, bik!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Vidi, malo jagnje!",
+     "accepted": [
+      "Look, a little lamb!"
+     ],
+     "distractors": [
+      "this",
+      "i"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vidi, tri ćurke!",
+     "translation": "Look, three turkeys!",
+     "answer": "pick",
+     "options": [
+      "Mačka je na plotu.",
+      "Jaja su u kokošinjcu.",
+      "Vidi, tri ćurke!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pazi, bik!",
+     "translation": "Watch out, a bull!",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The cow has a calf.",
+     "accepted": [
+      "Krava ima tele."
+     ],
+     "distractors": [
+      "sreća",
+      "retko"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vidi, malo jagnje!",
+     "translation": "Look, a little lamb!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Look, three turkeys!",
+     "accepted": [
+      "Vidi, tri ćurke!"
+     ],
+     "distractors": [
+      "sedamdeset",
+      "nigde"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-51-l15",
+   "title": "In the fields",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "njiva",
+       "field"
+      ],
+      [
+       "polje",
+       "field, open land"
+      ],
+      [
+       "pšenica",
+       "wheat"
+      ],
+      [
+       "traktor",
+       "tractor"
+      ],
+      [
+       "kositi",
+       "to mow"
+      ],
+      [
+       "seljak",
+       "farmer, villager"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Deda je na njivi.",
+     "accepted": [
+      "Grandpa is in the field."
+     ],
+     "distractors": [
+      "with",
+      "myself"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Lepo je polje u maju.",
+     "translation": "The field is beautiful in May.",
+     "answer": "pick",
+     "options": [
+      "Pored ognjišta je toplo.",
+      "Ovo je seme paradajza.",
+      "Lepo je polje u maju."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je naša pšenica.",
+     "accepted": [
+      "That's our wheat."
+     ],
+     "distractors": [
+      "i'm",
+      "it's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Umeš li da voziš traktor?",
+     "translation": "Can you drive a tractor?",
+     "answer": "pick",
+     "options": [
+      "Pazi, bik!",
+      "Pored ognjišta je toplo.",
+      "Umeš li da voziš traktor?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ujak kosi iza kuće.",
+     "accepted": [
+      "My uncle is mowing behind the house."
+     ],
+     "distractors": [
+      "we've",
+      "lunch"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj deda je bio seljak.",
+     "translation": "My grandpa was a farmer.",
+     "answer": "pick",
+     "options": [
+      "Lepo je polje u maju.",
+      "Kapija je otvorena.",
+      "Moj deda je bio seljak."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Deda je na njivi.",
+     "translation": "Grandpa is in the field.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The field is beautiful in May.",
+     "accepted": [
+      "Lepo je polje u maju."
+     ],
+     "distractors": [
+      "poslaću",
+      "ključevi"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je naša pšenica.",
+     "translation": "That's our wheat.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Can you drive a tractor?",
+     "accepted": [
+      "Umeš li da voziš traktor?"
+     ],
+     "distractors": [
+      "nikad",
+      "dete"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ujak kosi iza kuće.",
+     "translation": "My uncle is mowing behind the house.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My grandpa was a farmer.",
+     "accepted": [
+      "Moj deda je bio seljak."
+     ],
+     "distractors": [
+      "on",
+      "nama"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-51-l16",
+   "title": "Orchard and vineyard",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "voćnjak",
+       "orchard"
+      ],
+      [
+       "vinograd",
+       "vineyard"
+      ],
+      [
+       "berba",
+       "harvest (grapes, fruit)"
+      ],
+      [
+       "brati",
+       "to pick"
+      ],
+      [
+       "saditi",
+       "to plant"
+      ],
+      [
+       "seme",
+       "seed"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Iza kuće je voćnjak.",
+     "accepted": [
+      "Behind the house there's an orchard."
+     ],
+     "distractors": [
+      "smell",
+      "big"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imamo mali vinograd.",
+     "translation": "We have a small vineyard.",
+     "answer": "pick",
+     "options": [
+      "Imamo mali vinograd.",
+      "Pazi, bik!",
+      "Hajde da beremo šljive."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Berba je u septembru.",
+     "accepted": [
+      "The harvest is in September."
+     ],
+     "distractors": [
+      "shame",
+      "thing"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hajde da beremo šljive.",
+     "translation": "Let's pick plums.",
+     "answer": "pick",
+     "options": [
+      "Hajde da beremo šljive.",
+      "Umeš li da voziš traktor?",
+      "To je naša pšenica."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "U aprilu sadimo paradajz.",
+     "accepted": [
+      "In April we plant tomatoes."
+     ],
+     "distractors": [
+      "here",
+      "by"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je seme paradajza.",
+     "translation": "These are tomato seeds.",
+     "answer": "pick",
+     "options": [
+      "Krave su u štali.",
+      "Kapija je otvorena.",
+      "Ovo je seme paradajza."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Iza kuće je voćnjak.",
+     "translation": "Behind the house there's an orchard.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We have a small vineyard.",
+     "accepted": [
+      "Imamo mali vinograd."
+     ],
+     "distractors": [
+      "firmu",
+      "ovaj"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Berba je u septembru.",
+     "translation": "The harvest is in September.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Let's pick plums.",
+     "accepted": [
+      "Hajde da beremo šljive."
+     ],
+     "distractors": [
+      "odeća",
+      "računom"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U aprilu sadimo paradajz.",
+     "translation": "In April we plant tomatoes.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "These are tomato seeds.",
+     "accepted": [
+      "Ovo je seme paradajza."
+     ],
+     "distractors": [
+      "autom",
+      "prognoze"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-51-l17",
+   "title": "By the fire",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "plastenik",
+       "greenhouse"
+      ],
+      [
+       "ognjište",
+       "hearth"
+      ],
+      [
+       "dimnjak",
+       "chimney"
+      ],
+      [
+       "seljanka",
+       "village woman"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Krastavci su u plasteniku.",
+     "accepted": [
+      "The cucumbers are in the greenhouse."
+     ],
+     "distractors": [
+      "makes",
+      "every"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pored ognjišta je toplo.",
+     "translation": "It's warm by the hearth.",
+     "answer": "pick",
+     "options": [
+      "Seljanka na pijaci ima domaći sir.",
+      "Imamo mali vinograd.",
+      "Pored ognjišta je toplo."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kuća ima veliki dimnjak.",
+     "accepted": [
+      "The house has a big chimney."
+     ],
+     "distractors": [
+      "custom",
+      "no"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Seljanka na pijaci ima domaći sir.",
+     "translation": "The village woman at the market has homemade cheese.",
+     "answer": "pick",
+     "options": [
+      "Deda je na njivi.",
+      "Moj deda je bio seljak.",
+      "Seljanka na pijaci ima domaći sir."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Krastavci su u plasteniku.",
+     "translation": "The cucumbers are in the greenhouse.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's warm by the hearth.",
+     "accepted": [
+      "Pored ognjišta je toplo."
+     ],
+     "distractors": [
+      "naučiti",
+      "pametan"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kuća ima veliki dimnjak.",
+     "translation": "The house has a big chimney.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The village woman at the market has homemade cheese.",
+     "accepted": [
+      "Seljanka na pijaci ima domaći sir."
+     ],
+     "distractors": [
+      "zakažem",
+      "bavim"
+     ]
     }
    ]
   },

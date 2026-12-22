@@ -145,6 +145,58 @@
   },
   "prijatno": {
    "en": "enjoy your meal (also: goodbye in shops)"
+  },
+  "bistra supa": {
+   "en": "clear soup",
+   "vocab": "bistra-supa"
+  },
+  "bistru supu": {
+   "en": "clear soup (as object)",
+   "vocab": "bistra-supa"
+  },
+  "teletina": {
+   "en": "veal",
+   "vocab": "teletina"
+  },
+  "teletinu": {
+   "en": "veal (as object)",
+   "vocab": "teletina"
+  },
+  "ćuretina": {
+   "en": "turkey (meat)",
+   "vocab": "curetina"
+  },
+  "jagnjetina": {
+   "en": "lamb (meat)",
+   "vocab": "jagnjetina"
+  },
+  "jagnjetinu": {
+   "en": "lamb (as object)",
+   "vocab": "jagnjetina"
+  },
+  "vegetarijanac": {
+   "en": "vegetarian (man)",
+   "vocab": "vegetarijanac"
+  },
+  "vegetarijanka": {
+   "en": "vegetarian (woman)",
+   "vocab": "vegetarijanka"
+  },
+  "začinjen": {
+   "en": "spicy, seasoned",
+   "vocab": "zacinjen"
+  },
+  "začinjena": {
+   "en": "spicy, seasoned (feminine)",
+   "vocab": "zacinjen"
+  },
+  "sirov": {
+   "en": "raw",
+   "vocab": "sirov"
+  },
+  "sirovo": {
+   "en": "raw (neuter)",
+   "vocab": "sirov"
   }
  },
  "glossaryEn": {
@@ -949,7 +1001,7 @@
        "onion"
       ],
       [
-       "bez luka",
+       "bez Luka",
        "without onion"
       ]
      ]
@@ -1366,6 +1418,266 @@
      "prompt": "Šta ćeš da jedeš, Marko?",
      "accepted": [
       "What are you going to eat, Marko?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-19-l10",
+   "title": "More meat",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "bistra supa",
+       "clear soup"
+      ],
+      [
+       "teletina",
+       "veal"
+      ],
+      [
+       "ćuretina",
+       "turkey (meat)"
+      ],
+      [
+       "jagnjetina",
+       "lamb (meat)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ja ću bistru supu.",
+     "accepted": [
+      "I'll have the clear soup."
+     ],
+     "distractors": [
+      "onion",
+      "a"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šta preporučujete, teletinu ili ribu?",
+     "translation": "What do you recommend, the veal or the fish?",
+     "answer": "pick",
+     "options": [
+      "Šta preporučujete, teletinu ili ribu?",
+      "Danas preporučujem jagnjetinu.",
+      "Ovo meso je sirovo!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ćuretina sa pirinčem, molim.",
+     "accepted": [
+      "Turkey with rice, please.",
+      "The turkey with rice, please."
+     ],
+     "distractors": [
+      "meal",
+      "today"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Danas preporučujem jagnjetinu.",
+     "translation": "Today I recommend the lamb.",
+     "answer": "pick",
+     "options": [
+      "Šta preporučujete, teletinu ili ribu?",
+      "Da li je čorba začinjena?",
+      "Danas preporučujem jagnjetinu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ja ću bistru supu.",
+     "translation": "I'll have the clear soup.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What do you recommend, the veal or the fish?",
+     "accepted": [
+      "Šta preporučujete, teletinu ili ribu?"
+     ],
+     "distractors": [
+      "napojnica",
+      "svinjetina"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ćuretina sa pirinčem, molim.",
+     "translation": "Turkey with rice, please.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Today I recommend the lamb.",
+     "accepted": [
+      "Danas preporučujem jagnjetinu."
+     ],
+     "distractors": [
+      "mlađi",
+      "deset"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-19-l11",
+   "title": "No meat, please",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "vegetarijanac",
+       "vegetarian (man)"
+      ],
+      [
+       "vegetarijanka",
+       "vegetarian (woman)"
+      ],
+      [
+       "začinjen",
+       "spicy, seasoned"
+      ],
+      [
+       "sirov",
+       "raw"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne jedem meso, ja sam vegetarijanac.",
+     "accepted": [
+      "I don't eat meat, I'm a vegetarian."
+     ],
+     "distractors": [
+      "thanks",
+      "english"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Una nije vegetarijanka.",
+     "translation": "Una isn't a vegetarian.",
+     "answer": "pick",
+     "options": [
+      "Una nije vegetarijanka.",
+      "Ne jedem meso, ja sam vegetarijanac.",
+      "Šta preporučujete, teletinu ili ribu?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li je čorba začinjena?",
+     "accepted": [
+      "Is the soup spicy?",
+      "Is the soup seasoned?"
+     ],
+     "distractors": [
+      "what's",
+      "this"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo meso je sirovo!",
+     "translation": "This meat is raw!",
+     "answer": "pick",
+     "options": [
+      "Da li je čorba začinjena?",
+      "Ja ću bistru supu.",
+      "Ovo meso je sirovo!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne jedem meso, ja sam vegetarijanac.",
+     "translation": "I don't eat meat, I'm a vegetarian.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Una isn't a vegetarian.",
+     "accepted": [
+      "Una nije vegetarijanka."
+     ],
+     "distractors": [
+      "častim",
+      "mačka"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li je čorba začinjena?",
+     "translation": "Is the soup spicy?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This meat is raw!",
+     "accepted": [
+      "Ovo meso je sirovo!"
+     ],
+     "distractors": [
+      "jezik",
+      "zove"
      ]
     }
    ]

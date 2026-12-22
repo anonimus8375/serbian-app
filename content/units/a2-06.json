@@ -81,6 +81,30 @@
   "romantično": {
    "en": "romantic (it was romantic)",
    "vocab": "romanticno"
+  },
+  "simpatija": {
+   "en": "crush",
+   "vocab": "simpatija"
+  },
+  "flertovati": {
+   "en": "to flirt",
+   "vocab": "flertovati"
+  },
+  "flertuješ": {
+   "en": "you flirt",
+   "vocab": "flertovati"
+  },
+  "dopisivanje": {
+   "en": "messaging, chatting",
+   "vocab": "dopisivanje"
+  },
+  "upoznavanje": {
+   "en": "getting to know each other",
+   "vocab": "upoznavanje"
+  },
+  "veridba": {
+   "en": "engagement",
+   "vocab": "veridba"
   }
  },
  "glossaryEn": {
@@ -876,7 +900,7 @@
       "Prvo smo se upoznali, onda smo izašli."
      ],
      "distractors": [
-      "srpkinja",
+      "Srpkinja",
       "sve"
      ]
     },
@@ -1190,6 +1214,161 @@
      "type": "listen",
      "text": "Una nas je videla u gradu.",
      "translation": "Una saw us in town.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-06-l10",
+   "title": "How it starts",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "simpatija",
+       "crush"
+      ],
+      [
+       "flertovati",
+       "to flirt"
+      ],
+      [
+       "dopisivanje",
+       "messaging, chatting"
+      ],
+      [
+       "upoznavanje",
+       "getting to know each other"
+      ],
+      [
+       "veridba",
+       "engagement"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "On je moja stara simpatija.",
+     "accepted": [
+      "He's an old crush of mine."
+     ],
+     "distractors": [
+      "pizza",
+      "since"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ti flertuješ sa mnom!",
+     "translation": "You're flirting with me!",
+     "answer": "pick",
+     "options": [
+      "Kada je veridba?",
+      "On je moja stara simpatija.",
+      "Ti flertuješ sa mnom!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Prvo je bilo samo dopisivanje.",
+     "accepted": [
+      "First it was just messaging."
+     ],
+     "distractors": [
+      "who",
+      "for"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Upoznavanje je bilo zanimljivo.",
+     "translation": "Getting to know each other was interesting.",
+     "answer": "pick",
+     "options": [
+      "Ti flertuješ sa mnom!",
+      "Upoznavanje je bilo zanimljivo.",
+      "On je moja stara simpatija."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kada je veridba?",
+     "accepted": [
+      "When's the engagement?"
+     ],
+     "distractors": [
+      "through",
+      "that"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "On je moja stara simpatija.",
+     "translation": "He's an old crush of mine.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You're flirting with me!",
+     "accepted": [
+      "Ti flertuješ sa mnom!"
+     ],
+     "distractors": [
+      "osamsto",
+      "banane"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prvo je bilo samo dopisivanje.",
+     "translation": "First it was just messaging.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Getting to know each other was interesting.",
+     "accepted": [
+      "Upoznavanje je bilo zanimljivo."
+     ],
+     "distractors": [
+      "pliva",
+      "čitam"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kada je veridba?",
+     "translation": "When's the engagement?",
      "answer": "type"
     }
    ]

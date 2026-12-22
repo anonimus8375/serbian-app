@@ -111,6 +111,46 @@
   "obično": {
    "en": "usually",
    "vocab": "obicno"
+  },
+  "šah": {
+   "en": "chess",
+   "vocab": "sah"
+  },
+  "pecanje": {
+   "en": "fishing",
+   "vocab": "pecanje"
+  },
+  "obožava": {
+   "en": "loves, adores",
+   "vocab": "obozavati"
+  },
+  "crtanje": {
+   "en": "drawing",
+   "vocab": "crtanje"
+  },
+  "crtati": {
+   "en": "to draw",
+   "vocab": "crtati"
+  },
+  "crtam": {
+   "en": "I draw",
+   "vocab": "crtati"
+  },
+  "fotografisati": {
+   "en": "to take photos",
+   "vocab": "fotografisati"
+  },
+  "fotografišem": {
+   "en": "I take photos",
+   "vocab": "fotografisati"
+  },
+  "vožnja biciklom": {
+   "en": "cycling",
+   "vocab": "voznja-biciklom"
+  },
+  "vožnju biciklom": {
+   "en": "cycling (as object)",
+   "vocab": "voznja-biciklom"
   }
  },
  "glossaryEn": {
@@ -934,7 +974,7 @@
       "Nikad ne gledam seriju."
      ],
      "distractors": [
-      "tara",
+      "Tara",
       "li"
      ],
      "grammar": "how-often"
@@ -1262,6 +1302,194 @@
      "prompt": "Ne plivaš?",
      "accepted": [
       "You don't swim?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-28-l10",
+   "title": "Quiet hobbies",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "šah",
+       "chess"
+      ],
+      [
+       "pecanje",
+       "fishing"
+      ],
+      [
+       "crtanje",
+       "drawing"
+      ],
+      [
+       "crtati",
+       "to draw"
+      ],
+      [
+       "fotografisati",
+       "to take photos"
+      ],
+      [
+       "vožnja biciklom",
+       "cycling"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li igraš šah?",
+     "accepted": [
+      "Do you play chess?"
+     ],
+     "distractors": [
+      "are",
+      "marko"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ujak obožava pecanje.",
+     "translation": "My uncle loves fishing.",
+     "answer": "pick",
+     "options": [
+      "Često fotografišem grad.",
+      "Ujak obožava pecanje.",
+      "Ponekad crtam."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Crtanje je super!",
+     "accepted": [
+      "Drawing is great!",
+      "Drawing is super!"
+     ],
+     "distractors": [
+      "run",
+      "at"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ponekad crtam.",
+     "translation": "Sometimes I draw.",
+     "answer": "pick",
+     "options": [
+      "Često fotografišem grad.",
+      "Crtanje je super!",
+      "Ponekad crtam."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Često fotografišem grad.",
+     "accepted": [
+      "I often take photos of the city.",
+      "I often photograph the city."
+     ],
+     "distractors": [
+      "series",
+      "rarely"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Volim vožnju biciklom.",
+     "translation": "I love cycling.",
+     "answer": "pick",
+     "options": [
+      "Da li igraš šah?",
+      "Ponekad crtam.",
+      "Volim vožnju biciklom."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li igraš šah?",
+     "translation": "Do you play chess?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My uncle loves fishing.",
+     "accepted": [
+      "Ujak obožava pecanje."
+     ],
+     "distractors": [
+      "rođendan",
+      "kolega"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Crtanje je super!",
+     "translation": "Drawing is great!",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Sometimes I draw.",
+     "accepted": [
+      "Ponekad crtam."
+     ],
+     "distractors": [
+      "zašto",
+      "tečno"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Često fotografišem grad.",
+     "translation": "I often take photos of the city.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I love cycling.",
+     "accepted": [
+      "Volim vožnju biciklom."
+     ],
+     "distractors": [
+      "ćevape",
+      "muziku"
      ]
     }
    ]

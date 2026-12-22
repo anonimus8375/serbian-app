@@ -138,6 +138,102 @@
   },
   "svratio": {
    "en": "dropped in (man)"
+  },
+  "istrčati": {
+   "en": "to run out",
+   "vocab": "istrcati"
+  },
+  "istrčao": {
+   "en": "ran out (man)",
+   "vocab": "istrcati"
+  },
+  "pretrčati": {
+   "en": "to run across",
+   "vocab": "pretrcati"
+  },
+  "pretrčala": {
+   "en": "ran across (woman)",
+   "vocab": "pretrcati"
+  },
+  "dotrčati": {
+   "en": "to come running",
+   "vocab": "dotrcati"
+  },
+  "dotrčala": {
+   "en": "came running",
+   "vocab": "dotrcati"
+  },
+  "preskočiti": {
+   "en": "to jump over, to skip",
+   "vocab": "preskociti"
+  },
+  "preskočio": {
+   "en": "skipped, jumped over (man)",
+   "vocab": "preskociti"
+  },
+  "iskočiti": {
+   "en": "to jump out",
+   "vocab": "iskociti"
+  },
+  "iskočila": {
+   "en": "jumped out (woman)",
+   "vocab": "iskociti"
+  },
+  "kutije": {
+   "en": "of the box",
+   "vocab": "kutija"
+  },
+  "uskočiti": {
+   "en": "to jump in",
+   "vocab": "uskociti"
+  },
+  "uskoči": {
+   "en": "jump in",
+   "vocab": "uskociti"
+  },
+  "ulazak": {
+   "en": "entry",
+   "vocab": "ulazak"
+  },
+  "prelaziti": {
+   "en": "to cross",
+   "vocab": "prelaziti"
+  },
+  "prelazi": {
+   "en": "cross, crosses",
+   "vocab": "prelaziti"
+  },
+  "zaobići": {
+   "en": "to go round, to avoid",
+   "vocab": "zaobici"
+  },
+  "zaobišli": {
+   "en": "went round (plural)",
+   "vocab": "zaobici"
+  },
+  "provući se": {
+   "en": "to squeeze through",
+   "vocab": "provuci-se"
+  },
+  "provučeš": {
+   "en": "you squeeze through (with “se”)",
+   "vocab": "provuci-se"
+  },
+  "mimoići se": {
+   "en": "to miss each other, to pass",
+   "vocab": "mimoici-se"
+  },
+  "mimoišli": {
+   "en": "missed each other (with “se”)",
+   "vocab": "mimoici-se"
+  },
+  "penjati se": {
+   "en": "to climb",
+   "vocab": "penjati-se"
+  },
+  "penjemo": {
+   "en": "we climb (with “se”)",
+   "vocab": "penjati-se"
   }
  },
  "glossaryEn": {
@@ -1631,6 +1727,378 @@
       "Prošla je pored mene i nije me videla.",
       "Ne mogu da izađem, pada kiša.",
       "Izađi napolje!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-08-l13",
+   "title": "Running and jumping",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "istrčati",
+       "to run out"
+      ],
+      [
+       "pretrčati",
+       "to run across"
+      ],
+      [
+       "dotrčati",
+       "to come running"
+      ],
+      [
+       "preskočiti",
+       "to jump over, to skip"
+      ],
+      [
+       "iskočiti",
+       "to jump out"
+      ],
+      [
+       "uskočiti",
+       "to jump in"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pas je istrčao na ulicu.",
+     "accepted": [
+      "The dog ran out into the street."
+     ],
+     "distractors": [
+      "yours",
+      "let's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pretrčala je ulicu.",
+     "translation": "She ran across the street.",
+     "answer": "pick",
+     "options": [
+      "Mačka je iskočila iz kutije.",
+      "Preskočio sam doručak.",
+      "Pretrčala je ulicu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Deca su odmah dotrčala.",
+     "accepted": [
+      "The children came running at once."
+     ],
+     "distractors": [
+      "a",
+      "whenever"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Preskočio sam doručak.",
+     "translation": "I skipped breakfast.",
+     "answer": "pick",
+     "options": [
+      "Penjemo se na treći sprat.",
+      "Preskočio sam doručak.",
+      "Mimoišli smo se na ulici."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Mačka je iskočila iz kutije.",
+     "accepted": [
+      "The cat jumped out of the box."
+     ],
+     "distractors": [
+      "window",
+      "on"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uskoči u kola!",
+     "translation": "Jump in the car!",
+     "answer": "pick",
+     "options": [
+      "Preskočio sam doručak.",
+      "Mimoišli smo se na ulici.",
+      "Uskoči u kola!"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pas je istrčao na ulicu.",
+     "translation": "The dog ran out into the street.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She ran across the street.",
+     "accepted": [
+      "Pretrčala je ulicu."
+     ],
+     "distractors": [
+      "šunku",
+      "nazdravlje"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Deca su odmah dotrčala.",
+     "translation": "The children came running at once.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I skipped breakfast.",
+     "accepted": [
+      "Preskočio sam doručak."
+     ],
+     "distractors": [
+      "sin",
+      "igrala"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mačka je iskočila iz kutije.",
+     "translation": "The cat jumped out of the box.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Jump in the car!",
+     "accepted": [
+      "Uskoči u kola!"
+     ],
+     "distractors": [
+      "išla",
+      "kolege"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-08-l14",
+   "title": "In, over, around",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "ulazak",
+       "entry"
+      ],
+      [
+       "prelaziti",
+       "to cross"
+      ],
+      [
+       "zaobići",
+       "to go round, to avoid"
+      ],
+      [
+       "provući se",
+       "to squeeze through"
+      ],
+      [
+       "mimoići se",
+       "to miss each other, to pass"
+      ],
+      [
+       "penjati se",
+       "to climb"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ulazak je bio težak.",
+     "accepted": [
+      "Getting in was hard."
+     ],
+     "distractors": [
+      "corner",
+      "street"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne prelazi na crveno!",
+     "translation": "Don't cross on red!",
+     "answer": "pick",
+     "options": [
+      "Ne prelazi na crveno!",
+      "Možeš li da se provučeš?",
+      "Zaobišli smo centar."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zaobišli smo centar.",
+     "accepted": [
+      "We went round the centre."
+     ],
+     "distractors": [
+      "weather's",
+      "five"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možeš li da se provučeš?",
+     "translation": "Can you squeeze through?",
+     "answer": "pick",
+     "options": [
+      "Pretrčala je ulicu.",
+      "Možeš li da se provučeš?",
+      "Mimoišli smo se na ulici."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Mimoišli smo se na ulici.",
+     "accepted": [
+      "We missed each other in the street."
+     ],
+     "distractors": [
+      "i",
+      "work"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Penjemo se na treći sprat.",
+     "translation": "We're climbing to the third floor.",
+     "answer": "pick",
+     "options": [
+      "Pas je istrčao na ulicu.",
+      "Mimoišli smo se na ulici.",
+      "Penjemo se na treći sprat."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ulazak je bio težak.",
+     "translation": "Getting in was hard.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Don't cross on red!",
+     "accepted": [
+      "Ne prelazi na crveno!"
+     ],
+     "distractors": [
+      "javiću",
+      "bioskop"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zaobišli smo centar.",
+     "translation": "We went round the centre.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Can you squeeze through?",
+     "accepted": [
+      "Možeš li da se provučeš?"
+     ],
+     "distractors": [
+      "iznosim",
+      "flaša"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mimoišli smo se na ulici.",
+     "translation": "We missed each other in the street.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're climbing to the third floor.",
+     "accepted": [
+      "Penjemo se na treći sprat."
+     ],
+     "distractors": [
+      "upali",
+      "Srbin"
      ]
     }
    ]

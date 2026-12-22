@@ -131,6 +131,114 @@
   },
   "zakazao": {
    "en": "booked (man)"
+  },
+  "ordinacija": {
+   "en": "surgery, practice",
+   "vocab": "ordinacija"
+  },
+  "pacijent": {
+   "en": "patient",
+   "vocab": "pacijent"
+  },
+  "simptom": {
+   "en": "symptom",
+   "vocab": "simptom"
+  },
+  "simptome": {
+   "en": "symptoms (as object)",
+   "vocab": "simptom"
+  },
+  "krvni pritisak": {
+   "en": "blood pressure",
+   "vocab": "krvni-pritisak"
+  },
+  "krvna slika": {
+   "en": "blood test",
+   "vocab": "krvna-slika"
+  },
+  "lekarski": {
+   "en": "doctor's, medical",
+   "vocab": "lekarski"
+  },
+  "kapi": {
+   "en": "drops",
+   "vocab": "kapi"
+  },
+  "mast": {
+   "en": "ointment",
+   "vocab": "mast"
+  },
+  "gel": {
+   "en": "gel",
+   "vocab": "gel"
+  },
+  "vitamin": {
+   "en": "vitamin",
+   "vocab": "vitamin"
+  },
+  "vitamine": {
+   "en": "vitamins (as object)",
+   "vocab": "vitamin"
+  },
+  "pilula": {
+   "en": "pill",
+   "vocab": "pilula"
+  },
+  "vata": {
+   "en": "cotton wool",
+   "vocab": "vata"
+  },
+  "vate": {
+   "en": "of cotton wool",
+   "vocab": "vata"
+  },
+  "antibiotik": {
+   "en": "antibiotic",
+   "vocab": "antibiotik"
+  },
+  "doza": {
+   "en": "dose",
+   "vocab": "doza"
+  },
+  "nuspojava": {
+   "en": "side effect",
+   "vocab": "nuspojava"
+  },
+  "nuspojave": {
+   "en": "side effects",
+   "vocab": "nuspojava"
+  },
+  "vakcina": {
+   "en": "vaccine",
+   "vocab": "vakcina"
+  },
+  "vakcinu": {
+   "en": "vaccine (as object)",
+   "vocab": "vakcina"
+  },
+  "stomatolog": {
+   "en": "dentist",
+   "vocab": "stomatolog"
+  },
+  "plomba": {
+   "en": "filling",
+   "vocab": "plomba"
+  },
+  "pedijatar": {
+   "en": "paediatrician",
+   "vocab": "pedijatar"
+  },
+  "kod pedijatra": {
+   "en": "at the paediatrician's",
+   "vocab": "pedijatar"
+  },
+  "ginekolog": {
+   "en": "gynaecologist",
+   "vocab": "ginekolog"
+  },
+  "kod ginekologa": {
+   "en": "at the gynaecologist's",
+   "vocab": "ginekolog"
   }
  },
  "glossaryEn": {
@@ -1442,6 +1550,636 @@
      "text": "Bio sam bolestan cele nedelje.",
      "translation": "I was ill all week.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-34-l12",
+   "title": "At the surgery",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "ordinacija",
+       "surgery, practice"
+      ],
+      [
+       "pacijent",
+       "patient"
+      ],
+      [
+       "simptom",
+       "symptom"
+      ],
+      [
+       "krvni pritisak",
+       "blood pressure"
+      ],
+      [
+       "krvna slika",
+       "blood test"
+      ],
+      [
+       "lekarski",
+       "doctor's, medical"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gde je Vaša ordinacija?",
+     "accepted": [
+      "Where is your surgery?"
+     ],
+     "distractors": [
+      "a",
+      "all"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ja sam novi pacijent.",
+     "translation": "I'm a new patient.",
+     "answer": "pick",
+     "options": [
+      "Ja sam novi pacijent.",
+      "Krvna slika je u redu.",
+      "Koje simptome imate?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koje simptome imate?",
+     "accepted": [
+      "What symptoms do you have?"
+     ],
+     "distractors": [
+      "on",
+      "my"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam visok krvni pritisak.",
+     "translation": "I have high blood pressure.",
+     "answer": "pick",
+     "options": [
+      "Imam visok krvni pritisak.",
+      "Ima li ovaj lek nuspojave?",
+      "Ova mast je za leđa."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Krvna slika je u redu.",
+     "accepted": [
+      "The blood test is fine."
+     ],
+     "distractors": [
+      "it's",
+      "years"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sutra imam lekarski pregled.",
+     "translation": "I have a medical check-up tomorrow.",
+     "answer": "pick",
+     "options": [
+      "Zimi pijem vitamine.",
+      "Koje simptome imate?",
+      "Sutra imam lekarski pregled."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je Vaša ordinacija?",
+     "translation": "Where is your surgery?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm a new patient.",
+     "accepted": [
+      "Ja sam novi pacijent."
+     ],
+     "distractors": [
+      "dvadeseti",
+      "drugog"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koje simptome imate?",
+     "translation": "What symptoms do you have?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have high blood pressure.",
+     "accepted": [
+      "Imam visok krvni pritisak."
+     ],
+     "distractors": [
+      "hvala",
+      "imate"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Krvna slika je u redu.",
+     "translation": "The blood test is fine.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have a medical check-up tomorrow.",
+     "accepted": [
+      "Sutra imam lekarski pregled."
+     ],
+     "distractors": [
+      "sigurno",
+      "karticom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-34-l13",
+   "title": "Medicines",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kapi",
+       "drops"
+      ],
+      [
+       "mast",
+       "ointment"
+      ],
+      [
+       "gel",
+       "gel"
+      ],
+      [
+       "vitamin",
+       "vitamin"
+      ],
+      [
+       "pilula",
+       "pill"
+      ],
+      [
+       "vata",
+       "cotton wool"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo su kapi za nos.",
+     "accepted": [
+      "These are nose drops."
+     ],
+     "distractors": [
+      "check-up",
+      "week"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova mast je za leđa.",
+     "translation": "This ointment is for the back.",
+     "answer": "pick",
+     "options": [
+      "Ova mast je za leđa.",
+      "Koje simptome imate?",
+      "Pijem antibiotik nedelju dana."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imate li gel za kosu?",
+     "accepted": [
+      "Do you have hair gel?"
+     ],
+     "distractors": [
+      "on",
+      "why"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zimi pijem vitamine.",
+     "translation": "In winter I take vitamins.",
+     "answer": "pick",
+     "options": [
+      "U petak sam kod ginekologa.",
+      "Ima li ovaj lek nuspojave?",
+      "Zimi pijem vitamine."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ova pilula je velika!",
+     "accepted": [
+      "This pill is big!"
+     ],
+     "distractors": [
+      "belgrade",
+      "for"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba mi malo vate.",
+     "translation": "I need some cotton wool.",
+     "answer": "pick",
+     "options": [
+      "Stomatolog radi do pet.",
+      "Imate li vakcinu za grip?",
+      "Treba mi malo vate."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo su kapi za nos.",
+     "translation": "These are nose drops.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This ointment is for the back.",
+     "accepted": [
+      "Ova mast je za leđa."
+     ],
+     "distractors": [
+      "gledaš",
+      "burek"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imate li gel za kosu?",
+     "translation": "Do you have hair gel?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "In winter I take vitamins.",
+     "accepted": [
+      "Zimi pijem vitamine."
+     ],
+     "distractors": [
+      "upoznala",
+      "kupiš"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova pilula je velika!",
+     "translation": "This pill is big!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I need some cotton wool.",
+     "accepted": [
+      "Treba mi malo vate."
+     ],
+     "distractors": [
+      "žurim",
+      "javiću"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-34-l14",
+   "title": "Doses and side effects",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "antibiotik",
+       "antibiotic"
+      ],
+      [
+       "doza",
+       "dose"
+      ],
+      [
+       "nuspojava",
+       "side effect"
+      ],
+      [
+       "vakcina",
+       "vaccine"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pijem antibiotik nedelju dana.",
+     "accepted": [
+      "I've been on an antibiotic for a week."
+     ],
+     "distractors": [
+      "good",
+      "ten"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koja je doza za decu?",
+     "translation": "What's the dose for children?",
+     "answer": "pick",
+     "options": [
+      "Zimi pijem vitamine.",
+      "Krvna slika je u redu.",
+      "Koja je doza za decu?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ima li ovaj lek nuspojave?",
+     "accepted": [
+      "Does this medicine have side effects?"
+     ],
+     "distractors": [
+      "slot",
+      "we"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imate li vakcinu za grip?",
+     "translation": "Do you have a flu vaccine?",
+     "answer": "pick",
+     "options": [
+      "Imate li vakcinu za grip?",
+      "Ovo su kapi za nos.",
+      "Koje simptome imate?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pijem antibiotik nedelju dana.",
+     "translation": "I've been on an antibiotic for a week.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What's the dose for children?",
+     "accepted": [
+      "Koja je doza za decu?"
+     ],
+     "distractors": [
+      "ozbiljan",
+      "spavaš"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ima li ovaj lek nuspojave?",
+     "translation": "Does this medicine have side effects?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Do you have a flu vaccine?",
+     "accepted": [
+      "Imate li vakcinu za grip?"
+     ],
+     "distractors": [
+      "voliš",
+      "septembar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-34-l15",
+   "title": "Specialists",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "stomatolog",
+       "dentist"
+      ],
+      [
+       "plomba",
+       "filling"
+      ],
+      [
+       "pedijatar",
+       "paediatrician"
+      ],
+      [
+       "ginekolog",
+       "gynaecologist"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Stomatolog radi do pet.",
+     "accepted": [
+      "The dentist works until five."
+     ],
+     "distractors": [
+      "head",
+      "cough"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Boli me zub, plomba je stara.",
+     "translation": "My tooth hurts, the filling is old.",
+     "answer": "pick",
+     "options": [
+      "Ovo su kapi za nos.",
+      "Boli me zub, plomba je stara.",
+      "Stomatolog radi do pet."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dete je sutra kod pedijatra.",
+     "accepted": [
+      "The child has the paediatrician tomorrow."
+     ],
+     "distractors": [
+      "saturday",
+      "ambulance"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U petak sam kod ginekologa.",
+     "translation": "On Friday I'm seeing the gynaecologist.",
+     "answer": "pick",
+     "options": [
+      "Pijem antibiotik nedelju dana.",
+      "Ova pilula je velika!",
+      "U petak sam kod ginekologa."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stomatolog radi do pet.",
+     "translation": "The dentist works until five.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My tooth hurts, the filling is old.",
+     "accepted": [
+      "Boli me zub, plomba je stara."
+     ],
+     "distractors": [
+      "žedan",
+      "ostavio"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dete je sutra kod pedijatra.",
+     "translation": "The child has the paediatrician tomorrow.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "On Friday I'm seeing the gynaecologist.",
+     "accepted": [
+      "U petak sam kod ginekologa."
+     ],
+     "distractors": [
+      "smešan",
+      "picu"
+     ]
     }
    ]
   },

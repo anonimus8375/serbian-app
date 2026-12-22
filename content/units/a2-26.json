@@ -92,6 +92,74 @@
   },
   "ostavio": {
    "en": "left (man)"
+  },
+  "signal": {
+   "en": "signal",
+   "vocab": "signal"
+  },
+  "domet": {
+   "en": "range",
+   "vocab": "domet"
+  },
+  "van dometa": {
+   "en": "out of range",
+   "vocab": "domet"
+  },
+  "spustiti slušalicu": {
+   "en": "to hang up",
+   "vocab": "spustiti-slusalicu"
+  },
+  "spustio slušalicu": {
+   "en": "hung up (man)",
+   "vocab": "spustiti-slusalicu"
+  },
+  "zvono": {
+   "en": "bell, ringtone",
+   "vocab": "zvono"
+  },
+  "sekretarica": {
+   "en": "answering machine, secretary",
+   "vocab": "sekretarica"
+  },
+  "na sekretarici": {
+   "en": "on the answering machine",
+   "vocab": "sekretarica"
+  },
+  "sim kartica": {
+   "en": "SIM card",
+   "vocab": "sim-kartica"
+  },
+  "dopuna": {
+   "en": "top-up",
+   "vocab": "dopuna"
+  },
+  "dopunu": {
+   "en": "top-up (as object)",
+   "vocab": "dopuna"
+  },
+  "dopuniti": {
+   "en": "to top up",
+   "vocab": "dopuniti"
+  },
+  "dopunim": {
+   "en": "I top up",
+   "vocab": "dopuniti"
+  },
+  "pretplata": {
+   "en": "subscription, contract",
+   "vocab": "pretplata"
+  },
+  "pretplatu": {
+   "en": "subscription (as object)",
+   "vocab": "pretplata"
+  },
+  "pozivni broj": {
+   "en": "dialling code",
+   "vocab": "pozivni-broj"
+  },
+  "kontakt": {
+   "en": "contact",
+   "vocab": "kontakt"
   }
  },
  "glossaryEn": {
@@ -529,7 +597,7 @@
       "Halo? Ko je?"
      ],
      "distractors": [
-      "tarin",
+      "Tarin",
       "desetog"
      ],
      "grammar": "phone"
@@ -1273,6 +1341,347 @@
       "Zovem zbog stana.",
       "Ko je ostavio jaknu?",
       "Ne čujem te dobro."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-26-l10",
+   "title": "Bad signal",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "signal",
+       "signal"
+      ],
+      [
+       "domet",
+       "range"
+      ],
+      [
+       "spustiti slušalicu",
+       "to hang up"
+      ],
+      [
+       "zvono",
+       "bell, ringtone"
+      ],
+      [
+       "sekretarica",
+       "answering machine, secretary"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemam signal u liftu.",
+     "accepted": [
+      "I have no signal in the lift."
+     ],
+     "distractors": [
+      "sorry",
+      "arrive"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Telefon je van dometa.",
+     "translation": "The phone is out of range.",
+     "answer": "pick",
+     "options": [
+      "Telefon je van dometa.",
+      "Nemam signal u liftu.",
+      "Moram da dopunim mobilni."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zašto si spustio slušalicu?",
+     "accepted": [
+      "Why did you hang up?"
+     ],
+     "distractors": [
+      "is",
+      "now"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čuješ li zvono?",
+     "translation": "Can you hear the bell?",
+     "answer": "pick",
+     "options": [
+      "Zašto si spustio slušalicu?",
+      "Čuješ li zvono?",
+      "Telefon je van dometa."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ostavio sam poruku na sekretarici.",
+     "accepted": [
+      "I left a message on the answering machine."
+     ],
+     "distractors": [
+      "luka",
+      "leave"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemam signal u liftu.",
+     "translation": "I have no signal in the lift.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The phone is out of range.",
+     "accepted": [
+      "Telefon je van dometa."
+     ],
+     "distractors": [
+      "ponovi",
+      "moja"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zašto si spustio slušalicu?",
+     "translation": "Why did you hang up?",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Can you hear the bell?",
+     "accepted": [
+      "Čuješ li zvono?"
+     ],
+     "distractors": [
+      "sportom",
+      "nosim"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ostavio sam poruku na sekretarici.",
+     "translation": "I left a message on the answering machine.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-26-l11",
+   "title": "SIM and top-up",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "SIM kartica",
+       "SIM card"
+      ],
+      [
+       "dopuna",
+       "top-up"
+      ],
+      [
+       "dopuniti",
+       "to top up"
+      ],
+      [
+       "pretplata",
+       "subscription, contract"
+      ],
+      [
+       "pozivni broj",
+       "dialling code"
+      ],
+      [
+       "kontakt",
+       "contact"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Treba mi SIM kartica.",
+     "accepted": [
+      "I need a SIM card."
+     ],
+     "distractors": [
+      "anything",
+      "son"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Jednu dopunu, molim.",
+     "translation": "One top-up, please.",
+     "answer": "pick",
+     "options": [
+      "Telefon je van dometa.",
+      "Jednu dopunu, molim.",
+      "Treba mi SIM kartica."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moram da dopunim mobilni.",
+     "accepted": [
+      "I have to top up my mobile."
+     ],
+     "distractors": [
+      "lunch",
+      "tone"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam pretplatu za internet.",
+     "translation": "I have an internet contract.",
+     "answer": "pick",
+     "options": [
+      "Imam pretplatu za internet.",
+      "Koji je pozivni broj za Srbiju?",
+      "Pošalji mi kontakt."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koji je pozivni broj za Srbiju?",
+     "accepted": [
+      "What's the dialling code for Serbia?"
+     ],
+     "distractors": [
+      "luka",
+      "train"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pošalji mi kontakt.",
+     "translation": "Send me the contact.",
+     "answer": "pick",
+     "options": [
+      "Zašto si spustio slušalicu?",
+      "Pošalji mi kontakt.",
+      "Jednu dopunu, molim."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba mi SIM kartica.",
+     "translation": "I need a SIM card.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "One top-up, please.",
+     "accepted": [
+      "Jednu dopunu, molim."
+     ],
+     "distractors": [
+      "babu",
+      "znao"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moram da dopunim mobilni.",
+     "translation": "I have to top up my mobile.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have an internet contract.",
+     "accepted": [
+      "Imam pretplatu za internet."
+     ],
+     "distractors": [
+      "probajte",
+      "torba"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koji je pozivni broj za Srbiju?",
+     "translation": "What's the dialling code for Serbia?",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Send me the contact.",
+     "accepted": [
+      "Pošalji mi kontakt."
+     ],
+     "distractors": [
+      "starija",
+      "imate"
      ]
     }
    ]

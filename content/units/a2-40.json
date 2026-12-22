@@ -88,6 +88,46 @@
   },
   "zbog ničega": {
    "en": "over nothing, for no reason"
+  },
+  "uveren": {
+   "en": "convinced",
+   "vocab": "uveren"
+  },
+  "nesiguran": {
+   "en": "unsure, insecure",
+   "vocab": "nesiguran"
+  },
+  "uverljiv": {
+   "en": "convincing",
+   "vocab": "uverljiv"
+  },
+  "uverljiva": {
+   "en": "convincing (feminine)",
+   "vocab": "uverljiv"
+  },
+  "proceniti": {
+   "en": "to estimate",
+   "vocab": "proceniti"
+  },
+  "cenu": {
+   "en": "price (as object)",
+   "vocab": "cena"
+  },
+  "verovatnoća": {
+   "en": "probability",
+   "vocab": "verovatnoca"
+  },
+  "kiše": {
+   "en": "of rain",
+   "vocab": "kisa"
+  },
+  "razmišljanje": {
+   "en": "thinking, thought",
+   "vocab": "razmisljanje"
+  },
+  "razmišljanja": {
+   "en": "of thinking",
+   "vocab": "razmisljanje"
   }
  },
  "glossaryEn": {
@@ -1268,6 +1308,192 @@
      "text": "Čekam te ispred restorana.",
      "translation": "I'm waiting for you in front of the restaurant.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-40-l10",
+   "title": "How sure are you?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "uveren",
+       "convinced"
+      ],
+      [
+       "nesiguran",
+       "unsure, insecure"
+      ],
+      [
+       "uverljiv",
+       "convincing"
+      ],
+      [
+       "proceniti",
+       "to estimate"
+      ],
+      [
+       "verovatnoća",
+       "probability"
+      ],
+      [
+       "razmišljanje",
+       "thinking, thought"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Uveren sam da će sve biti u redu.",
+     "accepted": [
+      "I'm convinced everything will be fine."
+     ],
+     "distractors": [
+      "other",
+      "everyone's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Malo sam nesiguran u srpski.",
+     "translation": "I'm a bit unsure of my Serbian.",
+     "answer": "pick",
+     "options": [
+      "Teško je proceniti cenu.",
+      "Tvoja priča nije uverljiva.",
+      "Malo sam nesiguran u srpski."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tvoja priča nije uverljiva.",
+     "accepted": [
+      "Your story isn't convincing."
+     ],
+     "distractors": [
+      "talk",
+      "late"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Teško je proceniti cenu.",
+     "translation": "It's hard to estimate the price.",
+     "answer": "pick",
+     "options": [
+      "Dosta razmišljanja, idemo!",
+      "Teško je proceniti cenu.",
+      "Uveren sam da će sve biti u redu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kolika je verovatnoća kiše?",
+     "accepted": [
+      "What's the chance of rain?"
+     ],
+     "distractors": [
+      "impression",
+      "came"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dosta razmišljanja, idemo!",
+     "translation": "Enough thinking, let's go!",
+     "answer": "pick",
+     "options": [
+      "Malo sam nesiguran u srpski.",
+      "Dosta razmišljanja, idemo!",
+      "Tvoja priča nije uverljiva."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uveren sam da će sve biti u redu.",
+     "translation": "I'm convinced everything will be fine.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm a bit unsure of my Serbian.",
+     "accepted": [
+      "Malo sam nesiguran u srpski."
+     ],
+     "distractors": [
+      "četiristo",
+      "sedam"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tvoja priča nije uverljiva.",
+     "translation": "Your story isn't convincing.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's hard to estimate the price.",
+     "accepted": [
+      "Teško je proceniti cenu."
+     ],
+     "distractors": [
+      "kauč",
+      "sira"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kolika je verovatnoća kiše?",
+     "translation": "What's the chance of rain?",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Enough thinking, let's go!",
+     "accepted": [
+      "Dosta razmišljanja, idemo!"
+     ],
+     "distractors": [
+      "Srbin",
+      "zvao"
+     ]
     }
    ]
   },

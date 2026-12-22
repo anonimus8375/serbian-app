@@ -198,6 +198,114 @@
   "poziva": {
    "en": "call (after 2, 3, 4; genitive)",
    "vocab": "poziv"
+  },
+  "zarez": {
+   "en": "comma",
+   "vocab": "zarez"
+  },
+  "upitnik": {
+   "en": "question mark",
+   "vocab": "upitnik"
+  },
+  "upitnika": {
+   "en": "of question marks",
+   "vocab": "upitnik"
+  },
+  "uzvičnik": {
+   "en": "exclamation mark",
+   "vocab": "uzvicnik"
+  },
+  "uzvičnika": {
+   "en": "of the exclamation mark",
+   "vocab": "uzvicnik"
+  },
+  "crtica": {
+   "en": "hyphen, dash",
+   "vocab": "crtica"
+  },
+  "crticu": {
+   "en": "hyphen (as object)",
+   "vocab": "crtica"
+  },
+  "razmak": {
+   "en": "space",
+   "vocab": "razmak"
+  },
+  "razmaka": {
+   "en": "of a space",
+   "vocab": "razmak"
+  },
+  "dvotačka": {
+   "en": "colon",
+   "vocab": "dvotacka"
+  },
+  "dvotačke": {
+   "en": "of the colon",
+   "vocab": "dvotacka"
+  },
+  "tekst": {
+   "en": "text",
+   "vocab": "dvotacka"
+  },
+  "zagrada": {
+   "en": "bracket",
+   "vocab": "zagrada"
+  },
+  "u zagradi": {
+   "en": "in brackets",
+   "vocab": "zagrada"
+  },
+  "navodnici": {
+   "en": "quotation marks",
+   "vocab": "navodnik"
+  },
+  "pod navodnike": {
+   "en": "in quotation marks",
+   "vocab": "navodnik"
+  },
+  "skraćenica": {
+   "en": "abbreviation",
+   "vocab": "skracenica"
+  },
+  "kucanje": {
+   "en": "typing",
+   "vocab": "kucanje"
+  },
+  "ukucati": {
+   "en": "to type in",
+   "vocab": "ukucati"
+  },
+  "ukucaj": {
+   "en": "type in",
+   "vocab": "ukucati"
+  },
+  "šifru": {
+   "en": "password (as object)",
+   "vocab": "ukucati"
+  },
+  "ispravljati": {
+   "en": "to correct",
+   "vocab": "ispravljati"
+  },
+  "ispravlja": {
+   "en": "corrects",
+   "vocab": "ispravljati"
+  },
+  "ispravka": {
+   "en": "correction",
+   "vocab": "ispravka"
+  },
+  "na ispravci": {
+   "en": "for the correction",
+   "vocab": "ispravka"
+  },
+  "slika ekrana": {
+   "en": "screenshot",
+   "vocab": "slika-ekrana"
+  },
+  "sliku ekrana": {
+   "en": "screenshot (as object)",
+   "vocab": "slika-ekrana"
   }
  },
  "glossaryEn": {
@@ -1623,6 +1731,445 @@
    ]
   },
   {
+   "id": "b2-26-l12",
+   "title": "Punctuation",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zarez",
+       "comma"
+      ],
+      [
+       "upitnik",
+       "question mark"
+      ],
+      [
+       "uzvičnik",
+       "exclamation mark"
+      ],
+      [
+       "crtica",
+       "hyphen, dash"
+      ],
+      [
+       "razmak",
+       "space"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovde fali zarez.",
+     "accepted": [
+      "There's a comma missing here."
+     ],
+     "distractors": [
+      "wait",
+      "it"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zašto toliko upitnika?",
+     "translation": "Why so many question marks?",
+     "answer": "pick",
+     "options": [
+      "Hvala na ispravci.",
+      "Stavi crticu između reči.",
+      "Zašto toliko upitnika?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Bez uzvičnika, molim te.",
+     "accepted": [
+      "No exclamation marks, please."
+     ],
+     "distractors": [
+      "our",
+      "you"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stavi crticu između reči.",
+     "translation": "Put a hyphen between the words.",
+     "answer": "pick",
+     "options": [
+      "Broj je u zagradi.",
+      "Stavi crticu između reči.",
+      "Kucanje na telefonu je sporo."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Piše se bez razmaka.",
+     "accepted": [
+      "It's written without a space."
+     ],
+     "distractors": [
+      "with",
+      "late"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovde fali zarez.",
+     "translation": "There's a comma missing here.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Why so many question marks?",
+     "accepted": [
+      "Zašto toliko upitnika?"
+     ],
+     "distractors": [
+      "zgodan",
+      "ukusno"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bez uzvičnika, molim te.",
+     "translation": "No exclamation marks, please.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Put a hyphen between the words.",
+     "accepted": [
+      "Stavi crticu između reči."
+     ],
+     "distractors": [
+      "diplomirao",
+      "javim"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Piše se bez razmaka.",
+     "translation": "It's written without a space.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-26-l13",
+   "title": "More signs",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "dvotačka",
+       "colon"
+      ],
+      [
+       "zagrada",
+       "bracket"
+      ],
+      [
+       "navodnici",
+       "quotation marks"
+      ],
+      [
+       "skraćenica",
+       "abbreviation"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Posle dvotačke ide tekst.",
+     "accepted": [
+      "The text comes after the colon."
+     ],
+     "distractors": [
+      "invited",
+      "all"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Broj je u zagradi.",
+     "translation": "The number is in brackets.",
+     "answer": "pick",
+     "options": [
+      "Pošalji mi sliku ekrana.",
+      "Broj je u zagradi.",
+      "Posle dvotačke ide tekst."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Stavi to pod navodnike.",
+     "accepted": [
+      "Put that in quotation marks."
+     ],
+     "distractors": [
+      "marko",
+      "voice"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šta znači ova skraćenica?",
+     "translation": "What does this abbreviation mean?",
+     "answer": "pick",
+     "options": [
+      "Kucanje na telefonu je sporo.",
+      "Šta znači ova skraćenica?",
+      "Bez uzvičnika, molim te."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Posle dvotačke ide tekst.",
+     "translation": "The text comes after the colon.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The number is in brackets.",
+     "accepted": [
+      "Broj je u zagradi."
+     ],
+     "distractors": [
+      "zatvorim",
+      "osramotio"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stavi to pod navodnike.",
+     "translation": "Put that in quotation marks.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What does this abbreviation mean?",
+     "accepted": [
+      "Šta znači ova skraćenica?"
+     ],
+     "distractors": [
+      "najbolji",
+      "spavaju"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-26-l14",
+   "title": "Typing",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kucanje",
+       "typing"
+      ],
+      [
+       "ukucati",
+       "to type in"
+      ],
+      [
+       "ispravljati",
+       "to correct"
+      ],
+      [
+       "ispravka",
+       "correction"
+      ],
+      [
+       "slika ekrana",
+       "screenshot"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kucanje na telefonu je sporo.",
+     "accepted": [
+      "Typing on the phone is slow."
+     ],
+     "distractors": [
+      "delete",
+      "ice"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ukucaj šifru.",
+     "translation": "Type in the password.",
+     "answer": "pick",
+     "options": [
+      "Telefon mi stalno ispravlja reči.",
+      "Hvala na ispravci.",
+      "Ukucaj šifru."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Telefon mi stalno ispravlja reči.",
+     "accepted": [
+      "My phone keeps correcting my words."
+     ],
+     "distractors": [
+      "every",
+      "sara"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hvala na ispravci.",
+     "translation": "Thanks for the correction.",
+     "answer": "pick",
+     "options": [
+      "Šta znači ova skraćenica?",
+      "Pošalji mi sliku ekrana.",
+      "Hvala na ispravci."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pošalji mi sliku ekrana.",
+     "accepted": [
+      "Send me a screenshot."
+     ],
+     "distractors": [
+      "listens",
+      "who"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kucanje na telefonu je sporo.",
+     "translation": "Typing on the phone is slow.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Type in the password.",
+     "accepted": [
+      "Ukucaj šifru."
+     ],
+     "distractors": [
+      "počnete",
+      "kucanje"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Telefon mi stalno ispravlja reči.",
+     "translation": "My phone keeps correcting my words.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Thanks for the correction.",
+     "accepted": [
+      "Hvala na ispravci."
+     ],
+     "distractors": [
+      "računa",
+      "vozačke"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pošalji mi sliku ekrana.",
+     "translation": "Send me a screenshot.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
    "id": "b2-26-l8",
    "title": "Your turn: in the chat",
    "kind": "your-turn",
@@ -2004,8 +2551,8 @@
      "Marko mi šalje glasovne svaki dan."
     ],
     "distractors": [
-     "ranije",
-     "vaš"
+     "poslom",
+     "voze"
     ]
    },
    {

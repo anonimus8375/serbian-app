@@ -67,6 +67,38 @@
   "setio": {
    "en": "remembered (man): setio sam se = I remembered",
    "vocab": "setiti-se"
+  },
+  "rutina": {
+   "en": "routine",
+   "vocab": "rutina"
+  },
+  "ritam": {
+   "en": "rhythm",
+   "vocab": "ritam"
+  },
+  "svoj": {
+   "en": "one's own",
+   "vocab": "obavljati"
+  },
+  "svakodnevica": {
+   "en": "daily life",
+   "vocab": "svakodnevica"
+  },
+  "uobičajen": {
+   "en": "usual",
+   "vocab": "uobicajen"
+  },
+  "uobičajena": {
+   "en": "usual (feminine)",
+   "vocab": "uobicajen"
+  },
+  "uobičajeno": {
+   "en": "usually, customary",
+   "vocab": "uobicajeno"
+  },
+  "izuzetak": {
+   "en": "exception",
+   "vocab": "izuzetak"
   }
  },
  "glossaryEn": {
@@ -1226,6 +1258,202 @@
      ],
      "correct": 0,
      "why": "All the time: *zaboravljam*."
+    }
+   ]
+  },
+  {
+   "id": "b1-03-l10",
+   "title": "Every day the same?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "rutina",
+       "routine"
+      ],
+      [
+       "ritam",
+       "rhythm"
+      ],
+      [
+       "svakodnevica",
+       "daily life"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je moja rutina.",
+     "accepted": [
+      "This is my routine."
+     ],
+     "distractors": [
+      "seaside",
+      "old"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam svoj ritam.",
+     "translation": "I have my own rhythm.",
+     "answer": "pick",
+     "options": [
+      "Imam svoj ritam.",
+      "Ovo je naša svakodnevica.",
+      "Kod nas je to uobičajeno."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je naša svakodnevica.",
+     "accepted": [
+      "This is our daily life."
+     ],
+     "distractors": [
+      "work",
+      "take"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je moja rutina.",
+     "translation": "This is my routine.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have my own rhythm.",
+     "accepted": [
+      "Imam svoj ritam."
+     ],
+     "distractors": [
+      "ormar",
+      "drugačiji"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je naša svakodnevica.",
+     "translation": "This is our daily life.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-03-l11",
+   "title": "The usual",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "uobičajen",
+       "usual"
+      ],
+      [
+       "uobičajeno",
+       "usually, customary"
+      ],
+      [
+       "izuzetak",
+       "exception"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je uobičajena cena.",
+     "accepted": [
+      "That's the usual price."
+     ],
+     "distractors": [
+      "forget",
+      "alone"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kod nas je to uobičajeno.",
+     "translation": "That's customary here.",
+     "answer": "pick",
+     "options": [
+      "To je uobičajena cena.",
+      "Kod nas je to uobičajeno.",
+      "Imam svoj ritam."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Danas pravim izuzetak.",
+     "accepted": [
+      "Today I'm making an exception."
+     ],
+     "distractors": [
+      "i",
+      "took"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je uobičajena cena.",
+     "translation": "That's the usual price.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's customary here.",
+     "accepted": [
+      "Kod nas je to uobičajeno."
+     ],
+     "distractors": [
+      "dedu",
+      "odlučio"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Danas pravim izuzetak.",
+     "translation": "Today I'm making an exception.",
+     "answer": "type"
     }
    ]
   },

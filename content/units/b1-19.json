@@ -165,6 +165,86 @@
   "ostajem": {
    "en": "I'm staying",
    "vocab": "ostajati"
+  },
+  "dilema": {
+   "en": "dilemma",
+   "vocab": "dilema"
+  },
+  "dilemu": {
+   "en": "dilemma (as object)",
+   "vocab": "dilema"
+  },
+  "dvoumiti se": {
+   "en": "to be in two minds",
+   "vocab": "dvoumiti-se"
+  },
+  "dvoumim": {
+   "en": "I'm in two minds (with “se”)",
+   "vocab": "dvoumiti-se"
+  },
+  "oklevati": {
+   "en": "to hesitate",
+   "vocab": "oklevati"
+  },
+  "oklevaš": {
+   "en": "you hesitate",
+   "vocab": "oklevati"
+  },
+  "mudar": {
+   "en": "wise",
+   "vocab": "mudar"
+  },
+  "mudrost": {
+   "en": "wisdom",
+   "vocab": "mudrost"
+  },
+  "sukob": {
+   "en": "conflict",
+   "vocab": "sukob"
+  },
+  "sukobe": {
+   "en": "conflicts",
+   "vocab": "sukob"
+  },
+  "suočiti se": {
+   "en": "to face up to",
+   "vocab": "suociti-se"
+  },
+  "suočiš": {
+   "en": "you face up (with “se”)",
+   "vocab": "suociti-se"
+  },
+  "sa tim": {
+   "en": "with that",
+   "vocab": "suociti-se"
+  },
+  "izboriti se": {
+   "en": "to fight for, to cope",
+   "vocab": "izboriti-se"
+  },
+  "izborićeš": {
+   "en": "you'll cope (with “se”)",
+   "vocab": "izboriti-se"
+  },
+  "razjasniti": {
+   "en": "to clear up",
+   "vocab": "razjasniti"
+  },
+  "razjasnimo": {
+   "en": "we clear up",
+   "vocab": "razjasniti"
+  },
+  "psiholog": {
+   "en": "psychologist",
+   "vocab": "psiholog"
+  },
+  "psihologom": {
+   "en": "psychologist (with)",
+   "vocab": "psiholog"
+  },
+  "terapija": {
+   "en": "therapy",
+   "vocab": "terapija"
   }
  },
  "glossaryEn": {
@@ -1958,6 +2038,347 @@
    ]
   },
   {
+   "id": "b1-19-l16",
+   "title": "Hard to decide",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "dilema",
+       "dilemma"
+      ],
+      [
+       "dvoumiti se",
+       "to be in two minds"
+      ],
+      [
+       "oklevati",
+       "to hesitate"
+      ],
+      [
+       "mudar",
+       "wise"
+      ],
+      [
+       "mudrost",
+       "wisdom"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imam veliku dilemu.",
+     "accepted": [
+      "I have a big dilemma."
+     ],
+     "distractors": [
+      "ours",
+      "tara's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Još se dvoumim.",
+     "translation": "I'm still in two minds.",
+     "answer": "pick",
+     "options": [
+      "Još se dvoumim.",
+      "Izborićeš se sa tim.",
+      "Imam veliku dilemu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemoj da oklevaš.",
+     "accepted": [
+      "Don't hesitate."
+     ],
+     "distractors": [
+      "now",
+      "alone"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je mudar savet.",
+     "translation": "That's wise advice.",
+     "answer": "pick",
+     "options": [
+      "Moraš da se suočiš sa tim.",
+      "Nemoj da oklevaš.",
+      "To je mudar savet."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kolika mudrost!",
+     "accepted": [
+      "Such wisdom!"
+     ],
+     "distractors": [
+      "option",
+      "home"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam veliku dilemu.",
+     "translation": "I have a big dilemma.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm still in two minds.",
+     "accepted": [
+      "Još se dvoumim."
+     ],
+     "distractors": [
+      "poznanik",
+      "prodavačica"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemoj da oklevaš.",
+     "translation": "Don't hesitate.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's wise advice.",
+     "accepted": [
+      "To je mudar savet."
+     ],
+     "distractors": [
+      "kupatilo",
+      "stomak"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kolika mudrost!",
+     "translation": "Such wisdom!",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-19-l17",
+   "title": "Get through it",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "sukob",
+       "conflict"
+      ],
+      [
+       "suočiti se",
+       "to face up to"
+      ],
+      [
+       "izboriti se",
+       "to fight for, to cope"
+      ],
+      [
+       "razjasniti",
+       "to clear up"
+      ],
+      [
+       "psiholog",
+       "psychologist"
+      ],
+      [
+       "terapija",
+       "therapy"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne volim sukobe.",
+     "accepted": [
+      "I don't like conflicts."
+     ],
+     "distractors": [
+      "two",
+      "be"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moraš da se suočiš sa tim.",
+     "translation": "You have to face up to it.",
+     "answer": "pick",
+     "options": [
+      "Moraš da se suočiš sa tim.",
+      "Još se dvoumim.",
+      "Kolika mudrost!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Izborićeš se sa tim.",
+     "accepted": [
+      "You'll cope with it."
+     ],
+     "distractors": [
+      "now",
+      "love"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hajde da to razjasnimo.",
+     "translation": "Let's clear that up.",
+     "answer": "pick",
+     "options": [
+      "Nemoj da oklevaš.",
+      "Hajde da to razjasnimo.",
+      "Imam veliku dilemu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Razgovarao sam sa psihologom.",
+     "accepted": [
+      "I talked to a psychologist."
+     ],
+     "distractors": [
+      "should",
+      "parents"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Terapija mi pomaže.",
+     "translation": "Therapy helps me.",
+     "answer": "pick",
+     "options": [
+      "Kolika mudrost!",
+      "Terapija mi pomaže.",
+      "To je mudar savet."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne volim sukobe.",
+     "translation": "I don't like conflicts.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You have to face up to it.",
+     "accepted": [
+      "Moraš da se suočiš sa tim."
+     ],
+     "distractors": [
+      "braću",
+      "smešna"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izborićeš se sa tim.",
+     "translation": "You'll cope with it.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Let's clear that up.",
+     "accepted": [
+      "Hajde da to razjasnimo."
+     ],
+     "distractors": [
+      "internet",
+      "ako"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Razgovarao sam sa psihologom.",
+     "translation": "I talked to a psychologist.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Therapy helps me.",
+     "accepted": [
+      "Terapija mi pomaže."
+     ],
+     "distractors": [
+      "vikend",
+      "svi"
+     ]
+    }
+   ]
+  },
+  {
    "id": "b1-19-l8",
    "title": "Your turn: advise Tara",
    "kind": "your-turn",
@@ -2358,8 +2779,8 @@
      "Nedostajao bi mi Beograd."
     ],
     "distractors": [
-     "ulje",
-     "pravila"
+     "onda",
+     "reći"
     ]
    },
    {

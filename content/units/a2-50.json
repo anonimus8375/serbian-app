@@ -124,6 +124,122 @@
   },
   "pomogli": {
    "en": "helped (plural; polite)"
+  },
+  "akumulator": {
+   "en": "car battery",
+   "vocab": "akumulator"
+  },
+  "kvačilo": {
+   "en": "clutch",
+   "vocab": "kvacilo"
+  },
+  "menjač": {
+   "en": "gearbox",
+   "vocab": "menjac"
+  },
+  "brisač": {
+   "en": "windscreen wiper",
+   "vocab": "brisac"
+  },
+  "brisače": {
+   "en": "wipers",
+   "vocab": "brisac"
+  },
+  "far": {
+   "en": "headlight",
+   "vocab": "far"
+  },
+  "migavac": {
+   "en": "indicator",
+   "vocab": "migavac"
+  },
+  "rezervna guma": {
+   "en": "spare tyre",
+   "vocab": "rezervna-guma"
+  },
+  "rezervnu gumu": {
+   "en": "spare tyre (as object)",
+   "vocab": "rezervna-guma"
+  },
+  "dizalica": {
+   "en": "jack, crane",
+   "vocab": "dizalica"
+  },
+  "šlep služba": {
+   "en": "breakdown service",
+   "vocab": "slep-sluzba"
+  },
+  "šlep službu": {
+   "en": "breakdown service (as object)",
+   "vocab": "slep-sluzba"
+  },
+  "servisirati": {
+   "en": "to service",
+   "vocab": "servisirati"
+  },
+  "servisirao": {
+   "en": "serviced (man)",
+   "vocab": "servisirati"
+  },
+  "šofer": {
+   "en": "driver",
+   "vocab": "sofer"
+  },
+  "kamiona": {
+   "en": "of the lorry",
+   "vocab": "kamion"
+  },
+  "sudar": {
+   "en": "crash",
+   "vocab": "sudar"
+  },
+  "mostu": {
+   "en": "bridge (on)",
+   "vocab": "most"
+  },
+  "sudariti se": {
+   "en": "to crash, to collide",
+   "vocab": "sudariti-se"
+  },
+  "sudarila": {
+   "en": "collided (with “se”)",
+   "vocab": "sudariti-se"
+  },
+  "auta": {
+   "en": "of the car, cars",
+   "vocab": "auto"
+  },
+  "kočiti": {
+   "en": "to brake",
+   "vocab": "kociti"
+  },
+  "koči": {
+   "en": "brake",
+   "vocab": "kociti"
+  },
+  "zakočiti": {
+   "en": "to brake (suddenly)",
+   "vocab": "zakociti"
+  },
+  "zakočio": {
+   "en": "braked (man)",
+   "vocab": "zakociti"
+  },
+  "ukraden": {
+   "en": "stolen",
+   "vocab": "ukraden"
+  },
+  "osigurati": {
+   "en": "to insure",
+   "vocab": "osigurati"
+  },
+  "osigurali": {
+   "en": "insured (plural)",
+   "vocab": "osigurati"
+  },
+  "svedočiti": {
+   "en": "to testify",
+   "vocab": "svedociti"
   }
  },
  "glossaryEn": {
@@ -546,7 +662,7 @@
      ],
      "distractors": [
       "planinarenje",
-      "tarin"
+      "Tarin"
      ],
      "grammar": "problems-road"
     },
@@ -1322,6 +1438,574 @@
      "type": "listen",
      "text": "Čekamo te na benzinskoj pumpi.",
      "translation": "We're waiting for you at the petrol station.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-50-l11",
+   "title": "Under the bonnet",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "akumulator",
+       "car battery"
+      ],
+      [
+       "kvačilo",
+       "clutch"
+      ],
+      [
+       "menjač",
+       "gearbox"
+      ],
+      [
+       "brisač",
+       "windscreen wiper"
+      ],
+      [
+       "far",
+       "headlight"
+      ],
+      [
+       "migavac",
+       "indicator"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Akumulator je prazan.",
+     "accepted": [
+      "The battery is flat."
+     ],
+     "distractors": [
+      "it",
+      "leaves"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kvačilo ne radi dobro.",
+     "translation": "The clutch isn't working well.",
+     "answer": "pick",
+     "options": [
+      "Kvačilo ne radi dobro.",
+      "Ona će svedočiti, sve je videla.",
+      "Da li ste osigurali auto?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Auto ima nov menjač.",
+     "accepted": [
+      "The car has a new gearbox."
+     ],
+     "distractors": [
+      "what",
+      "i'm"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pada kiša, uključi brisače!",
+     "translation": "It's raining, turn on the wipers!",
+     "answer": "pick",
+     "options": [
+      "Zakočio sam na crveno.",
+      "Pada kiša, uključi brisače!",
+      "Treba nam dizalica."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Jedan far ne radi.",
+     "accepted": [
+      "One headlight isn't working."
+     ],
+     "distractors": [
+      "lunch",
+      "the"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uključi migavac pa skreni.",
+     "translation": "Turn on the indicator, then turn.",
+     "answer": "pick",
+     "options": [
+      "Sudarila su se dva auta.",
+      "Uključi migavac pa skreni.",
+      "Imamo li rezervnu gumu?"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Akumulator je prazan.",
+     "translation": "The battery is flat.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The clutch isn't working well.",
+     "accepted": [
+      "Kvačilo ne radi dobro."
+     ],
+     "distractors": [
+      "voli",
+      "lepu"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Auto ima nov menjač.",
+     "translation": "The car has a new gearbox.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's raining, turn on the wipers!",
+     "accepted": [
+      "Pada kiša, uključi brisače!"
+     ],
+     "distractors": [
+      "projekat",
+      "policija"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Jedan far ne radi.",
+     "translation": "One headlight isn't working.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Turn on the indicator, then turn.",
+     "accepted": [
+      "Uključi migavac pa skreni."
+     ],
+     "distractors": [
+      "srećno",
+      "vas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-50-l12",
+   "title": "Breakdown",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "rezervna guma",
+       "spare tyre"
+      ],
+      [
+       "dizalica",
+       "jack, crane"
+      ],
+      [
+       "šlep služba",
+       "breakdown service"
+      ],
+      [
+       "servisirati",
+       "to service"
+      ],
+      [
+       "šofer",
+       "driver"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imamo li rezervnu gumu?",
+     "accepted": [
+      "Do we have a spare tyre?"
+     ],
+     "distractors": [
+      "me",
+      "lunch"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba nam dizalica.",
+     "translation": "We need a jack.",
+     "answer": "pick",
+     "options": [
+      "Treba nam dizalica.",
+      "Ona će svedočiti, sve je videla.",
+      "Auto ima nov menjač."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zovi šlep službu!",
+     "accepted": [
+      "Call the breakdown service!"
+     ],
+     "distractors": [
+      "her",
+      "help"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kad si servisirao auto?",
+     "translation": "When did you have the car serviced?",
+     "answer": "pick",
+     "options": [
+      "Kad si servisirao auto?",
+      "Kvačilo ne radi dobro.",
+      "Auto ima nov menjač."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Šofer kamiona nam je pomogao.",
+     "accepted": [
+      "A lorry driver helped us."
+     ],
+     "distractors": [
+      "quickly",
+      "be"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imamo li rezervnu gumu?",
+     "translation": "Do we have a spare tyre?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We need a jack.",
+     "accepted": [
+      "Treba nam dizalica."
+     ],
+     "distractors": [
+      "prvo",
+      "hrana"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zovi šlep službu!",
+     "translation": "Call the breakdown service!",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "When did you have the car serviced?",
+     "accepted": [
+      "Kad si servisirao auto?"
+     ],
+     "distractors": [
+      "baku",
+      "sestru"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šofer kamiona nam je pomogao.",
+     "translation": "A lorry driver helped us.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-50-l13",
+   "title": "Crash",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "sudar",
+       "crash"
+      ],
+      [
+       "sudariti se",
+       "to crash, to collide"
+      ],
+      [
+       "kočiti",
+       "to brake"
+      ],
+      [
+       "zakočiti",
+       "to brake (suddenly)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Na mostu je bio sudar.",
+     "accepted": [
+      "There was a crash on the bridge."
+     ],
+     "distractors": [
+      "let",
+      "worry"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sudarila su se dva auta.",
+     "translation": "Two cars collided.",
+     "answer": "pick",
+     "options": [
+      "Šofer kamiona nam je pomogao.",
+      "Sudarila su se dva auta.",
+      "Auto ima nov menjač."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koči polako!",
+     "accepted": [
+      "Brake slowly!"
+     ],
+     "distractors": [
+      "flat",
+      "hotel"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zakočio sam na crveno.",
+     "translation": "I braked at the red light.",
+     "answer": "pick",
+     "options": [
+      "Zakočio sam na crveno.",
+      "Sudarila su se dva auta.",
+      "Akumulator je prazan."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na mostu je bio sudar.",
+     "translation": "There was a crash on the bridge.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Two cars collided.",
+     "accepted": [
+      "Sudarila su se dva auta."
+     ],
+     "distractors": [
+      "plava",
+      "čije"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koči polako!",
+     "translation": "Brake slowly!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I braked at the red light.",
+     "accepted": [
+      "Zakočio sam na crveno."
+     ],
+     "distractors": [
+      "ljut",
+      "klijent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-50-l14",
+   "title": "After the crash",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "ukraden",
+       "stolen"
+      ],
+      [
+       "osigurati",
+       "to insure"
+      ],
+      [
+       "svedočiti",
+       "to testify"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Auto je ukraden!",
+     "accepted": [
+      "The car's been stolen!"
+     ],
+     "distractors": [
+      "lost",
+      "have"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li ste osigurali auto?",
+     "translation": "Did you insure the car?",
+     "answer": "pick",
+     "options": [
+      "Uključi migavac pa skreni.",
+      "Da li ste osigurali auto?",
+      "Auto ima nov menjač."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ona će svedočiti, sve je videla.",
+     "accepted": [
+      "She'll testify, she saw everything."
+     ],
+     "distractors": [
+      "that",
+      "urgent"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Auto je ukraden!",
+     "translation": "The car's been stolen!",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Did you insure the car?",
+     "accepted": [
+      "Da li ste osigurali auto?"
+     ],
+     "distractors": [
+      "kafu",
+      "brate"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ona će svedočiti, sve je videla.",
+     "translation": "She'll testify, she saw everything.",
      "answer": "type"
     }
    ]

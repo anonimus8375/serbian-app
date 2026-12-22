@@ -131,6 +131,18 @@
   },
   "pare": {
    "en": "money (everyday word)"
+  },
+  "nula": {
+   "en": "zero",
+   "vocab": "nula"
+  },
+  "cifra": {
+   "en": "figure, digit",
+   "vocab": "cifra"
+  },
+  "novčanica": {
+   "en": "banknote",
+   "vocab": "novcanica"
   }
  },
  "glossaryEn": {
@@ -1352,6 +1364,104 @@
       "The coffee isn't expensive",
       "Coffee isn't expensive"
      ]
+    }
+   ]
+  },
+  {
+   "id": "a1-17-l10",
+   "title": "Counting money",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "nula",
+       "zero"
+      ],
+      [
+       "cifra",
+       "figure, digit"
+      ],
+      [
+       "novčanica",
+       "banknote"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nula, jedan, dva, tri!",
+     "accepted": [
+      "Zero, one, two, three!"
+     ],
+     "distractors": [
+      "cheap",
+      "euros"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je velika cifra!",
+     "translation": "That's a big figure!",
+     "answer": "pick",
+     "options": [
+      "Nula, jedan, dva, tri!",
+      "Imate li sitno? Ova novčanica je velika.",
+      "To je velika cifra!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imate li sitno? Ova novčanica je velika.",
+     "accepted": [
+      "Do you have change? This banknote is big."
+     ],
+     "distractors": [
+      "three",
+      "are"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nula, jedan, dva, tri!",
+     "translation": "Zero, one, two, three!",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's a big figure!",
+     "accepted": [
+      "To je velika cifra!"
+     ],
+     "distractors": [
+      "posebno",
+      "živim"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imate li sitno? Ova novčanica je velika.",
+     "translation": "Do you have change? This banknote is big.",
+     "answer": "type"
     }
    ]
   },

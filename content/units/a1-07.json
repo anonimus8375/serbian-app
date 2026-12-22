@@ -103,6 +103,66 @@
   },
   "nisu": {
    "en": "they are not"
+  },
+  "hrvatska": {
+   "en": "Croatia",
+   "vocab": "hrvatska"
+  },
+  "iz hrvatske": {
+   "en": "from Croatia",
+   "vocab": "hrvatska"
+  },
+  "bosna": {
+   "en": "Bosnia",
+   "vocab": "bosna"
+  },
+  "iz bosne": {
+   "en": "from Bosnia",
+   "vocab": "bosna"
+  },
+  "crna gora": {
+   "en": "Montenegro",
+   "vocab": "crna-gora"
+  },
+  "iz crne gore": {
+   "en": "from Montenegro",
+   "vocab": "crna-gora"
+  },
+  "amerika": {
+   "en": "America",
+   "vocab": "amerika"
+  },
+  "iz amerike": {
+   "en": "from America",
+   "vocab": "amerika"
+  },
+  "evropa": {
+   "en": "Europe",
+   "vocab": "evropa"
+  },
+  "iz evrope": {
+   "en": "from Europe",
+   "vocab": "evropa"
+  },
+  "francuska": {
+   "en": "France",
+   "vocab": "francuska"
+  },
+  "iz francuske": {
+   "en": "from France",
+   "vocab": "francuska"
+  },
+  "engleska": {
+   "en": "England",
+   "vocab": "engleska"
+  },
+  "iz engleske": {
+   "en": "from England",
+   "vocab": "engleska"
+  },
+  "državljanin": {
+   "en": "citizen",
+   "vocab": "drzavljanin"
   }
  },
  "glossaryEn": {
@@ -577,19 +637,19 @@
      "type": "match",
      "pairs": [
       [
-       "italija",
+       "Italija",
        "Italy"
       ],
       [
-       "srbija",
+       "Srbija",
        "Serbia"
       ],
       [
-       "iz španije",
+       "iz Španije",
        "from Spain"
       ],
       [
-       "iz nemačke",
+       "iz Nemačke",
        "from Germany"
       ]
      ]
@@ -726,11 +786,11 @@
        "where are you from? (polite)"
       ],
       [
-       "iz srbije",
+       "iz Srbije",
        "from Serbia"
       ],
       [
-       "iz italije",
+       "iz Italije",
        "from Italy"
       ]
      ]
@@ -1165,11 +1225,11 @@
      "type": "match",
      "pairs": [
       [
-       "iz španije",
+       "iz Španije",
        "from Spain"
       ],
       [
-       "iz nemačke",
+       "iz Nemačke",
        "from Germany"
       ],
       [
@@ -1177,7 +1237,7 @@
        "country"
       ],
       [
-       "italija",
+       "Italija",
        "Italy"
       ]
      ]
@@ -1293,21 +1353,280 @@
      "type": "match",
      "pairs": [
       [
-       "italijan",
+       "Italijan",
        "Italian man"
       ],
       [
-       "italijanka",
+       "Italijanka",
        "Italian woman"
       ],
       [
-       "srbin",
+       "Srbin",
        "Serbian man"
       ],
       [
-       "srpkinja",
+       "Srpkinja",
        "Serbian woman"
       ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-07-l9",
+   "title": "Near and far",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "Hrvatska",
+       "Croatia"
+      ],
+      [
+       "Bosna",
+       "Bosnia"
+      ],
+      [
+       "Crna Gora",
+       "Montenegro"
+      ],
+      [
+       "Amerika",
+       "America"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Oni su iz Hrvatske.",
+     "accepted": [
+      "They're from Croatia."
+     ],
+     "distractors": [
+      "serbian",
+      "my"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "On je iz Bosne.",
+     "translation": "He's from Bosnia.",
+     "answer": "pick",
+     "options": [
+      "Ona nije iz Crne Gore.",
+      "On je iz Bosne.",
+      "Mi smo iz Evrope."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ona nije iz Crne Gore.",
+     "accepted": [
+      "She's not from Montenegro.",
+      "She isn't from Montenegro."
+     ],
+     "distractors": [
+      "ana",
+      "serbian"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nisam iz Amerike.",
+     "translation": "I'm not from America.",
+     "answer": "pick",
+     "options": [
+      "Nisam iz Amerike.",
+      "Ja sam državljanin Italije.",
+      "Ona nije iz Crne Gore."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Oni su iz Hrvatske.",
+     "translation": "They're from Croatia.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He's from Bosnia.",
+     "accepted": [
+      "On je iz Bosne."
+     ],
+     "distractors": [
+      "razumete",
+      "dobro"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ona nije iz Crne Gore.",
+     "translation": "She's not from Montenegro.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm not from America.",
+     "accepted": [
+      "Nisam iz Amerike."
+     ],
+     "distractors": [
+      "reč",
+      "onako"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-07-l10",
+   "title": "Around Europe",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "Evropa",
+       "Europe"
+      ],
+      [
+       "Francuska",
+       "France"
+      ],
+      [
+       "Engleska",
+       "England"
+      ],
+      [
+       "državljanin",
+       "citizen"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Mi smo iz Evrope.",
+     "accepted": [
+      "We're from Europe."
+     ],
+     "distractors": [
+      "you're",
+      "we"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li ste iz Francuske?",
+     "translation": "Are you from France?",
+     "answer": "pick",
+     "options": [
+      "On je iz Bosne.",
+      "Moj prijatelj je iz Engleske.",
+      "Da li ste iz Francuske?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moj prijatelj je iz Engleske.",
+     "accepted": [
+      "My friend is from England."
+     ],
+     "distractors": [
+      "woman)",
+      "foreigners"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ja sam državljanin Italije.",
+     "translation": "I'm a citizen of Italy.",
+     "answer": "pick",
+     "options": [
+      "Moj prijatelj je iz Engleske.",
+      "Ja sam državljanin Italije.",
+      "Ona nije iz Crne Gore."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mi smo iz Evrope.",
+     "translation": "We're from Europe.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Are you from France?",
+     "accepted": [
+      "Da li ste iz Francuske?"
+     ],
+     "distractors": [
+      "prijatelj",
+      "molim"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj prijatelj je iz Engleske.",
+     "translation": "My friend is from England.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm a citizen of Italy.",
+     "accepted": [
+      "Ja sam državljanin Italije."
+     ],
+     "distractors": [
+      "veče",
+      "znaš"
      ]
     }
    ]

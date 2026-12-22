@@ -87,6 +87,146 @@
   },
   "drugaricu": {
    "en": "(girl) friend (object)"
+  },
+  "garsonjera": {
+   "en": "studio flat",
+   "vocab": "garsonjera"
+  },
+  "garsonjeru": {
+   "en": "studio flat (as object)",
+   "vocab": "garsonjera"
+  },
+  "dvosoban": {
+   "en": "one-bedroom (two rooms)",
+   "vocab": "dvosoban"
+  },
+  "trosoban": {
+   "en": "two-bedroom (three rooms)",
+   "vocab": "trosoban"
+  },
+  "nenamešten": {
+   "en": "unfurnished",
+   "vocab": "nenamesten"
+  },
+  "useljiv": {
+   "en": "ready to move into",
+   "vocab": "useljiv"
+  },
+  "kvadratura": {
+   "en": "floor area",
+   "vocab": "kvadratura"
+  },
+  "novogradnja": {
+   "en": "new building",
+   "vocab": "novogradnja"
+  },
+  "u novogradnji": {
+   "en": "in a new building",
+   "vocab": "novogradnja"
+  },
+  "udoban": {
+   "en": "comfortable",
+   "vocab": "udoban"
+  },
+  "neudoban": {
+   "en": "uncomfortable",
+   "vocab": "neudoban"
+  },
+  "mračan": {
+   "en": "dark",
+   "vocab": "mracan"
+  },
+  "izolacija": {
+   "en": "insulation",
+   "vocab": "izolacija"
+  },
+  "izolaciju": {
+   "en": "insulation (as object)",
+   "vocab": "izolacija"
+  },
+  "parket": {
+   "en": "parquet floor",
+   "vocab": "parket"
+  },
+  "centralno grejanje": {
+   "en": "central heating",
+   "vocab": "centralno-grejanje"
+  },
+  "radijator": {
+   "en": "radiator",
+   "vocab": "radijator"
+  },
+  "česma": {
+   "en": "tap, drinking fountain",
+   "vocab": "cesma"
+  },
+  "kaplje": {
+   "en": "is dripping",
+   "vocab": "cesma"
+  },
+  "kuhinji": {
+   "en": "kitchen (location)",
+   "vocab": "kuhinja"
+  },
+  "lavabo": {
+   "en": "washbasin",
+   "vocab": "lavabo"
+  },
+  "pločice": {
+   "en": "tiles",
+   "vocab": "plocice"
+  },
+  "biramo": {
+   "en": "we choose",
+   "vocab": "birati"
+  },
+  "agencija": {
+   "en": "agency",
+   "vocab": "agencija"
+  },
+  "agencije": {
+   "en": "of the agency",
+   "vocab": "agencija"
+  },
+  "našli": {
+   "en": "found (plural)",
+   "vocab": "agencija"
+  },
+  "posrednik": {
+   "en": "intermediary",
+   "vocab": "posrednik"
+  },
+  "stanodavka": {
+   "en": "landlady",
+   "vocab": "stanodavka"
+  },
+  "podstanar": {
+   "en": "tenant (in rented housing)",
+   "vocab": "podstanar"
+  },
+  "cimerka": {
+   "en": "flatmate (woman)",
+   "vocab": "cimerka"
+  },
+  "medicinu": {
+   "en": "medicine (studies)",
+   "vocab": "cimerka"
+  },
+  "komunalije": {
+   "en": "utility bills",
+   "vocab": "komunalije"
+  },
+  "brojilo": {
+   "en": "meter",
+   "vocab": "brojilo"
+  },
+  "struju": {
+   "en": "electricity (object)",
+   "vocab": "struja"
+  },
+  "zajednica": {
+   "en": "community",
+   "vocab": "zajednica"
   }
  },
  "glossaryEn": {
@@ -1213,6 +1353,786 @@
      "type": "listen",
      "text": "Vrati mi depozit!",
      "translation": "Give me back the deposit!",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-46-l10",
+   "title": "Looking for a flat",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "garsonjera",
+       "studio flat"
+      ],
+      [
+       "dvosoban",
+       "one-bedroom (two rooms)"
+      ],
+      [
+       "trosoban",
+       "two-bedroom (three rooms)"
+      ],
+      [
+       "nenamešten",
+       "unfurnished"
+      ],
+      [
+       "useljiv",
+       "ready to move into"
+      ],
+      [
+       "kvadratura",
+       "floor area"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tražim garsonjeru u centru.",
+     "accepted": [
+      "I'm looking for a studio flat in the centre."
+     ],
+     "distractors": [
+      "your",
+      "bills"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Iznajmili smo dvosoban stan.",
+     "translation": "We rented a one-bedroom flat.",
+     "answer": "pick",
+     "options": [
+      "Ja sam podstanar.",
+      "Krevet je baš udoban.",
+      "Iznajmili smo dvosoban stan."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Trosoban stan je preskup.",
+     "accepted": [
+      "A two-bedroom flat is too expensive."
+     ],
+     "distractors": [
+      "in",
+      "by"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stan je nenamešten.",
+     "translation": "The flat is unfurnished.",
+     "answer": "pick",
+     "options": [
+      "Stan je nenamešten.",
+      "Kolika je kvadratura?",
+      "Zgrada ima dobru izolaciju."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Stan je odmah useljiv.",
+     "accepted": [
+      "The flat is ready to move into straight away."
+     ],
+     "distractors": [
+      "friend",
+      "best"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kolika je kvadratura?",
+     "translation": "What's the floor area?",
+     "answer": "pick",
+     "options": [
+      "Kolika je kvadratura?",
+      "Stan je odmah useljiv.",
+      "Živimo u novogradnji."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tražim garsonjeru u centru.",
+     "translation": "I'm looking for a studio flat in the centre.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We rented a one-bedroom flat.",
+     "accepted": [
+      "Iznajmili smo dvosoban stan."
+     ],
+     "distractors": [
+      "ulazio",
+      "komunalije"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Trosoban stan je preskup.",
+     "translation": "A two-bedroom flat is too expensive.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The flat is unfurnished.",
+     "accepted": [
+      "Stan je nenamešten."
+     ],
+     "distractors": [
+      "bio",
+      "zakazao"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stan je odmah useljiv.",
+     "translation": "The flat is ready to move into straight away.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What's the floor area?",
+     "accepted": [
+      "Kolika je kvadratura?"
+     ],
+     "distractors": [
+      "programer",
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-46-l11",
+   "title": "What's it like?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "novogradnja",
+       "new building"
+      ],
+      [
+       "udoban",
+       "comfortable"
+      ],
+      [
+       "neudoban",
+       "uncomfortable"
+      ],
+      [
+       "mračan",
+       "dark"
+      ],
+      [
+       "izolacija",
+       "insulation"
+      ],
+      [
+       "parket",
+       "parquet floor"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Živimo u novogradnji.",
+     "accepted": [
+      "We live in a new building."
+     ],
+     "distractors": [
+      "deposit",
+      "isn't"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Krevet je baš udoban.",
+     "translation": "The bed is really comfortable.",
+     "answer": "pick",
+     "options": [
+      "Živimo u novogradnji.",
+      "Krevet je baš udoban.",
+      "Ne treba nam posrednik."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kauč je neudoban.",
+     "accepted": [
+      "The sofa is uncomfortable."
+     ],
+     "distractors": [
+      "landlord's",
+      "i'm"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hodnik je mračan.",
+     "translation": "The hall is dark.",
+     "answer": "pick",
+     "options": [
+      "Hodnik je mračan.",
+      "Moja cimerka studira medicinu.",
+      "Ja sam podstanar."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zgrada ima dobru izolaciju.",
+     "accepted": [
+      "The building has good insulation."
+     ],
+     "distractors": [
+      "an",
+      "deposit"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U sobi je novi parket.",
+     "translation": "There's a new parquet floor in the room.",
+     "answer": "pick",
+     "options": [
+      "Lavabo je prljav.",
+      "U sobi je novi parket.",
+      "Ja sam podstanar."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Živimo u novogradnji.",
+     "translation": "We live in a new building.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The bed is really comfortable.",
+     "accepted": [
+      "Krevet je baš udoban."
+     ],
+     "distractors": [
+      "oljušti",
+      "greška"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kauč je neudoban.",
+     "translation": "The sofa is uncomfortable.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The hall is dark.",
+     "accepted": [
+      "Hodnik je mračan."
+     ],
+     "distractors": [
+      "tanjir",
+      "depozit"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zgrada ima dobru izolaciju.",
+     "translation": "The building has good insulation.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There's a new parquet floor in the room.",
+     "accepted": [
+      "U sobi je novi parket."
+     ],
+     "distractors": [
+      "firmi",
+      "zabrinuta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-46-l12",
+   "title": "Heating and water",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "centralno grejanje",
+       "central heating"
+      ],
+      [
+       "radijator",
+       "radiator"
+      ],
+      [
+       "česma",
+       "tap, drinking fountain"
+      ],
+      [
+       "lavabo",
+       "washbasin"
+      ],
+      [
+       "pločice",
+       "tiles"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li stan ima centralno grejanje?",
+     "accepted": [
+      "Does the flat have central heating?"
+     ],
+     "distractors": [
+      "month",
+      "on"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Radijator je hladan.",
+     "translation": "The radiator is cold.",
+     "answer": "pick",
+     "options": [
+      "Radijator je hladan.",
+      "Iznajmili smo dvosoban stan.",
+      "Zgrada ima dobru izolaciju."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Česma u kuhinji kaplje.",
+     "accepted": [
+      "The tap in the kitchen is dripping."
+     ],
+     "distractors": [
+      "have",
+      "can"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Lavabo je prljav.",
+     "translation": "The washbasin is dirty.",
+     "answer": "pick",
+     "options": [
+      "Lavabo je prljav.",
+      "Zgrada ima dobru izolaciju.",
+      "Stanodavka je jako fina."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Biramo pločice za kupatilo.",
+     "accepted": [
+      "We're choosing tiles for the bathroom."
+     ],
+     "distractors": [
+      "this",
+      "advert"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li stan ima centralno grejanje?",
+     "translation": "Does the flat have central heating?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The radiator is cold.",
+     "accepted": [
+      "Radijator je hladan."
+     ],
+     "distractors": [
+      "šetam",
+      "vratim"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Česma u kuhinji kaplje.",
+     "translation": "The tap in the kitchen is dripping.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The washbasin is dirty.",
+     "accepted": [
+      "Lavabo je prljav."
+     ],
+     "distractors": [
+      "tvrđavi",
+      "kiriju"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Biramo pločice za kupatilo.",
+     "translation": "We're choosing tiles for the bathroom.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-46-l13",
+   "title": "Who's who",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "agencija",
+       "agency"
+      ],
+      [
+       "posrednik",
+       "intermediary"
+      ],
+      [
+       "stanodavka",
+       "landlady"
+      ],
+      [
+       "podstanar",
+       "tenant (in rented housing)"
+      ],
+      [
+       "cimerka",
+       "flatmate (woman)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Našli smo stan preko agencije.",
+     "accepted": [
+      "We found the flat through an agency."
+     ],
+     "distractors": [
+      "time",
+      "nice"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne treba nam posrednik.",
+     "translation": "We don't need an intermediary.",
+     "answer": "pick",
+     "options": [
+      "U sobi je novi parket.",
+      "Ne treba nam posrednik.",
+      "Moja cimerka studira medicinu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Stanodavka je jako fina.",
+     "accepted": [
+      "The landlady is very nice."
+     ],
+     "distractors": [
+      "furnished",
+      "by"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ja sam podstanar.",
+     "translation": "I rent my place.",
+     "answer": "pick",
+     "options": [
+      "Zgrada ima dobru izolaciju.",
+      "Ja sam podstanar.",
+      "Kauč je neudoban."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moja cimerka studira medicinu.",
+     "accepted": [
+      "My flatmate studies medicine."
+     ],
+     "distractors": [
+      "here",
+      "moves"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Našli smo stan preko agencije.",
+     "translation": "We found the flat through an agency.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We don't need an intermediary.",
+     "accepted": [
+      "Ne treba nam posrednik."
+     ],
+     "distractors": [
+      "stranu",
+      "jula"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stanodavka je jako fina.",
+     "translation": "The landlady is very nice.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I rent my place.",
+     "accepted": [
+      "Ja sam podstanar."
+     ],
+     "distractors": [
+      "najgora",
+      "počinjem"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja cimerka studira medicinu.",
+     "translation": "My flatmate studies medicine.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-46-l14",
+   "title": "Bills",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "komunalije",
+       "utility bills"
+      ],
+      [
+       "brojilo",
+       "meter"
+      ],
+      [
+       "zajednica",
+       "community"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Komunalije su uključene u cenu.",
+     "accepted": [
+      "Utility bills are included in the price."
+     ],
+     "distractors": [
+      "three",
+      "water's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je brojilo za struju?",
+     "translation": "Where's the electricity meter?",
+     "answer": "pick",
+     "options": [
+      "Gde je brojilo za struju?",
+      "Da li stan ima centralno grejanje?",
+      "Našli smo stan preko agencije."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Naša zgrada je prava zajednica.",
+     "accepted": [
+      "Our building is a real community."
+     ],
+     "distractors": [
+      "are",
+      "yesterday"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Komunalije su uključene u cenu.",
+     "translation": "Utility bills are included in the price.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Where's the electricity meter?",
+     "accepted": [
+      "Gde je brojilo za struju?"
+     ],
+     "distractors": [
+      "smeđe",
+      "skretanje"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Naša zgrada je prava zajednica.",
+     "translation": "Our building is a real community.",
      "answer": "type"
     }
    ]

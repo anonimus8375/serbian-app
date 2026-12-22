@@ -126,6 +126,30 @@
   },
   "sviđa ti se": {
    "en": "do you like it?"
+  },
+  "arhitekta": {
+   "en": "architect",
+   "vocab": "arhitekta"
+  },
+  "ekonomista": {
+   "en": "economist",
+   "vocab": "ekonomista"
+  },
+  "radnik": {
+   "en": "worker",
+   "vocab": "radnik"
+  },
+  "trgovac": {
+   "en": "shopkeeper, trader",
+   "vocab": "trgovac"
+  },
+  "policajka": {
+   "en": "policewoman",
+   "vocab": "policajka"
+  },
+  "medicinska sestra": {
+   "en": "nurse",
+   "vocab": "medicinska-sestra"
   }
  },
  "glossaryEn": {
@@ -1242,6 +1266,193 @@
      "text": "Ana ne studira.",
      "translation": "Ana doesn't study.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a1-11-l10",
+   "title": "More jobs",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "arhitekta",
+       "architect"
+      ],
+      [
+       "ekonomista",
+       "economist"
+      ],
+      [
+       "radnik",
+       "worker"
+      ],
+      [
+       "trgovac",
+       "shopkeeper, trader"
+      ],
+      [
+       "policajka",
+       "policewoman"
+      ],
+      [
+       "medicinska sestra",
+       "nurse"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Radim kao arhitekta.",
+     "accepted": [
+      "I work as an architect."
+     ],
+     "distractors": [
+      "doctor",
+      "and"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "On je ekonomista, radi u firmi.",
+     "translation": "He's an economist, he works in a company.",
+     "answer": "pick",
+     "options": [
+      "Ona je medicinska sestra.",
+      "On nije šef, on je radnik.",
+      "On je ekonomista, radi u firmi."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "On nije šef, on je radnik.",
+     "accepted": [
+      "He's not the boss, he's a worker.",
+      "He isn't the boss, he's a worker."
+     ],
+     "distractors": [
+      "stefan",
+      "small"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj trgovac je iz Italije.",
+     "translation": "This shopkeeper is from Italy.",
+     "answer": "pick",
+     "options": [
+      "On nije šef, on je radnik.",
+      "Ovaj trgovac je iz Italije.",
+      "Radim kao arhitekta."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moja drugarica je policajka.",
+     "accepted": [
+      "My friend is a policewoman."
+     ],
+     "distractors": [
+      "who",
+      "teacher"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ona je medicinska sestra.",
+     "translation": "She's a nurse.",
+     "answer": "pick",
+     "options": [
+      "On je ekonomista, radi u firmi.",
+      "Radim kao arhitekta.",
+      "Ona je medicinska sestra."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Radim kao arhitekta.",
+     "translation": "I work as an architect.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He's an economist, he works in a company.",
+     "accepted": [
+      "On je ekonomista, radi u firmi."
+     ],
+     "distractors": [
+      "nastavnica",
+      "slušaš"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "On nije šef, on je radnik.",
+     "translation": "He's not the boss, he's a worker.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This shopkeeper is from Italy.",
+     "accepted": [
+      "Ovaj trgovac je iz Italije."
+     ],
+     "distractors": [
+      "ona",
+      "naravno"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja drugarica je policajka.",
+     "translation": "My friend is a policewoman.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She's a nurse.",
+     "accepted": [
+      "Ona je medicinska sestra."
+     ],
+     "distractors": [
+      "studentkinja",
+      "ono"
+     ]
     }
    ]
   },

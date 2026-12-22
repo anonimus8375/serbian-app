@@ -110,6 +110,158 @@
   "njegove": {
    "en": "his (plural)",
    "vocab": "njegov"
+  },
+  "šestoro": {
+   "en": "six people",
+   "vocab": "sestoro"
+  },
+  "brojati": {
+   "en": "to count",
+   "vocab": "brojati"
+  },
+  "brojim": {
+   "en": "I count",
+   "vocab": "brojati"
+  },
+  "prebrojati": {
+   "en": "to count (all)",
+   "vocab": "prebrojati"
+  },
+  "prebroj": {
+   "en": "count",
+   "vocab": "prebrojati"
+  },
+  "paran": {
+   "en": "even",
+   "vocab": "paran"
+  },
+  "neparan": {
+   "en": "odd",
+   "vocab": "neparan"
+  },
+  "računati": {
+   "en": "to calculate, to count on",
+   "vocab": "racunati"
+  },
+  "računam": {
+   "en": "I count on",
+   "vocab": "racunati"
+  },
+  "izračunati": {
+   "en": "to work out",
+   "vocab": "izracunati"
+  },
+  "izračunaj": {
+   "en": "work out",
+   "vocab": "izracunati"
+  },
+  "sabrati": {
+   "en": "to add up",
+   "vocab": "sabrati"
+  },
+  "saberi": {
+   "en": "add up",
+   "vocab": "sabrati"
+  },
+  "račune": {
+   "en": "bills (as object)",
+   "vocab": "racun"
+  },
+  "oduzeti": {
+   "en": "to subtract, to take away",
+   "vocab": "oduzeti"
+  },
+  "oduzmi": {
+   "en": "take away",
+   "vocab": "oduzeti"
+  },
+  "množiti": {
+   "en": "to multiply",
+   "vocab": "mnoziti"
+  },
+  "množim": {
+   "en": "I multiply",
+   "vocab": "mnoziti"
+  },
+  "mrzeo": {
+   "en": "hated (man)",
+   "vocab": "mrzeti"
+  },
+  "kalkulator": {
+   "en": "calculator",
+   "vocab": "kalkulator"
+  },
+  "izmeriti": {
+   "en": "to measure",
+   "vocab": "izmeriti"
+  },
+  "izmerim": {
+   "en": "I measure",
+   "vocab": "izmeriti"
+  },
+  "meriti": {
+   "en": "to measure (usually)",
+   "vocab": "meriti"
+  },
+  "meriš": {
+   "en": "you measure",
+   "vocab": "meriti"
+  },
+  "mera": {
+   "en": "measure, measurement",
+   "vocab": "mera"
+  },
+  "mere": {
+   "en": "measurements",
+   "vocab": "mera"
+  },
+  "metar": {
+   "en": "metre",
+   "vocab": "metar"
+  },
+  "metra": {
+   "en": "metres",
+   "vocab": "metar"
+  },
+  "santimetar": {
+   "en": "centimetre",
+   "vocab": "santimetar"
+  },
+  "santimetara": {
+   "en": "of centimetres",
+   "vocab": "santimetar"
+  },
+  "gram": {
+   "en": "gram",
+   "vocab": "gram"
+  },
+  "grama": {
+   "en": "of grams",
+   "vocab": "gram"
+  },
+  "dužina": {
+   "en": "length",
+   "vocab": "duzina"
+  },
+  "širina": {
+   "en": "width",
+   "vocab": "sirina"
+  },
+  "dubina": {
+   "en": "depth",
+   "vocab": "dubina"
+  },
+  "površina": {
+   "en": "surface, area",
+   "vocab": "povrsina"
+  },
+  "težina": {
+   "en": "weight",
+   "vocab": "tezina"
+  },
+  "količina": {
+   "en": "quantity",
+   "vocab": "kolicina"
   }
  },
  "glossaryEn": {
@@ -1375,6 +1527,719 @@
    ]
   },
   {
+   "id": "b1-42-l11",
+   "title": "How many?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "šestoro",
+       "six people"
+      ],
+      [
+       "brojati",
+       "to count"
+      ],
+      [
+       "prebrojati",
+       "to count (all)"
+      ],
+      [
+       "paran",
+       "even"
+      ],
+      [
+       "neparan",
+       "odd"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nas je šestoro.",
+     "accepted": [
+      "There are six of us."
+     ],
+     "distractors": [
+      "time",
+      "goes"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Umem da brojim do sto.",
+     "translation": "I can count to a hundred.",
+     "answer": "pick",
+     "options": [
+      "Umem da brojim do sto.",
+      "Fali nam deset santimetara.",
+      "Mrzeo sam da množim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Prebroj stolice.",
+     "accepted": [
+      "Count the chairs."
+     ],
+     "distractors": [
+      "day",
+      "you're"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Četiri je paran broj.",
+     "translation": "Four is an even number.",
+     "answer": "pick",
+     "options": [
+      "Soba je široka tri metra.",
+      "Računam na tebe.",
+      "Četiri je paran broj."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sedam je neparan broj.",
+     "accepted": [
+      "Seven is an odd number."
+     ],
+     "distractors": [
+      "euros",
+      "old"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nas je šestoro.",
+     "translation": "There are six of us.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I can count to a hundred.",
+     "accepted": [
+      "Umem da brojim do sto."
+     ],
+     "distractors": [
+      "poznato",
+      "tuširam"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prebroj stolice.",
+     "translation": "Count the chairs.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Four is an even number.",
+     "accepted": [
+      "Četiri je paran broj."
+     ],
+     "distractors": [
+      "između",
+      "previše"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sedam je neparan broj.",
+     "translation": "Seven is an odd number.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-42-l12",
+   "title": "Sums",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "računati",
+       "to calculate, to count on"
+      ],
+      [
+       "izračunati",
+       "to work out"
+      ],
+      [
+       "sabrati",
+       "to add up"
+      ],
+      [
+       "oduzeti",
+       "to subtract, to take away"
+      ],
+      [
+       "množiti",
+       "to multiply"
+      ],
+      [
+       "kalkulator",
+       "calculator"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Računam na tebe.",
+     "accepted": [
+      "I'm counting on you."
+     ],
+     "distractors": [
+      "much",
+      "coffees"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izračunaj koliko sam ti dužan.",
+     "translation": "Work out how much I owe you.",
+     "answer": "pick",
+     "options": [
+      "Izračunaj koliko sam ti dužan.",
+      "Računam na tebe.",
+      "Saberi sve račune."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Saberi sve račune.",
+     "accepted": [
+      "Add up all the bills."
+     ],
+     "distractors": [
+      "five",
+      "days"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sad oduzmi popust.",
+     "translation": "Now take away the discount.",
+     "answer": "pick",
+     "options": [
+      "Sad oduzmi popust.",
+      "Površina stana je mala.",
+      "To je velika količina hrane."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Mrzeo sam da množim.",
+     "accepted": [
+      "I used to hate multiplying."
+     ],
+     "distractors": [
+      "has",
+      "writes"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uzmi kalkulator.",
+     "translation": "Get the calculator.",
+     "answer": "pick",
+     "options": [
+      "Sedam je neparan broj.",
+      "Uzmi kalkulator.",
+      "Prebroj stolice."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Računam na tebe.",
+     "translation": "I'm counting on you.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Work out how much I owe you.",
+     "accepted": [
+      "Izračunaj koliko sam ti dužan."
+     ],
+     "distractors": [
+      "espreso",
+      "isključi"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Saberi sve račune.",
+     "translation": "Add up all the bills.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Now take away the discount.",
+     "accepted": [
+      "Sad oduzmi popust."
+     ],
+     "distractors": [
+      "pedeset",
+      "pasulj"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mrzeo sam da množim.",
+     "translation": "I used to hate multiplying.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Get the calculator.",
+     "accepted": [
+      "Uzmi kalkulator."
+     ],
+     "distractors": [
+      "skoro",
+      "telefona"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-42-l13",
+   "title": "Measure it",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "izmeriti",
+       "to measure"
+      ],
+      [
+       "meriti",
+       "to measure (usually)"
+      ],
+      [
+       "mera",
+       "measure, measurement"
+      ],
+      [
+       "metar",
+       "metre"
+      ],
+      [
+       "santimetar",
+       "centimetre"
+      ],
+      [
+       "gram",
+       "gram"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moram da izmerim sobu.",
+     "accepted": [
+      "I have to measure the room."
+     ],
+     "distractors": [
+      "them",
+      "two"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zašto meriš ormar?",
+     "translation": "Why are you measuring the wardrobe?",
+     "answer": "pick",
+     "options": [
+      "Kolika je dužina haljine?",
+      "Zašto meriš ormar?",
+      "Mrzeo sam da množim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koje su mere stola?",
+     "accepted": [
+      "What are the measurements of the table?"
+     ],
+     "distractors": [
+      "i",
+      "grandpa's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Soba je široka tri metra.",
+     "translation": "The room is three metres wide.",
+     "answer": "pick",
+     "options": [
+      "Saberi sve račune.",
+      "Kolika je dubina mora?",
+      "Soba je široka tri metra."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Fali nam deset santimetara.",
+     "accepted": [
+      "We're ten centimetres short."
+     ],
+     "distractors": [
+      "these",
+      "was"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dvesta grama sira, molim.",
+     "translation": "Two hundred grams of cheese, please.",
+     "answer": "pick",
+     "options": [
+      "Dvesta grama sira, molim.",
+      "Kolika je dubina mora?",
+      "Koja je težina kofera?"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moram da izmerim sobu.",
+     "translation": "I have to measure the room.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Why are you measuring the wardrobe?",
+     "accepted": [
+      "Zašto meriš ormar?"
+     ],
+     "distractors": [
+      "dolazi",
+      "vozačke"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koje su mere stola?",
+     "translation": "What are the measurements of the table?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The room is three metres wide.",
+     "accepted": [
+      "Soba je široka tri metra."
+     ],
+     "distractors": [
+      "šefica",
+      "četvrt"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Fali nam deset santimetara.",
+     "translation": "We're ten centimetres short.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Two hundred grams of cheese, please.",
+     "accepted": [
+      "Dvesta grama sira, molim."
+     ],
+     "distractors": [
+      "došli",
+      "goste"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-42-l14",
+   "title": "Long, wide, deep",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "dužina",
+       "length"
+      ],
+      [
+       "širina",
+       "width"
+      ],
+      [
+       "dubina",
+       "depth"
+      ],
+      [
+       "površina",
+       "surface, area"
+      ],
+      [
+       "težina",
+       "weight"
+      ],
+      [
+       "količina",
+       "quantity"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kolika je dužina haljine?",
+     "accepted": [
+      "What's the length of the dress?"
+     ],
+     "distractors": [
+      "waiting",
+      "bank"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Širina je dva metra.",
+     "translation": "The width is two metres.",
+     "answer": "pick",
+     "options": [
+      "Širina je dva metra.",
+      "Izračunaj koliko sam ti dužan.",
+      "Kolika je dužina haljine?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kolika je dubina mora?",
+     "accepted": [
+      "How deep is the sea?"
+     ],
+     "distractors": [
+      "day",
+      "people"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Površina stana je mala.",
+     "translation": "The area of the flat is small.",
+     "answer": "pick",
+     "options": [
+      "Uzmi kalkulator.",
+      "Površina stana je mala.",
+      "Kolika je dužina haljine?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koja je težina kofera?",
+     "accepted": [
+      "What's the weight of the suitcase?"
+     ],
+     "distractors": [
+      "have",
+      "got"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je velika količina hrane.",
+     "translation": "That's a large quantity of food.",
+     "answer": "pick",
+     "options": [
+      "Zašto meriš ormar?",
+      "Uzmi kalkulator.",
+      "To je velika količina hrane."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kolika je dužina haljine?",
+     "translation": "What's the length of the dress?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The width is two metres.",
+     "accepted": [
+      "Širina je dva metra."
+     ],
+     "distractors": [
+      "mlađe",
+      "vratim"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kolika je dubina mora?",
+     "translation": "How deep is the sea?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The area of the flat is small.",
+     "accepted": [
+      "Površina stana je mala."
+     ],
+     "distractors": [
+      "rešiti",
+      "krema"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koja je težina kofera?",
+     "translation": "What's the weight of the suitcase?",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's a large quantity of food.",
+     "accepted": [
+      "To je velika količina hrane."
+     ],
+     "distractors": [
+      "svim",
+      "slatkiša"
+     ]
+    }
+   ]
+  },
+  {
    "id": "b1-42-l8",
    "title": "Your turn: the guest list",
    "kind": "your-turn",
@@ -1806,8 +2671,8 @@
      "Ima mesta za tebe."
     ],
     "distractors": [
-     "nadam",
-     "vina"
+     "niste",
+     "tetka"
     ]
    },
    {

@@ -84,6 +84,68 @@
   },
   "sprata": {
    "en": "floor, storey (genitive)"
+  },
+  "pomalo": {
+   "en": "a little, a bit",
+   "vocab": "pomalo"
+  },
+  "prilično": {
+   "en": "quite, rather",
+   "vocab": "prilicno"
+  },
+  "skroz": {
+   "en": "completely",
+   "vocab": "skroz"
+  },
+  "zaboravila": {
+   "en": "forgot (woman)",
+   "vocab": "zaboraviti"
+  },
+  "sve više": {
+   "en": "more and more"
+  },
+  "ponešto": {
+   "en": "a thing or two",
+   "vocab": "ponesto"
+  },
+  "nijansa": {
+   "en": "shade, nuance",
+   "vocab": "nijansa"
+  },
+  "postoji": {
+   "en": "there is, exists",
+   "vocab": "nijansa"
+  },
+  "tačnije": {
+   "en": "more precisely",
+   "vocab": "tacnije"
+  },
+  "naizgled": {
+   "en": "seemingly",
+   "vocab": "naizgled"
+  },
+  "umeren": {
+   "en": "moderate",
+   "vocab": "umeren"
+  },
+  "preterano": {
+   "en": "excessively",
+   "vocab": "preterano"
+  },
+  "neizvestan": {
+   "en": "uncertain",
+   "vocab": "neizvestan"
+  },
+  "neizvesno": {
+   "en": "uncertain (neuter)",
+   "vocab": "neizvestan"
+  },
+  "neizvesnost": {
+   "en": "uncertainty",
+   "vocab": "neizvesnost"
+  },
+  "otprilike toliko": {
+   "en": "about that much"
   }
  },
  "glossaryEn": {
@@ -1324,6 +1386,414 @@
       "sat",
       "bole"
      ]
+    }
+   ]
+  },
+  {
+   "id": "b1-34-l11",
+   "title": "A little, quite, completely",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pomalo",
+       "a little, a bit"
+      ],
+      [
+       "prilično",
+       "quite, rather"
+      ],
+      [
+       "skroz",
+       "completely"
+      ],
+      [
+       "sve više",
+       "more and more"
+      ],
+      [
+       "ponešto",
+       "a thing or two"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pomalo sam umoran.",
+     "accepted": [
+      "I'm a little tired."
+     ],
+     "distractors": [
+      "mood",
+      "say"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Film je prilično dobar.",
+     "translation": "The film is quite good.",
+     "answer": "pick",
+     "options": [
+      "Pomalo sam umoran.",
+      "To je naizgled lako.",
+      "Film je prilično dobar."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Skroz sam zaboravila!",
+     "accepted": [
+      "I completely forgot!"
+     ],
+     "distractors": [
+      "hope",
+      "your"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sve više razumem.",
+     "translation": "I understand more and more.",
+     "answer": "pick",
+     "options": [
+      "Sve više razumem.",
+      "Ne volim neizvesnost.",
+      "Živim blizu, tačnije preko puta."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Znam ponešto o tome.",
+     "accepted": [
+      "I know a thing or two about it."
+     ],
+     "distractors": [
+      "there",
+      "what"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pomalo sam umoran.",
+     "translation": "I'm a little tired.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The film is quite good.",
+     "accepted": [
+      "Film je prilično dobar."
+     ],
+     "distractors": [
+      "teretana",
+      "struja"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Skroz sam zaboravila!",
+     "translation": "I completely forgot!",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I understand more and more.",
+     "accepted": [
+      "Sve više razumem."
+     ],
+     "distractors": [
+      "nedostaješ",
+      "preporučuješ"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Znam ponešto o tome.",
+     "translation": "I know a thing or two about it.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-34-l12",
+   "title": "Nuances",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "nijansa",
+       "shade, nuance"
+      ],
+      [
+       "tačnije",
+       "more precisely"
+      ],
+      [
+       "naizgled",
+       "seemingly"
+      ],
+      [
+       "umeren",
+       "moderate"
+      ],
+      [
+       "preterano",
+       "excessively"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Postoji mala nijansa.",
+     "accepted": [
+      "There's a small nuance."
+     ],
+     "distractors": [
+      "cinema",
+      "go"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Živim blizu, tačnije preko puta.",
+     "translation": "I live nearby, more precisely across the street.",
+     "answer": "pick",
+     "options": [
+      "Postoji mala nijansa.",
+      "Koliko ti treba? Otprilike toliko.",
+      "Živim blizu, tačnije preko puta."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je naizgled lako.",
+     "accepted": [
+      "It's seemingly easy."
+     ],
+     "distractors": [
+      "what",
+      "was"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Budi umeren sa šećerom.",
+     "translation": "Go easy on the sugar.",
+     "answer": "pick",
+     "options": [
+      "To je naizgled lako.",
+      "Skroz sam zaboravila!",
+      "Budi umeren sa šećerom."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nije preterano skupo.",
+     "accepted": [
+      "It's not excessively expensive."
+     ],
+     "distractors": [
+      "when",
+      "me"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Postoji mala nijansa.",
+     "translation": "There's a small nuance.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I live nearby, more precisely across the street.",
+     "accepted": [
+      "Živim blizu, tačnije preko puta."
+     ],
+     "distractors": [
+      "rešenje",
+      "utisak"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je naizgled lako.",
+     "translation": "It's seemingly easy.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Go easy on the sugar.",
+     "accepted": [
+      "Budi umeren sa šećerom."
+     ],
+     "distractors": [
+      "ostaneš",
+      "Zvezda"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nije preterano skupo.",
+     "translation": "It's not excessively expensive.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-34-l13",
+   "title": "Uncertain",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "neizvestan",
+       "uncertain"
+      ],
+      [
+       "neizvesnost",
+       "uncertainty"
+      ],
+      [
+       "otprilike toliko",
+       "about that much"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sve je još neizvesno.",
+     "accepted": [
+      "Everything is still uncertain."
+     ],
+     "distractors": [
+      "hard",
+      "be"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne volim neizvesnost.",
+     "translation": "I don't like uncertainty.",
+     "answer": "pick",
+     "options": [
+      "Postoji mala nijansa.",
+      "Ne volim neizvesnost.",
+      "Skroz sam zaboravila!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koliko ti treba? Otprilike toliko.",
+     "accepted": [
+      "How much do you need? About that much."
+     ],
+     "distractors": [
+      "rain",
+      "traffic"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sve je još neizvesno.",
+     "translation": "Everything is still uncertain.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't like uncertainty.",
+     "accepted": [
+      "Ne volim neizvesnost."
+     ],
+     "distractors": [
+      "platite",
+      "doviđenja"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koliko ti treba? Otprilike toliko.",
+     "translation": "How much do you need? About that much.",
+     "answer": "type"
     }
    ]
   },

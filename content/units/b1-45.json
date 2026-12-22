@@ -110,6 +110,174 @@
   "sedamnaest": {
    "en": "seventeen",
    "vocab": "sedamnaest"
+  },
+  "tekući račun": {
+   "en": "current account",
+   "vocab": "tekuci-racun"
+  },
+  "stanje": {
+   "en": "balance, state",
+   "vocab": "stanje"
+  },
+  "podizati": {
+   "en": "to withdraw, to lift",
+   "vocab": "podizati"
+  },
+  "podižem": {
+   "en": "I withdraw",
+   "vocab": "podizati"
+  },
+  "uplata": {
+   "en": "payment",
+   "vocab": "uplata"
+  },
+  "isplata": {
+   "en": "payout",
+   "vocab": "isplata"
+  },
+  "prenos": {
+   "en": "transfer",
+   "vocab": "prenos"
+  },
+  "kovanica": {
+   "en": "coin",
+   "vocab": "kovanica"
+  },
+  "kovanice": {
+   "en": "coins",
+   "vocab": "kovanica"
+  },
+  "valuta": {
+   "en": "currency",
+   "vocab": "valuta"
+  },
+  "valuti": {
+   "en": "currency (in)",
+   "vocab": "valuta"
+  },
+  "devize": {
+   "en": "foreign currency",
+   "vocab": "devize"
+  },
+  "sef": {
+   "en": "safe",
+   "vocab": "sef"
+  },
+  "u sefu": {
+   "en": "in the safe",
+   "vocab": "sef"
+  },
+  "blagajnik": {
+   "en": "cashier",
+   "vocab": "blagajnik"
+  },
+  "broji": {
+   "en": "counts",
+   "vocab": "blagajnik"
+  },
+  "blagajnica": {
+   "en": "cashier (woman)",
+   "vocab": "blagajnica"
+  },
+  "štedljiv": {
+   "en": "thrifty",
+   "vocab": "stedljiv"
+  },
+  "štedljiva": {
+   "en": "thrifty (feminine)",
+   "vocab": "stedljiv"
+  },
+  "ušteđevina": {
+   "en": "savings",
+   "vocab": "ustedjevina"
+  },
+  "ušteđevinu": {
+   "en": "savings (as object)",
+   "vocab": "ustedjevina"
+  },
+  "potrošili": {
+   "en": "spent (plural)",
+   "vocab": "ustedjevina"
+  },
+  "akcija": {
+   "en": "special offer, action",
+   "vocab": "akcija"
+  },
+  "na akciji": {
+   "en": "on special offer",
+   "vocab": "akcija"
+  },
+  "trošak": {
+   "en": "expense, cost",
+   "vocab": "trosak"
+  },
+  "besparica": {
+   "en": "lack of money",
+   "vocab": "besparica"
+  },
+  "zajam": {
+   "en": "loan",
+   "vocab": "zajam"
+  },
+  "uzeli": {
+   "en": "took (we, they)",
+   "vocab": "uzeti"
+  },
+  "zadužiti se": {
+   "en": "to get into debt",
+   "vocab": "zaduziti-se"
+  },
+  "zadužim": {
+   "en": "I get into debt (with “se”)",
+   "vocab": "zaduziti-se"
+  },
+  "otplatiti": {
+   "en": "to pay off",
+   "vocab": "otplatiti"
+  },
+  "otplatili": {
+   "en": "paid off (plural)",
+   "vocab": "otplatiti"
+  },
+  "otplata": {
+   "en": "repayment",
+   "vocab": "otplata"
+  },
+  "hipoteka": {
+   "en": "mortgage",
+   "vocab": "hipoteka"
+  },
+  "pod hipotekom": {
+   "en": "mortgaged",
+   "vocab": "hipoteka"
+  },
+  "siromašan": {
+   "en": "poor",
+   "vocab": "siromasan"
+  },
+  "siromaštvo": {
+   "en": "poverty",
+   "vocab": "siromastvo"
+  },
+  "bogataš": {
+   "en": "rich man",
+   "vocab": "bogatas"
+  },
+  "za bogataša": {
+   "en": "a rich man (to marry)",
+   "vocab": "bogatas"
+  },
+  "profit": {
+   "en": "profit",
+   "vocab": "profit"
+  },
+  "važan": {
+   "en": "important",
+   "vocab": "vazno"
+  },
+  "ulaganje": {
+   "en": "investment",
+   "vocab": "ulaganje"
   }
  },
  "glossaryEn": {
@@ -1363,6 +1531,843 @@
       "sigurna",
       "interfon"
      ]
+    }
+   ]
+  },
+  {
+   "id": "b1-45-l11",
+   "title": "At the bank",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "tekući račun",
+       "current account"
+      ],
+      [
+       "stanje",
+       "balance, state"
+      ],
+      [
+       "podizati",
+       "to withdraw, to lift"
+      ],
+      [
+       "uplata",
+       "payment"
+      ],
+      [
+       "isplata",
+       "payout"
+      ],
+      [
+       "prenos",
+       "transfer"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoću da otvorim tekući račun.",
+     "accepted": [
+      "I want to open a current account."
+     ],
+     "distractors": [
+      "can",
+      "park"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koje je stanje na računu?",
+     "translation": "What's the balance on the account?",
+     "answer": "pick",
+     "options": [
+      "Koje je stanje na računu?",
+      "Bio je siromašan, ali srećan.",
+      "Imam samo kovanice."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Retko podižem gotovinu.",
+     "accepted": [
+      "I rarely withdraw cash."
+     ],
+     "distractors": [
+      "yesterday",
+      "hard"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uplata je stigla.",
+     "translation": "The payment has arrived.",
+     "answer": "pick",
+     "options": [
+      "U kojoj valuti plaćate?",
+      "Nakit je u sefu.",
+      "Uplata je stigla."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kada je isplata?",
+     "accepted": [
+      "When's payday?"
+     ],
+     "distractors": [
+      "exchange",
+      "need"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prenos traje jedan dan.",
+     "translation": "The transfer takes one day.",
+     "answer": "pick",
+     "options": [
+      "Prenos traje jedan dan.",
+      "Njima je važan samo profit.",
+      "Retko podižem gotovinu."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću da otvorim tekući račun.",
+     "translation": "I want to open a current account.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What's the balance on the account?",
+     "accepted": [
+      "Koje je stanje na računu?"
+     ],
+     "distractors": [
+      "unapređenje",
+      "banka"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Retko podižem gotovinu.",
+     "translation": "I rarely withdraw cash.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The payment has arrived.",
+     "accepted": [
+      "Uplata je stigla."
+     ],
+     "distractors": [
+      "televizor",
+      "sobu"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kada je isplata?",
+     "translation": "When's payday?",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The transfer takes one day.",
+     "accepted": [
+      "Prenos traje jedan dan."
+     ],
+     "distractors": [
+      "ispitu",
+      "kutiju"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-45-l12",
+   "title": "Money in your pocket",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kovanica",
+       "coin"
+      ],
+      [
+       "valuta",
+       "currency"
+      ],
+      [
+       "devize",
+       "foreign currency"
+      ],
+      [
+       "sef",
+       "safe"
+      ],
+      [
+       "blagajnik",
+       "cashier"
+      ],
+      [
+       "blagajnica",
+       "cashier (woman)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imam samo kovanice.",
+     "accepted": [
+      "I only have coins."
+     ],
+     "distractors": [
+      "goes",
+      "and"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U kojoj valuti plaćate?",
+     "translation": "In which currency are you paying?",
+     "answer": "pick",
+     "options": [
+      "U kojoj valuti plaćate?",
+      "Otplatili smo auto.",
+      "Kada je isplata?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Čuvam devize kod kuće.",
+     "accepted": [
+      "I keep foreign currency at home."
+     ],
+     "distractors": [
+      "today",
+      "some"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nakit je u sefu.",
+     "translation": "The jewellery is in the safe.",
+     "answer": "pick",
+     "options": [
+      "Opet besparica!",
+      "Stan je sigurno ulaganje.",
+      "Nakit je u sefu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Blagajnik broji novac.",
+     "accepted": [
+      "The cashier is counting the money."
+     ],
+     "distractors": [
+      "want",
+      "by"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Blagajnica mi je vratila kusur.",
+     "translation": "The cashier gave me my change.",
+     "answer": "pick",
+     "options": [
+      "Blagajnica mi je vratila kusur.",
+      "Bio je siromašan, ali srećan.",
+      "Uzeli smo zajam za stan."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam samo kovanice.",
+     "translation": "I only have coins.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "In which currency are you paying?",
+     "accepted": [
+      "U kojoj valuti plaćate?"
+     ],
+     "distractors": [
+      "zakasniti",
+      "dostava"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čuvam devize kod kuće.",
+     "translation": "I keep foreign currency at home.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The jewellery is in the safe.",
+     "accepted": [
+      "Nakit je u sefu."
+     ],
+     "distractors": [
+      "verili",
+      "crnu"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Blagajnik broji novac.",
+     "translation": "The cashier is counting the money.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The cashier gave me my change.",
+     "accepted": [
+      "Blagajnica mi je vratila kusur."
+     ],
+     "distractors": [
+      "škola",
+      "gladan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-45-l13",
+   "title": "Save it or spend it",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "štedljiv",
+       "thrifty"
+      ],
+      [
+       "ušteđevina",
+       "savings"
+      ],
+      [
+       "akcija",
+       "special offer, action"
+      ],
+      [
+       "trošak",
+       "expense, cost"
+      ],
+      [
+       "besparica",
+       "lack of money"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moja žena je štedljiva.",
+     "accepted": [
+      "My wife is thrifty."
+     ],
+     "distractors": [
+      "salary's",
+      "paid"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Potrošili smo celu ušteđevinu.",
+     "translation": "We spent all our savings.",
+     "answer": "pick",
+     "options": [
+      "Potrošili smo celu ušteđevinu.",
+      "Uplata je stigla.",
+      "Siromaštvo je veliki problem."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kafa je na akciji.",
+     "accepted": [
+      "Coffee is on special offer."
+     ],
+     "distractors": [
+      "got",
+      "jacket"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je veliki trošak.",
+     "translation": "That's a big expense.",
+     "answer": "pick",
+     "options": [
+      "Moja žena je štedljiva.",
+      "To je veliki trošak.",
+      "Uzeli smo zajam za stan."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Opet besparica!",
+     "accepted": [
+      "Broke again!"
+     ],
+     "distractors": [
+      "idea",
+      "i'm"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja žena je štedljiva.",
+     "translation": "My wife is thrifty.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We spent all our savings.",
+     "accepted": [
+      "Potrošili smo celu ušteđevinu."
+     ],
+     "distractors": [
+      "čašicu",
+      "nož"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kafa je na akciji.",
+     "translation": "Coffee is on special offer.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's a big expense.",
+     "accepted": [
+      "To je veliki trošak."
+     ],
+     "distractors": [
+      "veliku",
+      "promešaj"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Opet besparica!",
+     "translation": "Broke again!",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-45-l14",
+   "title": "Loans",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zajam",
+       "loan"
+      ],
+      [
+       "zadužiti se",
+       "to get into debt"
+      ],
+      [
+       "otplatiti",
+       "to pay off"
+      ],
+      [
+       "otplata",
+       "repayment"
+      ],
+      [
+       "hipoteka",
+       "mortgage"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Uzeli smo zajam za stan.",
+     "accepted": [
+      "We took out a loan for the flat."
+     ],
+     "distractors": [
+      "open",
+      "instalments"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne želim da se zadužim.",
+     "translation": "I don't want to get into debt.",
+     "answer": "pick",
+     "options": [
+      "Ne želim da se zadužim.",
+      "Kada je isplata?",
+      "Blagajnica mi je vratila kusur."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Otplatili smo auto.",
+     "accepted": [
+      "We've paid off the car."
+     ],
+     "distractors": [
+      "save",
+      "money"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Otplata traje deset godina.",
+     "translation": "The repayment takes ten years.",
+     "answer": "pick",
+     "options": [
+      "Nakit je u sefu.",
+      "Opet besparica!",
+      "Otplata traje deset godina."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kuća je pod hipotekom.",
+     "accepted": [
+      "The house is mortgaged."
+     ],
+     "distractors": [
+      "time",
+      "number"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uzeli smo zajam za stan.",
+     "translation": "We took out a loan for the flat.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't want to get into debt.",
+     "accepted": [
+      "Ne želim da se zadužim."
+     ],
+     "distractors": [
+      "četvrtina",
+      "mrzi"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Otplatili smo auto.",
+     "translation": "We've paid off the car.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The repayment takes ten years.",
+     "accepted": [
+      "Otplata traje deset godina."
+     ],
+     "distractors": [
+      "pritisak",
+      "ta"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kuća je pod hipotekom.",
+     "translation": "The house is mortgaged.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-45-l15",
+   "title": "Rich and poor",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "siromašan",
+       "poor"
+      ],
+      [
+       "siromaštvo",
+       "poverty"
+      ],
+      [
+       "bogataš",
+       "rich man"
+      ],
+      [
+       "profit",
+       "profit"
+      ],
+      [
+       "ulaganje",
+       "investment"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Bio je siromašan, ali srećan.",
+     "accepted": [
+      "He was poor but happy."
+     ],
+     "distractors": [
+      "dinars",
+      "when"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Siromaštvo je veliki problem.",
+     "translation": "Poverty is a big problem.",
+     "answer": "pick",
+     "options": [
+      "Kuća je pod hipotekom.",
+      "Blagajnica mi je vratila kusur.",
+      "Siromaštvo je veliki problem."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Udala se za bogataša.",
+     "accepted": [
+      "She married a rich man."
+     ],
+     "distractors": [
+      "january",
+      "milk's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Njima je važan samo profit.",
+     "translation": "They only care about profit.",
+     "answer": "pick",
+     "options": [
+      "Kada je isplata?",
+      "Stan je sigurno ulaganje.",
+      "Njima je važan samo profit."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Stan je sigurno ulaganje.",
+     "accepted": [
+      "A flat is a safe investment."
+     ],
+     "distractors": [
+      "of",
+      "withdraw"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bio je siromašan, ali srećan.",
+     "translation": "He was poor but happy.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Poverty is a big problem.",
+     "accepted": [
+      "Siromaštvo je veliki problem."
+     ],
+     "distractors": [
+      "kokoške",
+      "prvo"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Udala se za bogataša.",
+     "translation": "She married a rich man.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They only care about profit.",
+     "accepted": [
+      "Njima je važan samo profit."
+     ],
+     "distractors": [
+      "nađe",
+      "jutro"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stan je sigurno ulaganje.",
+     "translation": "A flat is a safe investment.",
+     "answer": "type"
     }
    ]
   },

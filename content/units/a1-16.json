@@ -159,6 +159,34 @@
   },
   "zašto ne": {
    "en": "why not"
+  },
+  "makijato": {
+   "en": "macchiato",
+   "vocab": "makijato"
+  },
+  "čaj od nane": {
+   "en": "mint tea",
+   "vocab": "caj-od-nane"
+  },
+  "topla čokolada": {
+   "en": "hot chocolate",
+   "vocab": "topla-cokolada"
+  },
+  "pepeljara": {
+   "en": "ashtray",
+   "vocab": "pepeljara"
+  },
+  "pepeljaru": {
+   "en": "ashtray (as object)",
+   "vocab": "pepeljara"
+  },
+  "šank": {
+   "en": "bar, counter",
+   "vocab": "sank"
+  },
+  "za šankom": {
+   "en": "at the bar",
+   "vocab": "sank"
   }
  },
  "glossaryEn": {
@@ -677,7 +705,7 @@
      ],
      "distractors": [
       "stranac",
-      "beograd"
+      "Beograd"
      ],
      "grammar": "ordering"
     },
@@ -1488,7 +1516,7 @@
      ],
      "distractors": [
       "nastavnica",
-      "tara"
+      "Tara"
      ]
     },
     {
@@ -1532,6 +1560,163 @@
      "type": "listen",
      "text": "Kafa je za nju.",
      "translation": "The coffee is for her.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a1-16-l11",
+   "title": "At the bar",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "makijato",
+       "macchiato"
+      ],
+      [
+       "čaj od nane",
+       "mint tea"
+      ],
+      [
+       "topla čokolada",
+       "hot chocolate"
+      ],
+      [
+       "pepeljara",
+       "ashtray"
+      ],
+      [
+       "šank",
+       "bar, counter"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ja ću jedan makijato.",
+     "accepted": [
+      "I'll have a macchiato."
+     ],
+     "distractors": [
+      "all",
+      "what"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Za mene čaj od nane, molim.",
+     "translation": "Mint tea for me, please.",
+     "answer": "pick",
+     "options": [
+      "Za mene čaj od nane, molim.",
+      "Izvinite, imate li pepeljaru?",
+      "Može jedna topla čokolada?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Može jedna topla čokolada?",
+     "accepted": [
+      "Can I have a hot chocolate?",
+      "A hot chocolate, please?"
+     ],
+     "distractors": [
+      "young",
+      "this"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izvinite, imate li pepeljaru?",
+     "translation": "Excuse me, do you have an ashtray?",
+     "answer": "pick",
+     "options": [
+      "Ja ću jedan makijato.",
+      "Za mene čaj od nane, molim.",
+      "Izvinite, imate li pepeljaru?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Una je za šankom.",
+     "accepted": [
+      "Una is at the bar.",
+      "Una's at the bar."
+     ],
+     "distractors": [
+      "juice",
+      "sparkling"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ja ću jedan makijato.",
+     "translation": "I'll have a macchiato.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Mint tea for me, please.",
+     "accepted": [
+      "Za mene čaj od nane, molim."
+     ],
+     "distractors": [
+      "jedanaest",
+      "mali"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Može jedna topla čokolada?",
+     "translation": "Can I have a hot chocolate?",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Excuse me, do you have an ashtray?",
+     "accepted": [
+      "Izvinite, imate li pepeljaru?"
+     ],
+     "distractors": [
+      "nešto",
+      "čovek"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Una je za šankom.",
+     "translation": "Una is at the bar.",
      "answer": "type"
     }
    ]

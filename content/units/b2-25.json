@@ -169,6 +169,54 @@
   "poneseš": {
    "en": "(that) you bring along",
    "vocab": "poneti"
+  },
+  "glasnije": {
+   "en": "louder",
+   "vocab": "glasnije"
+  },
+  "mumlati": {
+   "en": "to mumble",
+   "vocab": "mumlati"
+  },
+  "mumlaj": {
+   "en": "mumble",
+   "vocab": "mumlati"
+  },
+  "šaptati": {
+   "en": "to whisper",
+   "vocab": "saptati"
+  },
+  "vikanje": {
+   "en": "shouting",
+   "vocab": "vikanje"
+  },
+  "vikanja": {
+   "en": "of shouting",
+   "vocab": "vikanje"
+  },
+  "akcenat": {
+   "en": "accent",
+   "vocab": "akcenat"
+  },
+  "sladak": {
+   "en": "sweet, cute",
+   "vocab": "slatko"
+  },
+  "izgovoriti": {
+   "en": "to pronounce",
+   "vocab": "izgovoriti"
+  },
+  "izgovorim": {
+   "en": "I pronounce",
+   "vocab": "izgovoriti"
+  },
+  "izgovarati": {
+   "en": "to pronounce (usually)",
+   "vocab": "izgovarati"
+  },
+  "izgovara": {
+   "en": "pronounces, is pronounced (with “se”)",
+   "vocab": "izgovarati"
   }
  },
  "glossaryEn": {
@@ -1603,6 +1651,233 @@
      "type": "listen",
      "text": "Hoćeš li to da ponoviš?",
      "translation": "Do you want to repeat that?",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-25-l11",
+   "title": "Speak up!",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "glasnije",
+       "louder"
+      ],
+      [
+       "mumlati",
+       "to mumble"
+      ],
+      [
+       "šaptati",
+       "to whisper"
+      ],
+      [
+       "vikanje",
+       "shouting"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Možeš li malo glasnije?",
+     "accepted": [
+      "Can you speak a bit louder?"
+     ],
+     "distractors": [
+      "eggs",
+      "more"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne mumlaj, ne čujem te!",
+     "translation": "Don't mumble, I can't hear you!",
+     "answer": "pick",
+     "options": [
+      "Kako se ovo izgovara?",
+      "Ne mogu to da izgovorim.",
+      "Ne mumlaj, ne čujem te!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemojte šaptati, čujem vas!",
+     "accepted": [
+      "Don't whisper, I can hear you!"
+     ],
+     "distractors": [
+      "accent",
+      "bye"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dosta vikanja!",
+     "translation": "Enough shouting!",
+     "answer": "pick",
+     "options": [
+      "Dosta vikanja!",
+      "Možeš li malo glasnije?",
+      "Kako se ovo izgovara?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možeš li malo glasnije?",
+     "translation": "Can you speak a bit louder?",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Don't mumble, I can't hear you!",
+     "accepted": [
+      "Ne mumlaj, ne čujem te!"
+     ],
+     "distractors": [
+      "strana",
+      "skuplji"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemojte šaptati, čujem vas!",
+     "translation": "Don't whisper, I can hear you!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Enough shouting!",
+     "accepted": [
+      "Dosta vikanja!"
+     ],
+     "distractors": [
+      "sele",
+      "gradić"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-25-l12",
+   "title": "Say it right",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "akcenat",
+       "accent"
+      ],
+      [
+       "izgovoriti",
+       "to pronounce"
+      ],
+      [
+       "izgovarati",
+       "to pronounce (usually)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imaš sladak akcenat.",
+     "accepted": [
+      "You have a cute accent."
+     ],
+     "distractors": [
+      "repeat",
+      "children"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne mogu to da izgovorim.",
+     "translation": "I can't pronounce that.",
+     "answer": "pick",
+     "options": [
+      "Ne mumlaj, ne čujem te!",
+      "Ne mogu to da izgovorim.",
+      "Možeš li malo glasnije?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kako se ovo izgovara?",
+     "accepted": [
+      "How do you pronounce this?"
+     ],
+     "distractors": [
+      "too",
+      "track"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaš sladak akcenat.",
+     "translation": "You have a cute accent.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I can't pronounce that.",
+     "accepted": [
+      "Ne mogu to da izgovorim."
+     ],
+     "distractors": [
+      "zalepio",
+      "pomagao"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kako se ovo izgovara?",
+     "translation": "How do you pronounce this?",
      "answer": "type"
     }
    ]

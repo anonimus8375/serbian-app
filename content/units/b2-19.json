@@ -187,6 +187,62 @@
   "uvredite": {
    "en": "(that) you offend (Vi, plural)",
    "vocab": "uvrediti"
+  },
+  "taktičan": {
+   "en": "tactful",
+   "vocab": "taktican"
+  },
+  "netaktičan": {
+   "en": "tactless",
+   "vocab": "netaktican"
+  },
+  "netaktično": {
+   "en": "tactless (neuter)",
+   "vocab": "netaktican"
+  },
+  "obziran": {
+   "en": "considerate",
+   "vocab": "obziran"
+  },
+  "bezobziran": {
+   "en": "inconsiderate",
+   "vocab": "bezobziran"
+  },
+  "laskati": {
+   "en": "to flatter",
+   "vocab": "laskati"
+  },
+  "laskaš": {
+   "en": "you flatter",
+   "vocab": "laskati"
+  },
+  "ulepšavati": {
+   "en": "to embellish",
+   "vocab": "ulepsavati"
+  },
+  "ulepšavaš": {
+   "en": "you embellish",
+   "vocab": "ulepsavati"
+  },
+  "kroj": {
+   "en": "cut (of clothes)",
+   "vocab": "kroj"
+  },
+  "suziti": {
+   "en": "to take in, to narrow",
+   "vocab": "suziti"
+  },
+  "suzite": {
+   "en": "you take in",
+   "vocab": "suziti"
+  },
+  "skratiti": {
+   "en": "to shorten",
+   "vocab": "skratiti"
+  },
+  "skratim": {
+   "en": "I shorten",
+   "vocab": "skratiti"
   }
  },
  "glossaryEn": {
@@ -1547,6 +1603,290 @@
       "Da Vam kažem iskreno, ne znam.",
       "Suknja mi je mala."
      ]
+    }
+   ]
+  },
+  {
+   "id": "b2-19-l11",
+   "title": "Tact",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "taktičan",
+       "tactful"
+      ],
+      [
+       "netaktičan",
+       "tactless"
+      ],
+      [
+       "obziran",
+       "considerate"
+      ],
+      [
+       "bezobziran",
+       "inconsiderate"
+      ],
+      [
+       "laskati",
+       "to flatter"
+      ],
+      [
+       "ulepšavati",
+       "to embellish"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Budi taktičan, molim te.",
+     "accepted": [
+      "Be tactful, please."
+     ],
+     "distractors": [
+      "film",
+      "time"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To pitanje je bilo netaktično.",
+     "translation": "That question was tactless.",
+     "answer": "pick",
+     "options": [
+      "Ti mi laskaš!",
+      "Možete li da suzite pantalone?",
+      "To pitanje je bilo netaktično."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "On je pažljiv i obziran.",
+     "accepted": [
+      "He's attentive and considerate."
+     ],
+     "distractors": [
+      "above",
+      "bag's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kako možeš da budeš tako bezobziran?",
+     "translation": "How can you be so inconsiderate?",
+     "answer": "pick",
+     "options": [
+      "Kaput ima lep kroj.",
+      "On je pažljiv i obziran.",
+      "Kako možeš da budeš tako bezobziran?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ti mi laskaš!",
+     "accepted": [
+      "You're flattering me!"
+     ],
+     "distractors": [
+      "know",
+      "eyes"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemoj da ulepšavaš istinu.",
+     "translation": "Don't embellish the truth.",
+     "answer": "pick",
+     "options": [
+      "Kaput ima lep kroj.",
+      "Nemoj da ulepšavaš istinu.",
+      "Možete li da suzite pantalone?"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Budi taktičan, molim te.",
+     "translation": "Be tactful, please.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That question was tactless.",
+     "accepted": [
+      "To pitanje je bilo netaktično."
+     ],
+     "distractors": [
+      "probudio",
+      "uđite"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "On je pažljiv i obziran.",
+     "translation": "He's attentive and considerate.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "How can you be so inconsiderate?",
+     "accepted": [
+      "Kako možeš da budeš tako bezobziran?"
+     ],
+     "distractors": [
+      "visoki",
+      "težak"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ti mi laskaš!",
+     "translation": "You're flattering me!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Don't embellish the truth.",
+     "accepted": [
+      "Nemoj da ulepšavaš istinu."
+     ],
+     "distractors": [
+      "preterao",
+      "blata"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-19-l12",
+   "title": "At the tailor's",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kroj",
+       "cut (of clothes)"
+      ],
+      [
+       "suziti",
+       "to take in, to narrow"
+      ],
+      [
+       "skratiti",
+       "to shorten"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kaput ima lep kroj.",
+     "accepted": [
+      "The coat has a nice cut."
+     ],
+     "distractors": [
+      "haircut",
+      "don't"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možete li da suzite pantalone?",
+     "translation": "Can you take the trousers in?",
+     "answer": "pick",
+     "options": [
+      "Ti mi laskaš!",
+      "Možete li da suzite pantalone?",
+      "Budi taktičan, molim te."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Treba da skratim haljinu.",
+     "accepted": [
+      "I need to shorten the dress."
+     ],
+     "distractors": [
+      "really",
+      "thanks"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kaput ima lep kroj.",
+     "translation": "The coat has a nice cut.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Can you take the trousers in?",
+     "accepted": [
+      "Možete li da suzite pantalone?"
+     ],
+     "distractors": [
+      "veza",
+      "donekle"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba da skratim haljinu.",
+     "translation": "I need to shorten the dress.",
+     "answer": "type"
     }
    ]
   },

@@ -106,6 +106,94 @@
   },
   "pokupiš": {
    "en": "(that) you pick up"
+  },
+  "pošiljka": {
+   "en": "shipment, parcel",
+   "vocab": "posiljka"
+  },
+  "dostavljač": {
+   "en": "delivery man",
+   "vocab": "dostavljac"
+  },
+  "pred vratima": {
+   "en": "at the door",
+   "vocab": "pred-vratima"
+  },
+  "vratima": {
+   "en": "door (location): na vratima",
+   "vocab": "vrata"
+  },
+  "pošiljalac": {
+   "en": "sender",
+   "vocab": "posiljalac"
+  },
+  "primalac": {
+   "en": "recipient",
+   "vocab": "primalac"
+  },
+  "primaoca": {
+   "en": "of the recipient",
+   "vocab": "primalac"
+  },
+  "preporučeno": {
+   "en": "by registered post",
+   "vocab": "preporuceno"
+  },
+  "šaljem": {
+   "en": "I send",
+   "vocab": "slati"
+  },
+  "preuzeti": {
+   "en": "to collect, to take over",
+   "vocab": "preuzeti"
+  },
+  "preuzmem": {
+   "en": "I collect",
+   "vocab": "preuzeti"
+  },
+  "pošiljku": {
+   "en": "parcel (as object)",
+   "vocab": "posiljka"
+  },
+  "prebaciti": {
+   "en": "to give a lift, to transfer",
+   "vocab": "prebaciti"
+  },
+  "prebaciš": {
+   "en": "you give a lift",
+   "vocab": "prebaciti"
+  },
+  "prevoziti": {
+   "en": "to transport",
+   "vocab": "prevoziti"
+  },
+  "prevozimo": {
+   "en": "we transport",
+   "vocab": "prevoziti"
+  },
+  "prikolica": {
+   "en": "trailer",
+   "vocab": "prikolica"
+  },
+  "teret": {
+   "en": "load, burden",
+   "vocab": "teret"
+  },
+  "gurati": {
+   "en": "to push",
+   "vocab": "gurati"
+  },
+  "guraš": {
+   "en": "you push",
+   "vocab": "gurati"
+  },
+  "vući": {
+   "en": "to pull, to drag",
+   "vocab": "vuci"
+  },
+  "vučem": {
+   "en": "I pull",
+   "vocab": "vuci"
   }
  },
  "glossaryEn": {
@@ -1401,6 +1489,378 @@
       "Jelena je donela vino.",
       "Ko je odneo moj ranac?",
       "Doneću ti kafu."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-09-l11",
+   "title": "Parcels",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pošiljka",
+       "shipment, parcel"
+      ],
+      [
+       "dostavljač",
+       "delivery man"
+      ],
+      [
+       "pošiljalac",
+       "sender"
+      ],
+      [
+       "primalac",
+       "recipient"
+      ],
+      [
+       "preporučeno",
+       "by registered post"
+      ],
+      [
+       "preuzeti",
+       "to collect, to take over"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Vaša pošiljka je stigla.",
+     "accepted": [
+      "Your parcel has arrived."
+     ],
+     "distractors": [
+      "granny",
+      "don't"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dostavljač je pred vratima.",
+     "translation": "The delivery man is at the door.",
+     "answer": "pick",
+     "options": [
+      "Dostavljač je pred vratima.",
+      "Vaša pošiljka je stigla.",
+      "Nemoj da me guraš!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ko je pošiljalac?",
+     "accepted": [
+      "Who's the sender?"
+     ],
+     "distractors": [
+      "everything",
+      "pick"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovde piše ime primaoca.",
+     "translation": "The recipient's name is written here.",
+     "answer": "pick",
+     "options": [
+      "Dostavljač je pred vratima.",
+      "Ovo šaljem preporučeno.",
+      "Ovde piše ime primaoca."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo šaljem preporučeno.",
+     "accepted": [
+      "I'm sending this by registered post."
+     ],
+     "distractors": [
+      "her",
+      "dropped"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde mogu da preuzmem pošiljku?",
+     "translation": "Where can I collect the parcel?",
+     "answer": "pick",
+     "options": [
+      "Gde mogu da preuzmem pošiljku?",
+      "Možeš li da me prebaciš do kuće?",
+      "Dostavljač je pred vratima."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vaša pošiljka je stigla.",
+     "translation": "Your parcel has arrived.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The delivery man is at the door.",
+     "accepted": [
+      "Dostavljač je pred vratima."
+     ],
+     "distractors": [
+      "muzikom",
+      "idete"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je pošiljalac?",
+     "translation": "Who's the sender?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The recipient's name is written here.",
+     "accepted": [
+      "Ovde piše ime primaoca."
+     ],
+     "distractors": [
+      "vraćaš",
+      "krompira"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo šaljem preporučeno.",
+     "translation": "I'm sending this by registered post.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Where can I collect the parcel?",
+     "accepted": [
+      "Gde mogu da preuzmem pošiljku?"
+     ],
+     "distractors": [
+      "šest",
+      "pogled"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-09-l12",
+   "title": "Carry, push, pull",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "prebaciti",
+       "to give a lift, to transfer"
+      ],
+      [
+       "prevoziti",
+       "to transport"
+      ],
+      [
+       "prikolica",
+       "trailer"
+      ],
+      [
+       "teret",
+       "load, burden"
+      ],
+      [
+       "gurati",
+       "to push"
+      ],
+      [
+       "vući",
+       "to pull, to drag"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Možeš li da me prebaciš do kuće?",
+     "accepted": [
+      "Can you give me a lift home?"
+     ],
+     "distractors": [
+      "that",
+      "cakes"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mi prevozimo stvari iz Italije.",
+     "translation": "We transport things from Italy.",
+     "answer": "pick",
+     "options": [
+      "Dostavljač je pred vratima.",
+      "Ovde piše ime primaoca.",
+      "Mi prevozimo stvari iz Italije."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Treba nam prikolica.",
+     "accepted": [
+      "We need a trailer."
+     ],
+     "distractors": [
+      "home",
+      "brought"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je veliki teret.",
+     "translation": "That's a big load.",
+     "answer": "pick",
+     "options": [
+      "Ko je pošiljalac?",
+      "To je veliki teret.",
+      "Gde mogu da preuzmem pošiljku?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemoj da me guraš!",
+     "accepted": [
+      "Don't push me!"
+     ],
+     "distractors": [
+      "give",
+      "flowers"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vučem ovaj kofer ceo dan.",
+     "translation": "I've been dragging this suitcase all day.",
+     "answer": "pick",
+     "options": [
+      "Vaša pošiljka je stigla.",
+      "Vučem ovaj kofer ceo dan.",
+      "Nemoj da me guraš!"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možeš li da me prebaciš do kuće?",
+     "translation": "Can you give me a lift home?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We transport things from Italy.",
+     "accepted": [
+      "Mi prevozimo stvari iz Italije."
+     ],
+     "distractors": [
+      "noga",
+      "jedemo"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba nam prikolica.",
+     "translation": "We need a trailer.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's a big load.",
+     "accepted": [
+      "To je veliki teret."
+     ],
+     "distractors": [
+      "bila",
+      "crveni"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemoj da me guraš!",
+     "translation": "Don't push me!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I've been dragging this suitcase all day.",
+     "accepted": [
+      "Vučem ovaj kofer ceo dan."
+     ],
+     "distractors": [
+      "para",
+      "svakako"
      ]
     }
    ]

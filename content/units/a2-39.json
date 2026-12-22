@@ -106,6 +106,86 @@
   },
   "ove": {
    "en": "this (feminine, after sećaš se: ove plaže)"
+  },
+  "brinuti se": {
+   "en": "to worry",
+   "vocab": "brinuti-se"
+  },
+  "brine": {
+   "en": "worries (with “se”)",
+   "vocab": "brinuti-se"
+  },
+  "opustiti se": {
+   "en": "to relax",
+   "vocab": "opustiti-se"
+  },
+  "opusti": {
+   "en": "relax (with “se”)",
+   "vocab": "opustiti-se"
+  },
+  "odmoriti se": {
+   "en": "to have a rest",
+   "vocab": "odmoriti-se"
+  },
+  "se odmorim": {
+   "en": "I have a rest",
+   "vocab": "odmoriti-se"
+  },
+  "umarati se": {
+   "en": "to get tired",
+   "vocab": "umarati-se"
+  },
+  "umaram": {
+   "en": "I get tired (with “se”)",
+   "vocab": "umarati-se"
+  },
+  "plašiti se": {
+   "en": "to be afraid",
+   "vocab": "plasiti-se"
+  },
+  "plašim": {
+   "en": "I'm afraid (with “se”)",
+   "vocab": "plasiti-se"
+  },
+  "uplašiti se": {
+   "en": "to get scared",
+   "vocab": "uplasiti-se"
+  },
+  "uplašila": {
+   "en": "got scared (woman, with “se”)",
+   "vocab": "uplasiti-se"
+  },
+  "žaliti": {
+   "en": "to regret",
+   "vocab": "zaliti"
+  },
+  "žalim": {
+   "en": "I regret",
+   "vocab": "zaliti"
+  },
+  "odlučivati": {
+   "en": "to decide",
+   "vocab": "odlucivati"
+  },
+  "odlučuješ": {
+   "en": "you decide",
+   "vocab": "odlucivati"
+  },
+  "kladiti se": {
+   "en": "to bet",
+   "vocab": "kladiti-se"
+  },
+  "kladim": {
+   "en": "I bet (with “se”)",
+   "vocab": "kladiti-se"
+  },
+  "opklada": {
+   "en": "bet",
+   "vocab": "opklada"
+  },
+  "opkladu": {
+   "en": "bet (as object)",
+   "vocab": "opklada"
   }
  },
  "glossaryEn": {
@@ -1267,6 +1347,321 @@
    ]
   },
   {
+   "id": "a2-39-l10",
+   "title": "Worry and relax",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "brinuti se",
+       "to worry"
+      ],
+      [
+       "opustiti se",
+       "to relax"
+      ],
+      [
+       "odmoriti se",
+       "to have a rest"
+      ],
+      [
+       "umarati se",
+       "to get tired"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Baba se uvek brine.",
+     "accepted": [
+      "Grandma always worries."
+     ],
+     "distractors": [
+      "every",
+      "didn't"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Opusti se, imamo vremena.",
+     "translation": "Relax, we have time.",
+     "answer": "pick",
+     "options": [
+      "Zašto uvek ti odlučuješ?",
+      "Opusti se, imamo vremena.",
+      "Ne žalim ni zbog čega."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoću da se odmorim.",
+     "accepted": [
+      "I want to have a rest."
+     ],
+     "distractors": [
+      "bora",
+      "funny"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Brzo se umaram.",
+     "translation": "I get tired quickly.",
+     "answer": "pick",
+     "options": [
+      "Zašto uvek ti odlučuješ?",
+      "Brzo se umaram.",
+      "Izgubio si opkladu!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Baba se uvek brine.",
+     "translation": "Grandma always worries.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Relax, we have time.",
+     "accepted": [
+      "Opusti se, imamo vremena."
+     ],
+     "distractors": [
+      "odgovara",
+      "vrata"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću da se odmorim.",
+     "translation": "I want to have a rest.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I get tired quickly.",
+     "accepted": [
+      "Brzo se umaram."
+     ],
+     "distractors": [
+      "plivam",
+      "slobodno"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-39-l11",
+   "title": "Scared, sorry, sure",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "plašiti se",
+       "to be afraid"
+      ],
+      [
+       "uplašiti se",
+       "to get scared"
+      ],
+      [
+       "žaliti",
+       "to regret"
+      ],
+      [
+       "odlučivati",
+       "to decide"
+      ],
+      [
+       "kladiti se",
+       "to bet"
+      ],
+      [
+       "opklada",
+       "bet"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne plašim se pasa.",
+     "accepted": [
+      "I'm not afraid of dogs."
+     ],
+     "distractors": [
+      "getting",
+      "going"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mačka se uplašila psa.",
+     "translation": "The cat got scared of the dog.",
+     "answer": "pick",
+     "options": [
+      "Ne žalim ni zbog čega.",
+      "Mačka se uplašila psa.",
+      "Kladim se da ne znaš."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne žalim ni zbog čega.",
+     "accepted": [
+      "I don't regret anything."
+     ],
+     "distractors": [
+      "an",
+      "dogs"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zašto uvek ti odlučuješ?",
+     "translation": "Why do you always decide?",
+     "answer": "pick",
+     "options": [
+      "Mačka se uplašila psa.",
+      "Zašto uvek ti odlučuješ?",
+      "Opusti se, imamo vremena."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kladim se da ne znaš.",
+     "accepted": [
+      "I bet you don't know."
+     ],
+     "distractors": [
+      "hoped",
+      "hard"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izgubio si opkladu!",
+     "translation": "You lost the bet!",
+     "answer": "pick",
+     "options": [
+      "Izgubio si opkladu!",
+      "Brzo se umaram.",
+      "Ne plašim se pasa."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne plašim se pasa.",
+     "translation": "I'm not afraid of dogs.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The cat got scared of the dog.",
+     "accepted": [
+      "Mačka se uplašila psa."
+     ],
+     "distractors": [
+      "ponedeljkom",
+      "dan"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne žalim ni zbog čega.",
+     "translation": "I don't regret anything.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Why do you always decide?",
+     "accepted": [
+      "Zašto uvek ti odlučuješ?"
+     ],
+     "distractors": [
+      "jeo",
+      "septembar"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kladim se da ne znaš.",
+     "translation": "I bet you don't know.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You lost the bet!",
+     "accepted": [
+      "Izgubio si opkladu!"
+     ],
+     "distractors": [
+      "šunka",
+      "drugog"
+     ]
+    }
+   ]
+  },
+  {
    "id": "a2-39-l7",
    "title": "Your turn: old memories",
    "kind": "your-turn",
@@ -1395,7 +1790,7 @@
       "Nadam se da je bolje."
      ],
      "distractors": [
-      "italije",
+      "Italije",
       "sudove"
      ]
     },

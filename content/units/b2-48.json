@@ -242,6 +242,98 @@
   "gitare": {
    "en": "guitar (genitive); guitars",
    "vocab": "gitara"
+  },
+  "maternji jezik": {
+   "en": "mother tongue",
+   "vocab": "maternji-jezik"
+  },
+  "strani jezik": {
+   "en": "foreign language",
+   "vocab": "strani-jezik"
+  },
+  "izražavati se": {
+   "en": "to express oneself",
+   "vocab": "izrazavati-se"
+  },
+  "izražavaš": {
+   "en": "you express yourself (with “se”)",
+   "vocab": "izrazavati-se"
+  },
+  "izraziti": {
+   "en": "to express",
+   "vocab": "izraziti"
+  },
+  "izrazim": {
+   "en": "I express",
+   "vocab": "izraziti"
+  },
+  "sporazumevati se": {
+   "en": "to communicate",
+   "vocab": "sporazumevati-se"
+  },
+  "sporazumevamo": {
+   "en": "we communicate (with “se”)",
+   "vocab": "sporazumevati-se"
+  },
+  "glagol": {
+   "en": "verb",
+   "vocab": "glagol"
+  },
+  "imenica": {
+   "en": "noun",
+   "vocab": "imenica"
+  },
+  "pridev": {
+   "en": "adjective",
+   "vocab": "pridev"
+  },
+  "imenice": {
+   "en": "of the noun",
+   "vocab": "pridev"
+  },
+  "zamenica": {
+   "en": "pronoun",
+   "vocab": "zamenica"
+  },
+  "pravopis": {
+   "en": "spelling, orthography",
+   "vocab": "pravopis"
+  },
+  "lak": {
+   "en": "easy",
+   "vocab": "lako"
+  },
+  "komunikacija": {
+   "en": "communication",
+   "vocab": "komunikacija"
+  },
+  "razumevanje": {
+   "en": "understanding",
+   "vocab": "razumevanje"
+  },
+  "na razumevanju": {
+   "en": "for your understanding",
+   "vocab": "razumevanje"
+  },
+  "nerazumevanje": {
+   "en": "misunderstanding, lack of understanding",
+   "vocab": "nerazumevanje"
+  },
+  "nerazumevanja": {
+   "en": "of misunderstanding",
+   "vocab": "nerazumevanje"
+  },
+  "susresti": {
+   "en": "to meet, to run into",
+   "vocab": "susresti"
+  },
+  "susreli": {
+   "en": "met (plural)",
+   "vocab": "susresti"
+  },
+  "zbogom": {
+   "en": "farewell",
+   "vocab": "zbogom"
   }
  },
  "glossaryEn": {
@@ -1370,7 +1462,7 @@
      ],
      "distractors": [
       "blizanci",
-      "uninim"
+      "Uninim"
      ],
      "grammar": "after-b2"
     },
@@ -2073,6 +2165,471 @@
    ]
   },
   {
+   "id": "b2-48-l12",
+   "title": "Languages",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "maternji jezik",
+       "mother tongue"
+      ],
+      [
+       "strani jezik",
+       "foreign language"
+      ],
+      [
+       "izražavati se",
+       "to express oneself"
+      ],
+      [
+       "izraziti",
+       "to express"
+      ],
+      [
+       "sporazumevati se",
+       "to communicate"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koji ti je maternji jezik?",
+     "accepted": [
+      "What's your mother tongue?"
+     ],
+     "distractors": [
+      "pie's",
+      "new"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Srpski mi je treći strani jezik.",
+     "translation": "Serbian is my third foreign language.",
+     "answer": "pick",
+     "options": [
+      "Hvala na razumevanju.",
+      "Kako se menja ovaj glagol?",
+      "Srpski mi je treći strani jezik."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Lepo se izražavaš.",
+     "accepted": [
+      "You express yourself well."
+     ],
+     "distractors": [
+      "moment",
+      "charger"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne znam kako to da izrazim.",
+     "translation": "I don't know how to express that.",
+     "answer": "pick",
+     "options": [
+      "Ne znam kako to da izrazim.",
+      "Komunikacija je najvažnija.",
+      "Susreli smo se slučajno."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sporazumevamo se bez problema.",
+     "accepted": [
+      "We communicate without any problem."
+     ],
+     "distractors": [
+      "what's",
+      "language"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koji ti je maternji jezik?",
+     "translation": "What's your mother tongue?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Serbian is my third foreign language.",
+     "accepted": [
+      "Srpski mi je treći strani jezik."
+     ],
+     "distractors": [
+      "sigurnost",
+      "radila"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Lepo se izražavaš.",
+     "translation": "You express yourself well.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't know how to express that.",
+     "accepted": [
+      "Ne znam kako to da izrazim."
+     ],
+     "distractors": [
+      "ćutao",
+      "rezultate"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sporazumevamo se bez problema.",
+     "translation": "We communicate without any problem.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-48-l13",
+   "title": "Grammar words",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "glagol",
+       "verb"
+      ],
+      [
+       "imenica",
+       "noun"
+      ],
+      [
+       "pridev",
+       "adjective"
+      ],
+      [
+       "zamenica",
+       "pronoun"
+      ],
+      [
+       "pravopis",
+       "spelling, orthography"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kako se menja ovaj glagol?",
+     "accepted": [
+      "How does this verb change?"
+     ],
+     "distractors": [
+      "songs",
+      "love"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koja je ovo imenica?",
+     "translation": "Which noun is this?",
+     "answer": "pick",
+     "options": [
+      "Hvala na razumevanju.",
+      "Koja je ovo imenica?",
+      "Bilo je malo nerazumevanja."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pridev ide pre imenice.",
+     "accepted": [
+      "The adjective goes before the noun."
+     ],
+     "distractors": [
+      "vesna",
+      "guests"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "“Ja” je zamenica.",
+     "translation": "“Ja” is a pronoun.",
+     "answer": "pick",
+     "options": [
+      "Koja je ovo imenica?",
+      "Hvala na razumevanju.",
+      "“Ja” je zamenica."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Srpski pravopis je lak.",
+     "accepted": [
+      "Serbian spelling is easy."
+     ],
+     "distractors": [
+      "city",
+      "i've"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kako se menja ovaj glagol?",
+     "translation": "How does this verb change?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Which noun is this?",
+     "accepted": [
+      "Koja je ovo imenica?"
+     ],
+     "distractors": [
+      "zagrlio",
+      "istorija"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pridev ide pre imenice.",
+     "translation": "The adjective goes before the noun.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "“Ja” is a pronoun.",
+     "accepted": [
+      "“Ja” je zamenica."
+     ],
+     "distractors": [
+      "omiljena",
+      "gubi"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Srpski pravopis je lak.",
+     "translation": "Serbian spelling is easy.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-48-l14",
+   "title": "Understanding each other",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "komunikacija",
+       "communication"
+      ],
+      [
+       "razumevanje",
+       "understanding"
+      ],
+      [
+       "nerazumevanje",
+       "misunderstanding, lack of understanding"
+      ],
+      [
+       "susresti",
+       "to meet, to run into"
+      ],
+      [
+       "zbogom",
+       "farewell"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Komunikacija je najvažnija.",
+     "accepted": [
+      "Communication is the most important thing."
+     ],
+     "distractors": [
+      "at",
+      "other"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hvala na razumevanju.",
+     "translation": "Thank you for your understanding.",
+     "answer": "pick",
+     "options": [
+      "Kako se menja ovaj glagol?",
+      "Koji ti je maternji jezik?",
+      "Hvala na razumevanju."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Bilo je malo nerazumevanja.",
+     "accepted": [
+      "There was a bit of a misunderstanding."
+     ],
+     "distractors": [
+      "you've",
+      "without"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Susreli smo se slučajno.",
+     "translation": "We met by chance.",
+     "answer": "pick",
+     "options": [
+      "Susreli smo se slučajno.",
+      "Srpski mi je treći strani jezik.",
+      "Pridev ide pre imenice."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nije zbogom, nego doviđenja!",
+     "accepted": [
+      "It's not farewell, it's goodbye!"
+     ],
+     "distractors": [
+      "hour",
+      "came"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Komunikacija je najvažnija.",
+     "translation": "Communication is the most important thing.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Thank you for your understanding.",
+     "accepted": [
+      "Hvala na razumevanju."
+     ],
+     "distractors": [
+      "nerazumevanje",
+      "maj"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bilo je malo nerazumevanja.",
+     "translation": "There was a bit of a misunderstanding.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We met by chance.",
+     "accepted": [
+      "Susreli smo se slučajno."
+     ],
+     "distractors": [
+      "pomogao",
+      "instruktor"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nije zbogom, nego doviđenja!",
+     "translation": "It's not farewell, it's goodbye!",
+     "answer": "type"
+    }
+   ]
+  },
+  {
    "id": "b2-48-l8",
    "title": "Your turn: just talk",
    "kind": "your-turn",
@@ -2638,8 +3195,8 @@
      "Došao sam u Srbiju zbog jedne devojke."
     ],
     "distractors": [
-     "rešen",
-     "frižideru"
+     "ono",
+     "udaje"
     ]
    },
    {

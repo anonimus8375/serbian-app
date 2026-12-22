@@ -220,6 +220,50 @@
   "slušala": {
    "en": "listened (woman)",
    "vocab": "slusati"
+  },
+  "anegdota": {
+   "en": "anecdote",
+   "vocab": "anegdota"
+  },
+  "anegdotu": {
+   "en": "anecdote (as object)",
+   "vocab": "anegdota"
+  },
+  "urnebesan": {
+   "en": "hilarious",
+   "vocab": "urnebesan"
+  },
+  "urnebesna": {
+   "en": "hilarious (feminine)",
+   "vocab": "urnebesan"
+  },
+  "dramatičan": {
+   "en": "dramatic",
+   "vocab": "dramatican"
+  },
+  "dramatična": {
+   "en": "dramatic (feminine)",
+   "vocab": "dramatican"
+  },
+  "preuveličavati": {
+   "en": "to exaggerate",
+   "vocab": "preuvelicavati"
+  },
+  "preuveličavaš": {
+   "en": "you exaggerate",
+   "vocab": "preuvelicavati"
+  },
+  "sprej": {
+   "en": "spray",
+   "vocab": "sprej"
+  },
+  "parfema": {
+   "en": "of perfume",
+   "vocab": "parfem"
+  },
+  "komarce": {
+   "en": "mosquitoes (as object)",
+   "vocab": "komarac"
   }
  },
  "glossaryEn": {
@@ -1671,6 +1715,161 @@
      "type": "listen",
      "text": "Ko je pojeo moj čips?",
      "translation": "Who's eaten my crisps?",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-22-l12",
+   "title": "What a story",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "anegdota",
+       "anecdote"
+      ],
+      [
+       "urnebesan",
+       "hilarious"
+      ],
+      [
+       "dramatičan",
+       "dramatic"
+      ],
+      [
+       "preuveličavati",
+       "to exaggerate"
+      ],
+      [
+       "sprej",
+       "spray"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Znam jednu dobru anegdotu.",
+     "accepted": [
+      "I know a good anecdote."
+     ],
+     "distractors": [
+      "me",
+      "bought"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Priča je urnebesna!",
+     "translation": "The story's hilarious!",
+     "answer": "pick",
+     "options": [
+      "Ne budi tako dramatična.",
+      "Umesto parfema, uzeo je sprej za komarce!",
+      "Priča je urnebesna!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne budi tako dramatična.",
+     "accepted": [
+      "Don't be so dramatic."
+     ],
+     "distractors": [
+      "i",
+      "thunder"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ti uvek preuveličavaš.",
+     "translation": "You always exaggerate.",
+     "answer": "pick",
+     "options": [
+      "Ti uvek preuveličavaš.",
+      "Ne budi tako dramatična.",
+      "Umesto parfema, uzeo je sprej za komarce!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Umesto parfema, uzeo je sprej za komarce!",
+     "accepted": [
+      "Instead of perfume he took the mosquito spray!"
+     ],
+     "distractors": [
+      "mosquitoes",
+      "need"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Znam jednu dobru anegdotu.",
+     "translation": "I know a good anecdote.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The story's hilarious!",
+     "accepted": [
+      "Priča je urnebesna!"
+     ],
+     "distractors": [
+      "svejedno",
+      "krema"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne budi tako dramatična.",
+     "translation": "Don't be so dramatic.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You always exaggerate.",
+     "accepted": [
+      "Ti uvek preuveličavaš."
+     ],
+     "distractors": [
+      "mladiću",
+      "sele"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Umesto parfema, uzeo je sprej za komarce!",
+     "translation": "Instead of perfume he took the mosquito spray!",
      "answer": "type"
     }
    ]

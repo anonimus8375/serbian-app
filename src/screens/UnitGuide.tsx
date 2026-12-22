@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { written } from '../content/names.ts';
 import type { GrammarCard, Unit } from '../content/schema.ts';
 import { say } from '../exercises/SpeakButton.tsx';
 import { Button } from '../ui/Button.tsx';
@@ -52,7 +53,7 @@ export function UnitGuide({ unit, onClose }: { unit: Unit; onClose: () => void }
                       <li key={k}>
                         <button onClick={() => say(k)}>
                           <Icon name="speaker" size={18} />
-                          <strong lang="sr-Latn">{k}</strong>
+                          <strong lang="sr-Latn">{written(k)}</strong>
                           <span className="muted">{g.en}</span>
                         </button>
                       </li>

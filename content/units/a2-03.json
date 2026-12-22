@@ -118,6 +118,30 @@
   },
   "kod mame": {
    "en": "at Mum's"
+  },
+  "naručivati": {
+   "en": "to order",
+   "vocab": "narucivati"
+  },
+  "naručuje": {
+   "en": "orders",
+   "vocab": "narucivati"
+  },
+  "prejesti se": {
+   "en": "to overeat",
+   "vocab": "prejesti-se"
+  },
+  "prejeo sam se": {
+   "en": "I ate too much (man)",
+   "vocab": "prejesti-se"
+  },
+  "zadržati se": {
+   "en": "to stay longer",
+   "vocab": "zadrzati-se"
+  },
+  "zadržim": {
+   "en": "I stay (with “se”)",
+   "vocab": "zadrzati-se"
   }
  },
  "glossaryEn": {
@@ -1307,6 +1331,104 @@
      "type": "listen",
      "text": "Una je otišla rano.",
      "translation": "Una left early.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-03-l10",
+   "title": "An evening that went on",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "naručivati",
+       "to order"
+      ],
+      [
+       "prejesti se",
+       "to overeat"
+      ],
+      [
+       "zadržati se",
+       "to stay longer"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ona uvek naručuje isto.",
+     "accepted": [
+      "She always orders the same."
+     ],
+     "distractors": [
+      "cook",
+      "lost"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Previše sam jeo, prejeo sam se!",
+     "translation": "I ate too much, I overdid it!",
+     "answer": "pick",
+     "options": [
+      "Previše sam jeo, prejeo sam se!",
+      "Ne mogu dugo da se zadržim.",
+      "Ona uvek naručuje isto."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne mogu dugo da se zadržim.",
+     "accepted": [
+      "I can't stay long."
+     ],
+     "distractors": [
+      "found",
+      "to"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ona uvek naručuje isto.",
+     "translation": "She always orders the same.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I ate too much, I overdid it!",
+     "accepted": [
+      "Previše sam jeo, prejeo sam se!"
+     ],
+     "distractors": [
+      "ona",
+      "šetali"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne mogu dugo da se zadržim.",
+     "translation": "I can't stay long.",
      "answer": "type"
     }
    ]

@@ -133,6 +133,18 @@
   },
   "tatu": {
    "en": "dad (as object)"
+  },
+  "plavuša": {
+   "en": "blonde (woman)",
+   "vocab": "plavusa"
+  },
+  "crnka": {
+   "en": "dark-haired woman",
+   "vocab": "crnka"
+  },
+  "krupan": {
+   "en": "heavily built",
+   "vocab": "krupan"
   }
  },
  "glossaryEn": {
@@ -1294,6 +1306,105 @@
       "Smeđe oči i kratka kosa.",
       "Kako izgleda Jelena? Visoka je."
      ]
+    }
+   ]
+  },
+  {
+   "id": "a1-40-l10",
+   "title": "Blonde or dark?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "plavuša",
+       "blonde (woman)"
+      ],
+      [
+       "crnka",
+       "dark-haired woman"
+      ],
+      [
+       "krupan",
+       "heavily built"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ko je ta plavuša?",
+     "accepted": [
+      "Who is that blonde?",
+      "Who's that blonde?"
+     ],
+     "distractors": [
+      "short",
+      "una"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja sestra nije plavuša, ona je crnka.",
+     "translation": "My sister isn't blonde, she's dark-haired.",
+     "answer": "pick",
+     "options": [
+      "Moja sestra nije plavuša, ona je crnka.",
+      "Ko je ta plavuša?",
+      "Šef je visok i krupan."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Šef je visok i krupan.",
+     "accepted": [
+      "The boss is tall and heavily built."
+     ],
+     "distractors": [
+      "why",
+      "are"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je ta plavuša?",
+     "translation": "Who is that blonde?",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My sister isn't blonde, she's dark-haired.",
+     "accepted": [
+      "Moja sestra nije plavuša, ona je crnka."
+     ],
+     "distractors": [
+      "jogurt",
+      "govorim"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šef je visok i krupan.",
+     "translation": "The boss is tall and heavily built.",
+     "answer": "type"
     }
    ]
   },

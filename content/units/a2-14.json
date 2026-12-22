@@ -100,6 +100,22 @@
   },
   "čeka": {
    "en": "(he, she) waits, is waiting"
+  },
+  "masa": {
+   "en": "mass, crowd",
+   "vocab": "masa"
+  },
+  "krcat": {
+   "en": "packed",
+   "vocab": "krcat"
+  },
+  "prepun": {
+   "en": "overcrowded",
+   "vocab": "prepun"
+  },
+  "red vožnje": {
+   "en": "timetable",
+   "vocab": "red-voznje"
   }
  },
  "glossaryEn": {
@@ -1319,6 +1335,135 @@
      "text": "Izgledate umorno.",
      "translation": "You look tired.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-14-l10",
+   "title": "Packed",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "masa",
+       "mass, crowd"
+      ],
+      [
+       "krcat",
+       "packed"
+      ],
+      [
+       "prepun",
+       "overcrowded"
+      ],
+      [
+       "red vožnje",
+       "timetable"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Na trgu je masa ljudi.",
+     "accepted": [
+      "There's a mass of people in the square."
+     ],
+     "distractors": [
+      "been",
+      "hundreds"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Autobus je krcat!",
+     "translation": "The bus is packed!",
+     "answer": "pick",
+     "options": [
+      "Autobus je krcat!",
+      "Restoran je uvek prepun.",
+      "Na trgu je masa ljudi."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Restoran je uvek prepun.",
+     "accepted": [
+      "The restaurant is always overcrowded."
+     ],
+     "distractors": [
+      "been",
+      "square"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je red vožnje?",
+     "translation": "Where's the timetable?",
+     "answer": "pick",
+     "options": [
+      "Autobus je krcat!",
+      "Na trgu je masa ljudi.",
+      "Gde je red vožnje?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na trgu je masa ljudi.",
+     "translation": "There's a mass of people in the square.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The bus is packed!",
+     "accepted": [
+      "Autobus je krcat!"
+     ],
+     "distractors": [
+      "radio",
+      "meni"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Restoran je uvek prepun.",
+     "translation": "The restaurant is always overcrowded.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Where's the timetable?",
+     "accepted": [
+      "Gde je red vožnje?"
+     ],
+     "distractors": [
+      "kolima",
+      "plivam"
+     ]
     }
    ]
   },

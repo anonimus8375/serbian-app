@@ -98,6 +98,82 @@
   },
   "prognozi": {
    "en": "forecast (after prema, verujem)"
+  },
+  "pljusak": {
+   "en": "downpour",
+   "vocab": "pljusak"
+  },
+  "olujni": {
+   "en": "stormy",
+   "vocab": "olujni"
+  },
+  "grmeti": {
+   "en": "to thunder",
+   "vocab": "grmeti"
+  },
+  "grmi": {
+   "en": "it thunders",
+   "vocab": "grmeti"
+  },
+  "sevati": {
+   "en": "to flash (lightning)",
+   "vocab": "sevati"
+  },
+  "seva": {
+   "en": "there's lightning",
+   "vocab": "sevati"
+  },
+  "meteorolog": {
+   "en": "weather forecaster",
+   "vocab": "meteorolog"
+  },
+  "meteorologu": {
+   "en": "weather forecaster (to, for)",
+   "vocab": "meteorolog"
+  },
+  "topao": {
+   "en": "warm",
+   "vocab": "topao"
+  },
+  "prohladan": {
+   "en": "chilly",
+   "vocab": "prohladan"
+  },
+  "prohladno": {
+   "en": "chilly",
+   "vocab": "prohladan"
+  },
+  "zahlađenje": {
+   "en": "cold spell",
+   "vocab": "zahladjenje"
+  },
+  "košava": {
+   "en": "košava (the cold Belgrade wind)",
+   "vocab": "kosava"
+  },
+  "poledica": {
+   "en": "black ice",
+   "vocab": "poledica"
+  },
+  "klizav": {
+   "en": "slippery",
+   "vocab": "klizav"
+  },
+  "vlaga": {
+   "en": "humidity, damp",
+   "vocab": "vlaga"
+  },
+  "vlažan": {
+   "en": "damp, humid",
+   "vocab": "vlazan"
+  },
+  "duvati": {
+   "en": "to blow",
+   "vocab": "duvati"
+  },
+  "duva": {
+   "en": "blows",
+   "vocab": "duvati"
   }
  },
  "glossaryEn": {
@@ -1212,6 +1288,445 @@
      "type": "listen",
      "text": "Sutra će biti sparno.",
      "translation": "Tomorrow it'll be muggy.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-20-l10",
+   "title": "Rain and storms",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pljusak",
+       "downpour"
+      ],
+      [
+       "olujni",
+       "stormy"
+      ],
+      [
+       "grmeti",
+       "to thunder"
+      ],
+      [
+       "sevati",
+       "to flash (lightning)"
+      ],
+      [
+       "meteorolog",
+       "weather forecaster"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kakav pljusak!",
+     "accepted": [
+      "What a downpour!"
+     ],
+     "distractors": [
+      "what's",
+      "is"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Biće olujni vetar.",
+     "translation": "There'll be a stormy wind.",
+     "answer": "pick",
+     "options": [
+      "Pada kiša, most je klizav.",
+      "Biće olujni vetar.",
+      "U Beogradu je opet košava."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Grmi i pada kiša.",
+     "accepted": [
+      "It's thundering and raining."
+     ],
+     "distractors": [
+      "early",
+      "after"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Napolju seva.",
+     "translation": "There's lightning outside.",
+     "answer": "pick",
+     "options": [
+      "Sutra stiže zahlađenje.",
+      "Napolju seva.",
+      "Velika je vlaga danas."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne verujem meteorologu!",
+     "accepted": [
+      "I don't believe the weather forecaster!"
+     ],
+     "distractors": [
+      "will",
+      "mountains"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kakav pljusak!",
+     "translation": "What a downpour!",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There'll be a stormy wind.",
+     "accepted": [
+      "Biće olujni vetar."
+     ],
+     "distractors": [
+      "dete",
+      "dečko"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Grmi i pada kiša.",
+     "translation": "It's thundering and raining.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There's lightning outside.",
+     "accepted": [
+      "Napolju seva."
+     ],
+     "distractors": [
+      "kišobran",
+      "peške"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne verujem meteorologu!",
+     "translation": "I don't believe the weather forecaster!",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-20-l11",
+   "title": "Warm, cool, icy",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "topao",
+       "warm"
+      ],
+      [
+       "prohladan",
+       "chilly"
+      ],
+      [
+       "zahlađenje",
+       "cold spell"
+      ],
+      [
+       "košava",
+       "košava (the cold Belgrade wind)"
+      ],
+      [
+       "poledica",
+       "black ice"
+      ],
+      [
+       "klizav",
+       "slippery"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dan će biti topao.",
+     "accepted": [
+      "The day will be warm."
+     ],
+     "distractors": [
+      "tomorrow",
+      "minus"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uveče će biti prohladno.",
+     "translation": "It'll be chilly in the evening.",
+     "answer": "pick",
+     "options": [
+      "Dan će biti topao.",
+      "Sutra stiže zahlađenje.",
+      "Uveče će biti prohladno."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sutra stiže zahlađenje.",
+     "accepted": [
+      "A cold spell is coming tomorrow."
+     ],
+     "distractors": [
+      "on",
+      "rain"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U Beogradu je opet košava.",
+     "translation": "It's košava weather in Belgrade again.",
+     "answer": "pick",
+     "options": [
+      "U Beogradu je opet košava.",
+      "Napolju duva vetar.",
+      "Biće olujni vetar."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zimi je na putu poledica.",
+     "accepted": [
+      "In winter there's black ice on the road."
+     ],
+     "distractors": [
+      "for",
+      "a"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pada kiša, most je klizav.",
+     "translation": "It's raining, the bridge is slippery.",
+     "answer": "pick",
+     "options": [
+      "Dan će biti topao.",
+      "Pada kiša, most je klizav.",
+      "Biće olujni vetar."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dan će biti topao.",
+     "translation": "The day will be warm.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It'll be chilly in the evening.",
+     "accepted": [
+      "Uveče će biti prohladno."
+     ],
+     "distractors": [
+      "Italijan",
+      "bolnica"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sutra stiže zahlađenje.",
+     "translation": "A cold spell is coming tomorrow.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's košava weather in Belgrade again.",
+     "accepted": [
+      "U Beogradu je opet košava."
+     ],
+     "distractors": [
+      "rado",
+      "prognoza"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zimi je na putu poledica.",
+     "translation": "In winter there's black ice on the road.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's raining, the bridge is slippery.",
+     "accepted": [
+      "Pada kiša, most je klizav."
+     ],
+     "distractors": [
+      "stanica",
+      "more"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-20-l12",
+   "title": "Humid",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "vlaga",
+       "humidity, damp"
+      ],
+      [
+       "vlažan",
+       "damp, humid"
+      ],
+      [
+       "duvati",
+       "to blow"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Velika je vlaga danas.",
+     "accepted": [
+      "The humidity is high today."
+     ],
+     "distractors": [
+      "umbrella",
+      "warm"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Veš je još vlažan.",
+     "translation": "The laundry is still damp.",
+     "answer": "pick",
+     "options": [
+      "Napolju seva.",
+      "Zimi je na putu poledica.",
+      "Veš je još vlažan."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Napolju duva vetar.",
+     "accepted": [
+      "The wind is blowing outside."
+     ],
+     "distractors": [
+      "depends",
+      "get"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Velika je vlaga danas.",
+     "translation": "The humidity is high today.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The laundry is still damp.",
+     "accepted": [
+      "Veš je još vlažan."
+     ],
+     "distractors": [
+      "konobar",
+      "desno"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Napolju duva vetar.",
+     "translation": "The wind is blowing outside.",
      "answer": "type"
     }
    ]

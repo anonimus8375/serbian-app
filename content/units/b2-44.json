@@ -211,6 +211,206 @@
   "nozi": {
    "en": "leg, foot (location)",
    "vocab": "noga"
+  },
+  "ambulanta": {
+   "en": "clinic, surgery",
+   "vocab": "ambulanta"
+  },
+  "hirurg": {
+   "en": "surgeon",
+   "vocab": "hirurg"
+  },
+  "ortoped": {
+   "en": "orthopaedist",
+   "vocab": "ortoped"
+  },
+  "kod ortopeda": {
+   "en": "to the orthopaedist",
+   "vocab": "ortoped"
+  },
+  "kolena": {
+   "en": "of the knee",
+   "vocab": "koleno"
+  },
+  "fizioterapeut": {
+   "en": "physiotherapist",
+   "vocab": "fizioterapeut"
+  },
+  "anestezija": {
+   "en": "anaesthetic",
+   "vocab": "anestezija"
+  },
+  "infuzija": {
+   "en": "drip",
+   "vocab": "infuzija"
+  },
+  "infuziju": {
+   "en": "drip (as object)",
+   "vocab": "infuzija"
+  },
+  "špric": {
+   "en": "syringe",
+   "vocab": "spric"
+  },
+  "šprica": {
+   "en": "of the syringe",
+   "vocab": "spric"
+  },
+  "ultrazvuk": {
+   "en": "ultrasound",
+   "vocab": "ultrazvuk"
+  },
+  "invalidska kolica": {
+   "en": "wheelchair",
+   "vocab": "invalidska-kolica"
+  },
+  "štaka": {
+   "en": "crutch",
+   "vocab": "staka"
+  },
+  "na štakama": {
+   "en": "on crutches",
+   "vocab": "staka"
+  },
+  "prelom": {
+   "en": "fracture",
+   "vocab": "prelom"
+  },
+  "polomiti": {
+   "en": "to break",
+   "vocab": "polomiti"
+  },
+  "polomila": {
+   "en": "broke (woman)",
+   "vocab": "polomiti"
+  },
+  "uganuti": {
+   "en": "to sprain",
+   "vocab": "uganuti"
+  },
+  "uganuo": {
+   "en": "sprained (man)",
+   "vocab": "uganuti"
+  },
+  "uganuće": {
+   "en": "sprain",
+   "vocab": "uganuce"
+  },
+  "rana": {
+   "en": "wound",
+   "vocab": "rana"
+  },
+  "previti": {
+   "en": "to bandage",
+   "vocab": "previti"
+  },
+  "previjem": {
+   "en": "I bandage",
+   "vocab": "previti"
+  },
+  "ranu": {
+   "en": "wound (as object)",
+   "vocab": "previti"
+  },
+  "zarasti": {
+   "en": "to heal",
+   "vocab": "zarasti"
+  },
+  "infekcija": {
+   "en": "infection",
+   "vocab": "infekcija"
+  },
+  "infekciju": {
+   "en": "infection (as object)",
+   "vocab": "infekcija"
+  },
+  "zarazan": {
+   "en": "contagious",
+   "vocab": "zarazan"
+  },
+  "zarazno": {
+   "en": "contagious (neuter)",
+   "vocab": "zarazan"
+  },
+  "zaraziti se": {
+   "en": "to catch (an illness)",
+   "vocab": "zaraziti-se"
+  },
+  "zarazila": {
+   "en": "caught (woman, with “se”)",
+   "vocab": "zaraziti-se"
+  },
+  "epidemija": {
+   "en": "epidemic",
+   "vocab": "epidemija"
+  },
+  "srčani udar": {
+   "en": "heart attack",
+   "vocab": "srcani-udar"
+  },
+  "šlog": {
+   "en": "stroke",
+   "vocab": "slog"
+  },
+  "preživeo": {
+   "en": "survived (man)",
+   "vocab": "preziveti"
+  },
+  "dijabetes": {
+   "en": "diabetes",
+   "vocab": "dijabetes"
+  },
+  "astma": {
+   "en": "asthma",
+   "vocab": "astma"
+  },
+  "astmu": {
+   "en": "asthma (as object)",
+   "vocab": "astma"
+  },
+  "lečiti": {
+   "en": "to treat",
+   "vocab": "leciti"
+  },
+  "leči": {
+   "en": "treats",
+   "vocab": "leciti"
+  },
+  "lečenje": {
+   "en": "treatment",
+   "vocab": "lecenje"
+  },
+  "izlečiti": {
+   "en": "to cure",
+   "vocab": "izleciti"
+  },
+  "izleči": {
+   "en": "cures, is cured (with “se”)",
+   "vocab": "izleciti"
+  },
+  "rehabilitacija": {
+   "en": "rehabilitation",
+   "vocab": "rehabilitacija"
+  },
+  "operacije": {
+   "en": "of the operation",
+   "vocab": "rehabilitacija"
+  },
+  "trudnoća": {
+   "en": "pregnancy",
+   "vocab": "trudnoca"
+  },
+  "porođaj": {
+   "en": "childbirth",
+   "vocab": "porodjaj"
+  },
+  "poroditi se": {
+   "en": "to give birth",
+   "vocab": "poroditi-se"
+  },
+  "porodila": {
+   "en": "gave birth (with “se”)",
+   "vocab": "poroditi-se"
   }
  },
  "glossaryEn": {
@@ -1218,7 +1418,7 @@
      ],
      "distractors": [
       "nesreći",
-      "unin"
+      "Unin"
      ],
      "grammar": "injuries"
     },
@@ -1515,6 +1715,1018 @@
      "type": "listen",
      "text": "Čekaj da skinem cipele.",
      "translation": "Wait while I take my shoes off.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-44-l11",
+   "title": "Doctors",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "ambulanta",
+       "clinic, surgery"
+      ],
+      [
+       "hirurg",
+       "surgeon"
+      ],
+      [
+       "ortoped",
+       "orthopaedist"
+      ],
+      [
+       "fizioterapeut",
+       "physiotherapist"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ambulanta je otvorena do osam.",
+     "accepted": [
+      "The clinic is open until eight."
+     ],
+     "distractors": [
+      "cast's",
+      "singer"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hirurg kaže da je sve u redu.",
+     "translation": "The surgeon says everything's fine.",
+     "answer": "pick",
+     "options": [
+      "Lečenje traje dugo.",
+      "Hirurg kaže da je sve u redu.",
+      "Polomila je ruku."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zbog kolena idem kod ortopeda.",
+     "accepted": [
+      "I'm seeing an orthopaedist about my knee."
+     ],
+     "distractors": [
+      "bring",
+      "you're"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj fizioterapeut je strog.",
+     "translation": "My physiotherapist is strict.",
+     "answer": "pick",
+     "options": [
+      "Ambulanta je otvorena do osam.",
+      "Moj fizioterapeut je strog.",
+      "Posle operacije ide rehabilitacija."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ambulanta je otvorena do osam.",
+     "translation": "The clinic is open until eight.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The surgeon says everything's fine.",
+     "accepted": [
+      "Hirurg kaže da je sve u redu."
+     ],
+     "distractors": [
+      "nikad",
+      "spavala"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zbog kolena idem kod ortopeda.",
+     "translation": "I'm seeing an orthopaedist about my knee.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My physiotherapist is strict.",
+     "accepted": [
+      "Moj fizioterapeut je strog."
+     ],
+     "distractors": [
+      "tati",
+      "uradi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-44-l12",
+   "title": "In hospital",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "anestezija",
+       "anaesthetic"
+      ],
+      [
+       "infuzija",
+       "drip"
+      ],
+      [
+       "špric",
+       "syringe"
+      ],
+      [
+       "ultrazvuk",
+       "ultrasound"
+      ],
+      [
+       "invalidska kolica",
+       "wheelchair"
+      ],
+      [
+       "štaka",
+       "crutch"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Anestezija je prošla.",
+     "accepted": [
+      "The anaesthetic has worn off."
+     ],
+     "distractors": [
+      "waited",
+      "any"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dobio je infuziju.",
+     "translation": "He was put on a drip.",
+     "answer": "pick",
+     "options": [
+      "Gde su invalidska kolica?",
+      "Moj fizioterapeut je strog.",
+      "Dobio je infuziju."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Plašim se šprica.",
+     "accepted": [
+      "I'm afraid of syringes."
+     ],
+     "distractors": [
+      "you",
+      "new"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sutra imam ultrazvuk.",
+     "translation": "I have an ultrasound tomorrow.",
+     "answer": "pick",
+     "options": [
+      "Imaš infekciju.",
+      "Gde su invalidska kolica?",
+      "Sutra imam ultrazvuk."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gde su invalidska kolica?",
+     "accepted": [
+      "Where's the wheelchair?"
+     ],
+     "distractors": [
+      "see",
+      "tooth's"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mesec dana sam bio na štakama.",
+     "translation": "I was on crutches for a month.",
+     "answer": "pick",
+     "options": [
+      "Mesec dana sam bio na štakama.",
+      "Rana će brzo zarasti.",
+      "Zarazila sam se od sina."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Anestezija je prošla.",
+     "translation": "The anaesthetic has worn off.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He was put on a drip.",
+     "accepted": [
+      "Dobio je infuziju."
+     ],
+     "distractors": [
+      "gleda",
+      "epidemija"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Plašim se šprica.",
+     "translation": "I'm afraid of syringes.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have an ultrasound tomorrow.",
+     "accepted": [
+      "Sutra imam ultrazvuk."
+     ],
+     "distractors": [
+      "iznajmljujete",
+      "kurva"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde su invalidska kolica?",
+     "translation": "Where's the wheelchair?",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I was on crutches for a month.",
+     "accepted": [
+      "Mesec dana sam bio na štakama."
+     ],
+     "distractors": [
+      "zapisnik",
+      "putarinu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-44-l13",
+   "title": "Broken and sprained",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "prelom",
+       "fracture"
+      ],
+      [
+       "polomiti",
+       "to break"
+      ],
+      [
+       "uganuti",
+       "to sprain"
+      ],
+      [
+       "uganuće",
+       "sprain"
+      ],
+      [
+       "rana",
+       "wound"
+      ],
+      [
+       "previti",
+       "to bandage"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nije prelom, na sreću.",
+     "accepted": [
+      "It's not a fracture, luckily."
+     ],
+     "distractors": [
+      "granny's",
+      "x-ray"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Polomila je ruku.",
+     "translation": "She broke her arm.",
+     "answer": "pick",
+     "options": [
+      "Od detinjstva imam astmu.",
+      "Mesec dana sam bio na štakama.",
+      "Polomila je ruku."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Uganuo sam zglob.",
+     "accepted": [
+      "I sprained my ankle."
+     ],
+     "distractors": [
+      "cast's",
+      "granny's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je samo uganuće.",
+     "translation": "It's just a sprain.",
+     "answer": "pick",
+     "options": [
+      "Imaš infekciju.",
+      "To je samo uganuće.",
+      "Zbog kolena idem kod ortopeda."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Rana je mala.",
+     "accepted": [
+      "The wound is small."
+     ],
+     "distractors": [
+      "be",
+      "to"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moram da ti previjem ranu.",
+     "translation": "I have to bandage your wound.",
+     "answer": "pick",
+     "options": [
+      "Polomila je ruku.",
+      "Moram da ti previjem ranu.",
+      "Zarazila sam se od sina."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nije prelom, na sreću.",
+     "translation": "It's not a fracture, luckily.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She broke her arm.",
+     "accepted": [
+      "Polomila je ruku."
+     ],
+     "distractors": [
+      "uslovima",
+      "prijaviš"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uganuo sam zglob.",
+     "translation": "I sprained my ankle.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's just a sprain.",
+     "accepted": [
+      "To je samo uganuće."
+     ],
+     "distractors": [
+      "većinom",
+      "tuga"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Rana je mala.",
+     "translation": "The wound is small.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have to bandage your wound.",
+     "accepted": [
+      "Moram da ti previjem ranu."
+     ],
+     "distractors": [
+      "žito",
+      "njemu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-44-l14",
+   "title": "Infections",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zarasti",
+       "to heal"
+      ],
+      [
+       "infekcija",
+       "infection"
+      ],
+      [
+       "zarazan",
+       "contagious"
+      ],
+      [
+       "zaraziti se",
+       "to catch (an illness)"
+      ],
+      [
+       "epidemija",
+       "epidemic"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Rana će brzo zarasti.",
+     "accepted": [
+      "The wound will heal quickly."
+     ],
+     "distractors": [
+      "takes",
+      "an"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaš infekciju.",
+     "translation": "You have an infection.",
+     "answer": "pick",
+     "options": [
+      "Da li je to zarazno?",
+      "Porodila se jutros!",
+      "Imaš infekciju."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li je to zarazno?",
+     "accepted": [
+      "Is it contagious?"
+     ],
+     "distractors": [
+      "singer",
+      "rain"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zarazila sam se od sina.",
+     "translation": "I caught it from my son.",
+     "answer": "pick",
+     "options": [
+      "Lečenje traje dugo.",
+      "Polomila je ruku.",
+      "Zarazila sam se od sina."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zimi je uvek neka epidemija.",
+     "accepted": [
+      "There's always some epidemic in winter."
+     ],
+     "distractors": [
+      "tired",
+      "has"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Rana će brzo zarasti.",
+     "translation": "The wound will heal quickly.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You have an infection.",
+     "accepted": [
+      "Imaš infekciju."
+     ],
+     "distractors": [
+      "iznenađenje",
+      "odložena"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li je to zarazno?",
+     "translation": "Is it contagious?",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I caught it from my son.",
+     "accepted": [
+      "Zarazila sam se od sina."
+     ],
+     "distractors": [
+      "uši",
+      "portal"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zimi je uvek neka epidemija.",
+     "translation": "There's always some epidemic in winter.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-44-l15",
+   "title": "Serious illness",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "srčani udar",
+       "heart attack"
+      ],
+      [
+       "šlog",
+       "stroke"
+      ],
+      [
+       "dijabetes",
+       "diabetes"
+      ],
+      [
+       "astma",
+       "asthma"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Stric je imao srčani udar.",
+     "accepted": [
+      "My uncle had a heart attack."
+     ],
+     "distractors": [
+      "got",
+      "you've"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Preživeo je šlog.",
+     "translation": "He survived a stroke.",
+     "answer": "pick",
+     "options": [
+      "Zarazila sam se od sina.",
+      "Ambulanta je otvorena do osam.",
+      "Preživeo je šlog."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Baba ima dijabetes.",
+     "accepted": [
+      "Grandma has diabetes."
+     ],
+     "distractors": [
+      "home",
+      "we"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Od detinjstva imam astmu.",
+     "translation": "I've had asthma since childhood.",
+     "answer": "pick",
+     "options": [
+      "To je samo uganuće.",
+      "Sutra imam ultrazvuk.",
+      "Od detinjstva imam astmu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stric je imao srčani udar.",
+     "translation": "My uncle had a heart attack.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He survived a stroke.",
+     "accepted": [
+      "Preživeo je šlog."
+     ],
+     "distractors": [
+      "požuri",
+      "krštenje"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Baba ima dijabetes.",
+     "translation": "Grandma has diabetes.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I've had asthma since childhood.",
+     "accepted": [
+      "Od detinjstva imam astmu."
+     ],
+     "distractors": [
+      "kvartalu",
+      "knjigama"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-44-l16",
+   "title": "Getting better",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "lečiti",
+       "to treat"
+      ],
+      [
+       "lečenje",
+       "treatment"
+      ],
+      [
+       "izlečiti",
+       "to cure"
+      ],
+      [
+       "rehabilitacija",
+       "rehabilitation"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koji lekar te leči?",
+     "accepted": [
+      "Which doctor is treating you?"
+     ],
+     "distractors": [
+      "hours",
+      "day"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Lečenje traje dugo.",
+     "translation": "The treatment takes a long time.",
+     "answer": "pick",
+     "options": [
+      "Moram da ti previjem ranu.",
+      "To je samo uganuće.",
+      "Lečenje traje dugo."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To može da se izleči.",
+     "accepted": [
+      "That can be cured."
+     ],
+     "distractors": [
+      "my",
+      "bike"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Posle operacije ide rehabilitacija.",
+     "translation": "After the operation comes rehabilitation.",
+     "answer": "pick",
+     "options": [
+      "Imaš infekciju.",
+      "Moj fizioterapeut je strog.",
+      "Posle operacije ide rehabilitacija."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koji lekar te leči?",
+     "translation": "Which doctor is treating you?",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The treatment takes a long time.",
+     "accepted": [
+      "Lečenje traje dugo."
+     ],
+     "distractors": [
+      "gora",
+      "pokazala"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To može da se izleči.",
+     "translation": "That can be cured.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "After the operation comes rehabilitation.",
+     "accepted": [
+      "Posle operacije ide rehabilitacija."
+     ],
+     "distractors": [
+      "jedi",
+      "šporet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-44-l17",
+   "title": "A baby is born",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "trudnoća",
+       "pregnancy"
+      ],
+      [
+       "porođaj",
+       "childbirth"
+      ],
+      [
+       "poroditi se",
+       "to give birth"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kako ide trudnoća?",
+     "accepted": [
+      "How's the pregnancy going?"
+     ],
+     "distractors": [
+      "mountains",
+      "it"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Porođaj je trajao celu noć.",
+     "translation": "The birth took all night.",
+     "answer": "pick",
+     "options": [
+      "Porođaj je trajao celu noć.",
+      "Mesec dana sam bio na štakama.",
+      "Porodila se jutros!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Porodila se jutros!",
+     "accepted": [
+      "She gave birth this morning!"
+     ],
+     "distractors": [
+      "given",
+      "lying"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kako ide trudnoća?",
+     "translation": "How's the pregnancy going?",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The birth took all night.",
+     "accepted": [
+      "Porođaj je trajao celu noć."
+     ],
+     "distractors": [
+      "savetu",
+      "psuj"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Porodila se jutros!",
+     "translation": "She gave birth this morning!",
      "answer": "type"
     }
    ]

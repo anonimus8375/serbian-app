@@ -108,6 +108,66 @@
   "igrala": {
    "en": "played (woman)",
    "vocab": "igrati"
+  },
+  "roditi se": {
+   "en": "to be born",
+   "vocab": "roditi-se"
+  },
+  "rodio": {
+   "en": "was born (man, with “se”)",
+   "vocab": "roditi-se"
+  },
+  "osnovna škola": {
+   "en": "primary school",
+   "vocab": "osnovna-skola"
+  },
+  "srednja škola": {
+   "en": "secondary school",
+   "vocab": "srednja-skola"
+  },
+  "u srednjoj školi": {
+   "en": "in secondary school",
+   "vocab": "srednja-skola"
+  },
+  "gimnazija": {
+   "en": "grammar school",
+   "vocab": "gimnazija"
+  },
+  "gimnaziju": {
+   "en": "grammar school (as object)",
+   "vocab": "gimnazija"
+  },
+  "matura": {
+   "en": "school-leaving exam, prom",
+   "vocab": "matura"
+  },
+  "upisati": {
+   "en": "to enrol in",
+   "vocab": "upisati"
+  },
+  "upisao": {
+   "en": "enrolled (man)",
+   "vocab": "upisati"
+  },
+  "vršnjak": {
+   "en": "person of the same age",
+   "vocab": "vrsnjak"
+  },
+  "vršnjaci": {
+   "en": "people of the same age",
+   "vocab": "vrsnjak"
+  },
+  "godište": {
+   "en": "year of birth",
+   "vocab": "godiste"
+  },
+  "decenija": {
+   "en": "decade",
+   "vocab": "decenija"
+  },
+  "deceniju": {
+   "en": "decade (as object)",
+   "vocab": "decenija"
   }
  },
  "glossaryEn": {
@@ -1208,6 +1268,290 @@
      "type": "listen",
      "text": "Sutra idem kod lekara.",
      "translation": "Tomorrow I'm going to the doctor's.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-05-l9",
+   "title": "Growing up",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "roditi se",
+       "to be born"
+      ],
+      [
+       "osnovna škola",
+       "primary school"
+      ],
+      [
+       "srednja škola",
+       "secondary school"
+      ],
+      [
+       "gimnazija",
+       "grammar school"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moj sin se rodio u Beogradu.",
+     "accepted": [
+      "My son was born in Belgrade."
+     ],
+     "distractors": [
+      "slept",
+      "little"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja osnovna škola je bila blizu.",
+     "translation": "My primary school was nearby.",
+     "answer": "pick",
+     "options": [
+      "Matura je bila pre deset godina.",
+      "Moja osnovna škola je bila blizu.",
+      "Koje si godište?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Upoznali smo se u srednjoj školi.",
+     "accepted": [
+      "We met in secondary school."
+     ],
+     "distractors": [
+      "'94",
+      "played"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Išla je u gimnaziju.",
+     "translation": "She went to grammar school.",
+     "answer": "pick",
+     "options": [
+      "Mi smo vršnjaci.",
+      "Išla je u gimnaziju.",
+      "Živimo ovde već jednu deceniju."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj sin se rodio u Beogradu.",
+     "translation": "My son was born in Belgrade.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My primary school was nearby.",
+     "accepted": [
+      "Moja osnovna škola je bila blizu."
+     ],
+     "distractors": [
+      "slučajno",
+      "imao"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Upoznali smo se u srednjoj školi.",
+     "translation": "We met in secondary school.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She went to grammar school.",
+     "accepted": [
+      "Išla je u gimnaziju."
+     ],
+     "distractors": [
+      "čorbu",
+      "završio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-05-l10",
+   "title": "Years and generations",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "matura",
+       "school-leaving exam, prom"
+      ],
+      [
+       "upisati",
+       "to enrol in"
+      ],
+      [
+       "vršnjak",
+       "person of the same age"
+      ],
+      [
+       "godište",
+       "year of birth"
+      ],
+      [
+       "decenija",
+       "decade"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Matura je bila pre deset godina.",
+     "accepted": [
+      "The school-leaving exam was ten years ago."
+     ],
+     "distractors": [
+      "by",
+      "days"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prošle godine sam upisao fakultet.",
+     "translation": "Last year I enrolled at university.",
+     "answer": "pick",
+     "options": [
+      "Moja osnovna škola je bila blizu.",
+      "Prošle godine sam upisao fakultet.",
+      "Išla je u gimnaziju."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Mi smo vršnjaci.",
+     "accepted": [
+      "We're the same age."
+     ],
+     "distractors": [
+      "ill",
+      "we"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koje si godište?",
+     "translation": "What year were you born?",
+     "answer": "pick",
+     "options": [
+      "Išla je u gimnaziju.",
+      "Upoznali smo se u srednjoj školi.",
+      "Koje si godište?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Živimo ovde već jednu deceniju.",
+     "accepted": [
+      "We've been living here for a decade."
+     ],
+     "distractors": [
+      "slept",
+      "week"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Matura je bila pre deset godina.",
+     "translation": "The school-leaving exam was ten years ago.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Last year I enrolled at university.",
+     "accepted": [
+      "Prošle godine sam upisao fakultet."
+     ],
+     "distractors": [
+      "kuvaš",
+      "babu"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mi smo vršnjaci.",
+     "translation": "We're the same age.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What year were you born?",
+     "accepted": [
+      "Koje si godište?"
+     ],
+     "distractors": [
+      "sok",
+      "svinjetina"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Živimo ovde već jednu deceniju.",
+     "translation": "We've been living here for a decade.",
      "answer": "type"
     }
    ]

@@ -5,6 +5,7 @@
 // Rounds are counted from `progress.lessons[id].times`, so saved progress stays valid.
 import type { Course } from '../content/course.ts';
 import { GAP, type Exercise, type Lesson, type Unit } from '../content/schema.ts';
+import { written } from '../content/names.ts';
 import { serbianTexts, taughtTexts } from '../content/texts.ts';
 import type { Progress } from '../progress/progress.ts';
 import { glossKey, keysIn, segment } from './gloss.ts';
@@ -108,7 +109,7 @@ export function wordExercise(course: Course, key: string, task: WordTask, n: num
   if (task === 'type' && canType(word)) {
     // Any word taught so far with this meaning, in the same form, is right.
     const same = word.parts.flatMap((p) => byPart.get(p) ?? []).filter((w) => w !== word && w.unit <= word.unit);
-    return { ...base, type: 'type', direction: 'to-sr', prompt: meaning, accepted: [key, ...new Set(same.map((w) => w.key))], instruction: 'Write this in Serbian' };
+    return { ...base, type: 'type', direction: 'to-sr', prompt: meaning, accepted: [key, ...new Set(same.map((w) => w.key))].map(written), instruction: 'Write this in Serbian' };
   }
 
   // Wrong options: words taught around the same time, the ones easily mixed up.
@@ -123,10 +124,10 @@ export function wordExercise(course: Course, key: string, task: WordTask, n: num
   const wrong = shuffle(near, rng);
   if (task === 'meaning') {
     const options = shuffle([meaning, ...new Set(wrong.map((w) => w.meaning))].slice(0, 4), rng);
-    return { ...base, type: 'choice', instruction: 'What does it mean?', question: key, optionsLang: 'en', options, correct: options.indexOf(meaning) };
+    return { ...base, type: 'choice', instruction: 'What does it mean?', question: written(key), optionsLang: 'en', options, correct: options.indexOf(meaning) };
   }
-  const options = shuffle([key, ...wrong.slice(0, 3).map((w) => w.key)], rng);
-  return { ...base, type: 'choice', instruction: 'Which one means this?', question: `“${meaning}”`, optionsLang: 'sr', options, correct: options.indexOf(key) };
+  const options = shuffle([key, ...wrong.slice(0, 3).map((w) => w.key)].map(written), rng);
+  return { ...base, type: 'choice', instruction: 'Which one means this?', question: `“${meaning}”`, optionsLang: 'sr', options, correct: options.indexOf(written(key)) };
 }
 
 // ---------- Harder versions of a lesson's sentences ----------

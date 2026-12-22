@@ -225,6 +225,122 @@
   "došle": {
    "en": "came (feminine plural)",
    "vocab": "doci"
+  },
+  "predak": {
+   "en": "ancestor",
+   "vocab": "predak"
+  },
+  "preci": {
+   "en": "ancestors",
+   "vocab": "predak"
+  },
+  "seljaci": {
+   "en": "farmers",
+   "vocab": "seljak"
+  },
+  "potomak": {
+   "en": "descendant",
+   "vocab": "potomak"
+  },
+  "poznate": {
+   "en": "famous (feminine, of)",
+   "vocab": "potomak"
+  },
+  "pradeda": {
+   "en": "great-grandfather",
+   "vocab": "pradeda"
+  },
+  "konje": {
+   "en": "horses (as object)",
+   "vocab": "konj"
+  },
+  "prababa": {
+   "en": "great-grandmother",
+   "vocab": "prababa"
+  },
+  "svetski rat": {
+   "en": "world war",
+   "vocab": "svetski-rat"
+  },
+  "poginuti": {
+   "en": "to be killed",
+   "vocab": "poginuti"
+  },
+  "poginuo": {
+   "en": "was killed (man)",
+   "vocab": "poginuti"
+  },
+  "preživeti": {
+   "en": "to survive",
+   "vocab": "preziveti"
+  },
+  "preživela": {
+   "en": "survived (woman)",
+   "vocab": "preziveti"
+  },
+  "ranjen": {
+   "en": "wounded",
+   "vocab": "ranjen"
+  },
+  "okupacija": {
+   "en": "occupation",
+   "vocab": "okupacija"
+  },
+  "oslobođenje": {
+   "en": "liberation",
+   "vocab": "oslobodjenje"
+  },
+  "slavili": {
+   "en": "celebrated (plural)",
+   "vocab": "oslobodjenje"
+  },
+  "komunizam": {
+   "en": "communism",
+   "vocab": "komunizam"
+  },
+  "socijalizam": {
+   "en": "socialism",
+   "vocab": "socijalizam"
+  },
+  "u socijalizmu": {
+   "en": "under socialism",
+   "vocab": "socijalizam"
+  },
+  "pionir": {
+   "en": "pioneer",
+   "vocab": "pionir"
+  },
+  "raspad": {
+   "en": "break-up, collapse",
+   "vocab": "raspad"
+  },
+  "raspada": {
+   "en": "of the break-up",
+   "vocab": "raspad"
+  },
+  "revolucija": {
+   "en": "revolution",
+   "vocab": "revolucija"
+  },
+  "carstvo": {
+   "en": "empire",
+   "vocab": "carstvo"
+  },
+  "pisaća mašina": {
+   "en": "typewriter",
+   "vocab": "pisaca-masina"
+  },
+  "fotoaparat": {
+   "en": "camera",
+   "vocab": "fotoaparat"
+  },
+  "dedin": {
+   "en": "Grandpa's",
+   "vocab": "fotoaparat"
+  },
+  "zadužbina": {
+   "en": "endowment, legacy building",
+   "vocab": "zaduzbina"
   }
  },
  "glossaryEn": {
@@ -797,11 +913,11 @@
      "type": "match",
      "pairs": [
       [
-       "jugoslavija",
+       "Jugoslavija",
        "Yugoslavia"
       ],
       [
-       "jugoslaviji",
+       "Jugoslaviji",
        "Yugoslavia (location)"
       ],
       [
@@ -1643,6 +1759,605 @@
      "type": "listen",
      "text": "Dok smo bili u redu za hleb, padao je sneg.",
      "translation": "While we were in the bread queue, it was snowing.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-43-l12",
+   "title": "Family tree",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "predak",
+       "ancestor"
+      ],
+      [
+       "potomak",
+       "descendant"
+      ],
+      [
+       "pradeda",
+       "great-grandfather"
+      ],
+      [
+       "prababa",
+       "great-grandmother"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moji preci su bili seljaci.",
+     "accepted": [
+      "My ancestors were farmers."
+     ],
+     "distractors": [
+      "young",
+      "same"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "On je potomak poznate porodice.",
+     "translation": "He's a descendant of a famous family.",
+     "answer": "pick",
+     "options": [
+      "Ova škola je njegova zadužbina.",
+      "On je potomak poznate porodice.",
+      "Moji preci su bili seljaci."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pradeda je imao konje.",
+     "accepted": [
+      "My great-grandfather had horses."
+     ],
+     "distractors": [
+      "listened",
+      "like"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prababa je živela sto godina.",
+     "translation": "My great-grandmother lived to a hundred.",
+     "answer": "pick",
+     "options": [
+      "Pradeda je poginuo u ratu.",
+      "Prababa je živela sto godina.",
+      "Baba je preživela rat."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moji preci su bili seljaci.",
+     "translation": "My ancestors were farmers.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He's a descendant of a famous family.",
+     "accepted": [
+      "On je potomak poznate porodice."
+     ],
+     "distractors": [
+      "autoput",
+      "slažu"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pradeda je imao konje.",
+     "translation": "My great-grandfather had horses.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My great-grandmother lived to a hundred.",
+     "accepted": [
+      "Prababa je živela sto godina."
+     ],
+     "distractors": [
+      "izgledao",
+      "dozvoljeno"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-43-l13",
+   "title": "War years",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "svetski rat",
+       "world war"
+      ],
+      [
+       "poginuti",
+       "to be killed"
+      ],
+      [
+       "preživeti",
+       "to survive"
+      ],
+      [
+       "ranjen",
+       "wounded"
+      ],
+      [
+       "okupacija",
+       "occupation"
+      ],
+      [
+       "oslobođenje",
+       "liberation"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Drugi svetski rat je trajao šest godina.",
+     "accepted": [
+      "The Second World War lasted six years."
+     ],
+     "distractors": [
+      "every",
+      "walked"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pradeda je poginuo u ratu.",
+     "translation": "My great-grandfather was killed in the war.",
+     "answer": "pick",
+     "options": [
+      "Pradeda je poginuo u ratu.",
+      "Mama je bila pionir.",
+      "Živeli su u socijalizmu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Baba je preživela rat.",
+     "accepted": [
+      "Grandma survived the war."
+     ],
+     "distractors": [
+      "don't",
+      "five"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Deda je bio ranjen u nogu.",
+     "translation": "Grandpa was wounded in the leg.",
+     "answer": "pick",
+     "options": [
+      "Baba je preživela rat.",
+      "Deda je bio ranjen u nogu.",
+      "Mama je bila pionir."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Okupacija je bila teška.",
+     "accepted": [
+      "The occupation was hard."
+     ],
+     "distractors": [
+      "summer",
+      "of"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Slavili su oslobođenje na trgu.",
+     "translation": "They celebrated the liberation in the square.",
+     "answer": "pick",
+     "options": [
+      "Slavili su oslobođenje na trgu.",
+      "Sećam se raspada Jugoslavije.",
+      "Carstvo je davno palo."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Drugi svetski rat je trajao šest godina.",
+     "translation": "The Second World War lasted six years.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My great-grandfather was killed in the war.",
+     "accepted": [
+      "Pradeda je poginuo u ratu."
+     ],
+     "distractors": [
+      "želela",
+      "limun"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Baba je preživela rat.",
+     "translation": "Grandma survived the war.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Grandpa was wounded in the leg.",
+     "accepted": [
+      "Deda je bio ranjen u nogu."
+     ],
+     "distractors": [
+      "bibera",
+      "sprat"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Okupacija je bila teška.",
+     "translation": "The occupation was hard.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They celebrated the liberation in the square.",
+     "accepted": [
+      "Slavili su oslobođenje na trgu."
+     ],
+     "distractors": [
+      "sedi",
+      "maja"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-43-l14",
+   "title": "Yugoslavia and after",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "komunizam",
+       "communism"
+      ],
+      [
+       "socijalizam",
+       "socialism"
+      ],
+      [
+       "pionir",
+       "pioneer"
+      ],
+      [
+       "raspad",
+       "break-up, collapse"
+      ],
+      [
+       "revolucija",
+       "revolution"
+      ],
+      [
+       "carstvo",
+       "empire"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Komunizam je bio pre mog vremena.",
+     "accepted": [
+      "Communism was before my time."
+     ],
+     "distractors": [
+      "same",
+      "year"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Živeli su u socijalizmu.",
+     "translation": "They lived under socialism.",
+     "answer": "pick",
+     "options": [
+      "Živeli su u socijalizmu.",
+      "Komunizam je bio pre mog vremena.",
+      "Prababa je živela sto godina."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Mama je bila pionir.",
+     "accepted": [
+      "Mum was a pioneer."
+     ],
+     "distractors": [
+      "made",
+      "but"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sećam se raspada Jugoslavije.",
+     "translation": "I remember the break-up of Yugoslavia.",
+     "answer": "pick",
+     "options": [
+      "Pradeda je poginuo u ratu.",
+      "Sećam se raspada Jugoslavije.",
+      "Slavili su oslobođenje na trgu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je bila prava revolucija.",
+     "accepted": [
+      "It was a real revolution."
+     ],
+     "distractors": [
+      "village",
+      "may"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Carstvo je davno palo.",
+     "translation": "The empire fell long ago.",
+     "answer": "pick",
+     "options": [
+      "Okupacija je bila teška.",
+      "Baba je preživela rat.",
+      "Carstvo je davno palo."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Komunizam je bio pre mog vremena.",
+     "translation": "Communism was before my time.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They lived under socialism.",
+     "accepted": [
+      "Živeli su u socijalizmu."
+     ],
+     "distractors": [
+      "fakulteta",
+      "prehlađena"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mama je bila pionir.",
+     "translation": "Mum was a pioneer.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I remember the break-up of Yugoslavia.",
+     "accepted": [
+      "Sećam se raspada Jugoslavije."
+     ],
+     "distractors": [
+      "tema",
+      "zaključak"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je bila prava revolucija.",
+     "translation": "It was a real revolution.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The empire fell long ago.",
+     "accepted": [
+      "Carstvo je davno palo."
+     ],
+     "distractors": [
+      "valjda",
+      "izađemo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-43-l15",
+   "title": "Old things",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pisaća mašina",
+       "typewriter"
+      ],
+      [
+       "fotoaparat",
+       "camera"
+      ],
+      [
+       "zadužbina",
+       "endowment, legacy building"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Na tavanu je pisaća mašina.",
+     "accepted": [
+      "There's a typewriter in the attic."
+     ],
+     "distractors": [
+      "mountains",
+      "records"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je dedin stari fotoaparat.",
+     "translation": "That's Grandpa's old camera.",
+     "answer": "pick",
+     "options": [
+      "To je dedin stari fotoaparat.",
+      "Komunizam je bio pre mog vremena.",
+      "To je bila prava revolucija."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ova škola je njegova zadužbina.",
+     "accepted": [
+      "This school is his endowment."
+     ],
+     "distractors": [
+      "because",
+      "eat"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na tavanu je pisaća mašina.",
+     "translation": "There's a typewriter in the attic.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's Grandpa's old camera.",
+     "accepted": [
+      "To je dedin stari fotoaparat."
+     ],
+     "distractors": [
+      "doneo",
+      "svetac"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova škola je njegova zadužbina.",
+     "translation": "This school is his endowment.",
      "answer": "type"
     }
    ]

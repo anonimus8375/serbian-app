@@ -127,6 +127,174 @@
   },
   "u rerni": {
    "en": "in the oven"
+  },
+  "rende": {
+   "en": "grater",
+   "vocab": "rende"
+  },
+  "izrendati": {
+   "en": "to grate",
+   "vocab": "izrendati"
+  },
+  "izrendaj": {
+   "en": "grate",
+   "vocab": "izrendati"
+  },
+  "varjača": {
+   "en": "wooden spoon",
+   "vocab": "varjaca"
+  },
+  "varjačom": {
+   "en": "with a wooden spoon",
+   "vocab": "varjaca"
+  },
+  "kutlača": {
+   "en": "ladle",
+   "vocab": "kutlaca"
+  },
+  "kutlačom": {
+   "en": "with a ladle",
+   "vocab": "kutlaca"
+  },
+  "cediljka": {
+   "en": "strainer",
+   "vocab": "cediljka"
+  },
+  "cediljku": {
+   "en": "strainer (as object)",
+   "vocab": "cediljka"
+  },
+  "daska za seckanje": {
+   "en": "chopping board",
+   "vocab": "daska-za-seckanje"
+  },
+  "dasci za seckanje": {
+   "en": "chopping board (on)",
+   "vocab": "daska-za-seckanje"
+  },
+  "oklagija": {
+   "en": "rolling pin",
+   "vocab": "oklagija"
+  },
+  "mikser": {
+   "en": "mixer",
+   "vocab": "mikser"
+  },
+  "kvasac": {
+   "en": "yeast",
+   "vocab": "kvasac"
+  },
+  "mesiti": {
+   "en": "to knead",
+   "vocab": "mesiti"
+  },
+  "mesi": {
+   "en": "is kneading",
+   "vocab": "mesiti"
+  },
+  "umesiti": {
+   "en": "to knead (finish)",
+   "vocab": "umesiti"
+  },
+  "umesila": {
+   "en": "kneaded, made (woman)",
+   "vocab": "umesiti"
+  },
+  "prašak za pecivo": {
+   "en": "baking powder",
+   "vocab": "prasak-za-pecivo"
+  },
+  "aleva paprika": {
+   "en": "paprika",
+   "vocab": "aleva-paprika"
+  },
+  "aleve paprike": {
+   "en": "of paprika",
+   "vocab": "aleva-paprika"
+  },
+  "lovorov list": {
+   "en": "bay leaf",
+   "vocab": "lovorov-list"
+  },
+  "suvi začin": {
+   "en": "dry seasoning",
+   "vocab": "suvi-zacin"
+  },
+  "cimet": {
+   "en": "cinnamon",
+   "vocab": "cimet"
+  },
+  "vanila": {
+   "en": "vanilla",
+   "vocab": "vanila"
+  },
+  "sa vanilom": {
+   "en": "with vanilla",
+   "vocab": "vanila"
+  },
+  "posoliti": {
+   "en": "to salt",
+   "vocab": "posoliti"
+  },
+  "posolila": {
+   "en": "salted (woman)",
+   "vocab": "posoliti"
+  },
+  "prokuvati": {
+   "en": "to bring to the boil",
+   "vocab": "prokuvati"
+  },
+  "prokuva": {
+   "en": "boils",
+   "vocab": "prokuvati"
+  },
+  "preliti": {
+   "en": "to pour over",
+   "vocab": "preliti"
+  },
+  "prelij": {
+   "en": "pour over",
+   "vocab": "preliti"
+  },
+  "čokoladom": {
+   "en": "with chocolate",
+   "vocab": "cokolada"
+  },
+  "kuvan": {
+   "en": "boiled",
+   "vocab": "kuvan"
+  },
+  "kuvano": {
+   "en": "boiled (neuter)",
+   "vocab": "kuvan"
+  },
+  "pržen": {
+   "en": "fried",
+   "vocab": "przen"
+  },
+  "prženi": {
+   "en": "fried",
+   "vocab": "przen"
+  },
+  "dimljen": {
+   "en": "smoked",
+   "vocab": "dimljen"
+  },
+  "dimljeni": {
+   "en": "smoked",
+   "vocab": "dimljen"
+  },
+  "punjen": {
+   "en": "stuffed",
+   "vocab": "punjen"
+  },
+  "punjene": {
+   "en": "stuffed (plural)",
+   "vocab": "punjen"
+  },
+  "tikvice": {
+   "en": "courgettes",
+   "vocab": "tikvica"
   }
  },
  "glossaryEn": {
@@ -1424,6 +1592,750 @@
      "text": "Hleb je u rerni.",
      "translation": "The bread is in the oven.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-32-l11",
+   "title": "Kitchen tools",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "rende",
+       "grater"
+      ],
+      [
+       "izrendati",
+       "to grate"
+      ],
+      [
+       "varjača",
+       "wooden spoon"
+      ],
+      [
+       "kutlača",
+       "ladle"
+      ],
+      [
+       "cediljka",
+       "strainer"
+      ],
+      [
+       "daska za seckanje",
+       "chopping board"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gde je rende?",
+     "accepted": [
+      "Where's the grater?"
+     ],
+     "distractors": [
+      "stand",
+      "need"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izrendaj sir.",
+     "translation": "Grate the cheese.",
+     "answer": "pick",
+     "options": [
+      "Treba mi oklagija.",
+      "Izrendaj sir.",
+      "Baba mesi hleb."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Promešaj supu varjačom.",
+     "accepted": [
+      "Stir the soup with a wooden spoon."
+     ],
+     "distractors": [
+      "fry",
+      "making"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sipaj čorbu kutlačom.",
+     "translation": "Pour the soup with a ladle.",
+     "answer": "pick",
+     "options": [
+      "Luk je na dasci za seckanje.",
+      "Sipaj čorbu kutlačom.",
+      "Kupi svež kvasac."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dodaj mi cediljku.",
+     "accepted": [
+      "Pass me the strainer."
+     ],
+     "distractors": [
+      "let",
+      "onions"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Luk je na dasci za seckanje.",
+     "translation": "The onion is on the chopping board.",
+     "answer": "pick",
+     "options": [
+      "Luk je na dasci za seckanje.",
+      "Danas kuvam punjene tikvice.",
+      "Prelij kolač čokoladom."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je rende?",
+     "translation": "Where's the grater?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Grate the cheese.",
+     "accepted": [
+      "Izrendaj sir."
+     ],
+     "distractors": [
+      "paprike",
+      "zet"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Promešaj supu varjačom.",
+     "translation": "Stir the soup with a wooden spoon.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Pour the soup with a ladle.",
+     "accepted": [
+      "Sipaj čorbu kutlačom."
+     ],
+     "distractors": [
+      "ukusan",
+      "burek"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dodaj mi cediljku.",
+     "translation": "Pass me the strainer.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The onion is on the chopping board.",
+     "accepted": [
+      "Luk je na dasci za seckanje."
+     ],
+     "distractors": [
+      "mali",
+      "ujak"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-32-l12",
+   "title": "Baking",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "oklagija",
+       "rolling pin"
+      ],
+      [
+       "mikser",
+       "mixer"
+      ],
+      [
+       "kvasac",
+       "yeast"
+      ],
+      [
+       "mesiti",
+       "to knead"
+      ],
+      [
+       "umesiti",
+       "to knead (finish)"
+      ],
+      [
+       "prašak za pecivo",
+       "baking powder"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Treba mi oklagija.",
+     "accepted": [
+      "I need a rolling pin."
+     ],
+     "distractors": [
+      "see",
+      "next"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Naš mikser je star i bučan.",
+     "translation": "Our mixer is old and noisy.",
+     "answer": "pick",
+     "options": [
+      "Treba mi oklagija.",
+      "Naš mikser je star i bučan.",
+      "Sipaj čorbu kutlačom."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kupi svež kvasac.",
+     "accepted": [
+      "Buy fresh yeast."
+     ],
+     "distractors": [
+      "pot",
+      "stands"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Baba mesi hleb.",
+     "translation": "Grandma is kneading bread.",
+     "answer": "pick",
+     "options": [
+      "Prženi krompir je ukusan.",
+      "Stavi jedan lovorov list.",
+      "Baba mesi hleb."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Umesila sam hleb.",
+     "accepted": [
+      "I made some bread."
+     ],
+     "distractors": [
+      "more",
+      "hours"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kupi mleko, jaja i prašak za pecivo.",
+     "translation": "Buy milk, eggs and baking powder.",
+     "answer": "pick",
+     "options": [
+      "Prženi krompir je ukusan.",
+      "Kupi svež kvasac.",
+      "Kupi mleko, jaja i prašak za pecivo."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba mi oklagija.",
+     "translation": "I need a rolling pin.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Our mixer is old and noisy.",
+     "accepted": [
+      "Naš mikser je star i bučan."
+     ],
+     "distractors": [
+      "dana",
+      "otac"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kupi svež kvasac.",
+     "translation": "Buy fresh yeast.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Grandma is kneading bread.",
+     "accepted": [
+      "Baba mesi hleb."
+     ],
+     "distractors": [
+      "treći",
+      "donesi"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Umesila sam hleb.",
+     "translation": "I made some bread.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Buy milk, eggs and baking powder.",
+     "accepted": [
+      "Kupi mleko, jaja i prašak za pecivo."
+     ],
+     "distractors": [
+      "zaljubila",
+      "zgodna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-32-l13",
+   "title": "Spices",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "aleva paprika",
+       "paprika"
+      ],
+      [
+       "lovorov list",
+       "bay leaf"
+      ],
+      [
+       "suvi začin",
+       "dry seasoning"
+      ],
+      [
+       "cimet",
+       "cinnamon"
+      ],
+      [
+       "vanila",
+       "vanilla"
+      ],
+      [
+       "posoliti",
+       "to salt"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dodaj malo aleve paprike.",
+     "accepted": [
+      "Add a little paprika."
+     ],
+     "distractors": [
+      "five",
+      "coffee"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stavi jedan lovorov list.",
+     "translation": "Put in one bay leaf.",
+     "answer": "pick",
+     "options": [
+      "Luk je na dasci za seckanje.",
+      "Danas kuvam punjene tikvice.",
+      "Stavi jedan lovorov list."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne treba nam suvi začin.",
+     "accepted": [
+      "We don't need dry seasoning."
+     ],
+     "distractors": [
+      "making",
+      "half"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kolač, čokolada i cimet!",
+     "translation": "Cake, chocolate and cinnamon!",
+     "answer": "pick",
+     "options": [
+      "Kolač, čokolada i cimet!",
+      "Stavi jedan lovorov list.",
+      "Baba mesi hleb."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Volim kolač sa vanilom.",
+     "accepted": [
+      "I love vanilla cake."
+     ],
+     "distractors": [
+      "do",
+      "needs"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Jesi li posolila supu?",
+     "translation": "Did you salt the soup?",
+     "answer": "pick",
+     "options": [
+      "Jesi li posolila supu?",
+      "Gde je rende?",
+      "Luk je na dasci za seckanje."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dodaj malo aleve paprike.",
+     "translation": "Add a little paprika.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Put in one bay leaf.",
+     "accepted": [
+      "Stavi jedan lovorov list."
+     ],
+     "distractors": [
+      "subotu",
+      "Srbin"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne treba nam suvi začin.",
+     "translation": "We don't need dry seasoning.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Cake, chocolate and cinnamon!",
+     "accepted": [
+      "Kolač, čokolada i cimet!"
+     ],
+     "distractors": [
+      "sastojci",
+      "loše"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Volim kolač sa vanilom.",
+     "translation": "I love vanilla cake.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Did you salt the soup?",
+     "accepted": [
+      "Jesi li posolila supu?"
+     ],
+     "distractors": [
+      "nama",
+      "godine"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-32-l14",
+   "title": "On the stove",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "prokuvati",
+       "to bring to the boil"
+      ],
+      [
+       "preliti",
+       "to pour over"
+      ],
+      [
+       "kuvan",
+       "boiled"
+      ],
+      [
+       "pržen",
+       "fried"
+      ],
+      [
+       "dimljen",
+       "smoked"
+      ],
+      [
+       "punjen",
+       "stuffed"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Neka voda prokuva.",
+     "accepted": [
+      "Let the water come to the boil."
+     ],
+     "distractors": [
+      "hour",
+      "taste"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prelij kolač čokoladom.",
+     "translation": "Pour chocolate over the cake.",
+     "answer": "pick",
+     "options": [
+      "Ovo je dimljeni sir.",
+      "Kupi svež kvasac.",
+      "Prelij kolač čokoladom."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoću jedno kuvano jaje.",
+     "accepted": [
+      "I want a boiled egg."
+     ],
+     "distractors": [
+      "hours",
+      "isn't"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prženi krompir je ukusan.",
+     "translation": "Fried potatoes are tasty.",
+     "answer": "pick",
+     "options": [
+      "Dodaj mi cediljku.",
+      "Prženi krompir je ukusan.",
+      "Ovo je dimljeni sir."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je dimljeni sir.",
+     "accepted": [
+      "This is smoked cheese."
+     ],
+     "distractors": [
+      "sauerkraut",
+      "coffee"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Danas kuvam punjene tikvice.",
+     "translation": "Today I'm cooking stuffed courgettes.",
+     "answer": "pick",
+     "options": [
+      "Izrendaj sir.",
+      "Prženi krompir je ukusan.",
+      "Danas kuvam punjene tikvice."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Neka voda prokuva.",
+     "translation": "Let the water come to the boil.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Pour chocolate over the cake.",
+     "accepted": [
+      "Prelij kolač čokoladom."
+     ],
+     "distractors": [
+      "dođi",
+      "užasno"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću jedno kuvano jaje.",
+     "translation": "I want a boiled egg.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Fried potatoes are tasty.",
+     "accepted": [
+      "Prženi krompir je ukusan."
+     ],
+     "distractors": [
+      "park",
+      "pljeskavicu"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je dimljeni sir.",
+     "translation": "This is smoked cheese.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Today I'm cooking stuffed courgettes.",
+     "accepted": [
+      "Danas kuvam punjene tikvice."
+     ],
+     "distractors": [
+      "putovanje",
+      "koji"
+     ]
     }
    ]
   },

@@ -295,6 +295,90 @@
   "snega": {
    "en": "snow (genitive)",
    "vocab": "sneg"
+  },
+  "praznoverje": {
+   "en": "superstition",
+   "vocab": "praznoverje"
+  },
+  "gatara": {
+   "en": "fortune-teller",
+   "vocab": "gatara"
+  },
+  "šolju": {
+   "en": "cup (as object)",
+   "vocab": "solja"
+  },
+  "gatati": {
+   "en": "to tell fortunes",
+   "vocab": "gatati"
+  },
+  "gata": {
+   "en": "tells fortunes",
+   "vocab": "gatati"
+  },
+  "horoskop": {
+   "en": "horoscope",
+   "vocab": "horoskop"
+  },
+  "kletva": {
+   "en": "curse",
+   "vocab": "kletva"
+  },
+  "kletve": {
+   "en": "curses",
+   "vocab": "kletva"
+  },
+  "uklet": {
+   "en": "haunted, cursed",
+   "vocab": "uklet"
+  },
+  "ukleta": {
+   "en": "haunted (feminine)",
+   "vocab": "uklet"
+  },
+  "vampir": {
+   "en": "vampire",
+   "vocab": "vampir"
+  },
+  "srpska": {
+   "en": "Serbian (feminine)",
+   "vocab": "vampir"
+  },
+  "vanzemaljac": {
+   "en": "alien",
+   "vocab": "vanzemaljac"
+  },
+  "vanzemaljca": {
+   "en": "alien (as object)",
+   "vocab": "vanzemaljac"
+  },
+  "mit": {
+   "en": "myth",
+   "vocab": "mit"
+  },
+  "natprirodan": {
+   "en": "supernatural",
+   "vocab": "natprirodan"
+  },
+  "natprirodne": {
+   "en": "supernatural (plural)",
+   "vocab": "natprirodan"
+  },
+  "neobjašnjiv": {
+   "en": "inexplicable",
+   "vocab": "neobjasnjiv"
+  },
+  "neobjašnjivo": {
+   "en": "inexplicable (neuter)",
+   "vocab": "neobjasnjiv"
+  },
+  "tajanstven": {
+   "en": "mysterious",
+   "vocab": "tajanstven"
+  },
+  "tajanstveni": {
+   "en": "mysterious",
+   "vocab": "tajanstven"
   }
  },
  "glossaryEn": {
@@ -1854,6 +1938,378 @@
    ]
   },
   {
+   "id": "b2-14-l13",
+   "title": "Superstitions",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "praznoverje",
+       "superstition"
+      ],
+      [
+       "gatara",
+       "fortune-teller"
+      ],
+      [
+       "gatati",
+       "to tell fortunes"
+      ],
+      [
+       "horoskop",
+       "horoscope"
+      ],
+      [
+       "kletva",
+       "curse"
+      ],
+      [
+       "uklet",
+       "haunted, cursed"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je samo praznoverje.",
+     "accepted": [
+      "It's just superstition."
+     ],
+     "distractors": [
+      "only",
+      "rich"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gatara mi je gledala u šolju.",
+     "translation": "The fortune-teller read my coffee cup.",
+     "answer": "pick",
+     "options": [
+      "Reč “vampir” je srpska.",
+      "Gatara mi je gledala u šolju.",
+      "Ima natprirodne moći."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tetka gata iz kafe.",
+     "accepted": [
+      "My aunt tells fortunes from coffee."
+     ],
+     "distractors": [
+      "anyway",
+      "expected"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šta kaže moj horoskop?",
+     "translation": "What does my horoscope say?",
+     "answer": "pick",
+     "options": [
+      "Tetka gata iz kafe.",
+      "Šta kaže moj horoskop?",
+      "Gatara mi je gledala u šolju."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Veruješ li u kletve?",
+     "accepted": [
+      "Do you believe in curses?"
+     ],
+     "distractors": [
+      "bought",
+      "what's"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kažu da je ta kuća ukleta.",
+     "translation": "They say that house is haunted.",
+     "answer": "pick",
+     "options": [
+      "Video sam vanzemaljca!",
+      "Tetka gata iz kafe.",
+      "Kažu da je ta kuća ukleta."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je samo praznoverje.",
+     "translation": "It's just superstition.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The fortune-teller read my coffee cup.",
+     "accepted": [
+      "Gatara mi je gledala u šolju."
+     ],
+     "distractors": [
+      "umutiš",
+      "dole"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tetka gata iz kafe.",
+     "translation": "My aunt tells fortunes from coffee.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What does my horoscope say?",
+     "accepted": [
+      "Šta kaže moj horoskop?"
+     ],
+     "distractors": [
+      "padobran",
+      "planinarenje"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Veruješ li u kletve?",
+     "translation": "Do you believe in curses?",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They say that house is haunted.",
+     "accepted": [
+      "Kažu da je ta kuća ukleta."
+     ],
+     "distractors": [
+      "leti",
+      "blata"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-14-l14",
+   "title": "Out of this world",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "vampir",
+       "vampire"
+      ],
+      [
+       "vanzemaljac",
+       "alien"
+      ],
+      [
+       "mit",
+       "myth"
+      ],
+      [
+       "natprirodan",
+       "supernatural"
+      ],
+      [
+       "neobjašnjiv",
+       "inexplicable"
+      ],
+      [
+       "tajanstven",
+       "mysterious"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Reč “vampir” je srpska.",
+     "accepted": [
+      "The word “vampire” is Serbian."
+     ],
+     "distractors": [
+      "company",
+      "fairies"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Video sam vanzemaljca!",
+     "translation": "I saw an alien!",
+     "answer": "pick",
+     "options": [
+      "Video sam vanzemaljca!",
+      "Gatara mi je gledala u šolju.",
+      "Ima natprirodne moći."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je mit, nije istina.",
+     "accepted": [
+      "That's a myth, it's not true."
+     ],
+     "distractors": [
+      "ghosts",
+      "genuine"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ima natprirodne moći.",
+     "translation": "She has supernatural powers.",
+     "answer": "pick",
+     "options": [
+      "Reč “vampir” je srpska.",
+      "Ima natprirodne moći.",
+      "Video sam vanzemaljca!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je potpuno neobjašnjivo.",
+     "accepted": [
+      "It's completely inexplicable."
+     ],
+     "distractors": [
+      "knock",
+      "can"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je taj tajanstveni gost?",
+     "translation": "Who's that mysterious guest?",
+     "answer": "pick",
+     "options": [
+      "To je samo praznoverje.",
+      "Veruješ li u kletve?",
+      "Ko je taj tajanstveni gost?"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Reč “vampir” je srpska.",
+     "translation": "The word “vampire” is Serbian.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I saw an alien!",
+     "accepted": [
+      "Video sam vanzemaljca!"
+     ],
+     "distractors": [
+      "oblak",
+      "na"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je mit, nije istina.",
+     "translation": "That's a myth, it's not true.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She has supernatural powers.",
+     "accepted": [
+      "Ima natprirodne moći."
+     ],
+     "distractors": [
+      "prezentacija",
+      "bradu"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je potpuno neobjašnjivo.",
+     "translation": "It's completely inexplicable.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Who's that mysterious guest?",
+     "accepted": [
+      "Ko je taj tajanstveni gost?"
+     ],
+     "distractors": [
+      "kovrdžava",
+      "roštilj"
+     ]
+    }
+   ]
+  },
+  {
    "id": "b2-14-l8",
    "title": "Your turn: rumours",
    "kind": "your-turn",
@@ -2225,8 +2681,8 @@
      "Očekuje se sneg."
     ],
     "distractors": [
-     "rakije",
-     "uđemo"
+     "crveni",
+     "nestala"
     ]
    },
    {

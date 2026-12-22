@@ -108,6 +108,38 @@
   },
   "pored kuhinje": {
    "en": "next to the kitchen"
+  },
+  "plafon": {
+   "en": "ceiling",
+   "vocab": "plafon"
+  },
+  "balkon": {
+   "en": "balcony",
+   "vocab": "balkon"
+  },
+  "ostava": {
+   "en": "pantry",
+   "vocab": "ostava"
+  },
+  "trpezarija": {
+   "en": "dining room",
+   "vocab": "trpezarija"
+  },
+  "u trpezariji": {
+   "en": "in the dining room",
+   "vocab": "trpezarija"
+  },
+  "garaža": {
+   "en": "garage",
+   "vocab": "garaza"
+  },
+  "u garaži": {
+   "en": "in the garage",
+   "vocab": "garaza"
+  },
+  "ograda": {
+   "en": "fence",
+   "vocab": "ograda"
   }
  },
  "glossaryEn": {
@@ -488,7 +520,7 @@
       "Na kom si spratu?"
      ],
      "distractors": [
-      "srbija",
+      "Srbija",
       "hvala"
      ],
      "grammar": "ordinals-floor"
@@ -1068,6 +1100,193 @@
        "u kraju",
        "in the neighbourhood"
       ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-34-l9",
+   "title": "Around the house",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "plafon",
+       "ceiling"
+      ],
+      [
+       "balkon",
+       "balcony"
+      ],
+      [
+       "ostava",
+       "pantry"
+      ],
+      [
+       "trpezarija",
+       "dining room"
+      ],
+      [
+       "garaža",
+       "garage"
+      ],
+      [
+       "ograda",
+       "fence"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Plafon je star, ali lep.",
+     "accepted": [
+      "The ceiling is old, but beautiful.",
+      "The ceiling is old, but nice."
+     ],
+     "distractors": [
+      "office",
+      "three"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Soba ima mali balkon.",
+     "translation": "The room has a small balcony.",
+     "answer": "pick",
+     "options": [
+      "Ostava je pored kuhinje.",
+      "Soba ima mali balkon.",
+      "Ova ograda je stara."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ostava je pored kuhinje.",
+     "accepted": [
+      "The pantry is next to the kitchen."
+     ],
+     "distractors": [
+      "hall",
+      "neighbourhood"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Jedemo u trpezariji.",
+     "translation": "We eat in the dining room.",
+     "answer": "pick",
+     "options": [
+      "Ova ograda je stara.",
+      "Jedemo u trpezariji.",
+      "Plafon je star, ali lep."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Auto je u garaži.",
+     "accepted": [
+      "The car is in the garage."
+     ],
+     "distractors": [
+      "what's",
+      "office"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova ograda je stara.",
+     "translation": "This fence is old.",
+     "answer": "pick",
+     "options": [
+      "Ostava je pored kuhinje.",
+      "Soba ima mali balkon.",
+      "Ova ograda je stara."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Plafon je star, ali lep.",
+     "translation": "The ceiling is old, but beautiful.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The room has a small balcony.",
+     "accepted": [
+      "Soba ima mali balkon."
+     ],
+     "distractors": [
+      "u",
+      "kasno"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ostava je pored kuhinje.",
+     "translation": "The pantry is next to the kitchen.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We eat in the dining room.",
+     "accepted": [
+      "Jedemo u trpezariji."
+     ],
+     "distractors": [
+      "šunka",
+      "garaža"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Auto je u garaži.",
+     "translation": "The car is in the garage.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This fence is old.",
+     "accepted": [
+      "Ova ograda je stara."
+     ],
+     "distractors": [
+      "najviše",
+      "i"
      ]
     }
    ]

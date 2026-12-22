@@ -102,6 +102,62 @@
   },
   "produženja": {
    "en": "renewal, extension (genitive): zbog produženja boravka"
+  },
+  "učtiv": {
+   "en": "polite",
+   "vocab": "uctiv"
+  },
+  "učtivo": {
+   "en": "politely",
+   "vocab": "uctivo"
+  },
+  "ljubaznost": {
+   "en": "kindness",
+   "vocab": "ljubaznost"
+  },
+  "na ljubaznosti": {
+   "en": "for your kindness",
+   "vocab": "ljubaznost"
+  },
+  "ustručavati se": {
+   "en": "to hold back, to be too shy to",
+   "vocab": "ustrucavati-se"
+  },
+  "ustručavate": {
+   "en": "you hold back (with “se”)",
+   "vocab": "ustrucavati-se"
+  },
+  "pojačati": {
+   "en": "to turn up",
+   "vocab": "pojacati"
+  },
+  "pojačaj": {
+   "en": "turn up",
+   "vocab": "pojacati"
+  },
+  "stišati": {
+   "en": "to turn down",
+   "vocab": "stisati"
+  },
+  "stišaš": {
+   "en": "you turn down",
+   "vocab": "stisati"
+  },
+  "smetnja": {
+   "en": "disturbance, interference",
+   "vocab": "smetnja"
+  },
+  "na smetnji": {
+   "en": "for the disturbance",
+   "vocab": "smetnja"
+  },
+  "strpiti se": {
+   "en": "to be patient",
+   "vocab": "strpiti-se"
+  },
+  "strpi": {
+   "en": "be patient (with “se”)",
+   "vocab": "strpiti-se"
   }
  },
  "glossaryEn": {
@@ -637,7 +693,7 @@
      ],
      "distractors": [
       "jako",
-      "beogradu"
+      "Beogradu"
      ],
      "grammar": "polite-requests"
     },
@@ -1430,6 +1486,264 @@
      "text": "Dobar dan, doktore.",
      "translation": "Good morning, doctor.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-15-l12",
+   "title": "Polite people",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "učtiv",
+       "polite"
+      ],
+      [
+       "učtivo",
+       "politely"
+      ],
+      [
+       "ljubaznost",
+       "kindness"
+      ],
+      [
+       "ustručavati se",
+       "to hold back, to be too shy to"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Vaš sin je jako učtiv.",
+     "accepted": [
+      "Your son is very polite."
+     ],
+     "distractors": [
+      "not",
+      "open"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pitaj ga učtivo.",
+     "translation": "Ask him politely.",
+     "answer": "pick",
+     "options": [
+      "Pitaj ga učtivo.",
+      "Možeš li da stišaš televizor?",
+      "Hvala na ljubaznosti."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hvala na ljubaznosti.",
+     "accepted": [
+      "Thank you for your kindness."
+     ],
+     "distractors": [
+      "another",
+      "don't"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemojte da se ustručavate, uzmite još!",
+     "translation": "Don't be shy, have some more!",
+     "answer": "pick",
+     "options": [
+      "Hvala na ljubaznosti.",
+      "Nemojte da se ustručavate, uzmite još!",
+      "Izvinite na smetnji."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vaš sin je jako učtiv.",
+     "translation": "Your son is very polite.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Ask him politely.",
+     "accepted": [
+      "Pitaj ga učtivo."
+     ],
+     "distractors": [
+      "zaista",
+      "čika"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hvala na ljubaznosti.",
+     "translation": "Thank you for your kindness.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Don't be shy, have some more!",
+     "accepted": [
+      "Nemojte da se ustručavate, uzmite još!"
+     ],
+     "distractors": [
+      "devetnaestog",
+      "čujete"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-15-l13",
+   "title": "Louder, quieter",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pojačati",
+       "to turn up"
+      ],
+      [
+       "stišati",
+       "to turn down"
+      ],
+      [
+       "smetnja",
+       "disturbance, interference"
+      ],
+      [
+       "strpiti se",
+       "to be patient"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pojačaj muziku!",
+     "accepted": [
+      "Turn the music up!"
+     ],
+     "distractors": [
+      "big",
+      "rather"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možeš li da stišaš televizor?",
+     "translation": "Can you turn the TV down?",
+     "answer": "pick",
+     "options": [
+      "Pitaj ga učtivo.",
+      "Možeš li da stišaš televizor?",
+      "Pojačaj muziku!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Izvinite na smetnji.",
+     "accepted": [
+      "Sorry for the disturbance."
+     ],
+     "distractors": [
+      "fill",
+      "i'll"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Strpi se još malo.",
+     "translation": "Be patient a little longer.",
+     "answer": "pick",
+     "options": [
+      "Strpi se još malo.",
+      "Vaš sin je jako učtiv.",
+      "Izvinite na smetnji."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pojačaj muziku!",
+     "translation": "Turn the music up!",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Can you turn the TV down?",
+     "accepted": [
+      "Možeš li da stišaš televizor?"
+     ],
+     "distractors": [
+      "banka",
+      "filmovi"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izvinite na smetnji.",
+     "translation": "Sorry for the disturbance.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Be patient a little longer.",
+     "accepted": [
+      "Strpi se još malo."
+     ],
+     "distractors": [
+      "laptop",
+      "planove"
+     ]
     }
    ]
   },

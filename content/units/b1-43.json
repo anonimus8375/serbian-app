@@ -113,6 +113,182 @@
   },
   "radim na tome": {
    "en": "I'm working on it"
+  },
+  "konkurs": {
+   "en": "job opening, competition",
+   "vocab": "konkurs"
+  },
+  "otvoren": {
+   "en": "open (masculine)",
+   "vocab": "otvoriti"
+  },
+  "petka": {
+   "en": "Friday (genitive)",
+   "vocab": "petak"
+  },
+  "kandidat": {
+   "en": "candidate",
+   "vocab": "kandidat"
+  },
+  "kvalifikacija": {
+   "en": "qualification",
+   "vocab": "kvalifikacija"
+  },
+  "kvalifikacije": {
+   "en": "qualifications",
+   "vocab": "kvalifikacija"
+  },
+  "vaše": {
+   "en": "your (Vi, neuter)",
+   "vocab": "vas"
+  },
+  "iskusan": {
+   "en": "experienced",
+   "vocab": "iskusan"
+  },
+  "iskusnog": {
+   "en": "experienced (as object)",
+   "vocab": "iskusan"
+  },
+  "programera": {
+   "en": "programmer (as object)",
+   "vocab": "programer"
+  },
+  "neiskusan": {
+   "en": "inexperienced",
+   "vocab": "neiskusan"
+  },
+  "samostalan": {
+   "en": "independent",
+   "vocab": "samostalan"
+  },
+  "samostalna": {
+   "en": "independent (feminine)",
+   "vocab": "samostalan"
+  },
+  "znanje": {
+   "en": "knowledge",
+   "vocab": "znanje"
+  },
+  "poznavanje": {
+   "en": "knowledge, command",
+   "vocab": "poznavanje"
+  },
+  "sposobnost": {
+   "en": "ability",
+   "vocab": "sposobnost"
+  },
+  "sposoban": {
+   "en": "capable",
+   "vocab": "sposoban"
+  },
+  "sposobna": {
+   "en": "capable (feminine)",
+   "vocab": "sposoban"
+  },
+  "nesposoban": {
+   "en": "incapable",
+   "vocab": "nesposoban"
+  },
+  "timski": {
+   "en": "team (adj)",
+   "vocab": "timski"
+  },
+  "zaposlenje": {
+   "en": "employment",
+   "vocab": "zaposlenje"
+  },
+  "zapošljavati": {
+   "en": "to employ",
+   "vocab": "zaposljavati"
+  },
+  "zapošljava": {
+   "en": "employs",
+   "vocab": "zaposljavati"
+  },
+  "puno radno vreme": {
+   "en": "full time",
+   "vocab": "puno-radno-vreme"
+  },
+  "plaćen": {
+   "en": "paid",
+   "vocab": "placen"
+  },
+  "zaraditi": {
+   "en": "to earn",
+   "vocab": "zaraditi"
+  },
+  "zaradiš": {
+   "en": "you earn",
+   "vocab": "zaraditi"
+  },
+  "zarada": {
+   "en": "earnings",
+   "vocab": "zarada"
+  },
+  "nezaposlen": {
+   "en": "unemployed",
+   "vocab": "nezaposlen"
+  },
+  "trenutno": {
+   "en": "currently",
+   "vocab": "nezaposlen"
+  },
+  "nezaposlenost": {
+   "en": "unemployment",
+   "vocab": "nezaposlenost"
+  },
+  "zanimanje": {
+   "en": "occupation",
+   "vocab": "zanimanje"
+  },
+  "struka": {
+   "en": "profession, trade",
+   "vocab": "struka"
+  },
+  "u struci": {
+   "en": "in one's profession",
+   "vocab": "struka"
+  },
+  "stručan": {
+   "en": "professional, expert",
+   "vocab": "strucan"
+  },
+  "stručna": {
+   "en": "expert (feminine)",
+   "vocab": "strucan"
+  },
+  "stručnjak": {
+   "en": "expert",
+   "vocab": "strucnjak"
+  },
+  "jezike": {
+   "en": "languages (as object)",
+   "vocab": "jezik"
+  },
+  "napredovanje": {
+   "en": "promotion, progress",
+   "vocab": "napredovanje"
+  },
+  "na napredovanju": {
+   "en": "on your promotion",
+   "vocab": "napredovanje"
+  },
+  "usavršavanje": {
+   "en": "training, further study",
+   "vocab": "usavrsavanje"
+  },
+  "beč": {
+   "en": "Vienna",
+   "vocab": "usavrsavanje"
+  },
+  "seminar": {
+   "en": "seminar",
+   "vocab": "seminar"
+  },
+  "obuka": {
+   "en": "training",
+   "vocab": "obuka"
   }
  },
  "glossaryEn": {
@@ -1271,6 +1447,879 @@
      "distractors": [
       "kojoj",
       "planiramo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-43-l10",
+   "title": "The job interview",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "konkurs",
+       "job opening, competition"
+      ],
+      [
+       "kandidat",
+       "candidate"
+      ],
+      [
+       "kvalifikacija",
+       "qualification"
+      ],
+      [
+       "iskusan",
+       "experienced"
+      ],
+      [
+       "neiskusan",
+       "inexperienced"
+      ],
+      [
+       "samostalan",
+       "independent"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Konkurs je otvoren do petka.",
+     "accepted": [
+      "The job opening is open until Friday."
+     ],
+     "distractors": [
+      "you",
+      "from"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vi ste najbolji kandidat.",
+     "translation": "You're the best candidate.",
+     "answer": "pick",
+     "options": [
+      "Koje je Vaše zanimanje?",
+      "Vi ste najbolji kandidat.",
+      "Seminar traje dva dana."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koje su Vaše kvalifikacije?",
+     "accepted": [
+      "What are your qualifications?"
+     ],
+     "distractors": [
+      "me",
+      "lunch"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tražimo iskusnog programera.",
+     "translation": "We're looking for an experienced programmer.",
+     "answer": "pick",
+     "options": [
+      "Trenutno sam nezaposlen.",
+      "Idem na usavršavanje u Beč.",
+      "Tražimo iskusnog programera."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Mlad je i neiskusan.",
+     "accepted": [
+      "He's young and inexperienced."
+     ],
+     "distractors": [
+      "is",
+      "what"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U poslu sam samostalna.",
+     "translation": "I'm independent in my work.",
+     "answer": "pick",
+     "options": [
+      "U poslu sam samostalna.",
+      "Koje su Vaše kvalifikacije?",
+      "Imaš sposobnost da slušaš."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Konkurs je otvoren do petka.",
+     "translation": "The job opening is open until Friday.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You're the best candidate.",
+     "accepted": [
+      "Vi ste najbolji kandidat."
+     ],
+     "distractors": [
+      "ideš",
+      "ponovite"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koje su Vaše kvalifikacije?",
+     "translation": "What are your qualifications?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're looking for an experienced programmer.",
+     "accepted": [
+      "Tražimo iskusnog programera."
+     ],
+     "distractors": [
+      "fotografijom",
+      "moje"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mlad je i neiskusan.",
+     "translation": "He's young and inexperienced.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm independent in my work.",
+     "accepted": [
+      "U poslu sam samostalna."
+     ],
+     "distractors": [
+      "ukus",
+      "uplašena"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-43-l11",
+   "title": "What I can do",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "znanje",
+       "knowledge"
+      ],
+      [
+       "poznavanje",
+       "knowledge, command"
+      ],
+      [
+       "sposobnost",
+       "ability"
+      ],
+      [
+       "sposoban",
+       "capable"
+      ],
+      [
+       "nesposoban",
+       "incapable"
+      ],
+      [
+       "timski",
+       "team (adj)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Znanje se uvek isplati.",
+     "accepted": [
+      "Knowledge always pays off."
+     ],
+     "distractors": [
+      "at",
+      "been"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Poznavanje jezika je važno.",
+     "translation": "Knowledge of languages is important.",
+     "answer": "pick",
+     "options": [
+      "Poznavanje jezika je važno.",
+      "U poslu sam samostalna.",
+      "To je timski rad."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imaš sposobnost da slušaš.",
+     "accepted": [
+      "You have the ability to listen."
+     ],
+     "distractors": [
+      "more",
+      "trial"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ona je jako sposobna.",
+     "translation": "She's very capable.",
+     "answer": "pick",
+     "options": [
+      "Novi šef je nesposoban.",
+      "Ne radim u struci.",
+      "Ona je jako sposobna."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Novi šef je nesposoban.",
+     "accepted": [
+      "The new boss is incompetent."
+     ],
+     "distractors": [
+      "from",
+      "start"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je timski rad.",
+     "translation": "That's teamwork.",
+     "answer": "pick",
+     "options": [
+      "Tražim stalno zaposlenje.",
+      "To je timski rad.",
+      "Novi šef je nesposoban."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Znanje se uvek isplati.",
+     "translation": "Knowledge always pays off.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Knowledge of languages is important.",
+     "accepted": [
+      "Poznavanje jezika je važno."
+     ],
+     "distractors": [
+      "petka",
+      "boravka"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaš sposobnost da slušaš.",
+     "translation": "You have the ability to listen.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She's very capable.",
+     "accepted": [
+      "Ona je jako sposobna."
+     ],
+     "distractors": [
+      "petkom",
+      "zaboravio"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Novi šef je nesposoban.",
+     "translation": "The new boss is incompetent.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's teamwork.",
+     "accepted": [
+      "To je timski rad."
+     ],
+     "distractors": [
+      "grad",
+      "skreni"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-43-l12",
+   "title": "Hired",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zaposlenje",
+       "employment"
+      ],
+      [
+       "zapošljavati",
+       "to employ"
+      ],
+      [
+       "puno radno vreme",
+       "full time"
+      ],
+      [
+       "plaćen",
+       "paid"
+      ],
+      [
+       "zaraditi",
+       "to earn"
+      ],
+      [
+       "zarada",
+       "earnings"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tražim stalno zaposlenje.",
+     "accepted": [
+      "I'm looking for permanent employment."
+     ],
+     "distractors": [
+      "team",
+      "when"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova firma zapošljava mlade ljude.",
+     "translation": "This company employs young people.",
+     "answer": "pick",
+     "options": [
+      "Ne radim u struci.",
+      "Ova firma zapošljava mlade ljude.",
+      "Treba nam stručna pomoć."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Radim puno radno vreme.",
+     "accepted": [
+      "I work full time."
+     ],
+     "distractors": [
+      "well",
+      "it's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Posao je dobro plaćen.",
+     "translation": "The job is well paid.",
+     "answer": "pick",
+     "options": [
+      "Tražimo iskusnog programera.",
+      "Posao je dobro plaćen.",
+      "Mlad je i neiskusan."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koliko možeš da zaradiš?",
+     "accepted": [
+      "How much can you earn?"
+     ],
+     "distractors": [
+      "put",
+      "people"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zarada je odlična.",
+     "translation": "The earnings are excellent.",
+     "answer": "pick",
+     "options": [
+      "Radim puno radno vreme.",
+      "Zarada je odlična.",
+      "Novi šef je nesposoban."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tražim stalno zaposlenje.",
+     "translation": "I'm looking for permanent employment.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This company employs young people.",
+     "accepted": [
+      "Ova firma zapošljava mlade ljude."
+     ],
+     "distractors": [
+      "razmislićemo",
+      "terasu"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Radim puno radno vreme.",
+     "translation": "I work full time.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The job is well paid.",
+     "accepted": [
+      "Posao je dobro plaćen."
+     ],
+     "distractors": [
+      "bolnice",
+      "ekran"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koliko možeš da zaradiš?",
+     "translation": "How much can you earn?",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The earnings are excellent.",
+     "accepted": [
+      "Zarada je odlična."
+     ],
+     "distractors": [
+      "skuplje",
+      "odlučio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-43-l13",
+   "title": "Looking for work",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "nezaposlen",
+       "unemployed"
+      ],
+      [
+       "nezaposlenost",
+       "unemployment"
+      ],
+      [
+       "zanimanje",
+       "occupation"
+      ],
+      [
+       "struka",
+       "profession, trade"
+      ],
+      [
+       "stručan",
+       "professional, expert"
+      ],
+      [
+       "stručnjak",
+       "expert"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Trenutno sam nezaposlen.",
+     "accepted": [
+      "I'm currently unemployed."
+     ],
+     "distractors": [
+      "lunch",
+      "asked"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nezaposlenost je veliki problem.",
+     "translation": "Unemployment is a big problem.",
+     "answer": "pick",
+     "options": [
+      "Nezaposlenost je veliki problem.",
+      "Poznavanje jezika je važno.",
+      "Imaš sposobnost da slušaš."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koje je Vaše zanimanje?",
+     "accepted": [
+      "What's your occupation?"
+     ],
+     "distractors": [
+      "years",
+      "like"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne radim u struci.",
+     "translation": "I don't work in my profession.",
+     "answer": "pick",
+     "options": [
+      "Tražimo iskusnog programera.",
+      "Zarada je odlična.",
+      "Ne radim u struci."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Treba nam stručna pomoć.",
+     "accepted": [
+      "We need expert help."
+     ],
+     "distractors": [
+      "point",
+      "employer"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ona je stručnjak za jezike.",
+     "translation": "She's a language expert.",
+     "answer": "pick",
+     "options": [
+      "Ona je stručnjak za jezike.",
+      "Zarada je odlična.",
+      "Novi šef je nesposoban."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Trenutno sam nezaposlen.",
+     "translation": "I'm currently unemployed.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Unemployment is a big problem.",
+     "accepted": [
+      "Nezaposlenost je veliki problem."
+     ],
+     "distractors": [
+      "frizer",
+      "popravio"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koje je Vaše zanimanje?",
+     "translation": "What's your occupation?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't work in my profession.",
+     "accepted": [
+      "Ne radim u struci."
+     ],
+     "distractors": [
+      "vama",
+      "kupovina"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba nam stručna pomoć.",
+     "translation": "We need expert help.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She's a language expert.",
+     "accepted": [
+      "Ona je stručnjak za jezike."
+     ],
+     "distractors": [
+      "mu",
+      "magla"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-43-l14",
+   "title": "Getting ahead",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "napredovanje",
+       "promotion, progress"
+      ],
+      [
+       "usavršavanje",
+       "training, further study"
+      ],
+      [
+       "seminar",
+       "seminar"
+      ],
+      [
+       "obuka",
+       "training"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Čestitam na napredovanju!",
+     "accepted": [
+      "Congratulations on your promotion!"
+     ],
+     "distractors": [
+      "are",
+      "start"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idem na usavršavanje u Beč.",
+     "translation": "I'm going to Vienna for further training.",
+     "answer": "pick",
+     "options": [
+      "Ova firma zapošljava mlade ljude.",
+      "Novi šef je nesposoban.",
+      "Idem na usavršavanje u Beč."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Seminar traje dva dana.",
+     "accepted": [
+      "The seminar lasts two days."
+     ],
+     "distractors": [
+      "touch",
+      "i'm"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Obuka je besplatna.",
+     "translation": "The training is free.",
+     "answer": "pick",
+     "options": [
+      "Obuka je besplatna.",
+      "Koje su Vaše kvalifikacije?",
+      "Tražimo iskusnog programera."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Čestitam na napredovanju!",
+     "translation": "Congratulations on your promotion!",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm going to Vienna for further training.",
+     "accepted": [
+      "Idem na usavršavanje u Beč."
+     ],
+     "distractors": [
+      "hiljade",
+      "patike"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Seminar traje dva dana.",
+     "translation": "The seminar lasts two days.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The training is free.",
+     "accepted": [
+      "Obuka je besplatna."
+     ],
+     "distractors": [
+      "čekala",
+      "nesposoban"
      ]
     }
    ]

@@ -108,6 +108,78 @@
   },
   "peškire": {
    "en": "towels (as object)"
+  },
+  "prenoćište": {
+   "en": "place to stay the night",
+   "vocab": "prenociste"
+  },
+  "prenoćiti": {
+   "en": "to stay the night",
+   "vocab": "prenociti"
+  },
+  "prenoćite": {
+   "en": "you stay the night",
+   "vocab": "prenociti"
+  },
+  "noćenje": {
+   "en": "overnight stay",
+   "vocab": "nocenje"
+  },
+  "hostel": {
+   "en": "hostel",
+   "vocab": "hostel"
+  },
+  "pansion": {
+   "en": "guest house",
+   "vocab": "pansion"
+  },
+  "zvezdica": {
+   "en": "star (hotel rating), asterisk",
+   "vocab": "zvezdica"
+  },
+  "zvezdice": {
+   "en": "stars",
+   "vocab": "zvezdica"
+  },
+  "jednokrevetna soba": {
+   "en": "single room",
+   "vocab": "jednokrevetna-soba"
+  },
+  "posteljina": {
+   "en": "bed linen",
+   "vocab": "posteljina"
+  },
+  "ventilator": {
+   "en": "fan",
+   "vocab": "ventilator"
+  },
+  "minibar": {
+   "en": "minibar",
+   "vocab": "minibar"
+  },
+  "sobarica": {
+   "en": "maid",
+   "vocab": "sobarica"
+  },
+  "odjaviti se": {
+   "en": "to check out",
+   "vocab": "odjaviti-se"
+  },
+  "odjavimo": {
+   "en": "we check out (with “se”)",
+   "vocab": "odjaviti-se"
+  },
+  "bežični": {
+   "en": "wireless",
+   "vocab": "bezicni"
+  },
+  "doplata": {
+   "en": "surcharge, extra charge",
+   "vocab": "doplata"
+  },
+  "uz doplatu": {
+   "en": "at an extra charge",
+   "vocab": "doplata"
   }
  },
  "glossaryEn": {
@@ -1278,6 +1350,445 @@
       "Imam rezervaciju.",
       "Treba mi još peškira."
      ]
+    }
+   ]
+  },
+  {
+   "id": "a2-48-l10",
+   "title": "A place to sleep",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "prenoćište",
+       "place to stay the night"
+      ],
+      [
+       "prenoćiti",
+       "to stay the night"
+      ],
+      [
+       "noćenje",
+       "overnight stay"
+      ],
+      [
+       "hostel",
+       "hostel"
+      ],
+      [
+       "pansion",
+       "guest house"
+      ],
+      [
+       "zvezdica",
+       "star (hotel rating), asterisk"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Treba nam prenoćište za dve noći.",
+     "accepted": [
+      "We need somewhere to stay for two nights."
+     ],
+     "distractors": [
+      "room",
+      "people"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možete da prenoćite kod nas.",
+     "translation": "You can stay the night at ours.",
+     "answer": "pick",
+     "options": [
+      "Ovaj hostel je jeftin i čist.",
+      "Možete da prenoćite kod nas.",
+      "Imate li bežični internet?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koliko košta noćenje?",
+     "accepted": [
+      "How much is one night?"
+     ],
+     "distractors": [
+      "away",
+      "pay"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj hostel je jeftin i čist.",
+     "translation": "This hostel is cheap and clean.",
+     "answer": "pick",
+     "options": [
+      "Ovaj hostel je jeftin i čist.",
+      "Hoćemo da se odjavimo.",
+      "Pansion ima samo pet soba."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pansion ima samo pet soba.",
+     "accepted": [
+      "The guest house has only five rooms."
+     ],
+     "distractors": [
+      "by",
+      "let's"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je hotel sa tri zvezdice.",
+     "translation": "This is a three-star hotel.",
+     "answer": "pick",
+     "options": [
+      "Ovaj hostel je jeftin i čist.",
+      "Ovo je hotel sa tri zvezdice.",
+      "Treba nam prenoćište za dve noći."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba nam prenoćište za dve noći.",
+     "translation": "We need somewhere to stay for two nights.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You can stay the night at ours.",
+     "accepted": [
+      "Možete da prenoćite kod nas."
+     ],
+     "distractors": [
+      "deda",
+      "drug"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koliko košta noćenje?",
+     "translation": "How much is one night?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This hostel is cheap and clean.",
+     "accepted": [
+      "Ovaj hostel je jeftin i čist."
+     ],
+     "distractors": [
+      "direktan",
+      "planinu"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pansion ima samo pet soba.",
+     "translation": "The guest house has only five rooms.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This is a three-star hotel.",
+     "accepted": [
+      "Ovo je hotel sa tri zvezdice."
+     ],
+     "distractors": [
+      "ćevapa",
+      "otišla"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-48-l11",
+   "title": "In the room",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "jednokrevetna soba",
+       "single room"
+      ],
+      [
+       "posteljina",
+       "bed linen"
+      ],
+      [
+       "ventilator",
+       "fan"
+      ],
+      [
+       "minibar",
+       "minibar"
+      ],
+      [
+       "sobarica",
+       "maid"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Treba mi jednokrevetna soba.",
+     "accepted": [
+      "I need a single room."
+     ],
+     "distractors": [
+      "on",
+      "are"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Posteljina je čista.",
+     "translation": "The bed linen is clean.",
+     "answer": "pick",
+     "options": [
+      "Posteljina je čista.",
+      "Pansion ima samo pet soba.",
+      "Imate li bežični internet?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "U sobi ima ventilator.",
+     "accepted": [
+      "There's a fan in the room."
+     ],
+     "distractors": [
+      "card",
+      "work"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Minibar je prazan!",
+     "translation": "The minibar is empty!",
+     "answer": "pick",
+     "options": [
+      "Hoćemo da se odjavimo.",
+      "Možete da prenoćite kod nas.",
+      "Minibar je prazan!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sobarica dolazi u deset.",
+     "accepted": [
+      "The maid comes at ten."
+     ],
+     "distractors": [
+      "are",
+      "name"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba mi jednokrevetna soba.",
+     "translation": "I need a single room.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The bed linen is clean.",
+     "accepted": [
+      "Posteljina je čista."
+     ],
+     "distractors": [
+      "uzeću",
+      "sat"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U sobi ima ventilator.",
+     "translation": "There's a fan in the room.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The minibar is empty!",
+     "accepted": [
+      "Minibar je prazan!"
+     ],
+     "distractors": [
+      "u",
+      "peglam"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sobarica dolazi u deset.",
+     "translation": "The maid comes at ten.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-48-l12",
+   "title": "Checking out",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "odjaviti se",
+       "to check out"
+      ],
+      [
+       "bežični",
+       "wireless"
+      ],
+      [
+       "doplata",
+       "surcharge, extra charge"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoćemo da se odjavimo.",
+     "accepted": [
+      "We want to check out."
+     ],
+     "distractors": [
+      "on",
+      "a"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imate li bežični internet?",
+     "translation": "Do you have wireless internet?",
+     "answer": "pick",
+     "options": [
+      "Pansion ima samo pet soba.",
+      "Koliko košta noćenje?",
+      "Imate li bežični internet?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li je doručak uz doplatu?",
+     "accepted": [
+      "Is breakfast at an extra charge?"
+     ],
+     "distractors": [
+      "when",
+      "stairs"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoćemo da se odjavimo.",
+     "translation": "We want to check out.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Do you have wireless internet?",
+     "accepted": [
+      "Imate li bežični internet?"
+     ],
+     "distractors": [
+      "govorimo",
+      "uzmite"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li je doručak uz doplatu?",
+     "translation": "Is breakfast at an extra charge?",
+     "answer": "type"
     }
    ]
   },

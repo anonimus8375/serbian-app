@@ -184,6 +184,74 @@
   "tanjira": {
    "en": "plates (genitive); plate (genitive)",
    "vocab": "tanjir"
+  },
+  "odsustvo": {
+   "en": "absence, leave",
+   "vocab": "odsustvo"
+  },
+  "odsustvu": {
+   "en": "absence (in)",
+   "vocab": "odsustvo"
+  },
+  "zalivaj": {
+   "en": "water",
+   "vocab": "odsustvo"
+  },
+  "zalivanje": {
+   "en": "watering",
+   "vocab": "zalivanje"
+  },
+  "na zalivanju": {
+   "en": "for watering",
+   "vocab": "zalivanje"
+  },
+  "rezervni ključ": {
+   "en": "spare key",
+   "vocab": "rezervni-kljuc"
+  },
+  "rezervni": {
+   "en": "spare",
+   "vocab": "rezervni"
+  },
+  "rezervnu": {
+   "en": "spare (feminine, as object)",
+   "vocab": "rezervni"
+  },
+  "sijalicu": {
+   "en": "light bulb (as object)",
+   "vocab": "sijalica"
+  },
+  "biljka": {
+   "en": "plant",
+   "vocab": "biljka"
+  },
+  "sobna biljka": {
+   "en": "house plant",
+   "vocab": "sobna-biljka"
+  },
+  "sobnu biljku": {
+   "en": "house plant (as object)",
+   "vocab": "sobna-biljka"
+  },
+  "saksija": {
+   "en": "flowerpot",
+   "vocab": "saksija"
+  },
+  "saksiju": {
+   "en": "flowerpot (as object)",
+   "vocab": "saksija"
+  },
+  "srušila": {
+   "en": "knocked over (woman)",
+   "vocab": "saksija"
+  },
+  "uredan": {
+   "en": "tidy",
+   "vocab": "uredan"
+  },
+  "neuredan": {
+   "en": "untidy",
+   "vocab": "neuredan"
   }
  },
  "glossaryEn": {
@@ -1617,6 +1685,290 @@
      "type": "listen",
      "text": "Zvaće se kao njegov deda.",
      "translation": "He'll be named after his grandad.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-34-l11",
+   "title": "While I'm away",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "odsustvo",
+       "absence, leave"
+      ],
+      [
+       "zalivanje",
+       "watering"
+      ],
+      [
+       "rezervni ključ",
+       "spare key"
+      ],
+      [
+       "rezervni",
+       "spare"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "U mom odsustvu zalivaj cveće.",
+     "accepted": [
+      "Water the flowers while I'm away."
+     ],
+     "distractors": [
+      "couldn't",
+      "know"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hvala na zalivanju!",
+     "translation": "Thanks for watering the plants!",
+     "answer": "pick",
+     "options": [
+      "Rezervni ključ je kod komšinice.",
+      "Kupila sam sobnu biljku.",
+      "Hvala na zalivanju!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Rezervni ključ je kod komšinice.",
+     "accepted": [
+      "The neighbour has the spare key."
+     ],
+     "distractors": [
+      "see",
+      "they"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaš li rezervnu sijalicu?",
+     "translation": "Do you have a spare light bulb?",
+     "answer": "pick",
+     "options": [
+      "Mačka je srušila saksiju.",
+      "Moj cimer nije baš uredan.",
+      "Imaš li rezervnu sijalicu?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U mom odsustvu zalivaj cveće.",
+     "translation": "Water the flowers while I'm away.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Thanks for watering the plants!",
+     "accepted": [
+      "Hvala na zalivanju!"
+     ],
+     "distractors": [
+      "gotova",
+      "dešava"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Rezervni ključ je kod komšinice.",
+     "translation": "The neighbour has the spare key.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Do you have a spare light bulb?",
+     "accepted": [
+      "Imaš li rezervnu sijalicu?"
+     ],
+     "distractors": [
+      "kupuju",
+      "pitu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-34-l12",
+   "title": "Plants",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "biljka",
+       "plant"
+      ],
+      [
+       "sobna biljka",
+       "house plant"
+      ],
+      [
+       "saksija",
+       "flowerpot"
+      ],
+      [
+       "uredan",
+       "tidy"
+      ],
+      [
+       "neuredan",
+       "untidy"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ova biljka voli sunce.",
+     "accepted": [
+      "This plant likes the sun."
+     ],
+     "distractors": [
+      "my",
+      "cream's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kupila sam sobnu biljku.",
+     "translation": "I bought a house plant.",
+     "answer": "pick",
+     "options": [
+      "Kupila sam sobnu biljku.",
+      "Izvini, stan je neuredan.",
+      "Imaš li rezervnu sijalicu?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Mačka je srušila saksiju.",
+     "accepted": [
+      "The cat knocked over the flowerpot."
+     ],
+     "distractors": [
+      "she'll",
+      "nice"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj cimer nije baš uredan.",
+     "translation": "My flatmate isn't exactly tidy.",
+     "answer": "pick",
+     "options": [
+      "Izvini, stan je neuredan.",
+      "Mačka je srušila saksiju.",
+      "Moj cimer nije baš uredan."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Izvini, stan je neuredan.",
+     "accepted": [
+      "Sorry, the flat is untidy."
+     ],
+     "distractors": [
+      "days",
+      "once"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova biljka voli sunce.",
+     "translation": "This plant likes the sun.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I bought a house plant.",
+     "accepted": [
+      "Kupila sam sobnu biljku."
+     ],
+     "distractors": [
+      "stanar",
+      "kumovi"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mačka je srušila saksiju.",
+     "translation": "The cat knocked over the flowerpot.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My flatmate isn't exactly tidy.",
+     "accepted": [
+      "Moj cimer nije baš uredan."
+     ],
+     "distractors": [
+      "baba",
+      "glasno"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izvini, stan je neuredan.",
+     "translation": "Sorry, the flat is untidy.",
      "answer": "type"
     }
    ]

@@ -135,6 +135,74 @@
   },
   "niš": {
    "en": "Niš (city in the south)"
+  },
+  "zalutati": {
+   "en": "to get lost",
+   "vocab": "zalutati"
+  },
+  "zalutali": {
+   "en": "got lost (plural)",
+   "vocab": "zalutati"
+  },
+  "lutati": {
+   "en": "to wander",
+   "vocab": "lutati"
+  },
+  "lutamo": {
+   "en": "we wander",
+   "vocab": "lutati"
+  },
+  "ćorsokak": {
+   "en": "dead end",
+   "vocab": "corsokak"
+  },
+  "uličica": {
+   "en": "little street",
+   "vocab": "ulicica"
+  },
+  "uličicu": {
+   "en": "little street (as object)",
+   "vocab": "ulicica"
+  },
+  "ugao": {
+   "en": "corner",
+   "vocab": "ugao"
+  },
+  "u uglu": {
+   "en": "in the corner",
+   "vocab": "ugao"
+  },
+  "pravac": {
+   "en": "direction",
+   "vocab": "pravac"
+  },
+  "uputiti": {
+   "en": "to direct",
+   "vocab": "uputiti"
+  },
+  "uputite": {
+   "en": "you direct",
+   "vocab": "uputiti"
+  },
+  "oznaka": {
+   "en": "sign, marking",
+   "vocab": "oznaka"
+  },
+  "oznake": {
+   "en": "signs",
+   "vocab": "oznaka"
+  },
+  "pratite": {
+   "en": "follow",
+   "vocab": "pratiti"
+  },
+  "orijentir": {
+   "en": "landmark",
+   "vocab": "orijentir"
+  },
+  "orijentacija": {
+   "en": "sense of direction",
+   "vocab": "orijentacija"
   }
  },
  "glossaryEn": {
@@ -1650,6 +1718,316 @@
    ]
   },
   {
+   "id": "b1-13-l13",
+   "title": "Lost in the streets",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zalutati",
+       "to get lost"
+      ],
+      [
+       "lutati",
+       "to wander"
+      ],
+      [
+       "ćorsokak",
+       "dead end"
+      ],
+      [
+       "uličica",
+       "little street"
+      ],
+      [
+       "ugao",
+       "corner"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zalutali smo u centru.",
+     "accepted": [
+      "We got lost in the centre."
+     ],
+     "distractors": [
+      "awful",
+      "find"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Lutamo već pola sata.",
+     "translation": "We've been wandering for half an hour.",
+     "answer": "pick",
+     "options": [
+      "Lutamo već pola sata.",
+      "Sto u uglu je slobodan.",
+      "To je dobar pravac."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ova ulica je ćorsokak.",
+     "accepted": [
+      "This street is a dead end."
+     ],
+     "distractors": [
+      "noon",
+      "corner"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Skrenite u malu uličicu.",
+     "translation": "Turn into the little street.",
+     "answer": "pick",
+     "options": [
+      "To je dobar pravac.",
+      "Pratite oznake.",
+      "Skrenite u malu uličicu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sto u uglu je slobodan.",
+     "accepted": [
+      "The table in the corner is free."
+     ],
+     "distractors": [
+      "never",
+      "send"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zalutali smo u centru.",
+     "translation": "We got lost in the centre.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We've been wandering for half an hour.",
+     "accepted": [
+      "Lutamo već pola sata."
+     ],
+     "distractors": [
+      "ukusna",
+      "navijam"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova ulica je ćorsokak.",
+     "translation": "This street is a dead end.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Turn into the little street.",
+     "accepted": [
+      "Skrenite u malu uličicu."
+     ],
+     "distractors": [
+      "svinjetina",
+      "svira"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sto u uglu je slobodan.",
+     "translation": "The table in the corner is free.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-13-l14",
+   "title": "Find the way",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pravac",
+       "direction"
+      ],
+      [
+       "uputiti",
+       "to direct"
+      ],
+      [
+       "oznaka",
+       "sign, marking"
+      ],
+      [
+       "orijentir",
+       "landmark"
+      ],
+      [
+       "orijentacija",
+       "sense of direction"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je dobar pravac.",
+     "accepted": [
+      "That's the right direction."
+     ],
+     "distractors": [
+      "me",
+      "sitting"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možete li da me uputite do stanice?",
+     "translation": "Can you direct me to the station?",
+     "answer": "pick",
+     "options": [
+      "Možete li da me uputite do stanice?",
+      "Skrenite u malu uličicu.",
+      "Ova ulica je ćorsokak."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pratite oznake.",
+     "accepted": [
+      "Follow the signs."
+     ],
+     "distractors": [
+      "start",
+      "let's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Crkva je dobar orijentir.",
+     "translation": "The church is a good landmark.",
+     "answer": "pick",
+     "options": [
+      "Pratite oznake.",
+      "Crkva je dobar orijentir.",
+      "Zalutali smo u centru."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moja orijentacija je loša.",
+     "accepted": [
+      "My sense of direction is bad."
+     ],
+     "distractors": [
+      "excuse",
+      "left"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je dobar pravac.",
+     "translation": "That's the right direction.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Can you direct me to the station?",
+     "accepted": [
+      "Možete li da me uputite do stanice?"
+     ],
+     "distractors": [
+      "izgubili",
+      "nisi"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pratite oznake.",
+     "translation": "Follow the signs.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The church is a good landmark.",
+     "accepted": [
+      "Crkva je dobar orijentir."
+     ],
+     "distractors": [
+      "javio",
+      "trista"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja orijentacija je loša.",
+     "translation": "My sense of direction is bad.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
    "id": "b1-13-l8",
    "title": "Your turn: find the flat",
    "kind": "your-turn",
@@ -2058,8 +2436,8 @@
      "Bar imate terasu!"
     ],
     "distractors": [
-     "tvrđava",
-     "kupamo"
+     "upoznali",
+     "košulju"
     ]
    },
    {

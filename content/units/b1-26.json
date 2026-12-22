@@ -89,6 +89,86 @@
   "položila": {
    "en": "passed (an exam, woman)",
    "vocab": "poloziti"
+  },
+  "izjaviti": {
+   "en": "to state",
+   "vocab": "izjaviti"
+  },
+  "izjavio": {
+   "en": "stated (man)",
+   "vocab": "izjaviti"
+  },
+  "izjava": {
+   "en": "statement",
+   "vocab": "izjava"
+  },
+  "čudna": {
+   "en": "strange (feminine)",
+   "vocab": "cudno"
+  },
+  "citat": {
+   "en": "quote",
+   "vocab": "citat"
+  },
+  "citirati": {
+   "en": "to quote",
+   "vocab": "citirati"
+  },
+  "citira": {
+   "en": "quotes",
+   "vocab": "citirati"
+  },
+  "navesti": {
+   "en": "to cite, to give",
+   "vocab": "navesti"
+  },
+  "navedeš": {
+   "en": "you give",
+   "vocab": "navesti"
+  },
+  "prepričati": {
+   "en": "to retell",
+   "vocab": "prepricati"
+  },
+  "prepričaj": {
+   "en": "retell",
+   "vocab": "prepricati"
+  },
+  "prepričavati": {
+   "en": "to retell (usually)",
+   "vocab": "prepricavati"
+  },
+  "prepričava": {
+   "en": "retells",
+   "vocab": "prepricavati"
+  },
+  "nagovestiti": {
+   "en": "to hint",
+   "vocab": "nagovestiti"
+  },
+  "nagovestila": {
+   "en": "hinted (woman)",
+   "vocab": "nagovestiti"
+  },
+  "odlazi": {
+   "en": "leaves",
+   "vocab": "odlaziti"
+  },
+  "poricati": {
+   "en": "to deny",
+   "vocab": "poricati"
+  },
+  "poriče": {
+   "en": "denies",
+   "vocab": "poricati"
+  },
+  "dodavati": {
+   "en": "to add",
+   "vocab": "dodavati"
+  },
+  "dodaje": {
+   "en": "adds",
+   "vocab": "dodavati"
   }
  },
  "glossaryEn": {
@@ -895,7 +975,7 @@
       "Rekao je da dođeš."
      ],
      "distractors": [
-      "italiju",
+      "Italiju",
       "jedeš"
      ],
      "grammar": "reported-orders"
@@ -1399,6 +1479,316 @@
      "type": "listen",
      "text": "Prenesite Uni moj pozdrav!",
      "translation": "Give Una my regards!",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-26-l11",
+   "title": "He said, she said",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "izjaviti",
+       "to state"
+      ],
+      [
+       "izjava",
+       "statement"
+      ],
+      [
+       "citat",
+       "quote"
+      ],
+      [
+       "citirati",
+       "to quote"
+      ],
+      [
+       "navesti",
+       "to cite, to give"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Izjavio je da ne zna ništa.",
+     "accepted": [
+      "He stated that he knew nothing."
+     ],
+     "distractors": [
+      "talked",
+      "lived"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je čudna izjava.",
+     "translation": "That's a strange statement.",
+     "answer": "pick",
+     "options": [
+      "Ovo je moj omiljeni citat.",
+      "To je čudna izjava.",
+      "Deda uvek prepričava iste priče."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je moj omiljeni citat.",
+     "accepted": [
+      "This is my favourite quote."
+     ],
+     "distractors": [
+      "us",
+      "wasn't"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stalno citira filmove.",
+     "translation": "He's always quoting films.",
+     "answer": "pick",
+     "options": [
+      "Nagovestila je da odlazi.",
+      "Možeš li da navedeš razlog?",
+      "Stalno citira filmove."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Možeš li da navedeš razlog?",
+     "accepted": [
+      "Can you give a reason?"
+     ],
+     "distractors": [
+      "hungry",
+      "everyone"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izjavio je da ne zna ništa.",
+     "translation": "He stated that he knew nothing.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's a strange statement.",
+     "accepted": [
+      "To je čudna izjava."
+     ],
+     "distractors": [
+      "jabuke",
+      "tramvajem"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je moj omiljeni citat.",
+     "translation": "This is my favourite quote.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He's always quoting films.",
+     "accepted": [
+      "Stalno citira filmove."
+     ],
+     "distractors": [
+      "malo",
+      "zove"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možeš li da navedeš razlog?",
+     "translation": "Can you give a reason?",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-26-l12",
+   "title": "Retell, hint, deny",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "prepričati",
+       "to retell"
+      ],
+      [
+       "prepričavati",
+       "to retell (usually)"
+      ],
+      [
+       "nagovestiti",
+       "to hint"
+      ],
+      [
+       "poricati",
+       "to deny"
+      ],
+      [
+       "dodavati",
+       "to add"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Prepričaj mi film.",
+     "accepted": [
+      "Tell me the plot of the film."
+     ],
+     "distractors": [
+      "should",
+      "been"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Deda uvek prepričava iste priče.",
+     "translation": "Grandpa always retells the same stories.",
+     "answer": "pick",
+     "options": [
+      "Sve poriče!",
+      "Stalno citira filmove.",
+      "Deda uvek prepričava iste priče."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nagovestila je da odlazi.",
+     "accepted": [
+      "She hinted that she was leaving."
+     ],
+     "distractors": [
+      "vesna",
+      "loves"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sve poriče!",
+     "translation": "He denies everything!",
+     "answer": "pick",
+     "options": [
+      "Stalno citira filmove.",
+      "Sve poriče!",
+      "Deda uvek prepričava iste priče."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Uvek nešto dodaje.",
+     "accepted": [
+      "He always adds something."
+     ],
+     "distractors": [
+      "she's",
+      "knows"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prepričaj mi film.",
+     "translation": "Tell me the plot of the film.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Grandpa always retells the same stories.",
+     "accepted": [
+      "Deda uvek prepričava iste priče."
+     ],
+     "distractors": [
+      "kuvaš",
+      "svinjetina"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nagovestila je da odlazi.",
+     "translation": "She hinted that she was leaving.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He denies everything!",
+     "accepted": [
+      "Sve poriče!"
+     ],
+     "distractors": [
+      "tatu",
+      "ružan"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uvek nešto dodaje.",
+     "translation": "He always adds something.",
      "answer": "type"
     }
    ]

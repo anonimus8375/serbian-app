@@ -99,6 +99,66 @@
   "pošaljem": {
    "en": "(that) I send",
    "vocab": "poslati"
+  },
+  "sekretar": {
+   "en": "secretary",
+   "vocab": "sekretar"
+  },
+  "sekretara": {
+   "en": "secretary (as object)",
+   "vocab": "sekretar"
+  },
+  "pitajte": {
+   "en": "ask",
+   "vocab": "pitati"
+  },
+  "računovođa": {
+   "en": "accountant",
+   "vocab": "racunovodja"
+  },
+  "računovodstvo": {
+   "en": "accounting",
+   "vocab": "racunovodstvo"
+  },
+  "u računovodstvu": {
+   "en": "in accounting",
+   "vocab": "racunovodstvo"
+  },
+  "nadređeni": {
+   "en": "superior",
+   "vocab": "nadredjeni"
+  },
+  "dobavljač": {
+   "en": "supplier",
+   "vocab": "dobavljac"
+  },
+  "pripravnik": {
+   "en": "trainee",
+   "vocab": "pripravnik"
+  },
+  "mentor": {
+   "en": "mentor",
+   "vocab": "mentor"
+  },
+  "rokovnik": {
+   "en": "diary, planner",
+   "vocab": "rokovnik"
+  },
+  "preopterećen": {
+   "en": "overloaded",
+   "vocab": "preopterecen"
+  },
+  "preopterećena": {
+   "en": "overloaded (feminine)",
+   "vocab": "preopterecen"
+  },
+  "ulizica": {
+   "en": "suck-up",
+   "vocab": "ulizica"
+  },
+  "prava": {
+   "en": "real (feminine)",
+   "vocab": "pravo"
   }
  },
  "glossaryEn": {
@@ -1225,6 +1285,316 @@
       "noge",
       "dvorište"
      ]
+    }
+   ]
+  },
+  {
+   "id": "b1-44-l10",
+   "title": "In the office",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "sekretar",
+       "secretary"
+      ],
+      [
+       "računovođa",
+       "accountant"
+      ],
+      [
+       "računovodstvo",
+       "accounting"
+      ],
+      [
+       "nadređeni",
+       "superior"
+      ],
+      [
+       "dobavljač",
+       "supplier"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pitajte sekretara.",
+     "accepted": [
+      "Ask the secretary."
+     ],
+     "distractors": [
+      "have",
+      "nine"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Naš računovođa je strog.",
+     "translation": "Our accountant is strict.",
+     "answer": "pick",
+     "options": [
+      "Dobavljač opet kasni.",
+      "Naš računovođa je strog.",
+      "Pitajte sekretara."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ona radi u računovodstvu.",
+     "accepted": [
+      "She works in accounting."
+     ],
+     "distractors": [
+      "whole",
+      "day"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je tvoj nadređeni?",
+     "translation": "Who's your superior?",
+     "answer": "pick",
+     "options": [
+      "Dobavljač opet kasni.",
+      "Ko je tvoj nadređeni?",
+      "Sve pišem u rokovnik."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dobavljač opet kasni.",
+     "accepted": [
+      "The supplier is late again."
+     ],
+     "distractors": [
+      "drink",
+      "stefan"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pitajte sekretara.",
+     "translation": "Ask the secretary.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Our accountant is strict.",
+     "accepted": [
+      "Naš računovođa je strog."
+     ],
+     "distractors": [
+      "kuvamo",
+      "obično"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ona radi u računovodstvu.",
+     "translation": "She works in accounting.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Who's your superior?",
+     "accepted": [
+      "Ko je tvoj nadređeni?"
+     ],
+     "distractors": [
+      "gospodine",
+      "vrata"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dobavljač opet kasni.",
+     "translation": "The supplier is late again.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-44-l11",
+   "title": "New at work",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pripravnik",
+       "trainee"
+      ],
+      [
+       "mentor",
+       "mentor"
+      ],
+      [
+       "rokovnik",
+       "diary, planner"
+      ],
+      [
+       "preopterećen",
+       "overloaded"
+      ],
+      [
+       "ulizica",
+       "suck-up"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Počeo sam kao pripravnik.",
+     "accepted": [
+      "I started as a trainee."
+     ],
+     "distractors": [
+      "before",
+      "work"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj mentor mi puno pomaže.",
+     "translation": "My mentor helps me a lot.",
+     "answer": "pick",
+     "options": [
+      "Moj mentor mi puno pomaže.",
+      "Naš računovođa je strog.",
+      "On je prava ulizica."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sve pišem u rokovnik.",
+     "accepted": [
+      "I write everything in my planner."
+     ],
+     "distractors": [
+      "floor",
+      "there's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ove nedelje sam preopterećena.",
+     "translation": "I'm overloaded this week.",
+     "answer": "pick",
+     "options": [
+      "On je prava ulizica.",
+      "Ona radi u računovodstvu.",
+      "Ove nedelje sam preopterećena."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "On je prava ulizica.",
+     "accepted": [
+      "He's a real suck-up."
+     ],
+     "distractors": [
+      "i've",
+      "end"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Počeo sam kao pripravnik.",
+     "translation": "I started as a trainee.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My mentor helps me a lot.",
+     "accepted": [
+      "Moj mentor mi puno pomaže."
+     ],
+     "distractors": [
+      "imaš",
+      "razumete"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sve pišem u rokovnik.",
+     "translation": "I write everything in my planner.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm overloaded this week.",
+     "accepted": [
+      "Ove nedelje sam preopterećena."
+     ],
+     "distractors": [
+      "najgora",
+      "pomoći"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "On je prava ulizica.",
+     "translation": "He's a real suck-up.",
+     "answer": "type"
     }
    ]
   },

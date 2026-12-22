@@ -109,6 +109,86 @@
   },
   "mnogo puta": {
    "en": "many times"
+  },
+  "nezgoda": {
+   "en": "accident, mishap",
+   "vocab": "nezgoda"
+  },
+  "nezgodu": {
+   "en": "accident (as object)",
+   "vocab": "nezgoda"
+  },
+  "malu": {
+   "en": "small (feminine, as object)",
+   "vocab": "mali"
+  },
+  "saplesti se": {
+   "en": "to trip",
+   "vocab": "saplesti-se"
+  },
+  "saplela": {
+   "en": "tripped (woman, with “se”)",
+   "vocab": "saplesti-se"
+  },
+  "okliznuti se": {
+   "en": "to slip",
+   "vocab": "okliznuti-se"
+  },
+  "okliznuo": {
+   "en": "slipped (man, with “se”)",
+   "vocab": "okliznuti-se"
+  },
+  "opeći se": {
+   "en": "to burn oneself",
+   "vocab": "opeci-se"
+  },
+  "opekao": {
+   "en": "burned (man, with “se”)",
+   "vocab": "opeci-se"
+  },
+  "poseći se": {
+   "en": "to cut oneself",
+   "vocab": "poseci-se"
+  },
+  "posekla": {
+   "en": "cut (woman, with “se”)",
+   "vocab": "poseci-se"
+  },
+  "modrica": {
+   "en": "bruise",
+   "vocab": "modrica"
+  },
+  "modricu": {
+   "en": "bruise (as object)",
+   "vocab": "modrica"
+  },
+  "veliku": {
+   "en": "big (feminine, as object)",
+   "vocab": "veliki"
+  },
+  "ogrebotina": {
+   "en": "scratch",
+   "vocab": "ogrebotina"
+  },
+  "posekotina": {
+   "en": "cut",
+   "vocab": "posekotina"
+  },
+  "krv": {
+   "en": "blood",
+   "vocab": "krv"
+  },
+  "krvariti": {
+   "en": "to bleed",
+   "vocab": "krvariti"
+  },
+  "krvari": {
+   "en": "is bleeding",
+   "vocab": "krvariti"
+  },
+  "flaster": {
+   "en": "plaster",
+   "vocab": "flaster"
   }
  },
  "glossaryEn": {
@@ -1337,6 +1417,347 @@
      "text": "Video sam taj film mnogo puta.",
      "translation": "I've seen that film many times.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-07-l10",
+   "title": "Trips and slips",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "nezgoda",
+       "accident, mishap"
+      ],
+      [
+       "saplesti se",
+       "to trip"
+      ],
+      [
+       "okliznuti se",
+       "to slip"
+      ],
+      [
+       "opeći se",
+       "to burn oneself"
+      ],
+      [
+       "poseći se",
+       "to cut oneself"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imao sam malu nezgodu.",
+     "accepted": [
+      "I had a small accident."
+     ],
+     "distractors": [
+      "pljeskavica",
+      "many"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Saplela sam se i pala.",
+     "translation": "I tripped and fell.",
+     "answer": "pick",
+     "options": [
+      "Posekotina je mala, nije strašno.",
+      "Saplela sam se i pala.",
+      "Imam veliku modricu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Okliznuo sam se na ulici.",
+     "accepted": [
+      "I slipped in the street."
+     ],
+     "distractors": [
+      "break",
+      "he"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kuvao sam i opekao sam se.",
+     "translation": "I was cooking and I burned myself.",
+     "answer": "pick",
+     "options": [
+      "Saplela sam se i pala.",
+      "Imao sam malu nezgodu.",
+      "Kuvao sam i opekao sam se."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kuvala sam ručak i posekla sam se.",
+     "accepted": [
+      "I was cooking lunch and I cut myself."
+     ],
+     "distractors": [
+      "neighbour",
+      "message"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imao sam malu nezgodu.",
+     "translation": "I had a small accident.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I tripped and fell.",
+     "accepted": [
+      "Saplela sam se i pala."
+     ],
+     "distractors": [
+      "četrdeset",
+      "nervozna"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Okliznuo sam se na ulici.",
+     "translation": "I slipped in the street.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I was cooking and I burned myself.",
+     "accepted": [
+      "Kuvao sam i opekao sam se."
+     ],
+     "distractors": [
+      "dobro",
+      "sin"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kuvala sam ručak i posekla sam se.",
+     "translation": "I was cooking lunch and I cut myself.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-07-l11",
+   "title": "Blood and plasters",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "modrica",
+       "bruise"
+      ],
+      [
+       "ogrebotina",
+       "scratch"
+      ],
+      [
+       "posekotina",
+       "cut"
+      ],
+      [
+       "krv",
+       "blood"
+      ],
+      [
+       "krvariti",
+       "to bleed"
+      ],
+      [
+       "flaster",
+       "plaster"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imam veliku modricu.",
+     "accepted": [
+      "I have a big bruise."
+     ],
+     "distractors": [
+      "terribly",
+      "reading"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je samo ogrebotina.",
+     "translation": "It's just a scratch.",
+     "answer": "pick",
+     "options": [
+      "Imao sam malu nezgodu.",
+      "To je samo ogrebotina.",
+      "Kuvala sam ručak i posekla sam se."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Posekotina je mala, nije strašno.",
+     "accepted": [
+      "The cut is small, it's not terrible."
+     ],
+     "distractors": [
+      "way",
+      "good"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne mogu da gledam krv.",
+     "translation": "I can't look at blood.",
+     "answer": "pick",
+     "options": [
+      "Ne mogu da gledam krv.",
+      "Saplela sam se i pala.",
+      "Imam veliku modricu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pao je i sad krvari.",
+     "accepted": [
+      "He fell and now he's bleeding."
+     ],
+     "distractors": [
+      "have",
+      "leg"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaš li flaster?",
+     "translation": "Do you have a plaster?",
+     "answer": "pick",
+     "options": [
+      "Okliznuo sam se na ulici.",
+      "Imaš li flaster?",
+      "Kuvao sam i opekao sam se."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam veliku modricu.",
+     "translation": "I have a big bruise.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's just a scratch.",
+     "accepted": [
+      "To je samo ogrebotina."
+     ],
+     "distractors": [
+      "izvinite",
+      "kajmaka"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Posekotina je mala, nije strašno.",
+     "translation": "The cut is small, it's not terrible.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I can't look at blood.",
+     "accepted": [
+      "Ne mogu da gledam krv."
+     ],
+     "distractors": [
+      "žena",
+      "ćeš"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pao je i sad krvari.",
+     "translation": "He fell and now he's bleeding.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Do you have a plaster?",
+     "accepted": [
+      "Imaš li flaster?"
+     ],
+     "distractors": [
+      "koštaju",
+      "jezik"
+     ]
     }
    ]
   },

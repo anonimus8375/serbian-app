@@ -83,6 +83,38 @@
   },
   "izvini što kasnim": {
    "en": "sorry I'm late"
+  },
+  "nestanak struje": {
+   "en": "power cut",
+   "vocab": "nestanak-struje"
+  },
+  "zgradi": {
+   "en": "building (location)",
+   "vocab": "zgrada"
+  },
+  "upaljač": {
+   "en": "lighter",
+   "vocab": "upaljac"
+  },
+  "šibica": {
+   "en": "match",
+   "vocab": "sibica"
+  },
+  "rezerva": {
+   "en": "reserve",
+   "vocab": "rezerva"
+  },
+  "zaliha": {
+   "en": "stock, supply",
+   "vocab": "zaliha"
+  },
+  "sijati": {
+   "en": "to shine",
+   "vocab": "sijati"
+  },
+  "sija": {
+   "en": "shines",
+   "vocab": "sijati"
   }
  },
  "glossaryEn": {
@@ -1259,6 +1291,192 @@
      "text": "Izvini što kasnim!",
      "translation": "Sorry I'm late!",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-09-l10",
+   "title": "When the power goes",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "nestanak struje",
+       "power cut"
+      ],
+      [
+       "upaljač",
+       "lighter"
+      ],
+      [
+       "šibica",
+       "match"
+      ],
+      [
+       "rezerva",
+       "reserve"
+      ],
+      [
+       "zaliha",
+       "stock, supply"
+      ],
+      [
+       "sijati",
+       "to shine"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "U zgradi je nestanak struje.",
+     "accepted": [
+      "There's a power cut in the building."
+     ],
+     "distractors": [
+      "sorry",
+      "for"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nema struje. Imaš li upaljač?",
+     "translation": "There's no power. Do you have a lighter?",
+     "answer": "pick",
+     "options": [
+      "U zgradi je nestanak struje.",
+      "Nemamo više šibica.",
+      "Nema struje. Imaš li upaljač?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemamo više šibica.",
+     "accepted": [
+      "We have no more matches."
+     ],
+     "distractors": [
+      "bread",
+      "i'm"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je samo rezerva.",
+     "translation": "This is just a reserve.",
+     "answer": "pick",
+     "options": [
+      "Napolju sija sunce.",
+      "Nema više zaliha.",
+      "Ovo je samo rezerva."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nema više zaliha.",
+     "accepted": [
+      "There's no more stock."
+     ],
+     "distractors": [
+      "electricity",
+      "is"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Napolju sija sunce.",
+     "translation": "The sun is shining outside.",
+     "answer": "pick",
+     "options": [
+      "Ovo je samo rezerva.",
+      "Nema struje. Imaš li upaljač?",
+      "Napolju sija sunce."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U zgradi je nestanak struje.",
+     "translation": "There's a power cut in the building.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There's no power. Do you have a lighter?",
+     "accepted": [
+      "Nema struje. Imaš li upaljač?"
+     ],
+     "distractors": [
+      "atmosfera",
+      "zanimljiv"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemamo više šibica.",
+     "translation": "We have no more matches.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This is just a reserve.",
+     "accepted": [
+      "Ovo je samo rezerva."
+     ],
+     "distractors": [
+      "njeno",
+      "sviđaju"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nema više zaliha.",
+     "translation": "There's no more stock.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The sun is shining outside.",
+     "accepted": [
+      "Napolju sija sunce."
+     ],
+     "distractors": [
+      "šest",
+      "ta"
+     ]
     }
    ]
   },

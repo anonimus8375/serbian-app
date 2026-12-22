@@ -2,6 +2,7 @@
 // session, and says which spaced-repetition items each exercise grades.
 import { glossaryUpTo, type Course } from '../content/course.ts';
 import type { Exercise, ExerciseType, GrammarCard, Lesson, Unit } from '../content/schema.ts';
+import { written } from '../content/names.ts';
 import { spokenLines, taughtTexts } from '../content/texts.ts';
 import { grammarItem, isWordItem, itemKey, wordItem, type Progress } from '../progress/progress.ts';
 import { dayNumber } from '../progress/dates.ts';
@@ -75,6 +76,8 @@ const RECALL_WORDS = 5;
 const RECALL_SENTENCES = 4;
 /** A recall round is topped up with earlier words and more sentences to about this size. */
 const RECALL_SIZE = 12;
+/** Words longest overdue, asked by themselves: some only ever stand in a matching pair, so no sentence brings them back. */
+const OVERDUE_WORDS = 2;
 
 /**
  * Round 2 and 3 of a word lesson. Every word of the lesson is asked from memory, then its
@@ -106,16 +109,24 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
 
   const own = unitPool(course, unit).filter((p) => p.lesson.id === lesson.id && p.ex.type !== 'match');
   const earlierSteps = recycle(course, lesson, progress, dayNumber(today), rng);
-  const sentences = Math.max(RECALL_SENTENCES, RECALL_SIZE - 1 - asked.length - earlierSteps.length);
+  const overdue = overdueWords(progress, dayNumber(today), has)
+    .filter((k) => !wanted.has(k) && !asked.includes(k) && !earlierSteps.some((s) => s.targets.includes(wordItem(k))))
+    .slice(0, OVERDUE_WORDS);
+  const overdueSteps = overdue.map((k, i): SessionStep => {
+    const ex = wordExercise(course, k, i % 2 ? 'meaning' : 'pick', asked.length + i, rng);
+    return { key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: [wordItem(k)], recall: true, recycled: true };
+  });
+  const sentences = Math.max(RECALL_SENTENCES, RECALL_SIZE - 1 - asked.length - earlierSteps.length - overdueSteps.length);
   const sentenceSteps = cover(own, sentences, (id) => (wanted.has(itemKey(id)) ? 3 : 1), rng).map((p): SessionStep => {
     const ex = harder(p.ex, wanted, has, rng);
     return { key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: p.items };
   });
 
-  const earlier = earlierSteps.map((s): SessionStep => {
+  const harderEarlier = earlierSteps.map((s): SessionStep => {
     const ex = harder(s.ex, new Set(s.targets.filter(isWordItem).map(itemKey)), has, rng);
     return { ...s, key: key(s.key), ex };
   });
+  const earlier = [...harderEarlier.slice(0, 1), ...overdueSteps, ...harderEarlier.slice(1)];
 
   // Pairs: the lesson's other words, topped up with the unit's words met so far.
   const pairSteps: SessionStep[] = [];
@@ -125,7 +136,7 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
     const pairs: [string, string][] = [];
     const add = (k: string) => {
       const meaning = shortMeaning(course.glossary.get(k)!.en);
-      if (pairs.length < 6 && !pairs.some(([w, m]) => w === k || m === meaning)) pairs.push([k, meaning]);
+      if (pairs.length < 6 && !pairs.some(([w, m]) => w === k || m === meaning)) pairs.push([written(k), meaning]);
       else return false;
       return true;
     };
@@ -133,7 +144,7 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
     for (const k of [...shuffle(extra, rng), ...asked]) add(k);
     if (pairs.length < 3) break;
     const ex: Exercise = { id: `pairs-${pairSteps.length}`, type: 'match', reviewed: true, pairs };
-    pairSteps.push({ key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: pairs.map(([k]) => wordItem(k)), recall: true });
+    pairSteps.push({ key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: pairs.map(([k]) => wordItem(glossKey(k))), recall: true });
   } while (left.length && pairSteps.length < 4);
 
   // Pairs warm up; then words and sentences take turns, with the earlier material in between.
@@ -143,6 +154,13 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
     for (const [i, list] of rest.entries()) if (list.length && (i !== 2 || turn % 2 === 1 || !rest[0].length)) steps.push(list.shift()!);
   }
   return { kind: 'lesson', title: lesson.title, lesson, unit, steps, round };
+}
+
+function overdueWords(progress: Progress, t: number, has: (k: string) => boolean): string[] {
+  return Object.entries(progress.cards)
+    .filter(([id, c]) => isWordItem(id) && c.due <= t && has(itemKey(id)))
+    .sort(([, a], [, b]) => a.due - b.due || a.reps - b.reps)
+    .map(([id]) => itemKey(id));
 }
 
 /** Picks exercises that together bring back as many of the words that matter as possible. */

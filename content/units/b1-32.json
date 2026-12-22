@@ -96,6 +96,58 @@
   },
   "znamo": {
    "en": "we know"
+  },
+  "vrednost": {
+   "en": "value",
+   "vocab": "vrednost"
+  },
+  "isplativ": {
+   "en": "worthwhile, cost-effective",
+   "vocab": "isplativ"
+  },
+  "isplativo": {
+   "en": "worthwhile",
+   "vocab": "isplativ"
+  },
+  "preskup": {
+   "en": "too expensive",
+   "vocab": "preskup"
+  },
+  "precenjen": {
+   "en": "overrated",
+   "vocab": "precenjen"
+  },
+  "potcenjen": {
+   "en": "underrated",
+   "vocab": "potcenjen"
+  },
+  "ocena": {
+   "en": "mark, rating",
+   "vocab": "ocena"
+  },
+  "ocenu": {
+   "en": "rating (as object)",
+   "vocab": "ocena"
+  },
+  "odličnu": {
+   "en": "excellent (feminine, as object)",
+   "vocab": "odlican"
+  },
+  "oceniti": {
+   "en": "to rate",
+   "vocab": "oceniti"
+  },
+  "ocenila": {
+   "en": "rated (woman)",
+   "vocab": "oceniti"
+  },
+  "zaključiti": {
+   "en": "to conclude",
+   "vocab": "zakljuciti"
+  },
+  "zaključimo": {
+   "en": "we conclude",
+   "vocab": "zakljuciti"
   }
  },
  "glossaryEn": {
@@ -1350,6 +1402,259 @@
      "type": "listen",
      "text": "Ipak je bolje kupiti.",
      "translation": "It's still better to buy.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-32-l11",
+   "title": "Worth it?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "vrednost",
+       "value"
+      ],
+      [
+       "isplativ",
+       "worthwhile, cost-effective"
+      ],
+      [
+       "preskup",
+       "too expensive"
+      ],
+      [
+       "precenjen",
+       "overrated"
+      ],
+      [
+       "potcenjen",
+       "underrated"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ova slika ima veliku vrednost.",
+     "accepted": [
+      "This picture has great value."
+     ],
+     "distractors": [
+      "according",
+      "when"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To nije isplativo.",
+     "translation": "It's not worth it.",
+     "answer": "pick",
+     "options": [
+      "Taj film je precenjen.",
+      "Šta možemo da zaključimo?",
+      "To nije isplativo."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Telefon je dobar, ali preskup.",
+     "accepted": [
+      "The phone is good, but too expensive."
+     ],
+     "distractors": [
+      "it",
+      "she's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Taj film je precenjen.",
+     "translation": "That film is overrated.",
+     "answer": "pick",
+     "options": [
+      "To nije isplativo.",
+      "Taj film je precenjen.",
+      "Šta možemo da zaključimo?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovaj grad je potcenjen.",
+     "accepted": [
+      "This city is underrated."
+     ],
+     "distractors": [
+      "for",
+      "lidija"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova slika ima veliku vrednost.",
+     "translation": "This picture has great value.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's not worth it.",
+     "accepted": [
+      "To nije isplativo."
+     ],
+     "distractors": [
+      "sinoć",
+      "čekić"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Telefon je dobar, ali preskup.",
+     "translation": "The phone is good, but too expensive.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That film is overrated.",
+     "accepted": [
+      "Taj film je precenjen."
+     ],
+     "distractors": [
+      "naše",
+      "naši"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj grad je potcenjen.",
+     "translation": "This city is underrated.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-32-l12",
+   "title": "Your verdict",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "ocena",
+       "mark, rating"
+      ],
+      [
+       "oceniti",
+       "to rate"
+      ],
+      [
+       "zaključiti",
+       "to conclude"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Restoran ima odličnu ocenu.",
+     "accepted": [
+      "The restaurant has an excellent rating."
+     ],
+     "distractors": [
+      "everything",
+      "get"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kako bi ocenila hotel?",
+     "translation": "How would you rate the hotel?",
+     "answer": "pick",
+     "options": [
+      "Kako bi ocenila hotel?",
+      "Taj film je precenjen.",
+      "Ova slika ima veliku vrednost."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Šta možemo da zaključimo?",
+     "accepted": [
+      "What can we conclude?"
+     ],
+     "distractors": [
+      "mistake",
+      "opinion"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Restoran ima odličnu ocenu.",
+     "translation": "The restaurant has an excellent rating.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "How would you rate the hotel?",
+     "accepted": [
+      "Kako bi ocenila hotel?"
+     ],
+     "distractors": [
+      "tečnosti",
+      "kasniš"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šta možemo da zaključimo?",
+     "translation": "What can we conclude?",
      "answer": "type"
     }
    ]

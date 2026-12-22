@@ -206,6 +206,90 @@
   "zgradi": {
    "en": "building (location)",
    "vocab": "zgrada"
+  },
+  "osnovati": {
+   "en": "to found",
+   "vocab": "osnovati"
+  },
+  "osnovali": {
+   "en": "founded (plural)",
+   "vocab": "osnovati"
+  },
+  "klub": {
+   "en": "club",
+   "vocab": "osnovati"
+  },
+  "studenti": {
+   "en": "students",
+   "vocab": "osnovati"
+  },
+  "osnivač": {
+   "en": "founder",
+   "vocab": "osnivac"
+  },
+  "kluba": {
+   "en": "of the club",
+   "vocab": "klub"
+  },
+  "sagraditi": {
+   "en": "to build",
+   "vocab": "sagraditi"
+  },
+  "sagrađen": {
+   "en": "built",
+   "vocab": "sagraditi"
+  },
+  "razvijen": {
+   "en": "developed",
+   "vocab": "razvijen"
+  },
+  "uništiti": {
+   "en": "to destroy",
+   "vocab": "unistiti"
+  },
+  "uništila": {
+   "en": "destroyed (feminine)",
+   "vocab": "unistiti"
+  },
+  "uništen": {
+   "en": "destroyed",
+   "vocab": "unisten"
+  },
+  "uništena": {
+   "en": "destroyed (feminine)",
+   "vocab": "unisten"
+  },
+  "poplavljen": {
+   "en": "flooded",
+   "vocab": "poplavljen"
+  },
+  "podrum": {
+   "en": "cellar",
+   "vocab": "poplavljen"
+  },
+  "obnoviti": {
+   "en": "to renew, to restore",
+   "vocab": "obnoviti"
+  },
+  "obnovili": {
+   "en": "restored (plural)",
+   "vocab": "obnoviti"
+  },
+  "obnova": {
+   "en": "renewal, reconstruction",
+   "vocab": "obnova"
+  },
+  "trajala": {
+   "en": "lasted (feminine)",
+   "vocab": "obnova"
+  },
+  "renovirati": {
+   "en": "to renovate",
+   "vocab": "renovirati"
+  },
+  "renoviramo": {
+   "en": "we renovate",
+   "vocab": "renovirati"
   }
  },
  "glossaryEn": {
@@ -811,7 +895,7 @@
      ],
      "distractors": [
       "niko",
-      "italija"
+      "Italija"
      ],
      "grammar": "participles"
     },
@@ -1509,6 +1593,321 @@
      "text": "Sve je izgrađeno posle rata.",
      "translation": "Everything was built after the war.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-12-l11",
+   "title": "Founded and built",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "osnovati",
+       "to found"
+      ],
+      [
+       "osnivač",
+       "founder"
+      ],
+      [
+       "sagraditi",
+       "to build"
+      ],
+      [
+       "razvijen",
+       "developed"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Klub su osnovali studenti.",
+     "accepted": [
+      "Students founded the club."
+     ],
+     "distractors": [
+      "read",
+      "dog's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj deda je osnivač kluba.",
+     "translation": "My grandpa is the founder of the club.",
+     "answer": "pick",
+     "options": [
+      "Obnova je trajala tri godine.",
+      "Moj deda je osnivač kluba.",
+      "Poplava je uništila put."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Most je sagrađen pre sto godina.",
+     "accepted": [
+      "The bridge was built a hundred years ago."
+     ],
+     "distractors": [
+      "doctor",
+      "are"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj deo grada je razvijen.",
+     "translation": "This part of the city is developed.",
+     "answer": "pick",
+     "options": [
+      "Obnovili su stari bioskop.",
+      "Moj deda je osnivač kluba.",
+      "Ovaj deo grada je razvijen."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Klub su osnovali studenti.",
+     "translation": "Students founded the club.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My grandpa is the founder of the club.",
+     "accepted": [
+      "Moj deda je osnivač kluba."
+     ],
+     "distractors": [
+      "kupovati",
+      "inače"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Most je sagrađen pre sto godina.",
+     "translation": "The bridge was built a hundred years ago.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This part of the city is developed.",
+     "accepted": [
+      "Ovaj deo grada je razvijen."
+     ],
+     "distractors": [
+      "ljuta",
+      "stajali"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-12-l12",
+   "title": "Destroyed and renewed",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "uništiti",
+       "to destroy"
+      ],
+      [
+       "uništen",
+       "destroyed"
+      ],
+      [
+       "poplavljen",
+       "flooded"
+      ],
+      [
+       "obnoviti",
+       "to renew, to restore"
+      ],
+      [
+       "obnova",
+       "renewal, reconstruction"
+      ],
+      [
+       "renovirati",
+       "to renovate"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Poplava je uništila put.",
+     "accepted": [
+      "The flood destroyed the road."
+     ],
+     "distractors": [
+      "war",
+      "going"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zgrada je uništena u ratu.",
+     "translation": "The building was destroyed in the war.",
+     "answer": "pick",
+     "options": [
+      "Most je sagrađen pre sto godina.",
+      "Moj deda je osnivač kluba.",
+      "Zgrada je uništena u ratu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Podrum je opet poplavljen.",
+     "accepted": [
+      "The cellar is flooded again."
+     ],
+     "distractors": [
+      "of",
+      "belgrade"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Obnovili su stari bioskop.",
+     "translation": "They've restored the old cinema.",
+     "answer": "pick",
+     "options": [
+      "Poplava je uništila put.",
+      "Obnovili su stari bioskop.",
+      "Renoviramo kupatilo."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Obnova je trajala tri godine.",
+     "accepted": [
+      "The reconstruction took three years."
+     ],
+     "distractors": [
+      "dog",
+      "saturday"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Renoviramo kupatilo.",
+     "translation": "We're renovating the bathroom.",
+     "answer": "pick",
+     "options": [
+      "Klub su osnovali studenti.",
+      "Most je sagrađen pre sto godina.",
+      "Renoviramo kupatilo."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Poplava je uništila put.",
+     "translation": "The flood destroyed the road.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The building was destroyed in the war.",
+     "accepted": [
+      "Zgrada je uništena u ratu."
+     ],
+     "distractors": [
+      "poseban",
+      "ubedila"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Podrum je opet poplavljen.",
+     "translation": "The cellar is flooded again.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They've restored the old cinema.",
+     "accepted": [
+      "Obnovili su stari bioskop."
+     ],
+     "distractors": [
+      "slikali",
+      "Srpkinja"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Obnova je trajala tri godine.",
+     "translation": "The reconstruction took three years.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're renovating the bathroom.",
+     "accepted": [
+      "Renoviramo kupatilo."
+     ],
+     "distractors": [
+      "izazov",
+      "prve"
+     ]
     }
    ]
   },

@@ -91,6 +91,90 @@
   },
   "dede": {
    "en": "granddad (genitive): tvog dede"
+  },
+  "smrt": {
+   "en": "death",
+   "vocab": "smrt"
+  },
+  "iznenadila": {
+   "en": "surprised (woman)",
+   "vocab": "smrt"
+  },
+  "mrtav": {
+   "en": "dead",
+   "vocab": "mrtav"
+  },
+  "umirati": {
+   "en": "to die, to be dying",
+   "vocab": "umirati"
+  },
+  "umirem": {
+   "en": "I'm dying",
+   "vocab": "umirati"
+  },
+  "pokojni": {
+   "en": "late (deceased)",
+   "vocab": "pokojni"
+  },
+  "oproštaj": {
+   "en": "farewell",
+   "vocab": "oprostaj"
+  },
+  "žalost": {
+   "en": "grief",
+   "vocab": "zalost"
+  },
+  "delimo": {
+   "en": "we share",
+   "vocab": "zalost"
+  },
+  "vašu": {
+   "en": "your (Vi, object)",
+   "vocab": "vas"
+  },
+  "tugovati": {
+   "en": "to grieve",
+   "vocab": "tugovati"
+  },
+  "tuguje": {
+   "en": "grieves",
+   "vocab": "tugovati"
+  },
+  "majkom": {
+   "en": "mother (with, for)",
+   "vocab": "tugovati"
+  },
+  "uteha": {
+   "en": "comfort",
+   "vocab": "uteha"
+  },
+  "crnina": {
+   "en": "mourning clothes",
+   "vocab": "crnina"
+  },
+  "crninu": {
+   "en": "mourning clothes (as object)",
+   "vocab": "crnina"
+  },
+  "grob": {
+   "en": "grave",
+   "vocab": "grob"
+  },
+  "venac": {
+   "en": "wreath",
+   "vocab": "venac"
+  },
+  "sanduk": {
+   "en": "coffin, chest",
+   "vocab": "sanduk"
+  },
+  "na tavanu": {
+   "en": "in the attic",
+   "vocab": "sanduk"
+  },
+  "parastos": {
+   "en": "memorial service",
+   "vocab": "parastos"
   }
  },
  "glossaryEn": {
@@ -1239,6 +1323,419 @@
       "Kakva tuga!",
       "Preminula je u ponedeljak.",
       "Imam loše vesti."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-53-l10",
+   "title": "Saying goodbye",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "smrt",
+       "death"
+      ],
+      [
+       "mrtav",
+       "dead"
+      ],
+      [
+       "umirati",
+       "to die, to be dying"
+      ],
+      [
+       "pokojni",
+       "late (deceased)"
+      ],
+      [
+       "oproštaj",
+       "farewell"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Njegova smrt nas je iznenadila.",
+     "accepted": [
+      "His death took us by surprise."
+     ],
+     "distractors": [
+      "this",
+      "i"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Telefon mi je mrtav.",
+     "translation": "My phone is dead.",
+     "answer": "pick",
+     "options": [
+      "Baba još nosi crninu.",
+      "Telefon mi je mrtav.",
+      "Ovo je moj pokojni deda."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Umirem od smeha!",
+     "accepted": [
+      "I'm dying of laughter!"
+     ],
+     "distractors": [
+      "all",
+      "what"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je moj pokojni deda.",
+     "translation": "This is my late grandpa.",
+     "answer": "pick",
+     "options": [
+      "Umirem od smeha!",
+      "Njegova smrt nas je iznenadila.",
+      "Ovo je moj pokojni deda."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Oproštaj je bio kratak.",
+     "accepted": [
+      "The farewell was short."
+     ],
+     "distractors": [
+      "cemetery",
+      "rest"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Njegova smrt nas je iznenadila.",
+     "translation": "His death took us by surprise.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My phone is dead.",
+     "accepted": [
+      "Telefon mi je mrtav."
+     ],
+     "distractors": [
+      "deda",
+      "policiju"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Umirem od smeha!",
+     "translation": "I'm dying of laughter!",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This is my late grandpa.",
+     "accepted": [
+      "Ovo je moj pokojni deda."
+     ],
+     "distractors": [
+      "skuplje",
+      "stranci"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Oproštaj je bio kratak.",
+     "translation": "The farewell was short.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-53-l11",
+   "title": "In mourning",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "žalost",
+       "grief"
+      ],
+      [
+       "tugovati",
+       "to grieve"
+      ],
+      [
+       "uteha",
+       "comfort"
+      ],
+      [
+       "crnina",
+       "mourning clothes"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Delimo vašu žalost.",
+     "accepted": [
+      "We share your grief."
+     ],
+     "distractors": [
+      "now",
+      "are"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Još tuguje za majkom.",
+     "translation": "She's still grieving for her mother.",
+     "answer": "pick",
+     "options": [
+      "Delimo vašu žalost.",
+      "Još tuguje za majkom.",
+      "Umirem od smeha!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ti si mi velika uteha.",
+     "accepted": [
+      "You're a great comfort to me."
+     ],
+     "distractors": [
+      "funeral",
+      "at"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Baba još nosi crninu.",
+     "translation": "Grandma still wears black.",
+     "answer": "pick",
+     "options": [
+      "Još tuguje za majkom.",
+      "Delimo vašu žalost.",
+      "Baba još nosi crninu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Delimo vašu žalost.",
+     "translation": "We share your grief.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She's still grieving for her mother.",
+     "accepted": [
+      "Još tuguje za majkom."
+     ],
+     "distractors": [
+      "dođu",
+      "taksijem"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ti si mi velika uteha.",
+     "translation": "You're a great comfort to me.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Grandma still wears black.",
+     "accepted": [
+      "Baba još nosi crninu."
+     ],
+     "distractors": [
+      "godinu",
+      "jakna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-53-l12",
+   "title": "At the cemetery",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "grob",
+       "grave"
+      ],
+      [
+       "venac",
+       "wreath"
+      ],
+      [
+       "sanduk",
+       "coffin, chest"
+      ],
+      [
+       "parastos",
+       "memorial service"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nosimo cveće na grob.",
+     "accepted": [
+      "We're taking flowers to the grave."
+     ],
+     "distractors": [
+      "soul",
+      "for"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kupili smo venac.",
+     "translation": "We bought a wreath.",
+     "answer": "pick",
+     "options": [
+      "Nosimo cveće na grob.",
+      "Još tuguje za majkom.",
+      "Kupili smo venac."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Stari sanduk je na tavanu.",
+     "accepted": [
+      "The old chest is in the attic."
+     ],
+     "distractors": [
+      "cemetery's",
+      "i"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Parastos je posle četrdeset dana.",
+     "translation": "The memorial service is after forty days.",
+     "answer": "pick",
+     "options": [
+      "Ti si mi velika uteha.",
+      "Nosimo cveće na grob.",
+      "Parastos je posle četrdeset dana."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nosimo cveće na grob.",
+     "translation": "We're taking flowers to the grave.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We bought a wreath.",
+     "accepted": [
+      "Kupili smo venac."
+     ],
+     "distractors": [
+      "dobru",
+      "ćuti"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stari sanduk je na tavanu.",
+     "translation": "The old chest is in the attic.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The memorial service is after forty days.",
+     "accepted": [
+      "Parastos je posle četrdeset dana."
+     ],
+     "distractors": [
+      "engleski",
+      "ekonomiju"
      ]
     }
    ]

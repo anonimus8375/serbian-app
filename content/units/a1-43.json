@@ -95,6 +95,34 @@
   },
   "hvala na poklonu": {
    "en": "thanks for the present"
+  },
+  "predsoblje": {
+   "en": "hall, entrance",
+   "vocab": "predsoblje"
+  },
+  "u predsoblju": {
+   "en": "in the hall",
+   "vocab": "predsoblje"
+  },
+  "čiviluk": {
+   "en": "coat rack",
+   "vocab": "civiluk"
+  },
+  "bombonjera": {
+   "en": "box of chocolates",
+   "vocab": "bombonjera"
+  },
+  "kućne papuče": {
+   "en": "house slippers",
+   "vocab": "kucne-papuce"
+  },
+  "komšijski": {
+   "en": "neighbourly",
+   "vocab": "komsijski"
+  },
+  "komšijsku": {
+   "en": "neighbourly (feminine, as object)",
+   "vocab": "komsijski"
   }
  },
  "glossaryEn": {
@@ -1171,6 +1199,161 @@
       "Gosti su tu!",
       "Može, hvala."
      ]
+    }
+   ]
+  },
+  {
+   "id": "a1-43-l9",
+   "title": "In the hall",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "predsoblje",
+       "hall, entrance"
+      ],
+      [
+       "čiviluk",
+       "coat rack"
+      ],
+      [
+       "bombonjera",
+       "box of chocolates"
+      ],
+      [
+       "kućne papuče",
+       "house slippers"
+      ],
+      [
+       "komšijski",
+       "neighbourly"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Cipele su u predsoblju.",
+     "accepted": [
+      "The shoes are in the hall."
+     ],
+     "distractors": [
+      "off",
+      "down"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kaput može na čiviluk.",
+     "translation": "The coat can go on the coat rack.",
+     "answer": "pick",
+     "options": [
+      "Kaput može na čiviluk.",
+      "Cveće i bombonjera! Hvala!",
+      "Izvolite kućne papuče."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Cveće i bombonjera! Hvala!",
+     "accepted": [
+      "Flowers and a box of chocolates! Thank you!"
+     ],
+     "distractors": [
+      "kitchen",
+      "guest"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izvolite kućne papuče.",
+     "translation": "Here are some slippers.",
+     "answer": "pick",
+     "options": [
+      "Izvolite kućne papuče.",
+      "Kaput može na čiviluk.",
+      "Cveće i bombonjera! Hvala!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dođi na komšijsku kafu!",
+     "accepted": [
+      "Come over for a neighbourly coffee!"
+     ],
+     "distractors": [
+      "in",
+      "uncle"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Cipele su u predsoblju.",
+     "translation": "The shoes are in the hall.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The coat can go on the coat rack.",
+     "accepted": [
+      "Kaput može na čiviluk."
+     ],
+     "distractors": [
+      "tu",
+      "salata"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Cveće i bombonjera! Hvala!",
+     "translation": "Flowers and a box of chocolates! Thank you!",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Here are some slippers.",
+     "accepted": [
+      "Izvolite kućne papuče."
+     ],
+     "distractors": [
+      "trčim",
+      "žuri"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dođi na komšijsku kafu!",
+     "translation": "Come over for a neighbourly coffee!",
+     "answer": "type"
     }
    ]
   },

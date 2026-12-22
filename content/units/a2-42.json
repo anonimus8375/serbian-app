@@ -99,6 +99,34 @@
   },
   "svake nedelje": {
    "en": "every week"
+  },
+  "pojedini": {
+   "en": "certain, some",
+   "vocab": "pojedini"
+  },
+  "svakakav": {
+   "en": "all sorts of",
+   "vocab": "svakakav"
+  },
+  "svakakvih": {
+   "en": "of all sorts",
+   "vocab": "svakakav"
+  },
+  "nikakav": {
+   "en": "no, none, useless",
+   "vocab": "nikakav"
+  },
+  "nečiji": {
+   "en": "somebody's",
+   "vocab": "neciji"
+  },
+  "ničiji": {
+   "en": "nobody's",
+   "vocab": "niciji"
+  },
+  "ničija": {
+   "en": "nobody's (feminine)",
+   "vocab": "niciji"
   }
  },
  "glossaryEn": {
@@ -780,7 +808,7 @@
      ],
      "distractors": [
       "sirup",
-      "božić"
+      "Božić"
      ],
      "grammar": "all-some"
     },
@@ -1299,6 +1327,161 @@
       "Svaka čast, odlična sarma!",
       "Hleb je tu, a ostalo imamo."
      ]
+    }
+   ]
+  },
+  {
+   "id": "a2-42-l10",
+   "title": "Some, nobody's, all sorts",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pojedini",
+       "certain, some"
+      ],
+      [
+       "svakakav",
+       "all sorts of"
+      ],
+      [
+       "nikakav",
+       "no, none, useless"
+      ],
+      [
+       "nečiji",
+       "somebody's"
+      ],
+      [
+       "ničiji",
+       "nobody's"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pojedini ljudi ne piju kafu.",
+     "accepted": [
+      "Some people don't drink coffee."
+     ],
+     "distractors": [
+      "something",
+      "friend"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na pijaci ima svakakvih stvari.",
+     "translation": "There are all sorts of things at the market.",
+     "answer": "pick",
+     "options": [
+      "Ova mačka je ničija.",
+      "Na pijaci ima svakakvih stvari.",
+      "Pojedini ljudi ne piju kafu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemam nikakav plan.",
+     "accepted": [
+      "I have no plan at all."
+     ],
+     "distractors": [
+      "serbian",
+      "some"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je nečiji telefon.",
+     "translation": "This is somebody's phone.",
+     "answer": "pick",
+     "options": [
+      "Na pijaci ima svakakvih stvari.",
+      "Pojedini ljudi ne piju kafu.",
+      "Ovo je nečiji telefon."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ova mačka je ničija.",
+     "accepted": [
+      "This cat is nobody's."
+     ],
+     "distractors": [
+      "like",
+      "guests"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pojedini ljudi ne piju kafu.",
+     "translation": "Some people don't drink coffee.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There are all sorts of things at the market.",
+     "accepted": [
+      "Na pijaci ima svakakvih stvari."
+     ],
+     "distractors": [
+      "deca",
+      "italijanska"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemam nikakav plan.",
+     "translation": "I have no plan at all.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This is somebody's phone.",
+     "accepted": [
+      "Ovo je nečiji telefon."
+     ],
+     "distractors": [
+      "naravno",
+      "sedamsto"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova mačka je ničija.",
+     "translation": "This cat is nobody's.",
+     "answer": "type"
     }
    ]
   },

@@ -83,6 +83,46 @@
   "uveče": {
    "en": "in the evening",
    "vocab": "uvece"
+  },
+  "umivati se": {
+   "en": "to wash one's face",
+   "vocab": "umivati-se"
+  },
+  "umivam": {
+   "en": "I wash my face (with “se”)",
+   "vocab": "umivati-se"
+  },
+  "umiti se": {
+   "en": "to wash one's face (once)",
+   "vocab": "umiti-se"
+  },
+  "umijem": {
+   "en": "I wash my face (once, with “se”)",
+   "vocab": "umiti-se"
+  },
+  "češljati se": {
+   "en": "to comb one's hair",
+   "vocab": "cesljati-se"
+  },
+  "češlja": {
+   "en": "combs (with “se”)",
+   "vocab": "cesljati-se"
+  },
+  "dremati": {
+   "en": "to nap, to doze",
+   "vocab": "dremati"
+  },
+  "drema": {
+   "en": "naps, dozes",
+   "vocab": "dremati"
+  },
+  "dremka": {
+   "en": "nap",
+   "vocab": "dremka"
+  },
+  "dremku": {
+   "en": "nap (as object)",
+   "vocab": "dremka"
   }
  },
  "glossaryEn": {
@@ -1059,6 +1099,162 @@
        "before"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "a1-37-l9",
+   "title": "Wash, comb, nap",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "umivati se",
+       "to wash one's face"
+      ],
+      [
+       "umiti se",
+       "to wash one's face (once)"
+      ],
+      [
+       "češljati se",
+       "to comb one's hair"
+      ],
+      [
+       "dremati",
+       "to nap, to doze"
+      ],
+      [
+       "dremka",
+       "nap"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Umivam se, pa se oblačim.",
+     "accepted": [
+      "I wash my face, then I get dressed."
+     ],
+     "distractors": [
+      "are",
+      "early"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idem da se umijem.",
+     "translation": "I'm going to wash my face.",
+     "answer": "pick",
+     "options": [
+      "Umivam se, pa se oblačim.",
+      "Idem da se umijem.",
+      "Una se češlja."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Una se češlja.",
+     "accepted": [
+      "Una is combing her hair."
+     ],
+     "distractors": [
+      "shower",
+      "home"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Deda drema u fotelji.",
+     "translation": "Grandpa is napping in the armchair.",
+     "answer": "pick",
+     "options": [
+      "Deda drema u fotelji.",
+      "Volim dremku posle posla.",
+      "Una se češlja."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Volim dremku posle posla.",
+     "accepted": [
+      "I love a nap after work.",
+      "I like a nap after work."
+     ],
+     "distractors": [
+      "and",
+      "late"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Umivam se, pa se oblačim.",
+     "translation": "I wash my face, then I get dressed.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm going to wash my face.",
+     "accepted": [
+      "Idem da se umijem."
+     ],
+     "distractors": [
+      "zoveš",
+      "radi"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Una se češlja.",
+     "translation": "Una is combing her hair.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Grandpa is napping in the armchair.",
+     "accepted": [
+      "Deda drema u fotelji."
+     ],
+     "distractors": [
+      "tečno",
+      "sat"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Volim dremku posle posla.",
+     "translation": "I love a nap after work.",
+     "answer": "type"
     }
    ]
   },

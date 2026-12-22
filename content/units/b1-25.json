@@ -151,6 +151,166 @@
   },
   "novom beogradu": {
    "en": "New Belgrade (location): na Novom Beogradu"
+  },
+  "okolina": {
+   "en": "surroundings",
+   "vocab": "okolina"
+  },
+  "prometan": {
+   "en": "busy (street)",
+   "vocab": "prometan"
+  },
+  "prometna": {
+   "en": "busy (feminine)",
+   "vocab": "prometan"
+  },
+  "centralni": {
+   "en": "central",
+   "vocab": "centralni"
+  },
+  "šetalište": {
+   "en": "promenade",
+   "vocab": "setaliste"
+  },
+  "živahan": {
+   "en": "lively",
+   "vocab": "zivahan"
+  },
+  "osvetljen": {
+   "en": "lit",
+   "vocab": "osvetljen"
+  },
+  "bezbedan": {
+   "en": "safe",
+   "vocab": "bezbedan"
+  },
+  "bezbednost": {
+   "en": "safety",
+   "vocab": "bezbednost"
+  },
+  "opasan": {
+   "en": "dangerous",
+   "vocab": "opasan"
+  },
+  "opasna": {
+   "en": "dangerous (feminine)",
+   "vocab": "opasan"
+  },
+  "opasnost": {
+   "en": "danger",
+   "vocab": "opasnost"
+  },
+  "opasnosti": {
+   "en": "of danger",
+   "vocab": "opasnost"
+  },
+  "nikakve": {
+   "en": "no, none (feminine, of)",
+   "vocab": "nikakav"
+  },
+  "napušten": {
+   "en": "abandoned",
+   "vocab": "napusten"
+  },
+  "napuštena": {
+   "en": "abandoned (feminine)",
+   "vocab": "napusten"
+  },
+  "zapušten": {
+   "en": "neglected",
+   "vocab": "zapusten"
+  },
+  "zapušteno": {
+   "en": "neglected (neuter)",
+   "vocab": "zapusten"
+  },
+  "graditi": {
+   "en": "to build",
+   "vocab": "graditi"
+  },
+  "grade": {
+   "en": "they build",
+   "vocab": "graditi"
+  },
+  "škole": {
+   "en": "school (genitive)",
+   "vocab": "skola"
+  },
+  "izgraditi": {
+   "en": "to build (finish)",
+   "vocab": "izgraditi"
+  },
+  "izgradili": {
+   "en": "built (plural)",
+   "vocab": "izgraditi"
+  },
+  "gradnja": {
+   "en": "construction",
+   "vocab": "gradnja"
+  },
+  "gradilište": {
+   "en": "building site",
+   "vocab": "gradiliste"
+  },
+  "zanatlija": {
+   "en": "craftsman",
+   "vocab": "zanatlija"
+  },
+  "zanatliju": {
+   "en": "craftsman (as object)",
+   "vocab": "zanatlija"
+  },
+  "naći": {
+   "en": "find",
+   "vocab": "naci"
+  },
+  "dobrog": {
+   "en": "good (of, as object)",
+   "vocab": "dobar"
+  },
+  "obućar": {
+   "en": "shoe repairer",
+   "vocab": "obucar"
+  },
+  "kod obućara": {
+   "en": "to the shoe repairer",
+   "vocab": "obucar"
+  },
+  "krojač": {
+   "en": "tailor",
+   "vocab": "krojac"
+  },
+  "krojačica": {
+   "en": "seamstress",
+   "vocab": "krojacica"
+  },
+  "hemijsko čišćenje": {
+   "en": "dry cleaner's",
+   "vocab": "hemijsko-ciscenje"
+  },
+  "na hemijskom čišćenju": {
+   "en": "at the dry cleaner's",
+   "vocab": "hemijsko-ciscenje"
+  },
+  "bravar": {
+   "en": "locksmith",
+   "vocab": "bravar"
+  },
+  "stolar": {
+   "en": "carpenter",
+   "vocab": "stolar"
+  },
+  "vodoinstalater": {
+   "en": "plumber",
+   "vocab": "vodoinstalater"
+  },
+  "vodoinstalatera": {
+   "en": "plumber (as object)",
+   "vocab": "vodoinstalater"
+  },
+  "električar": {
+   "en": "electrician",
+   "vocab": "elektricar"
   }
  },
  "glossaryEn": {
@@ -1677,6 +1837,791 @@
    ]
   },
   {
+   "id": "b1-25-l13",
+   "title": "My neighbourhood",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "okolina",
+       "surroundings"
+      ],
+      [
+       "prometan",
+       "busy (street)"
+      ],
+      [
+       "centralni",
+       "central"
+      ],
+      [
+       "šetalište",
+       "promenade"
+      ],
+      [
+       "živahan",
+       "lively"
+      ],
+      [
+       "osvetljen",
+       "lit"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Okolina je mirna.",
+     "accepted": [
+      "The surroundings are quiet."
+     ],
+     "distractors": [
+      "street",
+      "families"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ulica je jako prometna.",
+     "translation": "The street is very busy.",
+     "answer": "pick",
+     "options": [
+      "Kaput je na hemijskom čišćenju.",
+      "Gradnja traje već dve godine.",
+      "Ulica je jako prometna."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je centralni park.",
+     "accepted": [
+      "This is the central park."
+     ],
+     "distractors": [
+      "going",
+      "sleep"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idemo na šetalište pored reke.",
+     "translation": "We're going to the promenade by the river.",
+     "answer": "pick",
+     "options": [
+      "Dvorište je zapušteno.",
+      "Gradnja traje već dve godine.",
+      "Idemo na šetalište pored reke."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kraj je živahan i pun kafića.",
+     "accepted": [
+      "The area is lively and full of cafés."
+     ],
+     "distractors": [
+      "go",
+      "shall"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Park je noću dobro osvetljen.",
+     "translation": "The park is well lit at night.",
+     "answer": "pick",
+     "options": [
+      "Park je noću dobro osvetljen.",
+      "Teško je naći dobrog zanatliju.",
+      "Ulica je jako prometna."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Okolina je mirna.",
+     "translation": "The surroundings are quiet.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The street is very busy.",
+     "accepted": [
+      "Ulica je jako prometna."
+     ],
+     "distractors": [
+      "nažalost",
+      "prijatelji"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je centralni park.",
+     "translation": "This is the central park.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're going to the promenade by the river.",
+     "accepted": [
+      "Idemo na šetalište pored reke."
+     ],
+     "distractors": [
+      "dobra",
+      "otvarati"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kraj je živahan i pun kafića.",
+     "translation": "The area is lively and full of cafés.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The park is well lit at night.",
+     "accepted": [
+      "Park je noću dobro osvetljen."
+     ],
+     "distractors": [
+      "naša",
+      "oblačim"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-25-l14",
+   "title": "Safe or dangerous?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "bezbedan",
+       "safe"
+      ],
+      [
+       "bezbednost",
+       "safety"
+      ],
+      [
+       "opasan",
+       "dangerous"
+      ],
+      [
+       "opasnost",
+       "danger"
+      ],
+      [
+       "napušten",
+       "abandoned"
+      ],
+      [
+       "zapušten",
+       "neglected"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li je ovaj kraj bezbedan?",
+     "accepted": [
+      "Is this area safe?"
+     ],
+     "distractors": [
+      "bus",
+      "night"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bezbednost je važna.",
+     "translation": "Safety is important.",
+     "answer": "pick",
+     "options": [
+      "Bezbednost je važna.",
+      "Nosim cipele kod obućara.",
+      "Električar dolazi oko podne."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ova krivina je opasna.",
+     "accepted": [
+      "This bend is dangerous."
+     ],
+     "distractors": [
+      "street",
+      "hand"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nema nikakve opasnosti.",
+     "translation": "There's no danger at all.",
+     "answer": "pick",
+     "options": [
+      "Nosim cipele kod obućara.",
+      "Kaput je na hemijskom čišćenju.",
+      "Nema nikakve opasnosti."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je napuštena kuća.",
+     "accepted": [
+      "That's an abandoned house."
+     ],
+     "distractors": [
+      "always",
+      "saturday"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dvorište je zapušteno.",
+     "translation": "The yard is neglected.",
+     "answer": "pick",
+     "options": [
+      "Idemo na šetalište pored reke.",
+      "Dvorište je zapušteno.",
+      "Izgradili su novi most."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li je ovaj kraj bezbedan?",
+     "translation": "Is this area safe?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Safety is important.",
+     "accepted": [
+      "Bezbednost je važna."
+     ],
+     "distractors": [
+      "doček",
+      "babina"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova krivina je opasna.",
+     "translation": "This bend is dangerous.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There's no danger at all.",
+     "accepted": [
+      "Nema nikakve opasnosti."
+     ],
+     "distractors": [
+      "ključeve",
+      "predlažem"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je napuštena kuća.",
+     "translation": "That's an abandoned house.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The yard is neglected.",
+     "accepted": [
+      "Dvorište je zapušteno."
+     ],
+     "distractors": [
+      "u",
+      "više"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-25-l15",
+   "title": "Building",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "graditi",
+       "to build"
+      ],
+      [
+       "izgraditi",
+       "to build (finish)"
+      ],
+      [
+       "gradnja",
+       "construction"
+      ],
+      [
+       "gradilište",
+       "building site"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Šta to grade pored škole?",
+     "accepted": [
+      "What are they building next to the school?"
+     ],
+     "distractors": [
+      "played",
+      "an"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izgradili su novi most.",
+     "translation": "They've built a new bridge.",
+     "answer": "pick",
+     "options": [
+      "Da li je ovaj krojač dobar?",
+      "Električar dolazi oko podne.",
+      "Izgradili su novi most."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gradnja traje već dve godine.",
+     "accepted": [
+      "The construction has been going on for two years."
+     ],
+     "distractors": [
+      "guitar",
+      "he"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Preko puta je gradilište.",
+     "translation": "There's a building site opposite.",
+     "answer": "pick",
+     "options": [
+      "Preko puta je gradilište.",
+      "Gradnja traje već dve godine.",
+      "To je napuštena kuća."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šta to grade pored škole?",
+     "translation": "What are they building next to the school?",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They've built a new bridge.",
+     "accepted": [
+      "Izgradili su novi most."
+     ],
+     "distractors": [
+      "zakažem",
+      "plivaš"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gradnja traje već dve godine.",
+     "translation": "The construction has been going on for two years.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There's a building site opposite.",
+     "accepted": [
+      "Preko puta je gradilište."
+     ],
+     "distractors": [
+      "opštini",
+      "svidela"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-25-l16",
+   "title": "Craftsmen",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zanatlija",
+       "craftsman"
+      ],
+      [
+       "obućar",
+       "shoe repairer"
+      ],
+      [
+       "krojač",
+       "tailor"
+      ],
+      [
+       "krojačica",
+       "seamstress"
+      ],
+      [
+       "hemijsko čišćenje",
+       "dry cleaner's"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Teško je naći dobrog zanatliju.",
+     "accepted": [
+      "It's hard to find a good craftsman."
+     ],
+     "distractors": [
+      "lives",
+      "kiosk"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nosim cipele kod obućara.",
+     "translation": "I'm taking the shoes to the shoe repairer.",
+     "answer": "pick",
+     "options": [
+      "To je napuštena kuća.",
+      "Preko puta je gradilište.",
+      "Nosim cipele kod obućara."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li je ovaj krojač dobar?",
+     "accepted": [
+      "Is this tailor good?"
+     ],
+     "distractors": [
+      "car",
+      "want"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja baba je bila krojačica.",
+     "translation": "My grandma was a seamstress.",
+     "answer": "pick",
+     "options": [
+      "Moja baba je bila krojačica.",
+      "Nosim cipele kod obućara.",
+      "Izgubio sam ključ, treba mi bravar."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kaput je na hemijskom čišćenju.",
+     "accepted": [
+      "The coat is at the dry cleaner's."
+     ],
+     "distractors": [
+      "downstairs",
+      "a"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Teško je naći dobrog zanatliju.",
+     "translation": "It's hard to find a good craftsman.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm taking the shoes to the shoe repairer.",
+     "accepted": [
+      "Nosim cipele kod obućara."
+     ],
+     "distractors": [
+      "teču",
+      "uplašen"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li je ovaj krojač dobar?",
+     "translation": "Is this tailor good?",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My grandma was a seamstress.",
+     "accepted": [
+      "Moja baba je bila krojačica."
+     ],
+     "distractors": [
+      "spremiću",
+      "puna"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kaput je na hemijskom čišćenju.",
+     "translation": "The coat is at the dry cleaner's.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-25-l17",
+   "title": "Who fixes it?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "bravar",
+       "locksmith"
+      ],
+      [
+       "stolar",
+       "carpenter"
+      ],
+      [
+       "vodoinstalater",
+       "plumber"
+      ],
+      [
+       "električar",
+       "electrician"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Izgubio sam ključ, treba mi bravar.",
+     "accepted": [
+      "I've lost my key, I need a locksmith."
+     ],
+     "distractors": [
+      "problem",
+      "on"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stolar pravi naš novi sto.",
+     "translation": "The carpenter is making our new table.",
+     "answer": "pick",
+     "options": [
+      "Izgradili su novi most.",
+      "Dvorište je zapušteno.",
+      "Stolar pravi naš novi sto."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pozovi vodoinstalatera!",
+     "accepted": [
+      "Call the plumber!"
+     ],
+     "distractors": [
+      "small",
+      "nice"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Električar dolazi oko podne.",
+     "translation": "The electrician is coming around noon.",
+     "answer": "pick",
+     "options": [
+      "Električar dolazi oko podne.",
+      "Ovo je centralni park.",
+      "Idemo na šetalište pored reke."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izgubio sam ključ, treba mi bravar.",
+     "translation": "I've lost my key, I need a locksmith.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The carpenter is making our new table.",
+     "accepted": [
+      "Stolar pravi naš novi sto."
+     ],
+     "distractors": [
+      "vredi",
+      "izabrati"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pozovi vodoinstalatera!",
+     "translation": "Call the plumber!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The electrician is coming around noon.",
+     "accepted": [
+      "Električar dolazi oko podne."
+     ],
+     "distractors": [
+      "me",
+      "biti"
+     ]
+    }
+   ]
+  },
+  {
    "id": "b1-25-l8",
    "title": "Your turn: tell Jelena about your area",
    "kind": "your-turn",
@@ -2059,8 +3004,8 @@
      "Ako nije previše bučno."
     ],
     "distractors": [
-     "odgovorio",
-     "tačno"
+     "drug",
+     "padati"
     ]
    },
    {

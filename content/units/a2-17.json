@@ -146,6 +146,146 @@
   },
   "grčkoj": {
    "en": "Greece (where: u Grčkoj)"
+  },
+  "pesak": {
+   "en": "sand",
+   "vocab": "pesak"
+  },
+  "vruć": {
+   "en": "hot",
+   "vocab": "vruce"
+  },
+  "šljunak": {
+   "en": "pebbles",
+   "vocab": "sljunak"
+  },
+  "suncobran": {
+   "en": "parasol",
+   "vocab": "suncobran"
+  },
+  "ležaljka": {
+   "en": "sunbed",
+   "vocab": "lezaljka"
+  },
+  "japanke": {
+   "en": "flip-flops",
+   "vocab": "japanke"
+  },
+  "dušek": {
+   "en": "mattress, lilo",
+   "vocab": "dusek"
+  },
+  "na dušeku": {
+   "en": "on a mattress",
+   "vocab": "dusek"
+  },
+  "talas": {
+   "en": "wave",
+   "vocab": "talas"
+  },
+  "talasi": {
+   "en": "waves",
+   "vocab": "talas"
+  },
+  "dubok": {
+   "en": "deep",
+   "vocab": "dubok"
+  },
+  "duboko": {
+   "en": "deep (neuter)",
+   "vocab": "dubok"
+  },
+  "plitak": {
+   "en": "shallow",
+   "vocab": "plitak"
+  },
+  "plitko": {
+   "en": "shallow (neuter)",
+   "vocab": "plitak"
+  },
+  "roniti": {
+   "en": "to dive",
+   "vocab": "roniti"
+  },
+  "ronim": {
+   "en": "I dive",
+   "vocab": "roniti"
+  },
+  "ronjenje": {
+   "en": "diving",
+   "vocab": "ronjenje"
+  },
+  "maska": {
+   "en": "mask",
+   "vocab": "maska"
+  },
+  "maskom": {
+   "en": "mask (with, by)",
+   "vocab": "maska"
+  },
+  "izgoreti": {
+   "en": "to get sunburnt, to burn down",
+   "vocab": "izgoreti"
+  },
+  "izgoreo": {
+   "en": "got burnt (man)",
+   "vocab": "izgoreti"
+  },
+  "opekotina": {
+   "en": "burn",
+   "vocab": "opekotina"
+  },
+  "opekotinu": {
+   "en": "burn (as object)",
+   "vocab": "opekotina"
+  },
+  "školjka": {
+   "en": "shell",
+   "vocab": "skoljka"
+  },
+  "školjku": {
+   "en": "shell (as object)",
+   "vocab": "skoljka"
+  },
+  "magnet": {
+   "en": "magnet",
+   "vocab": "magnet"
+  },
+  "suvenir": {
+   "en": "souvenir",
+   "vocab": "suvenir"
+  },
+  "suveniri": {
+   "en": "souvenirs",
+   "vocab": "suvenir"
+  },
+  "skupi": {
+   "en": "expensive (plural)",
+   "vocab": "skup"
+  },
+  "peraja": {
+   "en": "flippers",
+   "vocab": "peraja"
+  },
+  "koferu": {
+   "en": "suitcase (in, on)",
+   "vocab": "kofer"
+  },
+  "kamp": {
+   "en": "campsite",
+   "vocab": "kamp"
+  },
+  "svetionik": {
+   "en": "lighthouse",
+   "vocab": "svetionik"
+  },
+  "turizam": {
+   "en": "tourism",
+   "vocab": "turizam"
+  },
+  "turizma": {
+   "en": "of tourism",
+   "vocab": "turizam"
   }
  },
  "glossaryEn": {
@@ -713,7 +853,7 @@
       "Rezervisala sam apartman."
      ],
      "distractors": [
-      "srbin",
+      "Srbin",
       "zanimljivo"
      ],
      "grammar": "holiday-plans"
@@ -1488,6 +1628,662 @@
       "Luka je u moru ceo dan.",
       "Luka se sunča, a ja čitam.",
       "Spakovala sam sve."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-17-l11",
+   "title": "On the beach",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pesak",
+       "sand"
+      ],
+      [
+       "šljunak",
+       "pebbles"
+      ],
+      [
+       "suncobran",
+       "parasol"
+      ],
+      [
+       "ležaljka",
+       "sunbed"
+      ],
+      [
+       "japanke",
+       "flip-flops"
+      ],
+      [
+       "dušek",
+       "mattress, lilo"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pesak je vruć!",
+     "accepted": [
+      "The sand is hot!"
+     ],
+     "distractors": [
+      "have",
+      "everything"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na plaži je šljunak, nije pesak.",
+     "translation": "The beach is pebbles, not sand.",
+     "answer": "pick",
+     "options": [
+      "Oni žive od turizma.",
+      "Vidi, svetionik!",
+      "Na plaži je šljunak, nije pesak."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gde je naš suncobran?",
+     "accepted": [
+      "Where's our parasol?"
+     ],
+     "distractors": [
+      "seaside",
+      "guests"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koliko košta ležaljka?",
+     "translation": "How much is a sunbed?",
+     "answer": "pick",
+     "options": [
+      "More je ovde duboko.",
+      "Koliko košta ležaljka?",
+      "Našao sam lepu školjku."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gde su mi japanke?",
+     "accepted": [
+      "Where are my flip-flops?"
+     ],
+     "distractors": [
+      "sun",
+      "is"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Spavam na dušeku.",
+     "translation": "I sleep on a mattress.",
+     "answer": "pick",
+     "options": [
+      "Kamp je pored plaže.",
+      "Koliko košta ležaljka?",
+      "Spavam na dušeku."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pesak je vruć!",
+     "translation": "The sand is hot!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The beach is pebbles, not sand.",
+     "accepted": [
+      "Na plaži je šljunak, nije pesak."
+     ],
+     "distractors": [
+      "dete",
+      "videti"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je naš suncobran?",
+     "translation": "Where's our parasol?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "How much is a sunbed?",
+     "accepted": [
+      "Koliko košta ležaljka?"
+     ],
+     "distractors": [
+      "kraj",
+      "obično"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde su mi japanke?",
+     "translation": "Where are my flip-flops?",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I sleep on a mattress.",
+     "accepted": [
+      "Spavam na dušeku."
+     ],
+     "distractors": [
+      "nigde",
+      "sedi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-17-l12",
+   "title": "In the water",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "talas",
+       "wave"
+      ],
+      [
+       "dubok",
+       "deep"
+      ],
+      [
+       "plitak",
+       "shallow"
+      ],
+      [
+       "roniti",
+       "to dive"
+      ],
+      [
+       "ronjenje",
+       "diving"
+      ],
+      [
+       "maska",
+       "mask"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Talasi su veliki.",
+     "accepted": [
+      "The waves are big."
+     ],
+     "distractors": [
+      "you",
+      "no"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "More je ovde duboko.",
+     "translation": "The sea is deep here.",
+     "answer": "pick",
+     "options": [
+      "Našao sam lepu školjku.",
+      "Hoću da naučim da ronim.",
+      "More je ovde duboko."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovde je plitko, dođi!",
+     "accepted": [
+      "It's shallow here, come!"
+     ],
+     "distractors": [
+      "breakfast",
+      "sunglasses"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću da naučim da ronim.",
+     "translation": "I want to learn to dive.",
+     "answer": "pick",
+     "options": [
+      "Pesak je vruć!",
+      "Hoću da naučim da ronim.",
+      "Ronjenje je super."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ronjenje je super.",
+     "accepted": [
+      "Diving is great."
+     ],
+     "distractors": [
+      "car",
+      "i"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ronim sa maskom.",
+     "translation": "I dive with a mask.",
+     "answer": "pick",
+     "options": [
+      "Talasi su veliki.",
+      "Ronim sa maskom.",
+      "Našao sam lepu školjku."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Talasi su veliki.",
+     "translation": "The waves are big.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The sea is deep here.",
+     "accepted": [
+      "More je ovde duboko."
+     ],
+     "distractors": [
+      "haljinu",
+      "radite"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovde je plitko, dođi!",
+     "translation": "It's shallow here, come!",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I want to learn to dive.",
+     "accepted": [
+      "Hoću da naučim da ronim."
+     ],
+     "distractors": [
+      "zoveš",
+      "subota"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ronjenje je super.",
+     "translation": "Diving is great.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I dive with a mask.",
+     "accepted": [
+      "Ronim sa maskom."
+     ],
+     "distractors": [
+      "pun",
+      "ćete"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-17-l13",
+   "title": "Sun and souvenirs",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "izgoreti",
+       "to get sunburnt, to burn down"
+      ],
+      [
+       "opekotina",
+       "burn"
+      ],
+      [
+       "školjka",
+       "shell"
+      ],
+      [
+       "magnet",
+       "magnet"
+      ],
+      [
+       "suvenir",
+       "souvenir"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Spavao sam na plaži i izgoreo!",
+     "accepted": [
+      "I slept on the beach and got sunburnt!"
+     ],
+     "distractors": [
+      "great",
+      "really"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam veliku opekotinu.",
+     "translation": "I have a big burn.",
+     "answer": "pick",
+     "options": [
+      "Ronim sa maskom.",
+      "Imam veliku opekotinu.",
+      "Maska i peraja su u koferu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Našao sam lepu školjku.",
+     "accepted": [
+      "I found a beautiful shell."
+     ],
+     "distractors": [
+      "don't",
+      "where's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kupio sam magnet za frižider.",
+     "translation": "I bought a magnet for the fridge.",
+     "answer": "pick",
+     "options": [
+      "Kupio sam magnet za frižider.",
+      "Gde je naš suncobran?",
+      "Imam veliku opekotinu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Suveniri su skupi.",
+     "accepted": [
+      "Souvenirs are expensive."
+     ],
+     "distractors": [
+      "i'm",
+      "everything"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Spavao sam na plaži i izgoreo!",
+     "translation": "I slept on the beach and got sunburnt!",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have a big burn.",
+     "accepted": [
+      "Imam veliku opekotinu."
+     ],
+     "distractors": [
+      "blizu",
+      "bravo"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Našao sam lepu školjku.",
+     "translation": "I found a beautiful shell.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I bought a magnet for the fridge.",
+     "accepted": [
+      "Kupio sam magnet za frižider."
+     ],
+     "distractors": [
+      "silazimo",
+      "tesno"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Suveniri su skupi.",
+     "translation": "Souvenirs are expensive.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-17-l14",
+   "title": "By the sea",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "peraja",
+       "flippers"
+      ],
+      [
+       "kamp",
+       "campsite"
+      ],
+      [
+       "svetionik",
+       "lighthouse"
+      ],
+      [
+       "turizam",
+       "tourism"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Maska i peraja su u koferu.",
+     "accepted": [
+      "The mask and flippers are in the suitcase."
+     ],
+     "distractors": [
+      "sunglasses",
+      "for"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kamp je pored plaže.",
+     "translation": "The campsite is next to the beach.",
+     "answer": "pick",
+     "options": [
+      "Kamp je pored plaže.",
+      "Vidi, svetionik!",
+      "Hoću da naučim da ronim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Vidi, svetionik!",
+     "accepted": [
+      "Look, a lighthouse!"
+     ],
+     "distractors": [
+      "at",
+      "are"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Oni žive od turizma.",
+     "translation": "They live off tourism.",
+     "answer": "pick",
+     "options": [
+      "Ronjenje je super.",
+      "Kamp je pored plaže.",
+      "Oni žive od turizma."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Maska i peraja su u koferu.",
+     "translation": "The mask and flippers are in the suitcase.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The campsite is next to the beach.",
+     "accepted": [
+      "Kamp je pored plaže."
+     ],
+     "distractors": [
+      "prodavačica",
+      "grožđa"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vidi, svetionik!",
+     "translation": "Look, a lighthouse!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They live off tourism.",
+     "accepted": [
+      "Oni žive od turizma."
+     ],
+     "distractors": [
+      "kartu",
+      "banka"
      ]
     }
    ]

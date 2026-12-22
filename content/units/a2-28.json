@@ -135,6 +135,66 @@
   },
   "nemoj": {
    "en": "don't (to a friend): nemoj to da kažeš = don't say that"
+  },
+  "dozvola": {
+   "en": "permit",
+   "vocab": "dozvola"
+  },
+  "dozvolu": {
+   "en": "permit (as object)",
+   "vocab": "dozvola"
+  },
+  "vozačka dozvola": {
+   "en": "driving licence",
+   "vocab": "vozacka-dozvola"
+  },
+  "zabrana": {
+   "en": "ban",
+   "vocab": "zabrana"
+  },
+  "pušenja": {
+   "en": "of smoking",
+   "vocab": "pusenje"
+  },
+  "prekršaj": {
+   "en": "offence",
+   "vocab": "prekrsaj"
+  },
+  "prekršiti": {
+   "en": "to break (a rule)",
+   "vocab": "prekrsiti"
+  },
+  "prekršio": {
+   "en": "broke (a rule, man)",
+   "vocab": "prekrsiti"
+  },
+  "dužnost": {
+   "en": "duty",
+   "vocab": "duznost"
+  },
+  "obavestiti": {
+   "en": "to inform",
+   "vocab": "obavestiti"
+  },
+  "obavestim": {
+   "en": "I inform",
+   "vocab": "obavestiti"
+  },
+  "obaveštenje": {
+   "en": "notice",
+   "vocab": "obavestenje"
+  },
+  "neophodan": {
+   "en": "essential",
+   "vocab": "neophodan"
+  },
+  "vežba": {
+   "en": "exercise",
+   "vocab": "vezba"
+  },
+  "laka": {
+   "en": "easy (feminine)",
+   "vocab": "lako"
   }
  },
  "glossaryEn": {
@@ -1500,6 +1560,316 @@
       "Treba da zoveš mamu.",
       "Ne treba da brineš za mene."
      ]
+    }
+   ]
+  },
+  {
+   "id": "a2-28-l12",
+   "title": "Permits and bans",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "dozvola",
+       "permit"
+      ],
+      [
+       "vozačka dozvola",
+       "driving licence"
+      ],
+      [
+       "zabrana",
+       "ban"
+      ],
+      [
+       "prekršaj",
+       "offence"
+      ],
+      [
+       "prekršiti",
+       "to break (a rule)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imate li dozvolu?",
+     "accepted": [
+      "Do you have a permit?"
+     ],
+     "distractors": [
+      "drive",
+      "it's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vaša vozačka dozvola, molim.",
+     "translation": "Your driving licence, please.",
+     "answer": "pick",
+     "options": [
+      "Vaša vozačka dozvola, molim.",
+      "To je moja dužnost.",
+      "Ova vežba je laka."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovde je zabrana pušenja.",
+     "accepted": [
+      "There's a smoking ban here."
+     ],
+     "distractors": [
+      "speak",
+      "it's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je prekršaj!",
+     "translation": "That's an offence!",
+     "answer": "pick",
+     "options": [
+      "Vaša vozačka dozvola, molim.",
+      "To je prekršaj!",
+      "Odmor je neophodan."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ništa nisam prekršio.",
+     "accepted": [
+      "I haven't broken any rule."
+     ],
+     "distractors": [
+      "isn't",
+      "help"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imate li dozvolu?",
+     "translation": "Do you have a permit?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Your driving licence, please.",
+     "accepted": [
+      "Vaša vozačka dozvola, molim."
+     ],
+     "distractors": [
+      "glava",
+      "čitala"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovde je zabrana pušenja.",
+     "translation": "There's a smoking ban here.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's an offence!",
+     "accepted": [
+      "To je prekršaj!"
+     ],
+     "distractors": [
+      "zovete",
+      "čorba"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ništa nisam prekršio.",
+     "translation": "I haven't broken any rule.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-28-l13",
+   "title": "Duties",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "dužnost",
+       "duty"
+      ],
+      [
+       "obavestiti",
+       "to inform"
+      ],
+      [
+       "obaveštenje",
+       "notice"
+      ],
+      [
+       "neophodan",
+       "essential"
+      ],
+      [
+       "vežba",
+       "exercise"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je moja dužnost.",
+     "accepted": [
+      "It's my duty."
+     ],
+     "distractors": [
+      "keys",
+      "take"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moram da obavestim kolege.",
+     "translation": "I have to inform my colleagues.",
+     "answer": "pick",
+     "options": [
+      "Moram da obavestim kolege.",
+      "Ovde je zabrana pušenja.",
+      "Ova vežba je laka."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "U liftu je obaveštenje.",
+     "accepted": [
+      "There's a notice in the lift."
+     ],
+     "distractors": [
+      "that",
+      "anything"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Odmor je neophodan.",
+     "translation": "Rest is essential.",
+     "answer": "pick",
+     "options": [
+      "Ova vežba je laka.",
+      "Odmor je neophodan.",
+      "Ništa nisam prekršio."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ova vežba je laka.",
+     "accepted": [
+      "This exercise is easy."
+     ],
+     "distractors": [
+      "yes",
+      "guests"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je moja dužnost.",
+     "translation": "It's my duty.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have to inform my colleagues.",
+     "accepted": [
+      "Moram da obavestim kolege."
+     ],
+     "distractors": [
+      "žedna",
+      "imali"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U liftu je obaveštenje.",
+     "translation": "There's a notice in the lift.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Rest is essential.",
+     "accepted": [
+      "Odmor je neophodan."
+     ],
+     "distractors": [
+      "prekršaj",
+      "popodne"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ova vežba je laka.",
+     "translation": "This exercise is easy.",
+     "answer": "type"
     }
    ]
   },

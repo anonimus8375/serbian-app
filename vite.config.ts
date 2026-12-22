@@ -80,6 +80,8 @@ export default defineConfig({
       },
     }),
   ],
+  // Tens of thousands of clips: watching them stalls the dev server, most of all while recording.
+  server: { watch: { ignored: ['**/public/audio/**'] } },
   test: {
     include: ['src/**/*.test.ts', 'scripts/**/*.test.ts'],
     environment: 'node',

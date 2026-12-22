@@ -161,6 +161,46 @@
   },
   "omiljena": {
    "en": "favourite (feminine)"
+  },
+  "sandale": {
+   "en": "sandals",
+   "vocab": "sandale"
+  },
+  "šorts": {
+   "en": "shorts",
+   "vocab": "sorts"
+  },
+  "bluza": {
+   "en": "blouse",
+   "vocab": "bluza"
+  },
+  "mantil": {
+   "en": "raincoat",
+   "vocab": "mantil"
+  },
+  "svetloplav": {
+   "en": "light blue",
+   "vocab": "svetloplav"
+  },
+  "svetloplavu": {
+   "en": "light blue (feminine, as object)",
+   "vocab": "svetloplav"
+  },
+  "tamnoplav": {
+   "en": "dark blue",
+   "vocab": "tamnoplav"
+  },
+  "tamnoplave": {
+   "en": "dark blue (plural)",
+   "vocab": "tamnoplav"
+  },
+  "šaren": {
+   "en": "colourful",
+   "vocab": "saren"
+  },
+  "šarenu": {
+   "en": "colourful (feminine, as object)",
+   "vocab": "saren"
   }
  },
  "glossaryEn": {
@@ -743,7 +783,7 @@
      ],
      "distractors": [
       "sigurno",
-      "italijan"
+      "Italijan"
      ],
      "grammar": "trying-on"
     },
@@ -1501,6 +1541,234 @@
    ]
   },
   {
+   "id": "a1-36-l11",
+   "title": "In the summer wardrobe",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "sandale",
+       "sandals"
+      ],
+      [
+       "šorts",
+       "shorts"
+      ],
+      [
+       "bluza",
+       "blouse"
+      ],
+      [
+       "mantil",
+       "raincoat"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gde su moje sandale?",
+     "accepted": [
+      "Where are my sandals?"
+     ],
+     "distractors": [
+      "the",
+      "jeans"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tražim novi šorts.",
+     "translation": "I'm looking for new shorts.",
+     "answer": "pick",
+     "options": [
+      "Tražim novi šorts.",
+      "Crni mantil je moj.",
+      "Bela bluza ti stoji odlično."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Bela bluza ti stoji odlično.",
+     "accepted": [
+      "The white blouse suits you perfectly.",
+      "The white blouse looks great on you."
+     ],
+     "distractors": [
+      "have",
+      "blue"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Crni mantil je moj.",
+     "translation": "The black raincoat is mine.",
+     "answer": "pick",
+     "options": [
+      "Crni mantil je moj.",
+      "Una nosi šarenu haljinu.",
+      "Bela bluza ti stoji odlično."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde su moje sandale?",
+     "translation": "Where are my sandals?",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm looking for new shorts.",
+     "accepted": [
+      "Tražim novi šorts."
+     ],
+     "distractors": [
+      "psa",
+      "tamo"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bela bluza ti stoji odlično.",
+     "translation": "The white blouse suits you perfectly.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The black raincoat is mine.",
+     "accepted": [
+      "Crni mantil je moj."
+     ],
+     "distractors": [
+      "meso",
+      "slobodan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-36-l12",
+   "title": "Light, dark, colourful",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "svetloplav",
+       "light blue"
+      ],
+      [
+       "tamnoplav",
+       "dark blue"
+      ],
+      [
+       "šaren",
+       "colourful"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tražim svetloplavu košulju.",
+     "accepted": [
+      "I'm looking for a light blue shirt."
+     ],
+     "distractors": [
+      "bigger",
+      "nice"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imate li tamnoplave farmerke?",
+     "translation": "Do you have dark blue jeans?",
+     "answer": "pick",
+     "options": [
+      "Imate li tamnoplave farmerke?",
+      "Tražim novi šorts.",
+      "Crni mantil je moj."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Una nosi šarenu haljinu.",
+     "accepted": [
+      "Una is wearing a colourful dress."
+     ],
+     "distractors": [
+      "size",
+      "bigger"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tražim svetloplavu košulju.",
+     "translation": "I'm looking for a light blue shirt.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Do you have dark blue jeans?",
+     "accepted": [
+      "Imate li tamnoplave farmerke?"
+     ],
+     "distractors": [
+      "piletina",
+      "govori"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Una nosi šarenu haljinu.",
+     "translation": "Una is wearing a colourful dress.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
    "id": "a1-36-l8",
    "title": "Your turn: buying a jacket",
    "kind": "your-turn",
@@ -1625,7 +1893,7 @@
       "Moja jakna je siva."
      ],
      "distractors": [
-      "tara",
+      "Tara",
       "žuri"
      ]
     },

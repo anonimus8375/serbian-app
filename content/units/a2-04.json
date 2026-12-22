@@ -99,6 +99,29 @@
   },
   "tebe": {
    "en": "you (as object, stressed: čekao sam tebe)"
+  },
+  "tek što": {
+   "en": "only just"
+  },
+  "maločas": {
+   "en": "a moment ago",
+   "vocab": "malocas"
+  },
+  "odavno": {
+   "en": "long ago, for a long time",
+   "vocab": "odavno"
+  },
+  "dosad": {
+   "en": "so far",
+   "vocab": "dosad"
+  },
+  "naknadno": {
+   "en": "afterwards, later",
+   "vocab": "naknadno"
+  },
+  "ručno": {
+   "en": "by hand",
+   "vocab": "rucno"
   }
  },
  "glossaryEn": {
@@ -1316,6 +1339,202 @@
      "type": "listen",
      "text": "Čekao sam pola sata.",
      "translation": "I waited half an hour.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-04-l10",
+   "title": "When exactly?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "tek što",
+       "only just"
+      ],
+      [
+       "maločas",
+       "a moment ago"
+      ],
+      [
+       "odavno",
+       "long ago, for a long time"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tek što sam stigao.",
+     "accepted": [
+      "I've only just arrived."
+     ],
+     "distractors": [
+      "seaside",
+      "replied"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Maločas je bila ovde.",
+     "translation": "She was here a moment ago.",
+     "answer": "pick",
+     "options": [
+      "Maločas je bila ovde.",
+      "To sam odavno pročitao.",
+      "Tek što sam stigao."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To sam odavno pročitao.",
+     "accepted": [
+      "I read that long ago."
+     ],
+     "distractors": [
+      "seaside",
+      "i've"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tek što sam stigao.",
+     "translation": "I've only just arrived.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She was here a moment ago.",
+     "accepted": [
+      "Maločas je bila ovde."
+     ],
+     "distractors": [
+      "me",
+      "karte"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To sam odavno pročitao.",
+     "translation": "I read that long ago.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-04-l11",
+   "title": "So far, afterwards",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "dosad",
+       "so far"
+      ],
+      [
+       "naknadno",
+       "afterwards, later"
+      ],
+      [
+       "ručno",
+       "by hand"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dosad je sve bilo u redu.",
+     "accepted": [
+      "So far everything has been fine."
+     ],
+     "distractors": [
+      "night",
+      "what"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mejl sam poslao naknadno.",
+     "translation": "I sent the email afterwards.",
+     "answer": "pick",
+     "options": [
+      "Mejl sam poslao naknadno.",
+      "Maločas je bila ovde.",
+      "To sam odavno pročitao."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ja sudove perem ručno.",
+     "accepted": [
+      "I wash the dishes by hand."
+     ],
+     "distractors": [
+      "have",
+      "want"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dosad je sve bilo u redu.",
+     "translation": "So far everything has been fine.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I sent the email afterwards.",
+     "accepted": [
+      "Mejl sam poslao naknadno."
+     ],
+     "distractors": [
+      "li",
+      "restoran"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ja sudove perem ručno.",
+     "translation": "I wash the dishes by hand.",
      "answer": "type"
     }
    ]

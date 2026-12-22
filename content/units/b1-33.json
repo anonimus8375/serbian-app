@@ -73,6 +73,78 @@
   },
   "predlažeš": {
    "en": "you suggest"
+  },
+  "pristalica": {
+   "en": "supporter",
+   "vocab": "pristalica"
+  },
+  "ideje": {
+   "en": "of the idea",
+   "vocab": "ideja"
+  },
+  "protivnik": {
+   "en": "opponent",
+   "vocab": "protivnik"
+  },
+  "protiviti se": {
+   "en": "to be against",
+   "vocab": "protiviti-se"
+  },
+  "protivim": {
+   "en": "I'm against (with “se”)",
+   "vocab": "protiviti-se"
+  },
+  "suprotstaviti se": {
+   "en": "to stand up to",
+   "vocab": "suprotstaviti-se"
+  },
+  "suprotstavila": {
+   "en": "stood up to (woman, with “se”)",
+   "vocab": "suprotstaviti-se"
+  },
+  "šefu": {
+   "en": "to the boss",
+   "vocab": "sef"
+  },
+  "složan": {
+   "en": "united, in agreement",
+   "vocab": "slozan"
+  },
+  "složna": {
+   "en": "united (feminine)",
+   "vocab": "slozan"
+  },
+  "diskusija": {
+   "en": "discussion",
+   "vocab": "diskusija"
+  },
+  "diskutovati": {
+   "en": "to discuss",
+   "vocab": "diskutovati"
+  },
+  "diskutujem": {
+   "en": "I discuss",
+   "vocab": "diskutovati"
+  },
+  "raspravljati": {
+   "en": "to discuss, to argue",
+   "vocab": "raspravljati"
+  },
+  "raspravljamo": {
+   "en": "we discuss",
+   "vocab": "raspravljati"
+  },
+  "raspravljati se": {
+   "en": "to argue",
+   "vocab": "raspravljati-se"
+  },
+  "se raspravljam": {
+   "en": "I argue",
+   "vocab": "raspravljati-se"
+  },
+  "prepirka": {
+   "en": "quarrel",
+   "vocab": "prepirka"
   }
  },
  "glossaryEn": {
@@ -1265,6 +1337,316 @@
       "Imamo dokaz!",
       "Bili smo na svadbi ceo dan."
      ]
+    }
+   ]
+  },
+  {
+   "id": "b1-33-l10",
+   "title": "For and against",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pristalica",
+       "supporter"
+      ],
+      [
+       "protivnik",
+       "opponent"
+      ],
+      [
+       "protiviti se",
+       "to be against"
+      ],
+      [
+       "suprotstaviti se",
+       "to stand up to"
+      ],
+      [
+       "složan",
+       "united, in agreement"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nisam pristalica te ideje.",
+     "accepted": [
+      "I'm not a supporter of that idea."
+     ],
+     "distractors": [
+      "everyone's",
+      "opinion"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je bio težak protivnik.",
+     "translation": "That was a tough opponent.",
+     "answer": "pick",
+     "options": [
+      "To je bio težak protivnik.",
+      "Ne protivim se.",
+      "Naša porodica je složna."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne protivim se.",
+     "accepted": [
+      "I'm not against it."
+     ],
+     "distractors": [
+      "there",
+      "band"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Suprotstavila se šefu.",
+     "translation": "She stood up to the boss.",
+     "answer": "pick",
+     "options": [
+      "Suprotstavila se šefu.",
+      "O tome ne diskutujem.",
+      "Zbog čega je bila ta prepirka?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Naša porodica je složna.",
+     "accepted": [
+      "Our family is united."
+     ],
+     "distractors": [
+      "everyone",
+      "argument"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nisam pristalica te ideje.",
+     "translation": "I'm not a supporter of that idea.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That was a tough opponent.",
+     "accepted": [
+      "To je bio težak protivnik."
+     ],
+     "distractors": [
+      "oko",
+      "parče"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne protivim se.",
+     "translation": "I'm not against it.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She stood up to the boss.",
+     "accepted": [
+      "Suprotstavila se šefu."
+     ],
+     "distractors": [
+      "mogli",
+      "čija"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Naša porodica je složna.",
+     "translation": "Our family is united.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-33-l11",
+   "title": "Discussion or quarrel?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "diskusija",
+       "discussion"
+      ],
+      [
+       "diskutovati",
+       "to discuss"
+      ],
+      [
+       "raspravljati",
+       "to discuss, to argue"
+      ],
+      [
+       "raspravljati se",
+       "to argue"
+      ],
+      [
+       "prepirka",
+       "quarrel"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je bila dobra diskusija.",
+     "accepted": [
+      "It was a good discussion."
+     ],
+     "distractors": [
+      "who",
+      "wedding"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "O tome ne diskutujem.",
+     "translation": "I don't discuss that.",
+     "answer": "pick",
+     "options": [
+      "To je bio težak protivnik.",
+      "Suprotstavila se šefu.",
+      "O tome ne diskutujem."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Raspravljamo o tome već sat vremena.",
+     "accepted": [
+      "We've been discussing it for an hour."
+     ],
+     "distractors": [
+      "not",
+      "agree"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne želim da se raspravljam.",
+     "translation": "I don't want to argue.",
+     "answer": "pick",
+     "options": [
+      "Raspravljamo o tome već sat vremena.",
+      "Naša porodica je složna.",
+      "Ne želim da se raspravljam."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zbog čega je bila ta prepirka?",
+     "accepted": [
+      "What was that quarrel about?"
+     ],
+     "distractors": [
+      "plays",
+      "find"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je bila dobra diskusija.",
+     "translation": "It was a good discussion.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't discuss that.",
+     "accepted": [
+      "O tome ne diskutujem."
+     ],
+     "distractors": [
+      "uzimaš",
+      "gost"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Raspravljamo o tome već sat vremena.",
+     "translation": "We've been discussing it for an hour.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't want to argue.",
+     "accepted": [
+      "Ne želim da se raspravljam."
+     ],
+     "distractors": [
+      "romantično",
+      "majicu"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zbog čega je bila ta prepirka?",
+     "translation": "What was that quarrel about?",
+     "answer": "type"
     }
    ]
   },

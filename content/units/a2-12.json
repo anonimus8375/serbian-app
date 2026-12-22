@@ -89,6 +89,18 @@
   },
   "šta ćete da popijete": {
    "en": "what would you like to drink?"
+  },
+  "desetina": {
+   "en": "about ten",
+   "vocab": "desetina"
+  },
+  "duplo": {
+   "en": "double, twice as much",
+   "vocab": "duplo"
+  },
+  "polovina": {
+   "en": "half",
+   "vocab": "polovina"
   }
  },
  "glossaryEn": {
@@ -825,7 +837,7 @@
      ],
      "distractors": [
       "ponovo",
-      "srpkinja"
+      "Srpkinja"
      ],
      "grammar": "group-order"
     },
@@ -1182,6 +1194,104 @@
        "a few days"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "a2-12-l9",
+   "title": "Roughly ten, or double",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "desetina",
+       "about ten"
+      ],
+      [
+       "duplo",
+       "double, twice as much"
+      ],
+      [
+       "polovina",
+       "half"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ima nas desetina.",
+     "accepted": [
+      "There are about ten of us."
+     ],
+     "distractors": [
+      "tea",
+      "were"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je duplo više!",
+     "translation": "That's twice as much!",
+     "answer": "pick",
+     "options": [
+      "Ima nas desetina.",
+      "Polovina torte je tvoja.",
+      "To je duplo više!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Polovina torte je tvoja.",
+     "accepted": [
+      "Half of the cake is yours."
+     ],
+     "distractors": [
+      "tea",
+      "isn't"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ima nas desetina.",
+     "translation": "There are about ten of us.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's twice as much!",
+     "accepted": [
+      "To je duplo više!"
+     ],
+     "distractors": [
+      "dugo",
+      "sestru"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Polovina torte je tvoja.",
+     "translation": "Half of the cake is yours.",
+     "answer": "type"
     }
    ]
   },

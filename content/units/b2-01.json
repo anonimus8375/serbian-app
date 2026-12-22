@@ -302,6 +302,62 @@
   "napiši": {
    "en": "write! (to a friend)",
    "vocab": "napisati"
+  },
+  "prepreka": {
+   "en": "obstacle",
+   "vocab": "prepreka"
+  },
+  "poteškoća": {
+   "en": "difficulty",
+   "vocab": "poteskoca"
+  },
+  "poteškoće": {
+   "en": "difficulties",
+   "vocab": "poteskoca"
+  },
+  "savladati": {
+   "en": "to overcome, to master",
+   "vocab": "savladati"
+  },
+  "savladala": {
+   "en": "mastered (woman)",
+   "vocab": "savladati"
+  },
+  "padeže": {
+   "en": "grammatical cases (as object)",
+   "vocab": "padez"
+  },
+  "istrajati": {
+   "en": "to persevere",
+   "vocab": "istrajati"
+  },
+  "ometati": {
+   "en": "to disturb",
+   "vocab": "ometati"
+  },
+  "ometaš": {
+   "en": "you disturb",
+   "vocab": "ometati"
+  },
+  "uspešan": {
+   "en": "successful",
+   "vocab": "uspesan"
+  },
+  "uspešno": {
+   "en": "successfully",
+   "vocab": "uspesno"
+  },
+  "neuspeh": {
+   "en": "failure",
+   "vocab": "neuspeh"
+  },
+  "neuspeha": {
+   "en": "of failure",
+   "vocab": "neuspeh"
+  },
+  "neuspešan": {
+   "en": "unsuccessful",
+   "vocab": "neuspesan"
   }
  },
  "glossaryEn": {
@@ -1629,6 +1685,290 @@
       "Idemo bez obzira na vreme.",
       "Ne volim mrak u šumi.",
       "Mačka spava pod drvetom."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-01-l11",
+   "title": "Don't give up",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "prepreka",
+       "obstacle"
+      ],
+      [
+       "poteškoća",
+       "difficulty"
+      ],
+      [
+       "savladati",
+       "to overcome, to master"
+      ],
+      [
+       "istrajati",
+       "to persevere"
+      ],
+      [
+       "ometati",
+       "to disturb"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Svaka prepreka je nova prilika.",
+     "accepted": [
+      "Every obstacle is a new opportunity."
+     ],
+     "distractors": [
+      "say",
+      "i'm"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imamo male poteškoće.",
+     "translation": "We're having some small difficulties.",
+     "answer": "pick",
+     "options": [
+      "Prvi pokušaj je bio neuspešan.",
+      "Imamo male poteškoće.",
+      "Savladala sam padeže!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Savladala sam padeže!",
+     "accepted": [
+      "I've mastered the cases!"
+     ],
+     "distractors": [
+      "although",
+      "mud"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Važno je istrajati.",
+     "translation": "It's important to persevere.",
+     "answer": "pick",
+     "options": [
+      "Savladala sam padeže!",
+      "Važno je istrajati.",
+      "Bio je to uspešan dan."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemoj da me ometaš dok učim.",
+     "accepted": [
+      "Don't disturb me while I'm studying."
+     ],
+     "distractors": [
+      "was",
+      "friends"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Svaka prepreka je nova prilika.",
+     "translation": "Every obstacle is a new opportunity.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're having some small difficulties.",
+     "accepted": [
+      "Imamo male poteškoće."
+     ],
+     "distractors": [
+      "projekta",
+      "svađa"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Savladala sam padeže!",
+     "translation": "I've mastered the cases!",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's important to persevere.",
+     "accepted": [
+      "Važno je istrajati."
+     ],
+     "distractors": [
+      "kuvao",
+      "želju"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemoj da me ometaš dok učim.",
+     "translation": "Don't disturb me while I'm studying.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-01-l12",
+   "title": "Success and failure",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "uspešan",
+       "successful"
+      ],
+      [
+       "uspešno",
+       "successfully"
+      ],
+      [
+       "neuspeh",
+       "failure"
+      ],
+      [
+       "neuspešan",
+       "unsuccessful"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Bio je to uspešan dan.",
+     "accepted": [
+      "It was a successful day."
+     ],
+     "distractors": [
+      "little",
+      "winter"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uspešno sam završila kurs.",
+     "translation": "I successfully finished the course.",
+     "answer": "pick",
+     "options": [
+      "Uspešno sam završila kurs.",
+      "Imamo male poteškoće.",
+      "Bio je to uspešan dan."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne boj se neuspeha.",
+     "accepted": [
+      "Don't be afraid of failure."
+     ],
+     "distractors": [
+      "cloud",
+      "little"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prvi pokušaj je bio neuspešan.",
+     "translation": "The first attempt was unsuccessful.",
+     "answer": "pick",
+     "options": [
+      "Savladala sam padeže!",
+      "Prvi pokušaj je bio neuspešan.",
+      "Bio je to uspešan dan."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bio je to uspešan dan.",
+     "translation": "It was a successful day.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I successfully finished the course.",
+     "accepted": [
+      "Uspešno sam završila kurs."
+     ],
+     "distractors": [
+      "bolesna",
+      "zdravicu"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne boj se neuspeha.",
+     "translation": "Don't be afraid of failure.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The first attempt was unsuccessful.",
+     "accepted": [
+      "Prvi pokušaj je bio neuspešan."
+     ],
+     "distractors": [
+      "igraš",
+      "brza"
      ]
     }
    ]

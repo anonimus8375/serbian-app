@@ -110,6 +110,34 @@
   },
   "silazimo": {
    "en": "we're getting off"
+  },
+  "trolejbus": {
+   "en": "trolleybus",
+   "vocab": "trolejbus"
+  },
+  "trolejbusom": {
+   "en": "by trolleybus",
+   "vocab": "trolejbus"
+  },
+  "metro": {
+   "en": "metro, underground",
+   "vocab": "metro"
+  },
+  "trotinet": {
+   "en": "scooter",
+   "vocab": "trotinet"
+  },
+  "stajalište": {
+   "en": "stop (bus, tram)",
+   "vocab": "stajaliste"
+  },
+  "kondukter": {
+   "en": "ticket inspector",
+   "vocab": "kondukter"
+  },
+  "putnik": {
+   "en": "passenger",
+   "vocab": "putnik"
   }
  },
  "glossaryEn": {
@@ -1198,6 +1226,193 @@
       "Ova linija ide do centra.",
       "Silazim ovde.",
       "Imaš li bicikl?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-33-l10",
+   "title": "On the move",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "trolejbus",
+       "trolleybus"
+      ],
+      [
+       "metro",
+       "metro, underground"
+      ],
+      [
+       "trotinet",
+       "scooter"
+      ],
+      [
+       "stajalište",
+       "stop (bus, tram)"
+      ],
+      [
+       "kondukter",
+       "ticket inspector"
+      ],
+      [
+       "putnik",
+       "passenger"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Na posao idem trolejbusom.",
+     "accepted": [
+      "I go to work by trolleybus."
+     ],
+     "distractors": [
+      "here",
+      "restaurant"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Beograd nema metro.",
+     "translation": "Belgrade doesn't have a metro.",
+     "answer": "pick",
+     "options": [
+      "Imam kartu, ali gde je kondukter?",
+      "Izvinite, gde je stajalište?",
+      "Beograd nema metro."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemam auto, vozim trotinet.",
+     "accepted": [
+      "I don't have a car, I ride a scooter."
+     ],
+     "distractors": [
+      "coming",
+      "five"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izvinite, gde je stajalište?",
+     "translation": "Excuse me, where is the stop?",
+     "answer": "pick",
+     "options": [
+      "Izvinite, gde je stajalište?",
+      "Na posao idem trolejbusom.",
+      "Ovaj putnik nema kartu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imam kartu, ali gde je kondukter?",
+     "accepted": [
+      "I have a ticket, but where is the inspector?",
+      "I have a ticket, but where's the ticket inspector?"
+     ],
+     "distractors": [
+      "please",
+      "this"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj putnik nema kartu.",
+     "translation": "This passenger doesn't have a ticket.",
+     "answer": "pick",
+     "options": [
+      "Ovaj putnik nema kartu.",
+      "Izvinite, gde je stajalište?",
+      "Na posao idem trolejbusom."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na posao idem trolejbusom.",
+     "translation": "I go to work by trolleybus.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Belgrade doesn't have a metro.",
+     "accepted": [
+      "Beograd nema metro."
+     ],
+     "distractors": [
+      "kapućino",
+      "noć"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemam auto, vozim trotinet.",
+     "translation": "I don't have a car, I ride a scooter.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Excuse me, where is the stop?",
+     "accepted": [
+      "Izvinite, gde je stajalište?"
+     ],
+     "distractors": [
+      "dobro",
+      "žurim"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam kartu, ali gde je kondukter?",
+     "translation": "I have a ticket, but where is the inspector?",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This passenger doesn't have a ticket.",
+     "accepted": [
+      "Ovaj putnik nema kartu."
+     ],
+     "distractors": [
+      "čitam",
+      "nastavnica"
      ]
     }
    ]

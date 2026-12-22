@@ -100,6 +100,50 @@
   },
   "iznosi": {
    "en": "(he, she) takes out"
+  },
+  "krpa": {
+   "en": "cloth",
+   "vocab": "krpa"
+  },
+  "kofa": {
+   "en": "bucket",
+   "vocab": "kofa"
+  },
+  "usisivač": {
+   "en": "vacuum cleaner",
+   "vocab": "usisivac"
+  },
+  "pegla": {
+   "en": "iron",
+   "vocab": "pegla"
+  },
+  "sušiti": {
+   "en": "to dry",
+   "vocab": "susiti"
+  },
+  "sušimo": {
+   "en": "we dry",
+   "vocab": "susiti"
+  },
+  "namestiti": {
+   "en": "to make (a bed), to fix",
+   "vocab": "namestiti"
+  },
+  "namestim": {
+   "en": "I make, I fix",
+   "vocab": "namestiti"
+  },
+  "pospremiti": {
+   "en": "to tidy up",
+   "vocab": "pospremiti"
+  },
+  "pospremimo": {
+   "en": "we tidy up",
+   "vocab": "pospremiti"
+  },
+  "sobu": {
+   "en": "room (as object)",
+   "vocab": "soba"
   }
  },
  "glossaryEn": {
@@ -1097,6 +1141,235 @@
        "clean"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "a1-38-l9",
+   "title": "Bucket and cloth",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "krpa",
+       "cloth"
+      ],
+      [
+       "kofa",
+       "bucket"
+      ],
+      [
+       "usisivač",
+       "vacuum cleaner"
+      ],
+      [
+       "pegla",
+       "iron"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Krpa je u kuhinji.",
+     "accepted": [
+      "The cloth is in the kitchen."
+     ],
+     "distractors": [
+      "i'll",
+      "deal"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kofa je u kupatilu.",
+     "translation": "The bucket is in the bathroom.",
+     "answer": "pick",
+     "options": [
+      "Kofa je u kupatilu.",
+      "Naš usisivač je bučan.",
+      "Hoću da namestim krevet."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Naš usisivač je bučan.",
+     "accepted": [
+      "Our vacuum cleaner is noisy."
+     ],
+     "distractors": [
+      "it",
+      "cooks"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pegla je u ormaru.",
+     "translation": "The iron is in the wardrobe.",
+     "answer": "pick",
+     "options": [
+      "Krpa je u kuhinji.",
+      "Pegla je u ormaru.",
+      "Hajde da pospremimo sobu!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Krpa je u kuhinji.",
+     "translation": "The cloth is in the kitchen.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The bucket is in the bathroom.",
+     "accepted": [
+      "Kofa je u kupatilu."
+     ],
+     "distractors": [
+      "čitam",
+      "haljinu"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Naš usisivač je bučan.",
+     "translation": "Our vacuum cleaner is noisy.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The iron is in the wardrobe.",
+     "accepted": [
+      "Pegla je u ormaru."
+     ],
+     "distractors": [
+      "plaća",
+      "ćao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-38-l10",
+   "title": "A tidy flat",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "sušiti",
+       "to dry"
+      ],
+      [
+       "namestiti",
+       "to make (a bed), to fix"
+      ],
+      [
+       "pospremiti",
+       "to tidy up"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sušimo veš na terasi.",
+     "accepted": [
+      "We dry the laundry on the terrace.",
+      "We're drying the laundry on the terrace."
+     ],
+     "distractors": [
+      "list",
+      "always"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću da namestim krevet.",
+     "translation": "I want to make the bed.",
+     "answer": "pick",
+     "options": [
+      "Pegla je u ormaru.",
+      "Naš usisivač je bučan.",
+      "Hoću da namestim krevet."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hajde da pospremimo sobu!",
+     "accepted": [
+      "Let's tidy up the room!",
+      "Let's tidy the room!"
+     ],
+     "distractors": [
+      "clean",
+      "tonight"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sušimo veš na terasi.",
+     "translation": "We dry the laundry on the terrace.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I want to make the bed.",
+     "accepted": [
+      "Hoću da namestim krevet."
+     ],
+     "distractors": [
+      "živimo",
+      "me"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hajde da pospremimo sobu!",
+     "translation": "Let's tidy up the room!",
+     "answer": "type"
     }
    ]
   },

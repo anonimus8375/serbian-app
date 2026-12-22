@@ -171,6 +171,138 @@
   "provalila": {
    "en": "figured out (slang, woman)",
    "vocab": "provaliti"
+  },
+  "ekstra": {
+   "en": "great, extra",
+   "vocab": "ekstra"
+  },
+  "hit": {
+   "en": "hit",
+   "vocab": "hit"
+  },
+  "frajer": {
+   "en": "cool guy, dude",
+   "vocab": "frajer"
+  },
+  "faca": {
+   "en": "cool person, face (slang)",
+   "vocab": "faca"
+  },
+  "fensi": {
+   "en": "fancy, posh (slang)",
+   "vocab": "fensi"
+  },
+  "muvati se": {
+   "en": "to hang around (slang)",
+   "vocab": "muvati-se"
+  },
+  "muvamo": {
+   "en": "we hang around (with “se”)",
+   "vocab": "muvati-se"
+  },
+  "frka": {
+   "en": "fuss, panic (slang)",
+   "vocab": "frka"
+  },
+  "frke": {
+   "en": "of fuss",
+   "vocab": "frka"
+  },
+  "odlepiti": {
+   "en": "to go crazy (slang)",
+   "vocab": "odlepiti"
+  },
+  "odlepiću": {
+   "en": "I'll go crazy",
+   "vocab": "odlepiti"
+  },
+  "ćaknut": {
+   "en": "nuts, cracked (slang)",
+   "vocab": "caknut"
+  },
+  "švorc": {
+   "en": "broke, no money (slang)",
+   "vocab": "svorc"
+  },
+  "plate": {
+   "en": "pay (until)",
+   "vocab": "plata"
+  },
+  "šljaka": {
+   "en": "work (slang)",
+   "vocab": "sljaka"
+  },
+  "šljaku": {
+   "en": "work (as object)",
+   "vocab": "sljaka"
+  },
+  "šljakati": {
+   "en": "to work (slang)",
+   "vocab": "sljakati"
+  },
+  "šljakam": {
+   "en": "I work",
+   "vocab": "sljakati"
+  },
+  "cirkati": {
+   "en": "to drink, to booze (slang)",
+   "vocab": "cirkati"
+  },
+  "cirkali": {
+   "en": "drank (plural)",
+   "vocab": "cirkati"
+  },
+  "mamurluk": {
+   "en": "hangover",
+   "vocab": "mamurluk"
+  },
+  "mamuran": {
+   "en": "hungover",
+   "vocab": "mamuran"
+  },
+  "mamurna": {
+   "en": "hungover (feminine)",
+   "vocab": "mamuran"
+  },
+  "štreber": {
+   "en": "swot, nerd",
+   "vocab": "streber"
+  },
+  "štreberka": {
+   "en": "swot, nerd (girl)",
+   "vocab": "streberka"
+  },
+  "bubati": {
+   "en": "to cram (slang)",
+   "vocab": "bubati"
+  },
+  "bubam": {
+   "en": "I cram",
+   "vocab": "bubati"
+  },
+  "žvaka": {
+   "en": "chewing gum, spiel",
+   "vocab": "zvaka"
+  },
+  "žvaku": {
+   "en": "chewing gum (as object)",
+   "vocab": "zvaka"
+  },
+  "pandur": {
+   "en": "cop (slang)",
+   "vocab": "pandur"
+  },
+  "ćorka": {
+   "en": "nick, jail (slang)",
+   "vocab": "corka"
+  },
+  "u ćorki": {
+   "en": "in jail",
+   "vocab": "corka"
+  },
+  "završiće": {
+   "en": "will end up",
+   "vocab": "zavrsiti"
   }
  },
  "glossaryEn": {
@@ -1498,6 +1630,662 @@
       "Film je bez veze.",
       "Nemam love.",
       "Miloš opet smara, tri sata svira!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-23-l11",
+   "title": "Cool",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "ekstra",
+       "great, extra"
+      ],
+      [
+       "hit",
+       "hit"
+      ],
+      [
+       "frajer",
+       "cool guy, dude"
+      ],
+      [
+       "faca",
+       "cool person, face (slang)"
+      ],
+      [
+       "fensi",
+       "fancy, posh (slang)"
+      ],
+      [
+       "muvati se",
+       "to hang around (slang)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Žurka je bila ekstra!",
+     "accepted": [
+      "The party was great!"
+     ],
+     "distractors": [
+      "some",
+      "let"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ta pesma je bila hit.",
+     "translation": "That song was a hit.",
+     "answer": "pick",
+     "options": [
+      "Žurka je bila ekstra!",
+      "Ta pesma je bila hit.",
+      "Završiće u ćorki."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "On misli da je frajer.",
+     "accepted": [
+      "He thinks he's a cool guy."
+     ],
+     "distractors": [
+      "kids",
+      "i"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tvoja baba je prava faca!",
+     "translation": "Your grandma's a real legend!",
+     "answer": "pick",
+     "options": [
+      "Tvoja baba je prava faca!",
+      "Ta pesma je bila hit.",
+      "Do plate sam švorc."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kakav fensi restoran!",
+     "accepted": [
+      "What a fancy restaurant!"
+     ],
+     "distractors": [
+      "money",
+      "important"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Muvamo se po gradu.",
+     "translation": "We're hanging around town.",
+     "answer": "pick",
+     "options": [
+      "Tvoja baba je prava faca!",
+      "Ti si malo ćaknut.",
+      "Muvamo se po gradu."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Žurka je bila ekstra!",
+     "translation": "The party was great!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That song was a hit.",
+     "accepted": [
+      "Ta pesma je bila hit."
+     ],
+     "distractors": [
+      "njih",
+      "uradiću"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "On misli da je frajer.",
+     "translation": "He thinks he's a cool guy.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Your grandma's a real legend!",
+     "accepted": [
+      "Tvoja baba je prava faca!"
+     ],
+     "distractors": [
+      "sestru",
+      "razumeli"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kakav fensi restoran!",
+     "translation": "What a fancy restaurant!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're hanging around town.",
+     "accepted": [
+      "Muvamo se po gradu."
+     ],
+     "distractors": [
+      "jaja",
+      "kupiću"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-23-l12",
+   "title": "Crazy and broke",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "frka",
+       "fuss, panic (slang)"
+      ],
+      [
+       "odlepiti",
+       "to go crazy (slang)"
+      ],
+      [
+       "ćaknut",
+       "nuts, cracked (slang)"
+      ],
+      [
+       "švorc",
+       "broke, no money (slang)"
+      ],
+      [
+       "šljaka",
+       "work (slang)"
+      ],
+      [
+       "šljakati",
+       "to work (slang)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nema frke!",
+     "accepted": [
+      "No worries!"
+     ],
+     "distractors": [
+      "football",
+      "we"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Odlepiću od posla!",
+     "translation": "This job's driving me crazy!",
+     "answer": "pick",
+     "options": [
+      "Odlepiću od posla!",
+      "Muvamo se po gradu.",
+      "Pazi, pandur!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ti si malo ćaknut.",
+     "accepted": [
+      "You're a bit nuts."
+     ],
+     "distractors": [
+      "rubbish",
+      "she's"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Do plate sam švorc.",
+     "translation": "I'm broke until payday.",
+     "answer": "pick",
+     "options": [
+      "Imaš li žvaku?",
+      "Muvamo se po gradu.",
+      "Do plate sam švorc."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Idem na šljaku.",
+     "accepted": [
+      "I'm off to work."
+     ],
+     "distractors": [
+      "can",
+      "nothing"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šljakam ceo vikend.",
+     "translation": "I'm working all weekend.",
+     "answer": "pick",
+     "options": [
+      "Pazi, pandur!",
+      "Žurka je bila ekstra!",
+      "Šljakam ceo vikend."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nema frke!",
+     "translation": "No worries!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This job's driving me crazy!",
+     "accepted": [
+      "Odlepiću od posla!"
+     ],
+     "distractors": [
+      "zagrlila",
+      "uzimam"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ti si malo ćaknut.",
+     "translation": "You're a bit nuts.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm broke until payday.",
+     "accepted": [
+      "Do plate sam švorc."
+     ],
+     "distractors": [
+      "stazi",
+      "pozovi"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idem na šljaku.",
+     "translation": "I'm off to work.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm working all weekend.",
+     "accepted": [
+      "Šljakam ceo vikend."
+     ],
+     "distractors": [
+      "mala",
+      "zatvoriš"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-23-l13",
+   "title": "The morning after",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "cirkati",
+       "to drink, to booze (slang)"
+      ],
+      [
+       "mamurluk",
+       "hangover"
+      ],
+      [
+       "mamuran",
+       "hungover"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sinoć smo malo cirkali.",
+     "accepted": [
+      "We had a few drinks last night."
+     ],
+     "distractors": [
+      "concert",
+      "over"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šta pomaže za mamurluk?",
+     "translation": "What helps with a hangover?",
+     "answer": "pick",
+     "options": [
+      "Šta pomaže za mamurluk?",
+      "Bubam za ispit.",
+      "Žurka je bila ekstra!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Danas sam mamurna.",
+     "accepted": [
+      "I'm hungover today."
+     ],
+     "distractors": [
+      "in",
+      "rubbish"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sinoć smo malo cirkali.",
+     "translation": "We had a few drinks last night.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What helps with a hangover?",
+     "accepted": [
+      "Šta pomaže za mamurluk?"
+     ],
+     "distractors": [
+      "advokat",
+      "čekiranje"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Danas sam mamurna.",
+     "translation": "I'm hungover today.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-23-l14",
+   "title": "School and trouble",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "štreber",
+       "swot, nerd"
+      ],
+      [
+       "štreberka",
+       "swot, nerd (girl)"
+      ],
+      [
+       "bubati",
+       "to cram (slang)"
+      ],
+      [
+       "žvaka",
+       "chewing gum, spiel"
+      ],
+      [
+       "pandur",
+       "cop (slang)"
+      ],
+      [
+       "ćorka",
+       "nick, jail (slang)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "U školi sam bio štreber.",
+     "accepted": [
+      "At school I was a nerd."
+     ],
+     "distractors": [
+      "marko",
+      "stand"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja sestra je štreberka.",
+     "translation": "My sister is a nerd.",
+     "answer": "pick",
+     "options": [
+      "Imaš li žvaku?",
+      "On misli da je frajer.",
+      "Moja sestra je štreberka."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Bubam za ispit.",
+     "accepted": [
+      "I'm cramming for the exam."
+     ],
+     "distractors": [
+      "tonight",
+      "message"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaš li žvaku?",
+     "translation": "Have you got any chewing gum?",
+     "answer": "pick",
+     "options": [
+      "Sinoć smo malo cirkali.",
+      "Imaš li žvaku?",
+      "Žurka je bila ekstra!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pazi, pandur!",
+     "accepted": [
+      "Watch out, a cop!"
+     ],
+     "distractors": [
+      "park",
+      "nothing"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Završiće u ćorki.",
+     "translation": "He'll end up in the nick.",
+     "answer": "pick",
+     "options": [
+      "Završiće u ćorki.",
+      "Kakav fensi restoran!",
+      "Ta pesma je bila hit."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U školi sam bio štreber.",
+     "translation": "At school I was a nerd.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My sister is a nerd.",
+     "accepted": [
+      "Moja sestra je štreberka."
+     ],
+     "distractors": [
+      "vazu",
+      "srećno"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bubam za ispit.",
+     "translation": "I'm cramming for the exam.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Have you got any chewing gum?",
+     "accepted": [
+      "Imaš li žvaku?"
+     ],
+     "distractors": [
+      "košulja",
+      "gori"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pazi, pandur!",
+     "translation": "Watch out, a cop!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He'll end up in the nick.",
+     "accepted": [
+      "Završiće u ćorki."
+     ],
+     "distractors": [
+      "sebičan",
+      "bratu"
      ]
     }
    ]

@@ -150,6 +150,114 @@
   "otići": {
    "en": "go, leave",
    "vocab": "inf"
+  },
+  "katedrala": {
+   "en": "cathedral",
+   "vocab": "katedrala"
+  },
+  "džamija": {
+   "en": "mosque",
+   "vocab": "dzamija"
+  },
+  "manastir": {
+   "en": "monastery",
+   "vocab": "manastir"
+  },
+  "zamak": {
+   "en": "castle",
+   "vocab": "zamak"
+  },
+  "ruševina": {
+   "en": "ruin",
+   "vocab": "rusevina"
+  },
+  "ruševine": {
+   "en": "ruins",
+   "vocab": "rusevina"
+  },
+  "zidine": {
+   "en": "walls (of a fortress)",
+   "vocab": "zidine"
+  },
+  "zidina": {
+   "en": "of the walls",
+   "vocab": "zidine"
+  },
+  "znamenitost": {
+   "en": "sight, landmark",
+   "vocab": "znamenitost"
+  },
+  "znamenitosti": {
+   "en": "sights",
+   "vocab": "znamenitost"
+  },
+  "glavne": {
+   "en": "main (plural)",
+   "vocab": "glavni"
+  },
+  "statua": {
+   "en": "statue",
+   "vocab": "statua"
+  },
+  "kod statue": {
+   "en": "at the statue",
+   "vocab": "statua"
+  },
+  "kip": {
+   "en": "statue, figure",
+   "vocab": "kip"
+  },
+  "istorijski": {
+   "en": "historic",
+   "vocab": "istorijski"
+  },
+  "vidikovac": {
+   "en": "viewpoint",
+   "vocab": "vidikovac"
+  },
+  "sa vidikovca": {
+   "en": "from the viewpoint",
+   "vocab": "vidikovac"
+  },
+  "obilazak": {
+   "en": "tour",
+   "vocab": "obilazak"
+  },
+  "obići": {
+   "en": "to go round, to visit",
+   "vocab": "obici"
+  },
+  "obiđemo": {
+   "en": "we go round",
+   "vocab": "obici"
+  },
+  "razgledati": {
+   "en": "to look around",
+   "vocab": "razgledati"
+  },
+  "razgledamo": {
+   "en": "we look around",
+   "vocab": "razgledati"
+  },
+  "brošura": {
+   "en": "brochure",
+   "vocab": "brosura"
+  },
+  "brošuru": {
+   "en": "brochure (as object)",
+   "vocab": "brosura"
+  },
+  "kej": {
+   "en": "quay, riverside walk",
+   "vocab": "kej"
+  },
+  "kejom": {
+   "en": "along the quay",
+   "vocab": "kej"
+  },
+  "splav": {
+   "en": "raft, river club",
+   "vocab": "splav"
   }
  },
  "glossaryEn": {
@@ -1500,6 +1608,533 @@
       "Novi Sad je predivan.",
       "Na obali ima puno kafića.",
       "Obala je lepa uveče."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-49-l12",
+   "title": "Old stones",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "katedrala",
+       "cathedral"
+      ],
+      [
+       "džamija",
+       "mosque"
+      ],
+      [
+       "manastir",
+       "monastery"
+      ],
+      [
+       "zamak",
+       "castle"
+      ],
+      [
+       "ruševina",
+       "ruin"
+      ],
+      [
+       "zidine",
+       "walls (of a fortress)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Katedrala je na trgu.",
+     "accepted": [
+      "The cathedral is in the square."
+     ],
+     "distractors": [
+      "whole",
+      "our"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "U centru je i stara džamija.",
+     "translation": "There's also an old mosque in the centre.",
+     "answer": "pick",
+     "options": [
+      "Hoćemo da obiđemo ceo grad.",
+      "Subotom idemo na splav.",
+      "U centru je i stara džamija."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Manastir je jako star.",
+     "accepted": [
+      "The monastery is very old."
+     ],
+     "distractors": [
+      "are",
+      "did"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koliko je star ovaj zamak?",
+     "translation": "How old is this castle?",
+     "answer": "pick",
+     "options": [
+      "Šetali smo pored zidina.",
+      "Koliko je star ovaj zamak?",
+      "Imate li brošuru na engleskom?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To su samo ruševine.",
+     "accepted": [
+      "They're just ruins."
+     ],
+     "distractors": [
+      "centre",
+      "kalemegdan"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šetali smo pored zidina.",
+     "translation": "We walked along the walls.",
+     "answer": "pick",
+     "options": [
+      "Manastir je jako star.",
+      "Razgledamo stari grad.",
+      "Šetali smo pored zidina."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Katedrala je na trgu.",
+     "translation": "The cathedral is in the square.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There's also an old mosque in the centre.",
+     "accepted": [
+      "U centru je i stara džamija."
+     ],
+     "distractors": [
+      "čista",
+      "zidine"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Manastir je jako star.",
+     "translation": "The monastery is very old.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "How old is this castle?",
+     "accepted": [
+      "Koliko je star ovaj zamak?"
+     ],
+     "distractors": [
+      "koji",
+      "banane"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To su samo ruševine.",
+     "translation": "They're just ruins.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We walked along the walls.",
+     "accepted": [
+      "Šetali smo pored zidina."
+     ],
+     "distractors": [
+      "jeftinija",
+      "čestitam"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-49-l13",
+   "title": "Sights",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "znamenitost",
+       "sight, landmark"
+      ],
+      [
+       "statua",
+       "statue"
+      ],
+      [
+       "kip",
+       "statue, figure"
+      ],
+      [
+       "istorijski",
+       "historic"
+      ],
+      [
+       "vidikovac",
+       "viewpoint"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koje su glavne znamenitosti?",
+     "accepted": [
+      "What are the main sights?"
+     ],
+     "distractors": [
+      "it",
+      "jelena"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vidimo se kod statue.",
+     "translation": "See you at the statue.",
+     "answer": "pick",
+     "options": [
+      "Vidimo se kod statue.",
+      "Sa vidikovca se vidi ceo grad.",
+      "Razgledamo stari grad."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ispred crkve je mali kip.",
+     "accepted": [
+      "There's a small statue in front of the church."
+     ],
+     "distractors": [
+      "jelena",
+      "says"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je istorijski centar grada.",
+     "translation": "This is the historic centre of the city.",
+     "answer": "pick",
+     "options": [
+      "Manastir je jako star.",
+      "Volim da šetam kejom.",
+      "Ovo je istorijski centar grada."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sa vidikovca se vidi ceo grad.",
+     "accepted": [
+      "You can see the whole city from the viewpoint."
+     ],
+     "distractors": [
+      "nine",
+      "do"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koje su glavne znamenitosti?",
+     "translation": "What are the main sights?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "See you at the statue.",
+     "accepted": [
+      "Vidimo se kod statue."
+     ],
+     "distractors": [
+      "tatu",
+      "čekaš"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ispred crkve je mali kip.",
+     "translation": "There's a small statue in front of the church.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This is the historic centre of the city.",
+     "accepted": [
+      "Ovo je istorijski centar grada."
+     ],
+     "distractors": [
+      "zvao",
+      "naša"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sa vidikovca se vidi ceo grad.",
+     "translation": "You can see the whole city from the viewpoint.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-49-l14",
+   "title": "A tour of the city",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "obilazak",
+       "tour"
+      ],
+      [
+       "obići",
+       "to go round, to visit"
+      ],
+      [
+       "razgledati",
+       "to look around"
+      ],
+      [
+       "brošura",
+       "brochure"
+      ],
+      [
+       "kej",
+       "quay, riverside walk"
+      ],
+      [
+       "splav",
+       "raft, river club"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Obilazak je u deset.",
+     "accepted": [
+      "The tour is at ten."
+     ],
+     "distractors": [
+      "our",
+      "mondays"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoćemo da obiđemo ceo grad.",
+     "translation": "We want to go round the whole city.",
+     "answer": "pick",
+     "options": [
+      "Šetali smo pored zidina.",
+      "Hoćemo da obiđemo ceo grad.",
+      "Volim da šetam kejom."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Razgledamo stari grad.",
+     "accepted": [
+      "We're looking around the old town."
+     ],
+     "distractors": [
+      "we",
+      "photos"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imate li brošuru na engleskom?",
+     "translation": "Do you have a brochure in English?",
+     "answer": "pick",
+     "options": [
+      "Šetali smo pored zidina.",
+      "Koliko je star ovaj zamak?",
+      "Imate li brošuru na engleskom?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Volim da šetam kejom.",
+     "accepted": [
+      "I like walking along the quay."
+     ],
+     "distractors": [
+      "lots",
+      "at"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Subotom idemo na splav.",
+     "translation": "On Saturdays we go to a river club.",
+     "answer": "pick",
+     "options": [
+      "Razgledamo stari grad.",
+      "To su samo ruševine.",
+      "Subotom idemo na splav."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Obilazak je u deset.",
+     "translation": "The tour is at ten.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We want to go round the whole city.",
+     "accepted": [
+      "Hoćemo da obiđemo ceo grad."
+     ],
+     "distractors": [
+      "tesno",
+      "nov"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Razgledamo stari grad.",
+     "translation": "We're looking around the old town.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Do you have a brochure in English?",
+     "accepted": [
+      "Imate li brošuru na engleskom?"
+     ],
+     "distractors": [
+      "zakaži",
+      "papuče"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Volim da šetam kejom.",
+     "translation": "I like walking along the quay.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "On Saturdays we go to a river club.",
+     "accepted": [
+      "Subotom idemo na splav."
+     ],
+     "distractors": [
+      "neće",
+      "čokoladu"
      ]
     }
    ]

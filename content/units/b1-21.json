@@ -74,6 +74,66 @@
   "zalivam": {
    "en": "I water (plants)",
    "vocab": "zalivati"
+  },
+  "bivši": {
+   "en": "former, ex",
+   "vocab": "bivsi"
+  },
+  "bivša": {
+   "en": "ex-girlfriend, former",
+   "vocab": "bivsa"
+  },
+  "bivšu": {
+   "en": "ex-girlfriend (as object)",
+   "vocab": "bivsa"
+  },
+  "upoznat": {
+   "en": "familiar with",
+   "vocab": "upoznat"
+  },
+  "spomenuti": {
+   "en": "to mention",
+   "vocab": "spomenuti"
+  },
+  "spomenula": {
+   "en": "mentioned (woman)",
+   "vocab": "spomenuti"
+  },
+  "pomenuti": {
+   "en": "to mention, to bring up",
+   "vocab": "pomenuti"
+  },
+  "pomenuo": {
+   "en": "mentioned (man)",
+   "vocab": "pomenuti"
+  },
+  "određen": {
+   "en": "certain, specific",
+   "vocab": "odredjen"
+  },
+  "određenu": {
+   "en": "specific (feminine, as object)",
+   "vocab": "odredjen"
+  },
+  "neodređen": {
+   "en": "vague",
+   "vocab": "neodredjen"
+  },
+  "povezati": {
+   "en": "to connect",
+   "vocab": "povezati"
+  },
+  "povežem": {
+   "en": "I connect",
+   "vocab": "povezati"
+  },
+  "povezivati": {
+   "en": "to connect (usually)",
+   "vocab": "povezivati"
+  },
+  "povezuje": {
+   "en": "connects",
+   "vocab": "povezivati"
   }
  },
  "glossaryEn": {
@@ -1413,6 +1473,290 @@
       "Grad u kojem sam rođen.",
       "Zalivam cveće svako jutro.",
       "Firma u kojoj radim je velika."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-21-l12",
+   "title": "Exes",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "bivši",
+       "former, ex"
+      ],
+      [
+       "bivša",
+       "ex-girlfriend, former"
+      ],
+      [
+       "upoznat",
+       "familiar with"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je moj bivši šef.",
+     "accepted": [
+      "That's my former boss."
+     ],
+     "distractors": [
+      "or",
+      "daughter"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Videla sam tvoju bivšu.",
+     "translation": "I saw your ex.",
+     "answer": "pick",
+     "options": [
+      "To je moj bivši šef.",
+      "Nije mi to pomenuo.",
+      "Videla sam tvoju bivšu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nisam upoznat sa tim.",
+     "accepted": [
+      "I'm not familiar with that."
+     ],
+     "distractors": [
+      "have",
+      "goes"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je moj bivši šef.",
+     "translation": "That's my former boss.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I saw your ex.",
+     "accepted": [
+      "Videla sam tvoju bivšu."
+     ],
+     "distractors": [
+      "sutra",
+      "volite"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nisam upoznat sa tim.",
+     "translation": "I'm not familiar with that.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-21-l13",
+   "title": "Mention it",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "spomenuti",
+       "to mention"
+      ],
+      [
+       "pomenuti",
+       "to mention, to bring up"
+      ],
+      [
+       "određen",
+       "certain, specific"
+      ],
+      [
+       "neodređen",
+       "vague"
+      ],
+      [
+       "povezati",
+       "to connect"
+      ],
+      [
+       "povezivati",
+       "to connect (usually)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Spomenula je tvoje ime.",
+     "accepted": [
+      "She mentioned your name."
+     ],
+     "distractors": [
+      "for",
+      "when"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nije mi to pomenuo.",
+     "translation": "He didn't mention that to me.",
+     "answer": "pick",
+     "options": [
+      "Nije mi to pomenuo.",
+      "Njegov odgovor je bio neodređen.",
+      "Nisam upoznat sa tim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tražim određenu knjigu.",
+     "accepted": [
+      "I'm looking for a specific book."
+     ],
+     "distractors": [
+      "party",
+      "tall"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Njegov odgovor je bio neodređen.",
+     "translation": "His answer was vague.",
+     "answer": "pick",
+     "options": [
+      "Videla sam tvoju bivšu.",
+      "Šta nas povezuje?",
+      "Njegov odgovor je bio neodređen."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne mogu to da povežem.",
+     "accepted": [
+      "I can't connect that."
+     ],
+     "distractors": [
+      "small",
+      "tall"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šta nas povezuje?",
+     "translation": "What connects us?",
+     "answer": "pick",
+     "options": [
+      "Šta nas povezuje?",
+      "Spomenula je tvoje ime.",
+      "Tražim određenu knjigu."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Spomenula je tvoje ime.",
+     "translation": "She mentioned your name.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He didn't mention that to me.",
+     "accepted": [
+      "Nije mi to pomenuo."
+     ],
+     "distractors": [
+      "podne",
+      "redu"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tražim određenu knjigu.",
+     "translation": "I'm looking for a specific book.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "His answer was vague.",
+     "accepted": [
+      "Njegov odgovor je bio neodređen."
+     ],
+     "distractors": [
+      "najradije",
+      "mrzi"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne mogu to da povežem.",
+     "translation": "I can't connect that.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What connects us?",
+     "accepted": [
+      "Šta nas povezuje?"
+     ],
+     "distractors": [
+      "to",
+      "istinu"
      ]
     }
    ]

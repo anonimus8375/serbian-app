@@ -201,6 +201,62 @@
   "stigle": {
    "en": "arrived (feminine plural)",
    "vocab": "stici"
+  },
+  "okriviti": {
+   "en": "to blame",
+   "vocab": "okriviti"
+  },
+  "okrivili": {
+   "en": "blamed (plural)",
+   "vocab": "okriviti"
+  },
+  "propust": {
+   "en": "oversight",
+   "vocab": "propust"
+  },
+  "nemar": {
+   "en": "negligence",
+   "vocab": "nemar"
+  },
+  "zanemariti": {
+   "en": "to neglect",
+   "vocab": "zanemariti"
+  },
+  "zanemario": {
+   "en": "neglected (man)",
+   "vocab": "zanemariti"
+  },
+  "mešati se": {
+   "en": "to interfere",
+   "vocab": "mesati-se"
+  },
+  "mešaš": {
+   "en": "you interfere (with “se”), you mix",
+   "vocab": "mesati-se"
+  },
+  "umešati se": {
+   "en": "to intervene, to meddle",
+   "vocab": "umesati-se"
+  },
+  "umešam": {
+   "en": "I intervene (with “se”)",
+   "vocab": "umesati-se"
+  },
+  "morala": {
+   "en": "had to (woman)",
+   "vocab": "umesati-se"
+  },
+  "mešati": {
+   "en": "to mix, to stir",
+   "vocab": "mesati"
+  },
+  "mešaj": {
+   "en": "stir",
+   "vocab": "mesati"
+  },
+  "sos": {
+   "en": "sauce",
+   "vocab": "mesati"
   }
  },
  "glossaryEn": {
@@ -1431,6 +1487,233 @@
       "banke",
       "leve"
      ]
+    }
+   ]
+  },
+  {
+   "id": "b2-08-l10",
+   "title": "Whose fault?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "okriviti",
+       "to blame"
+      ],
+      [
+       "propust",
+       "oversight"
+      ],
+      [
+       "nemar",
+       "negligence"
+      ],
+      [
+       "zanemariti",
+       "to neglect"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Svi su okrivili mene.",
+     "accepted": [
+      "Everybody blamed me."
+     ],
+     "distractors": [
+      "behind",
+      "call"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je moj propust.",
+     "translation": "That's my oversight.",
+     "answer": "pick",
+     "options": [
+      "Polako mešaj sos.",
+      "Svi su okrivili mene.",
+      "To je moj propust."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je čist nemar.",
+     "accepted": [
+      "That's pure negligence."
+     ],
+     "distractors": [
+      "call",
+      "ask"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zanemario sam prijatelje.",
+     "translation": "I've neglected my friends.",
+     "answer": "pick",
+     "options": [
+      "To je čist nemar.",
+      "To je moj propust.",
+      "Zanemario sam prijatelje."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Svi su okrivili mene.",
+     "translation": "Everybody blamed me.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's my oversight.",
+     "accepted": [
+      "To je moj propust."
+     ],
+     "distractors": [
+      "pasoša",
+      "danas"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je čist nemar.",
+     "translation": "That's pure negligence.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I've neglected my friends.",
+     "accepted": [
+      "Zanemario sam prijatelje."
+     ],
+     "distractors": [
+      "zabrinuta",
+      "počnite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-08-l11",
+   "title": "Stay out of it",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "mešati se",
+       "to interfere"
+      ],
+      [
+       "umešati se",
+       "to intervene, to meddle"
+      ],
+      [
+       "mešati",
+       "to mix, to stir"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemoj da se mešaš!",
+     "accepted": [
+      "Don't interfere!"
+     ],
+     "distractors": [
+      "marko's",
+      "before"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Morala sam da se umešam.",
+     "translation": "I had to step in.",
+     "answer": "pick",
+     "options": [
+      "Morala sam da se umešam.",
+      "Nemoj da se mešaš!",
+      "Zanemario sam prijatelje."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Polako mešaj sos.",
+     "accepted": [
+      "Stir the sauce slowly."
+     ],
+     "distractors": [
+      "my",
+      "you"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemoj da se mešaš!",
+     "translation": "Don't interfere!",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I had to step in.",
+     "accepted": [
+      "Morala sam da se umešam."
+     ],
+     "distractors": [
+      "gitaru",
+      "farbati"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Polako mešaj sos.",
+     "translation": "Stir the sauce slowly.",
+     "answer": "type"
     }
    ]
   },

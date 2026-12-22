@@ -146,6 +146,66 @@
   },
   "kružnog toka": {
    "en": "roundabout (after do, kod, posle)"
+  },
+  "glavna ulica": {
+   "en": "main street",
+   "vocab": "glavna-ulica"
+  },
+  "sporedna ulica": {
+   "en": "side street",
+   "vocab": "sporedna-ulica"
+  },
+  "u sporednoj ulici": {
+   "en": "in a side street",
+   "vocab": "sporedna-ulica"
+  },
+  "bulevar": {
+   "en": "boulevard",
+   "vocab": "bulevar"
+  },
+  "pločnik": {
+   "en": "pavement",
+   "vocab": "plocnik"
+  },
+  "pločnikom": {
+   "en": "along the pavement",
+   "vocab": "plocnik"
+  },
+  "zebra": {
+   "en": "zebra crossing",
+   "vocab": "zebra"
+  },
+  "na zebri": {
+   "en": "at the zebra crossing",
+   "vocab": "zebra"
+  },
+  "produžiti": {
+   "en": "to carry on",
+   "vocab": "produziti"
+  },
+  "produžite": {
+   "en": "carry on",
+   "vocab": "produziti"
+  },
+  "nizbrdo": {
+   "en": "downhill",
+   "vocab": "nizbrdo"
+  },
+  "uzbrdo": {
+   "en": "uphill",
+   "vocab": "uzbrdo"
+  },
+  "tunel": {
+   "en": "tunnel",
+   "vocab": "tunel"
+  },
+  "mosta": {
+   "en": "of the bridge",
+   "vocab": "most"
+  },
+  "navigacija": {
+   "en": "satnav",
+   "vocab": "navigacija"
   }
  },
  "glossaryEn": {
@@ -1612,6 +1672,316 @@
       "Druga ulica levo.",
       "Posle mosta skreni levo."
      ]
+    }
+   ]
+  },
+  {
+   "id": "a2-30-l13",
+   "title": "Which street?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "glavna ulica",
+       "main street"
+      ],
+      [
+       "sporedna ulica",
+       "side street"
+      ],
+      [
+       "bulevar",
+       "boulevard"
+      ],
+      [
+       "pločnik",
+       "pavement"
+      ],
+      [
+       "zebra",
+       "zebra crossing"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je glavna ulica.",
+     "accepted": [
+      "This is the main street."
+     ],
+     "distractors": [
+      "roundabout",
+      "far"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pekara je u sporednoj ulici.",
+     "translation": "The bakery is in a side street.",
+     "answer": "pick",
+     "options": [
+      "Pekara je u sporednoj ulici.",
+      "Pređite bulevar.",
+      "Pređi na zebri."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pređite bulevar.",
+     "accepted": [
+      "Cross the boulevard."
+     ],
+     "distractors": [
+      "when",
+      "lost"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idi pločnikom!",
+     "translation": "Walk on the pavement!",
+     "answer": "pick",
+     "options": [
+      "Idite nizbrdo.",
+      "Ovo je glavna ulica.",
+      "Idi pločnikom!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pređi na zebri.",
+     "accepted": [
+      "Cross at the zebra crossing."
+     ],
+     "distractors": [
+      "now",
+      "left"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je glavna ulica.",
+     "translation": "This is the main street.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The bakery is in a side street.",
+     "accepted": [
+      "Pekara je u sporednoj ulici."
+     ],
+     "distractors": [
+      "zebra",
+      "rezervisao"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pređite bulevar.",
+     "translation": "Cross the boulevard.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Walk on the pavement!",
+     "accepted": [
+      "Idi pločnikom!"
+     ],
+     "distractors": [
+      "ma",
+      "sam"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pređi na zebri.",
+     "translation": "Cross at the zebra crossing.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-30-l14",
+   "title": "Up, down, straight on",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "produžiti",
+       "to carry on"
+      ],
+      [
+       "nizbrdo",
+       "downhill"
+      ],
+      [
+       "uzbrdo",
+       "uphill"
+      ],
+      [
+       "tunel",
+       "tunnel"
+      ],
+      [
+       "navigacija",
+       "satnav"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Produžite pravo do semafora.",
+     "accepted": [
+      "Carry on straight to the traffic lights."
+     ],
+     "distractors": [
+      "there's",
+      "green"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idite nizbrdo.",
+     "translation": "Go downhill.",
+     "answer": "pick",
+     "options": [
+      "Idite nizbrdo.",
+      "Pekara je u sporednoj ulici.",
+      "Do kuće je uzbrdo."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Do kuće je uzbrdo.",
+     "accepted": [
+      "It's uphill to the house."
+     ],
+     "distractors": [
+      "not",
+      "me"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tunel je iza mosta.",
+     "translation": "The tunnel is after the bridge.",
+     "answer": "pick",
+     "options": [
+      "Navigacija kaže levo.",
+      "Tunel je iza mosta.",
+      "Pređi na zebri."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Navigacija kaže levo.",
+     "accepted": [
+      "The satnav says left."
+     ],
+     "distractors": [
+      "stop",
+      "first"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Produžite pravo do semafora.",
+     "translation": "Carry on straight to the traffic lights.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Go downhill.",
+     "accepted": [
+      "Idite nizbrdo."
+     ],
+     "distractors": [
+      "uzmi",
+      "iznad"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Do kuće je uzbrdo.",
+     "translation": "It's uphill to the house.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The tunnel is after the bridge.",
+     "accepted": [
+      "Tunel je iza mosta."
+     ],
+     "distractors": [
+      "prognozi",
+      "dvadeset"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Navigacija kaže levo.",
+     "translation": "The satnav says left.",
+     "answer": "type"
     }
    ]
   },

@@ -99,6 +99,150 @@
   },
   "dobrog": {
    "en": "good (masculine genitive; person as object)"
+  },
+  "alatka": {
+   "en": "tool",
+   "vocab": "alatka"
+  },
+  "bušiti": {
+   "en": "to drill",
+   "vocab": "busiti"
+  },
+  "buši": {
+   "en": "is drilling",
+   "vocab": "busiti"
+  },
+  "zakucati": {
+   "en": "to nail",
+   "vocab": "zakucati"
+  },
+  "zakucaj": {
+   "en": "nail",
+   "vocab": "zakucati"
+  },
+  "zašrafiti": {
+   "en": "to screw in",
+   "vocab": "zasrafiti"
+  },
+  "zašrafimo": {
+   "en": "we screw in",
+   "vocab": "zasrafiti"
+  },
+  "radionica": {
+   "en": "workshop",
+   "vocab": "radionica"
+  },
+  "u radionici": {
+   "en": "in the workshop",
+   "vocab": "radionica"
+  },
+  "curenje": {
+   "en": "leak",
+   "vocab": "curenje"
+  },
+  "zavrnuti": {
+   "en": "to screw in, to turn off",
+   "vocab": "zavrnuti"
+  },
+  "zavrni": {
+   "en": "turn off",
+   "vocab": "zavrnuti"
+  },
+  "odvrnuti": {
+   "en": "to unscrew, to turn on",
+   "vocab": "odvrnuti"
+  },
+  "odvrnem": {
+   "en": "I unscrew",
+   "vocab": "odvrnuti"
+  },
+  "crevo": {
+   "en": "hose, pipe",
+   "vocab": "crevo"
+  },
+  "puklo": {
+   "en": "burst (neuter)",
+   "vocab": "crevo"
+  },
+  "začepljen": {
+   "en": "clogged",
+   "vocab": "zacepljen"
+  },
+  "odgušiti": {
+   "en": "to unblock",
+   "vocab": "odgusiti"
+  },
+  "odgušio": {
+   "en": "unblocked (man)",
+   "vocab": "odgusiti"
+  },
+  "krečiti": {
+   "en": "to paint (walls)",
+   "vocab": "kreciti"
+  },
+  "krečimo": {
+   "en": "we paint",
+   "vocab": "kreciti"
+  },
+  "okrečiti": {
+   "en": "to paint (walls, once)",
+   "vocab": "okreciti"
+  },
+  "okrečim": {
+   "en": "I paint",
+   "vocab": "okreciti"
+  },
+  "farba": {
+   "en": "paint",
+   "vocab": "farba"
+  },
+  "osušila": {
+   "en": "dried (feminine, with “se”)",
+   "vocab": "farba"
+  },
+  "četka": {
+   "en": "brush",
+   "vocab": "cetka"
+  },
+  "četku": {
+   "en": "brush (as object)",
+   "vocab": "cetka"
+  },
+  "pregoreti": {
+   "en": "to burn out, to blow (fuse)",
+   "vocab": "pregoreti"
+  },
+  "pregorela": {
+   "en": "burned out (feminine)",
+   "vocab": "pregoreti"
+  },
+  "kratak spoj": {
+   "en": "short circuit",
+   "vocab": "kratak-spoj"
+  },
+  "zidar": {
+   "en": "bricklayer",
+   "vocab": "zidar"
+  },
+  "cigla": {
+   "en": "brick",
+   "vocab": "cigla"
+  },
+  "cigle": {
+   "en": "of brick",
+   "vocab": "cigla"
+  },
+  "malter": {
+   "en": "plaster",
+   "vocab": "malter"
+  },
+  "sa plafona": {
+   "en": "off the ceiling",
+   "vocab": "malter"
+  },
+  "cement": {
+   "en": "cement",
+   "vocab": "cement"
   }
  },
  "glossaryEn": {
@@ -1269,6 +1413,662 @@
      "distractors": [
       "strpljiva",
       "evra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-47-l10",
+   "title": "Tools",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "alatka",
+       "tool"
+      ],
+      [
+       "bušiti",
+       "to drill"
+      ],
+      [
+       "zakucati",
+       "to nail"
+      ],
+      [
+       "zašrafiti",
+       "to screw in"
+      ],
+      [
+       "radionica",
+       "workshop"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koja ti alatka treba?",
+     "accepted": [
+      "Which tool do you need?"
+     ],
+     "distractors": [
+      "whose",
+      "that"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Komšija opet buši.",
+     "translation": "The neighbour is drilling again.",
+     "answer": "pick",
+     "options": [
+      "Koja ti alatka treba?",
+      "Ovog vikenda krečimo.",
+      "Komšija opet buši."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zakucaj to za zid.",
+     "accepted": [
+      "Nail it to the wall."
+     ],
+     "distractors": [
+      "be",
+      "passed"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba da zašrafimo policu.",
+     "translation": "We need to screw the shelf on.",
+     "answer": "pick",
+     "options": [
+      "Farba se još nije osušila.",
+      "Imamo curenje u kupatilu.",
+      "Treba da zašrafimo policu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Deda je u radionici.",
+     "accepted": [
+      "Grandpa is in the workshop."
+     ],
+     "distractors": [
+      "number",
+      "heater's"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koja ti alatka treba?",
+     "translation": "Which tool do you need?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The neighbour is drilling again.",
+     "accepted": [
+      "Komšija opet buši."
+     ],
+     "distractors": [
+      "stanodavac",
+      "osušila"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zakucaj to za zid.",
+     "translation": "Nail it to the wall.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We need to screw the shelf on.",
+     "accepted": [
+      "Treba da zašrafimo policu."
+     ],
+     "distractors": [
+      "izašao",
+      "mirno"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Deda je u radionici.",
+     "translation": "Grandpa is in the workshop.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-47-l11",
+   "title": "Leaks",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "curenje",
+       "leak"
+      ],
+      [
+       "zavrnuti",
+       "to screw in, to turn off"
+      ],
+      [
+       "odvrnuti",
+       "to unscrew, to turn on"
+      ],
+      [
+       "crevo",
+       "hose, pipe"
+      ],
+      [
+       "začepljen",
+       "clogged"
+      ],
+      [
+       "odgušiti",
+       "to unblock"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imamo curenje u kupatilu.",
+     "accepted": [
+      "We have a leak in the bathroom."
+     ],
+     "distractors": [
+      "pipe",
+      "all"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zavrni vodu!",
+     "translation": "Turn off the water!",
+     "answer": "pick",
+     "options": [
+      "Zakucaj to za zid.",
+      "Zavrni vodu!",
+      "Koja ti alatka treba?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne mogu da odvrnem ovo.",
+     "accepted": [
+      "I can't unscrew this."
+     ],
+     "distractors": [
+      "marko",
+      "every"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Puklo je crevo.",
+     "translation": "The hose burst.",
+     "answer": "pick",
+     "options": [
+      "Zidar dolazi u sedam ujutru.",
+      "Koja ti alatka treba?",
+      "Puklo je crevo."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Lavabo je začepljen.",
+     "accepted": [
+      "The washbasin is clogged."
+     ],
+     "distractors": [
+      "after",
+      "no"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Odgušio sam lavabo.",
+     "translation": "I unblocked the washbasin.",
+     "answer": "pick",
+     "options": [
+      "Odgušio sam lavabo.",
+      "Deda je u radionici.",
+      "Farba se još nije osušila."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imamo curenje u kupatilu.",
+     "translation": "We have a leak in the bathroom.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Turn off the water!",
+     "accepted": [
+      "Zavrni vodu!"
+     ],
+     "distractors": [
+      "salata",
+      "tramvajem"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne mogu da odvrnem ovo.",
+     "translation": "I can't unscrew this.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The hose burst.",
+     "accepted": [
+      "Puklo je crevo."
+     ],
+     "distractors": [
+      "kojim",
+      "nosimo"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Lavabo je začepljen.",
+     "translation": "The washbasin is clogged.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I unblocked the washbasin.",
+     "accepted": [
+      "Odgušio sam lavabo."
+     ],
+     "distractors": [
+      "lik",
+      "platim"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-47-l12",
+   "title": "Paint and plaster",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "krečiti",
+       "to paint (walls)"
+      ],
+      [
+       "okrečiti",
+       "to paint (walls, once)"
+      ],
+      [
+       "farba",
+       "paint"
+      ],
+      [
+       "četka",
+       "brush"
+      ],
+      [
+       "pregoreti",
+       "to burn out, to blow (fuse)"
+      ],
+      [
+       "kratak spoj",
+       "short circuit"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovog vikenda krečimo.",
+     "accepted": [
+      "We're painting the walls this weekend."
+     ],
+     "distractors": [
+      "off",
+      "no"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću da okrečim sobu.",
+     "translation": "I want to paint the room.",
+     "answer": "pick",
+     "options": [
+      "Dodaj mi četku.",
+      "Koja ti alatka treba?",
+      "Hoću da okrečim sobu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Farba se još nije osušila.",
+     "accepted": [
+      "The paint hasn't dried yet."
+     ],
+     "distractors": [
+      "wait",
+      "better"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dodaj mi četku.",
+     "translation": "Pass me the brush.",
+     "answer": "pick",
+     "options": [
+      "Dodaj mi četku.",
+      "Komšija opet buši.",
+      "Malter pada sa plafona."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sijalica je pregorela.",
+     "accepted": [
+      "The light bulb has burned out."
+     ],
+     "distractors": [
+      "leaking",
+      "window"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je bio kratak spoj.",
+     "translation": "It was a short circuit.",
+     "answer": "pick",
+     "options": [
+      "Kuća je od cigle.",
+      "To je bio kratak spoj.",
+      "Ne mogu da odvrnem ovo."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovog vikenda krečimo.",
+     "translation": "We're painting the walls this weekend.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I want to paint the room.",
+     "accepted": [
+      "Hoću da okrečim sobu."
+     ],
+     "distractors": [
+      "velikodušna",
+      "ručkom"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Farba se još nije osušila.",
+     "translation": "The paint hasn't dried yet.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Pass me the brush.",
+     "accepted": [
+      "Dodaj mi četku."
+     ],
+     "distractors": [
+      "lenja",
+      "putovao"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sijalica je pregorela.",
+     "translation": "The light bulb has burned out.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It was a short circuit.",
+     "accepted": [
+      "To je bio kratak spoj."
+     ],
+     "distractors": [
+      "zbunjen",
+      "razlog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-47-l13",
+   "title": "Building work",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zidar",
+       "bricklayer"
+      ],
+      [
+       "cigla",
+       "brick"
+      ],
+      [
+       "malter",
+       "plaster"
+      ],
+      [
+       "cement",
+       "cement"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zidar dolazi u sedam ujutru.",
+     "accepted": [
+      "The bricklayer comes at seven in the morning."
+     ],
+     "distractors": [
+      "whole",
+      "help"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kuća je od cigle.",
+     "translation": "The house is made of brick.",
+     "answer": "pick",
+     "options": [
+      "Kuća je od cigle.",
+      "Puklo je crevo.",
+      "Lavabo je začepljen."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Malter pada sa plafona.",
+     "accepted": [
+      "Plaster is falling off the ceiling."
+     ],
+     "distractors": [
+      "roughly",
+      "five"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Fali nam cement.",
+     "translation": "We're short of cement.",
+     "answer": "pick",
+     "options": [
+      "Malter pada sa plafona.",
+      "Zakucaj to za zid.",
+      "Fali nam cement."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zidar dolazi u sedam ujutru.",
+     "translation": "The bricklayer comes at seven in the morning.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The house is made of brick.",
+     "accepted": [
+      "Kuća je od cigle."
+     ],
+     "distractors": [
+      "zamenio",
+      "zameniti"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Malter pada sa plafona.",
+     "translation": "Plaster is falling off the ceiling.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're short of cement.",
+     "accepted": [
+      "Fali nam cement."
+     ],
+     "distractors": [
+      "prvog",
+      "ovu"
      ]
     }
    ]

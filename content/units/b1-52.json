@@ -117,6 +117,78 @@
   "uhvatio": {
    "en": "caught (man)",
    "vocab": "uhvatiti"
+  },
+  "svekrva": {
+   "en": "mother-in-law (husband's mother)",
+   "vocab": "svekrva"
+  },
+  "svekar": {
+   "en": "father-in-law (husband's father)",
+   "vocab": "svekar"
+  },
+  "dever": {
+   "en": "brother-in-law (husband's brother)",
+   "vocab": "dever"
+  },
+  "zaova": {
+   "en": "sister-in-law (husband's sister)",
+   "vocab": "zaova"
+  },
+  "devojačko veče": {
+   "en": "hen party",
+   "vocab": "devojacko-vece"
+  },
+  "momačko veče": {
+   "en": "stag party",
+   "vocab": "momacko-vece"
+  },
+  "zakletva": {
+   "en": "vow, oath",
+   "vocab": "zakletva"
+  },
+  "romantična": {
+   "en": "romantic (feminine)",
+   "vocab": "romanticno"
+  },
+  "zakleti se": {
+   "en": "to swear, to vow",
+   "vocab": "zakleti-se"
+  },
+  "zaklela": {
+   "en": "swore (woman, with “se”)",
+   "vocab": "zakleti-se"
+  },
+  "miraz": {
+   "en": "dowry",
+   "vocab": "miraz"
+  },
+  "svatovi": {
+   "en": "wedding guests",
+   "vocab": "svat"
+  },
+  "stižu": {
+   "en": "(they) arrive, are coming",
+   "vocab": "stizati"
+  },
+  "veo": {
+   "en": "veil",
+   "vocab": "veo"
+  },
+  "orkestar": {
+   "en": "orchestra, band",
+   "vocab": "orkestar"
+  },
+  "veselje": {
+   "en": "merrymaking",
+   "vocab": "veselje"
+  },
+  "bračni par": {
+   "en": "married couple",
+   "vocab": "bracni-par"
+  },
+  "medeni mesec": {
+   "en": "honeymoon",
+   "vocab": "medeni-mesec"
   }
  },
  "glossaryEn": {
@@ -1432,6 +1504,476 @@
      "text": "Ovo je mladino cveće.",
      "translation": "These are the bride's flowers.",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-52-l11",
+   "title": "The in-laws",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "svekrva",
+       "mother-in-law (husband's mother)"
+      ],
+      [
+       "svekar",
+       "father-in-law (husband's father)"
+      ],
+      [
+       "dever",
+       "brother-in-law (husband's brother)"
+      ],
+      [
+       "zaova",
+       "sister-in-law (husband's sister)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moja svekrva odlično kuva.",
+     "accepted": [
+      "My mother-in-law cooks very well."
+     ],
+     "distractors": [
+      "flowers",
+      "short"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Svekar i ja igramo šah.",
+     "translation": "My father-in-law and I play chess.",
+     "answer": "pick",
+     "options": [
+      "Svekar i ja igramo šah.",
+      "Orkestar svira do jutra.",
+      "Kakvo veselje!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moj dever živi u Nišu.",
+     "accepted": [
+      "My brother-in-law lives in Niš."
+     ],
+     "distractors": [
+      "married",
+      "long"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zaova mi je kao sestra.",
+     "translation": "My sister-in-law is like a sister to me.",
+     "answer": "pick",
+     "options": [
+      "Zakletva je bila romantična.",
+      "Kakvo veselje!",
+      "Zaova mi je kao sestra."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja svekrva odlično kuva.",
+     "translation": "My mother-in-law cooks very well.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My father-in-law and I play chess.",
+     "accepted": [
+      "Svekar i ja igramo šah."
+     ],
+     "distractors": [
+      "slobodno",
+      "tramvaj"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj dever živi u Nišu.",
+     "translation": "My brother-in-law lives in Niš.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My sister-in-law is like a sister to me.",
+     "accepted": [
+      "Zaova mi je kao sestra."
+     ],
+     "distractors": [
+      "supa",
+      "stan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-52-l12",
+   "title": "Before the wedding",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "devojačko veče",
+       "hen party"
+      ],
+      [
+       "momačko veče",
+       "stag party"
+      ],
+      [
+       "zakletva",
+       "vow, oath"
+      ],
+      [
+       "zakleti se",
+       "to swear, to vow"
+      ],
+      [
+       "miraz",
+       "dowry"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kada je devojačko veče?",
+     "accepted": [
+      "When's the hen party?"
+     ],
+     "distractors": [
+      "una",
+      "to"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Momačko veče je bilo ludo.",
+     "translation": "The stag party was crazy.",
+     "answer": "pick",
+     "options": [
+      "Zaklela sam se da neću reći.",
+      "Zaova mi je kao sestra.",
+      "Momačko veče je bilo ludo."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zakletva je bila romantična.",
+     "accepted": [
+      "The vows were romantic."
+     ],
+     "distractors": [
+      "funny",
+      "what"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zaklela sam se da neću reći.",
+     "translation": "I swore I wouldn't tell.",
+     "answer": "pick",
+     "options": [
+      "Danas niko ne traži miraz.",
+      "Zaklela sam se da neću reći.",
+      "Kakvo veselje!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Danas niko ne traži miraz.",
+     "accepted": [
+      "Nobody asks for a dowry today."
+     ],
+     "distractors": [
+      "your",
+      "good"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kada je devojačko veče?",
+     "translation": "When's the hen party?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The stag party was crazy.",
+     "accepted": [
+      "Momačko veče je bilo ludo."
+     ],
+     "distractors": [
+      "epizodu",
+      "prilika"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zakletva je bila romantična.",
+     "translation": "The vows were romantic.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I swore I wouldn't tell.",
+     "accepted": [
+      "Zaklela sam se da neću reći."
+     ],
+     "distractors": [
+      "mašinu",
+      "rad"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Danas niko ne traži miraz.",
+     "translation": "Nobody asks for a dowry today.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-52-l13",
+   "title": "The big day",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "svatovi",
+       "wedding guests"
+      ],
+      [
+       "veo",
+       "veil"
+      ],
+      [
+       "orkestar",
+       "orchestra, band"
+      ],
+      [
+       "veselje",
+       "merrymaking"
+      ],
+      [
+       "bračni par",
+       "married couple"
+      ],
+      [
+       "medeni mesec",
+       "honeymoon"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Svatovi stižu!",
+     "accepted": [
+      "The wedding guests are coming!"
+     ],
+     "distractors": [
+      "band",
+      "live"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mlada nosi dug veo.",
+     "translation": "The bride is wearing a long veil.",
+     "answer": "pick",
+     "options": [
+      "Momačko veče je bilo ludo.",
+      "Mlada nosi dug veo.",
+      "Kada je devojačko veče?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Orkestar svira do jutra.",
+     "accepted": [
+      "The band plays until morning."
+     ],
+     "distractors": [
+      "midnight",
+      "hand"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kakvo veselje!",
+     "translation": "What merrymaking!",
+     "answer": "pick",
+     "options": [
+      "Svekar i ja igramo šah.",
+      "Kakvo veselje!",
+      "Danas niko ne traži miraz."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Živeo bračni par!",
+     "accepted": [
+      "Long live the married couple!"
+     ],
+     "distractors": [
+      "them",
+      "old"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na medeni mesec idemo u Grčku.",
+     "translation": "We're going to Greece for our honeymoon.",
+     "answer": "pick",
+     "options": [
+      "Svekar i ja igramo šah.",
+      "Zaova mi je kao sestra.",
+      "Na medeni mesec idemo u Grčku."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Svatovi stižu!",
+     "translation": "The wedding guests are coming!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The bride is wearing a long veil.",
+     "accepted": [
+      "Mlada nosi dug veo."
+     ],
+     "distractors": [
+      "idemo",
+      "nemamo"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Orkestar svira do jutra.",
+     "translation": "The band plays until morning.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What merrymaking!",
+     "accepted": [
+      "Kakvo veselje!"
+     ],
+     "distractors": [
+      "stres",
+      "predomislila"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Živeo bračni par!",
+     "translation": "Long live the married couple!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're going to Greece for our honeymoon.",
+     "accepted": [
+      "Na medeni mesec idemo u Grčku."
+     ],
+     "distractors": [
+      "potpisan",
+      "pričamo"
+     ]
     }
    ]
   },

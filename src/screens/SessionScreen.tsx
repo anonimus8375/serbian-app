@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { prefetchClips, type NeuralVoice } from '../audio/clips.ts';
 import { sfx } from '../audio/sfx.ts';
 import { chosenNeuralVoice } from '../audio/voices.ts';
+import { written } from '../content/names.ts';
 import { glossaryUpTo } from '../content/course.ts';
 import type { Exercise, GrammarCard } from '../content/schema.ts';
 import { spokenLines } from '../content/texts.ts';
@@ -280,7 +281,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
         heading={heading}
         message={message}
         celebrate={passed}
-        newWords={newKeys.map((k) => ({ word: k, meaning: gloss[k] ?? '' }))}
+        newWords={newKeys.map((k) => ({ word: written(k), meaning: gloss[k] ?? '' }))}
         due={due >= REVIEW_NUDGE ? due : 0}
         onReview={onReview}
         onContinue={onClose}

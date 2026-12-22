@@ -234,6 +234,38 @@
   "koju god": {
    "en": "whichever (feminine object)",
    "vocab": "koji"
+  },
+  "ravnodušan": {
+   "en": "indifferent",
+   "vocab": "ravnodusan"
+  },
+  "ravnodušnost": {
+   "en": "indifference",
+   "vocab": "ravnodusnost"
+  },
+  "mržnje": {
+   "en": "of hatred",
+   "vocab": "mrznja"
+  },
+  "nasumično": {
+   "en": "at random",
+   "vocab": "nasumicno"
+  },
+  "izaberi": {
+   "en": "choose",
+   "vocab": "izabrati"
+  },
+  "ovakav": {
+   "en": "like this",
+   "vocab": "ovakav"
+  },
+  "onakav": {
+   "en": "like that",
+   "vocab": "onakav"
+  },
+  "kakvim": {
+   "en": "what kind of (as)",
+   "vocab": "kakav"
   }
  },
  "glossaryEn": {
@@ -1593,6 +1625,161 @@
    ]
   },
   {
+   "id": "b2-06-l11",
+   "title": "Whatever",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "ravnodušan",
+       "indifferent"
+      ],
+      [
+       "ravnodušnost",
+       "indifference"
+      ],
+      [
+       "nasumično",
+       "at random"
+      ],
+      [
+       "ovakav",
+       "like this"
+      ],
+      [
+       "onakav",
+       "like that"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nije mu svejedno, samo se pravi ravnodušan.",
+     "accepted": [
+      "He does care, he's only pretending to be indifferent."
+     ],
+     "distractors": [
+      "doing",
+      "condition"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ravnodušnost je gora od mržnje.",
+     "translation": "Indifference is worse than hatred.",
+     "answer": "pick",
+     "options": [
+      "Ravnodušnost je gora od mržnje.",
+      "Hoću ovakav kaput.",
+      "Izaberi nasumično."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Izaberi nasumično.",
+     "accepted": [
+      "Pick at random."
+     ],
+     "distractors": [
+      "six",
+      "whoever"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću ovakav kaput.",
+     "translation": "I want a coat like this.",
+     "answer": "pick",
+     "options": [
+      "Hoću ovakav kaput.",
+      "Nije mu svejedno, samo se pravi ravnodušan.",
+      "Ravnodušnost je gora od mržnje."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nije on onakav kakvim ga smatraš.",
+     "accepted": [
+      "He's not what you think he is."
+     ],
+     "distractors": [
+      "of",
+      "i'll"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nije mu svejedno, samo se pravi ravnodušan.",
+     "translation": "He does care, he's only pretending to be indifferent.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Indifference is worse than hatred.",
+     "accepted": [
+      "Ravnodušnost je gora od mržnje."
+     ],
+     "distractors": [
+      "brat",
+      "vredi"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Izaberi nasumično.",
+     "translation": "Pick at random.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I want a coat like this.",
+     "accepted": [
+      "Hoću ovakav kaput."
+     ],
+     "distractors": [
+      "zakon",
+      "karakter"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nije on onakav kakvim ga smatraš.",
+     "translation": "He's not what you think he is.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
    "id": "b2-06-l8",
    "title": "Your turn: what to wear",
    "kind": "your-turn",
@@ -1988,8 +2175,8 @@
      "Idem, pod jednim uslovom."
     ],
     "distractors": [
-     "posla",
-     "evra"
+     "teča",
+     "bile"
     ]
    },
    {

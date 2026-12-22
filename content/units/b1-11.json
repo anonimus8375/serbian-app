@@ -148,6 +148,114 @@
   "pauza": {
    "en": "break, pause",
    "vocab": "pauza"
+  },
+  "volan": {
+   "en": "steering wheel",
+   "vocab": "volan"
+  },
+  "gas": {
+   "en": "gas, accelerator",
+   "vocab": "gas"
+  },
+  "brzina": {
+   "en": "speed",
+   "vocab": "brzina"
+  },
+  "ograničenje": {
+   "en": "limit",
+   "vocab": "ogranicenje"
+  },
+  "ubrzati": {
+   "en": "to speed up",
+   "vocab": "ubrzati"
+  },
+  "ubrzaj": {
+   "en": "speed up",
+   "vocab": "ubrzati"
+  },
+  "usporiti": {
+   "en": "to slow down",
+   "vocab": "usporiti"
+  },
+  "uspori": {
+   "en": "slow down",
+   "vocab": "usporiti"
+  },
+  "prebrzo": {
+   "en": "too fast",
+   "vocab": "prebrzo"
+  },
+  "krivina": {
+   "en": "bend",
+   "vocab": "krivina"
+  },
+  "preticanje": {
+   "en": "overtaking",
+   "vocab": "preticanje"
+  },
+  "trubiti": {
+   "en": "to honk",
+   "vocab": "trubiti"
+  },
+  "trube": {
+   "en": "they honk",
+   "vocab": "trubiti"
+  },
+  "truba": {
+   "en": "horn, trumpet",
+   "vocab": "truba"
+  },
+  "kružno": {
+   "en": "in a circle",
+   "vocab": "kruzno"
+  },
+  "zastoj": {
+   "en": "traffic jam, hold-up",
+   "vocab": "zastoj"
+  },
+  "obilaznica": {
+   "en": "bypass",
+   "vocab": "obilaznica"
+  },
+  "obilaznicom": {
+   "en": "by the bypass",
+   "vocab": "obilaznica"
+  },
+  "saobraćajka": {
+   "en": "traffic accident",
+   "vocab": "saobracajka"
+  },
+  "saobraćajku": {
+   "en": "accident (as object)",
+   "vocab": "saobracajka"
+  },
+  "saobraćajac": {
+   "en": "traffic policeman",
+   "vocab": "saobracajac"
+  },
+  "registracija": {
+   "en": "registration, number plate",
+   "vocab": "registracija"
+  },
+  "tablica": {
+   "en": "number plate",
+   "vocab": "tablica"
+  },
+  "tablice": {
+   "en": "number plates",
+   "vocab": "tablica"
+  },
+  "polaganje": {
+   "en": "taking (an exam)",
+   "vocab": "polaganje"
+  },
+  "trezan": {
+   "en": "sober",
+   "vocab": "trezan"
+  },
+  "pijan": {
+   "en": "drunk",
+   "vocab": "pijan"
   }
  },
  "glossaryEn": {
@@ -573,7 +681,7 @@
       "Kakva gužva!"
      ],
      "distractors": [
-      "srbija",
+      "Srbija",
       "gibanica"
      ],
      "grammar": "zbog"
@@ -820,7 +928,7 @@
       "Napunite rezervoar, molim Vas."
      ],
      "distractors": [
-      "italijan",
+      "Italijan",
       "gitaru"
      ],
      "grammar": "clipped"
@@ -944,7 +1052,7 @@
       "Vozačku i saobraćajnu, molim."
      ],
      "distractors": [
-      "uskrs",
+      "Uskrs",
       "benzina"
      ],
      "grammar": "clipped"
@@ -1643,6 +1751,662 @@
      "type": "listen",
      "text": "Zaustavio me je policajac.",
      "translation": "A policeman stopped me.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-11-l13",
+   "title": "At the wheel",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "volan",
+       "steering wheel"
+      ],
+      [
+       "gas",
+       "gas, accelerator"
+      ],
+      [
+       "brzina",
+       "speed"
+      ],
+      [
+       "ograničenje",
+       "limit"
+      ],
+      [
+       "ubrzati",
+       "to speed up"
+      ],
+      [
+       "usporiti",
+       "to slow down"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Volan je levo.",
+     "accepted": [
+      "The steering wheel is on the left."
+     ],
+     "distractors": [
+      "up",
+      "where"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Daj gas!",
+     "translation": "Step on it!",
+     "answer": "pick",
+     "options": [
+      "Ograničenje je pedeset.",
+      "Idemo obilaznicom.",
+      "Daj gas!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kolika je tvoja brzina?",
+     "accepted": [
+      "What's your speed?"
+     ],
+     "distractors": [
+      "by",
+      "having"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ograničenje je pedeset.",
+     "translation": "The limit is fifty.",
+     "answer": "pick",
+     "options": [
+      "Truba mi ne radi.",
+      "Ograničenje je pedeset.",
+      "Gde je registracija auta?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ubrzaj malo, kasnimo.",
+     "accepted": [
+      "Speed up a bit, we're late."
+     ],
+     "distractors": [
+      "keep",
+      "day"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uspori, ovde je škola!",
+     "translation": "Slow down, there's a school here!",
+     "answer": "pick",
+     "options": [
+      "Kolika je tvoja brzina?",
+      "Uspori, ovde je škola!",
+      "Zašto svi trube?"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Volan je levo.",
+     "translation": "The steering wheel is on the left.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Step on it!",
+     "accepted": [
+      "Daj gas!"
+     ],
+     "distractors": [
+      "novo",
+      "počnem"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kolika je tvoja brzina?",
+     "translation": "What's your speed?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The limit is fifty.",
+     "accepted": [
+      "Ograničenje je pedeset."
+     ],
+     "distractors": [
+      "stavio",
+      "kasnimo"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ubrzaj malo, kasnimo.",
+     "translation": "Speed up a bit, we're late.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Slow down, there's a school here!",
+     "accepted": [
+      "Uspori, ovde je škola!"
+     ],
+     "distractors": [
+      "novo",
+      "razumeš"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-11-l14",
+   "title": "On the road",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "prebrzo",
+       "too fast"
+      ],
+      [
+       "krivina",
+       "bend"
+      ],
+      [
+       "preticanje",
+       "overtaking"
+      ],
+      [
+       "trubiti",
+       "to honk"
+      ],
+      [
+       "truba",
+       "horn, trumpet"
+      ],
+      [
+       "kružno",
+       "in a circle"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Voziš prebrzo!",
+     "accepted": [
+      "You're driving too fast!"
+     ],
+     "distractors": [
+      "who's",
+      "can"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pazi, krivina!",
+     "translation": "Careful, a bend!",
+     "answer": "pick",
+     "options": [
+      "Ograničenje je pedeset.",
+      "Pazi, krivina!",
+      "Autobus ide kružno oko centra."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovde je zabranjeno preticanje.",
+     "accepted": [
+      "Overtaking is forbidden here."
+     ],
+     "distractors": [
+      "card",
+      "much"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zašto svi trube?",
+     "translation": "Why is everybody honking?",
+     "answer": "pick",
+     "options": [
+      "Zašto svi trube?",
+      "Uspori, ovde je škola!",
+      "Ubrzaj malo, kasnimo."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Truba mi ne radi.",
+     "accepted": [
+      "My horn doesn't work."
+     ],
+     "distractors": [
+      "we've",
+      "all"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Autobus ide kružno oko centra.",
+     "translation": "The bus goes in a circle round the centre.",
+     "answer": "pick",
+     "options": [
+      "Ubrzaj malo, kasnimo.",
+      "Autobus ide kružno oko centra.",
+      "Truba mi ne radi."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Voziš prebrzo!",
+     "translation": "You're driving too fast!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Careful, a bend!",
+     "accepted": [
+      "Pazi, krivina!"
+     ],
+     "distractors": [
+      "broj",
+      "peglam"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovde je zabranjeno preticanje.",
+     "translation": "Overtaking is forbidden here.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Why is everybody honking?",
+     "accepted": [
+      "Zašto svi trube?"
+     ],
+     "distractors": [
+      "naručila",
+      "Petrovaradin"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Truba mi ne radi.",
+     "translation": "My horn doesn't work.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The bus goes in a circle round the centre.",
+     "accepted": [
+      "Autobus ide kružno oko centra."
+     ],
+     "distractors": [
+      "dečko",
+      "autoputu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-11-l15",
+   "title": "Jams and police",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zastoj",
+       "traffic jam, hold-up"
+      ],
+      [
+       "obilaznica",
+       "bypass"
+      ],
+      [
+       "saobraćajka",
+       "traffic accident"
+      ],
+      [
+       "saobraćajac",
+       "traffic policeman"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Na mostu je zastoj.",
+     "accepted": [
+      "There's a hold-up on the bridge."
+     ],
+     "distractors": [
+      "what",
+      "is"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Idemo obilaznicom.",
+     "translation": "We're taking the bypass.",
+     "answer": "pick",
+     "options": [
+      "Ubrzaj malo, kasnimo.",
+      "Idemo obilaznicom.",
+      "Truba mi ne radi."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Video sam saobraćajku.",
+     "accepted": [
+      "I saw a traffic accident."
+     ],
+     "distractors": [
+      "on",
+      "queue"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zaustavio me je saobraćajac.",
+     "translation": "A traffic policeman stopped me.",
+     "answer": "pick",
+     "options": [
+      "Volan je levo.",
+      "Autobus ide kružno oko centra.",
+      "Zaustavio me je saobraćajac."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Na mostu je zastoj.",
+     "translation": "There's a hold-up on the bridge.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're taking the bypass.",
+     "accepted": [
+      "Idemo obilaznicom."
+     ],
+     "distractors": [
+      "hrana",
+      "oko"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Video sam saobraćajku.",
+     "translation": "I saw a traffic accident.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "A traffic policeman stopped me.",
+     "accepted": [
+      "Zaustavio me je saobraćajac."
+     ],
+     "distractors": [
+      "smej",
+      "prljavi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-11-l16",
+   "title": "Papers and rules",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "registracija",
+       "registration, number plate"
+      ],
+      [
+       "tablica",
+       "number plate"
+      ],
+      [
+       "polaganje",
+       "taking (an exam)"
+      ],
+      [
+       "trezan",
+       "sober"
+      ],
+      [
+       "pijan",
+       "drunk"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gde je registracija auta?",
+     "accepted": [
+      "Where's the car's registration?"
+     ],
+     "distractors": [
+      "front",
+      "café"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Auto nema tablice!",
+     "translation": "The car has no number plates!",
+     "answer": "pick",
+     "options": [
+      "Zaustavio me je saobraćajac.",
+      "Auto nema tablice!",
+      "Truba mi ne radi."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sutra imam polaganje.",
+     "accepted": [
+      "I have my driving test tomorrow."
+     ],
+     "distractors": [
+      "we're",
+      "break"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ja vozim, trezan sam.",
+     "translation": "I'll drive, I'm sober.",
+     "answer": "pick",
+     "options": [
+      "Pazi, krivina!",
+      "Ja vozim, trezan sam.",
+      "Na mostu je zastoj."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ko je pijan, ne vozi.",
+     "accepted": [
+      "If you're drunk, you don't drive."
+     ],
+     "distractors": [
+      "need",
+      "were"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Gde je registracija auta?",
+     "translation": "Where's the car's registration?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The car has no number plates!",
+     "accepted": [
+      "Auto nema tablice!"
+     ],
+     "distractors": [
+      "nedostajem",
+      "čita"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sutra imam polaganje.",
+     "translation": "I have my driving test tomorrow.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'll drive, I'm sober.",
+     "accepted": [
+      "Ja vozim, trezan sam."
+     ],
+     "distractors": [
+      "otvara",
+      "salveta"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je pijan, ne vozi.",
+     "translation": "If you're drunk, you don't drive.",
      "answer": "type"
     }
    ]

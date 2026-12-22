@@ -127,6 +127,82 @@
   "letim": {
    "en": "I fly",
    "vocab": "leteti"
+  },
+  "carina": {
+   "en": "customs",
+   "vocab": "carina"
+  },
+  "carinu": {
+   "en": "customs (as object)",
+   "vocab": "carina"
+  },
+  "carinik": {
+   "en": "customs officer",
+   "vocab": "carinik"
+  },
+  "pasoška kontrola": {
+   "en": "passport control",
+   "vocab": "pasoska-kontrola"
+  },
+  "na pasoškoj kontroli": {
+   "en": "at passport control",
+   "vocab": "pasoska-kontrola"
+  },
+  "terminal": {
+   "en": "terminal",
+   "vocab": "terminal"
+  },
+  "terminalu": {
+   "en": "terminal (at)",
+   "vocab": "terminal"
+  },
+  "pista": {
+   "en": "runway",
+   "vocab": "pista"
+  },
+  "na pisti": {
+   "en": "on the runway",
+   "vocab": "pista"
+  },
+  "naknada": {
+   "en": "compensation, fee",
+   "vocab": "naknada"
+  },
+  "naknadu": {
+   "en": "compensation (as object)",
+   "vocab": "naknada"
+  },
+  "poletanje": {
+   "en": "take-off",
+   "vocab": "poletanje"
+  },
+  "sletanje": {
+   "en": "landing",
+   "vocab": "sletanje"
+  },
+  "posada": {
+   "en": "crew",
+   "vocab": "posada"
+  },
+  "stjuardesa": {
+   "en": "flight attendant",
+   "vocab": "stjuardesa"
+  },
+  "stjuardesu": {
+   "en": "flight attendant (as object)",
+   "vocab": "stjuardesa"
+  },
+  "turbulencija": {
+   "en": "turbulence",
+   "vocab": "turbulencija"
+  },
+  "turbulencije": {
+   "en": "of turbulence",
+   "vocab": "turbulencija"
+  },
+  "aviokompanija": {
+   "en": "airline",
+   "vocab": "aviokompanija"
   }
  },
  "glossaryEn": {
@@ -1502,6 +1578,378 @@
      "text": "Koji je broj leta?",
      "translation": "What's the flight number?",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-12-l12",
+   "title": "At the airport",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "carina",
+       "customs"
+      ],
+      [
+       "carinik",
+       "customs officer"
+      ],
+      [
+       "pasoška kontrola",
+       "passport control"
+      ],
+      [
+       "terminal",
+       "terminal"
+      ],
+      [
+       "pista",
+       "runway"
+      ],
+      [
+       "naknada",
+       "compensation, fee"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Prošli smo carinu.",
+     "accepted": [
+      "We went through customs."
+     ],
+     "distractors": [
+      "five",
+      "laptop"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Carinik je otvorio moj kofer.",
+     "translation": "The customs officer opened my suitcase.",
+     "answer": "pick",
+     "options": [
+      "Poletanje je u osam.",
+      "Avion je na pisti.",
+      "Carinik je otvorio moj kofer."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Red je na pasoškoj kontroli.",
+     "accepted": [
+      "There's a queue at passport control."
+     ],
+     "distractors": [
+      "before",
+      "sit"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Naš let je na drugom terminalu.",
+     "translation": "Our flight is at the other terminal.",
+     "answer": "pick",
+     "options": [
+      "Red je na pasoškoj kontroli.",
+      "Carinik je otvorio moj kofer.",
+      "Naš let je na drugom terminalu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Avion je na pisti.",
+     "accepted": [
+      "The plane is on the runway."
+     ],
+     "distractors": [
+      "one",
+      "an"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoćemo naknadu zbog kašnjenja.",
+     "translation": "We want compensation for the delay.",
+     "answer": "pick",
+     "options": [
+      "Pitaj stjuardesu za vodu.",
+      "Poletanje je u osam.",
+      "Hoćemo naknadu zbog kašnjenja."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Prošli smo carinu.",
+     "translation": "We went through customs.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The customs officer opened my suitcase.",
+     "accepted": [
+      "Carinik je otvorio moj kofer."
+     ],
+     "distractors": [
+      "doručkujem",
+      "sigurna"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Red je na pasoškoj kontroli.",
+     "translation": "There's a queue at passport control.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Our flight is at the other terminal.",
+     "accepted": [
+      "Naš let je na drugom terminalu."
+     ],
+     "distractors": [
+      "smejemo",
+      "radite"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Avion je na pisti.",
+     "translation": "The plane is on the runway.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We want compensation for the delay.",
+     "accepted": [
+      "Hoćemo naknadu zbog kašnjenja."
+     ],
+     "distractors": [
+      "spremno",
+      "nema"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-12-l13",
+   "title": "In the air",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "poletanje",
+       "take-off"
+      ],
+      [
+       "sletanje",
+       "landing"
+      ],
+      [
+       "posada",
+       "crew"
+      ],
+      [
+       "stjuardesa",
+       "flight attendant"
+      ],
+      [
+       "turbulencija",
+       "turbulence"
+      ],
+      [
+       "aviokompanija",
+       "airline"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Poletanje je u osam.",
+     "accepted": [
+      "Take-off is at eight."
+     ],
+     "distractors": [
+      "we",
+      "laptop"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sletanje je bilo mirno.",
+     "translation": "The landing was smooth.",
+     "answer": "pick",
+     "options": [
+      "Plašim se turbulencije.",
+      "Sletanje je bilo mirno.",
+      "Posada je bila ljubazna."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Posada je bila ljubazna.",
+     "accepted": [
+      "The crew was kind."
+     ],
+     "distractors": [
+      "delay",
+      "at"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pitaj stjuardesu za vodu.",
+     "translation": "Ask the flight attendant for water.",
+     "answer": "pick",
+     "options": [
+      "Avion je na pisti.",
+      "Sletanje je bilo mirno.",
+      "Pitaj stjuardesu za vodu."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Plašim se turbulencije.",
+     "accepted": [
+      "I'm afraid of turbulence."
+     ],
+     "distractors": [
+      "lost",
+      "fasten"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koja je to aviokompanija?",
+     "translation": "Which airline is it?",
+     "answer": "pick",
+     "options": [
+      "Hoćemo naknadu zbog kašnjenja.",
+      "Prošli smo carinu.",
+      "Koja je to aviokompanija?"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Poletanje je u osam.",
+     "translation": "Take-off is at eight.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The landing was smooth.",
+     "accepted": [
+      "Sletanje je bilo mirno."
+     ],
+     "distractors": [
+      "objasni",
+      "nameštaja"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Posada je bila ljubazna.",
+     "translation": "The crew was kind.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Ask the flight attendant for water.",
+     "accepted": [
+      "Pitaj stjuardesu za vodu."
+     ],
+     "distractors": [
+      "od",
+      "skupo"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Plašim se turbulencije.",
+     "translation": "I'm afraid of turbulence.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Which airline is it?",
+     "accepted": [
+      "Koja je to aviokompanija?"
+     ],
+     "distractors": [
+      "muzej",
+      "užina"
+     ]
     }
    ]
   },

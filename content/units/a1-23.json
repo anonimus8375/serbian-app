@@ -98,6 +98,30 @@
   },
   "imamo vremena": {
    "en": "we have time"
+  },
+  "sekunda": {
+   "en": "second",
+   "vocab": "sekunda"
+  },
+  "sekundu": {
+   "en": "second (as object)",
+   "vocab": "sekunda"
+  },
+  "budilnik": {
+   "en": "alarm clock",
+   "vocab": "budilnik"
+  },
+  "tačno vreme": {
+   "en": "exact time",
+   "vocab": "tacno-vreme"
+  },
+  "kazaljka": {
+   "en": "hand (of a clock)",
+   "vocab": "kazaljka"
+  },
+  "sate": {
+   "en": "hours",
+   "vocab": "sat"
   }
  },
  "glossaryEn": {
@@ -1263,6 +1287,136 @@
      "prompt": "You're late, Marko and Ana!",
      "accepted": [
       "Kasnite, Marko i Ana!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-23-l10",
+   "title": "Clocks and alarms",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "sekunda",
+       "second"
+      ],
+      [
+       "budilnik",
+       "alarm clock"
+      ],
+      [
+       "tačno vreme",
+       "exact time"
+      ],
+      [
+       "kazaljka",
+       "hand (of a clock)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Samo jednu sekundu, molim.",
+     "accepted": [
+      "Just one second, please.",
+      "Just a second, please."
+     ],
+     "distractors": [
+      "half",
+      "in"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj budilnik uvek kasni.",
+     "translation": "My alarm clock is always late.",
+     "answer": "pick",
+     "options": [
+      "Samo jednu sekundu, molim.",
+      "Moj budilnik uvek kasni.",
+      "Znate li tačno vreme?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Znate li tačno vreme?",
+     "accepted": [
+      "Do you know the exact time?"
+     ],
+     "distractors": [
+      "twelve",
+      "my"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mala kazaljka je za sate.",
+     "translation": "The small hand is for the hours.",
+     "answer": "pick",
+     "options": [
+      "Znate li tačno vreme?",
+      "Mala kazaljka je za sate.",
+      "Samo jednu sekundu, molim."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Samo jednu sekundu, molim.",
+     "translation": "Just one second, please.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My alarm clock is always late.",
+     "accepted": [
+      "Moj budilnik uvek kasni."
+     ],
+     "distractors": [
+      "moji",
+      "te"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Znate li tačno vreme?",
+     "translation": "Do you know the exact time?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The small hand is for the hours.",
+     "accepted": [
+      "Mala kazaljka je za sate."
+     ],
+     "distractors": [
+      "kajmaka",
+      "seriju"
      ]
     }
    ]

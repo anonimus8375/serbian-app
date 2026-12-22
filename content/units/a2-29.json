@@ -137,6 +137,46 @@
   "mogli": {
    "en": "could (you, polite; they)",
    "vocab": "moci"
+  },
+  "zahvaliti": {
+   "en": "to thank",
+   "vocab": "zahvaliti"
+  },
+  "zahvalim": {
+   "en": "I thank",
+   "vocab": "zahvaliti"
+  },
+  "zahvaliti se": {
+   "en": "to say thank you",
+   "vocab": "zahvaliti-se"
+  },
+  "se zahvalim": {
+   "en": "I say thank you",
+   "vocab": "zahvaliti-se"
+  },
+  "pridržati": {
+   "en": "to hold (for somebody)",
+   "vocab": "pridrzati"
+  },
+  "pridržite": {
+   "en": "you hold",
+   "vocab": "pridrzati"
+  },
+  "pričuvati": {
+   "en": "to look after (for a while)",
+   "vocab": "pricuvati"
+  },
+  "pričuvaš": {
+   "en": "you look after",
+   "vocab": "pricuvati"
+  },
+  "zamerka": {
+   "en": "objection, complaint",
+   "vocab": "zamerka"
+  },
+  "zamerke": {
+   "en": "complaints",
+   "vocab": "zamerka"
   }
  },
  "glossaryEn": {
@@ -1441,6 +1481,161 @@
      "type": "listen",
      "text": "Ko će zaliti cveće?",
      "translation": "Who's going to water the flowers?",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-29-l11",
+   "title": "Small favours",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "zahvaliti",
+       "to thank"
+      ],
+      [
+       "zahvaliti se",
+       "to say thank you"
+      ],
+      [
+       "pridržati",
+       "to hold (for somebody)"
+      ],
+      [
+       "pričuvati",
+       "to look after (for a while)"
+      ],
+      [
+       "zamerka",
+       "objection, complaint"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moram da im zahvalim.",
+     "accepted": [
+      "I have to thank them."
+     ],
+     "distractors": [
+      "helped",
+      "really"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoću da se zahvalim.",
+     "translation": "I want to say thank you.",
+     "answer": "pick",
+     "options": [
+      "Nemam zamerke.",
+      "Možeš li da mi pričuvaš torbu?",
+      "Hoću da se zahvalim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Možete li da mi pridržite vrata?",
+     "accepted": [
+      "Can you hold the door for me?"
+     ],
+     "distractors": [
+      "tv",
+      "everything"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možeš li da mi pričuvaš torbu?",
+     "translation": "Can you look after my bag?",
+     "answer": "pick",
+     "options": [
+      "Možete li da mi pridržite vrata?",
+      "Moram da im zahvalim.",
+      "Možeš li da mi pričuvaš torbu?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemam zamerke.",
+     "accepted": [
+      "I have no complaints."
+     ],
+     "distractors": [
+      "is",
+      "problem"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moram da im zahvalim.",
+     "translation": "I have to thank them.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I want to say thank you.",
+     "accepted": [
+      "Hoću da se zahvalim."
+     ],
+     "distractors": [
+      "javiću",
+      "bratom"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možete li da mi pridržite vrata?",
+     "translation": "Can you hold the door for me?",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Can you look after my bag?",
+     "accepted": [
+      "Možeš li da mi pričuvaš torbu?"
+     ],
+     "distractors": [
+      "centra",
+      "košarka"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemam zamerke.",
+     "translation": "I have no complaints.",
      "answer": "type"
     }
    ]

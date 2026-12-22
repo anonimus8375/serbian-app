@@ -105,6 +105,98 @@
   },
   "dobijate": {
    "en": "you get, you receive (Vi)"
+  },
+  "izvod iz matične knjige": {
+   "en": "extract from the register",
+   "vocab": "izvod-iz-maticne-knjige"
+  },
+  "matični broj": {
+   "en": "personal ID number",
+   "vocab": "maticni-broj"
+  },
+  "važeći": {
+   "en": "valid",
+   "vocab": "vazeci"
+  },
+  "nevažeći": {
+   "en": "invalid",
+   "vocab": "nevazeci"
+  },
+  "dokument": {
+   "en": "document",
+   "vocab": "nevazeci"
+  },
+  "istekao": {
+   "en": "expired",
+   "vocab": "istekao"
+  },
+  "izvaditi": {
+   "en": "to take out, to get issued",
+   "vocab": "izvaditi"
+  },
+  "izvadim": {
+   "en": "I get issued",
+   "vocab": "izvaditi"
+  },
+  "službenik": {
+   "en": "official, clerk",
+   "vocab": "sluzbenik"
+  },
+  "administracija": {
+   "en": "administration",
+   "vocab": "administracija"
+  },
+  "spora": {
+   "en": "slow (feminine)",
+   "vocab": "spor"
+  },
+  "birokratija": {
+   "en": "bureaucracy",
+   "vocab": "birokratija"
+  },
+  "birokratiju": {
+   "en": "bureaucracy (as object)",
+   "vocab": "birokratija"
+  },
+  "priložiti": {
+   "en": "to attach, to enclose",
+   "vocab": "priloziti"
+  },
+  "priložim": {
+   "en": "I enclose",
+   "vocab": "priloziti"
+  },
+  "čitko": {
+   "en": "legibly",
+   "vocab": "citko"
+  },
+  "pišite": {
+   "en": "write",
+   "vocab": "pisati"
+  },
+  "notar": {
+   "en": "notary",
+   "vocab": "notar"
+  },
+  "sudski tumač": {
+   "en": "court interpreter",
+   "vocab": "sudski-tumac"
+  },
+  "original": {
+   "en": "original",
+   "vocab": "original"
+  },
+  "ovlašćenje": {
+   "en": "authorisation",
+   "vocab": "ovlascenje"
+  },
+  "ovlašćen": {
+   "en": "authorised",
+   "vocab": "ovlascen"
+  },
+  "potpišem": {
+   "en": "(that) I sign",
+   "vocab": "potpisati"
   }
  },
  "glossaryEn": {
@@ -1268,6 +1360,502 @@
      "type": "listen",
      "text": "Ovde dobijate pečat.",
      "translation": "You get the stamp here.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-48-l10",
+   "title": "Papers",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "izvod iz matične knjige",
+       "extract from the register"
+      ],
+      [
+       "matični broj",
+       "personal ID number"
+      ],
+      [
+       "važeći",
+       "valid"
+      ],
+      [
+       "nevažeći",
+       "invalid"
+      ],
+      [
+       "istekao",
+       "expired"
+      ],
+      [
+       "izvaditi",
+       "to take out, to get issued"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Treba mi izvod iz matične knjige.",
+     "accepted": [
+      "I need an extract from the register."
+     ],
+     "distractors": [
+      "friday",
+      "fine"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Koji je Vaš matični broj?",
+     "translation": "What's your personal ID number?",
+     "answer": "pick",
+     "options": [
+      "Mrzim birokratiju!",
+      "Koji je Vaš matični broj?",
+      "Službenik je bio ljubazan."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imate li važeći pasoš?",
+     "accepted": [
+      "Do you have a valid passport?"
+     ],
+     "distractors": [
+      "that",
+      "first"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj dokument je nevažeći.",
+     "translation": "This document is invalid.",
+     "answer": "pick",
+     "options": [
+      "Administracija je spora.",
+      "Ovaj dokument je nevažeći.",
+      "Imate li važeći pasoš?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pasoš mi je istekao.",
+     "accepted": [
+      "My passport has expired."
+     ],
+     "distractors": [
+      "you",
+      "photocopy"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moram da izvadim novu ličnu kartu.",
+     "translation": "I have to get a new ID card.",
+     "answer": "pick",
+     "options": [
+      "Treba mi izvod iz matične knjige.",
+      "Treba nam sudski tumač.",
+      "Moram da izvadim novu ličnu kartu."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba mi izvod iz matične knjige.",
+     "translation": "I need an extract from the register.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What's your personal ID number?",
+     "accepted": [
+      "Koji je Vaš matični broj?"
+     ],
+     "distractors": [
+      "šapnula",
+      "sleće"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imate li važeći pasoš?",
+     "translation": "Do you have a valid passport?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This document is invalid.",
+     "accepted": [
+      "Ovaj dokument je nevažeći."
+     ],
+     "distractors": [
+      "pozdravite",
+      "ustvari"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pasoš mi je istekao.",
+     "translation": "My passport has expired.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have to get a new ID card.",
+     "accepted": [
+      "Moram da izvadim novu ličnu kartu."
+     ],
+     "distractors": [
+      "čekate",
+      "iznajmljujete"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-48-l11",
+   "title": "At the counter",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "službenik",
+       "official, clerk"
+      ],
+      [
+       "administracija",
+       "administration"
+      ],
+      [
+       "birokratija",
+       "bureaucracy"
+      ],
+      [
+       "priložiti",
+       "to attach, to enclose"
+      ],
+      [
+       "čitko",
+       "legibly"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Službenik je bio ljubazan.",
+     "accepted": [
+      "The clerk was kind."
+     ],
+     "distractors": [
+      "out",
+      "hours"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Administracija je spora.",
+     "translation": "The administration is slow.",
+     "answer": "pick",
+     "options": [
+      "Administracija je spora.",
+      "Šta treba da priložim?",
+      "Moram da izvadim novu ličnu kartu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Mrzim birokratiju!",
+     "accepted": [
+      "I hate bureaucracy!"
+     ],
+     "distractors": [
+      "very",
+      "fee"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šta treba da priložim?",
+     "translation": "What do I need to enclose?",
+     "answer": "pick",
+     "options": [
+      "Ovaj dokument je nevažeći.",
+      "Pišite čitko, molim vas.",
+      "Šta treba da priložim?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pišite čitko, molim vas.",
+     "accepted": [
+      "Write legibly, please."
+     ],
+     "distractors": [
+      "get",
+      "town"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Službenik je bio ljubazan.",
+     "translation": "The clerk was kind.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The administration is slow.",
+     "accepted": [
+      "Administracija je spora."
+     ],
+     "distractors": [
+      "ponedeljkom",
+      "njihov"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Mrzim birokratiju!",
+     "translation": "I hate bureaucracy!",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What do I need to enclose?",
+     "accepted": [
+      "Šta treba da priložim?"
+     ],
+     "distractors": [
+      "predjelo",
+      "vremena"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pišite čitko, molim vas.",
+     "translation": "Write legibly, please.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b1-48-l12",
+   "title": "Signed and stamped",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "notar",
+       "notary"
+      ],
+      [
+       "sudski tumač",
+       "court interpreter"
+      ],
+      [
+       "original",
+       "original"
+      ],
+      [
+       "ovlašćenje",
+       "authorisation"
+      ],
+      [
+       "ovlašćen",
+       "authorised"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Notar radi do četiri.",
+     "accepted": [
+      "The notary is open until four."
+     ],
+     "distractors": [
+      "filled",
+      "be"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba nam sudski tumač.",
+     "translation": "We need a court interpreter.",
+     "answer": "pick",
+     "options": [
+      "Imate li važeći pasoš?",
+      "Treba nam sudski tumač.",
+      "Koji je Vaš matični broj?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li je ovo original ili kopija?",
+     "accepted": [
+      "Is this the original or a copy?"
+     ],
+     "distractors": [
+      "since",
+      "stamp"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam ovlašćenje od brata.",
+     "translation": "I have authorisation from my brother.",
+     "answer": "pick",
+     "options": [
+      "Službenik je bio ljubazan.",
+      "Imam ovlašćenje od brata.",
+      "Pišite čitko, molim vas."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nisam ovlašćen da to potpišem.",
+     "accepted": [
+      "I'm not authorised to sign that."
+     ],
+     "distractors": [
+      "when",
+      "online"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Notar radi do četiri.",
+     "translation": "The notary is open until four.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We need a court interpreter.",
+     "accepted": [
+      "Treba nam sudski tumač."
+     ],
+     "distractors": [
+      "prognozi",
+      "prijatelja"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li je ovo original ili kopija?",
+     "translation": "Is this the original or a copy?",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have authorisation from my brother.",
+     "accepted": [
+      "Imam ovlašćenje od brata."
+     ],
+     "distractors": [
+      "odustanem",
+      "ko"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nisam ovlašćen da to potpišem.",
+     "translation": "I'm not authorised to sign that.",
      "answer": "type"
     }
    ]

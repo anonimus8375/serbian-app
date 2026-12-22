@@ -103,6 +103,30 @@
   },
   "ljude": {
    "en": "people (as object)"
+  },
+  "prvak": {
+   "en": "champion",
+   "vocab": "prvak"
+  },
+  "pobednik": {
+   "en": "winner",
+   "vocab": "pobednik"
+  },
+  "rekord": {
+   "en": "record",
+   "vocab": "rekord"
+  },
+  "vrhunski": {
+   "en": "top-class",
+   "vocab": "vrhunski"
+  },
+  "izuzetan": {
+   "en": "exceptional",
+   "vocab": "izuzetan"
+  },
+  "izuzetna": {
+   "en": "exceptional (feminine)",
+   "vocab": "izuzetan"
   }
  },
  "glossaryEn": {
@@ -1319,6 +1343,161 @@
    ]
   },
   {
+   "id": "a2-44-l11",
+   "title": "Winners",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "prvak",
+       "champion"
+      ],
+      [
+       "pobednik",
+       "winner"
+      ],
+      [
+       "rekord",
+       "record"
+      ],
+      [
+       "vrhunski",
+       "top-class"
+      ],
+      [
+       "izuzetan",
+       "exceptional"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Naš tim je prvak!",
+     "accepted": [
+      "Our team is the champion!"
+     ],
+     "distractors": [
+      "tara",
+      "late"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je pobednik?",
+     "translation": "Who's the winner?",
+     "answer": "pick",
+     "options": [
+      "Hrana je bila izuzetna.",
+      "Ko je pobednik?",
+      "Naš tim je prvak!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je novi rekord!",
+     "accepted": [
+      "That's a new record!"
+     ],
+     "distractors": [
+      "belgrade",
+      "answer"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je vrhunski restoran.",
+     "translation": "This is a top-class restaurant.",
+     "answer": "pick",
+     "options": [
+      "Naš tim je prvak!",
+      "Ovo je vrhunski restoran.",
+      "Ko je pobednik?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hrana je bila izuzetna.",
+     "accepted": [
+      "The food was exceptional."
+     ],
+     "distractors": [
+      "we",
+      "saturday"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Naš tim je prvak!",
+     "translation": "Our team is the champion!",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Who's the winner?",
+     "accepted": [
+      "Ko je pobednik?"
+     ],
+     "distractors": [
+      "besan",
+      "ništa"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "To je novi rekord!",
+     "translation": "That's a new record!",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This is a top-class restaurant.",
+     "accepted": [
+      "Ovo je vrhunski restoran."
+     ],
+     "distractors": [
+      "gotovinom",
+      "sestra"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hrana je bila izuzetna.",
+     "translation": "The food was exceptional.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
    "id": "a2-44-l8",
    "title": "Your turn: the dinner game",
    "kind": "your-turn",
@@ -1447,7 +1626,7 @@
       "Ovo je moj omiljeni kafić."
      ],
      "distractors": [
-      "tarini",
+      "Tarini",
       "koleno"
      ]
     },

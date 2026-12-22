@@ -10,11 +10,11 @@ The plan is split into one file per level:
 
 | Level | File | Sections | Units | Lessons | New words (total) |
 | --- | --- | --- | --- | --- | --- |
-| A1 | [curriculum/a1.md](curriculum/a1.md) | 6 | 45 | 360 | ~750 (~750) |
-| A2 | [curriculum/a2.md](curriculum/a2.md) | 8 | 51 | 408 | ~900 (~1,650) |
-| B1 | [curriculum/b1.md](curriculum/b1.md) | 9 | 54 | 432 | ~1,400 (~3,050) |
-| B2 | [curriculum/b2.md](curriculum/b2.md) | 10 | 48 | 384 | ~1,500 (~4,550) |
-| **Total** | | **33** | **198** | **1,584** | **~4,550 words + ~1,500 chunks and idioms** |
+| A1 | [curriculum/a1.md](curriculum/a1.md) | 6 | 45 | 423 | ~750 (~750) |
+| A2 | [curriculum/a2.md](curriculum/a2.md) | 8 | 51 | 608 | ~980 (~1,730) |
+| B1 | [curriculum/b1.md](curriculum/b1.md) | 9 | 54 | 721 | ~1,370 (~3,090) |
+| B2 | [curriculum/b2.md](curriculum/b2.md) | 10 | 48 | 625 | ~1,560 (~4,650) |
+| **Total** | | **33** | **198** | **2,377** | **~4,650 words + ~1,500 chunks and idioms** |
 
 On top of the lessons: 198 unit reviews, 33 section checkpoints (each with a longer
 story), unlimited review sessions, and the optional Cyrillic module at B2.
@@ -53,9 +53,9 @@ Every unit follows these rules:
 
 ### Pace
 
-A lesson takes 3–5 minutes and brings 5–8 new words or chunks. With about 15 minutes a day
-(two new lessons plus review) each level takes 6–7 months, so the whole course takes a
-little over two years; at 30 minutes a day, about 13 months. Honest note: the app can take
+A lesson takes 3–5 minutes and brings 3–8 new words or chunks. Word lessons are taken twice (see *Rounds*
+in [decisions.md](decisions.md)), so the course is about 4,350 sessions: roughly three years at 15 minutes a
+day, or a year and a half at 30. Honest note: the app can take
 you to confident everyday conversation on its own; real B2 also needs lots of listening and
 talking with people. The missions start that from the first week.
 
@@ -63,7 +63,8 @@ talking with people. The missions start that from the first week.
 
 ## 2. How every unit works
 
-Each unit has eight lessons and a unit review (the trophy on the path):
+Each unit has these lessons and a unit review (the trophy on the path). Larger parts are split into short
+lessons, and extra word lessons before *Your turn* widen the topic, so a unit has 8 to 19:
 
 | Lesson | What happens |
 | --- | --- |

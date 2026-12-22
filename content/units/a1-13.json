@@ -177,6 +177,46 @@
   },
   "luka": {
    "en": "Luka (a name)"
+  },
+  "suprug": {
+   "en": "husband (polite)",
+   "vocab": "suprug"
+  },
+  "supruga": {
+   "en": "wife (polite)",
+   "vocab": "supruga"
+  },
+  "ujna": {
+   "en": "aunt (mother's brother's wife)",
+   "vocab": "ujna"
+  },
+  "strina": {
+   "en": "aunt (father's brother's wife)",
+   "vocab": "strina"
+  },
+  "sestrić": {
+   "en": "nephew (sister's son)",
+   "vocab": "sestric"
+  },
+  "sestričina": {
+   "en": "niece (sister's daughter)",
+   "vocab": "sestricina"
+  },
+  "sestričinu": {
+   "en": "niece (sister's daughter, as object)",
+   "vocab": "sestricina"
+  },
+  "bratanac": {
+   "en": "nephew (brother's son)",
+   "vocab": "bratanac"
+  },
+  "bratanca": {
+   "en": "nephew (brother's son, as object)",
+   "vocab": "bratanac"
+  },
+  "bratanica": {
+   "en": "niece (brother's daughter)",
+   "vocab": "bratanica"
   }
  },
  "glossaryEn": {
@@ -1571,6 +1611,265 @@
      "accepted": [
       "I have neither a brother nor a sister",
       "I don't have a brother or a sister"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-13-l11",
+   "title": "Husbands, wives, aunts",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "suprug",
+       "husband (polite)"
+      ],
+      [
+       "supruga",
+       "wife (polite)"
+      ],
+      [
+       "ujna",
+       "aunt (mother's brother's wife)"
+      ],
+      [
+       "strina",
+       "aunt (father's brother's wife)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je moj suprug.",
+     "accepted": [
+      "This is my husband."
+     ],
+     "distractors": [
+      "parents",
+      "dad"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja supruga je lekarka.",
+     "translation": "My wife is a doctor.",
+     "answer": "pick",
+     "options": [
+      "Moja supruga je lekarka.",
+      "Ujna živi na selu.",
+      "Moja bratanica živi u Italiji."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ujna živi na selu.",
+     "accepted": [
+      "My aunt lives in the country.",
+      "My aunt lives in the countryside."
+     ],
+     "distractors": [
+      "home",
+      "and"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo su moj stric i moja strina.",
+     "translation": "These are my uncle and my aunt.",
+     "answer": "pick",
+     "options": [
+      "Imaš li bratanca?",
+      "Moja supruga je lekarka.",
+      "Ovo su moj stric i moja strina."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je moj suprug.",
+     "translation": "This is my husband.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My wife is a doctor.",
+     "accepted": [
+      "Moja supruga je lekarka."
+     ],
+     "distractors": [
+      "govore",
+      "Srbija"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ujna živi na selu.",
+     "translation": "My aunt lives in the country.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "These are my uncle and my aunt.",
+     "accepted": [
+      "Ovo su moj stric i moja strina."
+     ],
+     "distractors": [
+      "ponovite",
+      "italijanski"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-13-l12",
+   "title": "Nephews and nieces",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "sestrić",
+       "nephew (sister's son)"
+      ],
+      [
+       "sestričina",
+       "niece (sister's daughter)"
+      ],
+      [
+       "bratanac",
+       "nephew (brother's son)"
+      ],
+      [
+       "bratanica",
+       "niece (brother's daughter)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moj sestrić je student.",
+     "accepted": [
+      "My nephew is a student."
+     ],
+     "distractors": [
+      "i",
+      "that's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imam jednu sestričinu.",
+     "translation": "I have one niece.",
+     "answer": "pick",
+     "options": [
+      "Moja bratanica živi u Italiji.",
+      "Imam jednu sestričinu.",
+      "Moja supruga je lekarka."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imaš li bratanca?",
+     "accepted": [
+      "Do you have a nephew?"
+     ],
+     "distractors": [
+      "mother",
+      "student"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moja bratanica živi u Italiji.",
+     "translation": "My niece lives in Italy.",
+     "answer": "pick",
+     "options": [
+      "Ujna živi na selu.",
+      "Moja bratanica živi u Italiji.",
+      "Ovo je moj suprug."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj sestrić je student.",
+     "translation": "My nephew is a student.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have one niece.",
+     "accepted": [
+      "Imam jednu sestričinu."
+     ],
+     "distractors": [
+      "jezik",
+      "oprosti"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaš li bratanca?",
+     "translation": "Do you have a nephew?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My niece lives in Italy.",
+     "accepted": [
+      "Moja bratanica živi u Italiji."
+     ],
+     "distractors": [
+      "oprosti",
+      "tvoja"
      ]
     }
    ]

@@ -267,7 +267,7 @@ December 2026:
   word. A word still needs three exercises in the unit that teaches it, counted over all its forms;
   a new form of an older word needs one. That frees places for new words. The JSON schema is the
   same (it uses the existing `vocab` link).
-- **Open:** how to close the rest of the gap (for example extra vocabulary lessons in A2 and B1).
+- The rest of the gap was closed later with extra word lessons (see the last section).
 
 ## B2 complete, and the Ćirilica module (22 December 2026)
 
@@ -331,3 +331,16 @@ Asked for by Alberto, after Duolingo's lessons within lessons: a word seen once 
   older words when twelve or more are due.
 - Measured on a learner doing four sessions a day, 85% right, never opening Review: each word comes back on 9
   different days (median), and never on fewer than 2. A test keeps it so.
+
+## The vocabulary gap is closed: extra word lessons (22 December 2026)
+
+- **About 2,070 words added to the existing units**, from the list Una checked. Each went to the unit whose topic
+  it belongs to, in short lessons of 3 to 6 words placed before *Your turn*. The course now teaches about 4,650
+  dictionary words (A1 750, A2 1,730, B1 3,090, B2 4,650, counted together) and 1,500 phrases.
+- Each word has its own example sentence, a line somebody would say, made only of words already known. It is met
+  in a matching exercise and in two sentence exercises, then again in the second round and in the reviews.
+- `## extra` in the sources writes such a lesson in one line per word. The JSON schema is unchanged, and new lessons
+  take new numbers, so existing lesson ids and saved progress stay valid.
+- **To check with Una:** she approved the words, not yet the example sentences.
+- **Names keep their capitals** wherever a word stands by itself (recall questions, pairs, tiles, word lists):
+  `content/names.json` lists them, because glossary keys are lowercase.

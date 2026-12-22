@@ -80,6 +80,54 @@
   "vratiti": {
    "en": "give back, return",
    "vocab": "vratiti"
+  },
+  "dužnik": {
+   "en": "debtor",
+   "vocab": "duznik"
+  },
+  "pozajmljivati": {
+   "en": "to lend, to borrow",
+   "vocab": "pozajmljivati"
+  },
+  "pozajmljujem": {
+   "en": "I lend",
+   "vocab": "pozajmljivati"
+  },
+  "odbijati": {
+   "en": "to refuse",
+   "vocab": "odbijati"
+  },
+  "odbijaš": {
+   "en": "you refuse",
+   "vocab": "odbijati"
+  },
+  "iskoristiti": {
+   "en": "to use, to take advantage of",
+   "vocab": "iskoristiti"
+  },
+  "iskoristila": {
+   "en": "used (woman)",
+   "vocab": "iskoristiti"
+  },
+  "zloupotrebiti": {
+   "en": "to abuse",
+   "vocab": "zloupotrebiti"
+  },
+  "zloupotrebiš": {
+   "en": "you abuse",
+   "vocab": "zloupotrebiti"
+  },
+  "poverenje": {
+   "en": "trust",
+   "vocab": "zloupotrebiti"
+  },
+  "cimnuti": {
+   "en": "to nudge, to bother (informal)",
+   "vocab": "cimnuti"
+  },
+  "cimni": {
+   "en": "nudge",
+   "vocab": "cimnuti"
   }
  },
  "glossaryEn": {
@@ -1177,6 +1225,192 @@
      "distractors": [
       "hranu",
       "kombiju"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-40-l10",
+   "title": "Money between friends",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "dužnik",
+       "debtor"
+      ],
+      [
+       "pozajmljivati",
+       "to lend, to borrow"
+      ],
+      [
+       "odbijati",
+       "to refuse"
+      ],
+      [
+       "iskoristiti",
+       "to use, to take advantage of"
+      ],
+      [
+       "zloupotrebiti",
+       "to abuse"
+      ],
+      [
+       "cimnuti",
+       "to nudge, to bother (informal)"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sad sam tvoj dužnik.",
+     "accepted": [
+      "Now I owe you one."
+     ],
+     "distractors": [
+      "that",
+      "no"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne pozajmljujem novac.",
+     "translation": "I don't lend money.",
+     "answer": "pick",
+     "options": [
+      "Sad sam tvoj dužnik.",
+      "Ne pozajmljujem novac.",
+      "Cimni me ako nešto treba."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zašto odbijaš pomoć?",
+     "accepted": [
+      "Why do you refuse help?"
+     ],
+     "distractors": [
+      "paid",
+      "until"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Iskoristila me je.",
+     "translation": "She used me.",
+     "answer": "pick",
+     "options": [
+      "Zašto odbijaš pomoć?",
+      "Sad sam tvoj dužnik.",
+      "Iskoristila me je."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nemoj da zloupotrebiš moje poverenje.",
+     "accepted": [
+      "Don't abuse my trust."
+     ],
+     "distractors": [
+      "book",
+      "euros"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Cimni me ako nešto treba.",
+     "translation": "Give me a shout if you need anything.",
+     "answer": "pick",
+     "options": [
+      "Ne pozajmljujem novac.",
+      "Zašto odbijaš pomoć?",
+      "Cimni me ako nešto treba."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sad sam tvoj dužnik.",
+     "translation": "Now I owe you one.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't lend money.",
+     "accepted": [
+      "Ne pozajmljujem novac."
+     ],
+     "distractors": [
+      "čujete",
+      "kovrdžava"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zašto odbijaš pomoć?",
+     "translation": "Why do you refuse help?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She used me.",
+     "accepted": [
+      "Iskoristila me je."
+     ],
+     "distractors": [
+      "prenesi",
+      "pogrešio"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nemoj da zloupotrebiš moje poverenje.",
+     "translation": "Don't abuse my trust.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Give me a shout if you need anything.",
+     "accepted": [
+      "Cimni me ako nešto treba."
+     ],
+     "distractors": [
+      "otkazujem",
+      "gledao"
      ]
     }
    ]

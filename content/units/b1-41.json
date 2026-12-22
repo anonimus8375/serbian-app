@@ -96,6 +96,38 @@
   },
   "kućama": {
    "en": "houses (dative, instrumental, location)"
+  },
+  "umetnički": {
+   "en": "artistic",
+   "vocab": "umetnicki"
+  },
+  "podzemni": {
+   "en": "underground (adj)",
+   "vocab": "podzemni"
+  },
+  "raznolik": {
+   "en": "diverse",
+   "vocab": "raznolik"
+  },
+  "raznolika": {
+   "en": "diverse (feminine)",
+   "vocab": "raznolik"
+  },
+  "svetski": {
+   "en": "world (adj)",
+   "vocab": "svetski"
+  },
+  "diskoteka": {
+   "en": "nightclub",
+   "vocab": "diskoteka"
+  },
+  "do jutra": {
+   "en": "until morning",
+   "vocab": "diskoteka"
+  },
+  "jutra": {
+   "en": "morning (genitive)",
+   "vocab": "jutro"
   }
  },
  "glossaryEn": {
@@ -608,7 +640,7 @@
       "Bili smo u jednoj staroj kafani."
      ],
      "distractors": [
-      "luka",
+      "Luka",
       "živela"
      ],
      "grammar": "case-table"
@@ -1319,6 +1351,161 @@
       "mrežama",
       "bavim"
      ]
+    }
+   ]
+  },
+  {
+   "id": "b1-41-l10",
+   "title": "The big city",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "umetnički",
+       "artistic"
+      ],
+      [
+       "podzemni",
+       "underground (adj)"
+      ],
+      [
+       "raznolik",
+       "diverse"
+      ],
+      [
+       "svetski",
+       "world (adj)"
+      ],
+      [
+       "diskoteka",
+       "nightclub"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ovo je umetnički kvart.",
+     "accepted": [
+      "This is an artistic quarter."
+     ],
+     "distractors": [
+      "company",
+      "live"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ima li ovde podzemni prolaz?",
+     "translation": "Is there an underpass here?",
+     "answer": "pick",
+     "options": [
+      "Beograd je pravi svetski grad.",
+      "Diskoteka je otvorena do jutra.",
+      "Ima li ovde podzemni prolaz?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hrana je ovde raznolika.",
+     "accepted": [
+      "The food here is varied."
+     ],
+     "distractors": [
+      "city",
+      "no"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Beograd je pravi svetski grad.",
+     "translation": "Belgrade is a real world city.",
+     "answer": "pick",
+     "options": [
+      "Ovo je umetnički kvart.",
+      "Diskoteka je otvorena do jutra.",
+      "Beograd je pravi svetski grad."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Diskoteka je otvorena do jutra.",
+     "accepted": [
+      "The nightclub is open until morning."
+     ],
+     "distractors": [
+      "three",
+      "about"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovo je umetnički kvart.",
+     "translation": "This is an artistic quarter.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Is there an underpass here?",
+     "accepted": [
+      "Ima li ovde podzemni prolaz?"
+     ],
+     "distractors": [
+      "studirao",
+      "gledali"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hrana je ovde raznolika.",
+     "translation": "The food here is varied.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Belgrade is a real world city.",
+     "accepted": [
+      "Beograd je pravi svetski grad."
+     ],
+     "distractors": [
+      "potpis",
+      "ostali"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Diskoteka je otvorena do jutra.",
+     "translation": "The nightclub is open until morning.",
+     "answer": "type"
     }
    ]
   },

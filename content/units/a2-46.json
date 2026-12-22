@@ -139,6 +139,82 @@
   "firmu": {
    "en": "company (object; where to): u firmu",
    "vocab": "firma"
+  },
+  "fajl": {
+   "en": "file",
+   "vocab": "fajl"
+  },
+  "fascikla": {
+   "en": "folder",
+   "vocab": "fascikla"
+  },
+  "u fascikli": {
+   "en": "in the folder",
+   "vocab": "fascikla"
+  },
+  "štampati": {
+   "en": "to print",
+   "vocab": "stampati"
+  },
+  "štampam": {
+   "en": "I print",
+   "vocab": "stampati"
+  },
+  "kopirati": {
+   "en": "to copy",
+   "vocab": "kopirati"
+  },
+  "kopiraj": {
+   "en": "copy",
+   "vocab": "kopirati"
+  },
+  "tehničar": {
+   "en": "technician",
+   "vocab": "tehnicar"
+  },
+  "tehničara": {
+   "en": "technician (as object)",
+   "vocab": "tehnicar"
+  },
+  "smena": {
+   "en": "shift",
+   "vocab": "smena"
+  },
+  "smenu": {
+   "en": "shift (as object)",
+   "vocab": "smena"
+  },
+  "drugu": {
+   "en": "second, other (feminine, as object)",
+   "vocab": "drugi"
+  },
+  "prisutan": {
+   "en": "present",
+   "vocab": "prisutan"
+  },
+  "prisutni": {
+   "en": "present (plural)",
+   "vocab": "prisutan"
+  },
+  "odsutan": {
+   "en": "absent",
+   "vocab": "odsutan"
+  },
+  "zamena": {
+   "en": "replacement",
+   "vocab": "zamena"
+  },
+  "radoholičar": {
+   "en": "workaholic",
+   "vocab": "radoholicar"
+  },
+  "vikendica": {
+   "en": "weekend house",
+   "vocab": "vikendica"
+  },
+  "vikendicu": {
+   "en": "weekend house (as object)",
+   "vocab": "vikendica"
   }
  },
  "glossaryEn": {
@@ -1477,6 +1553,347 @@
       "Na sastanku sam.",
       "U kancelariji.",
       "Una je zadovoljna."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-46-l12",
+   "title": "Files and folders",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "fajl",
+       "file"
+      ],
+      [
+       "fascikla",
+       "folder"
+      ],
+      [
+       "štampati",
+       "to print"
+      ],
+      [
+       "kopirati",
+       "to copy"
+      ],
+      [
+       "tehničar",
+       "technician"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pošalji mi taj fajl.",
+     "accepted": [
+      "Send me that file."
+     ],
+     "distractors": [
+      "colleague",
+      "she's"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sve je u fascikli.",
+     "translation": "Everything is in the folder.",
+     "answer": "pick",
+     "options": [
+      "Sve je u fascikli.",
+      "Moj šef je radoholičar.",
+      "Ko je tvoja zamena?"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moram ovo da štampam.",
+     "accepted": [
+      "I have to print this."
+     ],
+     "distractors": [
+      "sick",
+      "fridays"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kopiraj ovaj fajl.",
+     "translation": "Copy this file.",
+     "answer": "pick",
+     "options": [
+      "Pošalji mi taj fajl.",
+      "Sve je u fascikli.",
+      "Kopiraj ovaj fajl."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zovi tehničara, internet ne radi.",
+     "accepted": [
+      "Call the technician, the internet isn't working."
+     ],
+     "distractors": [
+      "project",
+      "finished"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pošalji mi taj fajl.",
+     "translation": "Send me that file.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Everything is in the folder.",
+     "accepted": [
+      "Sve je u fascikli."
+     ],
+     "distractors": [
+      "uglavnom",
+      "kupili"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moram ovo da štampam.",
+     "translation": "I have to print this.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Copy this file.",
+     "accepted": [
+      "Kopiraj ovaj fajl."
+     ],
+     "distractors": [
+      "kauč",
+      "kapućino"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zovi tehničara, internet ne radi.",
+     "translation": "Call the technician, the internet isn't working.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a2-46-l13",
+   "title": "Who's here?",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "smena",
+       "shift"
+      ],
+      [
+       "prisutan",
+       "present"
+      ],
+      [
+       "odsutan",
+       "absent"
+      ],
+      [
+       "zamena",
+       "replacement"
+      ],
+      [
+       "radoholičar",
+       "workaholic"
+      ],
+      [
+       "vikendica",
+       "weekend house"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ove nedelje radim drugu smenu.",
+     "accepted": [
+      "This week I'm working the second shift."
+     ],
+     "distractors": [
+      "jobs",
+      "gym"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Da li su svi prisutni?",
+     "translation": "Is everyone present?",
+     "answer": "pick",
+     "options": [
+      "Da li su svi prisutni?",
+      "Moram ovo da štampam.",
+      "Imaju vikendicu na Zlatiboru."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Šef je danas odsutan.",
+     "accepted": [
+      "The boss is absent today."
+     ],
+     "distractors": [
+      "back",
+      "for"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko je tvoja zamena?",
+     "translation": "Who's your replacement?",
+     "answer": "pick",
+     "options": [
+      "Moram ovo da štampam.",
+      "Ko je tvoja zamena?",
+      "Kopiraj ovaj fajl."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moj šef je radoholičar.",
+     "accepted": [
+      "My boss is a workaholic."
+     ],
+     "distractors": [
+      "calling",
+      "laptop"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Imaju vikendicu na Zlatiboru.",
+     "translation": "They have a weekend house on Zlatibor.",
+     "answer": "pick",
+     "options": [
+      "Imaju vikendicu na Zlatiboru.",
+      "Kopiraj ovaj fajl.",
+      "Ove nedelje radim drugu smenu."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ove nedelje radim drugu smenu.",
+     "translation": "This week I'm working the second shift.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Is everyone present?",
+     "accepted": [
+      "Da li su svi prisutni?"
+     ],
+     "distractors": [
+      "navijaš",
+      "sutra"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Šef je danas odsutan.",
+     "translation": "The boss is absent today.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Who's your replacement?",
+     "accepted": [
+      "Ko je tvoja zamena?"
+     ],
+     "distractors": [
+      "omiljena",
+      "izlazimo"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moj šef je radoholičar.",
+     "translation": "My boss is a workaholic.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They have a weekend house on Zlatibor.",
+     "accepted": [
+      "Imaju vikendicu na Zlatiboru."
+     ],
+     "distractors": [
+      "kolača",
+      "stavi"
      ]
     }
    ]

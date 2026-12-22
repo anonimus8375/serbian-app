@@ -208,6 +208,82 @@
   "mirišu": {
    "en": "(they) smell",
    "vocab": "mirisati"
+  },
+  "cenkanje": {
+   "en": "haggling",
+   "vocab": "cenkanje"
+  },
+  "cenkanja": {
+   "en": "of haggling",
+   "vocab": "cenkanje"
+  },
+  "pijace": {
+   "en": "of the market",
+   "vocab": "pijaca"
+  },
+  "starinski": {
+   "en": "old-fashioned",
+   "vocab": "starinski"
+  },
+  "starinsku": {
+   "en": "old-fashioned (feminine, as object)",
+   "vocab": "starinski"
+  },
+  "starudija": {
+   "en": "junk",
+   "vocab": "starudija"
+  },
+  "starudije": {
+   "en": "of junk",
+   "vocab": "starudija"
+  },
+  "antikvitet": {
+   "en": "antique",
+   "vocab": "antikvitet"
+  },
+  "očuvan": {
+   "en": "well preserved",
+   "vocab": "ocuvan"
+  },
+  "polovnjak": {
+   "en": "second-hand car",
+   "vocab": "polovnjak"
+  },
+  "polovnjaka": {
+   "en": "second-hand car (as object)",
+   "vocab": "polovnjak"
+  },
+  "povoljno": {
+   "en": "at a good price",
+   "vocab": "povoljno"
+  },
+  "snižen": {
+   "en": "reduced",
+   "vocab": "snizen"
+  },
+  "sniženo": {
+   "en": "reduced (neuter)",
+   "vocab": "snizen"
+  },
+  "sniziti": {
+   "en": "to reduce",
+   "vocab": "sniziti"
+  },
+  "snizite": {
+   "en": "you reduce",
+   "vocab": "sniziti"
+  },
+  "trampa": {
+   "en": "swap",
+   "vocab": "trampa"
+  },
+  "trampu": {
+   "en": "swap (as object)",
+   "vocab": "trampa"
+  },
+  "dogovor": {
+   "en": "agreement",
+   "vocab": "dogovor"
   }
  },
  "glossaryEn": {
@@ -1687,6 +1763,347 @@
       "Kupio sam telefon na rate.",
       "Nenad se ne cenka, on plati i ide."
      ]
+    }
+   ]
+  },
+  {
+   "id": "b2-17-l12",
+   "title": "At the flea market",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "cenkanje",
+       "haggling"
+      ],
+      [
+       "starinski",
+       "old-fashioned"
+      ],
+      [
+       "starudija",
+       "junk"
+      ],
+      [
+       "antikvitet",
+       "antique"
+      ],
+      [
+       "očuvan",
+       "well preserved"
+      ],
+      [
+       "polovnjak",
+       "second-hand car"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Bez cenkanja nema pijace!",
+     "accepted": [
+      "No market without haggling!"
+     ],
+     "distractors": [
+      "three",
+      "player"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kupila sam starinsku lampu.",
+     "translation": "I bought an old-fashioned lamp.",
+     "answer": "pick",
+     "options": [
+      "Dogovor je dogovor.",
+      "Kupila sam starinsku lampu.",
+      "Sve je sniženo!"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Garaža je puna starudije.",
+     "accepted": [
+      "The garage is full of junk."
+     ],
+     "distractors": [
+      "why",
+      "post"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ovaj sat je pravi antikvitet.",
+     "translation": "This clock is a real antique.",
+     "answer": "pick",
+     "options": [
+      "Možete li da snizite cenu?",
+      "Dogovor je dogovor.",
+      "Ovaj sat je pravi antikvitet."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sto je dobro očuvan.",
+     "accepted": [
+      "The table is well preserved."
+     ],
+     "distractors": [
+      "cook",
+      "gave"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vozim starog polovnjaka.",
+     "translation": "I drive an old second-hand car.",
+     "answer": "pick",
+     "options": [
+      "Vozim starog polovnjaka.",
+      "Bez cenkanja nema pijace!",
+      "Hajde da napravimo trampu."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Bez cenkanja nema pijace!",
+     "translation": "No market without haggling!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I bought an old-fashioned lamp.",
+     "accepted": [
+      "Kupila sam starinsku lampu."
+     ],
+     "distractors": [
+      "srećom",
+      "jastuka"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Garaža je puna starudije.",
+     "translation": "The garage is full of junk.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This clock is a real antique.",
+     "accepted": [
+      "Ovaj sat je pravi antikvitet."
+     ],
+     "distractors": [
+      "pijaca",
+      "letovanje"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sto je dobro očuvan.",
+     "translation": "The table is well preserved.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I drive an old second-hand car.",
+     "accepted": [
+      "Vozim starog polovnjaka."
+     ],
+     "distractors": [
+      "petnaest",
+      "sanjao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-17-l13",
+   "title": "A good price",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "povoljno",
+       "at a good price"
+      ],
+      [
+       "snižen",
+       "reduced"
+      ],
+      [
+       "sniziti",
+       "to reduce"
+      ],
+      [
+       "trampa",
+       "swap"
+      ],
+      [
+       "dogovor",
+       "agreement"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kupili smo ga jako povoljno.",
+     "accepted": [
+      "We bought it at a very good price."
+     ],
+     "distractors": [
+      "free",
+      "rent"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sve je sniženo!",
+     "translation": "Everything's reduced!",
+     "answer": "pick",
+     "options": [
+      "Sve je sniženo!",
+      "Vozim starog polovnjaka.",
+      "Kupila sam starinsku lampu."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Možete li da snizite cenu?",
+     "accepted": [
+      "Can you bring the price down?"
+     ],
+     "distractors": [
+      "una",
+      "cheap"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hajde da napravimo trampu.",
+     "translation": "Let's do a swap.",
+     "answer": "pick",
+     "options": [
+      "Vozim starog polovnjaka.",
+      "Hajde da napravimo trampu.",
+      "Kupili smo ga jako povoljno."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dogovor je dogovor.",
+     "accepted": [
+      "An agreement is an agreement."
+     ],
+     "distractors": [
+      "or",
+      "deposit's"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Kupili smo ga jako povoljno.",
+     "translation": "We bought it at a very good price.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Everything's reduced!",
+     "accepted": [
+      "Sve je sniženo!"
+     ],
+     "distractors": [
+      "mislio",
+      "povređen"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Možete li da snizite cenu?",
+     "translation": "Can you bring the price down?",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Let's do a swap.",
+     "accepted": [
+      "Hajde da napravimo trampu."
+     ],
+     "distractors": [
+      "stančić",
+      "prosula"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dogovor je dogovor.",
+     "translation": "An agreement is an agreement.",
+     "answer": "type"
     }
    ]
   },

@@ -111,6 +111,22 @@
   "grickalice": {
    "en": "snacks, nibbles",
    "vocab": "grickalice"
+  },
+  "pahuljice": {
+   "en": "flakes, cereal",
+   "vocab": "pahuljice"
+  },
+  "žitarice": {
+   "en": "cereals, grains",
+   "vocab": "zitarice"
+  },
+  "maslac": {
+   "en": "butter",
+   "vocab": "maslac"
+  },
+  "puding": {
+   "en": "pudding",
+   "vocab": "puding"
   }
  },
  "glossaryEn": {
@@ -1326,6 +1342,136 @@
      "text": "Ovo piće je ljuto!",
      "translation": "This drink is strong!",
      "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "a1-22-l10",
+   "title": "A quick breakfast",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "pahuljice",
+       "flakes, cereal"
+      ],
+      [
+       "žitarice",
+       "cereals, grains"
+      ],
+      [
+       "maslac",
+       "butter"
+      ],
+      [
+       "puding",
+       "pudding"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Za doručak jedem pahuljice.",
+     "accepted": [
+      "For breakfast I eat cereal.",
+      "I eat cereal for breakfast."
+     ],
+     "distractors": [
+      "they",
+      "lunch"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Jogurt i žitarice, molim.",
+     "translation": "Yoghurt and cereal, please.",
+     "answer": "pick",
+     "options": [
+      "Hajde da jedemo puding!",
+      "Hoćeš hleb i maslac?",
+      "Jogurt i žitarice, molim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoćeš hleb i maslac?",
+     "accepted": [
+      "Do you want bread and butter?"
+     ],
+     "distractors": [
+      "having",
+      "lunch"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hajde da jedemo puding!",
+     "translation": "Let's eat pudding!",
+     "answer": "pick",
+     "options": [
+      "Hoćeš hleb i maslac?",
+      "Jogurt i žitarice, molim.",
+      "Hajde da jedemo puding!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Za doručak jedem pahuljice.",
+     "translation": "For breakfast I eat cereal.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Yoghurt and cereal, please.",
+     "accepted": [
+      "Jogurt i žitarice, molim."
+     ],
+     "distractors": [
+      "moja",
+      "sok"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hoćeš hleb i maslac?",
+     "translation": "Do you want bread and butter?",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Let's eat pudding!",
+     "accepted": [
+      "Hajde da jedemo puding!"
+     ],
+     "distractors": [
+      "težak",
+      "posao"
+     ]
     }
    ]
   },

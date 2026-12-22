@@ -210,6 +210,146 @@
   "frižideru": {
    "en": "fridge (location)",
    "vocab": "frizider"
+  },
+  "prisustvovati": {
+   "en": "to attend",
+   "vocab": "prisustvovati"
+  },
+  "prisustvujem": {
+   "en": "I attend",
+   "vocab": "prisustvovati"
+  },
+  "sastanku": {
+   "en": "meeting (to)",
+   "vocab": "sastanak"
+  },
+  "prisustvo": {
+   "en": "presence",
+   "vocab": "prisustvo"
+  },
+  "učesnik": {
+   "en": "participant",
+   "vocab": "ucesnik"
+  },
+  "učestvovati": {
+   "en": "to take part",
+   "vocab": "ucestvovati"
+  },
+  "učestvuje": {
+   "en": "takes part",
+   "vocab": "ucestvovati"
+  },
+  "učešće": {
+   "en": "participation",
+   "vocab": "ucesce"
+  },
+  "na učešću": {
+   "en": "for your participation",
+   "vocab": "ucesce"
+  },
+  "izlagati": {
+   "en": "to present",
+   "vocab": "izlagati"
+  },
+  "izlažem": {
+   "en": "I present",
+   "vocab": "izlagati"
+  },
+  "slajd": {
+   "en": "slide",
+   "vocab": "slajd"
+  },
+  "analiza": {
+   "en": "analysis",
+   "vocab": "analiza"
+  },
+  "analizirati": {
+   "en": "to analyse",
+   "vocab": "analizirati"
+  },
+  "analiziramo": {
+   "en": "we analyse",
+   "vocab": "analizirati"
+  },
+  "statistika": {
+   "en": "statistics",
+   "vocab": "statistika"
+  },
+  "glasanje": {
+   "en": "voting",
+   "vocab": "glasanje"
+  },
+  "jednoglasno": {
+   "en": "unanimously",
+   "vocab": "jednoglasno"
+  },
+  "usvojen": {
+   "en": "adopted",
+   "vocab": "jednoglasno"
+  },
+  "usvojiti": {
+   "en": "to adopt, to approve",
+   "vocab": "usvojiti"
+  },
+  "usvojili": {
+   "en": "adopted (plural)",
+   "vocab": "usvojiti"
+  },
+  "strategija": {
+   "en": "strategy",
+   "vocab": "strategija"
+  },
+  "povećanje": {
+   "en": "increase",
+   "vocab": "povecanje"
+  },
+  "smanjenje": {
+   "en": "decrease",
+   "vocab": "smanjenje"
+  },
+  "troškova": {
+   "en": "of costs",
+   "vocab": "trosak"
+  },
+  "dobit": {
+   "en": "profit",
+   "vocab": "dobit"
+  },
+  "lane": {
+   "en": "last year",
+   "vocab": "dobit"
+  },
+  "reklama": {
+   "en": "advert",
+   "vocab": "reklama"
+  },
+  "reklamirati": {
+   "en": "to advertise",
+   "vocab": "reklamirati"
+  },
+  "reklamiraju": {
+   "en": "they advertise",
+   "vocab": "reklamirati"
+  },
+  "oglasiti": {
+   "en": "to advertise (once)",
+   "vocab": "oglasiti"
+  },
+  "oglasili": {
+   "en": "advertised (plural)",
+   "vocab": "oglasiti"
+  },
+  "promocija": {
+   "en": "promotion, launch",
+   "vocab": "promocija"
+  },
+  "promovisati": {
+   "en": "to promote",
+   "vocab": "promovisati"
+  },
+  "promoviše": {
+   "en": "promotes",
+   "vocab": "promovisati"
   }
  },
  "glossaryEn": {
@@ -1591,6 +1731,688 @@
      "type": "listen",
      "text": "Selo ima svoje za i protiv.",
      "translation": "The village has its pros and cons.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-38-l11",
+   "title": "In the meeting",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "prisustvovati",
+       "to attend"
+      ],
+      [
+       "prisustvo",
+       "presence"
+      ],
+      [
+       "učesnik",
+       "participant"
+      ],
+      [
+       "učestvovati",
+       "to take part"
+      ],
+      [
+       "učešće",
+       "participation"
+      ],
+      [
+       "izlagati",
+       "to present"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne mogu da prisustvujem sastanku.",
+     "accepted": [
+      "I can't attend the meeting."
+     ],
+     "distractors": [
+      "music",
+      "taken"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Vaše prisustvo je obavezno.",
+     "translation": "Your presence is required.",
+     "answer": "pick",
+     "options": [
+      "Ko želi da učestvuje?",
+      "Vaše prisustvo je obavezno.",
+      "Ne mogu da prisustvujem sastanku."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Svaki učesnik ima pet minuta.",
+     "accepted": [
+      "Each participant has five minutes."
+     ],
+     "distractors": [
+      "village",
+      "before"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ko želi da učestvuje?",
+     "translation": "Who wants to take part?",
+     "answer": "pick",
+     "options": [
+      "Ko želi da učestvuje?",
+      "Smanjenje troškova je važno.",
+      "Plan je usvojen jednoglasno."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hvala na učešću.",
+     "accepted": [
+      "Thank you for your participation."
+     ],
+     "distractors": [
+      "dinars",
+      "point"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Danas ja izlažem.",
+     "translation": "I'm presenting today.",
+     "answer": "pick",
+     "options": [
+      "Reklamiraju novi sok.",
+      "Ta reklama je svuda.",
+      "Danas ja izlažem."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne mogu da prisustvujem sastanku.",
+     "translation": "I can't attend the meeting.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Your presence is required.",
+     "accepted": [
+      "Vaše prisustvo je obavezno."
+     ],
+     "distractors": [
+      "klovn",
+      "ću"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Svaki učesnik ima pet minuta.",
+     "translation": "Each participant has five minutes.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Who wants to take part?",
+     "accepted": [
+      "Ko želi da učestvuje?"
+     ],
+     "distractors": [
+      "poštena",
+      "pošalji"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Hvala na učešću.",
+     "translation": "Thank you for your participation.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm presenting today.",
+     "accepted": [
+      "Danas ja izlažem."
+     ],
+     "distractors": [
+      "zanimljivu",
+      "Uskrs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-38-l12",
+   "title": "Numbers and votes",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "slajd",
+       "slide"
+      ],
+      [
+       "analiza",
+       "analysis"
+      ],
+      [
+       "analizirati",
+       "to analyse"
+      ],
+      [
+       "statistika",
+       "statistics"
+      ],
+      [
+       "glasanje",
+       "voting"
+      ],
+      [
+       "jednoglasno",
+       "unanimously"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pogledajte sledeći slajd.",
+     "accepted": [
+      "Look at the next slide."
+     ],
+     "distractors": [
+      "room's",
+      "taking"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Analiza je gotova.",
+     "translation": "The analysis is finished.",
+     "answer": "pick",
+     "options": [
+      "Svaki učesnik ima pet minuta.",
+      "Dobit je veća nego lane.",
+      "Analiza je gotova."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Analiziramo rezultate.",
+     "accepted": [
+      "We're analysing the results."
+     ],
+     "distractors": [
+      "hundred",
+      "warm"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Statistika ne laže.",
+     "translation": "Statistics don't lie.",
+     "answer": "pick",
+     "options": [
+      "Dobit je veća nego lane.",
+      "Hvala na učešću.",
+      "Statistika ne laže."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Glasanje je završeno.",
+     "accepted": [
+      "The voting is over."
+     ],
+     "distractors": [
+      "against",
+      "projector"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Plan je usvojen jednoglasno.",
+     "translation": "The plan was adopted unanimously.",
+     "answer": "pick",
+     "options": [
+      "Analiziramo rezultate.",
+      "Smanjenje troškova je važno.",
+      "Plan je usvojen jednoglasno."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pogledajte sledeći slajd.",
+     "translation": "Look at the next slide.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The analysis is finished.",
+     "accepted": [
+      "Analiza je gotova."
+     ],
+     "distractors": [
+      "rešenja",
+      "stoje"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Analiziramo rezultate.",
+     "translation": "We're analysing the results.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Statistics don't lie.",
+     "accepted": [
+      "Statistika ne laže."
+     ],
+     "distractors": [
+      "uspeš",
+      "polazi"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Glasanje je završeno.",
+     "translation": "The voting is over.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The plan was adopted unanimously.",
+     "accepted": [
+      "Plan je usvojen jednoglasno."
+     ],
+     "distractors": [
+      "dođi",
+      "jelo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-38-l13",
+   "title": "Up and down",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "usvojiti",
+       "to adopt, to approve"
+      ],
+      [
+       "strategija",
+       "strategy"
+      ],
+      [
+       "povećanje",
+       "increase"
+      ],
+      [
+       "smanjenje",
+       "decrease"
+      ],
+      [
+       "dobit",
+       "profit"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Usvojili smo Vaš predlog.",
+     "accepted": [
+      "We've approved your proposal."
+     ],
+     "distractors": [
+      "pizza",
+      "may"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Treba nam nova strategija.",
+     "translation": "We need a new strategy.",
+     "answer": "pick",
+     "options": [
+      "Danas ja izlažem.",
+      "Treba nam nova strategija.",
+      "Hvala na učešću."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tražim povećanje plate.",
+     "accepted": [
+      "I'm asking for a pay rise."
+     ],
+     "distractors": [
+      "agenda",
+      "day"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Smanjenje troškova je važno.",
+     "translation": "Cutting costs is important.",
+     "answer": "pick",
+     "options": [
+      "Smanjenje troškova je važno.",
+      "Ta reklama je svuda.",
+      "Vaše prisustvo je obavezno."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dobit je veća nego lane.",
+     "accepted": [
+      "Profit is higher than last year."
+     ],
+     "distractors": [
+      "italy",
+      "back"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Usvojili smo Vaš predlog.",
+     "translation": "We've approved your proposal.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We need a new strategy.",
+     "accepted": [
+      "Treba nam nova strategija."
+     ],
+     "distractors": [
+      "košarka",
+      "mač"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tražim povećanje plate.",
+     "translation": "I'm asking for a pay rise.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Cutting costs is important.",
+     "accepted": [
+      "Smanjenje troškova je važno."
+     ],
+     "distractors": [
+      "april",
+      "pevač"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dobit je veća nego lane.",
+     "translation": "Profit is higher than last year.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-38-l14",
+   "title": "Selling it",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "reklama",
+       "advert"
+      ],
+      [
+       "reklamirati",
+       "to advertise"
+      ],
+      [
+       "oglasiti",
+       "to advertise (once)"
+      ],
+      [
+       "promocija",
+       "promotion, launch"
+      ],
+      [
+       "promovisati",
+       "to promote"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ta reklama je svuda.",
+     "accepted": [
+      "That advert is everywhere."
+     ],
+     "distractors": [
+      "working",
+      "music"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Reklamiraju novi sok.",
+     "translation": "They're advertising a new juice.",
+     "answer": "pick",
+     "options": [
+      "Danas ja izlažem.",
+      "Reklamiraju novi sok.",
+      "Hvala na učešću."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Oglasili smo stan.",
+     "accepted": [
+      "We've advertised the flat."
+     ],
+     "distractors": [
+      "agree",
+      "we're"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Promocija knjige je večeras.",
+     "translation": "The book launch is tonight.",
+     "answer": "pick",
+     "options": [
+      "Promocija knjige je večeras.",
+      "Smanjenje troškova je važno.",
+      "Hvala na učešću."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Pevač promoviše novi album.",
+     "accepted": [
+      "The singer is promoting a new album."
+     ],
+     "distractors": [
+      "respect",
+      "seaside"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ta reklama je svuda.",
+     "translation": "That advert is everywhere.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "They're advertising a new juice.",
+     "accepted": [
+      "Reklamiraju novi sok."
+     ],
+     "distractors": [
+      "proletele",
+      "dinara"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Oglasili smo stan.",
+     "translation": "We've advertised the flat.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The book launch is tonight.",
+     "accepted": [
+      "Promocija knjige je večeras."
+     ],
+     "distractors": [
+      "još",
+      "sat"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Pevač promoviše novi album.",
+     "translation": "The singer is promoting a new album.",
      "answer": "type"
     }
    ]

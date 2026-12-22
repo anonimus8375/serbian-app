@@ -173,6 +173,114 @@
   "kišobrana": {
    "en": "umbrella (genitive)",
    "vocab": "kisobran"
+  },
+  "planinar": {
+   "en": "hiker, mountaineer",
+   "vocab": "planinar"
+  },
+  "planinariti": {
+   "en": "to hike",
+   "vocab": "planinariti"
+  },
+  "planinarim": {
+   "en": "I hike",
+   "vocab": "planinariti"
+  },
+  "uspon": {
+   "en": "ascent, climb",
+   "vocab": "uspon"
+  },
+  "padina": {
+   "en": "slope",
+   "vocab": "padina"
+  },
+  "strma": {
+   "en": "steep (feminine)",
+   "vocab": "padina"
+  },
+  "litica": {
+   "en": "cliff",
+   "vocab": "litica"
+  },
+  "litici": {
+   "en": "cliff (to)",
+   "vocab": "litica"
+  },
+  "prilazi": {
+   "en": "go near",
+   "vocab": "litica"
+  },
+  "dolina": {
+   "en": "valley",
+   "vocab": "dolina"
+  },
+  "kompas": {
+   "en": "compass",
+   "vocab": "kompas"
+  },
+  "mapu": {
+   "en": "map (as object)",
+   "vocab": "kompas"
+  },
+  "dvogled": {
+   "en": "binoculars",
+   "vocab": "dvogled"
+  },
+  "konop": {
+   "en": "rope",
+   "vocab": "konop"
+  },
+  "uže": {
+   "en": "rope, cable",
+   "vocab": "uze"
+  },
+  "livada": {
+   "en": "meadow",
+   "vocab": "livada"
+  },
+  "na livadi": {
+   "en": "in the meadow",
+   "vocab": "livada"
+  },
+  "odmorili": {
+   "en": "rested (plural, with “se”)",
+   "vocab": "odmoriti"
+  },
+  "nevreme": {
+   "en": "bad weather, storm",
+   "vocab": "nevreme"
+  },
+  "prolom oblaka": {
+   "en": "cloudburst",
+   "vocab": "prolom-oblaka"
+  },
+  "skloniti se": {
+   "en": "to take shelter",
+   "vocab": "skloniti-se"
+  },
+  "sklonili": {
+   "en": "took shelter (plural, with “se”)",
+   "vocab": "skloniti-se"
+  },
+  "sklonište": {
+   "en": "shelter",
+   "vocab": "skloniste"
+  },
+  "spasilac": {
+   "en": "rescuer",
+   "vocab": "spasilac"
+  },
+  "spasioci": {
+   "en": "rescuers",
+   "vocab": "spasilac"
+  },
+  "spasavanje": {
+   "en": "rescue",
+   "vocab": "spasavanje"
+  },
+  "službu": {
+   "en": "service (as object)",
+   "vocab": "spasavanje"
   }
  },
  "glossaryEn": {
@@ -1508,6 +1616,533 @@
       "Kad videh cenu, pala mi je sekira.",
       "U pećini je mrak.",
       "Kakav prelep dan!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-32-l11",
+   "title": "Into the mountains",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "planinar",
+       "hiker, mountaineer"
+      ],
+      [
+       "planinariti",
+       "to hike"
+      ],
+      [
+       "uspon",
+       "ascent, climb"
+      ],
+      [
+       "padina",
+       "slope"
+      ],
+      [
+       "litica",
+       "cliff"
+      ],
+      [
+       "dolina",
+       "valley"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nenad je iskusan planinar.",
+     "accepted": [
+      "Nenad is an experienced hiker."
+     ],
+     "distractors": [
+      "that",
+      "for"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Volim da planinarim.",
+     "translation": "I love hiking.",
+     "answer": "pick",
+     "options": [
+      "Ne prilazi litici!",
+      "Spasioci su stigli brzo.",
+      "Volim da planinarim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Uspon traje tri sata.",
+     "accepted": [
+      "The climb takes three hours."
+     ],
+     "distractors": [
+      "starving",
+      "going"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Padina je strma.",
+     "translation": "The slope is steep.",
+     "answer": "pick",
+     "options": [
+      "Padina je strma.",
+      "Ima li ovde neko sklonište?",
+      "Sklonili smo se ispod drveta."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne prilazi litici!",
+     "accepted": [
+      "Don't go near the cliff!"
+     ],
+     "distractors": [
+      "mine",
+      "be"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dole je zelena dolina.",
+     "translation": "Down there is a green valley.",
+     "answer": "pick",
+     "options": [
+      "Odmorili smo se na livadi.",
+      "Daj mi dvogled!",
+      "Dole je zelena dolina."
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Nenad je iskusan planinar.",
+     "translation": "Nenad is an experienced hiker.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I love hiking.",
+     "accepted": [
+      "Volim da planinarim."
+     ],
+     "distractors": [
+      "jednostavan",
+      "suprotno"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uspon traje tri sata.",
+     "translation": "The climb takes three hours.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The slope is steep.",
+     "accepted": [
+      "Padina je strma."
+     ],
+     "distractors": [
+      "čorbu",
+      "prođi"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ne prilazi litici!",
+     "translation": "Don't go near the cliff!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Down there is a green valley.",
+     "accepted": [
+      "Dole je zelena dolina."
+     ],
+     "distractors": [
+      "dođemo",
+      "teču"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-32-l12",
+   "title": "In the backpack",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "kompas",
+       "compass"
+      ],
+      [
+       "dvogled",
+       "binoculars"
+      ],
+      [
+       "konop",
+       "rope"
+      ],
+      [
+       "uže",
+       "rope, cable"
+      ],
+      [
+       "livada",
+       "meadow"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ponesi kompas i mapu.",
+     "accepted": [
+      "Bring a compass and a map."
+     ],
+     "distractors": [
+      "hungry",
+      "no"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Daj mi dvogled!",
+     "translation": "Give me the binoculars!",
+     "answer": "pick",
+     "options": [
+      "Daj mi dvogled!",
+      "Ponesi kompas i mapu.",
+      "Dole je zelena dolina."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Drži se za konop.",
+     "accepted": [
+      "Hold on to the rope."
+     ],
+     "distractors": [
+      "want",
+      "snow"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uže je jako.",
+     "translation": "The rope is strong.",
+     "answer": "pick",
+     "options": [
+      "Uhvatio nas je prolom oblaka.",
+      "Uže je jako.",
+      "Padina je strma."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Odmorili smo se na livadi.",
+     "accepted": [
+      "We had a rest in the meadow."
+     ],
+     "distractors": [
+      "view",
+      "laughing"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ponesi kompas i mapu.",
+     "translation": "Bring a compass and a map.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Give me the binoculars!",
+     "accepted": [
+      "Daj mi dvogled!"
+     ],
+     "distractors": [
+      "treće",
+      "dolazi"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Drži se za konop.",
+     "translation": "Hold on to the rope.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The rope is strong.",
+     "accepted": [
+      "Uže je jako."
+     ],
+     "distractors": [
+      "nerviraš",
+      "izmišljotina"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Odmorili smo se na livadi.",
+     "translation": "We had a rest in the meadow.",
+     "answer": "type"
+    }
+   ]
+  },
+  {
+   "id": "b2-32-l13",
+   "title": "Bad weather",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "nevreme",
+       "bad weather, storm"
+      ],
+      [
+       "prolom oblaka",
+       "cloudburst"
+      ],
+      [
+       "skloniti se",
+       "to take shelter"
+      ],
+      [
+       "sklonište",
+       "shelter"
+      ],
+      [
+       "spasilac",
+       "rescuer"
+      ],
+      [
+       "spasavanje",
+       "rescue"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Stiže nevreme!",
+     "accepted": [
+      "There's a storm coming!"
+     ],
+     "distractors": [
+      "yellow",
+      "slept"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Uhvatio nas je prolom oblaka.",
+     "translation": "We got caught in a cloudburst.",
+     "answer": "pick",
+     "options": [
+      "Ima li ovde neko sklonište?",
+      "Uže je jako.",
+      "Uhvatio nas je prolom oblaka."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sklonili smo se ispod drveta.",
+     "accepted": [
+      "We took shelter under a tree."
+     ],
+     "distractors": [
+      "stream",
+      "died"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ima li ovde neko sklonište?",
+     "translation": "Is there any shelter here?",
+     "answer": "pick",
+     "options": [
+      "Nenad je iskusan planinar.",
+      "Sklonili smo se ispod drveta.",
+      "Ima li ovde neko sklonište?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Spasioci su stigli brzo.",
+     "accepted": [
+      "The rescuers arrived quickly."
+     ],
+     "distractors": [
+      "thanks",
+      "we're"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Zovi službu za spasavanje!",
+     "translation": "Call the rescue service!",
+     "answer": "pick",
+     "options": [
+      "Dole je zelena dolina.",
+      "Ima li ovde neko sklonište?",
+      "Zovi službu za spasavanje!"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Stiže nevreme!",
+     "translation": "There's a storm coming!",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We got caught in a cloudburst.",
+     "accepted": [
+      "Uhvatio nas je prolom oblaka."
+     ],
+     "distractors": [
+      "vid",
+      "tabela"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sklonili smo se ispod drveta.",
+     "translation": "We took shelter under a tree.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Is there any shelter here?",
+     "accepted": [
+      "Ima li ovde neko sklonište?"
+     ],
+     "distractors": [
+      "kokoška",
+      "jedi"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Spasioci su stigli brzo.",
+     "translation": "The rescuers arrived quickly.",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Call the rescue service!",
+     "accepted": [
+      "Zovi službu za spasavanje!"
+     ],
+     "distractors": [
+      "posvađali",
+      "budući"
      ]
     }
    ]

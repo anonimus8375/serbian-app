@@ -122,6 +122,62 @@
   },
   "promenila": {
    "en": "changed (woman)"
+  },
+  "obaviti": {
+   "en": "to get done, to carry out",
+   "vocab": "obaviti"
+  },
+  "obavim": {
+   "en": "I get done",
+   "vocab": "obaviti"
+  },
+  "obavljati": {
+   "en": "to carry out (usually)",
+   "vocab": "obavljati"
+  },
+  "obavlja": {
+   "en": "carries out",
+   "vocab": "obavljati"
+  },
+  "dovršiti": {
+   "en": "to finish off",
+   "vocab": "dovrsiti"
+  },
+  "dovršiću": {
+   "en": "I'll finish off",
+   "vocab": "dovrsiti"
+  },
+  "ispuniti": {
+   "en": "to fulfil, to fill in",
+   "vocab": "ispuniti"
+  },
+  "ispunio": {
+   "en": "fulfilled (man)",
+   "vocab": "ispuniti"
+  },
+  "srediti": {
+   "en": "to sort out, to tidy",
+   "vocab": "srediti"
+  },
+  "sredila": {
+   "en": "tidied (woman)",
+   "vocab": "srediti"
+  },
+  "sređivati": {
+   "en": "to tidy, to sort out (usually)",
+   "vocab": "sredjivati"
+  },
+  "sređujemo": {
+   "en": "we tidy",
+   "vocab": "sredjivati"
+  },
+  "sređen": {
+   "en": "tidy, sorted",
+   "vocab": "sredjen"
+  },
+  "sređena": {
+   "en": "tidy (feminine)",
+   "vocab": "sredjen"
   }
  },
  "glossaryEn": {
@@ -655,7 +711,7 @@
       "Prodao sam bicikl."
      ],
      "distractors": [
-      "grčku",
+      "Grčku",
       "koja"
      ],
      "grammar": "results"
@@ -1452,6 +1508,233 @@
       "Jesi li predao projekat?",
       "Ugovor je potpisan."
      ]
+    }
+   ]
+  },
+  {
+   "id": "b1-02-l12",
+   "title": "Get it done",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "obaviti",
+       "to get done, to carry out"
+      ],
+      [
+       "obavljati",
+       "to carry out (usually)"
+      ],
+      [
+       "dovršiti",
+       "to finish off"
+      ],
+      [
+       "ispuniti",
+       "to fulfil, to fill in"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Moram danas to da obavim.",
+     "accepted": [
+      "I have to get it done today."
+     ],
+     "distractors": [
+      "want",
+      "didn't"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ona odlično obavlja ovaj posao.",
+     "translation": "She does this job very well.",
+     "answer": "pick",
+     "options": [
+      "Tvoja soba je konačno sređena!",
+      "Ona odlično obavlja ovaj posao.",
+      "Moram danas to da obavim."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dovršiću to sutra.",
+     "accepted": [
+      "I'll finish it off tomorrow."
+     ],
+     "distractors": [
+      "presents",
+      "book"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Ispunio je obećanje.",
+     "translation": "He kept his promise.",
+     "answer": "pick",
+     "options": [
+      "Ispunio je obećanje.",
+      "Sredila sam stan pre gostiju.",
+      "Tvoja soba je konačno sređena!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Moram danas to da obavim.",
+     "translation": "I have to get it done today.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She does this job very well.",
+     "accepted": [
+      "Ona odlično obavlja ovaj posao."
+     ],
+     "distractors": [
+      "ključ",
+      "ga"
+     ]
+    },
+    {
+     "id": "e8",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Dovršiću to sutra.",
+     "translation": "I'll finish it off tomorrow.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He kept his promise.",
+     "accepted": [
+      "Ispunio je obećanje."
+     ],
+     "distractors": [
+      "kupus",
+      "ukusan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-02-l13",
+   "title": "Tidy up",
+   "kind": "parts",
+   "reviewed": false,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": false,
+     "type": "match",
+     "pairs": [
+      [
+       "srediti",
+       "to sort out, to tidy"
+      ],
+      [
+       "sređivati",
+       "to tidy, to sort out (usually)"
+      ],
+      [
+       "sređen",
+       "tidy, sorted"
+      ]
+     ]
+    },
+    {
+     "id": "e2",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sredila sam stan pre gostiju.",
+     "accepted": [
+      "I tidied the flat before the guests came."
+     ],
+     "distractors": [
+      "used",
+      "did"
+     ]
+    },
+    {
+     "id": "e3",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Subotom sređujemo stan.",
+     "translation": "On Saturdays we tidy the flat.",
+     "answer": "pick",
+     "options": [
+      "Ispunio je obećanje.",
+      "Moram danas to da obavim.",
+      "Subotom sređujemo stan."
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tvoja soba je konačno sređena!",
+     "accepted": [
+      "Your room is finally tidy!"
+     ],
+     "distractors": [
+      "it",
+      "i'd"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Sredila sam stan pre gostiju.",
+     "translation": "I tidied the flat before the guests came.",
+     "answer": "type"
+    },
+    {
+     "id": "e6",
+     "reviewed": false,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "On Saturdays we tidy the flat.",
+     "accepted": [
+      "Subotom sređujemo stan."
+     ],
+     "distractors": [
+      "ajde",
+      "kakvi"
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": false,
+     "type": "listen",
+     "text": "Tvoja soba je konačno sređena!",
+     "translation": "Your room is finally tidy!",
+     "answer": "type"
     }
    ]
   },
