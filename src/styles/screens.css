@@ -413,6 +413,10 @@
   color: inherit;
 }
 
+.row-card + .row-card {
+  margin-top: 12px;
+}
+
 .row-card.locked {
   cursor: default;
   opacity: 0.7;

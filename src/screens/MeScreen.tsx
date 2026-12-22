@@ -10,6 +10,9 @@ import { Icon, type IconName } from '../ui/Icon.tsx';
 import { pickTextFile, shareFile } from '../ui/share.ts';
 import { toast } from '../ui/toast.tsx';
 
+/** "2026-12-22" → "December 2026" */
+const monthOf = (day: string) => new Date(`${day}T12:00`).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+
 export function MeScreen({ level }: { level: string }) {
   const progress = useProgress();
   const s = stats(progress, dayKey());
@@ -48,7 +51,7 @@ export function MeScreen({ level }: { level: string }) {
         <div>
           <h1>Learner</h1>
           <p className="muted">
-            Learning Serbian · {level.toUpperCase()} · since {progress.started}
+            Learning Serbian · {level.toUpperCase()} · since {monthOf(progress.started)}
           </p>
         </div>
       </header>

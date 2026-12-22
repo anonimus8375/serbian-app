@@ -1,7 +1,7 @@
 // Compiles content/source/*.txt (the authoring format, see docs/content-format.md)
 // into content/units/*.json and content/vocab.json. Run: npm run content
 // (validate and build run it first, so the JSON always matches the sources).
-import { readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { VocabEntry } from '../src/content/schema.ts';
 import { compileUnit, SourceError } from './unit-source.ts';
@@ -9,6 +9,11 @@ import { compileUnit, SourceError } from './unit-source.ts';
 const ROOT = join(import.meta.dirname, '..');
 const SOURCE = join(ROOT, 'content', 'source');
 const UNITS = join(ROOT, 'content', 'units');
+
+/** Leaves an unchanged file alone, so a running dev server doesn't reload for nothing. */
+function save(path: string, text: string): void {
+  if (!existsSync(path) || readFileSync(path, 'utf8') !== text) writeFileSync(path, text);
+}
 
 export function compileAll(): { units: number; words: number } {
   const characters = JSON.parse(readFileSync(join(ROOT, 'content', 'characters.json'), 'utf8')) as { id: string }[];
@@ -30,7 +35,7 @@ export function compileAll(): { units: number; words: number } {
     }
     const { unit } = compiled;
     if (`${unit.id}.txt` !== f) throw new SourceError(`content/source/${f}: the header says ${unit.id}`);
-    writeFileSync(join(UNITS, `${unit.id}.json`), JSON.stringify(unit, null, 1) + '\n');
+    save(join(UNITS, `${unit.id}.json`), JSON.stringify(unit, null, 1) + '\n');
     written.add(`${unit.id}.json`);
     for (const v of compiled.vocab) {
       if (vocabIds.has(v.id)) continue; // taught earlier: keep the first unit
@@ -43,7 +48,7 @@ export function compileAll(): { units: number; words: number } {
 
   // Units are generated from sources only: drop JSON whose source is gone.
   for (const f of readdirSync(UNITS)) if (f.endsWith('.json') && !written.has(f)) unlinkSync(join(UNITS, f));
-  writeFileSync(join(ROOT, 'content', 'vocab.json'), JSON.stringify(vocab, null, 1) + '\n');
+  save(join(ROOT, 'content', 'vocab.json'), JSON.stringify(vocab, null, 1) + '\n');
   return { units: files.length, words: vocab.length };
 }
 
