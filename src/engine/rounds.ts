@@ -138,6 +138,7 @@ export const isTranslation = (ex: Exercise): ex is Extract<Exercise, { type: 'ti
 export function sentenceOf(ex: Exercise): string | undefined {
   if (ex.type === 'listen') return ex.text;
   if (ex.type === 'tiles' || ex.type === 'type') return ex.direction === 'to-sr' ? ex.accepted[0] : ex.prompt;
+  return undefined;
 }
 
 /** Little words that would fit into many a sentence: as extra tiles they could make a second right answer. */

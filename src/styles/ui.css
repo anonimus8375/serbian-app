@@ -47,17 +47,6 @@
   --side: var(--red-edge);
 }
 
-.btn-gold {
-  --c: var(--gold);
-  --c-ink: var(--on-gold);
-  --side: var(--gold-edge);
-}
-
-.btn-purple {
-  --c: var(--purple);
-  --side: var(--purple-edge);
-}
-
 .btn-outline {
   --c: var(--surface);
   --c-ink: var(--blue-ink);
@@ -481,6 +470,10 @@ section > .row-card + .row-card {
   background: var(--line-strong);
 }
 
+.sheet:focus {
+  outline: none;
+}
+
 .sheet > * {
   flex-shrink: 0;
 }
@@ -530,4 +523,11 @@ section > .row-card + .row-card {
 
 .banner span {
   flex: 1;
+}
+
+/* ---------- Crash screen ---------- */
+.crash {
+  justify-content: center;
+  min-height: 100dvh;
+  text-align: center;
 }

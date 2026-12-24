@@ -7,8 +7,10 @@ const CONFETTI_COLORS = ['#2b62ff', '#ff4d6d', '#ffc233', '#1fc673', '#7a45f0', 
 
 /** Counts from 0 up to `to` over ~0.8 s. */
 function useCountUp(to: number, delay = 0) {
-  const [n, setN] = useState(0);
+  const [still] = useState(() => matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const [n, setN] = useState(still ? to : 0);
   useEffect(() => {
+    if (still) return;
     let raf = 0;
     const startAt = performance.now() + delay;
     const tick = (now: number) => {
@@ -18,7 +20,7 @@ function useCountUp(to: number, delay = 0) {
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [to, delay]);
+  }, [to, delay, still]);
   return n;
 }
 

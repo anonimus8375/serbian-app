@@ -52,6 +52,19 @@
   line-height: 1.55;
 }
 
+/* The smallest phones: room for the longest words. */
+@media (max-width: 340px) {
+  .bubble {
+    max-width: 90%;
+    padding-inline: var(--s-3);
+    font-size: var(--t-m);
+  }
+
+  .bubble-line {
+    gap: var(--s-2);
+  }
+}
+
 .bubble.mine {
   border-radius: var(--r-l) var(--r-l) 6px var(--r-l);
   border-color: color-mix(in srgb, var(--blue) 30%, var(--blue-soft));
@@ -71,8 +84,9 @@
 .translate-btn {
   appearance: none;
   display: block;
-  margin-top: 2px;
-  padding: 6px 0 2px;
+  /* Taller than it looks, so it is easy to hit. */
+  margin: -4px 0 calc(-1 * var(--s-2));
+  padding: 10px 0;
   border: none;
   background: none;
   color: var(--ink-faint);

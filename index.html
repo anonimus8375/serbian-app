@@ -11,10 +11,44 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="description" content="Learn conversational Serbian, from beginner to B2." />
     <title>Srpski</title>
+    <style>
+      /* Shown while the app loads for the first time. */
+      .splash {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 20px;
+        background: #f3f5fb;
+      }
+      .splash i {
+        width: 28px;
+        height: 28px;
+        border: 4px solid #2b62ff;
+        border-right-color: transparent;
+        border-radius: 50%;
+        animation: splash 0.9s linear infinite;
+      }
+      @keyframes splash {
+        to {
+          transform: rotate(1turn);
+        }
+      }
+      @media (prefers-color-scheme: dark) {
+        .splash {
+          background: #12141b;
+        }
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="splash" role="status" aria-label="Loading"><img src="/favicon.svg" width="88" height="88" alt="" /><i></i></div>
+    </div>
+    <noscript>Srpski needs JavaScript to run.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

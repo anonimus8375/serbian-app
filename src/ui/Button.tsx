@@ -1,6 +1,6 @@
 import type { ButtonHTMLAttributes } from 'react';
 
-export type ButtonVariant = 'primary' | 'success' | 'danger' | 'gold' | 'purple' | 'outline' | 'ghost';
+export type ButtonVariant = 'primary' | 'success' | 'danger' | 'outline' | 'ghost';
 
 interface Props extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: ButtonVariant;

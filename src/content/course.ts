@@ -38,6 +38,14 @@ export function buildCourse(units: UnitT[], characters: Character[], lexicon: Le
   return { units: sorted, characters: Object.fromEntries(characters.map((c) => [c.id, c])), glossary, glossaryEn, grammar };
 }
 
+/** Whether a word is taught up to (and including) a unit: for when only that matters, without building a glossary. */
+export const taughtUpTo = (course: Course, unitId: string) => ({
+  has: (key: string): boolean => {
+    const g = course.glossary.get(key);
+    return !!g && g.unit <= unitId;
+  },
+});
+
 const upToCache = new WeakMap<Course, Map<string, Map<string, GlossHint>>>();
 
 /** Glossary limited to what is taught up to (and including) a unit. Built once per unit. */

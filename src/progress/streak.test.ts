@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { dayKey, dayNumber, keyOfDay } from './dates.ts';
-import { practisedToday, streak } from './streak.ts';
+import { streak } from './streak.ts';
 
 describe('streak', () => {
   it('is 0 with no practice', () => {
@@ -13,7 +13,6 @@ describe('streak', () => {
 
   it('keeps yesterday’s streak until the day is over', () => {
     expect(streak(['2026-12-19', '2026-12-20'], '2026-12-21')).toBe(2);
-    expect(practisedToday(['2026-12-20'], '2026-12-21')).toBe(false);
   });
 
   it('breaks after a missed day', () => {

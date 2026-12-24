@@ -8,6 +8,7 @@ import { getSettings, saveSettings } from '../settings.ts';
 import { Button } from '../ui/Button.tsx';
 import { Icon, type IconName } from '../ui/Icon.tsx';
 import { pickTextFile, shareFile } from '../ui/share.ts';
+import { Sheet } from '../ui/Sheet.tsx';
 import { toast } from '../ui/toast.tsx';
 
 /** "2026-12-22" → "December 2026" */
@@ -19,6 +20,7 @@ export function MeScreen({ level }: { level: string }) {
   const [sound, setSound] = useState(getSettings().sound);
   const [pending, setPending] = useState<Backup | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [confirmClear, setConfirmClear] = useState(false);
 
   const tiles: { icon: IconName; color: 'gold' | 'orange' | 'purple' | 'green' | 'blue' | 'red'; value: string; label: string }[] = [
     { icon: 'flame', color: 'orange', value: String(s.streak), label: 'Day streak' },
@@ -76,7 +78,7 @@ export function MeScreen({ level }: { level: string }) {
         <p className="muted">
           {progress.reports.length === 0
             ? 'Use the flag in any exercise to note a problem. Reports are kept here.'
-            : `${progress.reports.length} report(s) saved. Send them to Una to check.`}
+            : `${progress.reports.length} ${progress.reports.length === 1 ? 'report' : 'reports'} saved, ready to send to Una.`}
         </p>
         {progress.reports.length > 0 && (
           <div className="backup-buttons">
@@ -85,10 +87,7 @@ export function MeScreen({ level }: { level: string }) {
             </Button>
             <Button
               variant="outline"
-              onClick={() => {
-                updateProgress(clearReports);
-                toast('Reports cleared.');
-              }}
+              onClick={() => setConfirmClear(true)}
             >
               <Icon name="close" size={20} /> Clear
             </Button>
@@ -132,55 +131,72 @@ export function MeScreen({ level }: { level: string }) {
       </button>
 
       {pending && (
-        <div className="sheet-backdrop" onClick={() => setPending(null)}>
-          <div className="sheet" onClick={(e) => e.stopPropagation()}>
-            <h2>Restore this backup?</h2>
-            <p className="muted">
-              Saved {pending.exportedAt.slice(0, 10)}: {pending.progress.xp} XP,{' '}
-              {Object.keys(pending.progress.lessons).length} lessons. It replaces the progress on this phone.
-            </p>
-            <Button
-              block
-              onClick={() => {
-                restoreBackup(pending);
-                setPending(null);
-                setSound(getSettings().sound);
-                toast('Backup restored.');
-              }}
-            >
-              Restore
-            </Button>
-            <Button block variant="ghost" onClick={() => setPending(null)}>
-              Cancel
-            </Button>
-          </div>
-        </div>
+        <Sheet label="Restore this backup?" onClose={() => setPending(null)}>
+          <h2>Restore this backup?</h2>
+          <p className="muted">
+            Saved {pending.exportedAt.slice(0, 10)}: {pending.progress.xp} XP,{' '}
+            {Object.keys(pending.progress.lessons).length} lessons. It replaces the progress on this phone.
+          </p>
+          <Button
+            block
+            onClick={() => {
+              restoreBackup(pending);
+              setPending(null);
+              setSound(getSettings().sound);
+              toast('Backup restored.');
+            }}
+          >
+            Restore
+          </Button>
+          <Button block variant="ghost" onClick={() => setPending(null)}>
+            Cancel
+          </Button>
+        </Sheet>
       )}
 
       {confirmReset && (
-        <div className="sheet-backdrop" onClick={() => setConfirmReset(false)}>
-          <div className="sheet" onClick={(e) => e.stopPropagation()}>
-            <h2>Start over?</h2>
-            <p className="muted">
-              This deletes all progress on this phone: XP, streak, lessons and reviews. Export a backup first if you might
-              want it back.
-            </p>
-            <Button
-              block
-              variant="danger"
-              onClick={() => {
-                resetProgress();
-                setConfirmReset(false);
-                toast('Progress cleared.');
-              }}
-            >
-              Delete my progress
-            </Button>
-            <Button block variant="ghost" onClick={() => setConfirmReset(false)}>
-              Cancel
-            </Button>
-          </div>
-        </div>
+        <Sheet label="Start over?" onClose={() => setConfirmReset(false)}>
+          <h2>Start over?</h2>
+          <p className="muted">
+            This deletes all progress on this phone: XP, streak, lessons and reviews. Export a backup first if you might
+            want it back.
+          </p>
+          <Button
+            block
+            variant="danger"
+            onClick={() => {
+              resetProgress();
+              setConfirmReset(false);
+              toast('Progress cleared.');
+            }}
+          >
+            Delete my progress
+          </Button>
+          <Button block variant="ghost" onClick={() => setConfirmReset(false)}>
+            Cancel
+          </Button>
+        </Sheet>
+      )}
+
+      {confirmClear && (
+        <Sheet label="Clear the reports?" onClose={() => setConfirmClear(false)}>
+          <h2>Clear the reports?</h2>
+          <p className="muted">Send them first: once cleared, they are gone from this phone.</p>
+          <Button
+            block
+            variant="danger"
+            onClick={() => {
+              updateProgress(clearReports);
+              setConfirmClear(false);
+              toast('Reports cleared.');
+            }}
+          >
+            Clear reports
+          </Button>
+          <Button block variant="ghost" onClick={() => setConfirmClear(false)}>
+            Cancel
+          </Button>
+        </Sheet>
       )}
     </div>
   );

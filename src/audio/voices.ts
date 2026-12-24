@@ -217,6 +217,12 @@ function speakWithDevice(text: string, opts: SpeakOptions): SpeakResult {
   return 'ok';
 }
 
+/** Stops whatever is being said. */
+export function stopSpeaking(): void {
+  stopClip();
+  synth()?.cancel();
+}
+
 /** Speaks without a tap (e.g. when a new exercise appears), once a tap has unlocked audio. */
 export function speakAuto(text: string, opts: SpeakOptions = {}): void {
   if (unlocked) speakNow(text, opts);

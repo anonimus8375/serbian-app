@@ -11,8 +11,3 @@ export function streak(activeDays: Iterable<string>, today: string): number {
   while (days.has(start - n)) n++;
   return n;
 }
-
-/** Whether the learner has practised today. */
-export function practisedToday(activeDays: Iterable<string>, today: string): boolean {
-  return new Set(activeDays).has(today);
-}

@@ -167,15 +167,16 @@ export function clearReports(p: Progress): Progress {
 
 // ---------- Derived numbers ----------
 
-export function dueItems(p: Progress, today: string): string[] {
+/** What is due today; `can` leaves out items that cannot come up in a review (see `reviewable`). */
+export function dueItems(p: Progress, today: string, can: (id: string) => boolean = () => true): string[] {
   const t = dayNumber(today);
   return Object.entries(p.cards)
-    .filter(([, c]) => isDue(c, t))
+    .filter(([id, c]) => isDue(c, t) && can(id))
     .sort(([, a], [, b]) => a.due - b.due)
     .map(([id]) => id);
 }
 
-export function stats(p: Progress, today: string) {
+export function stats(p: Progress, today: string, can?: (id: string) => boolean) {
   const days = Object.keys(p.days).filter((k) => p.days[k].lessons + p.days[k].reviews > 0);
   return {
     streak: streak(days, today),
@@ -186,7 +187,7 @@ export function stats(p: Progress, today: string) {
     lessonsDone: Object.keys(p.lessons).length,
     unitsDone: Object.keys(p.units).length,
     reviewAccuracy: p.reviewStats.answered ? Math.round((p.reviewStats.correct / p.reviewStats.answered) * 100) : null,
-    due: dueItems(p, today).length,
+    due: dueItems(p, today, can).length,
   };
 }
 

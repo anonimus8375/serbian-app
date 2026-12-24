@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react';
+import { useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import type { GrammarCard, Unit } from '../content/schema.ts';
 import { GrammarCardView } from '../ui/GrammarCardView.tsx';
 import { Icon } from '../ui/Icon.tsx';
@@ -8,6 +8,12 @@ import { useCourse } from '../ui/CourseContext.tsx';
 export function GrammarScreen({ reached, extra }: { reached: Set<string>; extra?: ReactNode }) {
   const course = useCourse();
   const [open, setOpen] = useState<GrammarCard | null>(null);
+  const listAt = useRef(0);
+
+  // A note opens at its top; going back returns to the same place in the list.
+  useLayoutEffect(() => {
+    window.scrollTo(0, open ? 0 : listAt.current);
+  }, [open]);
 
   if (open) {
     return (
@@ -40,7 +46,10 @@ export function GrammarScreen({ reached, extra }: { reached: Set<string>; extra?
                 key={card.id}
                 className="card card-pressable row-card"
                 disabled={locked}
-                onClick={() => setOpen(card)}
+                onClick={() => {
+                  listAt.current = window.scrollY;
+                  setOpen(card);
+                }}
               >
                 <span className="row-icon c-purple">
                   <Icon name={locked ? 'lock' : 'book'} size={26} />

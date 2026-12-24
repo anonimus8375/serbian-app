@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 const ACCENTS = ['č', 'ć', 'š', 'ž', 'đ', 'dž'];
 
@@ -15,6 +15,11 @@ interface Props {
 export function TextAnswer({ lang, checked, placeholder, onChange, onSubmit, rows = 3 }: Props) {
   const [text, setText] = useState('');
   const ref = useRef<HTMLTextAreaElement>(null);
+
+  // Puts the phone keyboard away: it would cover the feedback and the Continue button.
+  useEffect(() => {
+    if (checked) ref.current?.blur();
+  }, [checked]);
 
   const set = (value: string) => {
     setText(value);

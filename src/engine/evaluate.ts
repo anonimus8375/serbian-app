@@ -2,7 +2,7 @@
 // conversations and roleplays are interactive: their components report the result.
 import { fillGap } from '../content/texts.ts';
 import type { Exercise } from '../content/schema.ts';
-import { checkAnswer, normalize } from './answer.ts';
+import { checkAnswer } from './answer.ts';
 
 export interface Feedback {
   correct: boolean;
@@ -47,6 +47,3 @@ export function evaluate(ex: Exercise, answer: string): Feedback {
 
 /** True for types the lesson checks with the Check button. */
 export const hasSingleAnswer = (ex: Exercise) => !['match', 'conversation', 'roleplay'].includes(ex.type);
-
-/** Same text, ignoring case and punctuation (for tile answers). */
-export const sameText = (a: string, b: string) => normalize(a) === normalize(b);

@@ -6,7 +6,8 @@ let ctx: AudioContext | undefined;
 function audio(): AudioContext | undefined {
   if (typeof AudioContext === 'undefined') return undefined;
   ctx ??= new AudioContext();
-  if (ctx.state === 'suspended') void ctx.resume();
+  // iPhones also have "interrupted", after a call or when the app was in the background.
+  if (ctx.state !== 'running') ctx.resume().catch(() => {});
   return ctx;
 }
 

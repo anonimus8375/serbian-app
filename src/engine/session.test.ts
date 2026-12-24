@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { buildCourse } from '../content/course.ts';
 import type { Exercise, Unit } from '../content/schema.ts';
-import { emptyProgress, finishLesson, completeUnit, wordItem } from '../progress/progress.ts';
+import { emptyProgress, finishLesson, completeUnit, dueItems, wordItem } from '../progress/progress.ts';
 import { evaluate } from './evaluate.ts';
 import { pathNodes } from './path.ts';
 import { seeded } from './random.ts';
 import { shortMeaning } from './meaning.ts';
 import { requiredRounds, roundsDone, wordExercise } from './rounds.ts';
-import { itemsIn, lessonSession, listeningSession, reviewSession, roundSession, unitReviewSession } from './session.ts';
+import { itemsIn, lessonSession, listeningSession, prepareNext, reviewable, reviewSession, roundSession, unitReviewSession } from './session.ts';
 
 const D = '2026-12-21';
 
@@ -128,6 +128,29 @@ describe('sessions', () => {
     const s = reviewSession(course, p, D, 'weak', seeded(3));
     expect(s.steps).toHaveLength(1);
     expect(['choice', 'type']).toContain(s.steps[0].ex.type);
+  });
+
+  it('items that can no longer come up do not take the place of the others', () => {
+    const p = finishLesson(
+      emptyProgress(D),
+      {
+        lessonId: 'a1-01-l1',
+        xp: 10,
+        accuracy: 0,
+        items: [...Array.from({ length: 12 }, (_, i) => `w:gone${i}`), 'g:gone', 'g:greetings', wordItem('zdravo')].map((id) => ({ id, correct: false })),
+      },
+      D,
+    );
+    const can = reviewable(course, p);
+    expect(Object.keys(p.cards).filter(can).sort()).toEqual(['g:greetings', 'w:zdravo']);
+    expect(reviewSession(course, p, D, 'review', seeded(5)).steps).toHaveLength(2);
+    expect(dueItems(p, D, can)).toHaveLength(2);
+  });
+
+  it('gets ready bit by bit, and then says it is done', () => {
+    const p = finishLesson(emptyProgress(D), { lessonId: 'a1-01-l1', xp: 10, accuracy: 100, items: [] }, D);
+    const fresh = buildCourse([unit1], []);
+    expect([prepareNext(fresh, p), prepareNext(fresh, p), prepareNext(fresh, p)]).toEqual([true, true, false]);
   });
 
   it('listening uses other people’s lines from finished lessons only', () => {

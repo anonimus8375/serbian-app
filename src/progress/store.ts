@@ -1,18 +1,27 @@
 // Keeps progress in localStorage (persistent when the app is installed to the Home
 // Screen) and lets React components follow it. Backup: export and import as JSON.
 import { useSyncExternalStore } from 'react';
-import { getSettings, saveSettings, type Settings } from '../settings.ts';
+import { cleanSettings, getSettings, saveSettings, type Settings } from '../settings.ts';
 import { dayKey } from './dates.ts';
 import { emptyProgress, ProgressSchema, type Progress } from './progress.ts';
 
 const KEY = 'srpski.progress';
 
+/** Saved progress, or null when it is damaged. */
+export function parseProgress(raw: string): Progress | null {
+  try {
+    return ProgressSchema.safeParse(JSON.parse(raw)).data ?? null;
+  } catch {
+    return null; // cut short: not even JSON
+  }
+}
+
 function load(): Progress {
   try {
     const raw = localStorage.getItem(KEY);
     if (raw) {
-      const parsed = ProgressSchema.safeParse(JSON.parse(raw));
-      if (parsed.success) return parsed.data;
+      const found = parseProgress(raw);
+      if (found) return found;
       // Never silently throw progress away: keep the unreadable copy aside.
       localStorage.setItem(`${KEY}.unreadable.${Date.now()}`, raw);
     }
@@ -24,12 +33,19 @@ function load(): Progress {
 
 let state: Progress = load();
 const listeners = new Set<() => void>();
+let saveProblem: (() => void) | undefined;
+
+/** Gets told when progress could not be saved, so the UI can say so. */
+export function onSaveProblem(listener: () => void): void {
+  saveProblem = listener;
+}
 
 function save(): void {
   try {
     localStorage.setItem(KEY, JSON.stringify(state));
   } catch {
     // Storage full or unavailable: the in-memory state still works this session.
+    saveProblem?.();
   }
 }
 
@@ -42,6 +58,16 @@ export function updateProgress(change: (p: Progress, today: string) => Progress)
   state = change(state, dayKey());
   save();
   listeners.forEach((l) => l());
+}
+
+/** Follows changes made in another tab, so this one does not write over them with older progress. */
+export function followOtherTabs(): void {
+  window.addEventListener('storage', (e) => {
+    const next = e.key === KEY && e.newValue ? parseProgress(e.newValue) : null;
+    if (!next) return;
+    state = next;
+    listeners.forEach((l) => l());
+  });
 }
 
 function subscribe(listener: () => void): () => void {
@@ -83,7 +109,7 @@ export function readBackup(text: string): Backup {
   if (!obj || obj.app !== 'srpski') throw new Error('This file is not a Srpski backup.');
   const progress = ProgressSchema.safeParse(obj.progress);
   if (!progress.success) throw new Error('The backup is damaged or from an incompatible version.');
-  return { app: 'srpski', exportedAt: String(obj.exportedAt ?? ''), progress: progress.data, settings: { ...getSettings(), ...obj.settings } };
+  return { app: 'srpski', exportedAt: String(obj.exportedAt ?? ''), progress: progress.data, settings: { ...getSettings(), ...cleanSettings(obj.settings) } };
 }
 
 export function restoreBackup(backup: Backup): void {

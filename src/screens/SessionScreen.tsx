@@ -3,13 +3,13 @@ import { prefetchClips, type NeuralVoice } from '../audio/clips.ts';
 import { sfx } from '../audio/sfx.ts';
 import { chosenNeuralVoice } from '../audio/voices.ts';
 import { written } from '../content/names.ts';
-import { glossaryUpTo } from '../content/course.ts';
+import { glossaryUpTo, taughtUpTo } from '../content/course.ts';
 import type { Exercise, GrammarCard } from '../content/schema.ts';
 import { spokenLines } from '../content/texts.ts';
 import { evaluate, hasSingleAnswer, type Feedback } from '../engine/evaluate.ts';
 import { glossKey, keysIn } from '../engine/gloss.ts';
 import { goldRounds, requiredRounds } from '../engine/rounds.ts';
-import { itemsIn, PASS_ACCURACY, sessionXp, type Session, type SessionStep } from '../engine/session.ts';
+import { itemsIn, PASS_ACCURACY, reviewable, sessionXp, type Session, type SessionStep } from '../engine/session.ts';
 import { AspectEx } from '../exercises/AspectEx.tsx';
 import { ChoiceEx } from '../exercises/ChoiceEx.tsx';
 import { ConversationEx } from '../exercises/ConversationEx.tsx';
@@ -41,6 +41,7 @@ import { useCourse } from '../ui/CourseContext.tsx';
 import { GlossProvider } from '../ui/GlossText.tsx';
 import { GrammarCardView, RichText } from '../ui/GrammarCardView.tsx';
 import { Icon } from '../ui/Icon.tsx';
+import { Sheet } from '../ui/Sheet.tsx';
 import { ProgressBar } from '../ui/ProgressBar.tsx';
 import { toast } from '../ui/toast.tsx';
 import { LessonComplete } from './LessonComplete.tsx';
@@ -57,6 +58,8 @@ interface Props {
 
 /** Enough due words to suggest a review at the end of a lesson. */
 const REVIEW_NUDGE = 12;
+/** Two taps closer than this (ms) are one double tap. */
+const DOUBLE_TAP = 300;
 
 export function SessionScreen({ session, onClose, onReview }: Props) {
   const course = useCourse();
@@ -72,6 +75,9 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const [card, setCard] = useState<GrammarCard | null>(session.intro ?? null);
   const [finished, setFinished] = useState<null | { xp: number; accuracy: number; passed: boolean }>(null);
   const started = useRef(Date.now());
+  // The button under the finger turns from Check into Continue: a double tap must not skip what appears.
+  const changedAt = useRef(0);
+  const tooSoon = () => performance.now() - changedAt.current < DOUBLE_TAP;
   const step = queue[pos];
   const ex = step?.ex;
   const isLesson = session.kind === 'lesson';
@@ -141,6 +147,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const check = () => {
     if (!step || answer === null || feedback) return;
     const result = evaluate(step.ex, answer);
+    changedAt.current = performance.now();
     setFeedback(result);
     record(step, result.correct);
     if (result.correct) {
@@ -168,7 +175,6 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
       }
     },
     [step], // record() only reads state that changes with the step
-
   );
 
   const finish = () => {
@@ -203,7 +209,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
           session.kind === 'test-out' ? course.units.slice(0, course.units.indexOf(session.unit) + 1) : [session.unit];
         updateProgress((p, today) =>
           units.reduce((acc, u) => {
-            const glossary = glossaryUpTo(course, u.id);
+            const glossary = taughtUpTo(course, u.id);
             return completeUnit(
               acc,
               {
@@ -229,15 +235,35 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
       updateProgress((p, today) => finishReview(p, xp, today));
     }
     sfx.complete();
+    changedAt.current = performance.now();
     setFinished({ xp, accuracy, passed });
   };
 
   const next = () => {
+    if (tooSoon()) return;
+    changedAt.current = performance.now();
     if (pos + 1 >= queue.length) return finish();
     setPos(pos + 1);
     setAnswer(null);
     setFeedback(null);
   };
+
+  // With a real keyboard, Enter goes on once the answer is checked.
+  const nextRef = useRef(next);
+  useEffect(() => {
+    nextRef.current = next;
+  });
+  const waiting = feedback !== null && !finished && !quitAsk && !reporting && !card;
+  useEffect(() => {
+    if (!waiting) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Enter' || e.repeat || (e.target as Element).closest('button, [role=button]')) return;
+      e.preventDefault();
+      nextRef.current();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [waiting]);
 
   if (finished) {
     const { xp, accuracy, passed } = finished;
@@ -259,7 +285,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
                 : 'Unit complete!'
             : 'Almost there'
           : 'Review done!';
-    const due = dueItems(getProgress(), dayKey()).length;
+    const due = dueItems(getProgress(), dayKey(), reviewable(course, getProgress())).length;
     const required = session.lesson ? requiredRounds(session.lesson) : 1;
     const moreRounds = kind === 'lesson' && !!session.round && session.round < required;
     const message =
@@ -283,8 +309,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
         celebrate={passed}
         newWords={newKeys.map((k) => ({ word: written(k), meaning: gloss[k] ?? '' }))}
         due={due >= REVIEW_NUDGE ? due : 0}
-        onReview={onReview}
-        onContinue={onClose}
+        onReview={() => !tooSoon() && onReview()}
+        onContinue={() => !tooSoon() && onClose()}
       />
     );
   }
@@ -404,34 +430,30 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
         </footer>
 
         {quitAsk && (
-          <div className="sheet-backdrop" onClick={() => setQuitAsk(false)}>
-            <div className="sheet" onClick={(e) => e.stopPropagation()}>
-              <h2>Wait, don’t go!</h2>
-              <p className="muted">You’ll lose your progress in this {isLesson || session.cyrillicId ? 'lesson' : 'session'}.</p>
-              <Button block onClick={() => setQuitAsk(false)}>
-                Keep learning
-              </Button>
-              <Button block variant="ghost" className="danger-text" onClick={onClose}>
-                End {isLesson || session.cyrillicId ? 'lesson' : 'session'}
-              </Button>
-            </div>
-          </div>
+          <Sheet label="Wait, don’t go!" onClose={() => setQuitAsk(false)}>
+            <h2>Wait, don’t go!</h2>
+            <p className="muted">You’ll lose your progress in this {isLesson || session.cyrillicId ? 'lesson' : 'session'}.</p>
+            <Button block onClick={() => setQuitAsk(false)}>
+              Keep learning
+            </Button>
+            <Button block variant="ghost" className="danger-text" onClick={onClose}>
+              End {isLesson || session.cyrillicId ? 'lesson' : 'session'}
+            </Button>
+          </Sheet>
         )}
 
         {reporting && <ReportSheet step={step} answer={answer} onClose={() => setReporting(false)} />}
 
         {card && (
-          <div className="sheet-backdrop" onClick={closeCard}>
-            <div className={`sheet grammar-sheet${step.cyrillic?.handwritten ? ' handwritten' : ''}`} onClick={(e) => e.stopPropagation()}>
-              <p className="sheet-kicker">
-                <Icon name="book" size={20} /> {session.intro ? 'Ćirilica' : 'Grammar'}
-              </p>
-              <GrammarCardView card={card} />
-              <Button block onClick={closeCard}>
-                Got it
-              </Button>
-            </div>
-          </div>
+          <Sheet label={card.title} className={`grammar-sheet${step.cyrillic?.handwritten ? ' handwritten' : ''}`} onClose={closeCard}>
+            <p className="sheet-kicker">
+              <Icon name="book" size={20} /> {session.intro ? 'Ćirilica' : 'Grammar'}
+            </p>
+            <GrammarCardView card={card} />
+            <Button block onClick={closeCard}>
+              Got it
+            </Button>
+          </Sheet>
         )}
       </div>
     </GlossProvider>
@@ -454,26 +476,24 @@ function ReportSheet({ step, answer, onClose }: { step: SessionStep; answer: str
     onClose();
   };
   return (
-    <div className="sheet-backdrop" onClick={onClose}>
-      <div className="sheet" onClick={(e) => e.stopPropagation()}>
-        <h2>Report a problem</h2>
-        <p className="muted">What’s wrong with this exercise? It is saved on this phone for the reviewer.</p>
-        <textarea
-          className="type-box"
-          rows={3}
-          value={note}
-          placeholder="e.g. “Nobody says this”, or “my answer should be accepted”"
-          onChange={(e) => setNote(e.target.value)}
-          autoFocus
-        />
-        <Button block disabled={!note.trim()} onClick={save}>
-          Save report
-        </Button>
-        <Button block variant="ghost" onClick={onClose}>
-          Cancel
-        </Button>
-      </div>
-    </div>
+    <Sheet label="Report a problem" onClose={onClose}>
+      <h2>Report a problem</h2>
+      <p className="muted">What’s wrong with this exercise? It is saved on this phone for the reviewer.</p>
+      <textarea
+        className="type-box"
+        rows={3}
+        value={note}
+        placeholder="e.g. “Nobody says this”, or “my answer should be accepted”"
+        onChange={(e) => setNote(e.target.value)}
+        autoFocus
+      />
+      <Button block disabled={!note.trim()} onClick={save}>
+        Save report
+      </Button>
+      <Button block variant="ghost" onClick={onClose}>
+        Cancel
+      </Button>
+    </Sheet>
   );
 }
 

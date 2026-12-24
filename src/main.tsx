@@ -1,8 +1,9 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App.tsx';
+import { ErrorBoundary } from './components/ErrorBoundary.tsx';
 import { initSpeech, onSpeechProblem } from './audio/voices.ts';
-import { requestPersistence } from './progress/store.ts';
+import { followOtherTabs, onSaveProblem, requestPersistence } from './progress/store.ts';
 import { toast } from './ui/toast.tsx';
 import './styles/tokens.css';
 import './styles/base.css';
@@ -19,10 +20,14 @@ history.scrollRestoration = 'manual';
 
 initSpeech();
 requestPersistence();
+followOtherTabs();
 onSpeechProblem(toast);
+onSaveProblem(() => toast('Your progress could not be saved: the storage is full or blocked.'));
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <ErrorBoundary>
+      <App />
+    </ErrorBoundary>
   </StrictMode>,
 );

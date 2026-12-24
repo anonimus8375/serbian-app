@@ -193,6 +193,7 @@
 }
 
 .node-row.has-start {
+  scroll-margin: calc(env(safe-area-inset-top) + 210px) 0 calc(var(--tabbar-h) + env(safe-area-inset-bottom));
   margin: 74px 0 20px;
 }
 
@@ -307,6 +308,8 @@
 
 .node-pop {
   position: absolute;
+  /* Clear of the banner and the tab bar when scrolled into view. */
+  scroll-margin: calc(env(safe-area-inset-top) + 170px) 0 calc(var(--tabbar-h) + env(safe-area-inset-bottom) + var(--s-4));
   z-index: 5;
   top: calc(100% + 34px);
   left: 50%;
@@ -534,9 +537,10 @@
 }
 
 .phrase-list button {
+  overflow-wrap: anywhere;
   appearance: none;
   display: grid;
-  grid-template-columns: auto auto 1fr;
+  grid-template-columns: auto fit-content(55%) 1fr;
   align-items: center;
   gap: var(--s-3);
   width: 100%;

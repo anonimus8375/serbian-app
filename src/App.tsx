@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { stopSpeaking } from './audio/voices.ts';
 import { UpdateBanner } from './components/UpdateBanner.tsx';
 import { loadCourse, loadCyrillic } from './content/bundled.ts';
 import type { Unit } from './content/schema.ts';
@@ -7,6 +8,8 @@ import { currentUnit, pathNodes, reachedUnits, type PathNode } from './engine/pa
 import {
   checkpointSession,
   listeningSession,
+  prepareNext,
+  reviewable,
   reviewSession,
   roundSession,
   testOutSession,
@@ -27,7 +30,9 @@ import { UnitGuide } from './screens/UnitGuide.tsx';
 import { Button } from './ui/Button.tsx';
 import { CourseProvider } from './ui/CourseContext.tsx';
 import { Icon, type IconName } from './ui/Icon.tsx';
+import { Sheet } from './ui/Sheet.tsx';
 import { Toaster } from './ui/toast.tsx';
+import { useToday } from './ui/useToday.ts';
 
 type Tab = 'learn' | 'review' | 'grammar' | 'me';
 
@@ -43,23 +48,39 @@ export function App() {
   const cyrillic = useMemo(loadCyrillic, []);
   const progress = useProgress();
   const [tab, setTab] = useState<Tab>('learn');
-  const [session, setSession] = useState<Session | null>(null);
+  const [session, setSession] = useState<{ run: number; now: Session } | null>(null);
   const [guide, setGuide] = useState<Unit | null>(null);
   const [alphabet, setAlphabet] = useState(false);
   const [testOut, setTestOut] = useState<Unit | null>(null);
 
-  const today = dayKey();
-  const s = stats(progress, today);
-  const nodes = pathNodes(course, progress);
+  const today = useToday();
+  const can = useMemo(() => reviewable(course, progress), [course, progress]);
+  const s = useMemo(() => stats(progress, today, can), [progress, today, can]);
+  const nodes = useMemo(() => pathNodes(course, progress), [course, progress]);
   const level = currentUnit(course, progress)?.level ?? 'a1';
   // Optional, so it never blocks the path: open from the first B2 unit on.
   const cyrillicOpen = level === 'b2';
   const cyrillicCard = <CyrillicCard module={cyrillic} progress={progress} open={cyrillicOpen} onOpen={() => setAlphabet(true)} />;
-  const reached = new Set(reachedUnits(course, progress).map((u) => u.id));
-  const weak = Object.values(progress.cards).filter(isWeak).length;
+  const reached = useMemo(() => new Set(reachedUnits(course, progress).map((u) => u.id)), [course, progress]);
+  const weak = Object.entries(progress.cards).filter(([id, c]) => isWeak(c) && can(id)).length;
+
+  // Once the first screen is up, in short bursts that leave room for taps and scrolling.
+  useEffect(() => {
+    let timer = setTimeout(function step() {
+      if (prepareNext(course, getProgress())) timer = setTimeout(step, 16);
+    }, 600);
+    return () => clearTimeout(timer);
+  }, [course]);
+
+  // Numbered, so that a second review in a row starts afresh even if its first question is the same.
+  const open = (now: Session) => setSession((last) => ({ run: (last?.run ?? 0) + 1, now }));
+  const close = () => {
+    stopSpeaking();
+    setSession(null);
+  };
 
   const start = (node: PathNode) =>
-    setSession(
+    open(
       node.kind === 'lesson'
         ? roundSession(course, node.unit, node.lesson, getProgress(), dayKey())
         : node.kind === 'checkpoint'
@@ -68,7 +89,7 @@ export function App() {
     );
 
   const startReview = (mode: 'review' | 'weak' | 'listening') =>
-    setSession(
+    open(
       mode === 'listening'
         ? listeningSession(course, getProgress())
         : reviewSession(course, getProgress(), dayKey(), mode),
@@ -77,7 +98,7 @@ export function App() {
   return (
     <CourseProvider value={course}>
       <div className="app">
-        <UpdateBanner />
+        <UpdateBanner hidden={session !== null} />
         <Toaster />
 
         <div key={tab} className="tab-page" inert={session !== null}>
@@ -125,36 +146,34 @@ export function App() {
           <CyrillicScreen
             module={cyrillic}
             progress={progress}
-            onStart={(lesson) => setSession(cyrillicSession(cyrillic, lesson))}
+            onStart={(lesson) => open(cyrillicSession(cyrillic, lesson))}
             onClose={() => setAlphabet(false)}
           />
         )}
 
         {testOut && (
-          <div className="sheet-backdrop" onClick={() => setTestOut(null)}>
-            <div className="sheet" onClick={(e) => e.stopPropagation()}>
-              <h2>Jump to {testOut.title}?</h2>
-              <p className="muted">
-                A test on everything up to this unit. Get 80% right at the first try and every unit up to here counts as
-                done; its words go into your reviews.
-              </p>
-              <Button
-                block
-                onClick={() => {
-                  setSession(testOutSession(course, testOut));
-                  setTestOut(null);
-                }}
-              >
-                Start the test
-              </Button>
-              <Button block variant="ghost" onClick={() => setTestOut(null)}>
-                Not now
-              </Button>
-            </div>
-          </div>
+          <Sheet label="Jump ahead?" onClose={() => setTestOut(null)}>
+            <h2>Jump ahead?</h2>
+            <p className="muted">
+              This is a test on everything up to and including “<strong lang="sr-Latn">{testOut.title}</strong>”. Get 80%
+              right at the first try and all those units count as done; their words go into your reviews.
+            </p>
+            <Button
+              block
+              onClick={() => {
+                open(testOutSession(course, testOut));
+                setTestOut(null);
+              }}
+            >
+              Start the test
+            </Button>
+            <Button block variant="ghost" onClick={() => setTestOut(null)}>
+              Not now
+            </Button>
+          </Sheet>
         )}
 
-        {session && <SessionScreen key={`${session.kind} ${session.title} ${session.round ?? ''} ${session.steps[0]?.key}`} session={session} onClose={() => setSession(null)} onReview={() => startReview('review')} />}
+        {session && <SessionScreen key={session.run} session={session.now} onClose={close} onReview={() => startReview('review')} />}
       </div>
     </CourseProvider>
   );

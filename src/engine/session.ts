@@ -1,6 +1,6 @@
 // Builds the list of exercises for a lesson, a unit review, a test-out or a review
 // session, and says which spaced-repetition items each exercise grades.
-import { glossaryUpTo, type Course } from '../content/course.ts';
+import { taughtUpTo, type Course } from '../content/course.ts';
 import type { Exercise, ExerciseType, GrammarCard, Lesson, Unit } from '../content/schema.ts';
 import { written } from '../content/names.ts';
 import { spokenLines, taughtTexts } from '../content/texts.ts';
@@ -9,6 +9,7 @@ import { dayNumber } from '../progress/dates.ts';
 import { isWeak, weakness } from '../progress/srs.ts';
 import { sharpen } from './challenge.ts';
 import { glossKey, keysIn } from './gloss.ts';
+import { wordIndex } from './nearmiss.ts';
 import { pace } from './pacing.ts';
 import { pick, shuffle, type Rng } from './random.ts';
 import {
@@ -66,7 +67,7 @@ export interface Session {
 }
 
 /** Spaced-repetition items an exercise contains: its words and chunks, and its grammar card. */
-export function itemsIn(ex: Exercise, glossary: Map<string, unknown>): string[] {
+export function itemsIn(ex: Exercise, glossary: { has(key: string): boolean }): string[] {
   const has = (k: string) => glossary.has(k);
   const words = taughtTexts(ex).flatMap((t) => keysIn(t, has));
   const ids = [...new Set(words)].map(wordItem);
@@ -94,7 +95,7 @@ export function roundSession(course: Course, unit: Unit, lesson: Lesson, progres
   } else {
     const exercises = lesson.kind === 'parts' ? withTranslations(lesson.exercises, unit, rng) : lesson.exercises;
     session = { ...lessonSession(course, unit, { ...lesson, exercises }, progress, today, rng), lesson, round };
-    const glossary = glossaryUpTo(course, unit.id);
+    const glossary = taughtUpTo(course, unit.id);
     session.steps = pace(course, session.steps, progress, unit.id, (ex) => itemsIn(ex, glossary));
   }
   return challenging(course, session, rng, progress);
@@ -143,7 +144,7 @@ const OVERDUE_WORDS = 2;
  * from earlier lessons.
  */
 function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Progress, today: string, round: number, rng: Rng): Session {
-  const glossary = glossaryUpTo(course, unit.id);
+  const glossary = taughtUpTo(course, unit.id);
   const has = (k: string) => glossary.has(k);
   const gold = round > requiredRounds(lesson);
   const reps = (k: string) => progress.cards[wordItem(k)]?.reps ?? 0;
@@ -277,7 +278,7 @@ export function lessonSession(
   today?: string,
   rng: Rng = Math.random,
 ): Session {
-  const glossary = glossaryUpTo(course, unit.id);
+  const glossary = taughtUpTo(course, unit.id);
   const steps = lesson.exercises.map((ex, i) => step(ex, unit, lesson, itemsIn(ex, glossary), i));
   if (progress && today) {
     const recycled = recycle(course, lesson, progress, dayNumber(today), rng);
@@ -316,6 +317,7 @@ function recycle(course: Course, lesson: Lesson, progress: Progress, t: number, 
 
 /** Exercises worth reusing outside their lesson (not the long conversation). */
 const REUSABLE: ExerciseType[] = ['dialogue', 'tiles', 'type', 'listen', 'match', 'fill', 'aspect', 'choice'];
+const isReusable = (ex: Exercise) => REUSABLE.includes(ex.type) && !(ex.type === 'choice' && ex.optionsLang === 'en');
 
 interface PoolEntry {
   readonly ex: Exercise;
@@ -332,10 +334,10 @@ function unitPool(course: Course, unit: Unit): readonly PoolEntry[] {
   if (!units) poolCache.set(course, (units = new Map()));
   let entries = units.get(unit);
   if (!entries) {
-    const glossary = glossaryUpTo(course, unit.id);
+    const glossary = taughtUpTo(course, unit.id);
     entries = unit.lessons.flatMap((lesson) =>
       lesson.exercises
-        .filter((ex) => REUSABLE.includes(ex.type) && !(ex.type === 'choice' && ex.optionsLang === 'en'))
+        .filter(isReusable)
         .map((ex) => ({ ex, unit, lesson, items: itemsIn(ex, glossary) })),
     );
     units.set(unit, entries);
@@ -351,6 +353,22 @@ function pool(course: Course, units: Unit[]): PoolEntry[] {
 const startedUnits = (course: Course, progress: Progress): Unit[] =>
   course.units.filter((u) => u.lessons.some((l) => progress.lessons[l.id]));
 
+/**
+ * Gets ready, one small piece per call, what the first lesson or review will need: all at once
+ * it would hold up a phone for a second or two late in the course. False when all is ready.
+ */
+export function prepareNext(course: Course, progress: Progress): boolean {
+  if (!prepared.has(course)) {
+    wordIndex(course);
+    prepared.add(course);
+    return true;
+  }
+  const unit = startedUnits(course, progress).find((u) => !poolCache.get(course)?.has(u));
+  if (unit) unitPool(course, unit);
+  return !!unit;
+}
+const prepared = new WeakSet<Course>();
+
 /** The trophy: a mix of the whole unit, plus a few items from earlier units. */
 export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.random, progress?: Progress): Session {
   const index = course.units.indexOf(unit);
@@ -365,7 +383,7 @@ export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.ra
   const steps = [...shuffle([...own, ...earlier], rng)].map((p, i) => step(p.ex, p.unit, p.lesson, p.items, i));
   if (finale.length) {
     const f = pick(finale, rng);
-    steps.push(step(f.ex, unit, f.lesson, itemsIn(f.ex, glossaryUpTo(course, unit.id)), steps.length));
+    steps.push(step(f.ex, unit, f.lesson, itemsIn(f.ex, taughtUpTo(course, unit.id)), steps.length));
   }
   return challenging(course, { kind: 'unit-review', title: `${unit.title} · Unit review`, unit, steps }, rng, progress);
 }
@@ -380,7 +398,7 @@ export function testOutSession(course: Course, unit: Unit, rng: Rng = Math.rando
 
 /** End of a section: the story with its questions, then a test over the section. */
 export function checkpointSession(course: Course, unit: Unit, rng: Rng = Math.random): Session {
-  const glossary = glossaryUpTo(course, unit.id);
+  const glossary = taughtUpTo(course, unit.id);
   const story = (unit.checkpoint?.exercises ?? []).map((ex, i) => ({
     ...step(ex, unit, undefined, itemsIn(ex, glossary), i),
     key: `${unit.id}-checkpoint/${ex.id}/${i}`,
@@ -397,6 +415,31 @@ export const PASS_ACCURACY = 80;
 
 // ---------- Review sessions ----------
 
+/** Grammar pattern → the lessons with an exercise that can bring it back. */
+const grammarCache = new WeakMap<Course, Map<string, string[]>>();
+
+function grammarLessons(course: Course): Map<string, string[]> {
+  let map = grammarCache.get(course);
+  if (!map) {
+    grammarCache.set(course, (map = new Map()));
+    for (const unit of course.units)
+      for (const lesson of unit.lessons)
+        for (const ex of lesson.exercises)
+          if (ex.grammar && isReusable(ex)) map.set(ex.grammar, [...(map.get(ex.grammar) ?? []), lesson.id]);
+  }
+  return map;
+}
+
+/**
+ * Can an item come up in a review? Not a word since taken out of the course, nor a pattern that no
+ * lesson done so far has an exercise for: those would stay due for ever and take the place of others.
+ */
+export function reviewable(course: Course, progress: Progress): (id: string) => boolean {
+  const lessons = grammarLessons(course);
+  return (id) =>
+    isWordItem(id) ? course.glossary.has(itemKey(id)) : (lessons.get(itemKey(id)) ?? []).some((l) => progress.lessons[l]);
+}
+
 const REVIEW_SIZE = 12;
 
 /**
@@ -411,7 +454,8 @@ export function reviewSession(
   rng: Rng = Math.random,
 ): Session {
   const t = dayNumber(today);
-  const cards = Object.entries(progress.cards);
+  const can = reviewable(course, progress);
+  const cards = Object.entries(progress.cards).filter(([id]) => can(id));
   let items: string[];
   if (mode === 'weak') {
     items = cards.filter(([, c]) => isWeak(c)).sort(([, a], [, b]) => weakness(a) - weakness(b)).map(([id]) => id);
@@ -443,7 +487,7 @@ export function reviewSession(
 /** Listening practice: sentences from lessons already done, typed or picked by ear. */
 export function listeningSession(course: Course, progress: Progress, rng: Rng = Math.random): Session {
   const lines = startedUnits(course, progress).flatMap((unit) => {
-    const glossary = glossaryUpTo(course, unit.id);
+    const glossary = taughtUpTo(course, unit.id);
     return unit.lessons
       .filter((l) => progress.lessons[l.id])
       .flatMap((lesson) =>

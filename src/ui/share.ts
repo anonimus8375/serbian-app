@@ -27,10 +27,18 @@ export function pickTextFile(accept: string): Promise<string | null> {
     const input = document.createElement('input');
     input.type = 'file';
     input.accept = accept;
+    // In the page while it is open: Safari may forget one that is not, and then nothing happens.
+    input.hidden = true;
+    document.body.append(input);
+    const done = (text: string | null) => {
+      input.remove();
+      resolve(text);
+    };
+    input.oncancel = () => done(null);
     input.onchange = () => {
       const f = input.files?.[0];
-      if (!f) return resolve(null);
-      f.text().then(resolve, () => resolve(null));
+      if (!f) return done(null);
+      f.text().then(done, () => done(null));
     };
     input.click();
   });

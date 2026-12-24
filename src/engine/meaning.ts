@@ -37,8 +37,3 @@ export function meaningParts(en: string): string[] {
 
 /** Its meanings whatever the form: words sharing one can't be each other's wrong option. */
 export const bareParts = (en: string): string[] => meaningParts(en).map((p) => p.split('|')[0]);
-
-export function overlaps(a: string, b: string): boolean {
-  const other = new Set(bareParts(b));
-  return bareParts(a).some((p) => other.has(p));
-}

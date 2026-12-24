@@ -387,3 +387,21 @@ Asked for by Alberto. Scoring, unlocking, saved progress and the JSON schema are
 - **Story questions:** the right answer is no longer the longest one (246 rewritten).
 - Left as they are: the first A1 units, where the only words known are greetings, and a few long B2 openings (up to 24
   steps), because splitting them over two lessons would change the path.
+
+## Final check before calling it done (24 December 2026)
+
+Scoring, unlocking, the content and its schema, and the format of saved progress are unchanged.
+
+- **Reviews leave out what can no longer come up:** words since taken out of the course and patterns no finished lesson has
+  an exercise for (`reviewable` in `session.ts`). Enough of them would have left a review empty while the badge
+  still showed items due.
+- **If a screen breaks,** the app says so and offers Reload and Save a backup, instead of a blank page.
+- **Saved progress:** damaged text is kept aside and the app still starts; two open tabs no longer overwrite each other;
+  a failed save is shown; clearing the reports asks first.
+- **The day changes without reloading** (`useToday`): streak and reviews are right when the app is reopened next morning.
+- **A double tap never skips a screen:** Check, Continue and the results ignore a second tap within 0.3 seconds.
+- **All panels are one component** (`Sheet`): Escape closes them, and screen readers treat them as dialogs.
+- **Updates** are also looked for when the app comes back to the front, and the banner waits until a lesson is over.
+- **Lesson data is prepared in short bursts after opening** (`prepareNext`). Late in the course the first lesson used to
+  hold up a slow phone for over two seconds.
+- **The content is checked at build time only,** not again on every start.

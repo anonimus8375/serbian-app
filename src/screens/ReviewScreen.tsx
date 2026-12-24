@@ -38,7 +38,7 @@ export function ReviewScreen({ due, weak, learned, accuracy, onStart }: Props) {
         </span>
         <span className="row-text">
           <h3>Weak items</h3>
-          <span className="muted">{weak > 0 ? `${weak} things you got wrong` : 'Nothing weak right now'}</span>
+          <span className="muted">{weak > 0 ? `${weak} ${weak === 1 ? 'thing' : 'things'} you got wrong` : 'Nothing weak right now'}</span>
         </span>
         <Icon name="chevron" size={20} className="faint" />
       </button>

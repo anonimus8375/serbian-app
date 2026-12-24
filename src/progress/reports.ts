@@ -5,7 +5,7 @@ import type { Exercise } from '../content/schema.ts';
 import type { Report } from './progress.ts';
 
 export function reportsAsText(reports: Report[]): string {
-  const lines = [`Srpski: ${reports.length} problem report(s)`, ''];
+  const lines = [`Srpski: ${reports.length} problem ${reports.length === 1 ? 'report' : 'reports'}`, ''];
   reports.forEach((r, i) => {
     const ex = r.exercise as Exercise;
     lines.push(`${i + 1}. ${r.where}  (${r.at.slice(0, 10)})`);

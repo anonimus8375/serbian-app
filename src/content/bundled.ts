@@ -1,21 +1,22 @@
-// The course bundled into the app by Vite (scripts build it from disk instead).
+// The course bundled into the app by Vite (scripts build it from disk instead). Not validated again here: the build
+// already fails on malformed content, and checking 198 units on every start keeps a phone busy.
 import charactersJson from '../../content/characters.json';
 import lexicon from '../../content/lexicon.json';
 import cyrillicJson from '../../content/cyrillic.json';
 import { buildCourse, type Course } from './course.ts';
-import { CyrillicModule } from './cyrillic.ts';
-import { Characters, Unit } from './schema.ts';
+import type { CyrillicModule } from './cyrillic.ts';
+import type { Character, Unit } from './schema.ts';
 
 let cached: Course | undefined;
 
 export function loadCourse(): Course {
   if (cached) return cached;
   const files = import.meta.glob('../../content/units/*.json', { eager: true, import: 'default' });
-  const units = Object.values(files).map((data) => Unit.parse(data));
-  cached = buildCourse(units, Characters.parse(charactersJson), lexicon);
+  const units = Object.values(files) as Unit[];
+  cached = buildCourse(units, charactersJson as Character[], lexicon);
   return cached;
 }
 
 let cachedCyrillic: CyrillicModule | undefined;
 
-export const loadCyrillic = (): CyrillicModule => (cachedCyrillic ??= CyrillicModule.parse(cyrillicJson));
+export const loadCyrillic = (): CyrillicModule => (cachedCyrillic ??= cyrillicJson as CyrillicModule);
