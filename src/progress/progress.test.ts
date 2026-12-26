@@ -66,4 +66,12 @@ describe('progress', () => {
     expect(p.cards['w:dan'].lapses).toBe(1); // untouched
     expect(p.cards['w:noć'].interval).toBeGreaterThanOrEqual(2); // tested out: longer first gap
   });
+
+  it('a first round without mistakes or help is remembered, others leave no mark', () => {
+    const r = { lessonId: 'l', xp: 10, accuracy: 100, items: [] };
+    expect('aced' in finishLesson(emptyProgress(D1), r, D1).lessons.l).toBe(false);
+    const p = finishLesson(emptyProgress(D1), { ...r, aced: true }, D1);
+    expect(p.lessons.l).toMatchObject({ times: 1, aced: true });
+    expect(finishLesson(p, r, D2).lessons.l).toMatchObject({ times: 2, aced: true });
+  });
 });

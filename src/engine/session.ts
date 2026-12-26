@@ -20,6 +20,8 @@ import {
   harder,
   isTranslation,
   lessonWords,
+  quickRound,
+  replied,
   requiredRounds,
   sentenceOf,
   toTranslate,
@@ -28,9 +30,10 @@ import {
   withTranslations,
   wordExercise,
   type WordTask,
+  writable,
 } from './rounds.ts';
 import { shortMeaning } from './meaning.ts';
-import { returningIn, returnLessons, returnsOf, type Returning } from './spiral.ts';
+import { returningIn, returnLessons, returnsOf, wordsReturning, type Returning } from './spiral.ts';
 
 export interface SessionStep {
   /** Unique within the session (exercise ids repeat across lessons). */
@@ -59,10 +62,10 @@ export interface SessionStep {
   as?: Record<string, string>;
   /** A Cyrillic text (Ćirilica module): how it reads in Latin, shown after the answer. */
   cyrillic?: { reading?: string; handwritten: boolean };
+  /** The line a reply answers, when a word of the reply is to be written. */
+  answers?: { speaker: string; line: string; translation: string };
   /** Part of a longer text: what can be seen of it here (see passages.ts). */
   passage?: { text: PassageEx; show: 'player' | 'text' | 'nothing' };
-  /** Said by this voice, whatever the learner chose. */
-  voice?: 'f' | 'm';
 }
 
 export type SessionKind = 'lesson' | 'unit-review' | 'test-out' | 'checkpoint' | 'review' | 'weak' | 'listening' | 'sounds' | 'text' | 'cyrillic';
@@ -75,6 +78,8 @@ export interface Session {
   lesson?: Lesson;
   /** For lessons: which round this is, from 1 (see rounds.ts). */
   round?: number;
+  /** A short second round: the first was right without help. */
+  quick?: boolean;
   unit?: Unit;
   /** Ćirilica module: the lesson id under which it is saved, and its opening card. */
   cyrillicId?: string;
@@ -103,8 +108,17 @@ const step = (ex: Exercise, unit: Unit, lesson: Lesson | undefined, targets: str
 const lookBackStep = (course: Course, r: Returning, n: number): SessionStep => ({
   ...step(r.ex, r.unit, r.lesson, itemsIn(r.ex, taughtUpTo(course, r.unit.id)), n),
   recycled: true,
-  lookback: r.back.card,
+  ...(r.back.card && { lookback: r.back.card }),
 });
+
+/** Sentences for words used nowhere later: one in each word lesson of the unit (two where many wait), the rest in its review. */
+const REVIEW_RETURNS = 3;
+function returnsIn(course: Course, unit: Unit, lesson: Lesson): Returning[] {
+  const all = wordsReturning(course, unit.id);
+  const lessons = unit.lessons.filter((l) => l.kind === 'parts');
+  const at = lessons.indexOf(lesson);
+  return all.slice(0, Math.max(lessons.length, all.length - REVIEW_RETURNS)).filter((_, i) => i % lessons.length === at);
+}
 
 /** An exercise from the pool; new sentences bring their situation or question along. */
 const entryStep = (p: PoolEntry, ex: Exercise, targets: string[], n: number): SessionStep => ({
@@ -159,26 +173,30 @@ function heardIn(course: Course, unitId: string): string[] {
   return list;
 }
 
-/** Words asked one by one in a recall round; the rest of the lesson's words go into the pairs. */
+/** Words asked one by one in a recall round, at least and at most; what is left of a long list goes into pairs. */
 const RECALL_WORDS = 4;
+const MOST_WORDS = 8;
 /** Sentences in a recall round: TRANSLATIONS to translate whole, the others heard, completed or answered. */
 const RECALL_SENTENCES = 5;
 /** New sentences for older words in a recall round, at most. */
 const RECALL_PRACTICE = 2;
 /** A recall round is topped up with earlier words and more sentences to about this size. */
 const RECALL_SIZE = 12;
+/** A quick round: so many words, whole sentences, new sentences for older words and words used nowhere later. */
+const QUICK = { words: 6, sentences: 2, practice: 1, returned: 1 };
 /** Words longest overdue, asked by themselves: some only ever stand in a matching pair, so no sentence brings them back. */
 const OVERDUE_WORDS = 2;
 
 /**
- * Round 2 and 3 of a word lesson. Every word of the lesson is asked from memory; whole
+ * Round 2 and 3 of a word lesson. Every word of the lesson is written from memory; whole
  * sentences are translated; others come back in a harder form, together with words due
- * from earlier lessons.
+ * from earlier lessons. A quick round has only the first two, and what the plan brings back.
  */
 function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Progress, today: string, round: number, rng: Rng): Session {
   const glossary = taughtUpTo(course, unit.id);
   const has = (k: string) => glossary.has(k);
   const gold = round > requiredRounds(lesson);
+  const quick = !gold && quickRound(progress, lesson);
   const reps = (k: string) => progress.cards[wordItem(k)]?.reps ?? 0;
   // The least known words first; words of several forms (šuma, šumu) keep their turn.
   const words = shuffle(lessonWords(course, unit, lesson), rng).sort((a, b) => reps(a) - reps(b));
@@ -186,17 +204,16 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
   let n = 0;
   const key = (id: string) => `${lesson.id}/round${round}/${id}/${n++}`;
 
-  // Mostly written: recognising a word is what round one was for.
-  const tasks: WordTask[] = gold ? ['type'] : ['type', 'type', 'pick'];
   // Words of the unit's other lessons already taken, the least known first.
   const met = unit.lessons
     .filter((l) => l.id !== lesson.id && progress.lessons[l.id])
     .flatMap((l) => lessonWords(course, unit, l))
+    .filter((k) => writable(course, k))
     .sort((a, b) => reps(a) - reps(b));
-  const wordCount = gold ? RECALL_WORDS + 2 : RECALL_WORDS;
-  const asked = [...words, ...met].slice(0, wordCount);
+  const mine = words.slice(0, quick ? QUICK.words : MOST_WORDS);
+  const asked = [...mine, ...met.slice(0, Math.max(0, RECALL_WORDS + (gold ? 2 : quick ? -1 : 0) - mine.length))];
   const wordSteps = asked.map((k, i): SessionStep => {
-    const ex = wordExercise(course, k, tasks[i % tasks.length], i, rng);
+    const ex = wordExercise(course, k, 'type', i, rng);
     return { key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: [wordItem(k)], recall: true };
   });
 
@@ -205,19 +222,23 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
   const backSentences = new Set(backs.map((s) => fullSentence(s.ex)));
   // Older words in new sentences: some in round two, the others in the gold round.
   const fresh = practiceIn(course, unit, lesson);
-  const practiceSteps = (gold ? [...fresh.slice(RECALL_PRACTICE), ...fresh] : fresh).slice(0, RECALL_PRACTICE).map((p, i) => entryStep(p, p.ex, p.items, 300 + i));
+  const practiceSteps = (gold ? [...fresh.slice(RECALL_PRACTICE), ...fresh] : fresh).slice(0, quick ? QUICK.practice : RECALL_PRACTICE).map((p, i) => entryStep(p, p.ex, p.items, 300 + i));
+  const returned = returnsIn(course, unit, lesson).slice(0, !quick ? 2 : backs.length > 2 ? 0 : QUICK.returned).map((r, i): SessionStep => ({ ...lookBackStep(course, r, 400 + i), ex: typed(r.ex, rng) }));
+  // A crowded lesson leaves one of its new sentences to the later rounds and reviews.
+  if (returned.length > 1 && backs.length > 1) practiceSteps.splice(1);
   const newSentences = new Set(practiceSteps.map((s) => s.practice));
   const earlierSteps = recycle(course, lesson, progress, dayNumber(today), rng, true)
     .filter((s) => (!fullSentence(s.ex) || !backSentences.has(fullSentence(s.ex))) && !(s.practice && newSentences.has(s.practice)))
-    .slice(0, Math.max(1, RECYCLED_PER_LESSON - practiceSteps.length));
+    .slice(0, quick ? 0 : Math.max(returned.length ? 0 : 1, RECYCLED_PER_LESSON - practiceSteps.length - returned.length));
   const overdue = overdueWords(progress, dayNumber(today), has)
-    .filter((k) => !wanted.has(k) && !asked.includes(k) && !earlierSteps.some((s) => s.targets.includes(wordItem(k))))
-    .slice(0, OVERDUE_WORDS);
+    .filter((k) => writable(course, k) && !wanted.has(k) && !asked.includes(k) && !earlierSteps.some((s) => s.targets.includes(wordItem(k))))
+    .slice(0, quick || returned.length > 1 || asked.length > MOST_WORDS - OVERDUE_WORDS ? 0 : OVERDUE_WORDS);
   const overdueSteps = overdue.map((k, i): SessionStep => {
-    const ex = wordExercise(course, k, reps(k) > 1 ? 'type' : 'pick', asked.length + i, rng);
+    const ex = wordExercise(course, k, 'type', asked.length + i, rng);
     return { key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: [wordItem(k)], recall: true, recycled: true };
   });
-  const sentences = Math.max(RECALL_SENTENCES, RECALL_SIZE - 1 - asked.length - practiceSteps.length - earlierSteps.length - overdueSteps.length - backs.length);
+  const whole = quick ? QUICK.sentences : TRANSLATIONS;
+  const sentences = quick ? whole : Math.max(RECALL_SENTENCES - (asked.length > RECALL_WORDS + 2 ? 1 : 0) - (returned.length > 1 ? 1 : 0), RECALL_SIZE - 1 - asked.length - practiceSteps.length - returned.length - earlierSteps.length - overdueSteps.length - backs.length);
   const weight = (id: string) => (wanted.has(itemKey(id)) ? 3 : 1);
   const asStep = (ex: Exercise, items: string[]): SessionStep => ({ key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: items });
   // Whole sentences first, each one once: into Serbian, then into English, then listening ones made into translations.
@@ -233,30 +254,36 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
     }
   };
   const toSerbian = own.filter((p) => isTranslation(p.ex) && p.ex.direction === 'to-sr');
-  translate(toSerbian, TRANSLATIONS - 1);
-  translate(own.filter((p) => isTranslation(p.ex) && p.ex.direction === 'to-en'), TRANSLATIONS);
-  translate(toSerbian, TRANSLATIONS);
-  translate(own, TRANSLATIONS);
+  translate(toSerbian, whole - 1);
+  translate(own.filter((p) => isTranslation(p.ex) && p.ex.direction === 'to-en'), quick ? 0 : whole);
+  translate(toSerbian, whole);
+  translate(own, whole);
   const others = own.filter((p) => !usedSentences.has(sentenceOf(p.ex)) || !sentenceOf(p.ex));
   const chosen = cover(others, sentences - translations.length, weight, rng);
   // A short lesson runs out: a translated sentence may come back, heard or with a gap.
   const again = own.filter((p) => !chosen.includes(p) && !translations.some((t) => t.ex === p.ex));
   chosen.push(...cover(again, sentences - translations.length - chosen.length, weight, rng));
-  const otherSteps = chosen.map((p) => asStep(harder(p.ex, wanted, has, rng), p.items));
+  /** A reply is written too: one word of it, after the line it answers. */
+  const harderStep = (s: SessionStep, words: Set<string>): SessionStep => {
+    const reply = s.ex.type === 'dialogue' ? replied(course, s.ex, words, has, rng) : null;
+    if (s.ex.type !== 'dialogue' || !reply) return { ...s, ex: harder(s.ex, words, has, rng) };
+    return { ...s, ex: reply, answers: { speaker: s.ex.speaker, line: s.ex.line, translation: s.ex.translation } };
+  };
+  const otherSteps = chosen.map((p) => harderStep(asStep(p.ex, p.items), wanted));
   const sentenceSteps = translations.flatMap((t, i) => [t, ...otherSteps.slice(i, i + 1)]).concat(otherSteps.slice(translations.length));
 
   // A translation from an earlier lesson stays one; the rest gets harder.
   const harderEarlier = earlierSteps.map((s): SessionStep => {
-    const ex = isTranslation(s.ex) ? typed(s.ex, rng) : harder(s.ex, new Set(s.targets.filter(isWordItem).map(itemKey)), has, rng);
-    return { ...s, key: key(s.key), ex };
+    const again = { ...s, key: key(s.key) };
+    return isTranslation(s.ex) ? { ...again, ex: typed(s.ex, rng) } : harderStep(again, new Set(s.targets.filter(isWordItem).map(itemKey)));
   });
-  const earlier = [...practiceSteps.slice(0, 1), ...backs.slice(0, 1), ...harderEarlier.slice(0, 1), ...practiceSteps.slice(1), ...backs.slice(1), ...overdueSteps, ...harderEarlier.slice(1)];
+  const earlier = [...practiceSteps.slice(0, 1), ...backs.slice(0, 1), ...returned.slice(0, 1), ...harderEarlier.slice(0, 1), ...practiceSteps.slice(1), ...returned.slice(1), ...backs.slice(1), ...overdueSteps, ...harderEarlier.slice(1)];
 
-  // Pairs: the lesson's other words, topped up with the unit's words met so far.
+  // Pairs, for a lesson of many words: those not asked yet, topped up with the unit's words met so far.
   const pairSteps: SessionStep[] = [];
-  let left = words.slice(asked.length);
+  let left = quick ? [] : words.slice(mine.length);
   const extra = met.filter((k) => !asked.includes(k)).slice(0, 12);
-  do {
+  while (left.length && pairSteps.length < 4) {
     const pairs: [string, string][] = [];
     const add = (k: string) => {
       const meaning = shortMeaning(course.glossary.get(k)!.en);
@@ -269,7 +296,7 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
     if (pairs.length < 3) break;
     const ex: Exercise = { id: `pairs-${pairSteps.length}`, type: 'match', reviewed: true, pairs };
     pairSteps.push({ key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: pairs.map(([k]) => wordItem(glossKey(k))), recall: true });
-  } while (left.length && pairSteps.length < 4);
+  }
 
   // Pairs warm up; then words and sentences take turns, with the earlier material in between.
   const steps: SessionStep[] = [...pairSteps.slice(0, 1)];
@@ -277,7 +304,7 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
   for (let turn = 0; rest.some((s) => s.length); turn++) {
     for (const [i, list] of rest.entries()) if (list.length && (i !== 2 || turn % 2 === 1 || !rest[0].length)) steps.push(list.shift()!);
   }
-  return { kind: 'lesson', title: lesson.title, lesson, unit, steps, round };
+  return { kind: 'lesson', title: lesson.title, lesson, unit, steps, round, ...(quick && { quick }) };
 }
 
 /** The Serbian sentence of an exercise, with its gap filled. */
@@ -448,9 +475,12 @@ export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.ra
   const isDue = (id: string) => (progress?.cards[id]?.due ?? Infinity) <= latest;
   // Grammar from earlier units that came back in this one takes the place of some of the older sentences.
   const backs = shuffle(unit.lessons.flatMap((l) => returningIn(course, l.id)), rng).slice(0, REVIEW_BACKS);
-  const earlier = cover(shuffle(pool(course, course.units.slice(0, index)).filter((p) => !p.practice), rng).slice(0, 400), backs.length ? 2 : 3, (id) => (isDue(id) ? 1 : 0), rng);
+  // Words used nowhere later, those practised longest ago first: a quick round leaves some out.
+  const last = (r: Returning) => Math.min(...itemsIn(r.ex, taughtUpTo(course, r.unit.id)).map((id) => progress?.cards[id]?.last ?? 0));
+  const returned = wordsReturning(course, unit.id).map((r) => [last(r), rng(), r] as const).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, REVIEW_RETURNS).map(([, , r]) => r);
+  const earlier = cover(shuffle(pool(course, course.units.slice(0, index)).filter((p) => !p.practice), rng).slice(0, 400), Math.max(0, (backs.length ? 2 : 3) - returned.length), (id) => (isDue(id) ? 1 : 0), rng);
   const finale = unit.lessons.flatMap((l) => l.exercises.filter((e) => e.type === 'roleplay').map((ex) => ({ ex, lesson: l })));
-  const steps = shuffle([...[...own, ...earlier].map((p, i) => entryStep(p, typed(p.ex, rng), p.items, i)), ...backs.map((r, i) => lookBackStep(course, r, 100 + i))], rng);
+  const steps = shuffle([...[...own, ...earlier].map((p, i) => entryStep(p, typed(p.ex, rng), p.items, i)), ...backs.map((r, i) => lookBackStep(course, r, 100 + i)), ...returned.map((r, i) => ({ ...lookBackStep(course, r, 200 + i), ex: typed(r.ex, rng) }))], rng);
   if (finale.length) {
     const f = pick(finale, rng);
     steps.push(step(f.ex, unit, f.lesson, itemsIn(f.ex, taughtUpTo(course, unit.id)), steps.length));

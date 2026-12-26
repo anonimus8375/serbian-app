@@ -72,4 +72,4 @@ export function compileForms(text: string, vocab: readonly VocabEntry[], used: R
   return out;
 }
 
-const FOREIGN_I = new Set(['taksi', 'hobi', 'alibi', 'žiri', 'rijaliti', 'selfi', 'kombi']);
+const FOREIGN_I = new Set(['taksi', 'hobi', 'alibi', 'žiri', 'rijaliti', 'selfi', 'kombi', 'smajli', 'derbi']);

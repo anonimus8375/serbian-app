@@ -9,11 +9,6 @@ import { clipKey, type NeuralVoice } from './clipKey.ts';
 
 export type { NeuralVoice };
 
-export const NEURAL_VOICES: Record<NeuralVoice, { label: string; note: string }> = {
-  sophie: { label: 'Sophie', note: 'female, Serbian' },
-  nicholas: { label: 'Nicholas', note: 'male, Serbian' },
-};
-
 /** Which recorded voices a phrase has: "n" Nicholas, "s" Sophie. */
 const LETTER: Record<NeuralVoice, string> = { nicholas: 'n', sophie: 's' };
 
@@ -49,23 +44,21 @@ export function setClipIndex(next: ClipIndex | undefined): void {
   index = next;
 }
 
-export function hasClips(voice: NeuralVoice): boolean {
-  return !!index?.voices.includes(voice);
-}
+/** The recordings are there. */
+export const hasClips = (): boolean => !!index;
 
 /**
- * URL of the recorded clip for this text, in the wanted voice if it was recorded in
- * it, otherwise in the other recorded voice (each phrase is recorded once, in the
- * voice of whoever says it).
+ * URL of the recorded clip for this text. Sophie has read everything; Nicholas only some
+ * lines of the longer texts, and where he has not she reads.
  */
-export function clipFor(text: string, voice: NeuralVoice): string | undefined {
+export function clipFor(text: string, voice: NeuralVoice = 'sophie'): string | undefined {
   if (!index) return undefined;
   const key = clipKey(text);
   // A tapped word keeps its capital ("Kako"); glossary words are stored lowercase.
   const item = index.items[key] ?? index.items[key.toLowerCase()];
   if (!item) return undefined;
   const [hash, voices] = item;
-  const use = voices.includes(LETTER[voice]) ? voice : voices.includes('n') ? 'nicholas' : 'sophie';
+  const use = voices.includes(LETTER[voice]) ? voice : 'sophie';
   return `${base()}audio/${use}/${hash}.mp3`;
 }
 
@@ -135,7 +128,7 @@ export function setClipSpeed(slow: boolean): void {
 }
 
 /** Downloads clips ahead (e.g. for a lesson), so they play instantly and offline. */
-export function prefetchClips(texts: string[], voice: NeuralVoice): void {
-  const urls = new Set(texts.map((t) => clipFor(t, voice)).filter((u): u is string => !!u));
+export function prefetchClips(texts: string[]): void {
+  const urls = new Set(texts.map((t) => clipFor(t)).filter((u): u is string => !!u));
   for (const url of urls) fetch(url).catch(() => {});
 }

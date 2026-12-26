@@ -20,6 +20,7 @@ export function loadCourseFromDisk(): Course {
     JSON.parse(readFileSync(new URL('../content/forms.json', import.meta.url), 'utf8')),
     PracticeFile.parse(JSON.parse(readFileSync(new URL('../content/practice.json', import.meta.url), 'utf8'))),
     PassageFile.parse(JSON.parse(readFileSync(new URL('../content/passages.json', import.meta.url), 'utf8'))),
+    JSON.parse(readFileSync(new URL('../content/returns.json', import.meta.url), 'utf8')),
   );
 }
 

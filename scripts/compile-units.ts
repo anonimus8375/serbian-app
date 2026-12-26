@@ -12,6 +12,7 @@ import { compilePassages, PassageError } from './passage-source.ts';
 import { compilePractice, PracticeError } from './practice-source.ts';
 import { isNameForm } from '../src/content/validate.ts';
 import { glossKey } from '../src/engine/gloss.ts';
+import { planReturns } from './returns-source.ts';
 import { tagAndPlan } from './spiral-source.ts';
 import { compileUnit, SourceError } from './unit-source.ts';
 import { serbianTexts } from '../src/content/texts.ts';
@@ -92,6 +93,8 @@ export function compileAll(): { units: number; words: number } {
     const input = { units, vocab: new Map(vocab.map((v) => [v.id, { pos: v.pos, lemma: v.lemma }])), isName: (w: string) => isNameForm(w, names), speakers, rules, readings: all };
     const practice = compilePractice(textsIn(PRACTICE), input);
     save(join(ROOT, 'content', 'practice.json'), `{"units":${lines(practice.units)},"forms":${JSON.stringify(practice.forms)}}\n`);
+    // Words no later unit uses again: when they come back.
+    save(join(ROOT, 'content', 'returns.json'), lines(planReturns(units, practice, input.vocab, all).returns));
     // Longer texts to listen to and read.
     const passages = compilePassages(textsIn(PASSAGES), input);
     save(join(ROOT, 'content', 'passages.json'), `{"texts":${lines(passages.texts)},"forms":${JSON.stringify(passages.forms)}}\n`);

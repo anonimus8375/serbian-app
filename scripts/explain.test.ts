@@ -144,6 +144,31 @@ describe('other kinds of exercise', () => {
   });
 });
 
+describe('nouns whose forms were wrong', () => {
+  it.each([['vest', 'vestima'], ['vesti', 'vestima'], ['grudi', 'grudima'], ['članak', 'članka'], ['orkestar', 'orkestra'], ['komunizam', 'komunizmu'], ['presto', 'prestola']])('%s: %s', (lemma, form) => expect([...paradigm(lemma, course.forms[lemma]).keys()]).toContain(form));
+  it('no *vestama*, *stvarama*', () => expect(['vestama', 'stvarama', 'grudama', 'članaka'].filter((w) => readingsOf(course.forms, w).some((r) => !(w === 'članaka' && r.cell.num === 'pl')))).toEqual([]));
+});
+
+describe('what the form that was written is for', () => {
+  const why = (model: string, english: string, answer: string) => write(english, model, answer)?.notes[0]?.text ?? '';
+  it.each([
+    ['Imam termin u deset.', 'I have an appointment at ten.', 'Imam terminom u deset', '*Terminom* is the instrumental (“with”, “by”). Nothing here asks for it: *termin*.'],
+['Mentalitet je drugačiji.', 'The mentality is different.', 'Mentalitetima je drugačiji', '*Mentalitetima* is the plural for “to”, “in” and “with”. Nothing here asks for it: *mentalitet*.'],
+    ['Video sam ga juče.', 'I saw him yesterday.', 'Video si ga juče', '*Si* goes with *ti* (you); with *ja* (I) it is *sam*.'],
+    ['Idem na posao.', "I'm going to work.", 'Ide na posao', '*Ide* goes with *on, ona* (he, she, it); with *ja* (I) it is *idem*.'],
+    ['Radim od kuće.', 'I work from home.', 'Radićeš od kuće', '*Radićeš* is the future, “will”; here it is *radim*.'],
+    ['To je ljubomora.', "It's jealousy.", 'Tom je ljubomora', 'In “that is” the word is always *to*, whatever follows.'],
+    ['Zaljubio sam se.', 'I fell in love.', 'Zaljubio sam sebe', 'The verb goes with the short *se*.'],
+    ['Ja sam podstanar.', 'I rent my place.', 'Mene sam podstanar', '*Ja* is who the sentence is about; *mene* is for “me”.'],
+    ['Supa je bljutava.', 'The soup is bland.', 'Supa je bljutavom', 'What something *is* like stays in the basic case, the nominative: *bljutava*.'],
+  ])('%s ← %s %s', (model, english, answer, text) => expect(why(model, english, answer)).toBe(text));
+  it('says nothing where the other form may be meant', () => {
+    // Some bread; and an adverb is no "what it is like".
+    expect(why('Kupujem hleb.', "I'm buying bread.", 'Kupujem hleba')).toBe('');
+    expect(why('Park je dobro osvetljen.', 'The park is well lit.', 'Park je dobrom osvetljen')).not.toContain('nominative');
+  });
+});
+
 describe('the whole course', () => {
   it('any form in place of another: the sentence shown is a right one, reasons quote it, cards exist', () => {
     const rng = seeded(7);
@@ -175,6 +200,6 @@ describe('the whole course', () => {
       }
     }
     expect(bad.slice(0, 20)).toEqual([]);
-    expect(explained).toBeGreaterThan(4000);
+    expect(explained).toBeGreaterThan(5500);
   });
 });

@@ -3,7 +3,7 @@
 import type { Course } from '../content/course.ts';
 import type { Lesson, Unit } from '../content/schema.ts';
 import type { Progress } from '../progress/progress.ts';
-import { goldRounds, requiredRounds, roundsDone } from './rounds.ts';
+import { goldRounds, quickRound, requiredRounds, roundsDone } from './rounds.ts';
 
 export type NodeState = 'done' | 'current' | 'locked';
 
@@ -12,6 +12,8 @@ export interface Rounds {
   done: number;
   required: number;
   gold: number;
+  /** The next round is a short one. */
+  quick: boolean;
 }
 
 export type PathNode =
@@ -31,7 +33,7 @@ export function pathNodes(course: Course, progress: Progress): PathNode[] {
   course.units.forEach((unit, i) => {
     const unitDone = !!progress.units[unit.id];
     unit.lessons.forEach((lesson, index) => {
-      const rounds = { done: roundsDone(progress, unit, lesson), required: requiredRounds(lesson), gold: goldRounds(lesson) };
+      const rounds = { done: roundsDone(progress, unit, lesson), required: requiredRounds(lesson), gold: goldRounds(lesson), quick: quickRound(progress, lesson) };
       nodes.push({ kind: 'lesson', unit, lesson, index, state: state(unitDone || rounds.done >= rounds.required), rounds });
     });
     nodes.push({ kind: 'review', unit, state: state(unitDone) });

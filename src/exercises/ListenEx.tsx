@@ -7,13 +7,13 @@ import { TextAnswer } from './TextAnswer.tsx';
 import type { ExerciseProps } from './types.ts';
 
 /** Hear it, then type it or pick it. */
-export function ListenEx({ ex, checked, onAnswer, onSubmit, voice, compare }: ExerciseProps<'listen'> & { compare?: boolean }) {
-  useEffect(() => speakAuto(ex.text, { gender: voice }), [ex.text, voice]);
+export function ListenEx({ ex, checked, onAnswer, onSubmit, compare }: ExerciseProps<'listen'> & { compare?: boolean }) {
+  useEffect(() => speakAuto(ex.text), [ex.text]);
   return (
     <div className="listen-ex">
       <div className="listen-buttons">
-        <SpeakButton text={ex.text} big gender={voice} />
-        <SpeakButton text={ex.text} big slow gender={voice} />
+        <SpeakButton text={ex.text} big />
+        <SpeakButton text={ex.text} big slow />
       </div>
       {ex.answer === 'type' ? (
         <TextAnswer lang="sr" placeholder="Type what you hear" checked={checked} onChange={onAnswer} onSubmit={onSubmit} rows={2} />
@@ -30,7 +30,7 @@ export function ListenEx({ ex, checked, onAnswer, onSubmit, voice, compare }: Ex
       {compare && checked && (
         <div className="compare">
           {ex.options?.map((o) => (
-            <button key={o} className="compare-word" onClick={() => say(o, { gender: voice })}>
+            <button key={o} className="compare-word" onClick={() => say(o)}>
               <Icon name="speaker" size={20} /> <span lang="sr-Latn">{o}</span>
             </button>
           ))}

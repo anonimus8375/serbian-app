@@ -30,8 +30,8 @@ npm run unreviewed   # list content not yet checked by the native reviewer
 
 ## Audio
 
-Every Serbian phrase is pre-recorded with natural Serbian neural voices (Sophie, Nicholas)
-and committed under `public/audio/`; the device's text-to-speech is only a fallback.
+Every Serbian phrase is pre-recorded with a natural Serbian neural voice, Sophie (Stories can also be
+heard with Nicholas for the narrator and the men), and committed under `public/audio/`; the device's text-to-speech is only a fallback.
 After adding or changing content:
 
 ```sh

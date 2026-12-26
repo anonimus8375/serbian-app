@@ -34,7 +34,7 @@ export const ProgressSchema = z.object({
   /** Day the learner started. */
   started: z.string(),
   xp: z.number(),
-  lessons: z.record(z.string(), z.object({ first: z.string(), last: z.string(), times: z.number(), best: z.number() })),
+  lessons: z.record(z.string(), z.object({ first: z.string(), last: z.string(), times: z.number(), best: z.number(), aced: z.boolean().optional() })),
   units: z.record(z.string(), z.object({ done: z.string(), testedOut: z.boolean().optional() })),
   /** Section checkpoints passed, by the unit that closes the section. */
   checkpoints: z.record(z.string(), z.string()).default({}),
@@ -113,7 +113,7 @@ function logDay(p: Progress, today: string, add: { xp?: number; lessons?: number
 /** A lesson was finished: new words and patterns enter review, the rest are graded. */
 export function finishLesson(
   p: Progress,
-  r: { lessonId: string; xp: number; accuracy: number; items: ItemResult[] },
+  r: { lessonId: string; xp: number; accuracy: number; items: ItemResult[]; aced?: boolean },
   today: string,
 ): Progress {
   const cards = applyResults(p.cards, r.items, dayNumber(today));
@@ -129,6 +129,7 @@ export function finishLesson(
         last: today,
         times: (prev?.times ?? 0) + 1,
         best: Math.max(prev?.best ?? 0, r.accuracy),
+        ...((r.aced || prev?.aced) && { aced: true }),
       },
     },
     days: logDay(p, today, { xp: r.xp, lessons: 1 }),

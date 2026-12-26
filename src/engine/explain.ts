@@ -198,6 +198,8 @@ class Sentence {
   }
 
   isModifier = (i: number) => i < this.words.length && this.course.glossary.get(this.words[i].word)?.pos !== 'noun' && this.read(this.words[i].word).some(({ cell }) => cell.kind === 'adj' || (cell.kind === 'pron' && !!cell.gender && !cell.person));
+  /** Does it stand before a noun it goes with? */
+  isModifierOf = (i: number) => this.headOf(i, this.read(this.words[i].word).map((r) => r.cell).filter((c) => !!c.gender)) !== undefined;
   isNoun = (i: number) => this.read(this.words[i].word).some(({ cell }) => cell.kind === 'noun');
   slice = (from: number, to: number) => `*${this.words.slice(from, to + 1).map((t) => t.text.toLowerCase() === t.word && !/^\p{Lu}/u.test(t.text) ? t.text : from === 0 && t === this.words[0] ? t.text.toLowerCase() : t.text).join(' ')}*`;
 
@@ -283,6 +285,10 @@ function formReason(s: Sentence, i: number, given: string): Reason {
   const right = s.words[i].word;
   const [wantAll, gotAll] = [s.read(right).filter((r) => !r.cell.unsure), s.read(given)];
   const shared = unique(wantAll.map((r) => r.lemma)).filter((l) => gotAll.some((r) => r.lemma === l));
+  // "Pravi sebi važan": a verb with "se" takes only the short word.
+  if (right === 'se' && /^seb[ei]$|^sobom$/.test(given)) return { text: 'The verb goes with the short *se*.', cards: ['reflexive', 'se-types'] };
+  // "To je…", "To su…": it points at something and never changes.
+  if (/^(to|ovo|ono)$/.test(right) && gotAll.some((r) => r.lemma === { to: 'taj', ovo: 'ovaj', ono: 'onaj' }[right]) && /^(je|su|nije|nisu)$/.test(s.words[i + 1]?.word ?? '') && !s.words[i + 1].cut && !s.governor(i)) return { text: `In “${right === 'ovo' ? 'this is' : 'that is'}” the word is always *${right}*, whatever follows.`, cards: ['ovo-to-ono', 'gender'] };
   // A form that doesn't exist ("knjigi"): the reason for the right one still holds, if it is one word.
   const invented = !gotAll.length;
   let lemmas = invented ? unique(wantAll.map((r) => r.lemma)) : shared;
@@ -290,11 +296,13 @@ function formReason(s: Sentence, i: number, given: string): Reason {
   const kindOf = { noun: 'noun', adjective: 'adj', verb: 'verb' }[pos ?? ''];
   // Italija and the adjective italijski don't meet, but "mlada" is a noun and an adjective: the course says which.
   if (lemmas.length > 1 && kindOf) lemmas = lemmas.filter((l) => wantAll.some((r) => r.lemma === l && r.cell.kind === kindOf));
+  // "Volim te", not "those": you.
+  if (lemmas.length === 2 && lemmas.includes('ti') && lemmas.includes('taj') && /\byou(r|rs)?\b/.test(s.english) && !s.isModifierOf(i)) lemmas = ['ti'];
   // Velik and veliki are one word with two entries.
   const twins = lemmas.length > 1 && lemmas.every((l) => l.replace(/i$/, '') === lemmas[0].replace(/i$/, ''));
   if (lemmas.length !== 1 && !twins) return null;
   // "Taksi" is a word of its own here, not a form of "taksa".
-  if (pos && !twins && !PERSON[lemmas[0]] && !lemmas.includes(right) && wantAll.some((r) => r.lemma === right)) return null;
+  if (pos && !twins && !PERSON[lemmas[0]] && lemmas[0] !== 'biti' && !lemmas.includes(right) && wantAll.some((r) => r.lemma === right)) return null;
   if (given === 'svoj' && lemmas[0] !== 'svoj') return null;
   // "te" (you) is no form of "taj", "oko" (around) no eye, "uže" (rope) not narrower.
   if (wantAll.some((r) => PERSON[r.lemma]) && !PERSON[lemmas[0]]) return null;
@@ -302,6 +310,7 @@ function formReason(s: Sentence, i: number, given: string): Reason {
   if (right === 'kući' && /\bhome\b/.test(s.english) && !s.governor(i)) return { text: '*Kući* means “(to) home”. It stands alone, without a preposition.', cards: [] };
   // "Vozi oprezno": how, not what kind.
   if (pos === 'adverb' && /[^n]o$|[^aeiou]no$/.test(right) && !NOT_HOW.test(right) && allAdjective(gotAll, lemmas[0]) && !gotAll.some((r) => r.cell.gender === 'n' && r.cell.num === 'sg' && r.cell.case === 'nom')) return { text: `How something is or is done: the form in *-o*, *${right}*.`, cards: ['adjectives'] };
+  if (pos === 'adverb' && gotAll.length && gotAll.every((r) => r.cell.degree === 'comp') && !wantAll.some((r) => r.cell.degree)) return { text: `Nothing is compared here: plain *${right}*.`, cards: ['comparative', 'adjectives'] };
   if (pos && !/^(noun|adjective|verb|pronoun|numeral)$/.test(pos)) return null;
   let want = wantAll.filter((r) => lemmas.includes(r.lemma)).map((r) => r.cell);
   const got = gotAll.filter((r) => lemmas.includes(r.lemma)).map((r) => r.cell);
@@ -316,7 +325,7 @@ function formReason(s: Sentence, i: number, given: string): Reason {
   const kinds = unique(want.map((c) => c.kind));
   if (kinds.length !== 1) return null;
   // "Drugom" of a friend, or second? After "sa" with nothing behind it, the friend.
-  if (!kindOf && kinds[0] !== 'adj' && unique(s.read(right).map((x) => x.cell.kind)).length > 1 && !(kinds[0] === 'noun' && s.governor(i)?.at === i - 1 && (i === s.words.length - 1 || s.words[i + 1].cut))) return null;
+  if (!kindOf && kinds[0] !== 'adj' && lemmas[0] !== 'biti' && unique(s.read(right).map((x) => x.cell.kind)).length > 1 && !(kinds[0] === 'noun' && s.governor(i)?.at === i - 1 && (i === s.words.length - 1 || s.words[i + 1].cut))) return null;
   // "dugu kosu": long, not a debt.
   if (kinds[0] === 'noun' && s.isModifier(i) && s.headOf(i, s.read(right).map((x) => x.cell).filter((c) => c.kind === 'adj')) !== undefined) return null;
   // "moja rođaka": the word before it rules out the reading "of the cousin (a man)".
@@ -325,8 +334,8 @@ function formReason(s: Sentence, i: number, given: string): Reason {
     want = want.filter((c) => before.some((b) => (b.kind === 'adj' || b.kind === 'pron' || b.tense === 'pass') && b.gender && agree(b, c)));
     if (!want.length) return null;
   }
-  if (kinds[0] === 'verb' && !want.some((c) => c.tense === 'pass')) return i > 0 && PREPOSITIONS[s.words[i - 1].word] ? null : verbReason(s, i, given, lemmas[0], want, got);
-  return nominalReason(s, i, given, lemmas[0], want, got);
+  if (kinds[0] === 'verb' && !want.some((c) => c.tense === 'pass')) return i > 0 && PREPOSITIONS[s.words[i - 1].word] ? null : (verbReason(s, i, given, lemmas[0], want, got) ?? otherVerbReason(s, i, given, lemmas[0], want, got));
+  return nominalReason(s, i, given, lemmas[0], want, got) ?? strangeReason(s, i, given, lemmas[0], want, got);
 }
 
 // ---------- Verbs ----------
@@ -443,7 +452,70 @@ function agreement(s: Sentence, i: number, given: string, want: readonly Cell[],
   return null;
 }
 
+/** Nothing is sure about the right form, but what the learner's form says is. */
+function otherVerbReason(s: Sentence, i: number, given: string, lemma: string, want: readonly Cell[], gotAll: readonly Cell[]): Reason {
+  const right = s.words[i].word;
+  // "Ide" was once a past too; nobody means that.
+  const got = gotAll.some((c) => c.tense === 'aor') && gotAll.some((c) => c.tense !== 'aor') ? gotAll.filter((c) => c.tense !== 'aor') : gotAll;
+  if (!got.length || got.some((c) => c.unsure) || !want.every((c) => c.tense === 'pres' || c.tense === 'imp')) return null;
+  // "Zvao sam je": her.
+  if (right === 'je' && s.words.some((t) => /^(sam|si|smo|ste|su|ću|ćeš|ćemo|ćete)$/.test(t.word))) return null;
+  if (got.length < gotAll.length) {
+    const r = verbReason(s, i, given, lemma, want, got);
+    if (r) return r;
+  }
+  const all = (t: Cell['tense']) => got.every((c) => c.tense === t);
+  if (all('inf') && got.every((c) => c.person)) return { text: `*${cap(given)}* is the future, “will”; here it is *${right}*.`, cards: ['short-future', 'future', 'weather-future'] };
+  if (all('fut') && !s.words.slice(0, i).some((t) => /^(da|kad|kada|ako|dok|čim|što|god)$/.test(t.word))) return { text: `*${cap(given)}* is for “if” and “when” (*ako ${given}*, *kad ${given}*); here it is *${right}*.`, cards: ['future-two'] };
+  if (all('cond')) return { text: `*${cap(given)}* is “would”; here it is *${right}*.`, cards: ['conditional', 'could-wanted'] };
+  if (all('pass')) return { text: `*${cap(given)}* describes what is or was done to something; for who does it, the verb is *${right}*.`, cards: ['passive-past'] };
+  const persons = unique(got.map(who));
+  if (all('pres') && persons.length === 1 && WHO[persons[0]] && !want.some((c) => who(c) === persons[0])) return { text: `*${cap(given)}* goes with ${WHO[persons[0]]}; here it is *${right}*.`, cards: lemma === 'biti' ? ['biti-full', 'biti-short'] : ['present-groups', 'im-verbs'] };
+  return null;
+}
+
 // ---------- Nouns, adjectives, pronouns ----------
+
+/** What a form is for, when it can be one case only. */
+function useOf(got: readonly Cell[]): { text: string; cards: string[] } | null {
+  const cases = unique(got.map((c) => c.case));
+  if (cases.length === 1) {
+    if (cases[0] === 'ins') return { text: 'the instrumental (“with”, “by”)', cards: ['instrumental'] };
+    if (cases[0] === 'dat') return { text: 'the dative (“to”, “for”), used after *u* and *na* for “in” too', cards: ['dative', 'locative'] };
+    if (cases[0] === 'gen') return { text: 'the genitive (“of”)', cards: ['genitive-qty'] };
+    if (cases[0] === 'voc') return { text: 'the vocative, for calling somebody', cards: ['vocative'] };
+  }
+  // Prijateljima: to, in or with several.
+  if (cases.length === 2 && cases.includes('dat') && cases.includes('ins') && got.every((c) => c.num === 'pl')) return { text: 'the plural for “to”, “in” and “with”', cards: ['plural-cases'] };
+  return null;
+}
+
+/** A form that only a preposition, an amount or another verb would ask for, and there is none: "Tražim stolom". */
+function strangeReason(s: Sentence, i: number, given: string, lemma: string, wantAll: readonly Cell[], got: readonly Cell[]): Reason {
+  const right = s.words[i].word;
+  const kind = wantAll[0].kind;
+  if (!got.length || got.some((c) => c.unsure || c.kind !== kind) || s.governor(i)) return null;
+  if (s.words.slice(0, i).some((t, j) => PREPOSITIONS[t.word] && s.headOf(j, s.read(s.words[j + 1].word).map((r) => r.cell)) === undefined && !s.isNoun(j + 1))) return null;
+  const want = without(wantAll);
+  if (kind === 'pron' && PERSON[lemma]) {
+    // Ja, on, oni can only be who does it; mi and ti are "to me", "to you" as well.
+    if (!/^(ja|on|ona|oni|one)$/.test(right) || !want.every((c) => c.case === 'nom') || got.some((c) => c.case === 'nom')) return null;
+    return { text: `*${cap(right)}* is who the sentence is about; *${given}* is for ${got.every((c) => c.case === 'dat') ? `“to ${PERSON[lemma]}”` : got.every((c) => c.case === 'ins') ? `“with ${PERSON[lemma]}”` : `“${PERSON[lemma]}”`}.`, cards: ['pronoun-forms', 'dative-pron'] };
+  }
+  // What something is like: "Supa je bljutava".
+  const near = s.words.slice(Math.max(0, i - 3), i + 3).some((t) => /^(sam|si|je|smo|ste|su|nisam|nisi|nije|nismo|niste|nisu)$/.test(t.word));
+  // Not "dobro osvetljen": there it says how.
+  if (kind === 'adj') return near && !(right.endsWith('o') && s.words[i + 1] && !s.words[i + 1].cut && s.isModifier(i + 1)) && !s.mainVerb && s.headOf(i, wantAll) === undefined && want.some((c) => c.case === 'nom') && got.every((c) => c.case !== 'nom') ? { text: `What something *is* like stays in the basic case, the nominative: *${right}*.`, cards: ['adjectives', 'umoran-umorna'] } : null;
+  if (kind !== 'noun' && !/^(ko|šta|što|neko|nešto|niko|ništa|svako)$/.test(lemma)) return null;
+  if (!want.every((c) => c.case === 'nom' || c.case === 'acc') || got.some((c) => want.some((w) => w.case === c.case && w.num === c.num))) return null;
+  // "Kupujem hleba", "Sipaj čorbe": some bread, some soup. With an object the genitive may be meant.
+  if (s.mainVerb && got.some((c) => c.case === 'gen') && want.some((c) => c.case === 'acc')) return null;
+  const use = useOf(got);
+  if (use) return { text: `*${cap(given)}* is ${use.text}. Nothing here asks for it: *${right}*.`, cards: [...use.cards, 'case-table'] };
+  // Jakne: several, or "of a jacket".
+  if (kind === 'noun' && !GROUPS.has(lemma) && want.every((c) => c.num === 'sg') && without(got).every((c) => c.num === 'pl' || c.case === 'gen') && got.some((c) => c.num === 'pl')) return { text: `*${cap(given)}* is the plural, or the genitive (“of”). Here it is one and no “of”: *${right}*.`, cards: ['plural', 'genitive-qty', 'case-table'] };
+  return null;
+}
 
 function nominalReason(s: Sentence, i: number, given: string, lemma: string, wantAll: readonly Cell[], gotAll: readonly Cell[]): Reason {
   const right = s.words[i].word;

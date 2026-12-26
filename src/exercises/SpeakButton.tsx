@@ -1,3 +1,4 @@
+import type { NeuralVoice } from '../audio/clipKey.ts';
 import { speakFailureMessage, speakNow, type SpeakOptions } from '../audio/voices.ts';
 import { Icon } from '../ui/Icon.tsx';
 import { toast } from '../ui/toast.tsx';
@@ -11,18 +12,18 @@ export function say(text: string, opts?: SpeakOptions): void {
 interface SpeakButtonProps {
   text: string;
   small?: boolean;
-  gender?: 'f' | 'm';
+  voice?: NeuralVoice;
   slow?: boolean;
   big?: boolean;
 }
 
-export function SpeakButton({ text, small = false, gender, slow = false, big = false }: SpeakButtonProps) {
+export function SpeakButton({ text, small = false, voice, slow = false, big = false }: SpeakButtonProps) {
   const size = big ? (slow ? 34 : 48) : small ? 20 : 26;
   return (
     <button
       className={`icon-btn speak-btn${small ? ' small' : ''}${big ? ' big' : ''}${slow ? ' slow' : ''}`}
       aria-label={slow ? 'Listen slowly' : 'Listen'}
-      onClick={() => say(text, { gender, slow })}
+      onClick={() => say(text, { voice, slow })}
     >
       <Icon name={slow ? 'snail' : 'speaker'} size={size} />
     </button>

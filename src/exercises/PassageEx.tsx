@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
 import type { PassageEx as Passage } from '../content/schema.ts';
 import { Avatar } from '../ui/Avatar.tsx';
-import { useCharacter } from '../ui/CourseContext.tsx';
+import { useCharacter, useCourse } from '../ui/CourseContext.tsx';
 import { GlossText } from '../ui/GlossText.tsx';
 import { Icon } from '../ui/Icon.tsx';
 import { lookOf } from '../ui/looks.ts';
-import { narratorVoice, PassagePlayer } from './PassagePlayer.tsx';
+import { PassagePlayer, voiceOf } from './PassagePlayer.tsx';
 import { SpeakButton } from './SpeakButton.tsx';
 
 /** What to know before listening, and the player. The text comes only after it has been heard. */
@@ -102,9 +102,9 @@ function Line({ line, on, before, name }: { line: Passage['lines'][number]; on: 
 }
 
 function LineButton({ line }: { line: Passage['lines'][number] }) {
-  return line.speaker ? <SpeakerButton id={line.speaker} text={line.text} /> : <SpeakButton text={line.text} small gender={narratorVoice()} />;
+  const course = useCourse();
+  return <SpeakButton text={line.text} small voice={voiceOf(course, line.speaker)} />;
 }
-const SpeakerButton = ({ id, text }: { id: string; text: string }) => <SpeakButton text={text} small gender={useCharacter(id).gender} />;
 
 function Speaker({ id, name }: { id: string; name?: string }) {
   const who = useCharacter(id);

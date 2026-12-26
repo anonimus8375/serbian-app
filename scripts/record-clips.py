@@ -11,7 +11,7 @@ import sys
 
 import edge_tts
 
-AT_ONCE = 6
+AT_ONCE = int(os.environ.get("AT_ONCE", 6))
 ATTEMPTS = 4
 MIN_BYTES = 1000
 

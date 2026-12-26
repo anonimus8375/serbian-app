@@ -3,7 +3,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { womanSpeaks } from '../src/audio/texts.ts';
 import { taughtUpTo } from '../src/content/course.ts';
 import { practiceExercise } from '../src/content/practice.ts';
 import { taughtTexts } from '../src/content/texts.ts';
@@ -128,11 +127,6 @@ describe('the sentences', () => {
     expect(back.size).toBeGreaterThan(2000);
   });
 
-  it('are read by a woman when a woman speaks', () => {
-    expect(womanSpeaks('Izgubila sam kontakt sa njim posle škole.')).toBe(true);
-    expect(womanSpeaks('Mesila bih hleb svakog jutra.')).toBe(true);
-    for (const s of ['Prodao sam kola.', 'Umio sam se, voda je bila hladna!', 'Porcija je bila mala, još sam gladan.', 'Dok sam popravljao auto, stigla je kiša.']) expect(womanSpeaks(s)).toBe(false);
-  });
 });
 
 describe('judging a free answer', () => {

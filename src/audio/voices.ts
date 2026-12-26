@@ -17,8 +17,9 @@
 import { getSettings, saveSettings } from '../settings.ts';
 import { clipFor, loadClips, playClip, stopClip, type NeuralVoice } from './clips.ts';
 
-/** Prefix for the recorded voices in the voice setting ("neural:sophie"). */
-export const NEURAL_PREFIX = 'neural:';
+/** The recorded voice in the voice setting. "neural:nicholas", from when he could be chosen, means her too. */
+export const RECORDED = 'neural:sophie';
+const isRecordedVoice = (uri: string | undefined) => !uri || uri.startsWith('neural:');
 
 export interface VoiceLike {
   lang: string;
@@ -87,22 +88,16 @@ function refreshVoice(): void {
 }
 
 /**
- * Uses the given voice from now on (stored in settings): "neural:sophie" or
- * "neural:nicholas" for the recorded voices, a device voiceURI, or undefined for the
- * default (Nicholas, with the best device voice for phrases that have no recording).
+ * Uses the given voice from now on (stored in settings): RECORDED for the recorded
+ * voice (the default), or a device voiceURI.
  */
 export function chooseVoice(voiceURI: string | undefined): void {
   saveSettings({ voiceURI });
   refreshVoice();
 }
 
-/** The recorded voice in use, or undefined when the learner picked a device voice. */
-export function chosenNeuralVoice(): NeuralVoice | undefined {
-  const chosen = getSettings().voiceURI;
-  if (!chosen) return 'nicholas';
-  if (chosen.startsWith(NEURAL_PREFIX)) return chosen.slice(NEURAL_PREFIX.length) as NeuralVoice;
-  return undefined;
-}
+/** False when the learner picked a device voice. */
+export const usesRecordings = (): boolean => isRecordedVoice(getSettings().voiceURI);
 
 /** Call once at start-up: voices load asynchronously on most browsers. */
 export function initSpeech(): void {
@@ -151,24 +146,21 @@ export type SpeakResult = 'ok' | 'no-voice' | 'unsupported';
  */
 export interface SpeakOptions {
   slow?: boolean;
-  /** Who says it: a woman's line is read by Sophie, a man's by Nicholas. */
-  gender?: 'f' | 'm';
+  /** Sophie, unless the learner asked for Nicholas in a longer text. */
+  voice?: NeuralVoice;
   /** Said to the end: for a text read line by line. */
   onEnd?: () => void;
   /** Cut off by something else. */
   onCut?: () => void;
 }
 
-/** Is there a recording of this phrase in the chosen voice? True too when the device voice reads everything. */
+/** Is there a recording of this phrase? True too when the device voice reads everything. */
 export function isRecorded(text: string): boolean {
-  const chosen = chosenNeuralVoice();
-  return !chosen || !!clipFor(text, chosen);
+  return !usesRecordings() || !!clipFor(text);
 }
 
 export function speakNow(text: string, opts: SpeakOptions = {}): SpeakResult {
-  const chosen = chosenNeuralVoice();
-  const neural = chosen && opts.gender ? (opts.gender === 'f' ? 'sophie' : 'nicholas') : chosen;
-  const clip = neural && clipFor(text, neural);
+  const clip = usesRecordings() ? clipFor(text, opts.voice) : undefined;
   if (clip) {
     const s = synth();
     if (s && (s.speaking || s.pending)) s.cancel();

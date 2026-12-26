@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { prefetchClips, type NeuralVoice } from '../audio/clips.ts';
+import { prefetchClips } from '../audio/clips.ts';
 import { sfx } from '../audio/sfx.ts';
-import { chosenNeuralVoice } from '../audio/voices.ts';
+import { usesRecordings } from '../audio/voices.ts';
 import { written } from '../content/names.ts';
 import { glossaryUpTo, taughtUpTo } from '../content/course.ts';
 import type { Exercise, GrammarCard } from '../content/schema.ts';
@@ -11,12 +11,13 @@ import { evaluate, hasSingleAnswer, type Feedback } from '../engine/evaluate.ts'
 import { combine, evidence, type Outcome } from '../engine/evidence.ts';
 import { glossKey, keysIn } from '../engine/gloss.ts';
 import { isOpen, judge } from '../engine/practice.ts';
-import { goldRounds, requiredRounds } from '../engine/rounds.ts';
+import { ACED, goldRounds, quickRound, requiredRounds } from '../engine/rounds.ts';
 import { itemsIn, PASS_ACCURACY, reviewable, sessionXp, unitsToSkip, type Session, type SessionStep } from '../engine/session.ts';
 import { AspectEx } from '../exercises/AspectEx.tsx';
 import { ChoiceEx } from '../exercises/ChoiceEx.tsx';
 import { ConversationEx } from '../exercises/ConversationEx.tsx';
 import { DialogueEx } from '../exercises/DialogueEx.tsx';
+import { ChatLine } from '../exercises/ChatLine.tsx';
 import { FillEx } from '../exercises/FillEx.tsx';
 import { ListenEx } from '../exercises/ListenEx.tsx';
 import { MatchEx } from '../exercises/MatchEx.tsx';
@@ -101,6 +102,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const shown = useRef(new Map<string, Recall>());
   const help = useRef({ words: new Set<string>(), hint: false });
   const [looked, setLooked] = useState(false);
+  /** Anything looked up before an answer, in the whole session. */
+  const aided = useRef(false);
 
   // Hints: what is taught up to this unit (lessons) or everything reached (reviews).
   const gloss = useMemo(() => {
@@ -135,20 +138,17 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
 
   // Download the session's recorded audio up front: instant playback, offline too.
   useEffect(() => {
-    const chosen = chosenNeuralVoice();
-    if (!chosen) return;
-    const byVoice = new Map<NeuralVoice, string[]>();
-    const add = (v: NeuralVoice, t: string) => byVoice.set(v, [...(byVoice.get(v) ?? []), t]);
+    if (!usesRecordings()) return;
+    const texts = new Set<string>();
     for (const s of session.steps) {
       const cue = s.practice?.line;
       // The options of a question on a text are not read out.
-      for (const line of [...(s.passage && s.ex.type === 'choice' ? [] : spokenLines(s.ex)), ...(cue ? [{ text: cue, speaker: s.practice?.speaker }] : [])]) {
-        const g = line.speaker ? course.characters[line.speaker]?.gender : undefined;
-        add(g === 'f' ? 'sophie' : g === 'm' ? 'nicholas' : chosen, line.text);
-        keysIn(line.text, (k) => k in gloss).forEach((k) => add(chosen, k));
+      for (const text of [...(s.answers ? [s.answers.line] : []), ...(s.passage && s.ex.type === 'choice' ? [] : spokenLines(s.ex).map((l) => l.text)), ...(cue ? [cue] : [])]) {
+        texts.add(text);
+        keysIn(text, (k) => k in gloss).forEach((k) => texts.add(k));
       }
     }
-    byVoice.forEach((texts, v) => prefetchClips(texts, v));
+    prefetchClips([...texts]);
   }, [session, course, gloss]);
 
   // A grammar card opens the first time its pattern appears in a lesson.
@@ -172,6 +172,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     if (first.has(s.key)) return;
     const correct = outcome.feedback.unsure ? null : outcome.feedback.correct;
     setFirst((m) => new Map(m).set(s.key, correct));
+    if (scored(s) && (help.current.hint || help.current.words.size)) aided.current = true;
     const { cards } = getProgress();
     const items = evidence(course, s, outcome, help.current, (id) => cards[id]?.lapses ?? 0);
     for (const { id, how } of items) shown.current.set(id, combine(shown.current.get(id), how));
@@ -250,7 +251,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
       const lessonId = session.lesson.id;
       xp = sessionXp('lesson', { perfect, repeat: (progress.lessons[lessonId]?.times ?? 0) >= goldRounds(session.lesson) });
       const results: ItemResult[] = [...shown.current].map(([id, how]) => ({ id, how }));
-      updateProgress((p, today) => finishLesson(p, { lessonId, xp, accuracy, items: results }, today));
+      const aced = session.round === 1 && accuracy >= ACED && !aided.current;
+      updateProgress((p, today) => finishLesson(p, { lessonId, xp, accuracy, items: results, aced }, today));
     } else if (session.cyrillicId) {
       const lessonId = session.cyrillicId;
       xp = sessionXp('cyrillic', { perfect, repeat: !!progress.lessons[lessonId] });
@@ -362,7 +364,9 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
       (kind === 'unit-review' || kind === 'test-out' || kind === 'checkpoint') && !passed
         ? `You need ${PASS_ACCURACY}% right at the first try. Practise a little and try again.`
         : moreRounds
-          ? `Round ${session.round} of ${required}. Next: the same words, from memory.`
+          ? session.lesson && quickRound(getProgress(), session.lesson)
+            ? 'Right without help! Round two is a short one, all from memory.'
+            : `Round ${session.round} of ${required}. Next: the same words, from memory.`
           : perfect
           ? 'No mistakes. Bravo!'
           : kind === 'text'
@@ -414,7 +418,6 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     onAnswer: setAnswer,
     onSubmit: check,
     onComplete: complete,
-    voice: step.voice,
     compare: session.kind === 'sounds',
     quiet: !!step.passage,
     onHint: () => {
@@ -442,7 +445,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
         </header>
 
         <main key={step.key + pos} className={`lesson-body${step.cyrillic?.handwritten ? ' handwritten' : ''}`} data-step={step.key}>
-          <h2 className="instruction">{ex.instruction ?? (ex.type === 'passage' ? (step.passage?.show === 'text' ? 'Now read it' : readable ? 'Read it' : 'Listen first') : undefined) ?? (step.practice?.speaker ? `Answer ${course.characters[step.practice.speaker].name}` : undefined) ?? defaultInstruction(ex, course.characters[speakerOf(ex) ?? '']?.name)}</h2>
+          <h2 className="instruction">{ex.instruction ?? (ex.type === 'passage' ? (step.passage?.show === 'text' ? 'Now read it' : readable ? 'Read it' : 'Listen first') : undefined) ?? (step.practice?.speaker ? `Answer ${course.characters[step.practice.speaker].name}` : step.answers ? `Complete your reply to ${course.characters[step.answers.speaker].name}` : undefined) ?? defaultInstruction(ex, course.characters[speakerOf(ex) ?? '']?.name)}</h2>
           {step.practice && (
             <p className="new-tag recycled-tag">
               <span>↻ Older words</span>
@@ -474,6 +477,11 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
             ) : (
               <PassageIntro text={ex} onHeard={read} onSkip={() => setReadable(true)} />
             )
+          ) : step.answers && ex.type === 'fill' ? (
+            <>
+              <ChatLine speaker={step.answers.speaker} text={step.answers.line} translation={step.answers.translation} />
+              <FillEx ex={ex} {...props} />
+            </>
           ) : step.meet && ex.type === 'match' ? <MeetEx ex={ex} {...props} /> : step.practice && ex.type === 'type' ? <TypeEx ex={ex} {...props} cue={step.practice} /> : renderExercise(ex, props, () => {
             const found = ex.grammar ? course.grammar.get(ex.grammar) : undefined;
             if (found) setCard(found.card);
@@ -684,7 +692,6 @@ type RenderProps = {
   onSubmit: () => void;
   onComplete: (correct: boolean, missed?: string[]) => void;
   onHint: () => void;
-  voice?: 'f' | 'm';
   /** Similar words: hear both after answering. */
   compare?: boolean;
   /** Options are not read out. */

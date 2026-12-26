@@ -327,7 +327,7 @@ function judgeOrder(given: string[], model: string[], hosted: boolean, ctx: Serb
   // And only one of them has moved: two moves make sentences nobody says.
   const g = withoutClitics(given);
   const m = withoutClitics(model);
-  if (!oneMove(g, m, ctx)) return 'unsure';
+  if (!oneMove(g, m, ctx) && !(start === 0 && mirrored(g, m, ctx))) return 'unsure';
   // "Nisam probao", never "probao nisam"; "neću moći", never "moći neću".
   const no = g.findIndex((w) => /^(ni(sam|si|je|smo|ste|su)|neć\p{L}+|nemoj|nemojte)$/u.test(w));
   if (g.slice(0, Math.max(no, 0)).some((w) => /(ao|eo|io|uo|la|li|lo|ti|ći)$/.test(w) && !/noun|adjective|adverb/.test(ctx.pos(w) ?? ''))) return 'unsure';
@@ -346,6 +346,27 @@ function oneMove(given: string[], model: string[], ctx: SerbianContext): boolean
       for (let k = j + 1; k <= n; k++) {
         if (cut(k) && given.join(' ') === [...model.slice(0, i), ...model.slice(j, k), ...model.slice(i, j), ...model.slice(k)].join(' ')) return true;
       }
+    }
+  }
+  return false;
+}
+
+const TIME = set('danas sutra večeras juče sinoć jutros noćas prekjuče prekosutra letos ujutru uveče popodne sad uvek često ponekad obično');
+
+/**
+ * "Večeras idem u bioskop" and "U bioskop idem večeras": when something happens and one other
+ * phrase change places around the verb. What comes last is then what matters most, and both are said.
+ */
+function mirrored(given: string[], model: string[], ctx: SerbianContext): boolean {
+  const n = model.length;
+  if (given.length !== n) return false;
+  const time = (p: string[]) => p.length === 1 && TIME.has(p[0]);
+  const phrase = (p: string[]) => onePhrase(p, model, ctx) && (PREPOSITIONS.has(p[0]) || DETERMINERS.has(p[0]) || /^(noun|adjective)$/.test(ctx.pos(p[0]) ?? ''));
+  const verb = (p: string[]) => p.length === (p[0] === 'ne' ? 2 : 1) && (ctx.pos(p.at(-1)!) === 'verb' || VERBS.test(p.at(-1)!));
+  for (let i = 1; i < n - 1; i++) {
+    for (let j = i + 1; j < n; j++) {
+      const [a, v, b] = [model.slice(0, i), model.slice(i, j), model.slice(j)];
+      if (given.join(' ') === [...b, ...v, ...a].join(' ') && verb(v) && ((time(a) && phrase(b)) || (time(b) && phrase(a)))) return true;
     }
   }
   return false;
@@ -574,6 +595,7 @@ export function matchSerbian(input: string, accepted: readonly string[], prompt:
 
 /** Adjectives heard after their noun as well: "dan ceo", "nedelje prošle". */
 const EITHER_SIDE = set('ceo sledeći prošli dragi mili');
+const MONTH = /^(januar|februar|mart|april|maj|jun|jul|avgust|septemb|oktob|novemb|decemb)/;
 const BE = /^(je|su|sam|si|smo|ste|nije|nisu|nisam|nisi|nismo|niste|bi\p{L}*)$/u;
 
 /** The same words, but an adjective of the course's sentence comes right after the noun it belongs to. */
@@ -582,11 +604,15 @@ function turnedRound(given: string[], accepted: string, all: readonly string[], 
   if (!sameWords(given.map(foldDiacritics), model.map(foldDiacritics))) return false;
   // "Da li je gotova večera?" can be turned round: there the adjective says something about the noun.
   const past = model.some((w) => readings(w, ctx).some((r) => r.cell.tense === 'past' && r.lemma !== 'biti'));
-  if (!past && model.some((w) => BE.test(w)) && !/^(to|ovo|ono|ja|ti|on|ona|mi|vi|oni|one)$/.test(model[0])) return false;
+  const is = past || /^(to|ovo|ono|ja|ti|on|ona|mi|vi|oni|one)$/.test(model[0]) ? -1 : model.findIndex((w) => BE.test(w));
+  // "Taj pas je pravi đavo": who it is about comes before the verb, so what follows is one phrase.
+  const known = is > 0 && given.slice(0, is + 1).join(' ') === model.slice(0, is + 1).join(' ') && model.slice(0, is).some((w, i) => !PREPOSITIONS.has(model[i - 1]) && readings(w, ctx).some((r) => r.cell.kind === 'noun' && r.cell.case === 'nom'));
+  if (is >= 0 && !known) return false;
   const has = (sentence: string, pair: string) => ` ${foldDiacritics(sentence)} `.includes(` ${foldDiacritics(pair)} `);
   return model.some((a, i) => {
     const noun = model[i + 1];
-    if (!noun || DETERMINERS.has(a) || !has(given.join(' '), `${noun} ${a}`) || all.some((m) => has(normalize(m), `${noun} ${a}`))) return false;
+    // "Januara sedmog" is said of dates.
+    if (!noun || i < is || MONTH.test(noun) || DETERMINERS.has(a) || !has(given.join(' '), `${noun} ${a}`) || all.some((m) => has(normalize(m), `${noun} ${a}`))) return false;
     const nouns = readings(noun, ctx).filter((r) => r.cell.kind === 'noun');
     return readings(a, ctx).some((r) => r.cell.kind === 'adj' && !EITHER_SIDE.has(r.lemma) && nouns.some((n) => n.cell.case === r.cell.case && n.cell.num === r.cell.num && n.cell.gender === r.cell.gender));
   });

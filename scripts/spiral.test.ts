@@ -120,7 +120,7 @@ describe('look-backs', () => {
     const unit = course.units.find((u) => u.id === 'a2-10')!;
     const lesson = unit.lessons.find((l) => l.id === host)!;
     const before = course.units.slice(0, unitNumber.get('a2-10')! + 1).flatMap((u) => u.lessons).reduce((p, l) => progressAt(l.id, 1, p), emptyProgress(D));
-    const wanted = returningIn(course, host).map((r) => r.back.card).sort();
+    const wanted = returningIn(course, host).map((r) => r.back.card!).sort();
     const steps = roundSession(course, unit, lesson, before, D, seeded(1)).steps;
     expect(steps.flatMap((s) => s.lookback ?? []).sort()).toEqual(wanted);
     for (const s of steps.filter((x) => x.lookback)) expect(s.targets).toContain(grammarItem(s.lookback!));

@@ -544,10 +544,35 @@ Every sentence to write (5,540) was graded again with right and wrong versions o
 - **An adjective after its noun stays "Maybe right"** for *ceo, prošli, sledeći, dragi, mili*, for possessives (*mama moja*) and in most sentences with *je*,
   where it may be said about the noun (*Da li je večera gotova?*).
 - ***Nov telefon* or *novi telefon*:** both are said. The one the course doesn't have is "Maybe right", but after *je* only *nov* is right.
-- **Still strict on purpose:** two phrases moved at once (*U bioskop idem večeras*) are "Maybe right"; *Imam nov auto* for *Imam nova kola* is wrong.
+- **Still strict on purpose** (changed the same day, see below): two phrases moved at once (*U bioskop idem večeras*) are "Maybe right"; *Imam nov auto* for *Imam nova kola* is wrong.
 - **Result:** the course's sentences are right in all 5,540 cases, also without accents and in Cyrillic. Of about 25,000 answers with one grammar mistake
   the ones accepted are good Serbian as well (*idete* for *ideš*, *imate hleb?* without *li*).
 - **Old progress:** a 60-day save made with the version before the overhaul was opened with this one. Every card, date, lesson and report was
   the same, and the copy of the original was identical byte for byte.
 - **A failed unit review or checkpoint gives no XP** (they gave 15 and 20, even for 0%), like a failed jump-ahead test. XP already earned
   stays, the day still counts for the streak, and the answers still count for the reviews. Daily reviews and lessons are unchanged.
+
+## Last polish: time, one voice, reasons, words left behind (26 December 2026)
+
+- **A short second round for a first round without mistakes.** 95% or more, with no hint and no word looked up before answering: round two then has
+  about 9 exercises, all written, instead of 15. It still counts as the second round. The mark `aced` is an optional field of the lesson's
+  record, so old saves are read as they are; lessons done before this change keep the full round.
+- **Second rounds are written.** Picking and matching went from about a quarter of the exercises to about 2%; what is typed from 64% to 87%. Words
+  are typed instead of picked; a dialogue becomes a reply with one word to write. Names and little words are never the gap.
+- **One voice: Sophie says everything.** In Nicholas's voice č/ć and đ/dž come out nearly the same, in hers they are clearly apart. No exercise
+  chooses a voice any more, and an old setting for Nicholas is read as Sophie. The price: men's lines are in a woman's voice too. Stories
+  show who is speaking and have a switch for Nicholas (narrator and men), off by default. His other clips are deleted, together with 546
+  clips nothing used; they are still in the git history.
+- **Grading, three cases left strict before:** *U bioskop idem večeras* is right (time and place may change places around the verb); *Imam nov auto*
+  is right for *Imam nova kola*, with everything that agrees with it, unless the sentence has a second verb or a pronoun for the car; an
+  adjective after its noun is wrong word order also with *je* when another noun is what the sentence is about (*taj pas je đavo pravi*).
+- **More mistakes explained:** two in three wrong forms get a reason, before about half. New are reasons that say what the learner's own form is for (the future,
+  another person, "with", "to", who it is about) where nothing in the sentence asks for it. Silence stays the rule where the
+  other form could be meant: *Kupujem hleba* ("some bread") has no reason. Found on the way: *vestama, stvarama, grudama*
+  (right: *vestima, stvarima, grudima*) and 15 nouns with a fleeting *a* (*članka, orkestra, komunizma*) were wrong in the forms table.
+- **Words no later unit used again** (1,622 with the count used here) come back a few units later in a sentence they already have
+  (`content/returns.json`, `scripts/returns-source.ts`): one in each second round, in the place of a random older sentence, and three in the unit
+  review. 87 new sentences, most in the last units, put two or three of them together. Left over are about 60, nearly
+  half of them words of the very last unit, which has nothing after it but the daily reviews.
+- **Rounds are no longer than before:** 15.4 exercises on average (15.9).
+- **How the new sentences were checked:** by the compiler and by rereading; no native speaker has read them. The Serbian is kept plain.

@@ -1,6 +1,6 @@
 // Rounds: every word lesson is taken more than once, like the rings around Duolingo's
-// lessons. Round 1 teaches; round 2 asks for the same words from memory, in harder
-// exercises; the last, optional round (gold) is all recall and typing.
+// lessons. Round 1 teaches; round 2 asks for the same words from memory, written; the last,
+// optional round (gold) has more of them. After a first round without mistakes or help, round 2 is a short one.
 //
 // Rounds are counted from `progress.lessons[id].times`, so saved progress stays valid.
 import type { Course } from '../content/course.ts';
@@ -19,6 +19,10 @@ export const requiredRounds = (lesson: Lesson): number => (lesson.kind === 'part
 
 /** One more round, optional, turns the lesson gold. */
 export const goldRounds = (lesson: Lesson): number => requiredRounds(lesson) + 1;
+
+/** First round this good (%), with nothing looked up: the second is a short one. */
+export const ACED = 95;
+export const quickRound = (progress: Progress, lesson: Lesson): boolean => lesson.kind === 'parts' && progress.lessons[lesson.id]?.times === 1 && !!progress.lessons[lesson.id].aced;
 
 /** Rounds done so far. A finished or skipped unit counts as having its required rounds. */
 export function roundsDone(progress: Progress, unit: Unit, lesson: Lesson): number {
@@ -100,17 +104,24 @@ function wordInfo(course: Course) {
 /** Short enough, and with a clear enough meaning, to be asked for by itself. */
 const canType = (w: WordInfo) => w.key.split(' ').length <= 3 && w.meaning.length <= 42 && !w.meaning.includes(' = ');
 
+/** Other words taught so far with this meaning, in the same form. */
+const sameMeaning = (course: Course, word: WordInfo) => [...new Set(word.parts.flatMap((p) => wordInfo(course).byPart.get(p) ?? []).filter((w) => w !== word && w.unit <= word.unit).map((w) => w.key))];
+
+/** Can this word be asked for by itself, in writing? */
+export const writable = (course: Course, key: string): boolean => {
+  const { list, at } = wordInfo(course);
+  return canType(list[at.get(key)!]);
+};
+
 /** An exercise on a single word: what it means, which word it is, or how to write it. */
 export function wordExercise(course: Course, key: string, task: WordTask, n: number, rng: Rng): Exercise {
-  const { list, at, byPart } = wordInfo(course);
+  const { list, at } = wordInfo(course);
   const word = list[at.get(key)!];
   const { meaning } = word;
   const base = { id: `word-${n}`, reviewed: true };
 
   if (task === 'type' && canType(word)) {
-    // Any word taught so far with this meaning, in the same form, is right.
-    const same = word.parts.flatMap((p) => byPart.get(p) ?? []).filter((w) => w !== word && w.unit <= word.unit);
-    return { ...base, type: 'type', direction: 'to-sr', prompt: meaning, accepted: [key, ...new Set(same.map((w) => w.key))].map(written), instruction: 'Write this in Serbian' };
+    return { ...base, type: 'type', direction: 'to-sr', prompt: meaning, accepted: [key, ...sameMeaning(course, word)].map(written), instruction: 'Write this in Serbian' };
   }
 
   // Wrong options: the words easily mixed up with it.
@@ -257,4 +268,41 @@ export function harder(ex: Exercise, wanted: Set<string>, has: (k: string) => bo
     default:
       return ex;
   }
+}
+
+/**
+ * The right reply of a conversation with a word to write, instead of picking the reply: the word
+ * that a wrong reply gets wrong, if there is one ("Dobar je" for "Dobra je"), and its meaning.
+ */
+export function replied(course: Course, ex: Extract<Exercise, { type: 'dialogue' }>, wanted: Set<string>, has: (k: string) => boolean, rng: Rng): Extract<Exercise, { type: 'fill' }> | null {
+  const { list, at } = wordInfo(course);
+  const pieces = segment(ex.options[ex.correct], has);
+  const words = (text: string) => new Set(keysIn(text, has).flatMap((k) => [k, ...k.split(' ')]));
+  const said = words(ex.options[ex.correct]);
+  // The wrong reply most like the right one.
+  const near = ex.options
+    .filter((_, i) => i !== ex.correct && !ex.alsoCorrect?.includes(i))
+    .map(words)
+    .map((w) => ({ w, shared: [...w].filter((k) => said.has(k)).length }))
+    .sort((a, b) => b.shared - a.shared)[0];
+  const usable = pieces.flatMap((p, i) => {
+    const word = p.key && p.key.length >= 3 ? list[at.get(p.key) ?? -1] : undefined;
+    // Not a name ("Marka" is also "brand"), nor the little words whose meaning is only a label.
+    const name = /^\p{Lu}/u.test(p.text) && (Object.values(course.characters).some((c) => c.name === p.text) || (i > 0 && !/[.!?…:]\s*$/.test(pieces[i - 1].text)));
+    return word && !name && canType(word) && !/short form|sister|\bname\b/.test(word.meaning) ? [{ p, word, score: (near?.shared && !near.w.has(word.key) ? 2 : 0) + (wanted.has(word.key) ? 1 : 0) }] : [];
+  });
+  const [best] = shuffle(usable, rng).sort((a, b) => b.score - a.score);
+  if (!best) return null;
+  const { p: target, word } = best;
+  return {
+    id: ex.id,
+    reviewed: ex.reviewed,
+    grammar: ex.grammar,
+    note: ex.note,
+    type: 'fill',
+    text: pieces.map((p) => (p === target ? GAP : p.text)).join(''),
+    translation: `Missing: “${word.meaning}”`,
+    accepted: [target.text, ...sameMeaning(course, word).map(written)],
+    hint: `Starts with “${target.text.slice(0, 1)}”, ${target.text.length} letters`,
+  };
 }

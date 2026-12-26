@@ -15,7 +15,7 @@ export interface Cell {
   gender?: Gender;
   person?: 1 | 2 | 3;
   /** Verbs. */
-  tense?: 'inf' | 'pres' | 'past' | 'imp' | 'pass' | 'aor' | 'adv';
+  tense?: 'inf' | 'pres' | 'past' | 'imp' | 'pass' | 'aor' | 'adv' | 'fut' | 'cond';
   /** Adjectives and pronouns before a living man or animal: vidim dobrog druga. */
   living?: boolean;
   degree?: 'comp' | 'sup';
@@ -81,7 +81,9 @@ function noun(lemma: string, o: Record<string, string>, out: Forms) {
   // Only plural: vrata, pantalone, leđa.
   if (o.only) {
     const stem = o.stem ?? lemma.slice(0, -1);
-    if (g === 'f') plural(lemma, o.gpl ?? `${stem}a`, `${stem}ama`, lemma);
+    // vesti, stvari, grudi
+    if (g === 'f' && /i$/.test(lemma)) plural(lemma, lemma, `${lemma}ma`, lemma);
+    else if (g === 'f') plural(lemma, o.gpl ?? `${stem}a`, `${stem}ama`, lemma);
     else if (g === 'n') plural(lemma, o.gpl ?? `${stem}a`, `${stem}ima`, lemma);
     else plural(lemma, o.gpl ?? `${o.stem ?? stem}a`, `${lemma}ma`, `${o.stem ?? stem}e`);
     return;

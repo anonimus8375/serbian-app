@@ -148,6 +148,8 @@ Only certainly right answers belong there: what the rules cannot judge counts ne
 
 - `content/forms.json`: how each word changes. Regular words need no line; `forms.txt` lists the exceptions (its top explains the format).
 - `content/tags.json`: which grammar cards each exercise uses. For scripts and tests only, not part of the app.
+- `content/returns.json`: words that no later unit uses again, and the sentence of their own unit that brings them back a few units later
+  (whole when it is short, otherwise with that word to write).
 - `content/spiral.json`: when each card comes back in later units, in which sentence, and which word is left out.
 
 **A new grammar card needs one line in `grammar-rules.txt`:** `card = pattern | pattern`, with `!` after the word to leave out, for example
@@ -201,8 +203,8 @@ q inference: Question? -> Right | Wrong | Wrong :: Why.
 dictate: A sentence of the text.
 ```
 
-- Each line is one paragraph, read by a speaker of `content/characters.json` or, with `text:`, by a narrator in either voice
-  (both are recorded). At most 70 words in one. `cast:` gives a voice another name in this text only.
+- Each line is one paragraph, read by a speaker of `content/characters.json` or, with `text:`, by a narrator. Sophie
+  reads everything; the narrator and the men are recorded with Nicholas as well, for who switches that on. At most 70 words in one. `cast:` gives a voice another name in this text only.
 - `questions: sr` puts questions and answers in Serbian (from B1-36 on); without it they are in English. The right answer comes first, the app
   mixes them. Kinds: `gist`, `detail`, `inference`, `tone`, `intent`. Four to six, at least one by ear (`ear`, these come first) and at
   least two of the last three kinds. The right answer should not stand out by its length.

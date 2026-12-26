@@ -1,14 +1,17 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { pauseClip, resumeClip, setClipSpeed } from '../audio/clips.ts';
-import { chosenNeuralVoice, speakFailureMessage, speakNow, stopSpeaking } from '../audio/voices.ts';
+import type { NeuralVoice } from '../audio/clipKey.ts';
+import { nicholasReads } from '../audio/texts.ts';
+import { speakFailureMessage, speakNow, stopSpeaking, usesRecordings } from '../audio/voices.ts';
+import type { Course } from '../content/course.ts';
 import type { PassageEx } from '../content/schema.ts';
 import { useCourse } from '../ui/CourseContext.tsx';
 import { Icon } from '../ui/Icon.tsx';
 import { toast } from '../ui/toast.tsx';
 
-/** The narrator's voice stays as chosen from one step, and one text, to the next. */
-let narrator: 'f' | 'm' | undefined;
-export const narratorVoice = (): 'f' | 'm' => narrator ?? (chosenNeuralVoice() === 'sophie' ? 'f' : 'm');
+/** Nicholas reads the men and the narrator: off until the learner asks, then kept from one text to the next. */
+let withNicholas = false;
+export const voiceOf = (course: Course, speaker?: string): NeuralVoice => (withNicholas && nicholasReads(course, speaker) ? 'nicholas' : 'sophie');
 
 interface Props {
   text: PassageEx;
@@ -18,15 +21,15 @@ interface Props {
   onLine?: (line: number | null) => void;
 }
 
-/** Plays a text line by line: pause, one line back, two speeds, and two voices where a narrator reads. */
+/** Plays a text line by line: pause, one line back, two speeds, and a second voice for the men and the narrator. */
 export function PassagePlayer({ text, onHeard, onLine }: Props) {
-  const { characters } = useCourse();
+  const course = useCourse();
   const [line, setLine] = useState(0);
   const [state, setState] = useState<'idle' | 'playing' | 'paused'>('idle');
   const [slow, setSlow] = useState(false);
-  const [voice, setVoice] = useState(narratorVoice);
+  const [second, setSecond] = useState(withNicholas);
   // Read when a line ends, long after the render that started it.
-  const now = useRef({ slow, voice, run: 0, reached: -1 });
+  const now = useRef({ slow, run: 0, reached: -1 });
   const told = useRef({ onHeard, onLine });
   useEffect(() => {
     told.current = { onHeard, onLine };
@@ -44,7 +47,7 @@ export function PassagePlayer({ text, onHeard, onLine }: Props) {
         told.current.onLine?.(i);
         const result = speakNow(words, {
           slow: now.current.slow,
-          gender: speaker ? characters[speaker]?.gender : now.current.voice,
+          voice: voiceOf(course, speaker),
           onEnd: () => {
             if (!mine()) return;
             // Heard only if nothing was skipped on the way.
@@ -69,7 +72,7 @@ export function PassagePlayer({ text, onHeard, onLine }: Props) {
       };
       at(from);
     },
-    [text, characters, last],
+    [text, course, last],
   );
 
   useEffect(
@@ -98,13 +101,13 @@ export function PassagePlayer({ text, onHeard, onLine }: Props) {
     setSlow(!slow);
   };
   const setReader = () => {
-    const next = voice === 'f' ? 'm' : 'f';
-    narrator = now.current.voice = next;
-    setVoice(next);
+    withNicholas = !second;
+    setSecond(!second);
     if (state === 'playing') play(line);
     else if (state === 'paused') now.current.run++, stopSpeaking();
   };
-  const twoVoices = !!chosenNeuralVoice() && text.lines.some((l) => !l.speaker);
+  const twoVoices = usesRecordings() && text.lines.some((l) => nicholasReads(course, l.speaker));
+  const speaker = text.lines[line].speaker;
 
   return (
     <div className="player">
@@ -117,6 +120,8 @@ export function PassagePlayer({ text, onHeard, onLine }: Props) {
             <li key={i} className={i < line || (i === line && state !== 'idle') ? 'on' : undefined} />
           ))}
         </ol>
+        {/* One voice reads them all, so say whose turn it is. */}
+        {text.lines.some((l) => l.speaker) && <p className="player-who">{state === 'idle' ? '\u00a0' : ((speaker && (text.cast?.[speaker] ?? course.characters[speaker]?.name)) || '\u00a0')}</p>}
         <div className="player-keys">
           <button aria-label="One line back" disabled={state === 'idle' && line === 0} onClick={() => play(Math.max(0, line - 1))}>
             <Icon name="back" size={20} />
@@ -125,8 +130,8 @@ export function PassagePlayer({ text, onHeard, onLine }: Props) {
             <Icon name="snail" size={20} /> {slow ? 'Slow' : 'Normal'}
           </button>
           {twoVoices && (
-            <button aria-label={`Voice: ${voice === 'f' ? 'Sophie' : 'Nicholas'}. Change`} onClick={setReader}>
-              <Icon name="user" size={20} /> {voice === 'f' ? 'Sophie' : 'Nicholas'}
+            <button aria-label="Nicholas reads the men and the narrator" aria-pressed={second} onClick={setReader}>
+              <Icon name="user" size={20} /> Nicholas
             </button>
           )}
         </div>

@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
 import { sfx } from '../audio/sfx.ts';
-import { useCharacter } from '../ui/CourseContext.tsx';
 import { GlossText } from '../ui/GlossText.tsx';
 import { RichText } from '../ui/GrammarCardView.tsx';
 import { Icon } from '../ui/Icon.tsx';
@@ -20,7 +19,6 @@ export function RoleplayEx({ ex, onComplete }: ExerciseProps<'roleplay'>) {
   const [mistakes, setMistakes] = useState(0);
   const [finished, setFinished] = useState(false);
   const end = useRef<HTMLDivElement>(null);
-  const me = useCharacter('you');
 
   const current = turns[turns.length - 1];
   const node = ex.nodes[current.node];
@@ -38,7 +36,7 @@ export function RoleplayEx({ ex, onComplete }: ExerciseProps<'roleplay'>) {
       return;
     }
     sfx.correct();
-    say(r.text, { gender: me.gender });
+    say(r.text);
     setWhy(null);
     const answered = [...turns.slice(0, -1), { ...current, reply: r.text }];
     if (r.next === null) {

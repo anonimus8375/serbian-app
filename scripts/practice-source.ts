@@ -127,7 +127,7 @@ export function compilePractice(files: ReadonlyMap<string, string>, input: Pract
       if (item.kind === 'reuse' && !carries) fail('brings no older word back');
       if (item.card && cardUnit.get(item.card) === n) host = Math.max(host, unit.lessons.findIndex((l) => l.exercises.some((e) => e.grammar === item.card)));
       if (!item.card) {
-        const card = cardsIn(item.sr[0]).filter((c) => cardUnit.get(c)! < n).sort((a, b) => uses(`card ${a}`) - uses(`card ${b}`))[0];
+        const card = cardsIn(item.sr[0]).filter((c) => cardUnit.get(c)! < n && !BY_CHANCE.has(c)).sort((a, b) => uses(`card ${a}`) - uses(`card ${b}`))[0];
         if (card) item.card = card;
       }
       const hosts = parts.filter((p) => p.at >= host);
@@ -142,6 +142,8 @@ export function compilePractice(files: ReadonlyMap<string, string>, input: Pract
   return out;
 }
 
+/** Cards found by a word that mostly means something else (sto: table, sunce: sun, any adjective): never chosen for a sentence. */
+const BY_CHANCE = new Set(['village', 'hundreds', 'endearments', 'text-tone']);
 const AUXILIARY = new Set(['biti', 'hteti']);
 /** Good Serbian that the course never uses. */
 const ALSO = new Set(['l', 'hajdemo']);

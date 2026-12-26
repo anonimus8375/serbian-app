@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react';
-import { hasClips, loadClips, NEURAL_VOICES, type NeuralVoice } from '../audio/clips.ts';
+import { hasClips, loadClips } from '../audio/clips.ts';
 import { VOICE_SAMPLE } from '../audio/texts.ts';
 import {
   chooseVoice,
   currentVoice,
   isNaturalVoice,
   loadVoices,
-  NEURAL_PREFIX,
+  RECORDED,
   serbianVoices,
 } from '../audio/voices.ts';
 import { say } from '../exercises/SpeakButton.tsx';
@@ -29,7 +29,7 @@ interface VoiceOption {
 export function DeviceCheck() {
   const [voices, setVoices] = useState<SpeechSynthesisVoice[] | null>(null);
   const [clipsLoaded, setClipsLoaded] = useState(false);
-  const [chosen, setChosen] = useState(() => getSettings().voiceURI ?? `${NEURAL_PREFIX}nicholas`);
+  const [chosen, setChosen] = useState(() => getSettings().voiceURI ?? RECORDED);
   const [showAll, setShowAll] = useState(false);
   const [persisted, setPersisted] = useState<string>('checking…');
   const standalone =
@@ -49,11 +49,7 @@ export function DeviceCheck() {
     }
   }, []);
 
-  const recorded: VoiceOption[] = clipsLoaded
-    ? (Object.keys(NEURAL_VOICES) as NeuralVoice[])
-        .filter(hasClips)
-        .map((v) => ({ id: `${NEURAL_PREFIX}${v}`, label: NEURAL_VOICES[v].label, note: NEURAL_VOICES[v].note, natural: true }))
-    : [];
+  const recorded: VoiceOption[] = clipsLoaded && hasClips() ? [{ id: RECORDED, label: 'Sophie', note: 'recorded, Serbian', natural: true }] : [];
   const device: VoiceOption[] = (voices ? serbianVoices(voices) : []).map((v) => ({
     id: v.voiceURI,
     label: v.name,
@@ -128,8 +124,8 @@ export function DeviceCheck() {
           ))}
           {recorded.length > 0 && (
             <p className="small faint">
-              Sophie and Nicholas are recorded natural voices. In conversations, women speak with Sophie
-              and men with Nicholas; your choice reads everything else. A phrase without a recording uses
+              Sophie reads the whole course: her č and ć, đ and dž are easy to tell apart. In Stories,
+              Nicholas can take the men and the narrator. A phrase without a recording uses
               {fallback ? ` ${fallback.name}` : ' the device voice'}.
             </p>
           )}

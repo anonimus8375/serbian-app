@@ -80,10 +80,11 @@ function RoundRing({ rounds }: { rounds: Rounds }) {
 }
 
 /** What the next round of a lesson is about. */
-function roundText({ done, required, gold }: Rounds): string {
+function roundText({ done, required, gold, quick }: Rounds): string {
   if (done >= gold) return 'Gold! Practise it again whenever you like.';
   if (done >= required) return 'Done. One more round, all from memory, turns it gold.';
   if (required === 1) return '';
+  if (quick) return `Round ${done + 1} of ${required}: a short one, all from memory.`;
   return done === 0 ? `Round 1 of ${required}: learn the new words.` : `Round ${done + 1} of ${required}: the same words, now from memory.`;
 }
 

@@ -85,3 +85,53 @@ describe('a wrong form is wrong, not "maybe right"', () => {
     expect(verdict('The phone is new.', 'Telefon je nov.', 'Telefon je novi')).toBe('wrong');
   });
 });
+
+describe('a car is "auto" or "kola"', () => {
+  it.each([
+    ['I have a new car.', 'Imam nova kola.', 'Imam nov auto', 'right'],
+    ['I have a new car.', 'Imam nova kola.', 'Imam novi auto', 'right'],
+    ['I have a new car.', 'Imam nov auto.', 'Imam nova kola', 'right'],
+    ['I have a new car.', 'Imam nova kola.', 'Imam nova auto', 'wrong'],
+    ['I have a new car.', 'Imam nov auto.', 'Imam nov kola', 'wrong'],
+    ['I sold my old car.', 'Prodao sam svoj stari auto.', 'Prodao sam svoja stara kola', 'right'],
+    ['I sold my old car.', 'Prodao sam svoja stara kola.', 'Prodao sam svoj star auto', 'wrong'],
+    ['The car has been stolen!', 'Auto je ukraden!', 'Kola su ukradena', 'right'],
+    ['The car has been stolen!', 'Auto je ukraden!', 'Kola je ukradena', 'wrong'],
+    ["That's Una's car.", 'To je Unin auto.', 'To su Unina kola', 'right'],
+    ['The phone is in the car.', 'Telefon je u autu.', 'Telefon je u kolima', 'right'],
+    ['The phone is in the car.', 'Telefon je u autu.', 'Telefon je u kola', 'wrong'],
+  ])('%s: %s ← %s is %s', (en, model, answer, want) => expect(verdict(en, model, answer)).toBe(want));
+  it('stays as it is where something else would have to change too', () => {
+    const none = [
+      ['Auto je star, ali vozi.', 'The car is old, but it runs.'],
+      ['Motor radi, auto ide kao po loju.', 'The engine works, the car goes like clockwork.'],
+      ['Kola su osigurana, uzmi ih bez brige.', 'The car is insured, take it without worrying.'],
+      ['Sudarila su se dva auta.', 'Two cars collided.'],
+      ['Tražimo vlasnika auta.', "We're looking for the owner of the car."],
+    ];
+    for (const [sr, en] of none) expect(rephrase(sr, en, course.forms).filter((s) => /\b(auto|kola)\b/i.test(s)), sr).toEqual([]);
+  });
+});
+
+describe('what changes places around the verb', () => {
+  it.each([
+    ["I'm going to the cinema tonight.", 'Večeras idem u bioskop.', 'U bioskop idem večeras', 'right'],
+    ["I'm going to the cinema tonight.", 'Idem večeras u bioskop.', 'U bioskop idem večeras', 'right'],
+    ['I went to the cinema yesterday.', 'Juče sam išao u bioskop.', 'U bioskop sam išao juče', 'right'],
+    ['I went to the cinema yesterday.', 'Juče sam išao u bioskop.', 'U bioskop išao sam juče', 'order'],
+    ["I'm working at home today.", 'Danas radim kod kuće.', 'Kod kuće radim danas', 'right'],
+    ["I'm going to the cinema tonight.", 'Večeras idem u bioskop.', 'Bioskop u idem večeras', 'unsure'],
+  ])('%s: %s ← %s is %s', (en, model, answer, want) => expect(verdict(en, model, answer)).toBe(want));
+});
+
+describe('an adjective after its noun, when the sentence says who it is about', () => {
+  it.each([
+    ['That dog is a real devil.', 'Taj pas je pravi đavo.', 'Taj pas je đavo pravi', 'order'],
+    ['This watch is a real antique.', 'Ovaj sat je pravi antikvitet.', 'Ovaj sat je antikvitet pravi', 'order'],
+    ['Your grandma is a real character.', 'Tvoja baba je prava faca.', 'Tvoja baba je faca prava', 'order'],
+    ['Una is a good doctor.', 'Una je dobra lekarka.', 'Una je lekarka dobra', 'order'],
+    ['Lies have short legs.', 'U laži su kratke noge.', 'U laži su noge kratke', 'unsure'],
+    ['Dinner is ready.', 'Večera je gotova.', 'Gotova je večera', 'right'],
+    ['The weather is nice today.', 'Danas je lepo vreme.', 'Danas je vreme lepo', 'right'],
+  ])('%s: %s ← %s is %s', (en, model, answer, want) => expect(verdict(en, model, answer)).toBe(want));
+});

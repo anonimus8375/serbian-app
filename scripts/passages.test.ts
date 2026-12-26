@@ -2,7 +2,7 @@
 // session is made of, and that none of it gets in the way of the path.
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { lineWith, passageId } from '../src/content/passages.ts';
+import { passageId } from '../src/content/passages.ts';
 import { SOUNDS } from '../src/content/sounds.ts';
 import { isNameForm } from '../src/content/validate.ts';
 import { evaluate } from '../src/engine/evaluate.ts';
@@ -148,12 +148,10 @@ describe('a story', () => {
     expect(places.size).toBeGreaterThanOrEqual(3);
   });
 
-  it('dictates in the voice of whoever says it, and takes answers without accents', () => {
+  it('dictates, and takes answers without accents', () => {
     for (const [u, t] of texts)
       for (const s of run(u).steps.slice(-t.dictation.length)) {
         if (s.ex.type !== 'listen') continue;
-        const speaker = lineWith(t, s.ex.text)?.speaker;
-        expect(s.voice, u).toBe(speaker ? course.characters[speaker].gender : 'm');
         expect(evaluate(s.ex, bare(s.ex.text)).correct, s.ex.text).toBe(true);
         expect(evaluate(s.ex, 'ne znam').correct).toBe(false);
       }
@@ -193,14 +191,13 @@ describe('stories and the path', () => {
 });
 
 describe('similar sounds', () => {
-  it('asks twelve times, every group among them, in a voice that keeps the two apart', () => {
+  it('asks twelve times, every group among them', () => {
     for (let seed = 1; seed <= 40; seed++) {
       const { steps } = soundsSession(seeded(seed));
       expect(steps).toHaveLength(12);
       for (const g of SOUNDS) {
         const here = steps.filter((s) => s.ex.id.startsWith(`${g.id}-`));
         expect(here.length, g.id).toBeGreaterThan(0);
-        for (const s of here) expect(g.voices).toContain(s.voice === 'f' ? 'sophie' : 'nicholas');
       }
     }
   });

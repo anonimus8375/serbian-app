@@ -1,7 +1,7 @@
 // Longer texts as sessions: listen first, answer by ear, then read, answer the rest, and
 // write a sentence or two from dictation. They are extra: nothing on the path waits for them.
 import type { Course } from '../content/course.ts';
-import { lineWith, passageId } from '../content/passages.ts';
+import { passageId } from '../content/passages.ts';
 import type { Exercise, PassageEx } from '../content/schema.ts';
 import type { Progress } from '../progress/progress.ts';
 import { shuffle, type Rng } from './random.ts';
@@ -19,7 +19,7 @@ export const wordCount = (p: PassageEx): number => p.lines.reduce((n, l) => n + 
 
 export function passageSession(course: Course, unitId: string, rng: Rng = Math.random): Session {
   const text = course.passages.get(unitId)!;
-  const step = (name: string, ex: Exercise, show: 'player' | 'text' | 'nothing', voice?: 'f' | 'm'): SessionStep => ({
+  const step = (name: string, ex: Exercise, show: 'player' | 'text' | 'nothing'): SessionStep => ({
     key: `${text.id}/${name}`,
     ex,
     lessonId: text.id,
@@ -27,7 +27,6 @@ export function passageSession(course: Course, unitId: string, rng: Rng = Math.r
     // Extra practice: it leaves the plan of the reviews alone.
     targets: [],
     passage: { text, show },
-    ...(voice && { voice }),
   });
   const questions = text.questions.map((q, i) => {
     const options = shuffle(q.options, rng);
@@ -36,9 +35,8 @@ export function passageSession(course: Course, unitId: string, rng: Rng = Math.r
   });
   const ears = text.questions.filter((q) => q.ear).length;
   const dictation = text.dictation.map((d, i) => {
-    const speaker = lineWith(text, d)?.speaker;
     const ex: Exercise = { id: `d${i + 1}`, type: 'listen', reviewed: text.reviewed, instruction: 'Write the sentence you hear', text: d, translation: '', answer: 'type' };
-    return step(ex.id, ex, 'nothing', speaker ? course.characters[speaker]?.gender : 'm');
+    return step(ex.id, ex, 'nothing');
   });
   return {
     kind: 'text',

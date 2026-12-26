@@ -5,7 +5,7 @@ import type { Recall } from '../src/progress/srs.ts';
 import { describe, expect, it } from 'vitest';
 import { glossKey } from '../src/engine/gloss.ts';
 import { seeded } from '../src/engine/random.ts';
-import { goldRounds, lessonWords, requiredRounds } from '../src/engine/rounds.ts';
+import { goldRounds, isTranslation, lessonWords, requiredRounds } from '../src/engine/rounds.ts';
 import { roundSession, unitReviewSession } from '../src/engine/session.ts';
 import { answerReview, emptyProgress, finishLesson, itemKey, isWordItem } from '../src/progress/progress.ts';
 import { dayNumber, keyOfDay } from '../src/progress/dates.ts';
@@ -90,4 +90,59 @@ describe('rounds of word lessons', () => {
     expect(counts[0]).toBeGreaterThanOrEqual(2);
     expect(counts[Math.floor(counts.length / 10)]).toBeGreaterThanOrEqual(3);
   }, 60_000);
+});
+
+describe('the second round', () => {
+  const lessons = course.units.flatMap((unit) => unit.lessons.filter((l) => l.kind === 'parts').map((lesson) => ({ unit, lesson }))).filter((_, i) => i % 9 === 0);
+  const take = (unit: (typeof course.units)[number], lesson: (typeof unit.lessons)[number], aced: boolean, seed: number) => {
+    const before = unit.lessons.slice(0, unit.lessons.indexOf(lesson)).reduce((p, l) => progressAt(l.id, 2, p), emptyProgress(D));
+    const base = progressAt(lesson.id, 1, before);
+    if (aced) base.lessons[lesson.id].aced = true;
+    return roundSession(course, unit, lesson, base, D, seeded(seed));
+  };
+
+  it('is written: hardly anything is picked or matched', () => {
+    const steps = lessons.flatMap(({ unit, lesson }, i) => take(unit, lesson, false, i).steps);
+    const picked = steps.filter(({ ex }) => ['choice', 'match', 'dialogue', 'aspect'].includes(ex.type) || (ex.type === 'fill' && ex.options) || (ex.type === 'listen' && ex.answer === 'pick'));
+    expect(picked.length / steps.length).toBeLessThan(0.05);
+  });
+
+  it('is a short one after a first round without mistakes or help', () => {
+    const failures: string[] = [];
+    let [long, short] = [0, 0];
+    for (const [i, { unit, lesson }] of lessons.entries()) {
+      const s = take(unit, lesson, true, i);
+      expect(s.round).toBe(2);
+      expect(s.quick).toBe(true);
+      failures.push(...s.steps.flatMap(problems).map((p) => `${lesson.id}: ${p}`));
+      if (s.steps.length < 5 || s.steps.length > 12) failures.push(`${lesson.id}: ${s.steps.length} exercises`);
+      if (!s.steps.some((st) => !st.recall && isTranslation(st.ex))) failures.push(`${lesson.id}: no sentence to write`);
+      if (s.steps.some((st) => st.ex.type === 'match')) failures.push(`${lesson.id}: pairs`);
+      short += s.steps.length;
+      long += take(unit, lesson, false, i).steps.length;
+    }
+    expect(failures).toEqual([]);
+    expect(short / long).toBeLessThan(0.7);
+  });
+
+  it('is the full one for progress saved before, and the gold round is never short', () => {
+    const { unit, lesson } = lessons[3];
+    expect(take(unit, lesson, false, 1).quick).toBeUndefined();
+    const twice = progressAt(lesson.id, 2, emptyProgress(D));
+    twice.lessons[lesson.id].aced = true;
+    expect(roundSession(course, unit, lesson, twice, D, seeded(1)).quick).toBeUndefined();
+  });
+
+  it('asks for a word of the reply, after the line it answers', () => {
+    const replies = lessons.flatMap(({ unit, lesson }, i) => take(unit, lesson, false, i).steps).filter((s) => s.answers);
+    expect(replies.length).toBeGreaterThan(20);
+    for (const { ex, answers } of replies) {
+      if (ex.type !== 'fill') throw new Error('not a gap');
+      expect(ex.translation).toMatch(/^Missing: “.+”$/);
+      expect(ex.options).toBeUndefined();
+      expect(answers!.line).toBeTruthy();
+      // A name has no meaning to ask for.
+      expect(Object.values(course.characters).map((c) => c.name)).not.toContain(ex.accepted[0]);
+    }
+  });
 });

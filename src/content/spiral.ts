@@ -4,9 +4,16 @@
 /** Lesson → its look-backs, each "card lesson/exercise word base": see parseLookBack. */
 export type SpiralFile = Record<string, string[]>;
 
+/**
+ * Unit → sentences of earlier units that hold words no unit in between or after uses again
+ * (scripts/returns-source.ts): "lesson/exercise", or "lesson/exercise word base" with that word left out.
+ */
+export type ReturnsFile = Record<string, string[]>;
+
 export interface LookBack {
-  card: string;
-  /** Word lesson whose later rounds bring it back. */
+  /** None when it is for a word. */
+  card?: string;
+  /** Word lesson (for a word: unit) that brings it back. */
   host: string;
   /** Exercise the sentence comes from. */
   lesson: string;
@@ -21,6 +28,11 @@ export function parseLookBack(host: string, line: string): LookBack {
   const [card, from, gap, base] = line.split(' ');
   const [lesson, ex] = from.split('/');
   return { card, host, lesson, ex, ...(gap && { gap: Number(gap) }), ...(base && { base }) };
+}
+
+export function parseReturn(host: string, line: string): LookBack {
+  const { card: _, ...back } = parseLookBack(host, ` ${line}`);
+  return back;
 }
 
 const WORD = /[\p{L}\d]+(?:['’]\p{L}+)*/gu;

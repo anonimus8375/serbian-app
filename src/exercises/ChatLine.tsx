@@ -22,8 +22,8 @@ export function ChatLine({ speaker, text, translation, autoPlay = true }: Props)
   const { closed, onHelp } = useGloss();
 
   useEffect(() => {
-    if (autoPlay) speakAuto(text, { gender: who.gender });
-  }, [autoPlay, text, who.gender]);
+    if (autoPlay) speakAuto(text);
+  }, [autoPlay, text]);
 
   return (
     <div className={`chat-row ${mine ? 'me' : 'them'}`}>
@@ -35,7 +35,7 @@ export function ChatLine({ speaker, text, translation, autoPlay = true }: Props)
       )}
       <div className={`bubble${mine ? ' mine' : ''}`}>
         <div className="bubble-line">
-          <SpeakButton text={text} small gender={who.gender} />
+          <SpeakButton text={text} small />
           <span className="sr-text">
             <GlossText text={text} />
           </span>

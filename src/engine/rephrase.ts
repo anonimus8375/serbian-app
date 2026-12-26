@@ -1,7 +1,7 @@
 // Two verbs together can be said in more than one way, and the course teaches them all:
 // "Moram da idem" and "Moram ići", "Neću doći" and "Neću da dođem", "Kupiću" and "Ja ću da kupim",
-// "Želim" and "Hoću", "Mana je što" and "Mana je to što". From one right sentence these rules write the others. Where the person of
-// a verb or the place of the little words is in doubt, they write nothing.
+// "Želim" and "Hoću", "Mana je što" and "Mana je to što"; and a car is "auto" or "kola". From one right sentence
+// these rules write the others. Where a form or the place of the little words is in doubt, they write nothing.
 import { normalize } from './answer.ts';
 import { paradigm, readingsOf, type Cell, type Spec } from './forms.ts';
 
@@ -138,6 +138,83 @@ function once(sentence: string, english: string, specs: Record<string, Spec>): s
   return out;
 }
 
+/** English for one car, not several. */
+const CAR = /\bcar\b/i;
+const FROM = set('iz od ispred iza bez kod do pored oko preko zbog protiv');
+
+/**
+ * A car is "auto" (one, masculine) or "kola" (always plural, neuter), and what goes with it follows:
+ * "Imam nov auto", "Imam nova kola"; "Auto je star", "Kola su stara". Only where every word around it is clear.
+ */
+function otherCar(sentence: string, english: string, specs: Record<string, Spec>): string[] {
+  const t = tokens(sentence);
+  const at = t.flatMap((x, i) => (/^(auto|autom|autu|auta|kola|kolima)$/.test(x.word) ? [i] : []));
+  // "It" and "them" afterwards would have to change too.
+  if (at.length !== 1 || !CAR.test(english) || /\bcars\b/i.test(english) || t.some((x) => /^(ga|ih|njega|njih|njim|njima|njemu|koji|koja|koje|kojim|kojima|kojem|jedan|jedna)$/.test(x.word))) return [];
+  const i = at[0];
+  const { word } = t[i];
+  const toKola = word.startsWith('a');
+  // Adjectives and "my", "this" before it.
+  const from = (w: string, c: string) =>
+    readingsOf(specs, w).filter((r) => (r.cell.kind === 'adj' || (r.cell.kind === 'pron' && r.cell.gender && !r.cell.person)) && r.cell.case === c && !r.cell.unsure && (toKola ? r.cell.num === 'sg' && r.cell.gender === 'm' && !r.cell.living : r.cell.num === 'pl' && r.cell.gender === 'n'));
+  const to = (lemma: string, c: string, degree: Cell['degree'], long: boolean) => {
+    const forms = [...paradigm(lemma, specs[lemma])].filter(([, cells]) => cells.some((x) => x.case === c && x.degree === degree && !x.unsure && (toKola ? x.num === 'pl' && x.gender === 'n' : x.num === 'sg' && x.gender === 'm' && !x.living))).map(([f]) => f);
+    // "Nov auto" or "novi auto"; for the other cases the first form is the everyday one.
+    // Una's: "Unin auto" only.
+    return c === 'nom' && !toKola && long && !(/(in|ov|ev)$/.test(lemma) && specs[lemma].includes('nocomp')) ? (forms.find((f) => f.endsWith('i')) ?? forms[0]) : forms[0];
+  };
+  let first = i;
+  while (first > 0 && !t[first - 1].tail && t[first - 1].word !== 'sam' && ['nom', 'gen', 'dat', 'ins', 'acc'].some((c) => from(t[first - 1].word, c).length)) first--;
+  const before = t[first - 1]?.tail ? undefined : t[first - 1]?.word;
+  const c = word === 'autom' ? 'ins' : word === 'autu' ? 'dat' : word === 'auta' ? 'gen' : word === 'kolima' ? (before === 'u' || before === 'na' ? 'dat' : 'ins') : word === 'kola' && FROM.has(before ?? '') ? 'gen' : 'nom';
+  // "Motor radi, auto ide": a verb of its own.
+  if (t[first - 1]?.tail && !t[i].tail) return [];
+  // "Vlasnik kola": no preposition says that it is the genitive.
+  if (word === 'auta' && !FROM.has(before ?? '')) return [];
+  if (word === 'kola' && before && readingsOf(specs, before).some((r) => r.cell.kind === 'noun')) return [];
+  const forms: Record<string, [string, string]> = { nom: ['auto', 'kola'], gen: ['auta', 'kola'], dat: ['autu', 'kolima'], ins: ['autom', 'kolima'] };
+  const modifiers = t.slice(first, i);
+  const make = (long: boolean): Token[] | null => {
+    const out: Token[] = [];
+    for (const [k, m] of modifiers.entries()) {
+      // "Nov" knows both its forms, "novi" only one.
+      const r = from(m.word, c).sort((a, b) => +a.lemma.endsWith('i') - +b.lemma.endsWith('i'))[0];
+      // After "my" and "this" only the long form: "moj novi auto".
+      const form = r && specs[r.lemma] && to(r.lemma, c, r.cell.degree, long || (k > 0 && r.cell.kind === 'adj'));
+      if (!form) return null;
+      out.push(plain(/^\p{Lu}/u.test(m.text) ? form[0].toUpperCase() + form.slice(1) : form, m.tail));
+    }
+    return [...out, plain(forms[c][toKola ? 1 : 0], t[i].tail)];
+  };
+  // Is it what the sentence is about? Then the verb changes too, and what is said of it.
+  const [fromBe, toBe] = toKola ? [['je', 'nije'], ['su', 'nisu']] : [['su', 'nisu'], ['je', 'nije']];
+  const rest = t.slice(i + 1);
+  let head = t.slice(0, first);
+  if (c === 'nom') {
+    if (first === 0) {
+      const be = fromBe.indexOf(rest[0]?.word);
+      if (be < 0 || t[i].tail) return [];
+      rest[0] = plain(toBe[be], rest[0].tail);
+      const said = rest[1] && !rest[0].tail ? readingsOf(specs, rest[1].word) : [];
+      const fits = (x: Cell, n: boolean) => (x.kind === 'adj' ? x.case === 'nom' : x.kind === 'verb' && (x.tense === 'past' || x.tense === 'pass')) && (n ? x.num === 'pl' && x.gender === 'n' : x.num === 'sg' && x.gender === 'm') && !x.unsure;
+      const r = said.find((x) => fits(x.cell, !toKola));
+      if (r) {
+        const form = [...paradigm(r.lemma, specs[r.lemma])].find(([, cells]) => cells.some((x) => fits(x, toKola) && x.degree === r.cell.degree && x.tense === r.cell.tense))?.[0];
+        if (!form) return [];
+        rest[1] = plain(form, rest[1].tail);
+      } else if (rest[1] && !/^(u|na|iz|iza|ispred|pored|još|opet|ovde|tu|kod)$/.test(rest[1].word)) return [];
+      // Anything else that says something of the car: "Auto je star, ali vozi", "Kola su otvorena? Jesu."
+      if (rest.slice(2).some((x) => /^(je|su|nije|nisu|jesu|jeste)$/.test(x.word) || readingsOf(specs, x.word).some((r2) => fits(r2.cell, !toKola) || (r2.cell.kind === 'verb' && !!r2.cell.person)))) return [];
+    } else if (/^(to|ovo|ono)$/.test(t[0].word) && first === 2 && fromBe.includes(t[1].word)) {
+      head = [t[0], plain(toBe[fromBe.indexOf(t[1].word)], t[1].tail)];
+    } else if (t.some((x) => /^(se|svuda)$/.test(x.word)) || !t.slice(0, first).some((x) => readingsOf(specs, x.word).some((r) => r.cell.kind === 'verb' && r.lemma !== 'biti'))) return [];
+    // "Tu su kola": it is the subject after all.
+    else if (t.slice(0, first).some((x) => /^(su|nisu)$/.test(x.word)) && !toKola && !t.slice(0, first).some((x) => /li$/.test(x.word))) return [];
+  }
+  const versions = [make(true), ...(modifiers.length && c === 'nom' && !toKola ? [make(false)] : [])];
+  return [...new Set(versions.flatMap((v) => (v ? [join([...head, ...v, ...rest])] : [])))];
+}
+
 const hoću = (person: string): string | undefined => ({ '1sg': 'hoću', '2sg': 'hoćeš', '3sg': 'hoće', '1pl': 'hoćemo', '2pl': 'hoćete', '3pl': 'hoće' })[person];
 
 const cache = new WeakMap<Record<string, Spec>, Map<string, string[]>>();
@@ -151,7 +228,7 @@ export function rephrase(sentence: string, english: string, specs: Record<string
   if (!out) {
     const found = new Set([sentence]);
     // Twice: "Želim da platim" → "Hoću da platim" → "Hoću platiti".
-    for (let round = 0; round < 2; round++) for (const s of [...found]) for (const o of once(s, english, specs)) found.add(o);
+    for (let round = 0; round < 2; round++) for (const s of [...found]) for (const o of [...once(s, english, specs), ...(round ? [] : otherCar(s, english, specs))]) found.add(o);
     found.delete(sentence);
     known.set(key, (out = [...found]));
   }
