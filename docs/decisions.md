@@ -530,3 +530,22 @@ Second half of the same request. Lesson content, unit order and the content sche
   mistake), accents are forgiven.
 - **How they were checked:** the compiler refuses words not taught, wrong lengths and questions without enough inference; every text
   was reread in full after writing. No native speaker has read them.
+
+## Final check of the grading (26 December 2026)
+
+Every sentence to write (5,540) was graded again with right and wrong versions of itself. What changed:
+
+- **Two verbs together** can be joined in more than one way, and the course teaches them all, so all are right wherever they fit:
+  *Moram da idem / Moram ići*, *Neću doći / Neću da dođem*, *Kupiću / Ja ću da kupim*, *Želim / Hoću* for "want", *Mana je što / Mana je to što*
+  (`src/engine/rephrase.ts`). Not for guesses (*Mora da spava* is not *Mora spavati*), nor where the person or the place of a little word is in doubt.
+- **ti and Vi may be swapped but not mixed:** *Možeš li da mi pomognete?* and *Dajte mi hleb, molim te* are mistakes.
+- **Wrong is wrong, not "Maybe right":** another form of the same word (*ovaj kuću*, *dva sestre*), a sentence that opens with a little word (*Si kako?*,
+  *Je gde Una?*), *ne* away from its verb, an adjective after its noun (*noć laku*, *ima kosu dugu*). The last three are reported as word order.
+- **An adjective after its noun stays "Maybe right"** for *ceo, prošli, sledeći, dragi, mili*, for possessives (*mama moja*) and in most sentences with *je*,
+  where it may be said about the noun (*Da li je večera gotova?*).
+- ***Nov telefon* or *novi telefon*:** both are said. The one the course doesn't have is "Maybe right", but after *je* only *nov* is right.
+- **Still strict on purpose:** two phrases moved at once (*U bioskop idem večeras*) are "Maybe right"; *Imam nov auto* for *Imam nova kola* is wrong.
+- **Result:** the course's sentences are right in all 5,540 cases, also without accents and in Cyrillic. Of about 25,000 answers with one grammar mistake
+  the ones accepted are good Serbian as well (*idete* for *ideš*, *imate hleb?* without *li*).
+- **Old progress:** a 60-day save made with the version before the overhaul was opened with this one. Every card, date, lesson and report was
+  the same, and the copy of the original was identical byte for byte.

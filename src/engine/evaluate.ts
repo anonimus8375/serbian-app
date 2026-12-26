@@ -8,6 +8,7 @@ import { hasCyrillic, toLatin } from './cyrillic.ts';
 import { matchEnglish } from './english.ts';
 import { glossKey } from './gloss.ts';
 import { sameShape, wordIndex } from './nearmiss.ts';
+import { rephrase } from './rephrase.ts';
 import { matchSerbian, mixesYou, type SerbianContext } from './serbian.ts';
 
 export interface Feedback {
@@ -34,6 +35,7 @@ export function serbianContext(course: Course): SerbianContext {
       course,
       (ctx = {
         answers: course.answers,
+        forms: course.forms,
         pos: (w) => wordIndex(course).at.get(w)?.pos || undefined,
         synonyms: (a, b) => {
           const { at } = wordIndex(course);
@@ -46,13 +48,19 @@ export function serbianContext(course: Course): SerbianContext {
   return ctx;
 }
 
+/** The accepted answers and the course's other translations of the prompt; then the same with two verbs joined another way. */
+export function rightSentences(course: Course, accepted: readonly string[], prompt: string): { known: string[]; more: string[] } {
+  const known = [...new Set([...accepted, ...(prompt ? (course.translations.get(promptKey(prompt)) ?? []) : [])])];
+  return { known, more: [...new Set(known.flatMap((k) => rephrase(k, prompt, course.forms)))].filter((s) => !known.includes(s)) };
+}
+
 /** A Serbian sentence, right in any of the ways a Serb could say it. */
 function serbian(answer: string, accepted: readonly string[], prompt: string, course?: Course): Feedback {
   const r = checkAnswer(answer, accepted);
   if (r.correct || !course) return r;
-  const known = [...new Set([...accepted, ...(course.translations.get(promptKey(prompt)) ?? [])])];
+  const { known, more } = rightSentences(course, accepted, prompt);
   const ctx = serbianContext(course);
-  const m = matchSerbian(answer, known, prompt, ctx);
+  const m = matchSerbian(answer, [...known, ...more], prompt, ctx);
   if (m.verdict === 'right') return { correct: true, accentsOff: m.accentsOff, expected: accepted[0], another: true };
   if (m.verdict === 'unsure') return { ...r, unsure: true };
   return m.verdict === 'order' ? { ...r, order: true } : r;

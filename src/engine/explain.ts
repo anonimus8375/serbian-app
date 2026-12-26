@@ -8,9 +8,9 @@ import type { Course } from '../content/course.ts';
 import type { Exercise } from '../content/schema.ts';
 import { written } from '../content/names.ts';
 import { wordsAt } from '../content/spiral.ts';
-import { fillGap, promptKey } from '../content/texts.ts';
+import { fillGap } from '../content/texts.ts';
 import { foldDiacritics } from './answer.ts';
-import { serbianContext } from './evaluate.ts';
+import { rightSentences, serbianContext } from './evaluate.ts';
 import { readingsOf, type Case, type Cell, type Reading } from './forms.ts';
 import { glossKey } from './gloss.ts';
 import { LOOSE_SR, stems, wordIndex, type Word } from './nearmiss.ts';
@@ -753,9 +753,16 @@ const cardOnly = (card?: string): MistakeNote[] => (card ? [{ text: '', card }] 
 
 /** Every right sentence the answer may have been meant as. */
 function candidates(course: Course, accepted: readonly string[], prompt: string): string[] {
-  const known = unique([...accepted, ...(prompt ? (course.translations.get(promptKey(prompt)) ?? []) : [])]);
-  return unique([...known, ...known.flatMap((k) => sayings(k, prompt, serbianContext(course)))]);
+  const { known, more } = rightSentences(course, accepted, prompt);
+  const said = (list: string[]) => list.flatMap((k) => sayings(k, prompt, serbianContext(course)));
+  const own = unique([...known, ...said(known)]);
+  const all = unique([...own, ...more, ...said(more)]);
+  joined.set(all, new Set(all.slice(own.length)));
+  return all;
 }
+
+/** "Moram ići" beside the course's "Moram da idem": compared with only when it is clearly what was meant. */
+const joined = new WeakMap<readonly string[], Set<string>>();
 
 function inSerbian(course: Course, answer: string, models: readonly string[], english: string, unit: string, grammar?: string, gap?: { text: string; before: number }): Explanation | null {
   const given = tokensOf(answer);
@@ -774,7 +781,7 @@ function inSerbian(course: Course, answer: string, models: readonly string[], en
   models.forEach((model, n) => {
     const want = tokensOf(model);
     const diff = difference(given, want, akin);
-    const cost = diff.missing.length * 2 + diff.pairs.length * 1.5 + diff.extra.length + n * 0.01;
+    const cost = diff.missing.length * 2 + diff.pairs.length * 1.5 + diff.extra.length + n * 0.01 + (joined.get(models)?.has(model) ? 0.8 : 0);
     if (!best || cost < best.cost) best = { model, want, diff, cost };
   });
   const { model, want, diff } = best!;

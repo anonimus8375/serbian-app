@@ -80,12 +80,12 @@ describe('mistakes stay mistakes', () => {
     ['It was cold in the village.', 'Hladno na selu bilo je'],
     ['The cat is on the fence.', 'Na je plotu mačka', 'Mačka je na plotu.'],
     ['Grandma called me.', 'Zvala je me baba', 'Zvala me je baba.'],
-  ])('little words out of place: %s → %s', (prompt, answer, model?: string) => expect(verdict(prompt, answer, model)).toBe('order'));
+    ['A beautiful house and a nice flat.', 'Kuća lepa i lep stan'],
+  ])('words out of place: %s → %s', (prompt, answer, model?: string) => expect(verdict(prompt, answer, model)).toBe('order'));
 });
 
 describe('what the rules cannot judge counts neither way', () => {
   it.each([
-    ['A beautiful house and a nice flat.', 'Kuća lepa i lep stan'],
     ['I want to go home.', 'Kući hoću da idem'],
   ])('%s → %s', (prompt, answer) => expect(verdict(prompt, answer)).toBe('unsure'));
 });

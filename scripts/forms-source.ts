@@ -1,7 +1,7 @@
 // Turns content/forms.txt and the vocabulary into content/forms.json: for every word that
 // changes its form, how it does (see src/engine/forms.ts).
 import type { VocabEntry } from '../src/content/schema.ts';
-import { paradigm, sibilant, type Spec } from '../src/engine/forms.ts';
+import { sibilant, type Spec } from '../src/engine/forms.ts';
 
 export class FormsError extends Error {}
 
@@ -73,13 +73,3 @@ export function compileForms(text: string, vocab: readonly VocabEntry[], used: R
 }
 
 const FOREIGN_I = new Set(['taksi', 'hobi', 'alibi', 'žiri', 'rijaliti', 'selfi', 'kombi']);
-
-/** Every form the course's words can take → what it can be. */
-export function allForms(specs: Record<string, Spec>): Map<string, { lemma: string; cells: ReturnType<typeof paradigm> extends Map<string, infer C> ? C : never }[]> {
-  const all = new Map<string, { lemma: string; cells: never }[]>();
-  for (const [key, spec] of Object.entries(specs)) {
-    const lemma = key.replace(/#\d$/, '');
-    for (const [form, cells] of paradigm(lemma, spec)) all.set(form, [...(all.get(form) ?? []), { lemma, cells: cells as never }]);
-  }
-  return all;
-}

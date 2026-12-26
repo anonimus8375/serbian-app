@@ -5,6 +5,7 @@
 // wrong: it is "unsure", and does not count for or against the learner.
 import type { Answers } from '../content/answers.ts';
 import { foldDiacritics, normalize } from './answer.ts';
+import { paradigm, readingsOf, type Reading, type Spec } from './forms.ts';
 
 export type Verdict = 'right' | 'unsure' | 'order' | 'wrong';
 
@@ -20,7 +21,11 @@ export interface SerbianContext {
   pos: (word: string) => string | undefined;
   /** Could one word stand for the other? Same meaning and form, another word. */
   synonyms?: (a: string, b: string) => boolean;
+  /** How words change their form (content/forms.json). */
+  forms?: Record<string, Spec>;
 }
+
+const readings = (w: string, ctx: SerbianContext): Reading[] => (ctx.forms ? readingsOf(ctx.forms, w) : []);
 
 const set = (words: string) => new Set(words.split(' '));
 
@@ -153,10 +158,20 @@ function otherSex(clauses: string[][], ctx: SerbianContext): string[][] | null {
 
 const YOU_TO_VI: Record<string, string> = {
   si: 'ste', nisi: 'niste', jesi: 'jeste', ćeš: 'ćete', nećeš: 'nećete', hoćeš: 'hoćete', bi: 'biste', budeš: 'budete', nemoj: 'nemojte', budi: 'budite',
-  ti: 'vam', te: 'vas', tebe: 'vas', tebi: 'vama', tobom: 'vama', tvoj: 'vaš', tvoja: 'vaša', tvoje: 'vaše', tvoju: 'vašu', tvog: 'vašeg', tvom: 'vašem', tvoji: 'vaši', tvojoj: 'vašoj',
+  ti: 'vam', te: 'vas', tebe: 'vas', tebi: 'vama', tobom: 'vama', izvini: 'izvinite', tvoj: 'vaš', tvoja: 'vaša', tvoje: 'vaše', tvoju: 'vašu', tvog: 'vašeg', tvom: 'vašem', tvoji: 'vaši', tvojoj: 'vašoj',
 };
 const VI_TO_YOU: Record<string, string> = Object.fromEntries(Object.entries(YOU_TO_VI).map(([a, b]) => [b, a]));
 Object.assign(VI_TO_YOU, { vama: 'tebi', vas: 'te', biste: 'bi' });
+
+/** "pomognete" → "pomogneš", "dodajte" → "dodaj", and back: from the table of forms, where a form can be one thing only. */
+function otherNumber(w: string, to: 'sg' | 'pl', ctx: SerbianContext): string | undefined {
+  const own = readings(w, ctx);
+  const first = own[0]?.cell;
+  if (!first || (first.tense !== 'pres' && first.tense !== 'imp')) return undefined;
+  if (!own.every((r) => r.lemma === own[0].lemma && r.cell.kind === 'verb' && r.cell.tense === first.tense && r.cell.person === 2 && r.cell.num !== to)) return undefined;
+  const spec = ctx.forms![own[0].lemma];
+  return spec && [...paradigm(own[0].lemma, spec)].find(([, cells]) => cells.some((c) => c.kind === 'verb' && c.tense === first.tense && c.person === 2 && c.num === to))?.[0];
+}
 
 const imperatives = cached((a) => new Set(a.imperatives));
 
@@ -164,12 +179,12 @@ const imperatives = cached((a) => new Set(a.imperatives));
 function otherYou(clauses: string[][], ctx: SerbianContext): string[][] | null {
   const orders = imperatives(ctx.answers);
   const { toF, toM } = adjectives(ctx.answers);
-  const isVi = (w: string) => /[aei]te$/.test(w) && !NOT_YOU.has(w) && (orders.has(w.slice(0, -2)) || !/noun|adjective/.test(ctx.pos(w) ?? ''));
+  const isVi = (w: string) => /[aeij]te$/.test(w) && !NOT_YOU.has(w) && (orders.has(w.slice(0, -2)) || !/noun|adjective/.test(ctx.pos(w) ?? '') || !!otherNumber(w, 'sg', ctx));
   const all = clauses.flat();
   const formal = all.some((w) => /^(ste|niste|jeste|ćete|nećete|hoćete|biste|nemojte|vam|vas|vama|vaš\p{L}*|vi)$/u.test(w) || isVi(w));
   let changed = false;
   const swap = (w: string, i: number, clause: string[]): string => {
-    const you = clause.some((x) => /^(si|nisi|jesi|ste|niste|jeste|bi|biste|budeš|budete)$/.test(x));
+    const you = clause.some((x) => /^(si|nisi|jesi|ste|niste|jeste|bi|biste|budeš|budete|postaneš|postanete)$/.test(x));
     if (!formal) {
       // "Ti znaš" and "šta ti misliš", but "šta ti treba": there it is "to you".
       if (w === 'ti' && (i === 0 || clause.some((x) => /[aei]š$/.test(x) && !NOT_YOU.has(x)))) return 'vi';
@@ -177,6 +192,8 @@ function otherYou(clauses: string[][], ctx: SerbianContext): string[][] | null {
       if (/[aei]š$/.test(w) && !NOT_YOU.has(w)) return `${w.slice(0, -1)}te`;
       // "Vrati!", but not "mora da vrati", "neka vrati".
       if (orders.has(w) && !clause.includes('da') && !clause.includes('neka')) return `${w}te`;
+      const more = otherNumber(w, 'pl', ctx);
+      if (more) return more;
       if (you && ctx.pos(w) !== 'noun') {
         const f = toF.get(w) ?? (toM.has(w) ? w : (participleToF(w) ?? (participleToM(w) ? w : null)));
         if (f && !(ctx.pos(clause[i + 1] ?? '') === 'noun' && toF.has(w))) return `${f.slice(0, -1)}i`;
@@ -186,7 +203,7 @@ function otherYou(clauses: string[][], ctx: SerbianContext): string[][] | null {
     if (w === 'vi') return 'ti';
     if (w === 'vas' && PREPOSITIONS.has(clause[i - 1])) return 'tebe';
     if (VI_TO_YOU[w]) return VI_TO_YOU[w];
-    if (isVi(w)) return orders.has(w.slice(0, -2)) ? w.slice(0, -2) : `${w.slice(0, -2)}š`;
+    if (isVi(w)) return orders.has(w.slice(0, -2)) ? w.slice(0, -2) : (otherNumber(w, 'sg', ctx) ?? `${w.slice(0, -2)}š`);
     if (you && /li$/.test(w) && w.length > 3) return participleToM(`${w.slice(0, -1)}a`) ?? w;
     if (you && w.endsWith('i')) return toM.get(`${w.slice(0, -1)}a`) ?? w;
     return w;
@@ -476,7 +493,7 @@ const SUBJECT_OF: [RegExp, string][] = [
 ];
 
 const ONE_SEX = /\((?:[^)]*\b)?(?:wo)?man\b[^)]*\)/i;
-const ONE_YOU = /\((?:[^)]*\b)?(?:polite|formal|informal|friend|several)\b[^)]*\)|\bkids\b|\bsir\b|\bmadam\b|\baunt(ie)?\b|\buncle\b|, \w+ and \w+|\byou all\b|\byourselves\b/i;
+const ONE_YOU = /\((?:[^)]*\b)?(?:polite|formal|informal|friend|several)\b[^)]*\)|\bkids\b|\bsir\b|\bmadam\b|\baunt(ie)?\b|\buncle\b|, \w+ and \w+|\byou all\b|\byou\b.*\btogether\b|\byourselves\b/i;
 
 /** "Did you hear, Una?": the one spoken to is a woman, or a man, whatever the speaker is. */
 const ADDRESSED = /(?:^|, )(?:una|ana|jelena|vesna|tara|sara|lidija|marko|luka|nenad|miloš|stefan|alberto)[?!.,]/i;
@@ -540,18 +557,51 @@ export function matchSerbian(input: string, accepted: readonly string[], prompt:
         const [g, m] = [canonical(words, ctx.answers), canonical(flat, ctx.answers)];
         // All the right words, moved across the sentence; or one swapped for a word that means the same.
         if (sameWords(g, m) && g.length > 1) best = { verdict: 'unsure', accentsOff: changed };
-        else if (oneSynonym(g, m, ctx)) best = { verdict: 'unsure', accentsOff: changed };
+        else if (oneSynonym(g, m, ctx) || newOrTheNew(g, m, english, ctx)) best = { verdict: 'unsure', accentsOff: changed };
       }
     }
   }
+  // "Dajte mi hleb, molim te": a friend and a stranger in one breath.
+  if (best.verdict === 'right' && mixesYou(input, ctx.answers) && !accepted.some((m) => mixesYou(m, ctx.answers))) best = { ...best, verdict: 'wrong' };
+  // "Ona voli ne kafu": *ne* belongs to its verb.
+  if (best.verdict === 'unsure' && raw.some((w, i) => w === 'ne' && raw[i + 1] && !accepted.some((m) => ` ${foldDiacritics(normalize(m))} `.includes(` ne ${foldDiacritics(raw[i + 1])} `)) && accepted.some((m) => ` ${normalize(m)} `.includes(' ne ')))) best = { ...best, verdict: 'order' };
+  // "Si kako, Ana?": whatever follows, no sentence opens with one of these.
+  if (best.verdict === 'unsure' && NEVER_FIRST.has(raw[0]) && !/^l[i'’]?$/.test(raw[1] ?? '') && !accepted.some((m) => normalize(m).split(' ')[0] === raw[0])) best = { ...best, verdict: 'order' };
+  // "Noć laku": the adjective stands before its noun.
+  if ((best.verdict === 'unsure' || best.verdict === 'right') && accepted.some((m) => turnedRound(raw, m, accepted, ctx))) best = { ...best, verdict: 'order' };
   return best;
 }
+
+/** Adjectives heard after their noun as well: "dan ceo", "nedelje prošle". */
+const EITHER_SIDE = set('ceo sledeći prošli dragi mili');
+const BE = /^(je|su|sam|si|smo|ste|nije|nisu|nisam|nisi|nismo|niste|bi\p{L}*)$/u;
+
+/** The same words, but an adjective of the course's sentence comes right after the noun it belongs to. */
+function turnedRound(given: string[], accepted: string, all: readonly string[], ctx: SerbianContext): boolean {
+  const model = normalize(accepted).split(' ');
+  if (!sameWords(given.map(foldDiacritics), model.map(foldDiacritics))) return false;
+  // "Da li je gotova večera?" can be turned round: there the adjective says something about the noun.
+  const past = model.some((w) => readings(w, ctx).some((r) => r.cell.tense === 'past' && r.lemma !== 'biti'));
+  if (!past && model.some((w) => BE.test(w)) && !/^(to|ovo|ono|ja|ti|on|ona|mi|vi|oni|one)$/.test(model[0])) return false;
+  const has = (sentence: string, pair: string) => ` ${foldDiacritics(sentence)} `.includes(` ${foldDiacritics(pair)} `);
+  return model.some((a, i) => {
+    const noun = model[i + 1];
+    if (!noun || DETERMINERS.has(a) || !has(given.join(' '), `${noun} ${a}`) || all.some((m) => has(normalize(m), `${noun} ${a}`))) return false;
+    const nouns = readings(noun, ctx).filter((r) => r.cell.kind === 'noun');
+    return readings(a, ctx).some((r) => r.cell.kind === 'adj' && !EITHER_SIDE.has(r.lemma) && nouns.some((n) => n.cell.case === r.cell.case && n.cell.num === r.cell.num && n.cell.gender === r.cell.gender));
+  });
+}
+
+/** "Je li" and "bi li" are the exception. */
+const NEVER_FIRST = set('sam si je smo ste su bih bi bismo biste ću ćeš će ćemo ćete me te ga mu joj nam vam im ih se li');
 
 /** "Idi pravo, molim Vas": a friend and a stranger in one breath. */
 export function mixesYou(sentence: string, answers: Answers): boolean {
   const words = normalize(sentence).split(' ');
   const orders = imperatives(answers);
-  const order = (w: string, i: number) => orders.has(w) && words[i - 1] !== 'da' && words[i - 1] !== 'neka';
+  // "Da vas vidi" is no order.
+  const opener = (i: number): string => (i > 0 && isClitic(words[i - 1]) ? opener(i - 1) : (words[i - 1] ?? ''));
+  const order = (w: string, i: number) => orders.has(w) && opener(i) !== 'da' && opener(i) !== 'neka';
   const friend = words.some((w, i) => /^(si|nisi|jesi|ćeš|nećeš|hoćeš|budeš|nemoj|te|tebe|tebi|tobom|tvoj\p{L}*)$/u.test(w) || (/[aei]š$/.test(w) && !NOT_YOU.has(w)) || order(w, i));
   const stranger = words.some((w) => /^(ste|niste|jeste|ćete|nećete|hoćete|budete|nemojte|vas|vam|vama|vaš\p{L}*)$/u.test(w) || (w.endsWith('te') && orders.has(w.slice(0, -2))));
   return friend && stranger;
@@ -562,6 +612,24 @@ function oneSynonym(given: string[], model: string[], ctx: SerbianContext): bool
   const different = given.flatMap((w, i) => (w === model[i] ? [] : [i]));
   if (different.length !== 1) return false;
   const [a, b] = [given[different[0]], model[different[0]]];
-  // Two forms of one word are a mistake of grammar, not a synonym.
+  // Two forms of one word are a mistake of grammar, not a synonym; nor is "dva" for "dve" or "ovaj" for "ovu".
+  const lemmas = new Set(readings(a, ctx).map((r) => r.lemma));
+  if (![a, b].every((w) => /^(noun|verb|adjective|adverb)$/.test(ctx.pos(w) ?? '')) || readings(b, ctx).some((r) => lemmas.has(r.lemma))) return false;
   return !isClitic(a) && !isClitic(b) && a.slice(0, 3) !== b.slice(0, 3) && ctx.synonyms(a, b);
+}
+
+/**
+ * "Kupila je nov telefon" or "novi telefon": the textbook keeps "novi" for "the new", people say both.
+ * Not after "je" ("To je dobar film"), not in greetings, and "moj novi telefon" has only the long form.
+ */
+function newOrTheNew(given: string[], model: string[], english: string, ctx: SerbianContext): boolean {
+  if (given.length !== model.length || !/\b(a|an|the|one)\b/.test(english)) return false;
+  const different = given.flatMap((w, i) => (w === model[i] ? [] : [i]));
+  if (different.length !== 1) return false;
+  const i = different[0];
+  const masculine = (w: string) => readings(w, ctx).filter((r) => r.cell.kind === 'adj' && !r.cell.degree && r.cell.case === 'nom' && r.cell.num === 'sg' && r.cell.gender === 'm');
+  const [a, b] = [masculine(given[i]), masculine(model[i])];
+  const before = model.slice(0, i);
+  const is = before.some((w) => /^(je|sam|si|smo|ste|su)$/.test(w)) && !model.some((w) => readings(w, ctx).some((r) => r.cell.tense === 'past'));
+  return a.some((r) => b.some((x) => x.lemma === r.lemma)) && !is && !DETERMINERS.has(before.at(-1) ?? '') && readings(model[i + 1] ?? '', ctx).some((r) => r.cell.kind === 'noun' && r.cell.gender === 'm') && model[i + 1] !== 'dan';
 }

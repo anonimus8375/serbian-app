@@ -69,6 +69,9 @@ const REVIEW_NUDGE = 12;
 /** Two taps closer than this (ms) are one double tap. */
 const DOUBLE_TAP = 300;
 
+/** Has one of the little words that go second. */
+const LITTLE = /(^|\s)(sam|si|je|smo|ste|su|se|bih|bi|bismo|biste|[ćc]u|[ćc]e[šs]?|[ćc]emo|[ćc]ete|me|te|ga|mu|joj|ih|im|mi|ti|nam|vam|nas|vas|li)(?=[\s.,!?]|$)/i;
+
 export function SessionScreen({ session, onClose, onReview }: Props) {
   const course = useCourse();
   const [queue, setQueue] = useState(session.steps);
@@ -492,7 +495,12 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
                       : 'The words are right, but I can’t vouch for the sentence, so it doesn’t count either way.'}
                   </p>
                 )}
-                {feedback.order && <p>The right words. Little ones like <em lang="sr-Latn">sam, se, je</em> go second in the sentence.</p>}
+                {feedback.order &&
+                  (LITTLE.test(answer ?? '') ? (
+                    <p>The right words. Little ones like <em lang="sr-Latn">sam, se, je</em> go second in the sentence.</p>
+                  ) : (
+                    <p>The right words, in the wrong order.</p>
+                  ))}
                 {!feedback.correct && feedback.expected && feedback.expected !== step.cyrillic?.reading && (
                   <p>
                     {feedback.unsure ? 'A sure way to say it' : 'Correct answer'}:{' '}
