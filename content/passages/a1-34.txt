@@ -1,0 +1,20 @@
+# Stan za vas! | A flat for you!
+kind: Advert
+about: You are looking for a flat to rent in Belgrade. This advert sounds very good. Listen carefully.
+
+text: Tražite stan u centru? Ovo je stan za vas! = Looking for a flat in the centre? This is the flat for you!
+text: Stan je mali, ali ima sve. Jedna soba je i dnevna soba, i spavaća soba, i trpezarija. Kuhinja je blizu kreveta. Vrlo blizu! = The flat is small, but it has everything. One room is the living room, the bedroom and the dining room. The kitchen is close to the bed. Very close!
+text: Stan je na petom spratu. Nema lifta, ali to je super: imate teretanu svaki dan. = The flat is on the fifth floor. There’s no lift, but that’s great: you get a gym every day.
+text: Terasa? Naravno! Mala je, za jednu stolicu. = A terrace? Of course! It’s small, for one chair.
+text: Kraj je miran. Bučno je samo petkom, subotom i kad vozovi idu. Stanica je preko puta. = The area is quiet. It’s noisy only on Fridays, on Saturdays and when the trains go by. The station is across the road.
+text: Komšije su fine. Jedan komšija igra košarku. U stanu. = The neighbours are nice. One neighbour plays basketball. In his flat.
+text: Cena? Dobra! Zovite odmah! = The price? Good! Call right away!
+
+new: krevet, kreveta = a bed; stolicu = a chair; bučno = noisy; na petom spratu = on the fifth floor; vrlo = very; tražite = you are looking for
+
+q ear gist: What is the advert for? -> A flat to rent | A gym | A hotel room :: “Ovo je stan za vas!”
+q ear detail: How many rooms are there to live in? -> One | Two | Three :: One room is “i dnevna soba, i spavaća soba, i trpezarija”.
+q intent: “Imate teretanu svaki dan.” What is the advert hiding? -> You have to climb five floors on foot | There’s a gym in the building | The rent is high :: “Na petom spratu. Nema lifta.”
+q inference: How quiet is the area really? -> Not quiet at all | Very quiet, day and night | Quiet at weekends :: Noisy on Fridays and Saturdays, and the station is across the road.
+q tone: Why is the price only “good”? -> They don’t want to say it | It’s the same as everywhere | It’s written on the door :: A good offer would give a number. This one says “call right away”.
+dictate: Stan je na petom spratu. Nema lifta.

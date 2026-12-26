@@ -11,6 +11,8 @@ export interface ExerciseProps<T extends Exercise['type']> {
   onSubmit: () => void;
   /** Interactive types (match, conversation, roleplay) report the result themselves. */
   onComplete: (correct: boolean, missed?: string[]) => void;
+  /** Who says it, whatever voice the learner chose. */
+  voice?: 'f' | 'm';
   /** The hint was opened before answering. */
   onHint?: () => void;
 }

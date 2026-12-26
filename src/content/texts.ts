@@ -46,6 +46,8 @@ export function spokenLines(ex: Exercise): SpokenLine[] {
         { text: n.line, speaker: n.speaker },
         ...n.replies.map((r) => ({ text: r.text })),
       ]);
+    case 'passage':
+      return ex.lines.map((l) => ({ text: l.text, speaker: l.speaker }));
   }
 }
 

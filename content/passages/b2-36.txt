@@ -1,0 +1,24 @@
+# Poštovani korisniče | Dear customer
+kind: Emails
+about: Mr Branko Lukić has bought a toaster online. He received something else. What follows is his correspondence with the company.
+questions: sr
+
+text: Poštovani, u ponedeljak sam od vas naručio toster. Danas je stigla violina. Molim vas da mi pošaljete toster i kažete šta da radim sa violinom. S poštovanjem, Branko Lukić. = Dear Sir or Madam, on Monday I ordered a toaster from you. Today a violin arrived. Please send me the toaster and tell me what to do with the violin. Yours faithfully, Branko Lukić.
+text: Poštovani korisniče, hvala na vašoj poruci. Drago nam je što ste zadovoljni. Ocenite nas sa pet zvezdica! = Dear customer, thank you for your message. We’re glad you’re satisfied. Rate us five stars!
+text: Poštovani, nisam zadovoljan. Violina ne peče hleb. Probao sam. = Dear Sir or Madam, I’m not satisfied. The violin doesn’t toast bread. I’ve tried.
+text: Poštovani korisniče, žao nam je zbog problema sa vašim proizvodom „violina“. Da li ste probali da ga isključite i ponovo uključite? = Dear customer, we’re sorry about the problem with your product “violin”. Have you tried switching it off and on again?
+text: Poštovani, pišem vam treći put. Da li ovo čita živ čovek? Ako čita, molim da mi napiše jednu rečenicu koju mašina ne bi napisala. = Dear Sir or Madam, I’m writing to you for the third time. Is a living person reading this? If so, please write me one sentence that a machine wouldn’t write.
+text: Poštovani gospodine Lukiću, ja sam Jelica. Sedim u podrumu bez prozora, danas imam sto četrdeset ovakvih poruka i vaša mi je jedina bila smešna. Violinu je naručio jedan dečak iz Čačka. On je dobio vaš toster. Njegova majka kaže da je plakao. = Dear Mr Lukić, I’m Jelica. I’m sitting in a basement without windows, I’ve got a hundred and forty messages like this today, and yours was the only one that made me laugh. The violin was ordered by a boy from Čačak. He got your toaster. His mother says he cried.
+text: Draga Jelice, zašto to niste odmah rekli? Pošaljite mi adresu. Odneću violinu sam, to je samo sat i po vožnje. = Dear Jelica, why didn’t you say so at once? Send me the address. I’ll take the violin there myself, it’s only an hour and a half’s drive.
+text: Poštovani gospodine Lukiću, to je protiv pravila. Adresa je u prilogu. = Dear Mr Lukić, that’s against the rules. The address is attached.
+text: Draga Jelice, violina je stigla. Dečak mi je odsvirao jednu pesmu. Bilo je užasno. Nikad nisam čuo ništa lepše. Toster sam im ostavio, jer su dotle već svi zavoleli tost. Pet zvezdica. Branko = Dear Jelica, the violin has arrived. The boy played me a song. It was terrible. I’ve never heard anything more beautiful. I left them the toaster, because by then they’d all fallen in love with toast. Five stars. Branko
+
+new: korisniče! = customer; toster = a toaster, toast; violinom = a violin; ocenite = rate; peče = bakes, toasts; rečenicu! = a sentence; ovakvih = like these; odsvirao = played; dotle = by then; zavoleli = fell in love with; napiše! = writes; pesmu! = a song; živ! = alive; pošaljite! = send; proizvodom = a product; ponovo! = again
+names: Branko, Lukić, Lukiću, Jelica, Jelice, Čačka
+q ear gist: Kakav je problem imao gospodin Lukić? -> Dobio je pogrešan paket | Toster mu se pokvario | Nije platio na vreme :: “Naručio sam toster. Danas je stigla violina.”
+q ear detail: Ko je naručio violinu? -> Jedan dečak | Jelica | Gospodin Lukić :: “Violinu je naručio jedan dečak iz Čačka.”
+q inference: Ko je pisao prva dva odgovora? -> Mašina | Jelica | Direktor firme :: “Da li ste probali da ga isključite i ponovo uključite?” is no way to speak of a violin.
+q intent: „To je protiv pravila. Adresa je u prilogu.“ Šta Jelica stvarno hoće? -> Da on odnese violinu dečaku | Da on prestane da piše | Da on kupi drugi toster :: One sentence for the company, the next one for the boy.
+q inference: „Bilo je užasno. Nikad nisam čuo ništa lepše.“ Kako to može? -> Loše je svirao, ali je bio srećan | Violina je bila pokvarena | Branko ne voli muziku :: It isn’t the playing that moved him.
+q tone: Kako se menja jezik ovih poruka? -> Prvo je hladan, na kraju topao | Prvo je topao, na kraju hladan | Uvek je isti :: From “Poštovani korisniče” to “Draga Jelice”.
+dictate: Molim vas da mi pošaljete toster i kažete šta da radim sa violinom.

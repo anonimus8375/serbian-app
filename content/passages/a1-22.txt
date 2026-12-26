@@ -1,0 +1,18 @@
+# Marko kuva | Marko is cooking
+kind: Voice message
+about: Marko works from home. It’s noon, and he sends Ana a message at work.
+
+marko: Ana, zdravo! Kako si, jesi li gladna? Odlično, zato što ja danas kuvam ručak! Ozbiljno! = Ana, hi! How are you, are you hungry? Great, because I’m cooking lunch today! Seriously!
+marko: Imam sve: krompir, piletinu, luk i jedan paradajz. Za predjelo supa, za ručak piletina. A za dezert imamo jabuke. = I’ve got everything: potatoes, chicken, onions and one tomato. Soup as a starter, chicken for lunch. And for dessert we have apples.
+marko: Supa je već tu. Malo je slana. Dobro, vrlo je slana. Nema problema, imamo piletinu! = The soup’s here already. It’s a bit salty. OK, it’s very salty. No problem, we have the chicken!
+marko: Čekaj… šta je ovo? Ne, ne, ne! Ništa, Ana, sve je u redu. Samo… piletina je sad malo crna. = Wait… what’s this? No, no, no! Nothing, Ana, everything’s fine. It’s just that… the chicken is a little black now.
+marko: Znaš šta? Danas ručamo u kafani. Ja častim! A za večeru… imamo jabuke. = You know what? Today we’re having lunch at the kafana. It’s on me! And for dinner… we have apples.
+
+new: crna = black; vrlo = very
+
+q ear gist: Why does Marko send the message? -> To tell Ana about lunch | To ask Ana for a recipe | To say he’s ill :: “Ja danas kuvam ručak!”
+q ear detail: What is wrong with the soup? -> There’s too much salt in it | It’s cold | There’s no chicken in it :: “Dobro, vrlo je slana.”
+q inference: What happens while he is talking? -> The chicken burns | Ana comes home | The soup falls on the floor :: “Čekaj… šta je ovo? … piletina je sad malo crna.”
+q intent: Why does he suggest the kafana? -> There’s nothing left to eat but apples | He wants to meet friends | It’s Ana’s birthday :: The soup is too salty and the chicken is black.
+q tone: “Sve je u redu.” Is it? -> No, he is trying not to worry her | Yes, lunch is ready | Yes, he is just tired :: He says it right after “Ne, ne, ne!”
+dictate: Danas ručamo u kafani. Ja častim!

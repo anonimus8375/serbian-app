@@ -1,0 +1,25 @@
+# Nema problema, Miro! | No problem, Mira!
+kind: Voice messages
+about: Mira is at her sister’s. Her husband Zoran is alone at home, and guests are coming at seven.
+
+mira: Zorane, ja sam kod Lidije. Slušaj, Bora dolazi u sedam. Molim te, usisaj sobu, operi sudove i iznesi smeće. = Zoran, I’m at Lidija’s. Listen, Bora’s coming at seven. Please hoover the room, wash the dishes and take the rubbish out.
+zoran: Nema problema, Miro! Sve je već čisto! = No problem, Mira! Everything’s clean already!
+mira: Stvarno? Bravo! = Really? Well done!
+zoran: Samo jedno pitanje. Gde je usisivač? = Just one question. Where’s the hoover?
+mira: U hodniku, u ormaru. Kao uvek. A veš? = In the hall, in the cupboard. As always. And the laundry?
+zoran: Veš! Naravno! Miro… gde je veš mašina? = The laundry! Of course! Mira… where’s the washing machine?
+mira: Zorane! U kupatilu! Živiš tu dvadeset godina! = Zoran! In the bathroom! You’ve lived there for twenty years!
+zoran: Znam, znam, šalim se! Sve je u redu. Hajde da večeramo u kafani. = I know, I know, I’m joking! Everything’s fine. Let’s have dinner at the kafana.
+mira: Zašto? Imamo sarmu u kuhinji. = Why? We’ve got sarma in the kitchen.
+zoran: Imamo sarmu, ali nemamo kuhinju. Sad je tu more. = We’ve got sarma, but we haven’t got a kitchen. Now there’s a sea here.
+mira: Zorane, ništa ne radi! Stižem! = Zoran, don’t do anything! I’m on my way!
+
+new: pitanje = a question
+
+q ear gist: What does Mira want from Zoran? -> That he cleans the flat | That he cooks dinner | That he comes to Lidija’s :: “Usisaj sobu, operi sudove i iznesi smeće.”
+q ear detail: Where is the washing machine? -> In the bathroom | In the hall | In the kitchen :: “U kupatilu! Živiš tu dvadeset godina!”
+q inference: “Sve je već čisto!” Is that true? -> No, he hasn’t even found the hoover | Yes, he has finished | Yes, but only the kitchen :: The next thing he asks is “Gde je usisivač?”
+q inference: “Sad je tu more.” What happened? -> There’s water all over the kitchen | He is dreaming of a holiday | He bought fish for dinner :: So they can’t eat at home, and Mira rushes back.
+q tone: How does Mira sound by the end? -> Alarmed | Proud of him | Bored :: “Ništa ne radi! Stižem!”
+dictate: Hajde da večeramo u kafani.
+dictate: Molim te, usisaj sobu, operi sudove i iznesi smeće.

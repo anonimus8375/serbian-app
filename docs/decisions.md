@@ -510,3 +510,23 @@ Second half of the same request. Lesson content, unit order and the content sche
 - **How they were checked:** no native speaker has read them one by one. Every sentence and every accepted answer was reread in full
   after writing (about 60 were rewritten), and the compiler refuses words not taught yet, repeats and long sentences.
 - **Audio:** 2,539 new clips, 44 MB; 569 MB in all, of the 1,000 MB GitHub Pages allows.
+
+## Stories to hear and read, similar sounds, longer dictation (26 December 2026)
+
+- **84 original texts** (18 at A1, 20 at A2, 22 at B1, 24 at B2; format in `docs/content-format.md`), about 14,300 words: letters, radio, notices,
+  adverts, diaries, messages, tales. The longest text before had 139 words. A new exercise type, `passage`, in a file of its own:
+  unit files and their schema are unchanged.
+- **Listen first.** The text shows only after it has been heard to the end, or by choice ("I can't listen now"). Then questions by ear, the
+  text with word hints, questions between the lines, and a sentence or two to write from dictation.
+- **481 questions**, two thirds on inference, tone or intent. In Serbian from B1-36 on.
+- **Two speeds, pause, one line back.** People keep their own voice; where a narrator reads, the learner chooses the voice.
+- **Extra, never in the way.** A text opens after its unit, and nothing on the path waits for it. It gives XP like a lesson, is saved as
+  `<unit>-text`, and leaves the plan of the reviews alone.
+- **Lengths:** A1 80 to 120 words, so that A1 words are enough; A2 from 150, B1 from 180, B2 from 200, none over 400.
+- **Similar sounds** (Review): š/s, ž/z, č/c, č/ć, đ/dž, lj/l and nj/n. The recordings were measured: š/s, ž/z and č/c are far apart in both voices;
+  č/ć and đ/dž only in Sophie's, so only she says those. *Kuče/kuće* came out nearly the same and was replaced; đ/dž has two pairs only, and
+  *đon/Džon* are close. lj/l and nj/n cannot be measured this way. The voices are synthetic: a native speaker's recordings would be better.
+- **Listening** has longer sentences to write, as far as the finished lessons have them. Dictation is strict (one wrong word is a
+  mistake), accents are forgiven.
+- **How they were checked:** the compiler refuses words not taught, wrong lengths and questions without enough inference; every text
+  was reread in full after writing. No native speaker has read them.

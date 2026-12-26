@@ -228,6 +228,19 @@ contradict them. Add a line here whenever a unit states a new fact.
 - **Vesna**: the neighbour in Alberto's building; knows everything about everyone. Has a
   daughter in Novi Sad; Alberto waters her plants (A2-29).
 
+## Small facts from the longer texts (`content/passages`)
+- A1: Zoran floods the kitchen while Mira is out (A1-38). Marko cooks badly, or thinks he does well (A1-22, A1-26). Čika Bora plays chess
+  with Steva, who never wins (A1-28).
+- A2: the waiter who saw Nenad bring Lidija a beer instead of a juice, their first meeting (A2-05). Vesna doesn't like
+  chocolate (A2-22). Duda once dialled Marko by mistake and has sent him sarma since (A2-26). In the park Alberto found Medo, a lost
+  dog, and got his owner's number (A2-39). At the old firm Stefan's yoghurt was eaten by the boss, a woman (A2-46).
+- B1: Maja, Una's colleague, met her new boss in the lift; he has an umbrella with ducks (B1-21). Vesna reported Miloš's guitar
+  case to the police (B1-23). Duda has no bank account, her money is in a jar; a caller who says he is Nikola, like her late husband, gets a cooking lesson (B1-37).
+- B2: the family chat is called "Porodica" (B2-26). Čika Bora's catfish, which he let go (B2-32). Old Steva lives alone on the first floor
+  of the building and listens for Vesna on the stairs; Mrs Mirković, second floor, wants to see her curtains (B2-34). In 1977
+  Mira, Lidija and their parents drove to the sea in a fića, sold in 1984 (B2-43).
+- Everybody else in these texts (letters, radio, tales) appears only there.
+
 ## How people address each other
 - Alberto uses *ti* with Una, friends and Tara; *Vi* with Duda, Lidija, Nenad, Mira and Zoran until B2-37,
   when Nenad proposes *ti* and the whole family follows. Vesna and he always say *Vi* to each other, both ways.

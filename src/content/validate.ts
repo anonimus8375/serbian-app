@@ -15,7 +15,7 @@ export interface ContentFiles {
   units: ContentFile[];
 }
 
-const CYRILLIC = /[Ѐ-ӿԀ-ԯ]/;
+export const CYRILLIC = /[Ѐ-ӿԀ-ԯ]/;
 
 /** Croatian or ijekavian words that slip in easily; the course is ekavian Serbian. */
 const NOT_SERBIAN_WORDS = [
@@ -27,7 +27,7 @@ const NOT_SERBIAN_WORDS = [
   'kolodvor', 'španjolska', 'njemačka', 'španjolka', 'talijan', 'talijanski', 'siječanj', 'veljača',
   'ožujak', 'travanj', 'svibanj', 'lipanj', 'srpanj', 'kolovoz', 'rujan', 'listopad', 'prosinac',
 ];
-const NOT_SERBIAN = new RegExp(`(?<!\\p{L})(${NOT_SERBIAN_WORDS.join('|')})(?!\\p{L})`, 'iu');
+export const NOT_SERBIAN = new RegExp(`(?<!\\p{L})(${NOT_SERBIAN_WORDS.join('|')})(?!\\p{L})`, 'iu');
 
 /** Formats a zod issue path as $.lessons[0].title */
 function formatPath(path: readonly PropertyKey[]): string {

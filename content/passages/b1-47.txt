@@ -1,0 +1,26 @@
+# Ko vam je ovo radio? | Who did this for you?
+kind: Voice message
+about: Every repairman in Serbia starts with the same question. This one is looking at a bathroom, and his client is listening on the phone.
+cast: majstor = Rade
+questions: sr
+
+majstor: Dobar dan, gospodine, ovde majstor Rade. Ušao sam, ključ je bio kod komšinice. Gledam vaše kupatilo. Gledam ga već deset minuta. Ko vam je ovo radio? = Good morning, sir, this is Rade, the repairman. I’m in, the key was at the neighbour’s. I’m looking at your bathroom. I’ve been looking at it for ten minutes. Who did this for you?
+majstor: Slavina curi, to ste mi rekli. Ali niste mi rekli da topla voda ide na hladnu slavinu, a hladna na toplu. Kako se vi tuširate? Po sećanju? = The tap’s leaking, you told me that. But you didn’t tell me that the hot water goes to the cold tap and the cold to the hot. How do you take a shower? From memory?
+majstor: Otvorio sam zid. Unutra sam našao novine iz 1998, jednu kašiku i cev koja ne ide nigde. Ona počinje, ide lepo, i onda se predomisli. = I’ve opened up the wall. Inside I found a newspaper from 1998, a spoon and a pipe that doesn’t go anywhere. It starts, goes along nicely, and then it changes its mind.
+majstor: A pločice! Moj deda je imao jedno oko i bolje je stavljao pločice. Ova u uglu nije ni pločica. To je tanjir. = And the tiles! My grandfather had one eye and he laid tiles better. This one in the corner isn’t even a tile. It’s a plate.
+majstor: Ne kažem ništa, ja nikad ne govorim loše o kolegama. Ali taj čovek nije majstor. Taj čovek je pesnik. Kad bih ga sreo, pitao bih ga samo jedno: zašto? = I’m not saying anything, I never speak ill of colleagues. But that man isn’t a repairman. That man’s a poet. If I met him, I’d ask him just one thing: why?
+majstor: Čekajte… iza ogledala nešto piše. „Radio majstor Rade, juli 1998.“ = Wait… there’s something written behind the mirror. “Work done by Rade, July 1998.”
+majstor: Samo malo. = Just a moment.
+majstor: Gospodine, ovde opet Rade. Znate šta? Kad čovek bolje pogleda, to je uradio neko mlad. Ali vidi se talenat! Dvadeset i nešto godina, i tek sad curi. Danas se to više ne radi tako. = Sir, it’s Rade again. You know what? When you take a closer look, somebody young did this. But you can see the talent! Twenty-something years, and it’s only started leaking now. They don’t do it like that any more.
+majstor: Popraviću sve do petka i nećete mi platiti ništa. To ide uz majstora Radeta. = I’ll fix everything by Friday and you won’t pay me a thing. It comes with Rade’s work.
+majstor: A tanjir bih ostavio. Lepo stoji. = But I’d leave the plate. It looks nice there.
+
+new: tuširate = take a shower; sećanju = memory; stavljao = put, laid; pesnik = a poet; ogledala = the mirror; pogleda = takes a look; talenat = talent; tek = only; govorim! = speak; predomisli = changes its mind; unutra! = inside; pločica = a tile; juli = July; kašiku! = a spoon
+names: Rade, Radeta
+q ear gist: Šta majstor misli o kupatilu? -> Urađeno je jako loše | Lepo je i novo | Previše je malo :: Swapped taps, a pipe to nowhere, a plate among the tiles.
+q ear detail: Šta je našao u zidu? -> Novine i kašiku | Novac | Čašu :: “Novine iz 1998, jednu kašiku i cev koja ne ide nigde.”
+q inference: Ko je radio kupatilo 1998. godine? -> On sam | Njegov deda | Gospodin :: “Radio majstor Rade, juli 1998.”
+q tone: Kako posle toga priča o tom majstoru? -> Mnogo lepše | Još gore | Ne priča više o njemu :: Suddenly it’s “neko mlad” with “talenat”.
+q intent: Zašto neće da uzme novac? -> Stid ga je | Bogat je | Gospodin mu je prijatelj :: He is repairing his own work, but he won’t say so.
+q inference: Da li je majstor rekao istinu gospodinu? -> Nije, ali može da se razume | Jeste, čim je video svoje ime | Jeste, ali kasno :: He never says it was him. Refusing the money gives him away.
+dictate: Popraviću sve do petka i nećete mi platiti ništa.

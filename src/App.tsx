@@ -4,6 +4,8 @@ import { UpdateBanner } from './components/UpdateBanner.tsx';
 import { loadCourse, loadCyrillic } from './content/bundled.ts';
 import type { Unit } from './content/schema.ts';
 import { cyrillicSession } from './engine/cyrillicSession.ts';
+import { passageDone, passageOpen, passageSession } from './engine/passages.ts';
+import { soundsSession } from './engine/sounds.ts';
 import { currentUnit, pathNodes, reachedUnits, type PathNode } from './engine/path.ts';
 import {
   checkpointSession,
@@ -28,6 +30,7 @@ import { LearnScreen } from './screens/LearnScreen.tsx';
 import { MeScreen } from './screens/MeScreen.tsx';
 import { ReviewScreen } from './screens/ReviewScreen.tsx';
 import { SessionScreen } from './screens/SessionScreen.tsx';
+import { TextCard, TextsScreen } from './screens/TextsScreen.tsx';
 import { UnitGuide } from './screens/UnitGuide.tsx';
 import { Button } from './ui/Button.tsx';
 import { CourseProvider } from './ui/CourseContext.tsx';
@@ -56,6 +59,7 @@ export function App() {
   const [session, setSession] = useState<{ run: number; now: Session } | null>(null);
   const [guide, setGuide] = useState<Unit | null>(null);
   const [alphabet, setAlphabet] = useState(false);
+  const [library, setLibrary] = useState(false);
   const [testOut, setTestOut] = useState<Unit | null>(null);
   // A lesson waiting for the answer to "Review first?", asked once a day.
   const [asking, setAsking] = useState<PathNode | null>(null);
@@ -109,10 +113,16 @@ export function App() {
 
   const jump = testOut ? unitsToSkip(course, testOut, progress).length : 0;
 
-  const startReview = (mode: 'review' | 'weak' | 'listening') =>
+  const startText = (unitId: string) => open(passageSession(course, unitId));
+  const textIds = [...course.passages.keys()];
+  const texts = { all: textIds.length, open: textIds.filter((u) => passageOpen(progress, u)).length, done: textIds.filter((u) => passageDone(progress, u) && passageOpen(progress, u)).length };
+
+  const startReview = (mode: 'review' | 'weak' | 'listening' | 'sounds') =>
     open(
       mode === 'listening'
         ? listeningSession(course, getProgress())
+        : mode === 'sounds'
+        ? soundsSession()
         : reviewSession(course, getProgress(), dayKey(), mode),
     );
 
@@ -135,10 +145,14 @@ export function App() {
               jumpTo={jumpTo}
               onGuide={setGuide}
               extra={cyrillicCard}
+              after={(unit) => {
+                const text = course.passages.get(unit.id);
+                return text && <TextCard text={text} unitId={unit.id} progress={progress} onStart={startText} />;
+              }}
             />
           )}
           {tab === 'review' && (
-            <ReviewScreen due={s.due} left={s.reviewsLeft} weak={weak} learned={s.itemsMet} accuracy={s.reviewAccuracy} onStart={startReview} />
+            <ReviewScreen due={s.due} left={s.reviewsLeft} weak={weak} learned={s.itemsMet} accuracy={s.reviewAccuracy} texts={texts} onTexts={() => setLibrary(true)} onStart={startReview} />
           )}
           {tab === 'grammar' && <GrammarScreen reached={reached} extra={cyrillicCard} />}
           {tab === 'me' && <MeScreen level={level} />}
@@ -172,6 +186,8 @@ export function App() {
             onClose={() => setAlphabet(false)}
           />
         )}
+
+        {library && <TextsScreen course={course} progress={progress} onStart={startText} onClose={() => setLibrary(false)} />}
 
         {asking && (
           <Sheet label="Review first?" onClose={() => setAsking(null)}>

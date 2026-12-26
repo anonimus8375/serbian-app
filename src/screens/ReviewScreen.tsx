@@ -8,10 +8,13 @@ interface Props {
   weak: number;
   learned: number;
   accuracy: number | null;
-  onStart: (mode: 'review' | 'weak' | 'listening') => void;
+  /** Longer texts: done, open and in all. */
+  texts: { done: number; open: number; all: number };
+  onTexts: () => void;
+  onStart: (mode: 'review' | 'weak' | 'listening' | 'sounds') => void;
 }
 
-export function ReviewScreen({ due, left, weak, learned, accuracy, onStart }: Props) {
+export function ReviewScreen({ due, left, weak, learned, accuracy, texts, onTexts, onStart }: Props) {
   const empty = learned === 0;
   return (
     <div className="screen">
@@ -49,13 +52,37 @@ export function ReviewScreen({ due, left, weak, learned, accuracy, onStart }: Pr
         <Icon name="chevron" size={20} className="faint" />
       </button>
 
+      <button className="card card-pressable row-card" onClick={onTexts}>
+        <span className="row-icon c-teal">
+          <Icon name="headphones" size={26} />
+        </span>
+        <span className="row-text">
+          <h3>Stories</h3>
+          <span className="muted">{texts.open === 0 ? 'Longer texts to hear and read. The first opens soon.' : texts.open > texts.done ? `${texts.open - texts.done} waiting: listen, then read` : `${texts.done} of ${texts.all} done. More open as you go.`}</span>
+        </span>
+        <Icon name="chevron" size={20} className="faint" />
+      </button>
+
       <button className="card card-pressable row-card" disabled={empty} onClick={() => onStart('listening')}>
         <span className="row-icon c-purple">
           <Icon name="speaker" size={26} />
         </span>
         <span className="row-text">
           <h3>Listening</h3>
-          <span className="muted">Train your ear with what you know</span>
+          <span className="muted">Train your ear with what you know, short and long</span>
+        </span>
+        <Icon name="chevron" size={20} className="faint" />
+      </button>
+
+      <button className="card card-pressable row-card" onClick={() => onStart('sounds')}>
+        <span className="row-icon c-orange">
+          <Icon name="target" size={26} />
+        </span>
+        <span className="row-text">
+          <h3>Similar sounds</h3>
+          <span className="muted">
+            <span lang="sr-Latn">naš</span> or <span lang="sr-Latn">nas</span>? <span lang="sr-Latn">veče</span> or <span lang="sr-Latn">veće</span>?
+          </span>
         </span>
         <Icon name="chevron" size={20} className="faint" />
       </button>

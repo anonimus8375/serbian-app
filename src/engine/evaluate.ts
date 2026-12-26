@@ -1,5 +1,5 @@
 // Checks an answer for every exercise type that has a single answer. Matching,
-// conversations and roleplays are interactive: their components report the result.
+// conversations, roleplays and longer texts are interactive: their components report the result.
 import type { Course } from '../content/course.ts';
 import { fillGap, promptKey } from '../content/texts.ts';
 import type { Exercise } from '../content/schema.ts';
@@ -96,9 +96,10 @@ export function evaluate(ex: Exercise, typed: string, course?: Course): Feedback
     case 'match':
     case 'conversation':
     case 'roleplay':
+    case 'passage':
       throw new Error(`${ex.type} exercises report their own result`);
   }
 }
 
 /** True for types the lesson checks with the Check button. */
-export const hasSingleAnswer = (ex: Exercise) => !['match', 'conversation', 'roleplay'].includes(ex.type);
+export const hasSingleAnswer = (ex: Exercise) => !['match', 'conversation', 'roleplay', 'passage'].includes(ex.type);

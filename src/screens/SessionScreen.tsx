@@ -20,6 +20,7 @@ import { DialogueEx } from '../exercises/DialogueEx.tsx';
 import { FillEx } from '../exercises/FillEx.tsx';
 import { ListenEx } from '../exercises/ListenEx.tsx';
 import { MatchEx } from '../exercises/MatchEx.tsx';
+import { PassageHelp, PassageIntro, PassageText } from '../exercises/PassageEx.tsx';
 import { MeetEx } from '../exercises/MeetEx.tsx';
 import { RoleplayEx } from '../exercises/RoleplayEx.tsx';
 import { SpeakButton } from '../exercises/SpeakButton.tsx';
@@ -78,6 +79,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const [first, setFirst] = useState<Map<string, boolean | null>>(new Map());
   const [combo, setCombo] = useState(0);
   const [solved, setSolved] = useState(0);
+  // A longer text shown although it was not heard: no way to listen now.
+  const [readable, setReadable] = useState(false);
   const [quitAsk, setQuitAsk] = useState(false);
   const [reporting, setReporting] = useState(false);
   const [card, setCard] = useState<GrammarCard | null>(session.intro ?? null);
@@ -102,7 +105,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     const hints = Object.fromEntries([...map].map(([k, g]) => [k, g.en]));
     // A form only the new sentences use: the hint says which word it is.
     for (const [form, word] of Object.entries(course.formOf)) if (map.has(word)) hints[form] ??= `${map.get(word)!.en} (from “${written(word)}”)`;
-    return hints;
+    const text = session.steps.find((s) => s.passage)?.passage!.text;
+    return text ? { ...hints, ...text.words } : hints;
   }, [course, session, isLesson]);
 
   // Words and chunks met for the first time: listed at the end, then in spaced repetition.
@@ -122,7 +126,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
               if (serbian === undefined) help.current.hint = true;
               else for (const k of [glossKey(serbian), ...keysIn(serbian, (w) => course.glossary.has(w))]) help.current.words.add(k);
             },
-            sr: gloss, en: step?.closed && !feedback ? {} : course.glossaryEn, isNew: (k: string) => !!step?.fresh?.includes(k) },
+            sr: gloss, en: step?.closed && !feedback ? {} : course.glossaryEn, isNew: (k: string) => !!step?.fresh?.includes(k) || (step?.passage ? k in step.passage.text.words : false) },
     [gloss, course, step, feedback, isTest],
   );
 
@@ -134,7 +138,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     const add = (v: NeuralVoice, t: string) => byVoice.set(v, [...(byVoice.get(v) ?? []), t]);
     for (const s of session.steps) {
       const cue = s.practice?.line;
-      for (const line of [...spokenLines(s.ex), ...(cue ? [{ text: cue, speaker: s.practice?.speaker }] : [])]) {
+      // The options of a question on a text are not read out.
+      for (const line of [...(s.passage && s.ex.type === 'choice' ? [] : spokenLines(s.ex)), ...(cue ? [{ text: cue, speaker: s.practice?.speaker }] : [])]) {
         const g = line.speaker ? course.characters[line.speaker]?.gender : undefined;
         add(g === 'f' ? 'sophie' : g === 'm' ? 'nicholas' : chosen, line.text);
         keysIn(line.text, (k) => k in gloss).forEach((k) => add(chosen, k));
@@ -157,7 +162,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   };
 
   const praise = useMemo(() => PRAISE[Math.floor(Math.random() * PRAISE.length)], [pos]);
-  const scored = (s: SessionStep) => s.ex.type !== 'conversation' && !s.meet;
+  const scored = (s: SessionStep) => s.ex.type !== 'conversation' && s.ex.type !== 'passage' && !s.meet;
 
   /** Records the first attempt at a step; reviews grade their items right away. Null: the rules can't tell. */
   const record = (s: SessionStep, outcome: Outcome) => {
@@ -187,7 +192,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     const result = step.practice ? judge(course, step.practice, answer) : evaluate(step.ex, answer, course);
     changedAt.current = performance.now();
     setFeedback(result);
-    setWhy(result.correct || result.unsure || result.order ? null : explained(step, answer));
+    // The questions on a text say themselves where the answer stands.
+    setWhy(result.correct || result.unsure || result.order || (step.passage && step.ex.type === 'choice') || session.kind === 'sounds' ? null : explained(step, answer));
     record(step, { feedback: result, answer });
     if (result.unsure) {
       // Neither right nor wrong: it counts for nothing, and the lesson goes on.
@@ -220,6 +226,14 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     [step], // record() only reads state that changes with the step
   );
 
+  // A text can be played, and so heard to the end, more than once.
+  const readAt = useRef('');
+  const read = useCallback(() => {
+    if (!step || readAt.current === step.key) return;
+    readAt.current = step.key;
+    complete(true);
+  }, [complete, step]);
+
   const finish = () => {
     const scoredSteps = session.steps.filter((s) => scored(s) && first.get(s.key) !== null);
     const right = scoredSteps.filter((s) => first.get(s.key)).length;
@@ -237,6 +251,10 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     } else if (session.cyrillicId) {
       const lessonId = session.cyrillicId;
       xp = sessionXp('cyrillic', { perfect, repeat: !!progress.lessons[lessonId] });
+      updateProgress((p, today) => finishLesson(p, { lessonId, xp, accuracy, items: [] }, today));
+    } else if (session.textId) {
+      const lessonId = session.textId;
+      xp = sessionXp('text', { perfect, repeat: !!progress.lessons[lessonId] });
       updateProgress((p, today) => finishLesson(p, { lessonId, xp, accuracy, items: [] }, today));
     } else {
       passed = accuracy >= PASS_ACCURACY;
@@ -313,7 +331,13 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     const perfect = accuracy === 100;
     const kind = session.kind;
     const heading =
-      kind === 'lesson' || kind === 'cyrillic'
+      kind === 'text'
+        ? 'Story finished!'
+        : kind === 'sounds'
+        ? accuracy >= PASS_ACCURACY
+          ? 'Good ears!'
+          : 'Round done!'
+        : kind === 'lesson' || kind === 'cyrillic'
         ? session.round && session.lesson && session.round > 1 && session.round === goldRounds(session.lesson)
           ? 'Gold lesson!'
           : perfect
@@ -338,7 +362,11 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
           ? `Round ${session.round} of ${required}. Next: the same words, from memory.`
           : perfect
           ? 'No mistakes. Bravo!'
-          : kind === 'cyrillic'
+          : kind === 'text'
+            ? 'Listen to it again in a few days: you will catch more.'
+            : kind === 'sounds'
+            ? 'Take it again now and then: the ear learns by repeating.'
+            : kind === 'cyrillic'
             ? 'Take it again whenever you like: reading comes with practice.'
             : 'Mistakes will come back in your reviews.';
     return (
@@ -383,6 +411,9 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     onAnswer: setAnswer,
     onSubmit: check,
     onComplete: complete,
+    voice: step.voice,
+    compare: session.kind === 'sounds',
+    quiet: !!step.passage,
     onHint: () => {
       if (!feedback) help.current.hint = true;
     },
@@ -408,7 +439,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
         </header>
 
         <main key={step.key + pos} className={`lesson-body${step.cyrillic?.handwritten ? ' handwritten' : ''}`} data-step={step.key}>
-          <h2 className="instruction">{ex.instruction ?? (step.practice?.speaker ? `Answer ${course.characters[step.practice.speaker].name}` : undefined) ?? defaultInstruction(ex, course.characters[speakerOf(ex) ?? '']?.name)}</h2>
+          <h2 className="instruction">{ex.instruction ?? (ex.type === 'passage' ? (step.passage?.show === 'text' ? 'Now read it' : readable ? 'Read it' : 'Listen first') : undefined) ?? (step.practice?.speaker ? `Answer ${course.characters[step.practice.speaker].name}` : undefined) ?? defaultInstruction(ex, course.characters[speakerOf(ex) ?? '']?.name)}</h2>
           {step.practice && (
             <p className="new-tag recycled-tag">
               <span>↻ Older words</span>
@@ -433,7 +464,14 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
               {canTap(ex) && 'Tap a word for its meaning'}
             </p>
           )}
-          {step.meet && ex.type === 'match' ? <MeetEx ex={ex} {...props} /> : step.practice && ex.type === 'type' ? <TypeEx ex={ex} {...props} cue={step.practice} /> : renderExercise(ex, props, () => {
+          {step.passage && ex.type === 'choice' && <PassageHelp text={step.passage.text} readable={readable || step.passage.show === 'text' || !!feedback} />}
+          {ex.type === 'passage' ? (
+            step.passage?.show === 'text' || readable ? (
+              <PassageText text={ex} onRead={read} />
+            ) : (
+              <PassageIntro text={ex} onHeard={read} onSkip={() => setReadable(true)} />
+            )
+          ) : step.meet && ex.type === 'match' ? <MeetEx ex={ex} {...props} /> : step.practice && ex.type === 'type' ? <TypeEx ex={ex} {...props} cue={step.practice} /> : renderExercise(ex, props, () => {
             const found = ex.grammar ? course.grammar.get(ex.grammar) : undefined;
             if (found) setCard(found.card);
           })}
@@ -504,12 +542,12 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
         {quitAsk && (
           <Sheet label="Wait, don’t go!" onClose={() => setQuitAsk(false)}>
             <h2>Wait, don’t go!</h2>
-            <p className="muted">You’ll lose your progress in this {isLesson || session.cyrillicId ? 'lesson' : 'session'}.</p>
+            <p className="muted">You’ll lose your progress in this {isLesson || session.cyrillicId ? 'lesson' : session.textId ? 'story' : 'session'}.</p>
             <Button block onClick={() => setQuitAsk(false)}>
               Keep learning
             </Button>
             <Button block variant="ghost" className="danger-text" onClick={onClose}>
-              End {isLesson || session.cyrillicId ? 'lesson' : 'session'}
+              End {isLesson || session.cyrillicId ? 'lesson' : session.textId ? 'story' : 'session'}
             </Button>
           </Sheet>
         )}
@@ -542,7 +580,7 @@ const reportOn = (step: SessionStep, answer: string | null, note: string) => ({
 
 /** Answers the learner writes or builds: there may be more right ones than the course knows. */
 const isWritten = (ex: Exercise) => ex.type === 'tiles' || ex.type === 'type' || (ex.type === 'fill' && !ex.options) || (ex.type === 'dialogue' && !!ex.buildWith);
-const answersInEnglish = (ex: Exercise) => (ex.type === 'tiles' || ex.type === 'type') && ex.direction === 'to-en';
+const answersInEnglish = (ex: Exercise) => (ex.type === 'choice' && ex.optionsLang === 'en') || ((ex.type === 'tiles' || ex.type === 'type') && ex.direction === 'to-en');
 
 /** One tap to keep a note of an answer marked wrong. */
 function DisputeButton({ step, answer }: { step: SessionStep; answer: string }) {
@@ -619,6 +657,8 @@ function defaultInstruction(ex: Exercise, speakerName?: string): string {
       return 'Choose the right answer';
     case 'roleplay':
       return 'Your turn: have the conversation';
+    case 'passage':
+      return 'A longer text';
   }
 }
 
@@ -636,6 +676,11 @@ type RenderProps = {
   onSubmit: () => void;
   onComplete: (correct: boolean, missed?: string[]) => void;
   onHint: () => void;
+  voice?: 'f' | 'm';
+  /** Similar words: hear both after answering. */
+  compare?: boolean;
+  /** Options are not read out. */
+  quiet?: boolean;
 };
 
 function renderExercise(ex: Exercise, p: RenderProps, showGrammar: () => void) {
@@ -660,5 +705,7 @@ function renderExercise(ex: Exercise, p: RenderProps, showGrammar: () => void) {
       return <ChoiceEx ex={ex} {...p} />;
     case 'roleplay':
       return <RoleplayEx ex={ex} {...p} />;
+    case 'passage':
+      return null; // shown by the session, which knows how far the text may be seen
   }
 }

@@ -51,6 +51,8 @@ interface Props {
   onGuide: (unit: Unit) => void;
   /** The card of the optional Cyrillic module, shown where it unlocks (before B2). */
   extra?: ReactNode;
+  /** What stands under a unit's circles: its longer text. */
+  after?: (unit: Unit) => ReactNode;
 }
 
 /** The ring around the current lesson: one piece per round, filled as they are done. */
@@ -85,7 +87,7 @@ function roundText({ done, required, gold }: Rounds): string {
   return done === 0 ? `Round 1 of ${required}: learn the new words.` : `Round ${done + 1} of ${required}: the same words, now from memory.`;
 }
 
-export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart, onTestOut, jumpTo, onGuide, extra }: Props) {
+export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart, onTestOut, jumpTo, onGuide, extra, after }: Props) {
   const [open, setOpen] = useState<number | null>(null);
   const currentRef = useRef<HTMLDivElement>(null);
 
@@ -217,6 +219,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                   );
                 })}
               </UnitPath>
+              {after?.(unit)}
             </section>
           </Fragment>
         );

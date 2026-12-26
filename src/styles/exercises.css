@@ -571,3 +571,213 @@
   color: var(--purple-ink);
   font-weight: 900;
 }
+
+/* ---------- Similar sounds ---------- */
+.compare {
+  display: flex;
+  justify-content: center;
+  gap: var(--s-3);
+  margin-top: var(--s-5);
+}
+
+.compare-word {
+  --d: var(--d-s);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-height: 48px;
+  padding: var(--s-2) var(--s-4);
+  border: 2px solid var(--line);
+  border-radius: var(--r-m);
+  background: var(--surface);
+  font-weight: 800;
+}
+
+/* ---------- Longer texts ---------- */
+.passage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.passage p {
+  margin: 0;
+}
+
+.passage-kind {
+  color: var(--ink-faint);
+  font-size: var(--t-xs);
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.passage-head h3 {
+  font-size: var(--t-xl);
+  line-height: 1.25;
+}
+
+.passage-about {
+  font-weight: 700;
+}
+
+.player {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  padding: var(--s-4);
+  border: 2px solid var(--line);
+  border-radius: var(--r-l);
+  background: var(--surface);
+}
+
+.player-play {
+  --d: var(--d-m);
+  --side: var(--blue-edge);
+  --top: var(--shine);
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 72px;
+  height: 70px;
+  border-radius: var(--r-l);
+  background: var(--blue);
+  color: #fff;
+}
+
+.player-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.player-lines {
+  display: flex;
+  gap: 4px;
+  margin: 0 0 var(--s-2);
+  padding: 0;
+  list-style: none;
+}
+
+.player-lines li {
+  flex: 1;
+  height: 8px;
+  border-radius: var(--r-full);
+  background: var(--sunk);
+  transition: background-color var(--quick);
+}
+
+.player-lines li.on {
+  background: var(--blue);
+}
+
+.player-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-1) var(--s-2);
+}
+
+.player-keys button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 var(--s-2);
+  border: none;
+  border-radius: var(--r-s);
+  background: none;
+  color: var(--ink-soft);
+  font-size: var(--t-s);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.player-keys button[aria-pressed='true'] {
+  background: var(--blue-soft);
+  color: var(--blue-ink);
+}
+
+.player-keys button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.passage-words h3 {
+  margin-bottom: var(--s-1);
+  font-size: var(--t-s);
+}
+
+.passage-words ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.passage-words li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--s-2);
+  min-height: 56px;
+}
+
+.passage-words li span {
+  color: var(--ink-soft);
+}
+
+.passage-skip,
+.passage-help > .link-btn {
+  align-self: center;
+}
+
+.passage-help > .link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.passage-help {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  margin-bottom: var(--s-5);
+}
+
+.passage-line {
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--r-m);
+  transition: background-color var(--quick);
+}
+
+.passage-line.is-on {
+  background: var(--blue-soft);
+}
+
+.passage-line > p {
+  font-size: var(--t-l);
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.passage-line > .passage-who {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin-bottom: var(--s-1);
+  color: var(--ink-soft);
+  font-size: var(--t-s);
+  font-weight: 800;
+}
+
+.passage-tools {
+  margin-top: var(--s-1);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-2);
+}
+
+.passage-tools .translate-btn {
+  min-height: 40px;
+  margin: 0;
+  line-height: 1.4;
+}

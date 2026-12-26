@@ -1,7 +1,7 @@
 // Builds the list of exercises for a lesson, a unit review, a test-out or a review
 // session, and says which spaced-repetition items each exercise grades.
 import { taughtUpTo, type Course } from '../content/course.ts';
-import type { Exercise, ExerciseType, GrammarCard, Lesson, Unit } from '../content/schema.ts';
+import type { Exercise, ExerciseType, GrammarCard, Lesson, PassageEx, Unit } from '../content/schema.ts';
 import { written } from '../content/names.ts';
 import { practiceExercise, type PracticeItem } from '../content/practice.ts';
 import { sentenceWithMeaning, spokenLines, taughtTexts } from '../content/texts.ts';
@@ -59,9 +59,13 @@ export interface SessionStep {
   as?: Record<string, string>;
   /** A Cyrillic text (Ćirilica module): how it reads in Latin, shown after the answer. */
   cyrillic?: { reading?: string; handwritten: boolean };
+  /** Part of a longer text: what can be seen of it here (see passages.ts). */
+  passage?: { text: PassageEx; show: 'player' | 'text' | 'nothing' };
+  /** Said by this voice, whatever the learner chose. */
+  voice?: 'f' | 'm';
 }
 
-export type SessionKind = 'lesson' | 'unit-review' | 'test-out' | 'checkpoint' | 'review' | 'weak' | 'listening' | 'cyrillic';
+export type SessionKind = 'lesson' | 'unit-review' | 'test-out' | 'checkpoint' | 'review' | 'weak' | 'listening' | 'sounds' | 'text' | 'cyrillic';
 
 export interface Session {
   kind: SessionKind;
@@ -74,6 +78,8 @@ export interface Session {
   unit?: Unit;
   /** Ćirilica module: the lesson id under which it is saved, and its opening card. */
   cyrillicId?: string;
+  /** A longer text: the id under which it is saved. */
+  textId?: string;
   intro?: GrammarCard;
 }
 
@@ -669,6 +675,13 @@ function mixed(steps: SessionStep[]): SessionStep[] {
   return out;
 }
 
+/** Questions in a listening session. */
+const LISTENING = 10;
+/** Of them, longer sentences to write down: words at least, letters at most. */
+const LONG_IN_LISTENING = 4;
+const LONG_DICTATION = 7;
+const LONGEST_DICTATION = 90;
+
 /** Listening practice: sentences from lessons already done, typed or picked by ear. */
 export function listeningSession(course: Course, progress: Progress, rng: Rng = Math.random): Session {
   const lines = startedUnits(course, progress).flatMap((unit) => {
@@ -684,7 +697,12 @@ export function listeningSession(course: Course, progress: Progress, rng: Rng = 
       );
   });
   const unique = [...new Map(lines.map((l) => [glossKey(l.text), l])).values()];
-  const chosen = shuffle(unique, rng).slice(0, 10);
+  // Typed ones come from the longer lines, as far as there are any: every second place, from the second on.
+  const mixed = shuffle(unique, rng);
+  const long = mixed.filter((l) => l.text.split(' ').length >= LONG_DICTATION && l.text.length <= LONGEST_DICTATION).slice(0, LONG_IN_LISTENING);
+  const short = mixed.filter((l) => !long.includes(l));
+  const places = Array.from({ length: LISTENING }, (_, n) => (n % 2 === 1 && long.length ? long.shift() : short.shift()));
+  const chosen = [...places, ...long].filter((l) => l !== undefined).slice(0, LISTENING);
   const steps = chosen.map((l, n): SessionStep => {
     const others = shuffle(unique.filter((u) => u !== l), rng).slice(0, 2).map((u) => u.text);
     const typeIt = n % 2 === 1 || others.length < 2;
@@ -708,6 +726,7 @@ export function sessionXp(kind: SessionKind, opts: { perfect: boolean; repeat?: 
   const bonus = opts.perfect ? 5 : 0;
   switch (kind) {
     case 'lesson':
+    case 'text':
     case 'cyrillic':
       return (opts.repeat ? 5 : 10) + bonus;
     case 'unit-review':

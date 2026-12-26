@@ -6,6 +6,7 @@ import { serbianTexts, taughtTexts } from '../src/content/texts.ts';
 import { glossKey, keysIn, segment } from '../src/engine/gloss.ts';
 import { normalize } from '../src/engine/answer.ts';
 import { matches, type Readings, type Rule } from './grammar-tags.ts';
+import { knownWords, MEANT } from './known-words.ts';
 
 export class PracticeError extends Error {}
 
@@ -29,27 +30,7 @@ export interface PracticeInput {
 /** A word lesson can only bring what has been taught by then. */
 export function compilePractice(files: ReadonlyMap<string, string>, input: PracticeInput): PracticeFile {
   const { units, vocab, isName, speakers, rules, readings } = input;
-  const number = new Map(units.map((u, i) => [u.id as string, i]));
-  const taught = new Map<string, { unit: number; vocab?: string }>();
-  units.forEach((u, unit) => {
-    for (const [k, g] of Object.entries(u.glossary)) if (!taught.has(glossKey(k))) taught.set(glossKey(k), { unit, vocab: g.vocab });
-  });
-  // Another form of a word already taught: "pije" after "pijem", though "piti" never stood alone.
-  const formsOf = new Map<string, { key: string; unit: number; own?: string }[]>();
-  for (const [key, t] of taught) {
-    if (key.includes(' ')) continue;
-    const lemmas = [...new Set((readings.get(key) ?? []).map((r) => r.lemma))];
-    // "selo" (village) looks like "sat down" too, but only the village was taught.
-    const own = !t.vocab ? undefined : vocab.get(t.vocab)?.lemma;
-    for (const lemma of own && lemmas.includes(own) ? [own] : lemmas) (formsOf.get(lemma) ?? formsOf.set(lemma, []).get(lemma)!).push({ key, unit: t.unit, own });
-  }
-  const relative = (word: string, n: number): string | undefined => {
-    const meant = MEANT.get(word);
-    const lemmas = meant ? [meant] : [...new Set((readings.get(word) ?? []).map((r) => r.lemma))];
-    const direct = lemmas.map(glossKey).find((l) => (taught.get(l)?.unit ?? Infinity) <= n);
-    if (direct) return direct;
-    return lemmas.flatMap((l) => (formsOf.get(l) ?? []).filter((f) => f.unit <= n && !(meant && f.own === f.key))).sort((a, b) => a.unit - b.unit)[0]?.key;
-  };
+  const { number, taught, relative, since } = knownWords(units, vocab, readings);
   /** The dictionary words behind a word or phrase, for the hint: "čekam u redu" → "čekati", "red". */
   const bases = (key: string): string[] =>
     key.split(' ').flatMap((w) => {
@@ -59,11 +40,6 @@ export function compilePractice(files: ReadonlyMap<string, string>, input: Pract
       const meant = MEANT.get(w) || (lemmas.length === 1 ? lemmas[0] : undefined);
       return meant && !AUXILIARY.has(meant) ? [meant] : [];
     });
-  /** For the writer: where the word would be fine. */
-  const since = (word: string) => {
-    const first = taught.has(word) ? word : relative(word, units.length);
-    return first ? `, only in ${units[taught.get(first)!.unit].id}` : ', nor later';
-  };
   const cardUnit = new Map(units.flatMap((u, i) => u.grammar.map((g) => [g.id as string, i] as const)));
   // How many later units use a word or a grammar card already: the rarest is what a sentence is for.
   const later = new Map<string, Set<number>>();
@@ -166,14 +142,6 @@ export function compilePractice(files: ReadonlyMap<string, string>, input: Pract
   return out;
 }
 
-/** Forms that look like another word: the word meant here, or none where the sentences use both. */
-const MEANT = new Map<string, string>([
-  ...'čim marko marku luku pravi pravu spavaću šala gori svoj neki drugom sama samo mora vere'.split(' ').map((w) => [w, ''] as const),
-  ...Object.entries({
-    dozvoli: 'dozvoliti', kapa: 'kapa', kapu: 'kapa', objavi: 'objaviti', odmori: 'odmoriti', operi: 'oprati',
-    provodi: 'provoditi', rastu: 'rasti', šalu: 'šala', sredi: 'srediti', vodi: 'voditi',
-  }),
-]);
 const AUXILIARY = new Set(['biti', 'hteti']);
 /** Good Serbian that the course never uses. */
 const ALSO = new Set(['l', 'hajdemo']);

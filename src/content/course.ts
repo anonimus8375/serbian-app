@@ -3,8 +3,9 @@
 import { glossKey } from '../engine/gloss.ts';
 import type { Spec } from '../engine/forms.ts';
 import { NO_ANSWERS, type Answers } from './answers.ts';
-import type { Character, GrammarCard, Unit as UnitT } from './schema.ts';
+import type { Character, GrammarCard, PassageEx, Unit as UnitT } from './schema.ts';
 import { promptKey, promptsToSerbian } from './texts.ts';
+import { NO_PASSAGES, type PassageFile } from './passages.ts';
 import { NO_PRACTICE, type PracticeFile, type PracticeItem } from './practice.ts';
 import { parseLookBack, type LookBack, type SpiralFile } from './spiral.ts';
 
@@ -38,11 +39,13 @@ export interface Course {
   forms: Record<string, Spec>;
   /** New sentences for older words, by the lesson that brings them (content/practice.json). */
   practice: Map<string, PracticeItem[]>;
-  /** Forms only those sentences use → the word they belong to. */
+  /** Longer texts to listen to and read, by unit (content/passages.json). */
+  passages: Map<string, PassageEx>;
+  /** Forms only the new sentences and the longer texts use → the word they belong to. */
   formOf: Record<string, string>;
 }
 
-export function buildCourse(units: UnitT[], characters: Character[], lexicon: Lexicon = {}, answers: Answers = NO_ANSWERS, spiral: SpiralFile = {}, forms: Record<string, Spec> = {}, practice: PracticeFile = NO_PRACTICE): Course {
+export function buildCourse(units: UnitT[], characters: Character[], lexicon: Lexicon = {}, answers: Answers = NO_ANSWERS, spiral: SpiralFile = {}, forms: Record<string, Spec> = {}, practice: PracticeFile = NO_PRACTICE, passages: PassageFile = NO_PASSAGES): Course {
   const sorted = [...units].sort((a, b) => a.id.localeCompare(b.id));
   const glossary = new Map<string, GlossHint>();
   const glossaryEn: Record<string, string> = {};
@@ -60,7 +63,7 @@ export function buildCourse(units: UnitT[], characters: Character[], lexicon: Le
     translations.set(promptKey(p.en), [...new Set([...(translations.get(promptKey(p.en)) ?? []), ...p.sr])]);
   }
   const back = new Map(Object.entries(spiral).map(([lesson, lines]) => [lesson, lines.map((l) => parseLookBack(lesson, l))]));
-  return { answers, translations, spiral: back, forms, practice: byHost, formOf: practice.forms, units: sorted, characters: Object.fromEntries(characters.map((c) => [c.id, c])), glossary, glossaryEn, grammar };
+  return { answers, translations, spiral: back, forms, practice: byHost, formOf: { ...passages.forms, ...practice.forms }, passages: new Map(Object.entries(passages.texts)), units: sorted, characters: Object.fromEntries(characters.map((c) => [c.id, c])), glossary, glossaryEn, grammar };
 }
 
 /** Whether a word is taught up to (and including) a unit: for when only that matters, without building a glossary. */

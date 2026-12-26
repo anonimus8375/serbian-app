@@ -153,6 +153,10 @@ export interface SpeakOptions {
   slow?: boolean;
   /** Who says it: a woman's line is read by Sophie, a man's by Nicholas. */
   gender?: 'f' | 'm';
+  /** Said to the end: for a text read line by line. */
+  onEnd?: () => void;
+  /** Cut off by something else. */
+  onCut?: () => void;
 }
 
 /** Is there a recording of this phrase in the chosen voice? True too when the device voice reads everything. */
@@ -170,14 +174,16 @@ export function speakNow(text: string, opts: SpeakOptions = {}): SpeakResult {
     if (s && (s.speaking || s.pending)) s.cancel();
     playClip(clip, {
       slow: opts.slow,
+      onEnd: opts.onEnd,
+      onCut: opts.onCut,
       onStart: () => {
         unlocked = true;
       },
       onFail: (e) => {
         // Not allowed yet (no tap so far): stay silent. Anything else, e.g. offline and
         // not cached: read it with the device voice instead.
-        if (e instanceof Error && e.name === 'NotAllowedError') return;
-        speakWithDevice(text, opts);
+        if (e instanceof Error && e.name === 'NotAllowedError') return opts.onCut?.();
+        if (speakWithDevice(text, opts) !== 'ok') opts.onCut?.();
       },
     });
     return 'ok';
@@ -205,12 +211,15 @@ function speakWithDevice(text: string, opts: SpeakOptions): SpeakResult {
     unlocked = true;
   };
   u.onerror = (e) => {
+    opts.onCut?.();
     if (e.error !== 'interrupted' && e.error !== 'canceled') {
       problemListener?.(`Audio error: ${e.error}. Check the volume and the silent switch.`);
     }
   };
   u.onend = () => {
-    if (current === u) current = undefined;
+    if (current !== u) return;
+    current = undefined;
+    opts.onEnd?.();
   };
   current = u;
   s.speak(u);

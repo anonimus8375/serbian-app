@@ -175,4 +175,43 @@ change [card-id]: Serbian. = English. -> What to change, in English. -> Serbian.
 - Answers to `tell` and `ask` are open: a different answer made of real words is *Maybe right* and doesn't count. In a `change`,
   the word that had to change may not stay as it was.
 - The hint shows the dictionary words the answer needs and the screen doesn't. Where a form belongs to two words ("operi":
-  *oprati*, *opera*), the table `MEANT` in `scripts/practice-source.ts` says which one is meant; if both occur, there is no hint.
+  *oprati*, *opera*), the table `MEANT` in `scripts/known-words.ts` says which one is meant; if both occur, there is no hint.
+
+## Longer texts: `content/passages/<unit>.txt`
+
+Stories, letters, adverts, radio, messages: heard first, then read. At most one per unit, compiled by `npm run content` to
+`content/passages.json`. It opens when its unit is done, stands after the unit on the path and in Review → Stories, and nothing
+waits for it.
+
+```
+# Srpski naslov | English title
+kind: Voice message
+about: Who, where, when, in English: all the learner knows before listening.
+cast: sluzbenica = Maja; vozac = Kurir
+questions: sr
+
+una: Serbian. = English.
+text: Serbian. = English.
+
+new: vetar, vetra = wind; sela! = sat down
+names: Mina, Goran
+
+q ear gist: Question? -> Right | Wrong | Wrong :: Why, in English, quoting the text.
+q inference: Question? -> Right | Wrong | Wrong :: Why.
+dictate: A sentence of the text.
+```
+
+- Each line is one paragraph, read by a speaker of `content/characters.json` or, with `text:`, by a narrator in either voice
+  (both are recorded). At most 70 words in one. `cast:` gives a voice another name in this text only.
+- `questions: sr` puts questions and answers in Serbian (from B1-36 on); without it they are in English. The right answer comes first, the app
+  mixes them. Kinds: `gist`, `detail`, `inference`, `tone`, `intent`. Four to six, at least one by ear (`ear`, these come first) and at
+  least two of the last three kinds. The right answer should not stand out by its length.
+- Every Serbian word must have been taught by that unit, in this or another form, or stand in `new:` (forms with a comma, meanings
+  with a semicolon) or `names:`. With `!` a known spelling gets another meaning: *sela* "sat down", not "of the village".
+
+| Level | Words | New words | Dictation, in words |
+|---|---|---|---|
+| A1 | 80 to 120 | 6 | 5 to 13 |
+| A2 | 150 to 240 | 10 | 7 to 14 |
+| B1 | 180 to 320 | 16 | 8 to 16 |
+| B2 | 200 to 400 | 22 | 9 to 18 |

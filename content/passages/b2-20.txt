@@ -1,0 +1,30 @@
+# Izbori za klupu | The bench election
+kind: Radio report
+about: A journalist reports from a small village where an important vote was held today.
+cast: bora = Gospodin; duda = Gospođa; radnik = Mile
+questions: sr
+
+novinarka: Dobro veče iz sela Donja Reka, koje ima sto četrdeset stanovnika i, od jutros, jednu novu klupu. Pitanje je bilo jednostavno: gde da stoji? Ispred crkve ili ispred kafane? = Good evening from the village of Donja Reka, which has a hundred and forty inhabitants and, since this morning, one new bench. The question was simple: where should it stand? In front of the church or in front of the kafana?
+novinarka: Selo se podelilo. Osnovane su dve stranke: Klupa napred i Klupa za sve. Braća Tomić ne razgovaraju već nedelju dana. Jedan brak je, kažu, u krizi. = The village split. Two parties were founded: Forward Bench and A Bench for All. The Tomić brothers haven’t spoken for a week. One marriage, they say, is in crisis.
+novinarka: Gospodine, za šta ste glasali? = Sir, how did you vote?
+bora: Glasanje je tajno. Ispred kafane. = The vote is secret. In front of the kafana.
+novinarka: Zašto? = Why?
+bora: Ispred crkve ne može da se priča, a unutra ne može da se puši. Čovek mora negde da ima mišljenje. = In front of the church you can’t talk, and inside it you can’t smoke. A man has to have opinions somewhere.
+novinarka: A vi, gospođo? = And you, madam?
+duda: Ja sam za crkvu. Odatle se vidi ko ide u kafanu. = I’m for the church. From there you can see who goes to the kafana.
+novinarka: Glasalo se do sedam uveče. Rezultat: šezdeset osam prema šezdeset osam. Četvoro nije glasalo. Troje je u bolnici, a četvrti je Mile, koji je klupu napravio. = Voting went on until seven in the evening. The result: sixty-eight to sixty-eight. Four people didn’t vote. Three are in hospital, and the fourth is Mile, who made the bench.
+novinarka: Mile, celo selo čeka vaš glas. Crkva ili kafana? = Mile, the whole village is waiting for your vote. Church or kafana?
+radnik: Mene niko ništa nije pitao. = Nobody asked me anything.
+novinarka: Evo, ja vas pitam. = Well, I’m asking you.
+radnik: Klupa je za moju majku. Ona ima devedeset godina i na pola puta između crkve i kafane mora da sedne. Tamo je drvo, tamo je hlad. Tamo sam je i stavio. Sinoć. Dok ste se vi svađali. = The bench is for my mother. She’s ninety, and halfway between the church and the kafana she has to sit down. There’s a tree there, there’s shade. That’s where I put it. Last night. While you were all arguing.
+novinarka: I tako je Donja Reka dobila klupu. Kad sam odlazila, na njoj su sedela oba brata Tomić, svako na svom kraju. Između njih je sedela Miletova majka i delila im jabuku. = And so Donja Reka got its bench. As I was leaving, both Tomić brothers were sitting on it, each at his own end. Between them sat Mile’s mother, sharing out an apple between them.
+
+new: stanovnika! = inhabitants; osnovane = founded; krizi = a crisis; glasanje, glasalo = voting, voted; glas! = a vote; prema! = to (in a score); odatle = from there; hlad = shade; podelilo = split; delila = shared out; tajno = secret; kraju! = an end; napred! = forward; devedeset! = ninety; drvo! = a tree
+names: Donja, Reka, Tomić, Mile, Miletova
+q ear gist: Oko čega se selo podelilo? -> Gde će biti nova klupa | Ko će voditi selo | Da li treba nova crkva :: “Ispred crkve ili ispred kafane?”
+q ear detail: Kakav je bio rezultat? -> Isti za obe strane | Pobedila je crkva | Pobedila je kafana :: “Šezdeset osam prema šezdeset osam.”
+q inference: „Glasanje je tajno. Ispred kafane.“ Zašto je to smešno? -> Odmah je otkrio svoju tajnu | On uopšte nije glasao tog dana | Laže :: He insists on secrecy and tells it in the same breath.
+q inference: Zašto baka hoće klupu ispred crkve? -> Da gleda ko ide u kafanu | Da se moli | Zato što je tamo mirno :: “Odatle se vidi ko ide u kafanu.”
+q intent: Šta Mile hoće da kaže svojim odgovorom? -> Svađali su se, a niko nije mislio kome klupa treba | Klupa je njegova i niko drugi ne sme da sedi na njoj | Kafana je važnija :: “Mene niko ništa nije pitao.” He had made it for his mother.
+q tone: Kakav je kraj ove priče? -> Topao i duhovit | Tužan | Ljut :: The brothers sit “svako na svom kraju”, but on the same bench and with the same apple.
+dictate: Klupa je za moju majku. Ona ima devedeset godina.

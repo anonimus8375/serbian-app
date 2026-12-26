@@ -846,3 +846,16 @@
 .azbuka .muted {
   font-size: var(--t-m);
 }
+
+/* ---------- Longer texts ---------- */
+.texts-screen {
+  overflow-y: auto;
+}
+
+.texts-screen .section-label {
+  margin-bottom: var(--s-3);
+}
+
+.unit > .text-card {
+  margin: 0 0 var(--s-5);
+}

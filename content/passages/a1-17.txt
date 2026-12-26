@@ -1,0 +1,19 @@
+# Kafa za sto dinara | A coffee for a hundred dinars
+kind: Radio advert
+about: You turn on the radio in the morning. A small café wants you as its customer.
+
+text: Dobro jutro! Umorni ste? Loše spavate? Mi znamo šta vi hoćete: kafu! = Good morning! Are you tired? Sleeping badly? We know what you want: coffee!
+text: Mi smo mali kafić u centru. Kod nas domaća kafa košta samo sto dinara, a espreso sto dvadeset. = We’re a little café in the centre. Here a Serbian coffee costs only a hundred dinars, and an espresso a hundred and twenty.
+text: Koliko košta mleko? Ništa! A šećer? Ništa! A voda? Ni voda ne košta ništa! = How much is the milk? Nothing! And the sugar? Nothing! And the water? The water doesn’t cost anything either!
+text: Danas imamo i limunadu. Jedna košta dvesta dinara, a dve… dvesta! Jedna za vas, jedna za nju. = Today we have lemonade too. One costs two hundred dinars, and two… two hundred! One for you, one for her.
+text: Danas niste na poslu? Super! Imamo i knjige, i muziku, i internet! = Not at work today? Great! We have books, music and internet too!
+text: Imate li sitno? Odlično. Mi volimo sitno! = Have you got small change? Excellent. We love small change!
+
+new: kafić = café; kod nas = at our place; internet = internet; za = for
+
+q ear gist: What does the advert want you to do? -> Come and have a coffee | Buy coffee for home | Look for a job in a café :: “Mi smo mali kafić u centru.”
+q ear detail: How much is a *domaća kafa*? -> 100 dinars | 120 dinars | 200 dinars :: “Domaća kafa košta samo sto dinara.”
+q inference: You and a friend have 200 dinars. What can you order today? -> Two lemonades | Two espressos | A lemonade and a coffee :: Two lemonades cost the same as one: “a dve… dvesta!” Two espressos would be 240.
+q intent: “Mi volimo sitno!” What are they really asking? -> Please pay with small change | Please don’t pay by card | Please leave a big tip :: They need coins and small notes, and say it in a friendly way.
+q tone: How does the advert sound? -> Cheerful and a bit cheeky | Serious and official | Sad and tired :: Short questions, jokes about milk, sugar and change.
+dictate: Jedna za vas, jedna za nju.

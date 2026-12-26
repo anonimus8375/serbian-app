@@ -22,6 +22,7 @@ npm run unreviewed   # list content not yet checked by the native reviewer
 - `content/source/<id>.txt`: what is actually written; `npm run content` compiles it into the unit files
   and the vocabulary list.
 - `content/practice/<unit>.txt`: new sentences that bring older words back, compiled to `content/practice.json`.
+- `content/passages/<unit>.txt`: longer texts to hear and read (Stories), compiled to `content/passages.json`.
 - `content/cyrillic.json`: the optional *Ćirilica* reading module (stored in Latin script, shown in Cyrillic).
 - `content/vocab.json`: master vocabulary list.
 - Every item has a `reviewed` flag; all content was signed off on 26 December 2026 (see `docs/decisions.md`).

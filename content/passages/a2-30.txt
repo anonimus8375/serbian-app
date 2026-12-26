@@ -1,0 +1,35 @@
+# Navigacija | The satnav
+kind: Conversation
+about: Nenad and Lidija are driving to dinner at some friends’. In the car there are three voices: Nenad, Lidija and the satnav.
+
+text: Posle dvesta metara skrenite desno. = In two hundred metres turn right.
+nenad: Neću desno. Ja vozim ovuda trideset godina. = I’m not going right. I’ve been driving this way for thirty years.
+lidija: Nenade, navigacija kaže desno. A večera je u osam. = Nenad, the satnav says right. And dinner’s at eight.
+nenad: Imamo vremena. Navigacija ne zna Beograd. Ja znam Beograd. Idemo pravo, preko mosta. = We’ve got time. The satnav doesn’t know Belgrade. I know Belgrade. We’re going straight on, over the bridge.
+text: Skrenite desno. = Turn right.
+nenad: Neću! = No!
+text: Na kružnom toku izađite na trećem izlazu. = At the roundabout take the third exit.
+nenad: Vidiš? Sad i ona hoće preko mosta! = You see? Now she wants to go over the bridge too!
+lidija: Ne, Nenade. Ona hoće da se vratimo. = No, Nenad. She wants us to go back.
+nenad: Vidiš, tu je most! Pet minuta i tamo smo. Čekaj… zatvoreno? Kako zatvoreno? Od kada? = See, there’s the bridge! Five minutes and we’re there. Wait… closed? What do you mean, closed? Since when?
+lidija: Piše ovde: od prvog marta. = It says here: since the first of March.
+nenad: Niko mi ništa nije rekao! = Nobody told me anything!
+lidija: Ona ti je rekla. Tri puta. = She told you. Three times.
+nenad: Dobro, dobro. Levo ili desno, kako kaže? = All right, all right. Left or right, what does she say?
+text: Kad bude moguće, vratite se. = When possible, turn around.
+nenad: Zašto priča sa mnom tako? Je l' ona ljuta? = Why is she talking to me like that? Is she angry?
+lidija: Ne, Nenade, nije ljuta. Ona ti sve kaže tri puta i nikad ne viče. Ja to ne umem. = No, Nenad, she’s not angry. She tells you everything three times and never shouts. I can’t do that.
+nenad: Lidija, molim te… = Lidija, please…
+text: Stigli ste. = You have arrived.
+lidija: Bravo! I kasnimo samo četrdeset minuta. Šta ćemo reći? = Well done! And we’re only forty minutes late. What shall we say?
+nenad: Reći ćemo da je bila gužva na mostu. = We’ll say there was a lot of traffic on the bridge.
+
+new: ovuda = this way; metara = metres; izlazu = exit; preko = over; viče = shouts
+
+q ear gist: What is the problem? -> Nenad won’t listen to the satnav | The car has broken down | They don’t know the address :: “Navigacija ne zna Beograd. Ja znam Beograd.”
+q ear detail: Why can’t they cross the bridge? -> It’s closed | There’s too much traffic | It’s too narrow :: “Zatvoreno? Kako zatvoreno?”
+q inference: Why does the satnav mention the roundabout? -> It wants them to turn back | It agrees with Nenad | It’s the way to the bridge :: Lidija understands: “Ona hoće da se vratimo.”
+q intent: “Ja to ne umem.” What is Lidija really saying? -> That it’s hard to be patient with him | That she can’t drive | That she can’t read maps :: The satnav says it three times without shouting. She can’t.
+q inference: What is wrong with the excuse at the end? -> The bridge is closed, so there was no traffic on it | Their friends live on the bridge and saw no traffic | They arrived early :: Anyone in Belgrade would know. Nenad still won’t say he was wrong.
+q tone: How would you describe Lidija? -> Ironic but fond | Really furious | Sad :: “Bravo! I kasnimo samo četrdeset minuta.”
+dictate: Reći ćemo da je bila gužva na mostu.

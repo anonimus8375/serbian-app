@@ -1,0 +1,19 @@
+# Horoskop za danas | Today’s horoscope
+kind: Magazine
+about: You are at the hairdresser’s and open an old magazine at the horoscope page. Which sign are you?
+
+text: Ovan. Danas si nervozan. Ne brini, nervozan si svaki dan. Popij čaj i ne piši šefu! = Aries. You’re irritable today. Don’t worry, you’re irritable every day. Have some tea and don’t write to your boss!
+text: Rak. Osećaš se tužno? Zovi mamu. Ona čeka od nedelje. = Cancer. Do you feel sad? Call your mum. She’s been waiting since Sunday.
+text: Lav. Ti si lep, pametan i zgodan. Tako kažeš ti. Samo ti. = Leo. You’re handsome, clever and good-looking. That’s what you say. Only you.
+text: Vaga. Pica ili burek? Kafa ili čaj? Plava ili crna majica? Danas nije dobar dan za velike planove. = Libra. Pizza or burek? Coffee or tea? The blue T-shirt or the black one? Today is not a good day for big plans.
+text: Ribe. Boli te glava. Malo spavaš, puno radiš i piješ pet kafa. To nisu zvezde, to si ti! = Pisces. You have a headache. You sleep little, work a lot and drink five coffees. That’s not the stars, that’s you!
+text: I za sve ostale: danas je lep dan, a ovo je stari horoskop. = And for everyone else: it’s a nice day, and this is an old horoscope.
+
+new: horoskop = a horoscope; Ovan = Aries (ram); Rak = Cancer (crab); Lav = Leo (lion); zvezde = stars; sve ostale = everyone else
+
+q ear gist: What kind of horoscope is this? -> A joking one | A serious one | One about money :: Every sign gets teased.
+q ear detail: What should *Rak* do? -> Phone their mother | Drink tea | Buy a T-shirt :: “Zovi mamu. Ona čeka od nedelje.”
+q inference: What is the problem with *Vaga*? -> They can’t decide | They eat too much | They have no plans :: “Pica ili burek? Kafa ili čaj?”
+q tone: What does the writer think of *Lav*? -> They like themselves a bit too much | They are really the best | They are shy :: “Tako kažeš ti. Samo ti.”
+q intent: What is the real advice for *Ribe*? -> Sleep more, and work and drink less coffee | Look at the stars every evening before bed | See a doctor :: “To nisu zvezde, to si ti!”
+dictate: Danas nije dobar dan za velike planove.

@@ -205,6 +205,46 @@ export const RoleplayEx = z.strictObject({
   nodes: z.record(Id, RoleplayNode),
 });
 
+/** What a question about a text asks for. */
+export const PassageAsk = z.enum(['gist', 'detail', 'inference', 'tone', 'intent']);
+
+const PassageQuestion = z.strictObject({
+  ask: PassageAsk,
+  /** Asked before the text is shown: answered by ear. */
+  ear: z.literal(true).optional(),
+  question: Text,
+  /** The first one is right; the app shuffles them. */
+  options: z.array(Text).min(3).max(4),
+  /** Shown after the answer: where the text says so. */
+  why: Text,
+});
+
+/**
+ * A longer text to listen to, then read, with questions. Not part of a lesson: written in
+ * content/passages, one for some units, and taken from the path or the library.
+ */
+export const PassageEx = z.strictObject({
+  ...base,
+  type: z.literal('passage'),
+  title: Text,
+  titleEn: Text,
+  /** "Voice message", "Letter", "Radio"… */
+  genre: Text,
+  /** Who, where, when, in English: all the learner knows before listening. */
+  about: Text,
+  /** Paragraphs or lines. Without a speaker a narrator reads, in either voice. */
+  lines: z.array(z.strictObject({ speaker: Id.optional(), text: Text, translation: Text })).min(2),
+  /** Names for this text only, where a voice plays somebody else: speaker → name. */
+  cast: z.record(Id, Text).optional(),
+  /** Words the course has not taught yet, as they stand in the text → meaning. */
+  words: z.record(z.string(), Text),
+  /** Language of the questions. */
+  lang: z.enum(['en', 'sr']),
+  questions: z.array(PassageQuestion).min(4).max(6),
+  /** Sentences of the text to write by ear at the end. */
+  dictation: z.array(Text).min(1).max(2),
+});
+
 export const Exercise = z.discriminatedUnion('type', [
   ConversationEx,
   DialogueEx,
@@ -216,6 +256,7 @@ export const Exercise = z.discriminatedUnion('type', [
   AspectEx,
   ChoiceEx,
   RoleplayEx,
+  PassageEx,
 ]);
 
 // ---------- Grammar cards ----------
@@ -288,6 +329,7 @@ export const Unit = z.strictObject({
 export type VocabEntry = z.infer<typeof VocabEntry>;
 export type Character = z.infer<typeof Character>;
 export type Exercise = z.infer<typeof Exercise>;
+export type PassageEx = z.infer<typeof PassageEx>;
 export type ExerciseType = Exercise['type'];
 export type GrammarCard = z.infer<typeof GrammarCard>;
 export type GrammarBlock = z.infer<typeof Block>;

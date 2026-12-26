@@ -24,6 +24,9 @@ interface ClipIndex {
   items: Record<string, [string, string]>;
 }
 
+/** Speed of slow playback. */
+const SLOW = 0.75;
+
 let index: ClipIndex | undefined;
 let loading: Promise<void> | undefined;
 let element: HTMLAudioElement | undefined;
@@ -70,16 +73,35 @@ export interface PlayOptions {
   slow?: boolean;
   onStart?: () => void;
   onFail?: (error: unknown) => void;
+  /** Played to the end. */
+  onEnd?: () => void;
+  /** Another clip took over, or everything was stopped. */
+  onCut?: () => void;
+}
+
+let playing: PlayOptions | undefined;
+/** Tells the clip in progress that it is over: another one starts. */
+function cut(): void {
+  const before = playing;
+  playing = undefined;
+  before?.onCut?.();
 }
 
 /** Plays a clip. Call it synchronously from the tap handler. */
 export function playClip(url: string, opts: PlayOptions = {}): void {
   const el = (element ??= new Audio());
+  cut();
+  playing = opts;
   el.pause();
   el.src = url;
   el.preservesPitch = true;
-  el.playbackRate = opts.slow ? 0.75 : 1;
+  el.playbackRate = opts.slow ? SLOW : 1;
   el.onplaying = () => opts.onStart?.();
+  el.onended = () => {
+    if (playing !== opts) return;
+    playing = undefined;
+    opts.onEnd?.();
+  };
   const played = el.play();
   played?.catch((e: unknown) => {
     // A newer clip interrupted this one: not a failure.
@@ -89,7 +111,27 @@ export function playClip(url: string, opts: PlayOptions = {}): void {
 }
 
 export function stopClip(): void {
+  cut();
   element?.pause();
+}
+
+/** Pauses the clip in progress; false if there is none. */
+export function pauseClip(): boolean {
+  if (!playing) return false;
+  element?.pause();
+  return true;
+}
+
+/** Goes on with a paused clip; false if another one has played since. */
+export function resumeClip(): boolean {
+  if (!playing || !element) return false;
+  void element.play().catch(() => {});
+  return true;
+}
+
+/** Changes the speed of the clip in progress. */
+export function setClipSpeed(slow: boolean): void {
+  if (playing && element) element.playbackRate = slow ? SLOW : 1;
 }
 
 /** Downloads clips ahead (e.g. for a lesson), so they play instantly and offline. */

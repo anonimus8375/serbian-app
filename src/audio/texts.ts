@@ -1,6 +1,8 @@
 // Every Serbian text the app can speak, so scripts/make-audio.ts can record it.
 import type { CyrillicModule } from '../content/cyrillic.ts';
 import type { Course } from '../content/course.ts';
+import { lineWith } from '../content/passages.ts';
+import { SOUNDS } from '../content/sounds.ts';
 import { spokenLines } from '../content/texts.ts';
 import type { NeuralVoice } from './clipKey.ts';
 
@@ -45,6 +47,15 @@ export function allSpokenTexts(course: Course, cyrillic?: CyrillicModule): Spoke
       for (const b of card.blocks) if (b.type === 'examples') b.items.forEach((i) => plain(i.sr));
     }
   }
+  // Longer texts: people in their own voice, a narrator in both, for the learner to choose.
+  for (const p of course.passages.values()) {
+    const voices = (speaker?: string): NeuralVoice[] => (speaker ? [course.characters[speaker]?.gender === 'f' ? 'sophie' : 'nicholas'] : ['nicholas', 'sophie']);
+    for (const l of p.lines) for (const voice of voices(l.speaker)) out.push({ text: l.text, voice });
+    for (const d of p.dictation) out.push({ text: d, voice: voices(lineWith(p, d)?.speaker)[0] });
+    Object.keys(p.words).forEach(plain);
+  }
+  // Words that differ in one sound.
+  for (const { pairs, voices } of SOUNDS) for (const [a, , b] of pairs) for (const voice of voices) out.push({ text: a, voice }, { text: b, voice });
   // The Ćirilica module reads each text aloud after the answer.
   for (const lesson of cyrillic?.lessons ?? []) {
     lesson.letters.forEach((l) => plain(l.example));

@@ -20,7 +20,11 @@ export type IconName =
   | 'chevron'
   | 'clock'
   | 'flag'
-  | 'bulb';
+  | 'bulb'
+  | 'play'
+  | 'pause'
+  | 'back'
+  | 'headphones';
 
 const stroke = {
   fill: 'none',
@@ -106,6 +110,30 @@ function shape(name: IconName) {
         <>
           <path d="M12 2.5a7 7 0 0 0-4.2 12.6c.7.5 1.2 1.3 1.2 2.2v.7h6v-.7c0-.9.5-1.7 1.2-2.2A7 7 0 0 0 12 2.5z" />
           <path {...stroke} strokeWidth={2.4} d="M9.5 21h5" />
+        </>
+      );
+    case 'play':
+      return <path d="M6.5 4.6c0-1.2 1.3-1.9 2.3-1.3l11 7.4c.9.6.9 2 0 2.6l-11 7.4c-1 .6-2.3-.1-2.3-1.3z" />;
+    case 'pause':
+      return (
+        <>
+          <rect x="5" y="3.5" width="5" height="17" rx="1.8" />
+          <rect x="14" y="3.5" width="5" height="17" rx="1.8" />
+        </>
+      );
+    case 'back':
+      return (
+        <>
+          <rect x="3.5" y="4.5" width="3.4" height="15" rx="1.5" />
+          <path d="M20 6v12c0 1.1-1.2 1.7-2.1 1.1l-8.6-6c-.8-.5-.8-1.7 0-2.2l8.6-6c.9-.6 2.1 0 2.1 1.1z" />
+        </>
+      );
+    case 'headphones':
+      return (
+        <>
+          <path {...stroke} d="M4.2 15v-2.5a7.8 7.8 0 0 1 15.6 0V15" />
+          <rect x="2.6" y="13.2" width="5.4" height="8" rx="2.2" />
+          <rect x="16" y="13.2" width="5.4" height="8" rx="2.2" />
         </>
       );
     case 'snail':

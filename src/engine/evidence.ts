@@ -69,7 +69,7 @@ export function evidence(course: Course, step: SessionStep, outcome: Outcome, he
   // Several words missing: the ones forgotten before are the likeliest, then the newest.
   const miss = (ids: readonly string[]) => set([...ids].sort((a, b) => lapses(b) - lapses(a)).slice(0, MOST_MISSED), 'missed');
 
-  if (unsure || ex.type === 'conversation' || step.meet) return done();
+  if (unsure || ex.type === 'conversation' || ex.type === 'passage' || step.meet) return done();
 
   switch (ex.type) {
     case 'match': {

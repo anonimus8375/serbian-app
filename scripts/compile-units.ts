@@ -8,6 +8,7 @@ import type { Unit, VocabEntry } from '../src/content/schema.ts';
 import { AnswersError, compileAnswers } from './answers-source.ts';
 import { compileForms, FormsError } from './forms-source.ts';
 import { parseRules, readings, RulesError } from './grammar-tags.ts';
+import { compilePassages, PassageError } from './passage-source.ts';
 import { compilePractice, PracticeError } from './practice-source.ts';
 import { isNameForm } from '../src/content/validate.ts';
 import { glossKey } from '../src/engine/gloss.ts';
@@ -19,6 +20,7 @@ import { normalize } from '../src/engine/answer.ts';
 const ROOT = join(import.meta.dirname, '..');
 const SOURCE = join(ROOT, 'content', 'source');
 const PRACTICE = join(ROOT, 'content', 'practice');
+const PASSAGES = join(ROOT, 'content', 'passages');
 const UNITS = join(ROOT, 'content', 'units');
 
 /** Leaves an unchanged file alone, so a running dev server doesn't reload for nothing. */
@@ -86,18 +88,15 @@ export function compileAll(): { units: number; words: number } {
     save(join(ROOT, 'content', 'spiral.json'), lines(spiral));
     // New sentences for older words, one file per unit.
     const names = characters.filter((c) => !c.role).flatMap((c) => glossKey(c.name).split(' ').slice(-1));
-    const written = readdirSync(PRACTICE).filter((f) => f.endsWith('.txt')).sort();
-    const practice = compilePractice(new Map(written.map((f) => [f, readFileSync(join(PRACTICE, f), 'utf8')])), {
-      units,
-      vocab: new Map(vocab.map((v) => [v.id, { pos: v.pos, lemma: v.lemma }])),
-      isName: (w) => isNameForm(w, names),
-      speakers,
-      rules,
-      readings: all,
-    });
+    const textsIn = (dir: string) => new Map(readdirSync(dir).filter((f) => f.endsWith('.txt')).sort().map((f) => [f, readFileSync(join(dir, f), 'utf8')]));
+    const input = { units, vocab: new Map(vocab.map((v) => [v.id, { pos: v.pos, lemma: v.lemma }])), isName: (w: string) => isNameForm(w, names), speakers, rules, readings: all };
+    const practice = compilePractice(textsIn(PRACTICE), input);
     save(join(ROOT, 'content', 'practice.json'), `{"units":${lines(practice.units)},"forms":${JSON.stringify(practice.forms)}}\n`);
+    // Longer texts to listen to and read.
+    const passages = compilePassages(textsIn(PASSAGES), input);
+    save(join(ROOT, 'content', 'passages.json'), `{"texts":${lines(passages.texts)},"forms":${JSON.stringify(passages.forms)}}\n`);
   } catch (e) {
-    throw e instanceof FormsError || e instanceof RulesError || e instanceof PracticeError ? new SourceError(e.message) : e;
+    throw e instanceof FormsError || e instanceof RulesError || e instanceof PracticeError || e instanceof PassageError ? new SourceError(e.message) : e;
   }
   return { units: files.length, words: vocab.length };
 }
