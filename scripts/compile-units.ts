@@ -8,6 +8,9 @@ import type { Unit, VocabEntry } from '../src/content/schema.ts';
 import { AnswersError, compileAnswers } from './answers-source.ts';
 import { compileForms, FormsError } from './forms-source.ts';
 import { parseRules, readings, RulesError } from './grammar-tags.ts';
+import { compilePractice, PracticeError } from './practice-source.ts';
+import { isNameForm } from '../src/content/validate.ts';
+import { glossKey } from '../src/engine/gloss.ts';
 import { tagAndPlan } from './spiral-source.ts';
 import { compileUnit, SourceError } from './unit-source.ts';
 import { serbianTexts } from '../src/content/texts.ts';
@@ -15,6 +18,7 @@ import { normalize } from '../src/engine/answer.ts';
 
 const ROOT = join(import.meta.dirname, '..');
 const SOURCE = join(ROOT, 'content', 'source');
+const PRACTICE = join(ROOT, 'content', 'practice');
 const UNITS = join(ROOT, 'content', 'units');
 
 /** Leaves an unchanged file alone, so a running dev server doesn't reload for nothing. */
@@ -26,7 +30,7 @@ function save(path: string, text: string): void {
 const lines = (o: Record<string, unknown>) => `{\n${Object.entries(o).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(',\n')}\n}\n`;
 
 export function compileAll(): { units: number; words: number } {
-  const characters = JSON.parse(readFileSync(join(ROOT, 'content', 'characters.json'), 'utf8')) as { id: string }[];
+  const characters = JSON.parse(readFileSync(join(ROOT, 'content', 'characters.json'), 'utf8')) as { id: string; name: string; role?: boolean }[];
   const speakers = new Set(characters.map((c) => c.id));
   const files = readdirSync(SOURCE).filter((f) => f.endsWith('.txt')).sort();
   const earlierWords: string[] = [];
@@ -76,11 +80,24 @@ export function compileAll(): { units: number; words: number } {
     save(join(ROOT, 'content', 'forms.json'), lines(forms));
     const all = readings(forms);
     const numbers = new Set(vocab.filter((v) => v.pos === 'numeral').map((v) => v.lemma.toLowerCase()));
-    const { tags, spiral } = tagAndPlan(units, parseRules(readFileSync(join(ROOT, 'content', 'grammar-rules.txt'), 'utf8'), all, numbers), all);
+    const rules = parseRules(readFileSync(join(ROOT, 'content', 'grammar-rules.txt'), 'utf8'), all, numbers);
+    const { tags, spiral } = tagAndPlan(units, rules, all);
     save(join(ROOT, 'content', 'tags.json'), lines(Object.fromEntries(Object.entries(tags).map(([ex, cards]) => [ex, cards.join(' ')]))));
     save(join(ROOT, 'content', 'spiral.json'), lines(spiral));
+    // New sentences for older words, one file per unit.
+    const names = characters.filter((c) => !c.role).flatMap((c) => glossKey(c.name).split(' ').slice(-1));
+    const written = readdirSync(PRACTICE).filter((f) => f.endsWith('.txt')).sort();
+    const practice = compilePractice(new Map(written.map((f) => [f, readFileSync(join(PRACTICE, f), 'utf8')])), {
+      units,
+      vocab: new Map(vocab.map((v) => [v.id, { pos: v.pos, lemma: v.lemma }])),
+      isName: (w) => isNameForm(w, names),
+      speakers,
+      rules,
+      readings: all,
+    });
+    save(join(ROOT, 'content', 'practice.json'), `{"units":${lines(practice.units)},"forms":${JSON.stringify(practice.forms)}}\n`);
   } catch (e) {
-    throw e instanceof FormsError || e instanceof RulesError ? new SourceError(e.message) : e;
+    throw e instanceof FormsError || e instanceof RulesError || e instanceof PracticeError ? new SourceError(e.message) : e;
   }
   return { units: files.length, words: vocab.length };
 }

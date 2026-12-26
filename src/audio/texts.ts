@@ -13,6 +13,11 @@ export interface SpokenText {
   voice: NeuralVoice;
 }
 
+const WOMAN =
+  /(?<!\p{L})(?:(?!kola )\p{L}+la|srećna|zabrinuta|sujeverna) (?:sam|bih)(?!\p{L})|(?<!\p{L})(?:sam|bih|nisam) (?:(?:ti|mu|se|bolje|tako) )?(?!kola|mala)\p{L}+la(?!\p{L})/iu;
+/** "Izgubila sam…": a sentence that only a woman says about herself. */
+export const womanSpeaks = (text: string) => WOMAN.test(text);
+
 /** Every phrase with the voice it is recorded in. */
 export function allSpokenTexts(course: Course, cyrillic?: CyrillicModule): SpokenText[] {
   const out: SpokenText[] = [
@@ -31,6 +36,11 @@ export function allSpokenTexts(course: Course, cyrillic?: CyrillicModule): Spoke
         }
       }
     }
+    for (const lesson of unit.lessons)
+      for (const p of course.practice.get(lesson.id) ?? []) {
+        out.push({ text: p.sr[0], voice: womanSpeaks(p.sr[0]) ? 'sophie' : 'nicholas' });
+        if (p.line) out.push({ text: p.line, voice: p.speaker && course.characters[p.speaker]?.gender === 'f' ? 'sophie' : 'nicholas' });
+      }
     for (const card of unit.grammar) {
       for (const b of card.blocks) if (b.type === 'examples') b.items.forEach((i) => plain(i.sr));
     }

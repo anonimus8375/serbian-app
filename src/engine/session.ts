@@ -3,6 +3,7 @@
 import { taughtUpTo, type Course } from '../content/course.ts';
 import type { Exercise, ExerciseType, GrammarCard, Lesson, Unit } from '../content/schema.ts';
 import { written } from '../content/names.ts';
+import { practiceExercise, type PracticeItem } from '../content/practice.ts';
 import { sentenceWithMeaning, spokenLines, taughtTexts } from '../content/texts.ts';
 import { grammarItem, isWordItem, itemKey, wordItem, type Progress } from '../progress/progress.ts';
 import { dayNumber } from '../progress/dates.ts';
@@ -11,6 +12,7 @@ import { sharpen } from './challenge.ts';
 import { glossKey, keysIn } from './gloss.ts';
 import { wordIndex } from './nearmiss.ts';
 import { pace } from './pacing.ts';
+import { practiceWords } from './practice.ts';
 import { pick, shuffle, type Rng } from './random.ts';
 import {
   gapped,
@@ -22,6 +24,7 @@ import {
   sentenceOf,
   toTranslate,
   TRANSLATIONS,
+  typed,
   withTranslations,
   wordExercise,
   type WordTask,
@@ -50,6 +53,10 @@ export interface SessionStep {
   fresh?: string[];
   /** A sentence already taken, to write in Serbian from memory: no tap hints before answering. */
   closed?: boolean;
+  /** A new sentence for older words (content/practice): the situation, question or sentence it starts from. */
+  practice?: PracticeItem;
+  /** Items that stand in the sentence in another form: item → form. */
+  as?: Record<string, string>;
   /** A Cyrillic text (Ćirilica module): how it reads in Latin, shown after the answer. */
   cyrillic?: { reading?: string; handwritten: boolean };
 }
@@ -91,6 +98,12 @@ const lookBackStep = (course: Course, r: Returning, n: number): SessionStep => (
   ...step(r.ex, r.unit, r.lesson, itemsIn(r.ex, taughtUpTo(course, r.unit.id)), n),
   recycled: true,
   lookback: r.back.card,
+});
+
+/** An exercise from the pool; new sentences bring their situation or question along. */
+const entryStep = (p: PoolEntry, ex: Exercise, targets: string[], n: number): SessionStep => ({
+  ...step(ex, p.unit, p.lesson, targets, n),
+  ...(p.practice && { practice: p.practice, as: p.as }),
 });
 
 /** Exercises from earlier lessons mixed into each lesson, like Duolingo does. */
@@ -144,6 +157,8 @@ function heardIn(course: Course, unitId: string): string[] {
 const RECALL_WORDS = 4;
 /** Sentences in a recall round: TRANSLATIONS to translate whole, the others heard, completed or answered. */
 const RECALL_SENTENCES = 5;
+/** New sentences for older words in a recall round, at most. */
+const RECALL_PRACTICE = 2;
 /** A recall round is topped up with earlier words and more sentences to about this size. */
 const RECALL_SIZE = 12;
 /** Words longest overdue, asked by themselves: some only ever stand in a matching pair, so no sentence brings them back. */
@@ -165,7 +180,8 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
   let n = 0;
   const key = (id: string) => `${lesson.id}/round${round}/${id}/${n++}`;
 
-  const tasks: WordTask[] = gold ? ['type'] : ['pick', 'type', 'meaning'];
+  // Mostly written: recognising a word is what round one was for.
+  const tasks: WordTask[] = gold ? ['type'] : ['type', 'type', 'pick'];
   // Words of the unit's other lessons already taken, the least known first.
   const met = unit.lessons
     .filter((l) => l.id !== lesson.id && progress.lessons[l.id])
@@ -178,18 +194,24 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
     return { key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: [wordItem(k)], recall: true };
   });
 
-  const own = unitPool(course, unit).filter((p) => p.lesson.id === lesson.id && p.ex.type !== 'match');
+  const own = unitPool(course, unit).filter((p) => p.lesson.id === lesson.id && !p.practice && p.ex.type !== 'match');
   const backs = returningIn(course, lesson.id).map((r, i) => lookBackStep(course, r, 200 + i));
   const backSentences = new Set(backs.map((s) => fullSentence(s.ex)));
-  const earlierSteps = recycle(course, lesson, progress, dayNumber(today), rng).filter((s) => !fullSentence(s.ex) || !backSentences.has(fullSentence(s.ex)));
+  // Older words in new sentences: some in round two, the others in the gold round.
+  const fresh = practiceIn(course, unit, lesson);
+  const practiceSteps = (gold ? [...fresh.slice(RECALL_PRACTICE), ...fresh] : fresh).slice(0, RECALL_PRACTICE).map((p, i) => entryStep(p, p.ex, p.items, 300 + i));
+  const newSentences = new Set(practiceSteps.map((s) => s.practice));
+  const earlierSteps = recycle(course, lesson, progress, dayNumber(today), rng, true)
+    .filter((s) => (!fullSentence(s.ex) || !backSentences.has(fullSentence(s.ex))) && !(s.practice && newSentences.has(s.practice)))
+    .slice(0, Math.max(1, RECYCLED_PER_LESSON - practiceSteps.length));
   const overdue = overdueWords(progress, dayNumber(today), has)
     .filter((k) => !wanted.has(k) && !asked.includes(k) && !earlierSteps.some((s) => s.targets.includes(wordItem(k))))
     .slice(0, OVERDUE_WORDS);
   const overdueSteps = overdue.map((k, i): SessionStep => {
-    const ex = wordExercise(course, k, i % 2 ? 'meaning' : 'pick', asked.length + i, rng);
+    const ex = wordExercise(course, k, reps(k) > 1 ? 'type' : 'pick', asked.length + i, rng);
     return { key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: [wordItem(k)], recall: true, recycled: true };
   });
-  const sentences = Math.max(RECALL_SENTENCES, RECALL_SIZE - 1 - asked.length - earlierSteps.length - overdueSteps.length - backs.length);
+  const sentences = Math.max(RECALL_SENTENCES, RECALL_SIZE - 1 - asked.length - practiceSteps.length - earlierSteps.length - overdueSteps.length - backs.length);
   const weight = (id: string) => (wanted.has(itemKey(id)) ? 3 : 1);
   const asStep = (ex: Exercise, items: string[]): SessionStep => ({ key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: items });
   // Whole sentences first, each one once: into Serbian, then into English, then listening ones made into translations.
@@ -198,7 +220,7 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
   const translate = (entries: readonly PoolEntry[], upTo: number) => {
     for (const p of cover(entries, entries.length, weight, rng)) {
       if (translations.length >= upTo) return;
-      const ex = isTranslation(p.ex) ? p.ex : toTranslate(p.ex, unit, rng);
+      const ex = isTranslation(p.ex) ? typed(p.ex, rng) : toTranslate(p.ex, unit, rng);
       if (!ex || usedSentences.has(sentenceOf(p.ex))) continue;
       usedSentences.add(sentenceOf(p.ex));
       translations.push(asStep(ex, p.items));
@@ -219,10 +241,10 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
 
   // A translation from an earlier lesson stays one; the rest gets harder.
   const harderEarlier = earlierSteps.map((s): SessionStep => {
-    const ex = isTranslation(s.ex) ? s.ex : harder(s.ex, new Set(s.targets.filter(isWordItem).map(itemKey)), has, rng);
+    const ex = isTranslation(s.ex) ? typed(s.ex, rng) : harder(s.ex, new Set(s.targets.filter(isWordItem).map(itemKey)), has, rng);
     return { ...s, key: key(s.key), ex };
   });
-  const earlier = [...backs.slice(0, 1), ...harderEarlier.slice(0, 1), ...backs.slice(1), ...overdueSteps, ...harderEarlier.slice(1)];
+  const earlier = [...practiceSteps.slice(0, 1), ...backs.slice(0, 1), ...harderEarlier.slice(0, 1), ...practiceSteps.slice(1), ...backs.slice(1), ...overdueSteps, ...harderEarlier.slice(1)];
 
   // Pairs: the lesson's other words, topped up with the unit's words met so far.
   const pairSteps: SessionStep[] = [];
@@ -305,7 +327,8 @@ export function lessonSession(
   return { kind: 'lesson', title: lesson.title, lesson, unit, steps };
 }
 
-function recycle(course: Course, lesson: Lesson, progress: Progress, t: number, rng: Rng): SessionStep[] {
+/** `practice`: new sentences may come too. They are written, so not in a first round. */
+function recycle(course: Course, lesson: Lesson, progress: Progress, t: number, rng: Rng, practice = false): SessionStep[] {
   const urgency = (id: string) => {
     const c = progress.cards[id];
     if (!c) return -Infinity;
@@ -313,7 +336,7 @@ function recycle(course: Course, lesson: Lesson, progress: Progress, t: number, 
     return 50 - Math.min(49, c.due - t) - Math.min(10, c.reps); // soon due or rarely seen
   };
   const candidates = pool(course, startedUnits(course, progress))
-    .filter((p) => p.lesson.id !== lesson.id && progress.lessons[p.lesson.id] && p.ex.type !== 'match')
+    .filter((p) => p.lesson.id !== lesson.id && progress.lessons[p.lesson.id] && p.ex.type !== 'match' && (practice || !p.practice))
     .map((p) => {
       const known = p.items.filter((id) => progress.cards[id]);
       const due = p.asks.filter((id) => progress.cards[id] && progress.cards[id].due <= t).length;
@@ -329,7 +352,7 @@ function recycle(course: Course, lesson: Lesson, progress: Progress, t: number, 
     chosen.push(c);
     c.known.forEach((id) => covered.add(id));
   }
-  return chosen.map((c, i) => ({ ...step(c.ex, c.unit, c.lesson, c.known, 100 + i), recycled: true }));
+  return chosen.map((c, i) => ({ ...entryStep(c, c.ex, c.known, 100 + i), recycled: true }));
 }
 
 /** Exercises worth reusing outside their lesson (not the long conversation). */
@@ -343,6 +366,8 @@ interface PoolEntry {
   readonly items: string[];
   /** The items it really asks for: of a sentence with a gap, only the missing word. */
   readonly asks: string[];
+  readonly practice?: PracticeItem;
+  readonly as?: Record<string, string>;
 }
 
 /** Finding the words of every exercise is slow and the course never changes: do it once per unit. */
@@ -362,10 +387,18 @@ function unitPool(course: Course, unit: Unit): readonly PoolEntry[] {
           return { ex, unit, lesson, items, asks: askedIn(ex, items, (k) => glossary.has(k)) };
         }),
     );
+    entries = [...entries, ...unit.lessons.flatMap((lesson) => (course.practice.get(lesson.id) ?? []).map((p) => practiceEntry(course, unit, lesson, p)))];
     units.set(unit, entries);
   }
   return entries;
 }
+
+function practiceEntry(course: Course, unit: Unit, lesson: Lesson, practice: PracticeItem): PoolEntry {
+  const { items, as } = practiceWords(course, practice);
+  return { ex: practiceExercise(practice), unit, lesson, items, asks: items, practice, as };
+}
+
+const practiceIn = (course: Course, unit: Unit, lesson: Lesson) => unitPool(course, unit).filter((p) => p.practice && p.lesson.id === lesson.id);
 
 function pool(course: Course, units: Unit[]): PoolEntry[] {
   return units.flatMap((unit) => unitPool(course, unit));
@@ -391,8 +424,9 @@ export function prepareNext(course: Course, progress: Progress): boolean {
 }
 const prepared = new WeakSet<Course>();
 
-/** Look-backs in a unit review. */
+/** Look-backs and new sentences for older words in a unit review. */
 const REVIEW_BACKS = 2;
+const REVIEW_PRACTICE = 4;
 
 /** The trophy: a mix of the whole unit, plus a few items from earlier units. */
 export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.random, progress?: Progress): Session {
@@ -402,14 +436,15 @@ export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.ra
     const c = progress?.cards[id];
     return !c ? 1 : 1 + (isWeak(c) ? 2 : 0) + (c.reps < 3 ? 1 : 0);
   };
-  const own = cover(pool(course, [unit]), 15, weight, rng);
+  const practice = cover(pool(course, [unit]).filter((p) => p.practice), REVIEW_PRACTICE, weight, rng);
+  const own = [...practice, ...cover(pool(course, [unit]).filter((p) => !p.practice), 15 - practice.length, weight, rng)];
   const latest = Math.max(0, ...Object.values(progress?.cards ?? {}).map((c) => c.last));
   const isDue = (id: string) => (progress?.cards[id]?.due ?? Infinity) <= latest;
   // Grammar from earlier units that came back in this one takes the place of some of the older sentences.
   const backs = shuffle(unit.lessons.flatMap((l) => returningIn(course, l.id)), rng).slice(0, REVIEW_BACKS);
-  const earlier = cover(shuffle(pool(course, course.units.slice(0, index)), rng).slice(0, 400), backs.length ? 2 : 3, (id) => (isDue(id) ? 1 : 0), rng);
+  const earlier = cover(shuffle(pool(course, course.units.slice(0, index)).filter((p) => !p.practice), rng).slice(0, 400), backs.length ? 2 : 3, (id) => (isDue(id) ? 1 : 0), rng);
   const finale = unit.lessons.flatMap((l) => l.exercises.filter((e) => e.type === 'roleplay').map((ex) => ({ ex, lesson: l })));
-  const steps = shuffle([...[...own, ...earlier].map((p, i) => step(p.ex, p.unit, p.lesson, p.items, i)), ...backs.map((r, i) => lookBackStep(course, r, 100 + i))], rng);
+  const steps = shuffle([...[...own, ...earlier].map((p, i) => entryStep(p, typed(p.ex, rng), p.items, i)), ...backs.map((r, i) => lookBackStep(course, r, 100 + i))], rng);
   if (finale.length) {
     const f = pick(finale, rng);
     steps.push(step(f.ex, unit, f.lesson, itemsIn(f.ex, taughtUpTo(course, unit.id)), steps.length));
@@ -433,7 +468,7 @@ export function testOutSession(course: Course, unit: Unit, rng: Rng = Math.rando
   const units = unitsToSkip(course, unit, progress);
   const each = Math.max(JUMP_QUESTIONS, Math.ceil(JUMP_LEAST / Math.max(1, units.length)));
   const chosen = units.flatMap((u, ui) => {
-    const left = shuffle(unitPool(course, u), rng).filter((p) => p.ex.type !== 'match');
+    const left = shuffle(unitPool(course, u), rng).filter((p) => p.ex.type !== 'match' && !p.practice);
     const kinds: ((ex: Exercise) => boolean)[] = [toSerbianSentence, (ex) => ex.type === 'listen' || isTranslation(ex), () => true];
     return Array.from({ length: Math.min(each, left.length) }, (_, i): PoolEntry => {
       const at = left.findIndex((p) => kinds[i % kinds.length](p.ex));
@@ -447,18 +482,6 @@ export function testOutSession(course: Course, unit: Unit, rng: Rng = Math.rando
 
 const toSerbianSentence = (ex: Exercise) => isTranslation(ex) && ex.direction === 'to-sr';
 
-/** Longer sentences stay in tiles: typing them on a phone is no exercise in Serbian. */
-const TYPED_WORDS = 6;
-
-/** A sentence of tiles, or a gap with choices, to write from memory instead. */
-function typed(ex: Exercise, rng: Rng): Exercise {
-  if (ex.type === 'tiles' && ex.direction === 'to-sr' && ex.accepted[0].split(/\s+/).length <= TYPED_WORDS) {
-    const { distractors: _, ...rest } = ex;
-    return { ...rest, type: 'type', direction: 'to-sr' };
-  }
-  return ex.type === 'fill' && ex.options ? harder(ex, new Set(), () => false, rng) : ex;
-}
-
 /** End of a section: the story with its questions, then a test over the section. */
 export function checkpointSession(course: Course, unit: Unit, rng: Rng = Math.random): Session {
   const glossary = taughtUpTo(course, unit.id);
@@ -469,7 +492,7 @@ export function checkpointSession(course: Course, unit: Unit, rng: Rng = Math.ra
   const sectionUnits = course.units.filter((u) => u.level === unit.level && u.section === unit.section);
   const test = shuffle(pool(course, sectionUnits), rng)
     .slice(0, 12)
-    .map((p, i) => step(p.ex, p.unit, p.lesson, p.items, 200 + i));
+    .map((p, i) => entryStep(p, typed(p.ex, rng), p.items, 200 + i));
   return challenging(course, { kind: 'checkpoint', title: unit.checkpoint?.title ?? 'Checkpoint', unit, steps: [...story, ...test] }, rng);
 }
 
@@ -609,7 +632,7 @@ export function reviewSession(
   };
   const take = ({ p, ex }: Choice) => {
     used.add(p.ex).add(fullSentence(p.ex) ?? p.ex);
-    steps.push(step(ex, p.unit, p.lesson, p.items.filter((id) => progress.cards[id]), steps.length));
+    steps.push(entryStep(p, ex, p.items.filter((id) => progress.cards[id]), steps.length));
     add(ex.type);
     for (const id of askedIn(ex, p.items, has)) waiting.delete(id);
   };

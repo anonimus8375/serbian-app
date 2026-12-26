@@ -141,6 +141,18 @@ export function sentenceOf(ex: Exercise): string | undefined {
   return undefined;
 }
 
+/** Longer sentences stay in tiles: typing them on a phone is no exercise in Serbian. */
+const TYPED_WORDS = 6;
+
+/** A sentence of tiles, or a gap with choices, to write from memory instead. */
+export function typed(ex: Exercise, rng: Rng): Exercise {
+  if (ex.type === 'tiles' && ex.direction === 'to-sr' && wordCount(ex.accepted[0]) <= TYPED_WORDS) {
+    const { distractors: _, ...rest } = ex;
+    return { ...rest, type: 'type', direction: 'to-sr' };
+  }
+  return ex.type === 'fill' && ex.options ? harder(ex, new Set(), () => false, rng) : ex;
+}
+
 /** Little words that would fit into many a sentence: as extra tiles they could make a second right answer. */
 const LOOSE = new Set(
   "a an the this that these those it he she they we you i and but or so very really just too also now then here there not no yes please well all some any still already again always often to of in on at for with from my your his her our their is are was were be do does did can will one it's he's she's they're we're you're i'm".split(' '),

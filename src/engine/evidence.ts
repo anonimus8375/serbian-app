@@ -129,9 +129,9 @@ export function evidence(course: Course, step: SessionStep, outcome: Outcome, he
     const there = new Set(given);
     const index = wordIndex(course);
     const missing: string[] = [];
-    const asked = new Set(inText(expected));
+    const asked = new Set([...inText(expected), ...Object.keys(step.as ?? {})]);
     for (const id of words) {
-      const parts = wordsOf(itemKey(id));
+      const parts = wordsOf(step.as?.[id] ?? itemKey(id));
       if (parts.every((w) => there.has(w))) result.set(id, how);
       // One word asked, another with the same meaning given: right, but it isn't this one.
       else if (correct && targets.length === 1) result.set(id, 'recognised');

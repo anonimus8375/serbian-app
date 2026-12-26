@@ -48,7 +48,7 @@ function* strings(value: unknown, at = '$'): Generator<[string, string]> {
 const NAME_ENDINGS = new Set(['', 'a', 'e', 'i', 'o', 'u', 'om', 'oj', 'em', 'in', 'ina', 'ine', 'ino', 'inu', 'ov', 'ova', 'ove', 'ovo', 'ovu']);
 
 /** A character's name in another case: Ana → Anu, Ani, Anom; Marko → Marka, Markom. */
-function isNameForm(word: string, names: string[]): boolean {
+export function isNameForm(word: string, names: string[]): boolean {
   if (word[0] !== word[0].toUpperCase()) return false;
   const w = glossKey(word);
   return names.some((n) => {

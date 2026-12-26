@@ -28,6 +28,7 @@ export default defineConfig({
               test: /[\\/]content[\\/]units[\\/]/,
               name: (id: string) => `lessons-${/([ab][12])-\d+\.json/.exec(id)?.[1] ?? 'other'}`,
             },
+            { name: 'practice', test: /[\\/]content[\\/]practice\.json/ },
           ],
         },
       },

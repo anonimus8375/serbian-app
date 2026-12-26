@@ -10,6 +10,7 @@ import { explain, type Explanation } from '../engine/explain.ts';
 import { evaluate, hasSingleAnswer, type Feedback } from '../engine/evaluate.ts';
 import { combine, evidence, type Outcome } from '../engine/evidence.ts';
 import { glossKey, keysIn } from '../engine/gloss.ts';
+import { isOpen, judge } from '../engine/practice.ts';
 import { goldRounds, requiredRounds } from '../engine/rounds.ts';
 import { itemsIn, PASS_ACCURACY, reviewable, sessionXp, unitsToSkip, type Session, type SessionStep } from '../engine/session.ts';
 import { AspectEx } from '../exercises/AspectEx.tsx';
@@ -98,7 +99,10 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   // Hints: what is taught up to this unit (lessons) or everything reached (reviews).
   const gloss = useMemo(() => {
     const map = session.unit && isLesson ? glossaryUpTo(course, session.unit.id) : course.glossary;
-    return Object.fromEntries([...map].map(([k, g]) => [k, g.en]));
+    const hints = Object.fromEntries([...map].map(([k, g]) => [k, g.en]));
+    // A form only the new sentences use: the hint says which word it is.
+    for (const [form, word] of Object.entries(course.formOf)) if (map.has(word)) hints[form] ??= `${map.get(word)!.en} (from “${written(word)}”)`;
+    return hints;
   }, [course, session, isLesson]);
 
   // Words and chunks met for the first time: listed at the end, then in spaced repetition.
@@ -129,7 +133,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     const byVoice = new Map<NeuralVoice, string[]>();
     const add = (v: NeuralVoice, t: string) => byVoice.set(v, [...(byVoice.get(v) ?? []), t]);
     for (const s of session.steps) {
-      for (const line of spokenLines(s.ex)) {
+      const cue = s.practice?.line;
+      for (const line of [...spokenLines(s.ex), ...(cue ? [{ text: cue, speaker: s.practice?.speaker }] : [])]) {
         const g = line.speaker ? course.characters[line.speaker]?.gender : undefined;
         add(g === 'f' ? 'sophie' : g === 'm' ? 'nicholas' : chosen, line.text);
         keysIn(line.text, (k) => k in gloss).forEach((k) => add(chosen, k));
@@ -174,12 +179,12 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const explained = (s: SessionStep, given: string, missed?: string[]) => {
     const begun = Object.keys(getProgress().lessons).map((id) => id.slice(0, 5));
     const reached = isLesson && session.unit ? session.unit.id : [s.unitId, ...begun].sort().at(-1)!;
-    return explain(course, s.lookback && !s.ex.grammar ? { ...s.ex, grammar: s.lookback } : s.ex, given, reached, missed);
+    return explain(course, s.lookback && !s.ex.grammar ? { ...s.ex, grammar: s.lookback } : s.ex, given, reached, missed, s.practice?.kind === 'change' ? s.practice.sr : undefined);
   };
 
   const check = () => {
     if (!step || answer === null || feedback) return;
-    const result = evaluate(step.ex, answer, course);
+    const result = step.practice ? judge(course, step.practice, answer) : evaluate(step.ex, answer, course);
     changedAt.current = performance.now();
     setFeedback(result);
     setWhy(result.correct || result.unsure || result.order ? null : explained(step, answer));
@@ -382,7 +387,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
       if (!feedback) help.current.hint = true;
     },
   };
-  const extra = feedbackNote(ex);
+  const extra = step.practice && step.practice.kind !== 'reuse' ? `“${step.practice.en}”` : feedbackNote(ex);
 
   return (
     <GlossProvider value={glossValue}>
@@ -403,8 +408,14 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
         </header>
 
         <main key={step.key + pos} className={`lesson-body${step.cyrillic?.handwritten ? ' handwritten' : ''}`} data-step={step.key}>
-          <h2 className="instruction">{ex.instruction ?? defaultInstruction(ex, course.characters[speakerOf(ex) ?? '']?.name)}</h2>
-          {step.recycled && (
+          <h2 className="instruction">{ex.instruction ?? (step.practice?.speaker ? `Answer ${course.characters[step.practice.speaker].name}` : undefined) ?? defaultInstruction(ex, course.characters[speakerOf(ex) ?? '']?.name)}</h2>
+          {step.practice && (
+            <p className="new-tag recycled-tag">
+              <span>↻ Older words</span>
+              In a new sentence
+            </p>
+          )}
+          {step.recycled && !step.practice && (
             <p className="new-tag recycled-tag">
               <span>↻ {step.lookback ? 'Grammar you know' : 'Practice'}</span>
               {lookbackUnit ? `From “${lookbackUnit.titleEn}”` : 'From an earlier lesson'}
@@ -422,7 +433,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
               {canTap(ex) && 'Tap a word for its meaning'}
             </p>
           )}
-          {step.meet && ex.type === 'match' ? <MeetEx ex={ex} {...props} /> : renderExercise(ex, props, () => {
+          {step.meet && ex.type === 'match' ? <MeetEx ex={ex} {...props} /> : step.practice && ex.type === 'type' ? <TypeEx ex={ex} {...props} cue={step.practice} /> : renderExercise(ex, props, () => {
             const found = ex.grammar ? course.grammar.get(ex.grammar) : undefined;
             if (found) setCard(found.card);
           })}
@@ -436,7 +447,13 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
               </span>
               <div>
                 <h2>{feedback.unsure ? 'Maybe right' : feedback.correct ? praise : hasSingleAnswer(ex) ? 'Not quite' : 'Done, with some mistakes'}</h2>
-                {feedback.unsure && <p>The words are right, but I can’t vouch for the sentence, so it doesn’t count either way.</p>}
+                {feedback.unsure && (
+                  <p>
+                    {step.practice && isOpen(step.practice)
+                      ? 'There are many ways to say this and I can’t judge yours, so it doesn’t count either way.'
+                      : 'The words are right, but I can’t vouch for the sentence, so it doesn’t count either way.'}
+                  </p>
+                )}
                 {feedback.order && <p>The right words. Little ones like <em lang="sr-Latn">sam, se, je</em> go second in the sentence.</p>}
                 {!feedback.correct && feedback.expected && feedback.expected !== step.cyrillic?.reading && (
                   <p>

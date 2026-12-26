@@ -4,6 +4,7 @@ import { buildCourse, type Course } from '../src/content/course.ts';
 import { Answers } from '../src/content/answers.ts';
 import { Characters, Unit } from '../src/content/schema.ts';
 import { CyrillicModule } from '../src/content/cyrillic.ts';
+import { PracticeFile } from '../src/content/practice.ts';
 import { readFileSync } from 'node:fs';
 import { loadContent, loadCyrillic } from './content-files.ts';
 
@@ -16,6 +17,7 @@ export function loadCourseFromDisk(): Course {
     Answers.parse(JSON.parse(readFileSync(new URL('../content/answers.json', import.meta.url), 'utf8'))),
     JSON.parse(readFileSync(new URL('../content/spiral.json', import.meta.url), 'utf8')),
     JSON.parse(readFileSync(new URL('../content/forms.json', import.meta.url), 'utf8')),
+    PracticeFile.parse(JSON.parse(readFileSync(new URL('../content/practice.json', import.meta.url), 'utf8'))),
   );
 }
 

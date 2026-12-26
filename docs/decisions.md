@@ -489,3 +489,24 @@ Second half of the same request. Lesson content, unit order and the content sche
   About half of such mistakes get a reason, and 57% of those where the dictionary form was used.
 - **84 exercises had the name of a card as their hint** ("more-less"). They now link to the card, and the compiler refuses
   such a hint. Bold text in grammar cards is shown as bold, no longer with asterisks.
+
+## More writing from memory, older words in new sentences (26 December 2026)
+
+- **From the second round on, the learner writes.** Exercises that ask for Serbian from its meaning, dictation not counted: 5% in first rounds
+  (as before), 59% in second rounds, 33% in unit reviews, 76% in daily reviews. Over all of them together about 34%, against about 15%
+  before. First rounds stay easy on purpose: new words are recognised and built before they are written.
+- **2,390 new sentences** in `content/practice/` (format in `docs/content-format.md`), from A1-04 on: 1,808 to translate, 196 situations
+  ("Tell her you'll be late"), 195 questions to answer and 191 sentences to change. They reuse words of earlier units: of 4,468
+  words, 1,971 now never come back in a later unit, down from 3,057. Most of these are late B2 words, which have few units left.
+- **They are not lessons of their own.** Unit files, lesson ids and the unit schema are unchanged, so saved progress stays valid. A second round has
+  up to two and a daily review can bring any of them. First rounds and jump tests never do.
+- **Open answers are not punished.** Situations and questions have many good answers. A different one made of real Serbian words is
+  *Maybe right*: it counts neither way and the model is shown. The model's own words in a wrong form are a mistake.
+- **In "Change the sentence" the change has to be made.** Elsewhere *umoran/umorna* and *dođi/dođite* are both accepted; here the word that had to
+  change may not stay. Typing the question back is not an answer either.
+- **Forms of two words.** *Seo* is "sat down", not a form of *selo*: a taught word counts only as a form of itself. For the few forms
+  where both are possible, a small table says which is meant, and where the sentences use both the word gets no credit and no hint.
+- **Sentences only a woman would say** ("Izgubila sam…") are read by the woman's voice, all others by the man's.
+- **How they were checked:** no native speaker has read them one by one. Every sentence and every accepted answer was reread in full
+  after writing (about 60 were rewritten), and the compiler refuses words not taught yet, repeats and long sentences.
+- **Audio:** 2,539 new clips, 44 MB; 569 MB in all, of the 1,000 MB GitHub Pages allows.

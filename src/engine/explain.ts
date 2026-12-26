@@ -718,7 +718,7 @@ const ENDING = /^(|[aeiou]|om|em|im|ama|ima|og|oga|eg|ega|oj|ih|[oe]v[aei]|s|m|m
 /** Later than every unit: any card may be shown. */
 const ALL = 'z';
 
-export function explain(course: Course, ex: Exercise, answer: string, unit: string = ALL, missed: readonly string[] = []): Explanation | null {
+export function explain(course: Course, ex: Exercise, answer: string, unit: string = ALL, missed: readonly string[] = [], only?: readonly string[]): Explanation | null {
   switch (ex.type) {
     case 'match': {
       const wrong = new Set(missed.map(glossKey));
@@ -727,7 +727,7 @@ export function explain(course: Course, ex: Exercise, answer: string, unit: stri
     }
     case 'tiles':
     case 'type':
-      return ex.direction === 'to-sr' ? inSerbian(course, answer, candidates(course, ex.accepted, ex.prompt), ex.prompt, unit, ex.grammar) : inEnglish(course, answer, ex.accepted, ex.prompt, unit);
+      return ex.direction === 'to-sr' ? inSerbian(course, answer, only ?? candidates(course, ex.accepted, ex.prompt), ex.prompt, unit, ex.grammar) : inEnglish(course, answer, ex.accepted, ex.prompt, unit);
     case 'dialogue':
       return ex.buildWith ? inSerbian(course, answer, candidates(course, [ex.correct, ...(ex.alsoCorrect ?? [])].map((i) => ex.options[i]), ''), '', unit, ex.grammar) : null;
     case 'listen':

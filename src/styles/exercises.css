@@ -545,3 +545,29 @@
   flex-direction: column;
   min-width: 0;
 }
+
+/* ---------- A situation, a question or a sentence to change ---------- */
+.cue-task {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-2);
+  margin: 0 0 var(--s-4);
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-l);
+  background: var(--purple-soft);
+  color: var(--ink);
+  font-size: var(--t-m);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.cue-task > svg {
+  flex: none;
+  align-self: center;
+  color: var(--purple-ink);
+}
+
+.cue-task > span:first-child:not(:only-child) {
+  color: var(--purple-ink);
+  font-weight: 900;
+}

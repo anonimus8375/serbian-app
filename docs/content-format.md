@@ -152,3 +152,27 @@ Only certainly right answers belong there: what the rules cannot judge counts ne
 
 **A new grammar card needs one line in `grammar-rules.txt`:** `card = pattern | pattern`, with `!` after the word to leave out, for example
 `locative = u/na {noun dat sg}!`. The test `scripts/spiral.test.ts` fails when a card does not come back often enough.
+
+## New sentences for older words: `content/practice/<unit>.txt`
+
+One file per unit from A1-04 on. They bring words and grammar of earlier units back in sentences the course has nowhere
+else, and are always answered by writing. No lesson lists them: `npm run content` gives each one to a word lesson of the unit in
+which all its words are known (`content/practice.json`), and the app uses them in second and gold rounds, unit reviews,
+checkpoints and daily reviews. First rounds and jump tests never have them.
+
+```
+# a1-20
+Serbian. || Another right way. = English.
+tell: A situation, in English. -> Serbian. || Other. = What it means.
+ask una: A question in Serbian? = Its English? -> What to answer, in English. -> Serbian. || Other. = English.
+change [card-id]: Serbian. = English. -> What to change, in English. -> Serbian. || Other. = English.
+```
+
+- A plain line is a sentence to translate. It must be new and hold at least one word of an earlier unit.
+- `ask` takes a speaker id from `content/characters.json`; the card in `change` is optional (shown when the answer is wrong).
+- Every Serbian word must have been taught by that unit, in this or another form; at most 9 words in the first answer.
+  The compiler stops on anything else and says in which unit a word would be fine.
+- Answers to `tell` and `ask` are open: a different answer made of real words is *Maybe right* and doesn't count. In a `change`,
+  the word that had to change may not stay as it was.
+- The hint shows the dictionary words the answer needs and the screen doesn't. Where a form belongs to two words ("operi":
+  *oprati*, *opera*), the table `MEANT` in `scripts/practice-source.ts` says which one is meant; if both occur, there is no hint.
