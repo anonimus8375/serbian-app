@@ -14,9 +14,7 @@ export const Answers = z.strictObject({
   imperatives: z.array(Text),
   /** English prompt → other right translations. */
   sentences: z.record(Text, z.array(Text).min(1)),
-  /** English prompt → translations waiting for the native reviewer: not wrong, not yet right. */
-  toReview: z.record(Text, z.array(Text).min(1)),
 });
 export type Answers = z.infer<typeof Answers>;
 
-export const NO_ANSWERS: Answers = { same: [], sameEnglish: [], gender: [], imperatives: [], sentences: {}, toReview: {} };
+export const NO_ANSWERS: Answers = { same: [], sameEnglish: [], gender: [], imperatives: [], sentences: {} };

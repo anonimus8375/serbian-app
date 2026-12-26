@@ -5,7 +5,7 @@
  "title": "Zdravstvo",
  "titleEn": "Healthcare in depth",
  "situation": "Alberto drops a box of old records on his hand. Three hours in casualty follow, with Nenad as his guide to the system.",
- "reviewed": false,
+ "reviewed": true,
  "glossary": {
   "hitna": {
    "en": "casualty, A&E; ambulance",
@@ -444,7 +444,7 @@
    "id": "health-system",
    "title": "Treba mi uput",
    "summary": "How the system works",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "table",
@@ -500,7 +500,7 @@
    "id": "injuries",
    "title": "Slomio sam prst",
    "summary": "What happened to you",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "table",
@@ -557,11 +557,11 @@
    "id": "b2-44-l1",
    "title": "Three hours",
    "kind": "conversation",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "conversation",
      "lines": [
       {
@@ -634,7 +634,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "How long did they wait?",
      "optionsLang": "en",
@@ -647,7 +647,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What's the diagnosis?",
      "optionsLang": "en",
@@ -660,7 +660,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What is Nenad relieved about?",
      "optionsLang": "en",
@@ -673,7 +673,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "lidija",
      "line": "Šta je rekao lekar?",
@@ -687,7 +687,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "sluzbenica",
      "line": "Imate li uput?",
@@ -701,7 +701,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "Treba mi uput za ___.",
      "translation": "I need a referral to a specialist.",
@@ -717,7 +717,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -752,11 +752,11 @@
    "id": "b2-44-l2",
    "title": "Insurance",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Do you have health insurance?",
@@ -771,7 +771,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Moja zdravstvena knjižica je kod kuće!",
      "translation": "My health card's at home!",
@@ -779,7 +779,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Bez osiguranja se plaća sve.",
      "translation": "Without insurance you pay for everything.",
@@ -792,7 +792,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I have insurance.",
@@ -802,7 +802,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Otišla je privatno, da ne čeka.",
@@ -816,7 +816,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "sluzbenica",
      "line": "Vaša zdravstvena knjižica, molim.",
@@ -830,7 +830,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Da li moje osiguranje plaća zubara?",
      "translation": "Does my insurance pay for the dentist?",
@@ -838,7 +838,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Imam osiguranje.",
@@ -850,7 +850,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -881,11 +881,11 @@
    "id": "b2-44-l3",
    "title": "Referrals and specialists",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I need a referral to a specialist.",
@@ -900,7 +900,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Bez uputa ne možete kod specijaliste.",
      "translation": "Without a referral you can't see a specialist.",
@@ -908,7 +908,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Specijalista za kičmu radi samo sredom.",
      "translation": "The back specialist only works on Wednesdays.",
@@ -921,7 +921,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I need a referral.",
@@ -931,7 +931,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Čekam specijalistu već dva meseca.",
@@ -945,7 +945,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "lekar",
      "line": "Kako mogu da pomognem?",
@@ -959,7 +959,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Idi privatno ako nećeš da čekaš.",
      "translation": "Go private if you don't want to wait.",
@@ -967,7 +967,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Treba mi uput za specijalistu.",
@@ -979,7 +979,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1010,11 +1010,11 @@
    "id": "b2-44-l4",
    "title": "Hospital",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "They operated on him yesterday, he's fine.",
@@ -1029,7 +1029,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Operacija traje dva sata.",
      "translation": "The operation takes two hours.",
@@ -1037,7 +1037,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Koliko dugo ležiš u bolnici?",
      "translation": "How long have you been in hospital?",
@@ -1050,7 +1050,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "They operated on him yesterday.",
@@ -1060,7 +1060,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Pred operaciju se ne jede.",
@@ -1074,7 +1074,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "ana",
      "line": "Kako je tvoj kolega?",
@@ -1088,7 +1088,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Sestra mi je dala injekciju.",
      "translation": "The nurse gave me an injection.",
@@ -1096,7 +1096,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Operisali su ga juče.",
@@ -1108,7 +1108,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1143,11 +1143,11 @@
    "id": "b2-44-l5",
    "title": "Emergency",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Call an ambulance, quick!",
@@ -1162,7 +1162,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Čekao sam tri sata u hitnoj.",
      "translation": "I waited three hours in casualty.",
@@ -1170,7 +1170,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hitna stiže za pet minuta.",
      "translation": "The ambulance will be here in five minutes.",
@@ -1183,7 +1183,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Call an ambulance!",
@@ -1193,7 +1193,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Čekaonica je bila puna, a lekar jedan.",
@@ -1207,7 +1207,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "vesna",
      "line": "Pala sam! Ne mogu da ustanem!",
@@ -1221,7 +1221,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "U čekaonici smo popili tri kafe.",
      "translation": "We drank three coffees in the waiting room.",
@@ -1229,7 +1229,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Zovi hitnu!",
@@ -1241,7 +1241,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1272,11 +1272,11 @@
    "id": "b2-44-l6",
    "title": "Results and diagnoses",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The test results are good, everything's fine.",
@@ -1291,7 +1291,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kad stižu nalazi?",
      "translation": "When do the results come?",
@@ -1299,7 +1299,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Pluća su čista, kaže rendgen.",
      "translation": "The lungs are clear, says the X-ray.",
@@ -1312,7 +1312,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "The results are good.",
@@ -1322,7 +1322,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Lekar još nema dijagnozu, čeka nalaze.",
@@ -1336,7 +1336,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "lekar",
      "line": "Vaš nalaz je stigao.",
@@ -1350,7 +1350,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Dijagnoza: umoran, treba mu more!",
      "translation": "Diagnosis: tired, he needs the seaside!",
@@ -1358,7 +1358,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Nalazi su dobri.",
@@ -1370,7 +1370,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1405,11 +1405,11 @@
    "id": "b2-44-l7",
    "title": "Recovery",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "My arm's in plaster.",
@@ -1424,7 +1424,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Oporavak traje mesec dana.",
      "translation": "Recovery takes a month.",
@@ -1432,7 +1432,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Dok se ne oporaviš, nema posla.",
      "translation": "Until you recover, no work.",
@@ -1445,7 +1445,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "My arm is in plaster.",
@@ -1455,7 +1455,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Kosti mi više nisu mlade!",
@@ -1469,7 +1469,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "stefan",
      "line": "Šta je to na ruci?",
@@ -1483,7 +1483,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Čim se oporaviš, idemo na planinu.",
      "translation": "As soon as you recover, we're going to the mountains.",
@@ -1491,7 +1491,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ruka mi je u gipsu.",
@@ -1504,7 +1504,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1539,11 +1539,11 @@
    "id": "b2-44-l9",
    "title": "Extra practice",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Stavi zavoj na koleno.",
      "translation": "Put a bandage on your knee.",
@@ -1556,7 +1556,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gips je težak, a leto je!",
      "translation": "The cast's heavy, and it's summer!",
@@ -1564,7 +1564,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Na gipsu piše: \"Volim te. Una.\"",
      "translation": "On the cast it says: \"I love you. Una.\"",
@@ -1577,7 +1577,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ta injekcija ne boli.",
      "translation": "That injection doesn't hurt.",
@@ -1585,7 +1585,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Rendgen je gotov za pet minuta.",
      "translation": "The X-ray will be ready in five minutes.",
@@ -1598,7 +1598,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zub mi je slomljen!",
      "translation": "My tooth's broken!",
@@ -1606,7 +1606,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde te boli kad ležiš?",
      "translation": "Where does it hurt when you're lying down?",
@@ -1619,7 +1619,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ležiš ceo dan!",
      "translation": "You've been lying around all day!",
@@ -1627,7 +1627,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Oporavak ide polako, ali dobro.",
      "translation": "The recovery's going slowly but well.",
@@ -1640,7 +1640,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ponesi pasoš, zdravstvena knjižica ti ne treba.",
      "translation": "Bring your passport, you don't need your health card.",
@@ -1657,11 +1657,11 @@
    "id": "b2-44-l10",
    "title": "Extra practice 2",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Radi privatno, zato je tako skup.",
      "translation": "He works privately, that's why he's so expensive.",
@@ -1669,7 +1669,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Marko je u hitnoj, pao je sa bicikla!",
      "translation": "Marko's in casualty, he fell off his bike!",
@@ -1677,7 +1677,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zdravstveno osiguranje je skupo.",
      "translation": "Health insurance is expensive.",
@@ -1690,7 +1690,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imaš li zdravstveno osiguranje za put?",
      "translation": "Do you have health insurance for the trip?",
@@ -1698,7 +1698,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Mogu li da skinem jaknu?",
      "translation": "May I take my jacket off?",
@@ -1711,7 +1711,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Čekaj da skinem cipele.",
      "translation": "Wait while I take my shoes off.",
@@ -1723,11 +1723,11 @@
    "id": "b2-44-l11",
    "title": "Doctors",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1750,7 +1750,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ambulanta je otvorena do osam.",
@@ -1764,7 +1764,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hirurg kaže da je sve u redu.",
      "translation": "The surgeon says everything's fine.",
@@ -1777,7 +1777,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Zbog kolena idem kod ortopeda.",
@@ -1791,7 +1791,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Moj fizioterapeut je strog.",
      "translation": "My physiotherapist is strict.",
@@ -1804,7 +1804,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ambulanta je otvorena do osam.",
      "translation": "The clinic is open until eight.",
@@ -1812,7 +1812,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The surgeon says everything's fine.",
@@ -1826,7 +1826,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zbog kolena idem kod ortopeda.",
      "translation": "I'm seeing an orthopaedist about my knee.",
@@ -1834,7 +1834,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "My physiotherapist is strict.",
@@ -1852,11 +1852,11 @@
    "id": "b2-44-l12",
    "title": "In hospital",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1887,7 +1887,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Anestezija je prošla.",
@@ -1901,7 +1901,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Dobio je infuziju.",
      "translation": "He was put on a drip.",
@@ -1914,7 +1914,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Plašim se šprica.",
@@ -1928,7 +1928,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Sutra imam ultrazvuk.",
      "translation": "I have an ultrasound tomorrow.",
@@ -1941,7 +1941,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Gde su invalidska kolica?",
@@ -1955,7 +1955,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Mesec dana sam bio na štakama.",
      "translation": "I was on crutches for a month.",
@@ -1968,7 +1968,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Anestezija je prošla.",
      "translation": "The anaesthetic has worn off.",
@@ -1976,7 +1976,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "He was put on a drip.",
@@ -1990,7 +1990,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Plašim se šprica.",
      "translation": "I'm afraid of syringes.",
@@ -1998,7 +1998,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I have an ultrasound tomorrow.",
@@ -2012,7 +2012,7 @@
     },
     {
      "id": "e12",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde su invalidska kolica?",
      "translation": "Where's the wheelchair?",
@@ -2020,7 +2020,7 @@
     },
     {
      "id": "e13",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I was on crutches for a month.",
@@ -2038,11 +2038,11 @@
    "id": "b2-44-l13",
    "title": "Broken and sprained",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -2073,7 +2073,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Nije prelom, na sreću.",
@@ -2087,7 +2087,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Polomila je ruku.",
      "translation": "She broke her arm.",
@@ -2100,7 +2100,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Uganuo sam zglob.",
@@ -2114,7 +2114,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "To je samo uganuće.",
      "translation": "It's just a sprain.",
@@ -2127,7 +2127,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Rana je mala.",
@@ -2141,7 +2141,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Moram da ti previjem ranu.",
      "translation": "I have to bandage your wound.",
@@ -2154,7 +2154,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nije prelom, na sreću.",
      "translation": "It's not a fracture, luckily.",
@@ -2162,7 +2162,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "She broke her arm.",
@@ -2176,7 +2176,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Uganuo sam zglob.",
      "translation": "I sprained my ankle.",
@@ -2184,7 +2184,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "It's just a sprain.",
@@ -2198,7 +2198,7 @@
     },
     {
      "id": "e12",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Rana je mala.",
      "translation": "The wound is small.",
@@ -2206,7 +2206,7 @@
     },
     {
      "id": "e13",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I have to bandage your wound.",
@@ -2224,11 +2224,11 @@
    "id": "b2-44-l14",
    "title": "Infections",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -2255,7 +2255,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Rana će brzo zarasti.",
@@ -2269,7 +2269,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imaš infekciju.",
      "translation": "You have an infection.",
@@ -2282,7 +2282,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Da li je to zarazno?",
@@ -2296,7 +2296,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zarazila sam se od sina.",
      "translation": "I caught it from my son.",
@@ -2309,7 +2309,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Zimi je uvek neka epidemija.",
@@ -2323,7 +2323,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Rana će brzo zarasti.",
      "translation": "The wound will heal quickly.",
@@ -2331,7 +2331,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "You have an infection.",
@@ -2345,7 +2345,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Da li je to zarazno?",
      "translation": "Is it contagious?",
@@ -2353,7 +2353,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I caught it from my son.",
@@ -2367,7 +2367,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zimi je uvek neka epidemija.",
      "translation": "There's always some epidemic in winter.",
@@ -2379,11 +2379,11 @@
    "id": "b2-44-l15",
    "title": "Serious illness",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -2406,7 +2406,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Stric je imao srčani udar.",
@@ -2420,7 +2420,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Preživeo je šlog.",
      "translation": "He survived a stroke.",
@@ -2433,7 +2433,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Baba ima dijabetes.",
@@ -2447,7 +2447,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Od detinjstva imam astmu.",
      "translation": "I've had asthma since childhood.",
@@ -2460,7 +2460,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Stric je imao srčani udar.",
      "translation": "My uncle had a heart attack.",
@@ -2468,7 +2468,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "He survived a stroke.",
@@ -2482,7 +2482,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Baba ima dijabetes.",
      "translation": "Grandma has diabetes.",
@@ -2490,7 +2490,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I've had asthma since childhood.",
@@ -2508,11 +2508,11 @@
    "id": "b2-44-l16",
    "title": "Getting better",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -2535,7 +2535,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Koji lekar te leči?",
@@ -2549,7 +2549,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Lečenje traje dugo.",
      "translation": "The treatment takes a long time.",
@@ -2562,7 +2562,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "To može da se izleči.",
@@ -2576,7 +2576,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Posle operacije ide rehabilitacija.",
      "translation": "After the operation comes rehabilitation.",
@@ -2589,7 +2589,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Koji lekar te leči?",
      "translation": "Which doctor is treating you?",
@@ -2597,7 +2597,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The treatment takes a long time.",
@@ -2611,7 +2611,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "To može da se izleči.",
      "translation": "That can be cured.",
@@ -2619,7 +2619,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "After the operation comes rehabilitation.",
@@ -2637,11 +2637,11 @@
    "id": "b2-44-l17",
    "title": "A baby is born",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -2660,7 +2660,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Kako ide trudnoća?",
@@ -2674,7 +2674,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Porođaj je trajao celu noć.",
      "translation": "The birth took all night.",
@@ -2687,7 +2687,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Porodila se jutros!",
@@ -2701,7 +2701,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kako ide trudnoća?",
      "translation": "How's the pregnancy going?",
@@ -2709,7 +2709,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The birth took all night.",
@@ -2723,7 +2723,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Porodila se jutros!",
      "translation": "She gave birth this morning!",
@@ -2735,11 +2735,11 @@
    "id": "b2-44-l8",
    "title": "Your turn: at the doctor's",
    "kind": "your-turn",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "roleplay",
      "start": "n1",
      "nodes": {
@@ -2828,7 +2828,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Slomila sam nokat!",
      "translation": "I've broken a nail!",
@@ -2836,7 +2836,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Boli me nokat na nozi.",
      "translation": "My toenail hurts.",
@@ -2849,7 +2849,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Sara ima plavi nokat.",
      "translation": "Sara has a blue nail.",
@@ -2857,7 +2857,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Babina kičma ne voli kišu.",
      "translation": "Granny's back doesn't like the rain.",
@@ -2870,7 +2870,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Boli me kičma od te stolice.",
      "translation": "That chair's given me a sore back.",
@@ -2878,7 +2878,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Diši, imaš zdrava pluća.",
      "translation": "Breathe, you have healthy lungs.",
@@ -2891,7 +2891,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imaš jaka pluća kao pevač!",
      "translation": "You've got strong lungs, like a singer!",
@@ -2899,7 +2899,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Pas je pojeo kost.",
      "translation": "The dog ate the bone.",
@@ -2912,7 +2912,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zavoj je mokar, treba nov.",
      "translation": "The bandage is wet, you need a new one.",

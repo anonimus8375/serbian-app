@@ -73,12 +73,12 @@ export function MeScreen({ level }: { level: string }) {
         ))}
       </div>
 
-      <h3 className="section-label">Reports for the reviewer</h3>
+      <h3 className="section-label">Your reports</h3>
       <div className="card backup">
         <p className="muted">
           {progress.reports.length === 0
             ? 'Use the flag in any exercise to note a problem. Reports are kept here.'
-            : `${progress.reports.length} ${progress.reports.length === 1 ? 'report' : 'reports'} saved, ready to send to Una.`}
+            : `${progress.reports.length} ${progress.reports.length === 1 ? 'report' : 'reports'} saved. Send them along when you ask for a fix.`}
         </p>
         {progress.reports.length > 0 && (
           <div className="backup-buttons">

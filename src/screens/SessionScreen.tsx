@@ -151,7 +151,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const praise = useMemo(() => PRAISE[Math.floor(Math.random() * PRAISE.length)], [pos]);
   const scored = (s: SessionStep) => s.ex.type !== 'conversation' && !s.meet;
 
-  /** Records the first attempt at a step; reviews grade their items right away. Null: nobody can tell yet. */
+  /** Records the first attempt at a step; reviews grade their items right away. Null: the rules can't tell. */
   const record = (s: SessionStep, outcome: Outcome) => {
     if (first.has(s.key)) return;
     const correct = outcome.feedback.unsure ? null : outcome.feedback.correct;
@@ -174,9 +174,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     setFeedback(result);
     record(step, { feedback: result, answer });
     if (result.unsure) {
-      // Neither right nor wrong: the reviewer decides, and the lesson goes on.
+      // Neither right nor wrong: it counts for nothing, and the lesson goes on.
       setSolved((n) => n + 1);
-      updateProgress((p) => addReport(p, reportOn(step, answer, 'Is my answer right too? The app could not tell.')));
     } else if (result.correct) {
       sfx.correct();
       setSolved((n) => n + 1);
@@ -423,11 +422,11 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
               </span>
               <div>
                 <h2>{feedback.unsure ? 'Maybe right' : feedback.correct ? praise : hasSingleAnswer(ex) ? 'Not quite' : 'Done, with some mistakes'}</h2>
-                {feedback.unsure && <p>I can’t tell if yours works too, so it doesn’t count either way. Saved for your reviewer.</p>}
+                {feedback.unsure && <p>The words are right, but I can’t vouch for the sentence, so it doesn’t count either way.</p>}
                 {feedback.order && <p>The right words. Little ones like <em lang="sr-Latn">sam, se, je</em> go second in the sentence.</p>}
                 {!feedback.correct && feedback.expected && feedback.expected !== step.cyrillic?.reading && (
                   <p>
-                    {feedback.unsure ? 'The course says' : 'Correct answer'}: <strong lang="sr-Latn">{feedback.expected}</strong>
+                    {feedback.unsure ? 'A sure way to say it' : 'Correct answer'}: <strong lang="sr-Latn">{feedback.expected}</strong>
                   </p>
                 )}
                 {feedback.another && (
@@ -512,10 +511,10 @@ const reportOn = (step: SessionStep, answer: string | null, note: string) => ({
 const isWritten = (ex: Exercise) => ex.type === 'tiles' || ex.type === 'type' || (ex.type === 'fill' && !ex.options) || (ex.type === 'dialogue' && !!ex.buildWith);
 const answersInEnglish = (ex: Exercise) => (ex.type === 'tiles' || ex.type === 'type') && ex.direction === 'to-en';
 
-/** One tap to ask the reviewer about an answer marked wrong. */
+/** One tap to keep a note of an answer marked wrong. */
 function DisputeButton({ step, answer }: { step: SessionStep; answer: string }) {
   const [sent, setSent] = useState(false);
-  if (sent) return <p>Saved for your reviewer, in Me → Reports.</p>;
+  if (sent) return <p>Noted in Me → Your reports.</p>;
   return (
     <button
       className="link-btn dispute"
@@ -535,13 +534,13 @@ function ReportSheet({ step, answer, onClose }: { step: SessionStep; answer: str
     updateProgress((p) =>
       addReport(p, reportOn(step, answer, note.trim())),
     );
-    toast('Saved. Send your reports to the reviewer from Me → Reports.');
+    toast('Saved in Me → Your reports.');
     onClose();
   };
   return (
     <Sheet label="Report a problem" onClose={onClose}>
       <h2>Report a problem</h2>
-      <p className="muted">What’s wrong with this exercise? It is saved on this phone for the reviewer.</p>
+      <p className="muted">What’s wrong with this exercise? It is saved on this phone.</p>
       <textarea
         className="type-box"
         rows={3}

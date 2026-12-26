@@ -5,7 +5,7 @@
  "title": "Šta ti je?",
  "titleEn": "How you feel",
  "situation": "Una comes home quiet after a hard day; later you feel ill and she looks after you.",
- "reviewed": false,
+ "reviewed": true,
  "glossary": {
   "šta ti je": {
    "en": "what's wrong? (lit. what is to you?)"
@@ -152,7 +152,7 @@
    "id": "feelings",
    "title": "Srećan sam, srećna sam",
    "summary": "Feelings agree with you",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "text",
@@ -222,7 +222,7 @@
    "id": "feel-unwell",
    "title": "Nije mi dobro",
    "summary": "When you don't feel well",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "text",
@@ -278,11 +278,11 @@
    "id": "a1-42-l1",
    "title": "A hard day",
    "kind": "conversation",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "conversation",
      "lines": [
       {
@@ -340,7 +340,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "Why is Una stressed?",
      "optionsLang": "en",
@@ -353,7 +353,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "How does Una feel at the end?",
      "optionsLang": "en",
@@ -366,7 +366,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Pod stresom sam.",
@@ -380,7 +380,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Boli me glava.",
@@ -394,7 +394,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "Una says “I'm happy”:",
      "optionsLang": "sr",
@@ -407,7 +407,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -438,11 +438,11 @@
    "id": "a1-42-l2",
    "title": "Happy and sad",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I'm happy.",
@@ -457,7 +457,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Una je srećna.",
      "translation": "Una is happy.",
@@ -465,7 +465,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zašto si tužan?",
      "translation": "Why are you sad?",
@@ -478,7 +478,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "Una je ___.",
      "translation": "Una is sad.",
@@ -493,7 +493,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I'm really happy today.",
@@ -503,7 +503,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ana je tužna.",
@@ -517,7 +517,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nisam tužan, samo sam umoran.",
      "translation": "I'm not sad, I'm just tired.",
@@ -525,7 +525,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Srećna sam!",
@@ -535,7 +535,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -566,11 +566,11 @@
    "id": "a1-42-l3",
    "title": "Tired, sleepy",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I'm sleepy.",
@@ -585,7 +585,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Una je pospana.",
      "translation": "Una is sleepy.",
@@ -593,7 +593,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Jako sam umoran.",
      "translation": "I'm really tired.",
@@ -606,7 +606,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Hoćeš kafu?",
@@ -620,7 +620,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Are you sleepy?",
@@ -630,7 +630,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Umorna sam i pospana.",
@@ -644,7 +644,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nisam pospan, idemo u grad!",
      "translation": "I'm not sleepy, let's go into town!",
@@ -652,7 +652,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Pospan sam, ležem.",
@@ -662,7 +662,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -689,11 +689,11 @@
    "id": "a1-42-l4",
    "title": "I don't feel well",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I don't feel well.",
@@ -708,7 +708,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Boli me glava.",
      "translation": "I have a headache.",
@@ -716,7 +716,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Bolestan sam.",
      "translation": "I'm ill.",
@@ -729,7 +729,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "Una je ___.",
      "translation": "Una is ill.",
@@ -744,7 +744,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "What's wrong?",
@@ -754,7 +754,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Nije mi dobro, idem kući.",
@@ -768,7 +768,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Bolesna sam, ne idem na posao.",
      "translation": "I'm ill, I'm not going to work.",
@@ -776,7 +776,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Boli me glava.",
@@ -787,7 +787,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -818,11 +818,11 @@
    "id": "a1-42-l5",
    "title": "Stressed",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I'm stressed.",
@@ -837,7 +837,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nervozan sam.",
      "translation": "I'm nervous.",
@@ -845,7 +845,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Šef je ljut.",
      "translation": "The boss is angry.",
@@ -858,7 +858,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Una is on edge today.",
@@ -868,7 +868,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Zašto si ljuta?",
@@ -882,7 +882,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "marko",
      "line": "Kako je na poslu?",
@@ -896,7 +896,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nisam ljuta, samo sam umorna.",
      "translation": "I'm not angry, I'm just tired.",
@@ -904,7 +904,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ljut sam!",
@@ -914,7 +914,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -945,11 +945,11 @@
    "id": "a1-42-l6",
    "title": "How are you feeling?",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "How do you feel?",
@@ -964,7 +964,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Osećam se bolje.",
      "translation": "I feel better.",
@@ -972,7 +972,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Osećaš se bolje?",
      "translation": "Do you feel better?",
@@ -985,7 +985,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I feel great!",
@@ -995,7 +995,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Kako se osećaš danas?",
@@ -1009,7 +1009,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Kako se osećaš?",
@@ -1023,7 +1023,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Danas se osećam mnogo bolje.",
      "translation": "Today I feel much better.",
@@ -1031,7 +1031,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Osećam se loše.",
@@ -1042,7 +1042,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1073,11 +1073,11 @@
    "id": "a1-42-l7",
    "title": "Cheering up",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Don't worry!",
@@ -1091,7 +1091,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Sve će biti u redu.",
      "translation": "Everything will be fine.",
@@ -1099,7 +1099,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Odmori se, ljubavi.",
      "translation": "Have a rest, darling.",
@@ -1112,7 +1112,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "ana",
      "line": "Sutra je težak dan na poslu.",
@@ -1126,7 +1126,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Don't worry, everything will be fine.",
@@ -1136,7 +1136,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Odmori se danas.",
@@ -1150,7 +1150,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ne brini, nije ništa.",
      "translation": "Don't worry, it's nothing.",
@@ -1158,7 +1158,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Odmori se!",
@@ -1169,7 +1169,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1196,11 +1196,11 @@
    "id": "a1-42-l9",
    "title": "Joy and anger",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1223,7 +1223,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Kakva radost!",
@@ -1238,7 +1238,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Razumem tvoju ljutnju.",
      "translation": "I understand your anger.",
@@ -1251,7 +1251,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Zašto si tako iznerviran?",
@@ -1265,7 +1265,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Usamljenost je teška.",
      "translation": "Loneliness is hard.",
@@ -1278,7 +1278,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kakva radost!",
      "translation": "What a joy!",
@@ -1286,7 +1286,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I understand your anger.",
@@ -1300,7 +1300,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zašto si tako iznerviran?",
      "translation": "Why are you so annoyed?",
@@ -1308,7 +1308,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Loneliness is hard.",
@@ -1326,11 +1326,11 @@
    "id": "a1-42-l8",
    "title": "Your turn: looking after Una",
    "kind": "your-turn",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "roleplay",
      "start": "n1",
      "nodes": {
@@ -1419,7 +1419,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "lidija",
      "line": "Kako si, Alberto?",
@@ -1433,7 +1433,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I'm ill, I'm going to bed.",
@@ -1443,7 +1443,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Una is happy, and I'm happy.",
@@ -1457,7 +1457,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zašto si nervozan?",
      "translation": "Why are you on edge?",
@@ -1465,7 +1465,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Tužna je i umorna.",
@@ -1475,7 +1475,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Pod stresom smo.",
      "translation": "We're stressed.",
@@ -1488,7 +1488,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Bolestan sam, nije mi dobro.",
      "translation": "I'm ill, I don't feel well.",
@@ -1496,7 +1496,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Baba je bolesna.",
      "translation": "Granny is ill.",
@@ -1509,7 +1509,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Nisam nervozna!",
@@ -1523,7 +1523,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nisam pospana, nisam umorna!",
      "translation": "I'm not sleepy, I'm not tired!",
@@ -1531,7 +1531,7 @@
     },
     {
      "id": "e12",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Boli te glava? Ne, sve je u redu.",
      "translation": "Do you have a headache? No, everything's fine.",
@@ -1544,7 +1544,7 @@
     },
     {
      "id": "e13",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Mnogo sam umoran.",
      "translation": "I'm very tired.",

@@ -5,7 +5,7 @@
  "title": "Papirologija",
  "titleEn": "Paperwork and offices",
  "situation": "Your new company needs a certificate from the town hall. You've got your papers, a book and a lot of patience. Vesna is in the queue too.",
- "reviewed": false,
+ "reviewed": true,
  "glossary": {
   "potvrda": {
    "en": "certificate, confirmation",
@@ -221,7 +221,7 @@
    "id": "offices",
    "title": "Šta mi je sve potrebno?",
    "summary": "Surviving the counter",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "table",
@@ -271,7 +271,7 @@
    "id": "potreban",
    "title": "Potreban, potrebna, potrebno",
    "summary": "What's needed",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "text",
@@ -323,11 +323,11 @@
    "id": "b1-48-l1",
    "title": "At the town hall",
    "kind": "conversation",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "conversation",
      "lines": [
       {
@@ -395,7 +395,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What does Alberto need the certificate for?",
      "optionsLang": "en",
@@ -408,7 +408,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What's missing?",
      "optionsLang": "en",
@@ -421,7 +421,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "When will the certificate be ready?",
      "optionsLang": "en",
@@ -434,7 +434,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "vesna",
      "line": "Ko je poslednji?",
@@ -448,7 +448,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "sluzbenica",
      "line": "Izvolite?",
@@ -462,7 +462,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "___ mi je pečat.",
      "translation": "I need a stamp.",
@@ -478,7 +478,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -509,11 +509,11 @@
    "id": "b1-48-l2",
    "title": "Queues",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Who's last in the queue?",
@@ -528,7 +528,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ja sam poslednja.",
      "translation": "I'm last.",
@@ -536,7 +536,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Izvinite, ja sam bio pre Vas.",
      "translation": "Excuse me, I was before you.",
@@ -549,7 +549,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Who's last?",
@@ -559,7 +559,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Čekam već dva sata!",
@@ -573,7 +573,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "sluzbenica",
      "line": "Sledeći!",
@@ -587,7 +587,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Danas je velika gužva u opštini.",
      "translation": "The town hall's very busy today.",
@@ -595,7 +595,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ko je poslednji?",
@@ -606,7 +606,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -633,11 +633,11 @@
    "id": "b1-48-l3",
    "title": "Documents",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "What do I need?",
@@ -652,7 +652,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Potrebna je lična karta.",
      "translation": "An ID card is needed.",
@@ -660,7 +660,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Fotokopija mora biti overena.",
      "translation": "The photocopy has to be certified.",
@@ -673,7 +673,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "What do I need?",
@@ -683,7 +683,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Dokumenta su mi u torbi.",
@@ -697,7 +697,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "sluzbenica",
      "line": "Gde je fotokopija pasoša?",
@@ -711,7 +711,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Fali jedna fotokopija.",
      "translation": "One photocopy's missing.",
@@ -719,7 +719,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Šta mi je sve potrebno?",
@@ -730,7 +730,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -761,11 +761,11 @@
    "id": "b1-48-l4",
    "title": "Forms",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Fill in this form.",
@@ -780,7 +780,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Potpišite obrazac ovde.",
      "translation": "Sign the form here.",
@@ -788,7 +788,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zahtev mora da ima pečat.",
      "translation": "The application must have a stamp.",
@@ -801,7 +801,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I need a stamp.",
@@ -811,7 +811,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Već sam popunio taj obrazac.",
@@ -825,7 +825,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "sluzbenica",
      "line": "Fali Vaš potpis.",
@@ -839,7 +839,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Potrebna mi je potvrda.",
      "translation": "I need a certificate.",
@@ -847,7 +847,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Potreban mi je pečat.",
@@ -857,7 +857,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -884,11 +884,11 @@
    "id": "b1-48-l5",
    "title": "Residence permit",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "My permit expires soon.",
@@ -903,7 +903,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imam privremeni boravak.",
      "translation": "I have temporary residence.",
@@ -911,7 +911,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Za pasoš i boravak ideš u MUP.",
      "translation": "For a passport and a permit you go to the MUP.",
@@ -924,7 +924,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I have temporary residence.",
@@ -934,7 +934,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Hteo bih stalni boravak.",
@@ -948,7 +948,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "stefan",
      "line": "Da li imaš stalni boravak?",
@@ -962,7 +962,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Moj boravak uskoro ističe.",
@@ -973,7 +973,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1000,11 +1000,11 @@
    "id": "b1-48-l6",
    "title": "Following up",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "When will the certificate be ready?",
@@ -1019,7 +1019,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Dođite sutra po potvrdu.",
      "translation": "Come tomorrow for the certificate.",
@@ -1027,7 +1027,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde treba da predam dokumenta?",
      "translation": "Where should I hand in the documents?",
@@ -1040,7 +1040,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "When will it be ready?",
@@ -1050,7 +1050,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Dobio sam potvrdu iz prve!",
@@ -1064,7 +1064,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "sluzbenica",
      "line": "Zahtev još nije rešen.",
@@ -1078,7 +1078,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Možete da predate zahtev preko interneta.",
      "translation": "You can hand in the application online.",
@@ -1086,7 +1086,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Kad će biti gotovo?",
@@ -1097,7 +1097,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1124,11 +1124,11 @@
    "id": "b1-48-l7",
    "title": "Keeping calm",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I need more patience.",
@@ -1143,7 +1143,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Polako, sve će biti u redu.",
      "translation": "Take it easy, everything will be fine.",
@@ -1151,7 +1151,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Idem od šaltera do šaltera!",
      "translation": "I'm going from counter to counter!",
@@ -1164,7 +1164,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I've run out of patience.",
@@ -1174,7 +1174,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Izvinite, ali čekam od jutros.",
@@ -1188,7 +1188,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "vesna",
      "line": "Dva sata čekam!",
@@ -1202,7 +1202,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Nemam više strpljenja.",
@@ -1214,7 +1214,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1241,11 +1241,11 @@
    "id": "b1-48-l9",
    "title": "Extra practice",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Moram da predam zahtev do petka.",
      "translation": "I have to hand in the application by Friday.",
@@ -1258,7 +1258,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kad predate sve, dobijate potvrdu.",
      "translation": "When you've handed everything in, you get a certificate.",
@@ -1266,7 +1266,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ja sam stalni gost na šalteru pet!",
      "translation": "I'm a regular at counter five!",
@@ -1279,7 +1279,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Vaš pasoš ističe u petak.",
      "translation": "Your passport expires on Friday.",
@@ -1287,7 +1287,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Potvrda nije overena.",
      "translation": "The certificate isn't certified.",
@@ -1300,7 +1300,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Strpljenje, još samo jedan šalter!",
      "translation": "Patience, just one more counter!",
@@ -1308,7 +1308,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "To je moj privremeni posao.",
      "translation": "That's my temporary job.",
@@ -1321,7 +1321,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Od šaltera do šaltera, ceo dan.",
      "translation": "From counter to counter, all day long.",
@@ -1329,7 +1329,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "MUP ne radi vikendom.",
      "translation": "The MUP is closed at weekends.",
@@ -1342,7 +1342,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "When do you get the decision?",
@@ -1356,7 +1356,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ovde dobijate pečat.",
      "translation": "You get the stamp here.",
@@ -1368,11 +1368,11 @@
    "id": "b1-48-l10",
    "title": "Papers",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1403,7 +1403,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Treba mi izvod iz matične knjige.",
@@ -1417,7 +1417,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Koji je Vaš matični broj?",
      "translation": "What's your personal ID number?",
@@ -1430,7 +1430,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Imate li važeći pasoš?",
@@ -1444,7 +1444,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ovaj dokument je nevažeći.",
      "translation": "This document is invalid.",
@@ -1457,7 +1457,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Pasoš mi je istekao.",
@@ -1471,7 +1471,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Moram da izvadim novu ličnu kartu.",
      "translation": "I have to get a new ID card.",
@@ -1484,7 +1484,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Treba mi izvod iz matične knjige.",
      "translation": "I need an extract from the register.",
@@ -1492,7 +1492,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "What's your personal ID number?",
@@ -1506,7 +1506,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imate li važeći pasoš?",
      "translation": "Do you have a valid passport?",
@@ -1514,7 +1514,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "This document is invalid.",
@@ -1528,7 +1528,7 @@
     },
     {
      "id": "e12",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Pasoš mi je istekao.",
      "translation": "My passport has expired.",
@@ -1536,7 +1536,7 @@
     },
     {
      "id": "e13",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I have to get a new ID card.",
@@ -1554,11 +1554,11 @@
    "id": "b1-48-l11",
    "title": "At the counter",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1585,7 +1585,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Službenik je bio ljubazan.",
@@ -1599,7 +1599,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Administracija je spora.",
      "translation": "The administration is slow.",
@@ -1612,7 +1612,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Mrzim birokratiju!",
@@ -1626,7 +1626,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Šta treba da priložim?",
      "translation": "What do I need to enclose?",
@@ -1639,7 +1639,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Pišite čitko, molim vas.",
@@ -1653,7 +1653,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Službenik je bio ljubazan.",
      "translation": "The clerk was kind.",
@@ -1661,7 +1661,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The administration is slow.",
@@ -1675,7 +1675,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Mrzim birokratiju!",
      "translation": "I hate bureaucracy!",
@@ -1683,7 +1683,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "What do I need to enclose?",
@@ -1697,7 +1697,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Pišite čitko, molim vas.",
      "translation": "Write legibly, please.",
@@ -1709,11 +1709,11 @@
    "id": "b1-48-l12",
    "title": "Signed and stamped",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1740,7 +1740,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Notar radi do četiri.",
@@ -1754,7 +1754,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Treba nam sudski tumač.",
      "translation": "We need a court interpreter.",
@@ -1767,7 +1767,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Da li je ovo original ili kopija?",
@@ -1781,7 +1781,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imam ovlašćenje od brata.",
      "translation": "I have authorisation from my brother.",
@@ -1794,7 +1794,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Nisam ovlašćen da to potpišem.",
@@ -1808,7 +1808,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Notar radi do četiri.",
      "translation": "The notary is open until four.",
@@ -1816,7 +1816,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "We need a court interpreter.",
@@ -1830,7 +1830,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Da li je ovo original ili kopija?",
      "translation": "Is this the original or a copy?",
@@ -1838,7 +1838,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I have authorisation from my brother.",
@@ -1852,7 +1852,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nisam ovlašćen da to potpišem.",
      "translation": "I'm not authorised to sign that.",
@@ -1864,11 +1864,11 @@
    "id": "b1-48-l8",
    "title": "Your turn: at the town hall",
    "kind": "your-turn",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "roleplay",
      "start": "n1",
      "nodes": {
@@ -1957,7 +1957,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Moram da idem u opštinu.",
      "translation": "I have to go to the town hall.",
@@ -1965,7 +1965,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Idem u opštinu po uverenje.",
      "translation": "I'm going to the town hall for a certificate.",
@@ -1978,7 +1978,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Opština radi do tri.",
      "translation": "The town hall's open till three.",
@@ -1986,7 +1986,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Uverenje važi godinu dana.",
      "translation": "The certificate's valid for a year.",
@@ -1999,7 +1999,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde se to može overiti?",
      "translation": "Where can that be certified?",
@@ -2012,7 +2012,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ugovor treba overiti u opštini.",
      "translation": "The contract has to be certified at the town hall.",
@@ -2025,7 +2025,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ovo je moja lična karta.",
      "translation": "This is my ID card.",
@@ -2033,7 +2033,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde da platim taksu?",
      "translation": "Where do I pay the fee?",
@@ -2046,7 +2046,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Platio sam taksu na šalteru pet.",
      "translation": "I paid the fee at counter five.",

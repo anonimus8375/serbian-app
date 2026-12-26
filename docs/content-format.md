@@ -12,10 +12,10 @@ automatically. Never edit the JSON by hand.
 # a1-02 | Kako si? | How are you?
 section: 1
 situation: Ana asks how you are; then her mother arrives and you switch to Vi.
-reviewed: no
+reviewed: yes
 ```
 
-`reviewed: yes` once the native reviewer has checked the whole file.
+`reviewed: yes`: the native reviewer signed off the whole course on 26 December 2026.
 
 ## Words
 
@@ -140,5 +140,4 @@ One file for the whole course: what counts as right besides the model answer. Sy
 whole sentences. The top of the file explains the format and lists what the app works out by itself (dropped pronouns, word
 order, ti/Vi…), which must not be repeated there. `npm run content` compiles it and stops on a line no exercise uses.
 
-A line that starts with `?` waits for the reviewer: that answer is marked neither right nor wrong. When she says yes, take
-the `?` away; when she says no, delete the line. `npm run unreviewed` lists the lines that wait.
+Only certainly right answers belong there: what the rules cannot judge counts neither for nor against the learner.

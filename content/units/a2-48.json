@@ -5,7 +5,7 @@
  "title": "U hotelu",
  "titleEn": "At the hotel",
  "situation": "A small hotel in Novi Sad: checking in, a room problem, breakfast, and checking out.",
- "reviewed": false,
+ "reviewed": true,
  "glossary": {
   "imam rezervaciju": {
    "en": "I have a booking"
@@ -204,7 +204,7 @@
    "id": "hotel",
    "title": "Imam rezervaciju na ime…",
    "summary": "Checking in",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "table",
@@ -246,7 +246,7 @@
    "id": "problems",
    "title": "Klima ne radi",
    "summary": "Room problems",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "table",
@@ -289,11 +289,11 @@
    "id": "a2-48-l1",
    "title": "Checking in",
    "kind": "conversation",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "conversation",
      "lines": [
       {
@@ -351,7 +351,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "How many nights do they stay?",
      "optionsLang": "en",
@@ -364,7 +364,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What's the problem in the room?",
      "optionsLang": "en",
@@ -377,7 +377,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "recepcija",
      "line": "Izvolite?",
@@ -391,7 +391,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Da li je doručak uključen?",
@@ -405,7 +405,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "“For two nights”:",
      "optionsLang": "sr",
@@ -418,7 +418,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -449,11 +449,11 @@
    "id": "a2-48-l2",
    "title": "Booking",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Do you have a free room?",
@@ -468,7 +468,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Za dve osobe, dve noći.",
      "translation": "For two people, two nights.",
@@ -476,7 +476,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Dvokrevetna soba, molim.",
      "translation": "A double room, please.",
@@ -489,7 +489,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Do you have a free room for tonight?",
@@ -499,7 +499,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Rezervisao sam za dve noći.",
@@ -513,7 +513,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "recepcija",
      "line": "Za koliko noći?",
@@ -527,7 +527,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Rezervacija je na moje ime.",
      "translation": "The booking is in my name.",
@@ -535,7 +535,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Za dve noći.",
@@ -545,7 +545,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -572,11 +572,11 @@
    "id": "a2-48-l3",
    "title": "Checking in",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I have a booking in the name of Alberto.",
@@ -591,7 +591,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Pasoš ili ličnu kartu, molim.",
      "translation": "Passport or ID card, please.",
@@ -599,7 +599,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Izvolite pasoš.",
      "translation": "Here's my passport.",
@@ -612,7 +612,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I have a booking.",
@@ -622,7 +622,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Recepcija je otvorena ceo dan.",
@@ -636,7 +636,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "recepcija",
      "line": "Na koje ime?",
@@ -650,7 +650,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ključ je na recepciji.",
      "translation": "The key is at reception.",
@@ -658,7 +658,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Imam rezervaciju.",
@@ -669,7 +669,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -696,11 +696,11 @@
    "id": "a2-48-l4",
    "title": "The room",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The room is on the second floor.",
@@ -714,7 +714,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Izvolite ključ.",
      "translation": "Here's the key.",
@@ -722,7 +722,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Soba je mala, ali čista.",
      "translation": "The room is small, but clean.",
@@ -735,7 +735,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Where are the towels?",
@@ -745,7 +745,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Soba je lepa.",
@@ -759,7 +759,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Kakva je soba?",
@@ -773,7 +773,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Lift ne radi, idemo peške.",
      "translation": "The lift doesn't work, let's take the stairs.",
@@ -781,7 +781,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Izvolite ključ.",
@@ -792,7 +792,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -819,11 +819,11 @@
    "id": "a2-48-l5",
    "title": "Breakfast",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Is breakfast included?",
@@ -838,7 +838,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Doručak je od sedam do deset.",
      "translation": "Breakfast is from seven to ten.",
@@ -846,7 +846,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Doručak nije uključen.",
      "translation": "Breakfast isn't included.",
@@ -859,7 +859,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Where's breakfast?",
@@ -869,7 +869,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Kafa je uključena?",
@@ -883,7 +883,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Je l' uključen doručak?",
@@ -897,7 +897,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Doručak je odličan!",
      "translation": "Breakfast is excellent!",
@@ -905,7 +905,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Da li je doručak uključen?",
@@ -915,7 +915,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -942,11 +942,11 @@
    "id": "a2-48-l6",
    "title": "Problems",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The air conditioning doesn't work.",
@@ -961,7 +961,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nema tople vode.",
      "translation": "There's no hot water.",
@@ -969,7 +969,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nema peškira u sobi.",
      "translation": "There are no towels in the room.",
@@ -982,7 +982,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "The air conditioning doesn't work, and it's hot.",
@@ -992,7 +992,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Da li biste mogli da pošaljete nekoga?",
@@ -1006,7 +1006,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "recepcija",
      "line": "Šta nije u redu?",
@@ -1020,7 +1020,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Izvinite, odmah dolazimo.",
      "translation": "Sorry, we're coming right away.",
@@ -1028,7 +1028,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Klima ne radi.",
@@ -1039,7 +1039,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1066,11 +1066,11 @@
    "id": "a2-48-l7",
    "title": "Checking out",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "What time do we have to check out?",
@@ -1084,7 +1084,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Do jedanaest.",
      "translation": "By eleven.",
@@ -1092,7 +1092,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Možemo li da ostavimo prtljag ovde?",
      "translation": "Can we leave our luggage here?",
@@ -1105,7 +1105,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "The key is at reception.",
@@ -1115,7 +1115,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Hvala, sve je bilo odlično.",
@@ -1129,7 +1129,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "recepcija",
      "line": "Kako je bilo?",
@@ -1143,7 +1143,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Možete da platite karticom.",
      "translation": "You can pay by card.",
@@ -1151,7 +1151,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Do kada?",
@@ -1162,7 +1162,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1189,11 +1189,11 @@
    "id": "a2-48-l9",
    "title": "Extra practice",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Da li biste mogli da pošaljete peškire?",
      "translation": "Could you send some towels?",
@@ -1206,7 +1206,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Molim Vas da pošaljete nekoga.",
      "translation": "Please send someone.",
@@ -1214,7 +1214,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Čekam nekoga.",
      "translation": "I'm waiting for someone.",
@@ -1227,7 +1227,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Možemo li da ostavimo ključ?",
      "translation": "Can we leave the key?",
@@ -1235,7 +1235,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hladno je u sobi.",
      "translation": "It's cold in the room.",
@@ -1248,7 +1248,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Idem na recepciju po ključ.",
      "translation": "I'm going to reception for the key.",
@@ -1256,7 +1256,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imate li ličnu kartu?",
      "translation": "Do you have an ID card?",
@@ -1269,7 +1269,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kafa je uključena.",
      "translation": "Coffee is included.",
@@ -1277,7 +1277,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nema tople vode u kupatilu.",
      "translation": "There's no hot water in the bathroom.",
@@ -1290,7 +1290,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Opet nema tople vode!",
      "translation": "No hot water again!",
@@ -1298,7 +1298,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hoćemo li da ostavimo prtljag?",
      "translation": "Shall we leave the luggage?",
@@ -1311,7 +1311,7 @@
     },
     {
      "id": "e12",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nema peškira!",
      "translation": "There are no towels!",
@@ -1319,7 +1319,7 @@
     },
     {
      "id": "e13",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Treba mi još peškira.",
      "translation": "I need more towels.",
@@ -1332,7 +1332,7 @@
     },
     {
      "id": "e14",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imate li još peškira?",
      "translation": "Do you have more towels?",
@@ -1340,7 +1340,7 @@
     },
     {
      "id": "e15",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde su peškiri? Stavi peškire u kupatilo.",
      "translation": "Where are the towels? Put the towels in the bathroom.",
@@ -1357,11 +1357,11 @@
    "id": "a2-48-l10",
    "title": "A place to sleep",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1392,7 +1392,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Treba nam prenoćište za dve noći.",
@@ -1406,7 +1406,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Možete da prenoćite kod nas.",
      "translation": "You can stay the night at ours.",
@@ -1419,7 +1419,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Koliko košta noćenje?",
@@ -1433,7 +1433,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ovaj hostel je jeftin i čist.",
      "translation": "This hostel is cheap and clean.",
@@ -1446,7 +1446,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Pansion ima samo pet soba.",
@@ -1460,7 +1460,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ovo je hotel sa tri zvezdice.",
      "translation": "This is a three-star hotel.",
@@ -1473,7 +1473,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Treba nam prenoćište za dve noći.",
      "translation": "We need somewhere to stay for two nights.",
@@ -1481,7 +1481,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "You can stay the night at ours.",
@@ -1495,7 +1495,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Koliko košta noćenje?",
      "translation": "How much is one night?",
@@ -1503,7 +1503,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "This hostel is cheap and clean.",
@@ -1517,7 +1517,7 @@
     },
     {
      "id": "e12",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Pansion ima samo pet soba.",
      "translation": "The guest house has only five rooms.",
@@ -1525,7 +1525,7 @@
     },
     {
      "id": "e13",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "This is a three-star hotel.",
@@ -1543,11 +1543,11 @@
    "id": "a2-48-l11",
    "title": "In the room",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1574,7 +1574,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Treba mi jednokrevetna soba.",
@@ -1588,7 +1588,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Posteljina je čista.",
      "translation": "The bed linen is clean.",
@@ -1601,7 +1601,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "U sobi ima ventilator.",
@@ -1615,7 +1615,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Minibar je prazan!",
      "translation": "The minibar is empty!",
@@ -1628,7 +1628,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Sobarica dolazi u deset.",
@@ -1642,7 +1642,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Treba mi jednokrevetna soba.",
      "translation": "I need a single room.",
@@ -1650,7 +1650,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The bed linen is clean.",
@@ -1664,7 +1664,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "U sobi ima ventilator.",
      "translation": "There's a fan in the room.",
@@ -1672,7 +1672,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The minibar is empty!",
@@ -1686,7 +1686,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Sobarica dolazi u deset.",
      "translation": "The maid comes at ten.",
@@ -1698,11 +1698,11 @@
    "id": "a2-48-l12",
    "title": "Checking out",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1721,7 +1721,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Hoćemo da se odjavimo.",
@@ -1735,7 +1735,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imate li bežični internet?",
      "translation": "Do you have wireless internet?",
@@ -1748,7 +1748,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Da li je doručak uz doplatu?",
@@ -1762,7 +1762,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hoćemo da se odjavimo.",
      "translation": "We want to check out.",
@@ -1770,7 +1770,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Do you have wireless internet?",
@@ -1784,7 +1784,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Da li je doručak uz doplatu?",
      "translation": "Is breakfast at an extra charge?",
@@ -1796,11 +1796,11 @@
    "id": "a2-48-l8",
    "title": "Your turn: at the hotel",
    "kind": "your-turn",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "roleplay",
      "start": "n1",
      "nodes": {
@@ -1889,7 +1889,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "luka",
      "line": "Kakav je hotel?",
@@ -1903,7 +1903,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "The booking is for Friday.",
@@ -1913,7 +1913,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "We have a room for two nights.",
@@ -1927,7 +1927,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde je recepcija?",
      "translation": "Where's reception?",
@@ -1935,7 +1935,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Lična karta, molim.",
@@ -1946,7 +1946,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Peškiri su u kupatilu.",
      "translation": "The towels are in the bathroom.",
@@ -1959,7 +1959,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zaboravio sam pasoš!",
      "translation": "I forgot my passport!",
@@ -1967,7 +1967,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hotel je u centru Novog Sada.",
      "translation": "The hotel is in the centre of Novi Sad.",
@@ -1980,7 +1980,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hotel je mali, ali lep.",
      "translation": "The hotel is small, but nice.",

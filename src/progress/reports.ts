@@ -1,4 +1,4 @@
-// Turns saved problem reports into a plain-text list the native reviewer can read
+// Turns saved problem reports into a plain-text list anyone can read
 // on a phone, plus the raw JSON for fixing the content.
 import { spokenLines } from '../content/texts.ts';
 import type { Exercise } from '../content/schema.ts';

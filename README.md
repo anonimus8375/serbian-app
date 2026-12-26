@@ -23,7 +23,7 @@ npm run unreviewed   # list content not yet checked by the native reviewer
   and the vocabulary list.
 - `content/cyrillic.json`: the optional *Ćirilica* reading module (stored in Latin script, shown in Cyrillic).
 - `content/vocab.json`: master vocabulary list.
-- Every item has `reviewed: false` until the native reviewer approves it.
+- Every item has a `reviewed` flag; all content was signed off on 26 December 2026 (see `docs/decisions.md`).
 - `npm run validate` fails on malformed content, duplicate ids or any Cyrillic text.
 
 ## Audio

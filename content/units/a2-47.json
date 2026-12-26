@@ -5,7 +5,7 @@
  "title": "Na stanici",
  "titleEn": "Tickets and stations",
  "situation": "You and Una take the bus to Novi Sad for a weekend: buying tickets, finding the platform, a delay, and a nosy passenger.",
- "reviewed": false,
+ "reviewed": true,
  "glossary": {
   "autobuska stanica": {
    "en": "bus station"
@@ -190,7 +190,7 @@
    "id": "tickets",
    "title": "Jednu kartu za Novi Sad",
    "summary": "Buying tickets",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "table",
@@ -231,7 +231,7 @@
    "id": "delays",
    "title": "Kasni pola sata",
    "summary": "Delays and seats",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "table",
@@ -270,11 +270,11 @@
    "id": "a2-47-l1",
    "title": "At the bus station",
    "kind": "conversation",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "conversation",
      "lines": [
       {
@@ -332,7 +332,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "Where are they going?",
      "optionsLang": "en",
@@ -345,7 +345,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "Which platform?",
      "optionsLang": "en",
@@ -358,7 +358,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "prodavacica",
      "line": "U jednom pravcu ili povratne?",
@@ -372,7 +372,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Sa kog perona?",
@@ -386,7 +386,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "“It's half an hour late”:",
      "optionsLang": "sr",
@@ -399,7 +399,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -430,11 +430,11 @@
    "id": "a2-47-l2",
    "title": "Buying tickets",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "One ticket to Novi Sad, please.",
@@ -449,7 +449,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Povratnu, molim.",
      "translation": "Return, please.",
@@ -457,7 +457,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "U jednom pravcu.",
      "translation": "One way.",
@@ -470,7 +470,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "___ kartu za Beograd, molim.",
      "translation": "One ticket to Belgrade, please.",
@@ -485,7 +485,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Two tickets to Novi Sad.",
@@ -495,7 +495,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Povratna karta je jeftinija.",
@@ -509,7 +509,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Koliko košta karta u jednom pravcu?",
      "translation": "How much is a one-way ticket?",
@@ -517,7 +517,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Povratnu, molim.",
@@ -528,7 +528,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -555,11 +555,11 @@
    "id": "a2-47-l3",
    "title": "Timetables",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "What time does it leave?",
@@ -574,7 +574,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Polazi u deset i petnaest.",
      "translation": "It leaves at a quarter past ten.",
@@ -582,7 +582,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Polazak je u osam, dolazak u deset.",
      "translation": "Departure at eight, arrival at ten.",
@@ -595,7 +595,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "When's the next departure?",
@@ -605,7 +605,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Autobus polazi svaki sat.",
@@ -619,7 +619,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Kada polazi voz?",
@@ -633,7 +633,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Dolazak u Beograd je u šest.",
      "translation": "Arrival in Belgrade is at six.",
@@ -641,7 +641,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "U koliko sati polazi?",
@@ -652,7 +652,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -679,11 +679,11 @@
    "id": "a2-47-l4",
    "title": "Platforms",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "From which platform?",
@@ -697,7 +697,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Sa trećeg perona.",
      "translation": "From platform three.",
@@ -705,7 +705,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Autobus za Novi Sad je na trećem peronu.",
      "translation": "The bus to Novi Sad is at platform three.",
@@ -718,7 +718,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Where's platform three?",
@@ -728,7 +728,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Peron je tamo, levo.",
@@ -742,7 +742,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "vesna",
      "line": "Izvinite, sa kog perona polazi za Niš?",
@@ -756,7 +756,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Na autobuskoj stanici je gužva.",
      "translation": "It's crowded at the bus station.",
@@ -764,7 +764,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Sa kog perona?",
@@ -775,7 +775,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -802,11 +802,11 @@
    "id": "a2-47-l5",
    "title": "Delays",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The bus is half an hour late.",
@@ -821,7 +821,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Voz kasni deset minuta.",
      "translation": "The train is ten minutes late.",
@@ -829,7 +829,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zašto kasni? Niko ne zna.",
      "translation": "Why is it late? Nobody knows.",
@@ -842,7 +842,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "It's half an hour late.",
@@ -852,7 +852,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Imamo vremena za kafu.",
@@ -866,7 +866,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Autobus kasni!",
@@ -880,7 +880,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Na železničkoj stanici je gužva.",
      "translation": "It's crowded at the train station.",
@@ -888,7 +888,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Kasni pola sata.",
@@ -899,7 +899,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -926,11 +926,11 @@
    "id": "a2-47-l6",
    "title": "On the bus",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Is this seat free?",
@@ -945,7 +945,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ovo je moje sedište.",
      "translation": "This is my seat.",
@@ -953,7 +953,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde da stavim prtljag?",
      "translation": "Where should I put the luggage?",
@@ -966,7 +966,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I only have small luggage.",
@@ -976,7 +976,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Sedište broj dvadeset.",
@@ -990,7 +990,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "vesna",
      "line": "Izvinite, ovo je moje sedište.",
@@ -1004,7 +1004,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Prtljag je težak!",
      "translation": "The luggage is heavy!",
@@ -1012,7 +1012,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ovo je moje sedište.",
@@ -1022,7 +1022,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1049,11 +1049,11 @@
    "id": "a2-47-l7",
    "title": "Arriving",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "We've arrived in Novi Sad!",
@@ -1067,7 +1067,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Da li je direktan ili ima presedanje?",
      "translation": "Is it direct or is there a change?",
@@ -1075,7 +1075,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Direktan je, bez presedanja.",
      "translation": "It's direct, no change.",
@@ -1088,7 +1088,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Arrival is at noon.",
@@ -1098,7 +1098,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Javiću ti kad stignemo.",
@@ -1112,7 +1112,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "jelena",
      "line": "Gde ste?",
@@ -1126,7 +1126,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Presedanje je u Novom Sadu.",
      "translation": "The change is in Novi Sad.",
@@ -1134,7 +1134,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Stigli smo!",
@@ -1145,7 +1145,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1172,11 +1172,11 @@
    "id": "a2-47-l9",
    "title": "Extra practice",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Čekam te na autobuskoj stanici.",
      "translation": "I'll wait for you at the bus station.",
@@ -1189,7 +1189,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imate li povratnu kartu? Povratna karta, molim.",
      "translation": "Do you have a return ticket? A return ticket, please.",
@@ -1197,7 +1197,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Železnička stanica je nova.",
      "translation": "The train station is new.",
@@ -1210,7 +1210,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde je železnička stanica?",
      "translation": "Where's the train station?",
@@ -1218,7 +1218,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Idemo za Niš u petak.",
      "translation": "We're going to Niš on Friday.",
@@ -1231,7 +1231,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Putovali smo vozom.",
      "translation": "We travelled by train.",
@@ -1239,7 +1239,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Idem na stanicu po Luku.",
      "translation": "I'm going to the station to pick up Luka.",
@@ -1252,7 +1252,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Stigli smo kasno.",
      "translation": "We arrived late.",
@@ -1260,7 +1260,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Voz je bez presedanja.",
      "translation": "The train has no change.",
@@ -1273,7 +1273,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Idemo bez presedanja do Novog Sada.",
      "translation": "We go without changing to Novi Sad.",
@@ -1285,11 +1285,11 @@
    "id": "a2-47-l10",
    "title": "Extra practice 2",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Idemo direktno kući.",
      "translation": "We're going straight home.",
@@ -1302,7 +1302,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Autobus ide direktno? Ide.",
      "translation": "Does the bus go direct? It does.",
@@ -1310,7 +1310,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Karta je hiljadu šesto dinara.",
      "translation": "The ticket is one thousand six hundred dinars.",
@@ -1323,7 +1323,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Autobus čeka na trećem peronu.",
      "translation": "The bus is waiting at platform three.",
@@ -1331,7 +1331,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ne, nije na trećem peronu.",
      "translation": "No, it's not at platform three.",
@@ -1344,7 +1344,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Čekam te na železničkoj stanici.",
      "translation": "I'll wait for you at the train station.",
@@ -1352,7 +1352,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Bili smo na železničkoj stanici.",
      "translation": "We were at the train station.",
@@ -1365,7 +1365,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kako ste putovali? Dobro!",
      "translation": "How was your journey? Good!",
@@ -1373,7 +1373,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Autobus za Niš je pun.",
      "translation": "The bus to Niš is full.",
@@ -1390,11 +1390,11 @@
    "id": "a2-47-l11",
    "title": "On the train",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1421,7 +1421,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Kupe je pun ljudi.",
@@ -1435,7 +1435,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Koji je naš vagon?",
      "translation": "Which is our carriage?",
@@ -1448,7 +1448,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ne idi na šine!",
@@ -1462,7 +1462,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Putovali smo osam sati bez prekida.",
      "translation": "We travelled eight hours without a break.",
@@ -1475,7 +1475,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Povratak je u nedelju.",
@@ -1489,7 +1489,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kupe je pun ljudi.",
      "translation": "The compartment is full of people.",
@@ -1497,7 +1497,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Which is our carriage?",
@@ -1511,7 +1511,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ne idi na šine!",
      "translation": "Don't go onto the rails!",
@@ -1519,7 +1519,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "We travelled eight hours without a break.",
@@ -1533,7 +1533,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Povratak je u nedelju.",
      "translation": "The return is on Sunday.",
@@ -1545,11 +1545,11 @@
    "id": "a2-47-l12",
    "title": "At the coach station",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1576,7 +1576,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Blagajna radi do osam.",
@@ -1590,7 +1590,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ovo je međugradski autobus.",
      "translation": "This is an intercity bus.",
@@ -1603,7 +1603,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Stavi kofer u prtljažnik.",
@@ -1617,7 +1617,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Garderoba je pored blagajne.",
      "translation": "The left luggage office is next to the ticket office.",
@@ -1630,7 +1630,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Moramo da se ukrcamo.",
@@ -1644,7 +1644,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Blagajna radi do osam.",
      "translation": "The ticket office is open until eight.",
@@ -1652,7 +1652,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "This is an intercity bus.",
@@ -1666,7 +1666,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Stavi kofer u prtljažnik.",
      "translation": "Put the suitcase in the boot.",
@@ -1674,7 +1674,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The left luggage office is next to the ticket office.",
@@ -1688,7 +1688,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Moramo da se ukrcamo.",
      "translation": "We have to board.",
@@ -1700,11 +1700,11 @@
    "id": "a2-47-l8",
    "title": "Your turn: buying tickets",
    "kind": "your-turn",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "roleplay",
      "start": "n1",
      "nodes": {
@@ -1793,7 +1793,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "marko",
      "line": "Kako ste putovali?",
@@ -1807,7 +1807,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "When does the last bus leave?",
@@ -1817,7 +1817,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I bought a return ticket.",
@@ -1831,7 +1831,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Polazak za deset minuta!",
      "translation": "Departure in ten minutes!",
@@ -1839,7 +1839,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Jednu kartu za Novi Sad.",
@@ -1849,7 +1849,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Autobuska stanica je u centru.",
      "translation": "The bus station is in the centre.",
@@ -1862,7 +1862,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Voz je direktan do Novog Sada.",
      "translation": "The train is direct to Novi Sad.",
@@ -1870,7 +1870,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Dolazak kasni?",
      "translation": "Is the arrival late?",
@@ -1883,7 +1883,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Autobuska stanica je blizu.",
      "translation": "The bus station is close.",

@@ -5,7 +5,7 @@
  "title": "Šta ima?",
  "titleEn": "Texting and quick messages",
  "situation": "A day of messages with Una and Marko: where are you, on my way, running late, call me.",
- "reviewed": false,
+ "reviewed": true,
  "glossary": {
   "poruka": {
    "en": "message, text",
@@ -102,7 +102,7 @@
    "id": "texting",
    "title": "Šta ima? Stižem!",
    "summary": "Short spoken phrases",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "text",
@@ -155,7 +155,7 @@
    "id": "zovi",
    "title": "Zovi me, javi se",
    "summary": "Little commands",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "text",
@@ -182,11 +182,11 @@
    "id": "a1-29-l1",
    "title": "A day of messages",
    "kind": "conversation",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "conversation",
      "lines": [
       {
@@ -239,7 +239,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What time is the coffee?",
      "optionsLang": "en",
@@ -252,7 +252,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "How late is Alberto?",
      "optionsLang": "en",
@@ -265,7 +265,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Gde si?",
@@ -279,7 +279,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Kafa u šest?",
@@ -293,7 +293,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "“Call me”:",
      "optionsLang": "sr",
@@ -306,7 +306,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -337,11 +337,11 @@
    "id": "a1-29-l2",
    "title": "What's up?",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "What's up?",
@@ -356,7 +356,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ništa posebno. A kod tebe?",
      "translation": "Nothing special. And with you?",
@@ -364,7 +364,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ćao! Šta ima?",
      "translation": "Hi! What's up?",
@@ -377,7 +377,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "marko",
      "line": "Šta ima?",
@@ -391,7 +391,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "What's up, Ana?",
@@ -401,7 +401,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Sve je ok.",
@@ -415,7 +415,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Super, a ti?",
      "translation": "Great, and you?",
@@ -423,7 +423,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Šta ima kod tebe?",
@@ -434,7 +434,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -461,11 +461,11 @@
    "id": "a1-29-l3",
    "title": "Where are you?",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Where are you?",
@@ -480,7 +480,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde si, Una?",
      "translation": "Where are you, Una?",
@@ -488,7 +488,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Tu sam, u kafiću.",
      "translation": "I'm here, in the café.",
@@ -501,7 +501,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I'm in the centre. Where are you?",
@@ -511,7 +511,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Gde si?",
@@ -525,7 +525,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Gde ste?",
@@ -539,7 +539,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Na poslu sam, zovem te kasnije.",
      "translation": "I'm at work, I'll call you later.",
@@ -547,7 +547,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Gde si sad?",
@@ -557,7 +557,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -584,11 +584,11 @@
    "id": "a1-29-l4",
    "title": "On my way",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I'm on my way!",
@@ -603,7 +603,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Stižem za deset minuta.",
      "translation": "I'll be there in ten minutes.",
@@ -611,7 +611,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Stižeš li?",
      "translation": "Are you coming?",
@@ -624,7 +624,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I'm coming right away!",
@@ -634,7 +634,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "ana",
      "line": "Gde ste? Kasnite!",
@@ -648,7 +648,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Stižem, ja sam blizu.",
@@ -662,7 +662,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kad stižeš?",
      "translation": "When are you arriving?",
@@ -670,7 +670,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Una stiže odmah.",
@@ -681,7 +681,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -708,11 +708,11 @@
    "id": "a1-29-l5",
    "title": "Running late",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I'm ten minutes late.",
@@ -727,7 +727,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Jao, izvini, kasnim!",
      "translation": "Oh no, sorry, I'm late!",
@@ -735,7 +735,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nema veze.",
      "translation": "Never mind.",
@@ -748,7 +748,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Kasniš?",
@@ -762,7 +762,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Sorry, I'm five minutes late.",
@@ -772,7 +772,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Nema veze, i ja kasnim.",
@@ -786,7 +786,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kasnimo dvadeset minuta, izvini!",
      "translation": "We're twenty minutes late, sorry!",
@@ -794,7 +794,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Jao, izvini!",
@@ -805,7 +805,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -832,11 +832,11 @@
    "id": "a1-29-l6",
    "title": "Call me",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Call me.",
@@ -851,7 +851,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zovem te kasnije.",
      "translation": "I'll call you later.",
@@ -859,7 +859,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zovi me kad možeš.",
      "translation": "Call me when you can.",
@@ -872,7 +872,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "___ me, molim te.",
      "translation": "Call me, please.",
@@ -887,7 +887,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Let me know.",
@@ -897,7 +897,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Pošalji mi poruku.",
@@ -911,7 +911,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Javi mi kad stižeš.",
      "translation": "Let me know when you're arriving.",
@@ -919,7 +919,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Zovem te odmah.",
@@ -930,7 +930,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -961,11 +961,11 @@
    "id": "a1-29-l7",
    "title": "Bravo! Super! Jao!",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Well done, Marko!",
@@ -979,7 +979,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Jao, ne!",
      "translation": "Oh no!",
@@ -987,7 +987,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Super, vidimo se!",
      "translation": "Great, see you!",
@@ -1000,7 +1000,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "marko",
      "line": "Imam novi posao!",
@@ -1014,7 +1014,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Nemam telefon.",
@@ -1028,7 +1028,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Oh no, where's my mobile?",
@@ -1038,7 +1038,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Poziv za tebe!",
@@ -1052,7 +1052,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Pošalji mi broj, molim te.",
      "translation": "Send me the number, please.",
@@ -1060,7 +1060,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Nemam tvoj broj.",
@@ -1070,7 +1070,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1097,11 +1097,11 @@
    "id": "a1-29-l9",
    "title": "Extra practice",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Stižemo za deset minuta.",
      "translation": "We'll be there in ten minutes.",
@@ -1109,7 +1109,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Vidimo se u kafiću.",
@@ -1123,7 +1123,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Una je u kafiću.",
      "translation": "Una is in the café.",
@@ -1136,7 +1136,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imaš poruku!",
      "translation": "You have a message!",
@@ -1144,7 +1144,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Poziv iz Italije!",
      "translation": "A call from Italy!",
@@ -1157,7 +1157,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "The message is for you.",
@@ -1167,7 +1167,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kod tebe je sve u redu?",
      "translation": "Is everything OK with you?",
@@ -1179,11 +1179,11 @@
    "id": "a1-29-l8",
    "title": "Your turn: messages",
    "kind": "your-turn",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "roleplay",
      "start": "n1",
      "nodes": {
@@ -1272,7 +1272,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "marko",
      "line": "Zovi me kad možeš.",
@@ -1286,7 +1286,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Send me a message when you're arriving.",
@@ -1296,7 +1296,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Do you have my number?",
@@ -1310,7 +1310,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ne, nisam kod kuće. Javi se!",
      "translation": "No, I'm not at home. Get in touch!",
@@ -1318,7 +1318,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Kasnim, izvini!",
@@ -1328,7 +1328,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Stižem za pet minuta!",
      "translation": "I'll be there in five minutes!",
@@ -1341,7 +1341,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Stižemo!",
      "translation": "We're on our way!",
@@ -1349,7 +1349,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Ana arrives at six.",
@@ -1363,7 +1363,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Kada stiže Marko?",
@@ -1380,7 +1380,7 @@
   "exercises": [
    {
     "id": "e1",
-    "reviewed": false,
+    "reviewed": true,
     "type": "conversation",
     "lines": [
      {
@@ -1448,7 +1448,7 @@
    },
    {
     "id": "e2",
-    "reviewed": false,
+    "reviewed": true,
     "type": "choice",
     "question": "What do they do on Saturday morning?",
     "optionsLang": "en",
@@ -1461,7 +1461,7 @@
    },
    {
     "id": "e3",
-    "reviewed": false,
+    "reviewed": true,
     "type": "choice",
     "question": "What time is the film?",
     "optionsLang": "en",
@@ -1474,7 +1474,7 @@
    },
    {
     "id": "e4",
-    "reviewed": false,
+    "reviewed": true,
     "type": "choice",
     "question": "What does Una prefer?",
     "optionsLang": "en",
@@ -1487,7 +1487,7 @@
    },
    {
     "id": "e5",
-    "reviewed": false,
+    "reviewed": true,
     "type": "dialogue",
     "speaker": "marko",
     "line": "Fudbal u koliko sati?",

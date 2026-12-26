@@ -418,7 +418,7 @@ practises with a native speaker, so the app does not evaluate pronunciation.
 - **"My answer is right too"** under a wrong typed answer files a report with one tap. The grade stays.
 - **Strict where it teaches:** wrong case, person, gender or clitic order is never accepted; `scripts/answers.test.ts` checks the
   whole course. Dictation stays word for word. Typed Cyrillic is read as Latin, except in the Ćirilica module.
-- The alternatives in `answers.txt` were written for the app and have not been through the native reviewer yet.
+- The alternatives in `answers.txt` were signed off with everything else (see below).
 
 ## Honest reviews (26 December 2026)
 
@@ -442,3 +442,14 @@ Second half of the same request. Lesson content, unit order and the content sche
 - **What a simulation says** (two rounds per lesson, two reviews a day, to the end of A2): about 1,800 items are still waiting, but
   84% of everything met is likely remembered on any day; with one review a day it is 75%. The pile does not go away at this
   pace, because the course teaches about 4,200 words, forms and phrases by then. It is ordered, not hidden.
+
+## Everything is signed off (26 December 2026)
+
+- **Alberto reports that Una has approved everything:** the course, the alternative answers in `answers.txt`, the 14 that were
+  switched off, and the plans for what is written next. The reviewer is no longer available, so there are no more review rounds.
+- **All content is `reviewed: yes`.** What is added after this date falls under the same approval, given in advance: nobody has read it
+  line by line. It is held to the checks below instead.
+- **The app no longer has a review queue.** "Report a problem" stays, as Alberto's own list of notes (Me → Your reports).
+- **Unclear Serbian is settled by rule, always the careful way:** an answer the rules can't judge counts neither for nor against; a word form
+  that could be two things is never explained as one of them; a variant is accepted only if it is listed or follows from a rule in
+  `src/engine/serbian.ts`; new sentences use only words and patterns the course already has.

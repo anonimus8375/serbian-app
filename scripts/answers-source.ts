@@ -48,19 +48,17 @@ export function compileAnswers(text: string, prompts: ReadonlyMap<string, readon
         out.imperatives.push(...line.split(/\s+/));
         break;
       case 'sentences': {
-        const waiting = line.startsWith('? ');
         const at = line.indexOf(' = ');
         if (at < 0) fail('write "English = Serbian | Serbian"');
-        const prompt = line.slice(waiting ? 2 : 0, at).trim();
+        const prompt = line.slice(0, at).trim();
         const models = prompts.get(promptKey(prompt));
         if (!models) return fail('no exercise asks for this English sentence');
         const answers = list(line.slice(at + 3)).flatMap(expand);
         const known = new Set(models.map(normalize));
         const extra = [...new Set(answers)].filter((a) => !known.has(normalize(a)));
         if (!extra.length) return; // the lesson has it by now
-        const to = waiting ? out.toReview : out.sentences;
-        if (to[prompt]) fail('this English sentence is here twice');
-        to[prompt] = extra;
+        if (out.sentences[prompt]) fail('this English sentence is here twice');
+        out.sentences[prompt] = extra;
         break;
       }
       default:

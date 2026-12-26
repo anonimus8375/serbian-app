@@ -18,7 +18,7 @@ export interface Feedback {
   expected: string;
   /** Right, but not the way the course says it: worth seeing both. */
   another?: boolean;
-  /** Neither right nor wrong: the rules can't tell. Saved for the native reviewer, never graded. */
+  /** Neither right nor wrong: the rules can't tell. It is never graded, and the course's own sentence is shown. */
   unsure?: boolean;
   /** Wrong only because of the word order. */
   order?: boolean;
@@ -54,8 +54,7 @@ function serbian(answer: string, accepted: readonly string[], prompt: string, co
   const ctx = serbianContext(course);
   const m = matchSerbian(answer, known, prompt, ctx);
   if (m.verdict === 'right') return { correct: true, accentsOff: m.accentsOff, expected: accepted[0], another: true };
-  const waiting = course.answers.toReview[prompt];
-  if (m.verdict === 'unsure' || (waiting && matchSerbian(answer, waiting, prompt, ctx).verdict === 'right')) return { ...r, unsure: true };
+  if (m.verdict === 'unsure') return { ...r, unsure: true };
   return m.verdict === 'order' ? { ...r, order: true } : r;
 }
 

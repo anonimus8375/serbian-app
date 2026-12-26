@@ -5,7 +5,7 @@
  "title": "Moj stan",
  "titleEn": "Your flat",
  "situation": "Ana visits your flat for the first time; you show her around and talk about the building and the neighbourhood.",
- "reviewed": false,
+ "reviewed": true,
  "glossary": {
   "soba": {
    "en": "room",
@@ -163,7 +163,7 @@
    "id": "rooms",
    "title": "Stan ima dve sobe",
    "summary": "Describing a flat",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "text",
@@ -213,7 +213,7 @@
    "id": "ordinals-floor",
    "title": "Na trećem spratu",
    "summary": "Which floor?",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "table",
@@ -244,11 +244,11 @@
    "id": "a1-34-l1",
    "title": "Ana visits",
    "kind": "conversation",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "conversation",
      "lines": [
       {
@@ -301,7 +301,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "Which floor is the flat on?",
      "optionsLang": "en",
@@ -314,7 +314,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What does Ana like?",
      "optionsLang": "en",
@@ -327,7 +327,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "ana",
      "line": "Na kom si spratu?",
@@ -341,7 +341,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "ana",
      "line": "Gde je kupatilo?",
@@ -355,7 +355,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "“There's no lift”:",
      "optionsLang": "sr",
@@ -368,7 +368,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -399,11 +399,11 @@
    "id": "a1-34-l2",
    "title": "Rooms",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "This is the living room.",
@@ -418,7 +418,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Spavaća soba je mala.",
      "translation": "The bedroom is small.",
@@ -426,7 +426,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kupatilo je pored kuhinje.",
      "translation": "The bathroom is next to the kitchen.",
@@ -439,7 +439,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "The kitchen is big.",
@@ -449,7 +449,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Gde je spavaća soba?",
@@ -463,7 +463,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Una je u kuhinji.",
      "translation": "Una is in the kitchen.",
@@ -471,7 +471,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ja sam u kupatilu.",
@@ -481,7 +481,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -508,11 +508,11 @@
    "id": "a1-34-l3",
    "title": "Which floor?",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Which floor are you on?",
@@ -527,7 +527,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Na trećem spratu.",
      "translation": "On the third floor.",
@@ -535,7 +535,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Živimo na prvom spratu.",
      "translation": "We live on the first floor.",
@@ -548,7 +548,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "The flat is on the third floor.",
@@ -558,7 +558,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Nema lifta, izvini.",
@@ -572,7 +572,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "vesna",
      "line": "Na kom spratu živite?",
@@ -586,7 +586,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Moja kancelarija je na prvom spratu.",
      "translation": "My office is on the first floor.",
@@ -594,7 +594,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Nema lifta?",
@@ -605,7 +605,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -632,11 +632,11 @@
    "id": "a1-34-l4",
    "title": "There is…",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The flat has two rooms.",
@@ -651,7 +651,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ima terasu.",
      "translation": "It has a balcony.",
@@ -659,7 +659,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Šta ima u kuhinji?",
      "translation": "What is there in the kitchen?",
@@ -672,7 +672,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Do you have a balcony?",
@@ -682,7 +682,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Kuća ima tri sobe.",
@@ -696,7 +696,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Na terasi je mačka.",
      "translation": "There's a cat on the balcony.",
@@ -704,7 +704,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Stan ima kupatilo i terasu.",
@@ -714,7 +714,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -741,11 +741,11 @@
    "id": "a1-34-l5",
    "title": "There isn't…",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "There's no lift.",
@@ -760,7 +760,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Terasa? Ima!",
      "translation": "A balcony? There is one!",
@@ -768,7 +768,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zgrada nema lifta.",
      "translation": "The building has no lift.",
@@ -781,7 +781,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "No problem.",
@@ -791,7 +791,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "“There's no lift”:",
      "optionsLang": "sr",
@@ -805,7 +805,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ovde nema lifta.",
@@ -819,7 +819,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Una nije u kuhinji.",
      "translation": "Una isn't in the kitchen.",
@@ -827,7 +827,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Hodnik je mali.",
@@ -837,7 +837,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -864,11 +864,11 @@
    "id": "a1-34-l6",
    "title": "Bright, quiet, noisy",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The flat is bright.",
@@ -882,7 +882,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kraj je miran.",
      "translation": "The neighbourhood is quiet.",
@@ -890,7 +890,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Centar je bučan.",
      "translation": "The centre is noisy.",
@@ -903,7 +903,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "My neighbourhood is quiet.",
@@ -913,7 +913,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Stan nije bučan.",
@@ -927,7 +927,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hodnik nije svetao.",
      "translation": "The hall isn't bright.",
@@ -935,7 +935,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "Moj kraj je ___.",
      "translation": "My neighbourhood is quiet.",
@@ -949,7 +949,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ovaj grad je bučan.",
@@ -959,7 +959,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -986,11 +986,11 @@
    "id": "a1-34-l7",
    "title": "My neighbourhood",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The neighbours are nice.",
@@ -1004,7 +1004,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Vesna je dobra komšinica.",
      "translation": "Vesna is a good neighbour.",
@@ -1012,7 +1012,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "U kraju ima pekara i apoteka.",
      "translation": "In the neighbourhood there's a bakery and a pharmacy.",
@@ -1025,7 +1025,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "My neighbour is nice.",
@@ -1035,7 +1035,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Sviđa mi se moj kraj.",
@@ -1049,7 +1049,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Park je u kraju.",
      "translation": "The park is in the neighbourhood.",
@@ -1057,7 +1057,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "ana",
      "line": "Kakav je kraj?",
@@ -1071,7 +1071,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Kraj je miran i lep.",
@@ -1081,7 +1081,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1108,11 +1108,11 @@
    "id": "a1-34-l9",
    "title": "Around the house",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1143,7 +1143,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Plafon je star, ali lep.",
@@ -1158,7 +1158,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Soba ima mali balkon.",
      "translation": "The room has a small balcony.",
@@ -1171,7 +1171,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ostava je pored kuhinje.",
@@ -1185,7 +1185,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Jedemo u trpezariji.",
      "translation": "We eat in the dining room.",
@@ -1198,7 +1198,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Auto je u garaži.",
@@ -1212,7 +1212,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ova ograda je stara.",
      "translation": "This fence is old.",
@@ -1225,7 +1225,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Plafon je star, ali lep.",
      "translation": "The ceiling is old, but beautiful.",
@@ -1233,7 +1233,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The room has a small balcony.",
@@ -1247,7 +1247,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ostava je pored kuhinje.",
      "translation": "The pantry is next to the kitchen.",
@@ -1255,7 +1255,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "We eat in the dining room.",
@@ -1269,7 +1269,7 @@
     },
     {
      "id": "e12",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Auto je u garaži.",
      "translation": "The car is in the garage.",
@@ -1277,7 +1277,7 @@
     },
     {
      "id": "e13",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "This fence is old.",
@@ -1295,11 +1295,11 @@
    "id": "a1-34-l8",
    "title": "Your turn: showing your flat",
    "kind": "your-turn",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "roleplay",
      "start": "n1",
      "nodes": {
@@ -1384,7 +1384,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Gde je mačka?",
@@ -1398,7 +1398,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "The flat has a balcony and two rooms.",
@@ -1408,7 +1408,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Is the bedroom small?",
@@ -1422,7 +1422,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hodnik je mali.",
      "translation": "The hall is small.",
@@ -1430,7 +1430,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Na kom spratu je stan?",
@@ -1440,7 +1440,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kraj je bučan, ali je u centru.",
      "translation": "The neighbourhood is noisy, but it's in the centre.",
@@ -1453,7 +1453,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kakav je tvoj stan?",
      "translation": "What's your flat like?",
@@ -1461,7 +1461,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Kakav je Marko? Fin je.",
@@ -1475,7 +1475,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Who's in the bathroom?",
@@ -1485,7 +1485,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Terasa je velika.",
      "translation": "The balcony is big.",
@@ -1498,7 +1498,7 @@
     },
     {
      "id": "e12",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Na kom spratu je kancelarija?",
      "translation": "Which floor is the office on?",
@@ -1506,7 +1506,7 @@
     },
     {
      "id": "e13",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Which floor? The third.",
@@ -1520,7 +1520,7 @@
     },
     {
      "id": "e14",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Moj sprat je miran.",
@@ -1530,7 +1530,7 @@
     },
     {
      "id": "e15",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ovaj sprat je bučan.",
      "translation": "This floor is noisy.",

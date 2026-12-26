@@ -5,7 +5,7 @@
  "title": "Šta ćeš da jedeš?",
  "titleEn": "At the restaurant",
  "situation": "Dinner at a kafana with Una: the menu, the waiter's recommendation, ordering, and “was everything OK?”.",
- "reviewed": false,
+ "reviewed": true,
  "glossary": {
   "kafana": {
    "en": "traditional Serbian restaurant-tavern",
@@ -225,7 +225,7 @@
    "id": "food-objects",
    "title": "Ja ću supu",
    "summary": "Food as an object",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "text",
@@ -279,7 +279,7 @@
    "id": "jesti",
    "title": "Jedem, jedeš",
    "summary": "To eat",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "text",
@@ -310,11 +310,11 @@
    "id": "a1-19-l1",
    "title": "At the kafana",
    "kind": "conversation",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "conversation",
      "lines": [
       {
@@ -377,7 +377,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What does Una order?",
      "optionsLang": "en",
@@ -390,7 +390,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What does the waiter say when he brings the food?",
      "optionsLang": "en",
@@ -403,7 +403,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
      "line": "Izvolite jelovnik.",
@@ -417,7 +417,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
      "line": "A Vi?",
@@ -431,7 +431,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "“Enjoy your meal!”:",
      "optionsLang": "sr",
@@ -444,7 +444,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -475,11 +475,11 @@
    "id": "a1-19-l2",
    "title": "The menu",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Here's the menu.",
@@ -493,7 +493,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Jelovnik, molim.",
      "translation": "The menu, please.",
@@ -501,7 +501,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imate li jelovnik na engleskom?",
      "translation": "Do you have a menu in English?",
@@ -514,7 +514,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
      "line": "Izvolite?",
@@ -528,7 +528,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "What's this? Soup?",
@@ -538,7 +538,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ovo je dobra kafana.",
@@ -552,7 +552,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kafana je velika.",
      "translation": "The kafana is big.",
@@ -560,7 +560,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Kafana je u centru.",
@@ -570,7 +570,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -601,11 +601,11 @@
    "id": "a1-19-l3",
    "title": "Starters and mains",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I'll have the soup.",
@@ -620,7 +620,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Za predjelo čorba.",
      "translation": "Soup for a starter.",
@@ -628,7 +628,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "Ja ću ___.",
      "translation": "I'll have the salad.",
@@ -643,7 +643,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "Može jedna ___?",
      "translation": "Can I have a soup?",
@@ -658,7 +658,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Glavno jelo je riba.",
      "translation": "The main course is fish.",
@@ -671,7 +671,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I'll have a salad and bread.",
@@ -681,7 +681,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Supa je dobra.",
@@ -695,7 +695,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ne volim čorbu.",
      "translation": "I don't like the thick soup.",
@@ -703,7 +703,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Šta je glavno jelo?",
@@ -714,7 +714,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -741,11 +741,11 @@
    "id": "a1-19-l4",
    "title": "Meat or fish",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I'll have the chicken.",
@@ -760,7 +760,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ja ću ribu.",
      "translation": "I'll have the fish.",
@@ -768,7 +768,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Piletina sa krompirom.",
      "translation": "Chicken with potatoes.",
@@ -781,7 +781,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "Una jede ___.",
      "translation": "Una eats fish.",
@@ -796,7 +796,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Meat or fish?",
@@ -806,7 +806,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Svinjetina, piletina ili junetina?",
@@ -820,7 +820,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Junetina je skupa.",
      "translation": "Beef is expensive.",
@@ -828,7 +828,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ne volim svinjetinu.",
@@ -838,7 +838,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -869,11 +869,11 @@
    "id": "a1-19-l5",
    "title": "I don't eat…",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I don't eat meat.",
@@ -888,7 +888,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ne jedem ribu.",
      "translation": "I don't eat fish.",
@@ -896,7 +896,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "Ja ne ___ meso.",
      "translation": "I don't eat meat.",
@@ -912,7 +912,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Bez luka, molim.",
      "translation": "Without onion, please.",
@@ -925,7 +925,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "A salad without onion.",
@@ -935,7 +935,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
      "line": "Meso?",
@@ -949,7 +949,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Šta jedeš?",
@@ -963,7 +963,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Una ne jede luk.",
      "translation": "Una doesn't eat onion.",
@@ -971,7 +971,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Jedeš li ribu?",
@@ -981,7 +981,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1012,11 +1012,11 @@
    "id": "a1-19-l6",
    "title": "What do you recommend?",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "What do you recommend?",
@@ -1030,7 +1030,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Preporučujem ribu.",
      "translation": "I recommend the fish.",
@@ -1038,7 +1038,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Danas preporučujem čorbu.",
      "translation": "Today I recommend the soup.",
@@ -1051,7 +1051,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Šta ćeš da jedeš?",
@@ -1066,7 +1066,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "What are you going to eat?",
@@ -1076,7 +1076,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Pomfrit ili pirinač?",
@@ -1090,7 +1090,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ja ću krompir, ne pomfrit.",
      "translation": "I'll have potatoes, not chips.",
@@ -1098,7 +1098,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Preporučujem pirinač.",
@@ -1108,7 +1108,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1139,11 +1139,11 @@
    "id": "a1-19-l7",
    "title": "Is everything OK?",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Is everything OK?",
@@ -1157,7 +1157,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Sve je bilo odlično!",
      "translation": "Everything was excellent!",
@@ -1165,7 +1165,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Prijatno!",
      "translation": "Enjoy your meal!",
@@ -1178,7 +1178,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
      "line": "Da li je sve u redu?",
@@ -1192,7 +1192,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Thanks, everything was excellent.",
@@ -1202,7 +1202,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Riba je odlična.",
@@ -1216,7 +1216,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Dezert? Ne, hvala, sit sam.",
      "translation": "Dessert? No thanks, I'm full.",
@@ -1224,7 +1224,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Hleb je dobar.",
@@ -1234,7 +1234,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1261,11 +1261,11 @@
    "id": "a1-19-l9",
    "title": "Extra practice",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Krompir ili pirinač?",
      "translation": "Potatoes or rice?",
@@ -1278,7 +1278,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Fish with potatoes, please.",
@@ -1288,7 +1288,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Piletina sa pirinčem.",
      "translation": "Chicken with rice.",
@@ -1296,7 +1296,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Sit sam, hvala.",
@@ -1306,7 +1306,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Živeli!",
      "translation": "Cheers!",
@@ -1319,7 +1319,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Salata je odlična.",
      "translation": "The salad is excellent.",
@@ -1327,7 +1327,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Krompir je dobar.",
@@ -1341,7 +1341,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "marko",
      "line": "Živeli!",
@@ -1355,7 +1355,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I'll have fish with rice.",
@@ -1369,7 +1369,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Šta preporučuješ, Una?",
      "translation": "What do you recommend, Una?",
@@ -1377,7 +1377,7 @@
     },
     {
      "id": "e11",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Šta preporučuješ?",
@@ -1391,7 +1391,7 @@
     },
     {
      "id": "e12",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Svinjetina je dobra.",
      "translation": "The pork is good.",
@@ -1404,7 +1404,7 @@
     },
     {
      "id": "e13",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Luk? Ne, hvala.",
      "translation": "Onion? No, thanks.",
@@ -1412,7 +1412,7 @@
     },
     {
      "id": "e14",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Šta ćeš da jedeš, Marko?",
@@ -1426,11 +1426,11 @@
    "id": "a1-19-l10",
    "title": "More meat",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1453,7 +1453,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ja ću bistru supu.",
@@ -1467,7 +1467,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Šta preporučujete, teletinu ili ribu?",
      "translation": "What do you recommend, the veal or the fish?",
@@ -1480,7 +1480,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ćuretina sa pirinčem, molim.",
@@ -1495,7 +1495,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Danas preporučujem jagnjetinu.",
      "translation": "Today I recommend the lamb.",
@@ -1508,7 +1508,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ja ću bistru supu.",
      "translation": "I'll have the clear soup.",
@@ -1516,7 +1516,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "What do you recommend, the veal or the fish?",
@@ -1530,7 +1530,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ćuretina sa pirinčem, molim.",
      "translation": "Turkey with rice, please.",
@@ -1538,7 +1538,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Today I recommend the lamb.",
@@ -1556,11 +1556,11 @@
    "id": "a1-19-l11",
    "title": "No meat, please",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1583,7 +1583,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ne jedem meso, ja sam vegetarijanac.",
@@ -1597,7 +1597,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Una nije vegetarijanka.",
      "translation": "Una isn't a vegetarian.",
@@ -1610,7 +1610,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Da li je čorba začinjena?",
@@ -1625,7 +1625,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ovo meso je sirovo!",
      "translation": "This meat is raw!",
@@ -1638,7 +1638,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ne jedem meso, ja sam vegetarijanac.",
      "translation": "I don't eat meat, I'm a vegetarian.",
@@ -1646,7 +1646,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Una isn't a vegetarian.",
@@ -1660,7 +1660,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Da li je čorba začinjena?",
      "translation": "Is the soup spicy?",
@@ -1668,7 +1668,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "This meat is raw!",
@@ -1686,11 +1686,11 @@
    "id": "a1-19-l8",
    "title": "Your turn: dinner at the kafana",
    "kind": "your-turn",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "roleplay",
      "start": "n1",
      "nodes": {
@@ -1799,7 +1799,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Jedeš li meso?",
@@ -1813,7 +1813,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I'll have fish with rice.",
@@ -1823,7 +1823,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Can I have some bread, please?",
@@ -1837,7 +1837,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Glavno jelo i dezert.",
      "translation": "Main course and dessert.",
@@ -1845,7 +1845,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ne jedem svinjetinu.",
@@ -1855,7 +1855,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Junetina ili piletina?",
      "translation": "Beef or chicken?",
@@ -1868,7 +1868,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Dezert je za Unu.",
      "translation": "The dessert is for Una.",
@@ -1876,7 +1876,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The starter is expensive.",
@@ -1890,7 +1890,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Čorba je odlična!",
      "translation": "The soup is excellent!",

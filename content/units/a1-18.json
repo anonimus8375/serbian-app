@@ -5,7 +5,7 @@
  "title": "Račun, molim",
  "titleEn": "Paying",
  "situation": "End of the evening at the café: asking for the bill, card or cash, who pays, and the tip.",
- "reviewed": false,
+ "reviewed": true,
  "glossary": {
   "račun": {
    "en": "bill; receipt; (bank) account",
@@ -114,7 +114,7 @@
    "id": "da-present",
    "title": "Možemo li da platimo?",
    "summary": "Can, want, must + da + verb",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "text",
@@ -155,7 +155,7 @@
    "id": "paying",
    "title": "Karticom ili gotovinom?",
    "summary": "Card or cash",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "table",
@@ -194,11 +194,11 @@
    "id": "a1-18-l1",
    "title": "The bill",
    "kind": "conversation",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "conversation",
      "lines": [
       {
@@ -256,7 +256,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "Who pays?",
      "optionsLang": "en",
@@ -269,7 +269,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "How does Alberto pay?",
      "optionsLang": "en",
@@ -282,7 +282,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
      "line": "Zajedno ili odvojeno?",
@@ -296,7 +296,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "ana",
      "line": "Hvala, Alberto!",
@@ -310,7 +310,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "“The bill, please”:",
      "optionsLang": "sr",
@@ -323,7 +323,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -354,11 +354,11 @@
    "id": "a1-18-l2",
    "title": "The bill, please",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The bill, please.",
@@ -372,7 +372,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Možemo li da platimo?",
      "translation": "Can we pay?",
@@ -381,7 +381,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Konobar, račun, molim!",
      "translation": "Waiter, the bill, please!",
@@ -394,7 +394,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "Možemo li da ___?",
      "translation": "Can we pay?",
@@ -410,7 +410,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Can we pay, please?",
@@ -420,7 +420,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Račun je ovde?",
@@ -434,7 +434,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobarica",
      "line": "Još nešto?",
@@ -448,7 +448,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Hoću da platim.",
@@ -458,7 +458,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -481,11 +481,11 @@
    "id": "a1-18-l3",
    "title": "Card or cash",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Can I pay by card?",
@@ -500,7 +500,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Karticom ili gotovinom?",
      "translation": "By card or in cash?",
@@ -508,7 +508,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Plaćam karticom.",
      "translation": "I'm paying by card.",
@@ -521,7 +521,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I'm paying in cash.",
@@ -531,7 +531,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
      "line": "Karticom ili gotovinom?",
@@ -545,7 +545,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Samo gotovina, izvinite.",
@@ -559,7 +559,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nemam keš.",
      "translation": "I don't have cash.",
@@ -567,7 +567,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Imaš keš?",
@@ -577,7 +577,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -604,11 +604,11 @@
    "id": "a1-18-l4",
    "title": "Together or separately",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Together or separately?",
@@ -623,7 +623,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Odvojeno, molim.",
      "translation": "Separately, please.",
@@ -631,7 +631,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zajedno, hvala.",
      "translation": "Together, thanks.",
@@ -644,7 +644,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
      "line": "Zajedno?",
@@ -658,7 +658,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "We're paying separately.",
@@ -668,7 +668,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ana plaća kafu, a ja pivo.",
@@ -682,7 +682,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ko plaća?",
      "translation": "Who's paying?",
@@ -690,7 +690,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ko plaća račun?",
@@ -701,7 +701,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -728,11 +728,11 @@
    "id": "a1-18-l5",
    "title": "My treat!",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "My treat!",
@@ -746,7 +746,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ne, ne, ja častim!",
      "translation": "No, no, my treat!",
@@ -754,7 +754,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Danas ti častiš.",
      "translation": "Today it's your treat.",
@@ -767,7 +767,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "marko",
      "line": "Ko plaća?",
@@ -781,7 +781,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Thanks, next time it's my treat.",
@@ -791,7 +791,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "In Serbia, who usually pays?",
      "optionsLang": "en",
@@ -804,7 +804,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ti častiš? Hvala!",
@@ -818,7 +818,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Častim pivo!",
      "translation": "The beers are on me!",
@@ -826,7 +826,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ja častim kafu.",
@@ -838,7 +838,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -865,11 +865,11 @@
    "id": "a1-18-l6",
    "title": "Tips and change",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Keep the change.",
@@ -884,7 +884,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Izvolite kusur.",
      "translation": "Here's your change.",
@@ -892,7 +892,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ovo je bakšiš.",
      "translation": "This is the tip.",
@@ -905,7 +905,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Keep the change, thanks.",
@@ -915,7 +915,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "How much do people usually tip in a café?",
      "optionsLang": "en",
@@ -928,7 +928,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Napojnica je za nju.",
@@ -942,7 +942,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde je moj kusur?",
      "translation": "Where's my change?",
@@ -950,7 +950,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ovo je za Vas.",
@@ -960,7 +960,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -987,11 +987,11 @@
    "id": "a1-18-l7",
    "title": "Leaving",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
      "line": "Hvala, prijatno!",
@@ -1005,7 +1005,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Thanks, goodbye!",
@@ -1019,7 +1019,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Prijatno!",
      "translation": "Have a nice day!",
@@ -1027,7 +1027,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Račun je skup!",
      "translation": "The bill is expensive!",
@@ -1040,7 +1040,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "Are we paying together?",
@@ -1050,7 +1050,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Sledeći put ti častiš!",
@@ -1064,7 +1064,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kartica ne radi?",
      "translation": "The card doesn't work?",
@@ -1072,7 +1072,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Možemo li da platimo karticom?",
@@ -1086,11 +1086,11 @@
    "id": "a1-18-l8",
    "title": "Your turn: paying",
    "kind": "your-turn",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "roleplay",
      "start": "n1",
      "nodes": {
@@ -1178,7 +1178,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Ko plaća danas?",
@@ -1192,7 +1192,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "The bill, please. Can we pay by card?",
@@ -1202,7 +1202,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Do you have change?",
@@ -1216,7 +1216,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Plaćaš ti ili ja?",
      "translation": "Are you paying or am I?",
@@ -1224,7 +1224,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Ana plaća odvojeno.",
@@ -1235,7 +1235,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gotovina ili kartica?",
      "translation": "Cash or card?",
@@ -1248,7 +1248,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Bakšiš? Sto dinara.",
      "translation": "The tip? A hundred dinars.",

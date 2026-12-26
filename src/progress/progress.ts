@@ -186,7 +186,7 @@ export function markGrammarSeen(p: Progress, id: string): Progress {
 }
 
 export function addReport(p: Progress, report: Report): Progress {
-  // The same answer to the same exercise is one question for the reviewer, however often it is given.
+  // The same answer to the same exercise is one report, however often it is given.
   if (report.answer && p.reports.some((r) => r.where === report.where && r.answer === report.answer && r.note === report.note)) return p;
   return { ...p, reports: [...p.reports, report] };
 }

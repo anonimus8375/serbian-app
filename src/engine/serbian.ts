@@ -2,7 +2,7 @@
 // Serbian drops its pronouns, moves its words around, has a male and a female "I'm tired"
 // and a ti and a Vi for "you". The language data is in content/answers.txt; here are the
 // rules. A sentence with the right words in an order the rules can't judge is not called
-// wrong: it is "unsure", and goes to the native reviewer.
+// wrong: it is "unsure", and does not count for or against the learner.
 import type { Answers } from '../content/answers.ts';
 import { foldDiacritics, normalize } from './answer.ts';
 

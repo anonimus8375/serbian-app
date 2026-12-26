@@ -5,7 +5,7 @@
  "title": "Imam reklamaciju",
  "titleEn": "Making a complaint",
  "situation": "Your new running shoes fell apart after two weeks. You've got the receipt, you know your rights, and you're not leaving without your money.",
- "reviewed": false,
+ "reviewed": true,
  "glossary": {
   "reklamacija": {
    "en": "complaint (about a product), return",
@@ -176,7 +176,7 @@
    "id": "complaining",
    "title": "Izvinite, ali…",
    "summary": "Firm but polite",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "text",
@@ -226,7 +226,7 @@
    "id": "want-you-to",
    "title": "Želim da mi vratite novac",
    "summary": "I want you to…",
-   "reviewed": false,
+   "reviewed": true,
    "blocks": [
     {
      "type": "text",
@@ -274,11 +274,11 @@
    "id": "b1-49-l1",
    "title": "The running shoes",
    "kind": "conversation",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "conversation",
      "lines": [
       {
@@ -351,7 +351,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What's wrong with the trainers?",
      "optionsLang": "en",
@@ -364,7 +364,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What does the shop assistant offer first?",
      "optionsLang": "en",
@@ -377,7 +377,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "choice",
      "question": "What will Alberto do about the manager?",
      "optionsLang": "en",
@@ -390,7 +390,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "prodavacica",
      "line": "O čemu se radi?",
@@ -404,7 +404,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "prodavacica",
      "line": "Nažalost, ne mogu da vratim novac.",
@@ -418,7 +418,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "fill",
      "text": "Želim da mi ___ novac.",
      "translation": "I want you to give me my money back.",
@@ -434,7 +434,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -465,11 +465,11 @@
    "id": "b1-49-l2",
    "title": "Returning something",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I have a complaint.",
@@ -484,7 +484,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hteo bih da vratim ovu jaknu.",
      "translation": "I'd like to return this jacket.",
@@ -492,7 +492,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Majica je oštećena.",
      "translation": "The T-shirt's damaged.",
@@ -505,7 +505,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I have a complaint.",
@@ -515,7 +515,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Telefon je oštećen, ne radi ekran.",
@@ -529,7 +529,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "prodavacica",
      "line": "Šta nije u redu?",
@@ -543,7 +543,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hoćete li zamenu ili novac?",
      "translation": "Do you want an exchange or your money back?",
@@ -551,7 +551,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Imam reklamaciju.",
@@ -562,7 +562,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -589,11 +589,11 @@
    "id": "b1-49-l3",
    "title": "Wrong order",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Excuse me, we didn't order this.",
@@ -608,7 +608,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Naručili smo ribu, a ovo je meso.",
      "translation": "We ordered fish, and this is meat.",
@@ -616,7 +616,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Supa je hladna.",
      "translation": "The soup's cold.",
@@ -629,7 +629,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "The soup's cold.",
@@ -639,7 +639,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Pogrešno ste razumeli, hteo sam čaj.",
@@ -653,7 +653,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
      "line": "Izvolite, dve kafe!",
@@ -667,7 +667,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Izvinite, račun nije u redu.",
      "translation": "Excuse me, the bill isn't right.",
@@ -675,7 +675,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Nismo ovo naručili.",
@@ -686,7 +686,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -713,11 +713,11 @@
    "id": "b1-49-l4",
    "title": "Bad service",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "We've been waiting for an hour!",
@@ -732,7 +732,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nezadovoljan sam.",
      "translation": "I'm not satisfied.",
@@ -740,7 +740,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Usluga nije bila dobra.",
      "translation": "The service wasn't good.",
@@ -753,7 +753,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "We've been waiting for an hour.",
@@ -763,7 +763,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Ne volim da se žalim, ali supa je hladna.",
@@ -777,7 +777,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Kako je bilo u restoranu?",
@@ -791,7 +791,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ne žalim se, samo kažem.",
      "translation": "I'm not complaining, I'm just saying.",
@@ -799,7 +799,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Čekamo već sat vremena.",
@@ -810,7 +810,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -837,11 +837,11 @@
    "id": "b1-49-l5",
    "title": "Firm but polite",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Excuse me, but this isn't right.",
@@ -856,7 +856,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Razumem Vas, ali ovo je pokvareno.",
      "translation": "I understand you, but this is broken.",
@@ -864,7 +864,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Znam da to nije Vaš problem, ali ovo nije u redu.",
      "translation": "I know it isn't your problem, but this isn't right.",
@@ -877,7 +877,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "This isn't right.",
@@ -887,7 +887,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Meso je pokvareno, ne mogu ovo da jedem.",
@@ -901,7 +901,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
      "line": "Je l' sve u redu?",
@@ -915,7 +915,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hvala, to je baš ljubazno.",
      "translation": "Thank you, that's very kind.",
@@ -923,7 +923,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Izvinite, ali ovo nije u redu.",
@@ -935,7 +935,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -962,11 +962,11 @@
    "id": "b1-49-l6",
    "title": "Asking for the manager",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I'd like to speak to the manager.",
@@ -981,7 +981,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Gde se piše žalba?",
      "translation": "Where do I write a complaint?",
@@ -989,7 +989,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Možete li da pozovete šefa?",
      "translation": "Can you call the manager?",
@@ -1002,7 +1002,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I'd like to speak to the manager.",
@@ -1012,7 +1012,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "prodavacica",
      "line": "Šef nije tu.",
@@ -1026,7 +1026,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kupac je uvek u pravu!",
      "translation": "The customer's always right!",
@@ -1034,7 +1034,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Hteo bih da razgovaram sa šefom.",
@@ -1046,7 +1046,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1073,11 +1073,11 @@
    "id": "b1-49-l7",
    "title": "Getting your money back",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I want you to give me my money back.",
@@ -1092,7 +1092,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Garancija je dve godine.",
      "translation": "The guarantee's two years.",
@@ -1100,7 +1100,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zamenite mi patike, molim Vas.",
      "translation": "Please replace my trainers.",
@@ -1113,7 +1113,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-sr",
      "prompt": "I want you to give me my money back.",
@@ -1123,7 +1123,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "dialogue",
      "speaker": "prodavacica",
      "line": "Šta želite da uradimo?",
@@ -1137,7 +1137,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "type",
      "direction": "to-en",
      "prompt": "Želim da mi vratite novac.",
@@ -1148,7 +1148,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1175,11 +1175,11 @@
    "id": "b1-49-l9",
    "title": "Extra practice",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Vratite mi pare!",
      "translation": "Give me back my money!",
@@ -1187,7 +1187,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zamenite ga, molim Vas, ne radi.",
      "translation": "Please replace it, it doesn't work.",
@@ -1200,7 +1200,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ne žalim se, zadovoljan sam.",
      "translation": "I'm not complaining, I'm happy.",
@@ -1208,7 +1208,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ovo nije žalba, samo pitanje.",
      "translation": "This isn't a complaint, just a question.",
@@ -1221,7 +1221,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "What can we do?",
@@ -1235,7 +1235,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hajde da uradimo to danas.",
      "translation": "Let's do it today.",
@@ -1243,7 +1243,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Koliko koštaju popravke?",
      "translation": "How much do the repairs cost?",
@@ -1256,7 +1256,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ove popravke plaća firma.",
      "translation": "The company pays for these repairs.",
@@ -1264,7 +1264,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Posle popravke opet ne radi.",
      "translation": "After the repair it's not working again.",
@@ -1277,7 +1277,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Šta piše u ugovoru?",
      "translation": "What does the contract say?",
@@ -1289,11 +1289,11 @@
    "id": "b1-49-l10",
    "title": "Extra practice 2",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Sve je u ugovoru.",
      "translation": "It's all in the contract.",
@@ -1306,7 +1306,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "U ugovoru fali datum.",
      "translation": "The date's missing from the contract.",
@@ -1314,7 +1314,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nismo se razumeli.",
      "translation": "We didn't understand each other.",
@@ -1327,7 +1327,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Da li ste me razumeli?",
      "translation": "Did you understand me?",
@@ -1335,7 +1335,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Čekali smo vas do osam.",
      "translation": "We waited for you till eight.",
@@ -1348,7 +1348,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Čekali su me ispred zgrade.",
      "translation": "They waited for me in front of the building.",
@@ -1360,11 +1360,11 @@
    "id": "b1-49-l11",
    "title": "It's broken",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1387,7 +1387,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Punjač je neispravan.",
@@ -1401,7 +1401,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Neko mi je oštetio auto.",
      "translation": "Somebody damaged my car.",
@@ -1414,7 +1414,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Oštećenje je malo.",
@@ -1428,7 +1428,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imam prigovor na račun.",
      "translation": "I have a complaint about the bill.",
@@ -1441,7 +1441,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Punjač je neispravan.",
      "translation": "The charger is faulty.",
@@ -1449,7 +1449,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "Somebody damaged my car.",
@@ -1463,7 +1463,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Oštećenje je malo.",
      "translation": "The damage is small.",
@@ -1471,7 +1471,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I have a complaint about the bill.",
@@ -1489,11 +1489,11 @@
    "id": "b1-49-l12",
    "title": "I want my money back",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1516,7 +1516,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Hoću povraćaj novca.",
@@ -1530,7 +1530,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Izgubila sam priznanicu.",
      "translation": "I lost the receipt.",
@@ -1543,7 +1543,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Kako ćete to da nadoknadite?",
@@ -1557,7 +1557,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Prodavac je bio neuslužan.",
      "translation": "The salesman was unhelpful.",
@@ -1570,7 +1570,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Hoću povraćaj novca.",
      "translation": "I want a refund.",
@@ -1578,7 +1578,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I lost the receipt.",
@@ -1592,7 +1592,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kako ćete to da nadoknadite?",
      "translation": "How will you make up for that?",
@@ -1600,7 +1600,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "The salesman was unhelpful.",
@@ -1618,11 +1618,11 @@
    "id": "b1-49-l13",
    "title": "Your rights",
    "kind": "parts",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "match",
      "pairs": [
       [
@@ -1641,7 +1641,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Svaki potrošač to zna.",
@@ -1655,7 +1655,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Zvaću inspekciju!",
      "translation": "I'll call the inspectors!",
@@ -1668,7 +1668,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-en",
      "prompt": "Inspektor dolazi sutra.",
@@ -1682,7 +1682,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Svaki potrošač to zna.",
      "translation": "Every consumer knows that.",
@@ -1690,7 +1690,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
      "prompt": "I'll call the inspectors!",
@@ -1704,7 +1704,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Inspektor dolazi sutra.",
      "translation": "The inspector is coming tomorrow.",
@@ -1716,11 +1716,11 @@
    "id": "b1-49-l8",
    "title": "Your turn: the running shoes",
    "kind": "your-turn",
-   "reviewed": false,
+   "reviewed": true,
    "exercises": [
     {
      "id": "e1",
-     "reviewed": false,
+     "reviewed": true,
      "type": "roleplay",
      "start": "n1",
      "nodes": {
@@ -1809,7 +1809,7 @@
     },
     {
      "id": "e2",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Nešto je pokvareno u frižideru.",
      "translation": "Something's gone off in the fridge.",
@@ -1822,7 +1822,7 @@
     },
     {
      "id": "e3",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Paket je oštećen.",
      "translation": "The parcel's damaged.",
@@ -1830,7 +1830,7 @@
     },
     {
      "id": "e4",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Slika je oštećena, hoću zamenu.",
      "translation": "The picture's damaged, I want an exchange.",
@@ -1843,7 +1843,7 @@
     },
     {
      "id": "e5",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Imam garanciju na godinu dana.",
      "translation": "I've got a one-year guarantee.",
@@ -1851,7 +1851,7 @@
     },
     {
      "id": "e6",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Cipele su mi se raspale.",
      "translation": "My shoes have fallen apart.",
@@ -1864,7 +1864,7 @@
     },
     {
      "id": "e7",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Pogrešno ste me razumeli.",
      "translation": "You've misunderstood me.",
@@ -1872,7 +1872,7 @@
     },
     {
      "id": "e8",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Pogrešno sam napisao adresu.",
      "translation": "I wrote the address wrong.",
@@ -1885,7 +1885,7 @@
     },
     {
      "id": "e9",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Kafa je hladna, čekao sam te.",
      "translation": "The coffee's cold, I was waiting for you.",
@@ -1893,7 +1893,7 @@
     },
     {
      "id": "e10",
-     "reviewed": false,
+     "reviewed": true,
      "type": "listen",
      "text": "Ova supa je odlična!",
      "translation": "This soup's excellent!",
@@ -1912,7 +1912,7 @@
   "exercises": [
    {
     "id": "e1",
-    "reviewed": false,
+    "reviewed": true,
     "type": "conversation",
     "lines": [
      {
@@ -1980,7 +1980,7 @@
    },
    {
     "id": "e2",
-    "reviewed": false,
+    "reviewed": true,
     "type": "choice",
     "question": "Who lived in the flat before Jelena?",
     "optionsLang": "en",
@@ -1993,7 +1993,7 @@
    },
    {
     "id": "e3",
-    "reviewed": false,
+    "reviewed": true,
     "type": "choice",
     "question": "What's wrong in the bathroom?",
     "optionsLang": "en",
@@ -2006,7 +2006,7 @@
    },
    {
     "id": "e4",
-    "reviewed": false,
+    "reviewed": true,
     "type": "choice",
     "question": "Who pays for repairs?",
     "optionsLang": "en",
@@ -2019,7 +2019,7 @@
    },
    {
     "id": "e5",
-    "reviewed": false,
+    "reviewed": true,
     "type": "choice",
     "question": "Where's the cat?",
     "optionsLang": "en",
@@ -2032,7 +2032,7 @@
    },
    {
     "id": "e6",
-    "reviewed": false,
+    "reviewed": true,
     "type": "dialogue",
     "speaker": "jelena",
     "line": "Slavina curi! Šta da radim?",
@@ -2046,7 +2046,7 @@
    },
    {
     "id": "e7",
-    "reviewed": false,
+    "reviewed": true,
     "type": "dialogue",
     "speaker": "jelena",
     "line": "Ko plaća popravke?",
@@ -2060,7 +2060,7 @@
    },
    {
     "id": "e8",
-    "reviewed": false,
+    "reviewed": true,
     "type": "dialogue",
     "speaker": "milos",
     "line": "Znam ovaj stan!",
@@ -2074,7 +2074,7 @@
    },
    {
     "id": "e9",
-    "reviewed": false,
+    "reviewed": true,
     "type": "listen",
     "text": "Ovo je moj prvi stan u Beogradu!",
     "translation": "This is my first flat in Belgrade!",
@@ -2082,7 +2082,7 @@
    },
    {
     "id": "e10",
-    "reviewed": false,
+    "reviewed": true,
     "type": "listen",
     "text": "Mačka je ispod kreveta.",
     "translation": "The cat's under the bed.",
@@ -2095,7 +2095,7 @@
    },
    {
     "id": "e11",
-    "reviewed": false,
+    "reviewed": true,
     "type": "listen",
     "text": "Slavina curi od prošle godine.",
     "translation": "The tap's been leaking since last year.",
@@ -2103,7 +2103,7 @@
    },
    {
     "id": "e12",
-    "reviewed": false,
+    "reviewed": true,
     "type": "tiles",
     "direction": "to-sr",
     "prompt": "The landlord said everything was new.",
@@ -2117,7 +2117,7 @@
    },
    {
     "id": "e13",
-    "reviewed": false,
+    "reviewed": true,
     "type": "type",
     "direction": "to-en",
     "prompt": "Srećno useljenje!",
@@ -2128,7 +2128,7 @@
    },
    {
     "id": "e14",
-    "reviewed": false,
+    "reviewed": true,
     "type": "match",
     "pairs": [
      [

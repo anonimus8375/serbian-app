@@ -83,10 +83,9 @@ describe('mistakes stay mistakes', () => {
   ])('little words out of place: %s → %s', (prompt, answer, model?: string) => expect(verdict(prompt, answer, model)).toBe('order'));
 });
 
-describe('what the rules cannot judge goes to the reviewer', () => {
+describe('what the rules cannot judge counts neither way', () => {
   it.each([
     ['A beautiful house and a nice flat.', 'Kuća lepa i lep stan'],
-    ["I'm paying in cash.", 'Plaćam na ruke'],
     ['I want to go home.', 'Kući hoću da idem'],
   ])('%s → %s', (prompt, answer) => expect(verdict(prompt, answer)).toBe('unsure'));
 });
@@ -112,10 +111,9 @@ describe('typed English only has to show the Serbian was understood', () => {
 });
 
 describe('the whole course', () => {
-  it('every answer in content/answers.txt is accepted, and those for Una wait', () => {
+  it('every answer in content/answers.txt is accepted', () => {
     const bad: string[] = [];
     for (const [prompt, list] of Object.entries(course.answers.sentences)) for (const a of list) if (verdict(prompt, a) !== 'right') bad.push(`${prompt} → ${a}`);
-    for (const [prompt, list] of Object.entries(course.answers.toReview)) for (const a of list) if (verdict(prompt, a) !== 'unsure') bad.push(`${prompt} → ${a} (for review)`);
     expect(bad).toEqual([]);
   });
 
