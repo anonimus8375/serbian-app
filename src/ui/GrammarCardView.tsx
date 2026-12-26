@@ -5,8 +5,10 @@ import { Icon } from './Icon.tsx';
 
 /** Text with *Serbian in asterisks* shown in italics (and marked as Serbian). */
 export function RichText({ text }: { text: string }): ReactNode {
-  return text.split(/(\*[^*]+\*)/g).map((part, i) =>
-    part.startsWith('*') && part.endsWith('*') && part.length > 2 ? (
+  return text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g).map((part, i) =>
+    part.startsWith('**') && part.endsWith('**') && part.length > 4 ? (
+      <strong key={i}>{part.slice(2, -2)}</strong>
+    ) : part.startsWith('*') && part.endsWith('*') && part.length > 2 ? (
       <em key={i} lang="sr-Latn">
         {part.slice(1, -1)}
       </em>

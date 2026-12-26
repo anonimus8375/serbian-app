@@ -473,3 +473,19 @@ Second half of the same request. Lesson content, unit order and the content sche
   Mastered: written from memory on two different days since it was last forgotten, once after 21 days or more without it. All forms of a word are one
   word. Old progress keeps its schedule; written days are counted from now on, so Mastered starts at 0 for everybody.
 - **A failed jump-ahead test gives no XP** (it gave 20, even for 0%). Other tests are unchanged.
+
+## Mistakes are explained (26 December 2026)
+
+- **A wrong answer now shows which words were wrong**, up to two reasons ("*Where something is or happens: u with the locative*")
+  and a button to the grammar card. The same in lessons, reviews, unit reviews, checkpoints and tests: `src/engine/explain.ts`.
+  Grading, scoring and progress are unchanged, and opening the card after an answer does not count as help.
+- **The comparison is with the closest right answer**, so a woman's sentence stays a woman's. Words in another place and a
+  dropped *ja* are not marked.
+- **Say nothing rather than something false.** A reason needs a form that can be read one way in that sentence: the preposition before
+  it, the noun it belongs to, the English. Otherwise the word is only marked. With more than four wrong words no reason is given.
+- **Only cards already met are linked:** up to this unit in a lesson, up to the furthest unit begun in a review.
+- **How it was checked:** every sentence of the course with one word put in another of its forms (about 19,000 wrong answers per run,
+  several runs), reading samples of each kind of reason. The false ones found that way are tests in `scripts/explain.test.ts`.
+  About half of such mistakes get a reason, and 57% of those where the dictionary form was used.
+- **84 exercises had the name of a card as their hint** ("more-less"). They now link to the card, and the compiler refuses
+  such a hint. Bold text in grammar cards is shown as bold, no longer with asterisks.

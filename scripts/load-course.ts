@@ -15,6 +15,7 @@ export function loadCourseFromDisk(): Course {
     JSON.parse(readFileSync(new URL('../content/lexicon.json', import.meta.url), 'utf8')),
     Answers.parse(JSON.parse(readFileSync(new URL('../content/answers.json', import.meta.url), 'utf8'))),
     JSON.parse(readFileSync(new URL('../content/spiral.json', import.meta.url), 'utf8')),
+    JSON.parse(readFileSync(new URL('../content/forms.json', import.meta.url), 'utf8')),
   );
 }
 

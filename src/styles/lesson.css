@@ -257,6 +257,62 @@
   font-weight: 600;
 }
 
+/* ---------- What was wrong ---------- */
+/* Two reasons and their cards must not push the exercise off a small screen. */
+.is-wrong .feedback {
+  max-height: 55dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.feedback mark {
+  padding: 0 3px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--red) 13%, transparent);
+  color: inherit;
+  text-decoration: underline 2px;
+  text-underline-offset: 3px;
+}
+
+.mistakes {
+  display: grid;
+  gap: var(--s-2);
+  margin: var(--s-2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.feedback .mistake-pair s {
+  opacity: 0.9;
+  text-decoration-thickness: 2px;
+}
+
+.feedback .mistake-why {
+  font-weight: 600;
+}
+
+.mistake-card {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  min-height: 44px;
+  max-width: 100%;
+  margin-top: var(--s-1);
+  padding: 0 var(--s-3);
+  border: 2px solid currentcolor;
+  border-radius: 14px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mistake-card svg {
+  flex: none;
+}
+
 .feedback .dispute {
   margin-top: var(--s-1);
   padding-left: 0;

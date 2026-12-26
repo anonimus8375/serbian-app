@@ -296,3 +296,45 @@ export function paradigm(lemma: string, spec: Spec): Paradigm {
   cache.set(key, (p = out.map));
   return p;
 }
+
+// ---------- Looking a form up ----------
+
+export interface Reading {
+  lemma: string;
+  cell: Cell;
+}
+
+type Book = Map<string, { words: [string, Spec][]; forms?: Map<string, Reading[]> }>;
+const books = new WeakMap<Record<string, Spec>, Book>();
+
+/**
+ * Everything a form can be. All 72,000 forms at once would keep a phone busy, so words are
+ * spelled out letter by letter, the first time a word with that letter is looked up.
+ */
+export function readingsOf(specs: Record<string, Spec>, word: string): Reading[] {
+  let book = books.get(specs);
+  if (!book) {
+    books.set(specs, (book = new Map()));
+    for (const [key, spec] of Object.entries(specs)) {
+      // "ja" is under m and n too: mene, mnom; "dobar" under b: bolji.
+      const letters = new Set([key[0], ...[...spec.matchAll(/(?:(?:^| )(?!pos|g=)[a-z0-9.]+[:=]|[/,])([a-zčćšžđ])/g)].map((m) => m[1])]);
+      for (const l of letters) (book.get(l) ?? book.set(l, { words: [] }).get(l)!).words.push([key.replace(/#\d$/, ''), spec]);
+    }
+  }
+  const under = (letter: string): Reading[] => {
+    const page = book.get(letter);
+    if (!page) return [];
+    if (!page.forms) {
+      page.forms = new Map();
+      for (const [lemma, spec] of page.words)
+        for (const [form, cells] of paradigm(lemma, spec)) {
+          const list = page.forms.get(form) ?? page.forms.set(form, []).get(form)!;
+          for (const cell of cells) list.push({ lemma, cell });
+        }
+    }
+    return page.forms.get(word) ?? [];
+  };
+  const own = under(word[0]);
+  // "najbolji" is with "bolji".
+  return word.startsWith('naj') && word.length > 5 && word[3] !== 'n' ? [...own, ...under(word[3])] : own;
+}

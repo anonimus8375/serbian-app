@@ -1,6 +1,7 @@
 // The whole course as the app sees it: units in order, characters, and a combined
 // glossary. Built from the JSON files in content/ (validated at build time too).
 import { glossKey } from '../engine/gloss.ts';
+import type { Spec } from '../engine/forms.ts';
 import { NO_ANSWERS, type Answers } from './answers.ts';
 import type { Character, GrammarCard, Unit as UnitT } from './schema.ts';
 import { promptKey, promptsToSerbian } from './texts.ts';
@@ -32,9 +33,11 @@ export interface Course {
   translations: Map<string, string[]>;
   /** Grammar from earlier units that comes back in a lesson, by lesson id (content/spiral.json). */
   spiral: Map<string, LookBack[]>;
+  /** How each word changes its form (content/forms.json): to explain mistakes. */
+  forms: Record<string, Spec>;
 }
 
-export function buildCourse(units: UnitT[], characters: Character[], lexicon: Lexicon = {}, answers: Answers = NO_ANSWERS, spiral: SpiralFile = {}): Course {
+export function buildCourse(units: UnitT[], characters: Character[], lexicon: Lexicon = {}, answers: Answers = NO_ANSWERS, spiral: SpiralFile = {}, forms: Record<string, Spec> = {}): Course {
   const sorted = [...units].sort((a, b) => a.id.localeCompare(b.id));
   const glossary = new Map<string, GlossHint>();
   const glossaryEn: Record<string, string> = {};
@@ -47,7 +50,7 @@ export function buildCourse(units: UnitT[], characters: Character[], lexicon: Le
   const translations = promptsToSerbian(sorted);
   for (const [prompt, more] of Object.entries(answers.sentences)) translations.set(promptKey(prompt), [...(translations.get(promptKey(prompt)) ?? []), ...more]);
   const back = new Map(Object.entries(spiral).map(([lesson, lines]) => [lesson, lines.map((l) => parseLookBack(lesson, l))]));
-  return { answers, translations, spiral: back, units: sorted, characters: Object.fromEntries(characters.map((c) => [c.id, c])), glossary, glossaryEn, grammar };
+  return { answers, translations, spiral: back, forms, units: sorted, characters: Object.fromEntries(characters.map((c) => [c.id, c])), glossary, glossaryEn, grammar };
 }
 
 /** Whether a word is taught up to (and including) a unit: for when only that matters, without building a glossary. */

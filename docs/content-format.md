@@ -92,7 +92,7 @@ and never something that could be said there.
 | `match: kako = how; dobro = well; loše = badly` | Match pairs (3–6), or `match: auto`. |
 
 After any exercise: `note: …` (shown after answering), `grammar: card-id` (opens the card
-the first time, links the pattern to review), `hint: …` (fill only), `do: …` (custom
+the first time, links the pattern to review), `hint: …` (fill only; text for the learner, never a card name), `do: …` (custom
 instruction).
 
 Conversation (read and listen, line by line):

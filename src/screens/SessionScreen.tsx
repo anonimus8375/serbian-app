@@ -6,6 +6,7 @@ import { written } from '../content/names.ts';
 import { glossaryUpTo, taughtUpTo } from '../content/course.ts';
 import type { Exercise, GrammarCard } from '../content/schema.ts';
 import { spokenLines } from '../content/texts.ts';
+import { explain, type Explanation } from '../engine/explain.ts';
 import { evaluate, hasSingleAnswer, type Feedback } from '../engine/evaluate.ts';
 import { combine, evidence, type Outcome } from '../engine/evidence.ts';
 import { glossKey, keysIn } from '../engine/gloss.ts';
@@ -44,6 +45,7 @@ import { Button } from '../ui/Button.tsx';
 import { useCourse } from '../ui/CourseContext.tsx';
 import { GlossProvider } from '../ui/GlossText.tsx';
 import { GrammarCardView, RichText } from '../ui/GrammarCardView.tsx';
+import { Mistakes } from '../ui/Mistakes.tsx';
 import { Icon } from '../ui/Icon.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
 import { ProgressBar } from '../ui/ProgressBar.tsx';
@@ -71,6 +73,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const [pos, setPos] = useState(0);
   const [answer, setAnswer] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<Feedback | null>(null);
+  const [why, setWhy] = useState<Explanation | null>(null);
   const [first, setFirst] = useState<Map<string, boolean | null>>(new Map());
   const [combo, setCombo] = useState(0);
   const [solved, setSolved] = useState(0);
@@ -167,11 +170,19 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     }
   };
 
+  /** What was wrong and why. Links only to grammar already met: this unit in a lesson, all units begun in a review. */
+  const explained = (s: SessionStep, given: string, missed?: string[]) => {
+    const begun = Object.keys(getProgress().lessons).map((id) => id.slice(0, 5));
+    const reached = isLesson && session.unit ? session.unit.id : [s.unitId, ...begun].sort().at(-1)!;
+    return explain(course, s.lookback && !s.ex.grammar ? { ...s.ex, grammar: s.lookback } : s.ex, given, reached, missed);
+  };
+
   const check = () => {
     if (!step || answer === null || feedback) return;
     const result = evaluate(step.ex, answer, course);
     changedAt.current = performance.now();
     setFeedback(result);
+    setWhy(result.correct || result.unsure || result.order ? null : explained(step, answer));
     record(step, { feedback: result, answer });
     if (result.unsure) {
       // Neither right nor wrong: it counts for nothing, and the lesson goes on.
@@ -192,6 +203,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
       if (!step) return;
       record(step, { feedback: { correct }, missed });
       setFeedback({ correct, accentsOff: false, expected: '' });
+      setWhy(correct ? null : explained(step, '', missed));
       setSolved((n) => n + 1);
       if (scored(step)) {
         if (correct) {
@@ -428,7 +440,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
                 {feedback.order && <p>The right words. Little ones like <em lang="sr-Latn">sam, se, je</em> go second in the sentence.</p>}
                 {!feedback.correct && feedback.expected && feedback.expected !== step.cyrillic?.reading && (
                   <p>
-                    {feedback.unsure ? 'A sure way to say it' : 'Correct answer'}: <strong lang="sr-Latn">{feedback.expected}</strong>
+                    {feedback.unsure ? 'A sure way to say it' : 'Correct answer'}:{' '}
+                    <strong lang={answersInEnglish(ex) ? 'en' : 'sr-Latn'}>{why?.shown.length ? why.shown.map((p, i) => (p.off ? <mark key={i}>{p.text}</mark> : p.text)) : feedback.expected}</strong>
                   </p>
                 )}
                 {feedback.another && (
@@ -453,6 +466,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
                     <RichText text={extra} />
                   </p>
                 )}
+                {why && <Mistakes notes={why.notes} onCard={(id) => setCard(course.grammar.get(id)?.card ?? null)} titleOf={(id) => course.grammar.get(id)?.card.title ?? ''} />}
                 {looked && <p className="feedback-note">What you looked up comes back soon.</p>}
                 {!feedback.correct && !feedback.unsure && isWritten(ex) && answer && <DisputeButton key={step.key + pos} step={step} answer={answer} />}
               </div>

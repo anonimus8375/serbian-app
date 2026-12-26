@@ -63,7 +63,9 @@ export function compileForms(text: string, vocab: readonly VocabEntry[], used: R
       const stem = !/stem=|indecl/.test(rule) && fleeting(lemma);
       add(lemma, `pos=adj ${stem ? `stem=${stem} ` : ''}${rule}`.trim());
     } else if (kind === 'verb') {
-      add(lemma, `pos=verb ${verbs.get(lemma) ?? ''}`.trim());
+      // Doing or getting it done: engine/explain.ts tells the two apart.
+      const aspect = v.aspect === 'perfective' ? ' pf' : v.aspect === 'imperfective' ? ' ipf' : '';
+      add(lemma, `pos=verb${aspect} ${verbs.get(lemma) ?? ''}`.trim());
     } else if (!others.has(lemma) && kind === 'num' && /i$/.test(lemma) && !/^(tri|četiri)$/.test(lemma)) add(lemma, 'pos=adj nocomp');
   }
   for (const [word, rule] of extra) add(word, rule);

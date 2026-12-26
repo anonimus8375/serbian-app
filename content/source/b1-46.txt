@@ -84,7 +84,7 @@ qe: Why was the landlord unhappy with the last tenant? -> He played the guitar |
 say stanodavac: Kirija je četiristo evra. = The rent's four hundred euros. -> Da li su režije uključene? | Da li su režije uključena? | Dvadeset evra po osobi.
 say stanodavac: Imate li još pitanja? = Any more questions? -> Da. Može li sa ljubimcem? | Da. Može li sa ljubimac? | Sa njim, sa starim drugom.
 fill: ___ je kirija? = How much is the rent? -> Kolika | Koliki | Koliko
-hint: koliki
+grammar: koliki
 match: stanodavac = landlord; stanar = tenant; režije = bills; grejanje = heating; ljubimac = pet
 
 ## lesson Viewing [parts]
@@ -107,7 +107,7 @@ s pick: Koliki je depozit? = How much is the deposit?
 s type: Kolika je kirija? = How much is the rent?
 s tiles-en: Depozit je jedna kirija. = The deposit is one month's rent.
 fill: ___ je depozit? = How much is the deposit? -> Koliki | Kolika | Koliko
-hint: koliki
+grammar: koliki
 s listen: Kirija se plaća unapred. = The rent's paid in advance.
 s type-en: Kolika je kirija? = How much is the rent? / What's the rent?
 match: depozit = deposit; unapred = in advance; četiristo = four hundred; kolika = how much (f)

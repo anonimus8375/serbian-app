@@ -501,6 +501,25 @@ function versions(model: string, prompt: string, ctx: SerbianContext): string[][
   return out;
 }
 
+/** The course's sentence, written out in every version that says the same: ti or Vi, a man or a woman. */
+export function sayings(model: string, prompt: string, ctx: SerbianContext): string[] {
+  const words = [...model.matchAll(/[\p{L}\d]+(?:['’]\p{L}+)*/gu)];
+  return versions(model, prompt, ctx).flatMap((clauses, n) => {
+    const flat = clauses.flat();
+    if (!n) return [model];
+    if (flat.length !== words.length) return [];
+    let out = '';
+    let end = 0;
+    words.forEach((m, i) => {
+      const same = normalize(m[0]) === flat[i];
+      const capital = /^\p{Lu}/u.test(m[0]);
+      out += model.slice(end, m.index) + (same ? m[0] : capital ? flat[i][0].toUpperCase() + flat[i].slice(1) : flat[i]);
+      end = m.index + m[0].length;
+    });
+    return [out + model.slice(end)];
+  });
+}
+
 export function matchSerbian(input: string, accepted: readonly string[], prompt: string, ctx: SerbianContext): Match {
   const raw = normalize(input).split(' ').filter(Boolean);
   if (!raw.length) return { verdict: 'wrong', accentsOff: false };

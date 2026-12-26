@@ -489,6 +489,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
         if (tag === 'do') target.instruction = rest;
         if (tag === 'hint') {
           if (target.type !== 'fill') throw new SourceError(`line ${n}: "hint:" only works on fill`);
+          if (/^[a-z0-9]+(-[a-z0-9]+)+$/.test(rest) || grammar.some((g) => g.id === rest)) throw new SourceError(`line ${n}: "hint: ${rest}" is the name of a card: write "grammar: ${rest}"`);
           target.hint = rest;
         }
         return;

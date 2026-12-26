@@ -71,6 +71,10 @@ describe('unit source compiler', () => {
     expect(ex[5]).toMatchObject({ type: 'roleplay', start: 'n1' });
   });
 
+  it('refuses a hint that is only the name of a card', () => {
+    expect(() => compileUnit(src.replace('grammar: g1', 'hint: g1'), ctx as never)).toThrow('write "grammar: g1"');
+  });
+
   it('makes ascii vocabulary ids', () => {
     expect(vocabId('laku noć')).toBe('laku-noc');
     expect(vocabId('đak')).toBe('djak');

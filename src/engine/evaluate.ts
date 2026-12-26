@@ -27,7 +27,7 @@ export interface Feedback {
 const exact = (correct: boolean, expected: string): Feedback => ({ correct, accentsOff: false, expected });
 
 const contexts = new WeakMap<Course, SerbianContext>();
-function serbianContext(course: Course): SerbianContext {
+export function serbianContext(course: Course): SerbianContext {
   let ctx = contexts.get(course);
   if (!ctx) {
     contexts.set(
