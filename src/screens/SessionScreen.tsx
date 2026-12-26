@@ -67,7 +67,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const [pos, setPos] = useState(0);
   const [answer, setAnswer] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<Feedback | null>(null);
-  const [first, setFirst] = useState<Map<string, boolean>>(new Map());
+  const [first, setFirst] = useState<Map<string, boolean | null>>(new Map());
   const [combo, setCombo] = useState(0);
   const [solved, setSolved] = useState(0);
   const [quitAsk, setQuitAsk] = useState(false);
@@ -135,22 +135,26 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const praise = useMemo(() => PRAISE[Math.floor(Math.random() * PRAISE.length)], [pos]);
   const scored = (s: SessionStep) => s.ex.type !== 'conversation' && !s.meet;
 
-  /** Records the first attempt at a step; reviews grade their items right away. */
-  const record = (s: SessionStep, correct: boolean) => {
+  /** Records the first attempt at a step; reviews grade their items right away. Null: nobody can tell yet. */
+  const record = (s: SessionStep, correct: boolean | null) => {
     if (first.has(s.key)) return;
     setFirst((m) => new Map(m).set(s.key, correct));
-    if (!isLesson && scored(s) && s.targets.length) {
+    if (correct !== null && !isLesson && scored(s) && s.targets.length) {
       updateProgress((p, today) => answerReview(p, s.targets, correct, today));
     }
   };
 
   const check = () => {
     if (!step || answer === null || feedback) return;
-    const result = evaluate(step.ex, answer);
+    const result = evaluate(step.ex, answer, course);
     changedAt.current = performance.now();
     setFeedback(result);
-    record(step, result.correct);
-    if (result.correct) {
+    record(step, result.unsure ? null : result.correct);
+    if (result.unsure) {
+      // Neither right nor wrong: the reviewer decides, and the lesson goes on.
+      setSolved((n) => n + 1);
+      updateProgress((p) => addReport(p, reportOn(step, answer, 'Is my answer right too? The app could not tell.')));
+    } else if (result.correct) {
       sfx.correct();
       setSolved((n) => n + 1);
       setCombo((c) => c + 1);
@@ -178,7 +182,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   );
 
   const finish = () => {
-    const scoredSteps = session.steps.filter(scored);
+    const scoredSteps = session.steps.filter((s) => scored(s) && first.get(s.key) !== null);
     const right = scoredSteps.filter((s) => first.get(s.key)).length;
     const accuracy = scoredSteps.length ? Math.round((right / scoredSteps.length) * 100) : 100;
     const perfect = right === scoredSteps.length;
@@ -192,7 +196,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
       // An item counts as right only if every exercise with it was right first time.
       const items = new Map<string, boolean>();
       for (const s of session.steps) {
-        for (const t of s.targets) items.set(t, (items.get(t) ?? true) && (first.get(s.key) ?? true));
+        if (first.get(s.key) !== null) for (const t of s.targets) items.set(t, (items.get(t) ?? true) && (first.get(s.key) ?? true));
       }
       const results: ItemResult[] = [...items].map(([id, correct]) => ({ id, correct }));
       updateProgress((p, today) => finishLesson(p, { lessonId, xp, accuracy, items: results }, today));
@@ -331,7 +335,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     );
   }
 
-  const tone = feedback && scored(step) ? (feedback.correct ? 'is-correct' : 'is-wrong') : '';
+  const tone = feedback && scored(step) ? (feedback.unsure ? 'is-unsure' : feedback.correct ? 'is-correct' : 'is-wrong') : '';
   const fresh = step.meet ? 0 : (step.fresh?.length ?? 0);
   const props = {
     checked: feedback !== null,
@@ -389,20 +393,28 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
           {feedback && scored(step) && (
             <div className="feedback">
               <span className="feedback-badge">
-                <Icon name={feedback.correct ? 'check' : 'close'} size={26} />
+                <Icon name={feedback.unsure ? 'flag' : feedback.correct ? 'check' : 'close'} size={26} />
               </span>
               <div>
-                <h2>{feedback.correct ? praise : hasSingleAnswer(ex) ? 'Not quite' : 'Done, with some mistakes'}</h2>
+                <h2>{feedback.unsure ? 'Maybe right' : feedback.correct ? praise : hasSingleAnswer(ex) ? 'Not quite' : 'Done, with some mistakes'}</h2>
+                {feedback.unsure && <p>I can’t tell if yours works too, so it doesn’t count either way. Saved for your reviewer.</p>}
+                {feedback.order && <p>The right words. Little ones like <em lang="sr-Latn">sam, se, je</em> go second in the sentence.</p>}
                 {!feedback.correct && feedback.expected && feedback.expected !== step.cyrillic?.reading && (
                   <p>
-                    Correct answer: <strong lang="sr-Latn">{feedback.expected}</strong>
+                    {feedback.unsure ? 'The course says' : 'Correct answer'}: <strong lang="sr-Latn">{feedback.expected}</strong>
                   </p>
                 )}
-                {feedback.accentsOff && (
+                {feedback.another && (
+                  <p>
+                    Another way: <strong lang={answersInEnglish(ex) ? 'en' : 'sr-Latn'}>{feedback.expected}</strong>
+                  </p>
+                )}
+                {feedback.accentsOff && !feedback.another && (
                   <p>
                     Watch the accents: <strong lang="sr-Latn">{feedback.expected}</strong>
                   </p>
                 )}
+                {feedback.accentsOff && feedback.another && <p>Watch the accents: č, ć, š, ž, đ.</p>}
                 {step.cyrillic?.reading && (
                   <p className="reading">
                     <SpeakButton text={step.cyrillic.reading} small />
@@ -414,13 +426,14 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
                     <RichText text={extra} />
                   </p>
                 )}
+                {!feedback.correct && !feedback.unsure && isWritten(ex) && answer && <DisputeButton key={step.key + pos} step={step} answer={answer} />}
               </div>
             </div>
           )}
           {(hasSingleAnswer(ex) || feedback) && (
             <Button
               block
-              variant={!feedback ? 'success' : feedback.correct || !scored(step) ? 'success' : 'danger'}
+              variant={!feedback || feedback.correct || !scored(step) ? 'success' : feedback.unsure ? 'primary' : 'danger'}
               disabled={!feedback && answer === null}
               onClick={feedback ? next : check}
             >
@@ -460,17 +473,40 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   );
 }
 
+const reportOn = (step: SessionStep, answer: string | null, note: string) => ({
+  at: new Date().toISOString(),
+  where: `${step.lessonId ?? step.unitId}/${step.ex.id}`,
+  exercise: step.ex,
+  answer: answer ?? undefined,
+  note,
+});
+
+/** Answers the learner writes or builds: there may be more right ones than the course knows. */
+const isWritten = (ex: Exercise) => ex.type === 'tiles' || ex.type === 'type' || (ex.type === 'fill' && !ex.options) || (ex.type === 'dialogue' && !!ex.buildWith);
+const answersInEnglish = (ex: Exercise) => (ex.type === 'tiles' || ex.type === 'type') && ex.direction === 'to-en';
+
+/** One tap to ask the reviewer about an answer marked wrong. */
+function DisputeButton({ step, answer }: { step: SessionStep; answer: string }) {
+  const [sent, setSent] = useState(false);
+  if (sent) return <p>Saved for your reviewer, in Me → Reports.</p>;
+  return (
+    <button
+      className="link-btn dispute"
+      onClick={() => {
+        updateProgress((p) => addReport(p, reportOn(step, answer, 'I think my answer is right too.')));
+        setSent(true);
+      }}
+    >
+      <Icon name="flag" size={20} /> My answer is right too
+    </button>
+  );
+}
+
 function ReportSheet({ step, answer, onClose }: { step: SessionStep; answer: string | null; onClose: () => void }) {
   const [note, setNote] = useState('');
   const save = () => {
     updateProgress((p) =>
-      addReport(p, {
-        at: new Date().toISOString(),
-        where: `${step.lessonId ?? step.unitId}/${step.ex.id}`,
-        exercise: step.ex,
-        answer: answer ?? undefined,
-        note: note.trim(),
-      }),
+      addReport(p, reportOn(step, answer, note.trim())),
     );
     toast('Saved. Send your reports to the reviewer from Me → Reports.');
     onClose();

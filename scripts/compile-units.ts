@@ -3,7 +3,9 @@
 // (validate and build run it first, so the JSON always matches the sources).
 import { existsSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import type { VocabEntry } from '../src/content/schema.ts';
+import { promptsToSerbian } from '../src/content/texts.ts';
+import type { Unit, VocabEntry } from '../src/content/schema.ts';
+import { AnswersError, compileAnswers } from './answers-source.ts';
 import { compileUnit, SourceError } from './unit-source.ts';
 
 const ROOT = join(import.meta.dirname, '..');
@@ -23,6 +25,7 @@ export function compileAll(): { units: number; words: number } {
   const vocab: VocabEntry[] = [];
   const vocabIds = new Set<string>();
   const written = new Set<string>();
+  const units: Unit[] = [];
 
   for (const f of files) {
     const text = readFileSync(join(SOURCE, f), 'utf8').replace(/^\uFEFF/, '');
@@ -37,6 +40,7 @@ export function compileAll(): { units: number; words: number } {
     if (`${unit.id}.txt` !== f) throw new SourceError(`content/source/${f}: the header says ${unit.id}`);
     save(join(UNITS, `${unit.id}.json`), JSON.stringify(unit, null, 1) + '\n');
     written.add(`${unit.id}.json`);
+    units.push(unit);
     for (const v of compiled.vocab) {
       if (vocabIds.has(v.id)) continue; // taught earlier: keep the first unit
       vocabIds.add(v.id);
@@ -51,6 +55,12 @@ export function compileAll(): { units: number; words: number } {
   save(join(ROOT, 'content', 'vocab.json'), JSON.stringify(vocab, null, 1) + '\n');
   // Only the parts of speech reach the app: enough to choose plausible wrong answers.
   save(join(ROOT, 'content', 'lexicon.json'), JSON.stringify(Object.fromEntries(vocab.map((v) => [v.id, v.pos])), null, 0) + '\n');
+  try {
+    const answers = compileAnswers(readFileSync(join(ROOT, 'content', 'answers.txt'), 'utf8'), promptsToSerbian(units));
+    save(join(ROOT, 'content', 'answers.json'), JSON.stringify(answers, null, 1) + '\n');
+  } catch (e) {
+    throw e instanceof AnswersError ? new SourceError(`content/answers.txt: ${e.message}`) : e;
+  }
   return { units: files.length, words: vocab.length };
 }
 

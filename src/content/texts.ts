@@ -1,7 +1,7 @@
 // The Serbian text inside each exercise: what the learner reads, hears or produces.
 // Used for word hints and new-word marking, spaced-repetition lookups, audio
 // recording and the content validator.
-import { GAP, type Exercise } from './schema.ts';
+import { GAP, type Exercise, type Unit } from './schema.ts';
 
 export interface SpokenLine {
   text: string;
@@ -76,4 +76,16 @@ export function taughtTexts(ex: Exercise): string[] {
     default:
       return serbianTexts(ex);
   }
+}
+
+/** Two prompts that ask the same: "I told you!" and "I told you." */
+export const promptKey = (prompt: string) => prompt.toLowerCase().replace(/’/g, "'").replace(/[.!…]+$/, '').trim();
+
+/** Every English sentence to be put into Serbian (see promptKey), with the answers the lessons give. */
+export function promptsToSerbian(units: readonly Unit[]): Map<string, string[]> {
+  const out = new Map<string, string[]>();
+  for (const u of units)
+    for (const ex of [...u.lessons.flatMap((l) => l.exercises), ...(u.checkpoint?.exercises ?? [])])
+      if ((ex.type === 'type' || ex.type === 'tiles') && ex.direction === 'to-sr') out.set(promptKey(ex.prompt), [...new Set([...(out.get(promptKey(ex.prompt)) ?? []), ...ex.accepted])]);
+  return out;
 }

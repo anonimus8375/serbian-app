@@ -1,7 +1,9 @@
 // The whole course as the app sees it: units in order, characters, and a combined
 // glossary. Built from the JSON files in content/ (validated at build time too).
 import { glossKey } from '../engine/gloss.ts';
+import { NO_ANSWERS, type Answers } from './answers.ts';
 import type { Character, GrammarCard, Unit as UnitT } from './schema.ts';
+import { promptKey, promptsToSerbian } from './texts.ts';
 
 /** Dictionary word → its part of speech; generated from the sources (content/lexicon.json). */
 export type Lexicon = Record<string, string>;
@@ -23,9 +25,13 @@ export interface Course {
   /** English → Serbian hints for English prompts, over all units. */
   glossaryEn: Record<string, string>;
   grammar: Map<string, { card: GrammarCard; unit: UnitT }>;
+  /** What else counts as right (content/answers.txt). */
+  answers: Answers;
+  /** English sentence (its promptKey) → every Serbian answer known for it, from all lessons and from `answers`. */
+  translations: Map<string, string[]>;
 }
 
-export function buildCourse(units: UnitT[], characters: Character[], lexicon: Lexicon = {}): Course {
+export function buildCourse(units: UnitT[], characters: Character[], lexicon: Lexicon = {}, answers: Answers = NO_ANSWERS): Course {
   const sorted = [...units].sort((a, b) => a.id.localeCompare(b.id));
   const glossary = new Map<string, GlossHint>();
   const glossaryEn: Record<string, string> = {};
@@ -35,7 +41,9 @@ export function buildCourse(units: UnitT[], characters: Character[], lexicon: Le
     for (const [k, v] of Object.entries(unit.glossaryEn)) glossaryEn[glossKey(k)] ??= v;
     for (const card of unit.grammar) grammar.set(card.id, { card, unit });
   }
-  return { units: sorted, characters: Object.fromEntries(characters.map((c) => [c.id, c])), glossary, glossaryEn, grammar };
+  const translations = promptsToSerbian(sorted);
+  for (const [prompt, more] of Object.entries(answers.sentences)) translations.set(promptKey(prompt), [...(translations.get(promptKey(prompt)) ?? []), ...more]);
+  return { answers, translations, units: sorted, characters: Object.fromEntries(characters.map((c) => [c.id, c])), glossary, glossaryEn, grammar };
 }
 
 /** Whether a word is taught up to (and including) a unit: for when only that matters, without building a glossary. */

@@ -133,3 +133,12 @@ wherever a word stands by itself.
 
 A blank line ends a conversation or roleplay. Lines starting with `//` are comments.
 Speakers are the ids in `content/characters.json`.
+
+## Other right answers: `content/answers.txt`
+
+One file for the whole course: what counts as right besides the model answer. Synonyms, man/woman pairs, imperatives and
+whole sentences. The top of the file explains the format and lists what the app works out by itself (dropped pronouns, word
+order, ti/Vi…), which must not be repeated there. `npm run content` compiles it and stops on a line no exercise uses.
+
+A line that starts with `?` waits for the reviewer: that answer is marked neither right nor wrong. When she says yes, take
+the `?` away; when she says no, delete the line. `npm run unreviewed` lists the lines that wait.

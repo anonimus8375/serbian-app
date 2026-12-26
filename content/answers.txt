@@ -1,0 +1,1132 @@
+# What else counts as right.
+#
+# The lessons give one model answer per sentence. This file adds the others, so that nobody is
+# marked wrong for good Serbian. Compiled by `npm run content` into content/answers.json.
+#
+# Not needed here, because the app works it out by itself (src/engine/serbian.ts):
+#   - pronouns left out or added: Ja sam umoran / Umoran sam
+#   - another word order that Serbian allows: Sutra je subota / Subota je sutra
+#   - a woman or a man speaking: umoran / umorna, radio / radila
+#   - ti or Vi, unless the English says which: Kako si? / Kako ste?
+#   - Da li radiš? / Radiš li? / Je l' radiš? / Radiš?
+#   - kuvaću / ću kuvati, missing accents, Cyrillic typing, capitals and punctuation
+#
+# In the sentences: " | " between answers, [a/b] = either word, (x) = can be left out.
+# A line that starts with "?" waits for Una: until she says yes, that answer is not marked
+# wrong and not marked right.
+
+## same
+kad | kada
+sad | sada
+sa | s
+nikad | nikada
+ikad | ikada
+nekad | nekada
+tad | tada
+mnogo | puno
+vrlo | veoma | jako
+stvarno | zaista
+hvala | hvala ti | hvala vam
+hvala lepo | hvala puno | hvala mnogo | puno hvala | mnogo hvala | hvala ti puno | hvala vam puno | hvala ti lepo | hvala vam lepo
+molim te | molim vas | molim
+hajde | ajde
+opet | ponovo
+posle | nakon
+telefon | mobilni
+kompjuter | računar
+lekar | doktor
+lekarka | doktorka
+trenutak | momenat
+mada | iako
+jer | zato što
+zdravo | ćao
+ovde | tu
+ujutru | ujutro
+uveče | naveče
+ustvari | u stvari | zapravo
+najzad | konačno | napokon
+odjednom | iznenada
+generalno | uopšteno
+televizor | tv
+baba | baka
+babu | baku
+babi | baki
+babe | bake
+babom | bakom
+komšija | sused
+novac | pare
+posao završavam | završavam posao | završavam s poslom
+nemoj da zaboraviš | nemoj zaboraviti | ne zaboravi
+nemoj da voziš | nemoj voziti | ne vozi
+hteo bih | želeo bih | voleo bih
+htela bih | želela bih | volela bih
+
+## english same
+mum | mom | mommy | mummy
+grandma | granny | grandmother | gran | nana
+grandpa | grandad | granddad | grandfather
+aunt | auntie
+flat | apartment
+film | movie
+hi | hello | hey
+thanks | thank you
+okay | ok
+colour | color
+favourite | favorite
+neighbour | neighbor
+neighbourhood | neighborhood
+neighbours | neighbors
+a lot of | lots of | plenty of
+a lot | lots
+shop | store
+football | soccer
+holiday | vacation
+trousers | pants
+lift | elevator
+mobile | cell phone | cellphone | mobile phone | cell
+rubbish | trash | garbage
+trainers | sneakers
+jumper | sweater
+maybe | perhaps
+right away | straight away | immediately | at once
+until | till
+everyone | everybody
+nobody | no one
+someone | somebody
+anyone | anybody
+children | kids
+child | kid
+beautiful | pretty
+tasty | delicious
+hard | difficult
+ill | sick
+afraid | scared
+city | town
+luggage | baggage
+petrol | gas
+motorway | highway
+university | college
+really | very
+at weekend | on weekend
+too | as well
+goodbye | bye
+sofa | couch
+cooker | stove
+queue | line
+bigger | larger
+big | large
+
+## gender
+umoran = umorna
+zauzet = zauzeta
+gladan = gladna
+žedan = žedna
+sit = sita
+srećan = srećna
+tužan = tužna
+bolestan = bolesna
+nervozan = nervozna
+pospan = pospana
+ljut = ljuta
+besan = besna
+siguran = sigurna
+nesiguran = nesigurna
+zaljubljen = zaljubljena
+prehlađen = prehlađena
+opušten = opuštena
+razočaran = razočarana
+odmoran = odmorna
+rođen = rođena
+kriv = kriva
+dužan = dužna
+spreman = spremna
+zadovoljan = zadovoljna
+raspoložen = raspoložena
+ubeđen = ubeđena
+zahvalan = zahvalna
+bogat = bogata
+mlad = mlada
+mali = mala
+star = stara
+stariji = starija
+nevin = nevina
+iskren = iskrena
+duhovit = duhovita
+lenj = lenja
+lud = luda
+zabrinut = zabrinuta
+ponosan = ponosna
+strpljiv = strpljiva
+trezan = trezna
+uspešan = uspešna
+utučen = utučena
+živčan = živčana
+ironičan = ironična
+popustljiv = popustljiva
+rasejan = rasejana
+trapav = trapava
+punačak = punačka
+bezobziran = bezobzirna
+sam sam = sama sam
+najbolji = najbolja
+prvi = prva
+poslednji = poslednja
+student = studentkinja
+Italijan = Italijanka
+stranac = strankinja
+srećnik = srećnica
+programer = programerka
+podstanar = podstanarka
+
+## imperatives
+čekaj sačekaj dodaj daj pošalji javi idi skreni nastavi pređi uzmi probaj sedi zatvori otvori ugasi upali isključi uključi
+pozovi zovi reci pitaj pomozi donesi ponesi odnesi iznesi dođi uđi izađi siđi prođi svrati jedi pij pazi stavi sipaj promešaj skini
+obuci obuj izuj stani ulazi vozi pokušaj ponovi pričaj govori slušaj pogledaj vidi pozdravi zagrli oprosti veruj proveri pritisni
+prevedi ispravi pročitaj snimi okači podeli kopiraj ukucaj popuni potpiši prenesi vrati kupi kuvaj spavaj odmori zamisli dozvoli
+smiri oporavi ustani požuri pokaži objasni otkrij pozajmi pozvoni parkiraj ostavi ostani uspori zaustavi zavrni zgrabi iseci
+otkopčaj podseti poželi pretraži prosledi razmeni razmisli strpi uporedi uskoči veži vrati izaberi izračunaj instaliraj
+
+## sentences
+Hi! = Dobar dan
+Goodbye! (polite) = Prijatno
+See you tomorrow! = Do sutra
+Una is fine. = Una je u redu
+I'm not well. = Nisam dobro | Nije mi dobro | Ne osećam se dobro
+Nothing special. = Ništa naročito
+My name is Alberto. = Zovem se Alberto | Ja se zovem Alberto | Ime mi je Alberto | Ja sam Alberto
+Hi! I'm Alberto. = Zdravo! Zovem se Alberto
+What's your name? = Kako ti je ime | Kako je tvoje ime
+Excuse me, please. = Izvinite
+Yes, of course. = Da, svakako | Naravno
+Sorry! – No problem. = Izvini! Nije problem
+Sure, of course. = Naravno, može | Može, svakako | Naravno
+Slowly, not fast! = Sporo, ne brzo
+Once more, please. = Još jedanput, molim te | Ponovi, molim te
+How do you say it in English? = Kako se to kaže na engleskom | Kako to kažeš na engleskom | Kako se kaže to na engleskom
+What does it mean? = Šta to znači
+I don't understand, say it again, please. = Ne razumem, reci opet, molim te | Ne razumem, kaži ponovo, molim te
+That's a photo. = To je fotografija | Ono je slika
+Is this your photo? = Da li je ovo tvoja fotografija
+Who is this woman? = Ko je ova gospođa
+Who is that guy? = Ko je onaj momak | Ko je taj tip
+I live in town. = Živim u centru grada
+I don't live in the country. = Ne živim u selu
+Your Serbian is excellent! = Tvoj srpski je super | Odlično govoriš srpski | Super govoriš srpski
+Talk to me in Serbian, please. = Govori sa mnom na srpskom, molim te | Pričaj sa mnom srpski, molim te | Govori sa mnom srpski, molim te
+I'm not working now. = Ne radim trenutno
+I'm writing something. = Nešto pišem
+Do you like the university? = Da li ti se sviđa univerzitet | Da li voliš fakultet | Da li voliš univerzitet | Sviđa ti se faks | Sviđa li ti se fakultet
+She's a teacher. = Ona je učiteljica | Ona je profesorka
+Because I'm learning Serbian. = Jer učim srpski
+Una has a grandma in the country. = Una ima babu u selu
+My uncle is a programmer. = Moj ujak je programer | Moj teča je programer
+I'm forty. = Ja imam četrdeset | Meni je četrdeset godina
+Grandma is old, but she's great. = Baba je stara, ali je odlična | Baba je stara, ali je sjajna
+Our family is big. = Imamo veliku porodicu
+A beautiful house and a nice flat. = Lepa kuća i lepi stan
+I love Belgrade. = Obožavam Beograd
+Can I have a juice? = Mogu li da dobijem sok | Mogu li da dobijem jedan sok | Može sok | Mogu li dobiti sok | Dajte mi sok | Dajte mi jedan sok
+Sparkling water for me. = Kisela voda za mene | Za mene kiselu vodu | Za mene gaziranu vodu | Za mene gazirana voda
+Without milk, thanks. = Hvala, bez mleka
+I want a beer. = Hoću pivo | Želim pivo | Želim jedno pivo
+Another coffee, please. = Još jedna kafa, molim | Može još jedna kafa, molim
+I'll have a Turkish coffee, and Una a tea. = Ja ću tursku kafu, a Una čaj | Ja ću crnu kafu, a Una čaj
+Here you are, a thousand. = Izvolite, hiljada
+How much is that? = Koliko to košta | Koliko košta | Koliko košta to
+I only have a thousand dinars. = Samo hiljadu dinara imam
+Do you have money? = Da li imaš novca | Imaš li novca | Imaš li para | Da li imaš para
+The beer costs two hundred and fifty dinars. = Pivo je dvesta pedeset dinara
+Can we pay, please? = Možemo li platiti, molim | Možemo li da platimo račun, molim | Da platimo, molim
+I'm paying in cash. = Plaćam kešom | Plaćam u gotovini | Plaćam u kešu | Plaćam keš
+We're paying separately. = Plaćamo posebno | Plaćamo zasebno
+Thanks, next time it's my treat. = Hvala, sledeći put ja plaćam | Hvala, sledeći put častim ja
+Keep the change, thanks. = Kusur je vaš, hvala | Zadrži kusur, hvala
+The bill, please. Can we pay by card? = Račun, molim. Može li karticom | Račun, molim. Može karticom | Račun, molim. Možemo li platiti karticom
+What's this? Soup? = Šta je ovo? Čorba
+I'll have a salad and bread. = Uzeću salatu i hleb | Za mene salata i hleb
+What are you going to eat? = Šta ćeš jesti | Šta ćeš da pojedeš
+Thanks, everything was excellent. = Hvala, sve je bilo super | Hvala, bilo je odlično
+Fish with potatoes, please. = Ribu sa krompirom, molim
+I'll have fish with rice. = Uzeću ribu sa pirinčem | Ja ću ribu i pirinač
+I'll have a burek with cheese. = Uzeću burek sa sirom
+I love sarma. = Obožavam sarmu
+Can I have a bit more kajmak? = Može li još malo kajmaka | Mogu li da dobijem još malo kajmaka | Može još kajmaka
+It's sour. = To je kiselo | Ovo je kiselo
+It's spicy, but it's tasty. = Ljuto je, ali ukusno | Ljuto je, ali ukusno je | Pikantno je, ali je ukusno
+Do you have tomatoes? = Imate li paradajza
+Some ham, please. = Malo šunke, molim | Šunku, molim | Dajte mi malo šunke, molim
+Bread? There is some! = Hleb? Ima ga | Hleba? Ima
+No need, that's all. = Ne treba, to je to
+Give me an apple, please. = Daj mi jednu jabuku, molim te
+Give me apples and bananas. = Dajte mi jabuka i banana
+I'm starving! = Umirem od gladi | Crkavam od gladi | Mnogo sam gladan | Baš sam gladan
+Thanks, I'm really full. = Hvala, baš sam sit | Hvala, sit sam stvarno | Hvala, mnogo sam sit
+Lunch is at two. = Ručak je u dva sata | Ručak je u dva popodne
+Let's have lunch. = Hajdemo na ručak | Idemo na ručak | Hajde na ručak | Ručajmo
+For a snack I eat fruit. = Jedem voće za užinu | Za užinu jedem voće
+Let's eat, I'm hungry. = Hajde da jedemo, gladan sam | Jedimo, gladan sam | Idemo da jedemo, gladan sam
+It's one o'clock. = Jedan je sat | Jedan sat je | Sad je jedan | Jedan je
+Dinner is at half past seven. = Večera je u sedam i trideset | Večera je u sedam i po | Večera je u pola osam
+A quarter to eight. = Petnaest do osam | Sedam i četrdeset pet
+Breakfast is at eight. = Doručak je u osam sati
+I'm in a hurry, sorry! = Žurim, izvinite | Žuri mi se, izvini | U žurbi sam, izvini
+It's half past six. = Pola sedam je | Sad je šest i trideset | Šest i trideset je | Sad je šest i po
+I study Serbian every day. = Svakog dana učim srpski | Učim srpski svaki dan
+What are you doing this weekend? = Šta radiš za vikend | Šta radiš ovaj vikend
+Next week I work from Monday to Friday. = Sledeće sedmice radim od ponedeljka do petka | Iduće nedelje radim od ponedeljka do petka
+Are you free on Sunday? = Jesi li slobodan u nedelju | Da li si slobodna u nedelju
+Let's go to the theatre. = Idemo u pozorište | Hajdemo u pozorište | Hajde u pozorište | Idimo u pozorište
+How about Friday at nine? = Šta kažeš na petak u devet | A petak u devet | A u petak u devet | Može li u petak u devet | Može petak u devet
+Great plan! = Odličan plan | Sjajan plan | Dobar plan
+Another time works. = Može i drugi put | Može neki drugi put
+Let's go to the cinema on Saturday. = Idemo u bioskop u subotu | Hajdemo u bioskop u subotu | Hajde u bioskop u subotu | Idimo u bioskop u subotu
+What do you like? = Šta voliš | Šta se tebi sviđa
+I hate it when I'm late! = Mrzim da kasnim | Ne volim kad kasnim
+Most of all I like coffee. = Najviše mi se sviđa kafa | Kafu najviše volim
+Do you like the film? = Da li ti se sviđa film | Sviđa li ti se film
+I don't like it either. = Ne sviđa se ni meni | Meni se isto ne sviđa
+I love Belgrade, but I prefer Italy. = Volim Beograd, ali mi je Italija draža | Volim Beograd, ali Italiju volim više
+I want to go home. = Želim da idem kući | Hoću kući | Želim ići kući | Hoću ići kući
+I want to try kajmak! = Hoću da probam kajmak | Želim probati kajmak
+I don't need anything. = Ne treba mi ništa
+I need to study Serbian. = Moram da učim srpski | Treba učiti srpski | Moram učiti srpski
+I'd rather be at home. = Više volim da budem kod kuće | Radije bih bio kod kuće | Radije bih bila kod kuće
+As you like, darling. = Kako želiš, ljubavi | Kako ti želiš, dragi | Kako hoćeš, draga | Kako hoćeš, dušo
+I want to learn Serbian fast. = Želim da naučim srpski brzo | Želim brzo da naučim srpski | Hoću brzo da naučim srpski
+Shall we go out on Saturday? = Hoćemo li da izađemo u subotu | Da izađemo u subotu | Hajde da izađemo u subotu | Hoćemo da izađemo u subotu | Hoćemo li izaći u subotu
+Sometimes we go out on Fridays. = Nekad izlazimo petkom | Ponekad petkom izlazimo
+Does Tara swim? No, she plays football. = Da li Tara pliva? Ne, ona igra fudbal
+What's up, Ana? = Šta ima novo, Ana | Šta se radi, Ana | Kako je, Ana
+I'm coming right away! = Dolazim odmah | Odmah stižem | Evo me odmah
+Let me know. = Javi | Obavesti me | Reci mi
+Oh no, where's my mobile? = O ne, gde je moj mobilni | Joj, gde je moj mobilni | Jao, gde mi je mobilni
+Send me a message when you're arriving. = Pošalji mi poruku kad dolaziš | Pošalji mi poruku kad stigneš | Piši mi kad stižeš
+Go straight on, then turn right. = Idi pravo, onda skreni desno | Idi pravo, pa desno | Idi pravo, zatim skreni desno | Samo pravo, pa skreni desno
+Shall we walk? = Hoćemo li peške | Hoćemo peške | Idemo li peške | Da idemo peške
+The bakery is next to the bank. = Pekara je do banke | Pekara je kraj banke | Pekara je odmah pored banke
+Opposite there's a bank. = Preko puta ima banka
+Turn right, then left. = Skreni desno, onda levo | Skrenite desno, zatim levo | Desno, pa levo
+I'm going into town, I'll be back at eight. = Idem u grad, vratiću se u osam | Idem do grada, vraćam se u osam
+Where's the stop? = Gde je autobuska stanica
+Taxi, please. To the centre. = Taksi, molim. U centar
+The car is behind the building. = Auto je iza zgrade
+I walk to work. = Na posao idem peške | Pešačim do posla | Idem na posao peške | Hodam do posla
+I'm getting off here. = Izlazim ovde | Ovde silazim
+The car is in the centre. = Kola su u centru
+Shall we go by tram or on foot? = Hoćemo li tramvajem ili peške | Da idemo tramvajem ili peške
+Do you have a balcony? = Imaš balkon | Imaš li balkon
+No problem. = Nije problem | Bez problema
+My neighbourhood is quiet. = Moj komšiluk je miran | Moj kraj je tih | Kraj mi je miran | Moje susedstvo je mirno
+My neighbour is nice. = Moj komšija je dobar | Moja komšinica je fina | Komšija mi je fin | Moj komšija je ljubazan
+The flat has a balcony and two rooms. = Stan ima balkon i dve sobe
+Who's in the bathroom? = Ko je u toaletu | Ko je u WC-u
+The cooker is in the kitchen. = Šporet je u kujni
+Where's the remote? = Gde je daljinac | Gde je daljinski upravljač
+Turn off the TV, please. = Isključi televizor, molim te
+I'm doing the dishes. = Perem sudove | Perem suđe
+Is it dark in the flat? = Da li je mračno u stanu | Da li je mrak u stanu
+Which colour? Grey or green? = Koju boju? Sivu ili zelenu | Koje boje? Siva ili zelena
+What size is this? = Koja je veličina ovo | Koja je to veličina | Koje je ovo veličine | Koji je ovo broj
+Can I try on the black T-shirt? = Mogu li probati crnu majicu | Mogu li da probam ovu crnu majicu
+It looks great on you, darling. = Super ti stoji, ljubavi | Odlično izgleda na tebi, ljubavi | Odlično ti stoji, dušo
+I'll take this, thanks. = Uzimam ovo, hvala | Uzeću ovu, hvala | Ja ću ovo, hvala
+I get up at six. = Budim se u šest | Ustajem u šest sati
+After work I go home. = Posle posla odlazim kući
+I'm tired, I'm going to bed. = Umoran sam, idem u krevet | Umoran sam, idem da spavam | Umoran sam, idem da legnem | Umoran sam, idem na spavanje
+Then I get ready. = Posle se spremam | Zatim se spremam
+Una cooks, I do the dishes. = Una kuva, ja perem suđe | Una kuva, a ja perem sudove
+We need to buy bread. = Moramo da kupimo hleb | Treba kupiti hleb | Moramo kupiti hleb
+I take out the rubbish. = Iznosim smeće | Bacam smeće | Iznosim đubre | Bacam đubre
+The flat is a mess. = Stan je u haosu | Stan je neuredan | U stanu je haos | U stanu je nered
+We need to wash the dishes too. = Treba da operemo i suđe | Moramo da operemo i sudove | Moramo da operemo i suđe
+The car is new. = Kola su nova
+The job is interesting. = Posao je interesantan
+What's your job like? = Kakav ti je posao
+Serbian is very interesting. = Srpski je jako zanimljiv | Srpski je veoma interesantan
+My computer is old. = Kompjuter mi je star
+Marko is short. = Marko nije visok
+She has blue eyes. = Ona ima plave oči | Oči su joj plave
+You look great! = Super izgledaš | Sjajno izgledaš
+The waiter is kind. = Konobar je fin
+Jelena is really clever. = Jelena je baš pametna | Jelena je stvarno pametna
+Una looks like her dad. = Una liči na oca | Una liči na svog tatu
+She has blonde hair and blue eyes. = Ona ima plavu kosu i plave oči
+How many degrees is it? = Koliko ima stepeni | Koliko stepeni ima | Kolika je temperatura
+What's the weather like in Italy? = Kakvo vreme je u Italiji
+In winter it's cold, and in summer hot. = Zimi je hladno, a leti toplo | Zimi je hladno, a leti je vruće
+I'm really happy today. = Danas sam stvarno srećan | Danas sam baš srećan
+Are you sleepy? = Spava ti se | Da li ti se spava | Jesi li pospan
+What's wrong? = U čemu je problem | Šta nije u redu | Šta je | Šta je bilo
+Una is on edge today. = Una je napeta danas | Una je nervozna danas
+I feel great! = Osećam se super | Osećam se sjajno | Super se osećam | Odlično sam
+Don't worry, everything will be fine. = Ne brini se, sve će biti dobro | Ne brini, sve će biti okej | Ne brini, biće sve u redu | Ne brini, biće sve dobro
+I'm ill, I'm going to bed. = Bolestan sam, idem u krevet | Bolestan sam, idem da legnem | Bolestan sam, idem da spavam
+Welcome to our place! = Dobro došao kod nas | Dobro došla kod nas | Dobro nam došli
+The flowers are for my aunt. = Cveće je za moju tetku
+Shall I take my shoes off? Sure. = Da skinem cipele? Može | Da li da se izujem? Može | Da se izujem? Naravno
+You have a lovely flat! = Imaš lep stan | Imate lep stan | Lep ti je stan | Imate divan stan
+I love Serbian coffee. = Volim tursku kafu | Volim srpsku kafu
+Could I have a little more? = Mogu li još malo | Može li još malo | Mogu li da dobijem još malo
+Thanks, I've had enough. = Hvala, dovoljno mi je | Hvala, dosta je
+You're a great cook, auntie! = Super kuvate, tetka | Odlično kuvaš, tetka | Vi odlično kuvate, tetka
+Cheers, uncle! = Živeli, teča | Živeo, teča
+It was lovely, thanks. = Bilo je divno, hvala | Bilo je super, hvala
+Thanks for everything, it was lovely. = Hvala za sve, bilo je lepo | Hvala na svemu, bilo je divno
+Come to our place next week. = Dođi kod nas sledeće nedelje | Dođite kod nas sledeće sedmice | Dođite nam sledeće nedelje
+Have some more! Thank you, I'm full. = Uzmite još! Hvala, dosta mi je
+See you soon, kids! = Vidimo se brzo, deco | Do skorog viđenja, deco
+I worked until seven. = Radio sam do sedam sati
+We walked around town. = Šetali smo gradom | Šetali smo se po gradu | Prošetali smo gradom
+What did you do at the weekend? = Šta si radio preko vikenda | Šta si radila za vikend
+I had a hard day. = Imao sam naporan dan | Dan mi je bio težak
+There were lots of people at the party. = Na žurci je bilo mnogo ljudi | Bilo je dosta ljudi na žurci
+We had an excellent weekend. = Vikend nam je bio odličan | Imali smo super vikend
+I came late. = Kasno sam došao | Zakasnio sam
+What did you eat for lunch? = Šta si ručao | Šta si ručala | Šta si jeo za ručkom
+I wanted to cook, but I couldn't. = Želeo sam da kuvam, ali nisam mogao | Želela sam da kuvam, ali nisam mogla
+I went home at ten. = Išao sam kući u deset
+Did you send the email? = Da li si poslao imejl | Jesi li poslala mejl
+I didn't get round to it. = Nisam uspeo | Nisam uspela | Nisam stigla
+I've just had lunch. = Baš sam ručao | Tek sam ručao | Sad sam ručao | Upravo sam ručala
+Have you finished? = Jesi li gotov | Jesi li gotova
+I saw a good film recently. = Skoro sam gledao dobar film | Nedavno sam gledao dobar film | Nedavno sam gledala dobar film
+When I was little, I lived by the sea. = Kad sam bio mali, živeo sam pored mora | Kad sam bio dete, živeo sam na moru
+We met three years ago. = Upoznali smo se pre tri godine | Sreli smo se pre tri godine
+I fell in love straight away. = Odmah sam se zaljubio | Odmah sam se zaljubila
+I liked Una. = Una mi se svidela | Dopala mi se Una | Una mi se dopala
+First there was a party. = Prvo je bila zabava | Najpre je bila žurka
+How long have you been together? = Koliko dugo ste zajedno | Koliko ste već zajedno | Otkad ste zajedno
+What happened yesterday? = Šta je bilo juče | Šta se dogodilo juče
+I broke a glass. = Polomio sam čašu | Slomio sam čašu | Razbila sam čašu
+Luckily, I didn't fall. = Na sreću, nisam pao | Srećom, nisam pala
+What happened? Did you fall? = Šta se desilo? Jesi li pao | Šta se desilo? Da li si pao | Šta je bilo? Jesi li pao | Šta se dogodilo? Pao si
+Did you get everything done? = Jesi li sve uradio | Jesi li sve uradila | Jesi li sve završio | Jesi li sve završila | Jesi li sve stigao da uradiš
+A kilo of potatoes, please. = Kilo krompira, molim | Dajte mi kilogram krompira | Kilogram krompira, molim
+Half a kilo of tomatoes. = Pola kila paradajza | Pola kilograma paradajza
+Do you want a bit of water? = Da li želiš malo vode | Hoćeš li malo vode | Želiš malo vode
+Are the strawberries local? = Da li su jagode domaće | Jesu li jagode domaće
+Is there no coffee? = Zar nema kafe | Nema li kafe
+I never have time! = Nemam nikad vremena | Nikad nemam vreme
+Nobody came. = Nije došao niko | Niko se nije pojavio
+It's Sunday, nothing's open. = Nedelja je, ništa nije otvoreno | Nedelja je, sve je zatvoreno
+I'm not going anywhere. = Nigde ne idem | Nikud ne idem | Ne idem nikud
+No way I'm going! = Nema teorije da idem | Ne idem ni slučajno
+How far is it from the flat to the centre? = Koliko je daleko od stana do centra | Koliko je od stana do centra | Koliko je daleko centar od stana
+I left the house early. = Izašao sam rano iz kuće | Rano sam izašao iz kuće | Otišao sam rano od kuće
+Come around seven. = Dođi oko sedam sati
+Instead, let's go to the park. = Umesto toga, hajde da idemo u park | Umesto toga, idemo do parka | Umesto toga, hajdemo u park
+I can't do without coffee! = Ne mogu ja bez kafe | Ne mogu da živim bez kafe
+Whose charger is this? = Čiji je ovaj punjač | Čiji je to punjač
+Where's Marko's phone? = Gde je telefon od Marka | Gde je Markov mobilni
+This is my brother's car. = Ovo su kola mog brata | Ovo je bratov auto | Ovo je auto od mog brata
+You're our son-in-law! = Ti si nam zet
+Two beers, please. = Dva piva, molim vas | Može dva piva, molim
+I have a couple of minutes. = Imam nekoliko minuta | Imam dva-tri minuta | Imam koji minut
+Do you have a table for two? = Imate li sto za dvoje | Imate li sto za dva
+Once a week we go to granny's. = Jednom sedmično idemo kod babe | Jednom nedeljno idemo kod bake
+This is a present for Una. = Ovo je dar za Unu
+Do you have it in another colour? = Imate li ovo u drugoj boji | Imate li to u drugoj boji | Imate li u nekoj drugoj boji
+Where's the till? = Gde je blagajna
+Can I return the scarf? = Mogu li vratiti šal
+It's a birthday present. = To je rođendanski poklon | Ovo je poklon za rođendan
+It's busy in the shopping centre. = Gužva je u tržnom centru | U tržnom centru je velika gužva
+There were thirty guests. = Trideset gostiju je bilo | Bilo je tridesetoro gostiju
+I work eight hours a day. = Radim osam sati na dan
+There's enough for everyone. = Ima dosta za sve | Ima za sve
+Ten people were there. = Tamo je bilo deset ljudi | Bilo je deset ljudi tamo
+There are too many things in the house. = U kući ima previše stvari | Previše je stvari u kući
+I'll watch the match. = Gledaću utakmicu | Ja ću da gledam utakmicu
+What will you do at the weekend? = Šta ćeš raditi za vikend | Šta ćeš da radiš za vikend
+I'll cook, and you'll do the dishes. = Ja ću kuvati, a ti ćeš prati sudove | Ja ću kuvati, a ti ćeš prati suđe | Ja ću da kuvam, a ti ćeš da pereš suđe
+Tomorrow I won't be able to come. = Neću moći da dođem sutra | Sutra neću moći doći
+Will you cook tonight? = Hoćeš li da kuvaš večeras | Da li ćeš kuvati večeras | Da li ćeš da kuvaš večeras
+We'll go into town after dinner. = Posle večere idemo u grad | Posle večere ćemo ići u grad | Posle večere ćemo u grad | Idemo u grad posle večere
+I'll sleep until noon! = Ja ću da spavam do podne
+I'll definitely come! = Sigurno ću doći | Sigurno dolazim | Dolazim sigurno
+I'll make ćevapi, I promise. = Napraviću ćevape, obećavam | Praviću ćevape, obećavam | Spremiću ćevape, obećavam
+We'll see what happens. = Videćemo šta će se desiti | Videćemo šta će da bude
+We're going to the beach. = Idemo do plaže
+Luka will stay ten days. = Luka ostaje deset dana | Luka će da ostane deset dana
+The suitcase is full! = Pun je kofer
+Let's go for a swim! = Hajde da se kupamo | Hajdemo na kupanje | Idemo na kupanje | Idemo da plivamo | Hajde da plivamo
+I need sun cream. = Potrebna mi je krema za sunčanje
+We're going to Greece by car. = Idemo kolima u Grčku
+If it's not nice, we'll go to the cinema. = Ako ne bude lepo, ići ćemo u bioskop | Ako ne bude lepo vreme, idemo u bioskop
+If you want, let's go tomorrow. = Ako hoćeš, hajde da idemo sutra | Ako želiš, idemo sutra | Ako hoćeš, idemo sutra
+If you're in town, let me know. = Ako budeš u gradu, javi mi | Ako si u gradu, javi se | Ako si u gradu, javi mi
+When you get home, call me. = Kad dođeš kući, zovi me | Kad stigneš kući, pozovi me | Kad dođeš kući, pozovi me | Kad stigneš kući, nazovi me
+Otherwise, everything's fine. = Inače, sve je okej | Inače, sve je dobro
+It all depends on Una. = Sve je do Une
+If you want, let's go for a walk. = Ako hoćeš, hajde da prošetamo | Ako želiš, idemo u šetnju | Ako hoćeš, hajdemo u šetnju | Ako hoćeš, idemo da prošetamo
+Come at eight! = Dođi u osam sati
+I'll gladly come. = Doći ću sa zadovoljstvom | Doći ću rado
+I already have plans for Saturday. = Već imam planove u subotu | Imam već planove za subotu
+Sorry, I'm cancelling. I don't feel well. = Izvini, otkazujem. Ne osećam se dobro | Izvini, moram da otkažem. Nije mi dobro
+Another time is fine, don't worry. = Može neki drugi put, ne brini | Može i drugi put, ne brini
+Just bring beer! = Samo donesi pivo | Donesi samo piva
+Thanks for the invitation! = Hvala za poziv | Hvala ti na pozivu
+What heat! = Koja vrućina | Uh, kakva vrućina
+What's the forecast for the weekend? = Kakva je vremenska prognoza za vikend | Kakva je prognoza vremena za vikend
+If it's nice, we'll go to the mountains. = Ako bude lepo, ići ćemo na planinu | Ako bude lepo vreme, idemo na planinu
+Give Granny a glass of water. = Daj babi jednu čašu vode
+I gave Lidija a scarf. = Dao sam Lidiji šal | Dala sam Lidiji šal
+Tell Dad we're late. = Kaži tati da kasnimo | Reci tati da ćemo zakasniti
+Help Dad in the kitchen. = Pomozi tati u kujni
+Happy birthday and all the best! = Srećan rođendan i svako dobro | Sve najbolje i srećan rođendan
+What shall I buy her? = Šta joj da kupim | Šta ću da joj kupim
+Tell us what happened. = Kaži nam šta se desilo | Reci nam šta je bilo | Reci nam šta se dogodilo
+She needs a new jacket. = Potrebna joj je nova jakna | Njoj treba nova jakna
+It's important to me. = To mi je važno | To mi je bitno | Bitno mi je | Meni je važno
+You're cold? I'm not. = Tebi je hladno? Meni nije | Hladno ti je? Meni nije
+Tell him I'm late. = Kaži mu da kasnim
+On what date are you coming? = Kog datuma stižeš | Kojeg datuma dolaziš | Kog dana dolaziš
+Happy anniversary, darling! = Srećna godišnjica, dušo | Srećna nam godišnjica, ljubavi
+For New Year we're going into town. = Idemo u grad za Novu godinu | Za Novu godinu idemo u centar
+I'm going for a beer with a friend. = Idem sa prijateljem na pivo | Idem na pivo sa drugom | Idem na pivce sa prijateljem
+Do you want to go with us? = Hoćeš sa nama | Hoćeš li sa nama | Želiš li da ideš sa nama | Da li želiš da ideš sa nama | Hoćeš li ići sa nama | Hoćeš li da pođeš sa nama
+Kids, to the table! = Deco, ajde za sto | Deco, svi za sto
+Who were you with yesterday? = Sa kim si juče bio | Sa kim si bila juče | S kim si juče bila
+I talked to my boss. = Razgovarao sam sa šefom | Pričao sam sa svojim šefom | Govorio sam sa šefom | Razgovarala sam sa šefom
+What's your brother into? = Čime se tvoj brat bavi | Šta voli tvoj brat | Šta zanima tvog brata
+I run every morning. = Svako jutro trčim | Svakog jutra trčim | Trčim svakog jutra
+Tara is into music. = Taru zanima muzika | Tara voli muziku
+I'm not interested in football. = Fudbal me ne zanima | Ne interesuje me fudbal | Nisam zainteresovan za fudbal
+We won! = Mi smo pobedili
+We're going hiking on Sunday. = U nedelju idemo na planinarenje | U nedelju idemo da planinarimo
+Hi, bro! = Zdravo, brate | Ćao, burazeru | E, brate
+Sorry, who's calling? = Izvinite, ko je to | Izvinite, ko je | Izvinite, ko je na vezi
+Call me after work. = Nazovi me posle posla | Zovi me posle posla
+My battery's dead, I'll call you. = Crkla mi je baterija, zvaću te | Prazna mi je baterija, pozvaću te | Prazna mi je baterija, nazvaću te | Ispraznila mi se baterija, zvaću te
+They're our kumovi. = Oni su naši kumovi | To su naši kumovi
+Vesna is the neighbour upstairs. = Vesna je komšinica iznad nas | Vesna je komšinica sa gornjeg sprata
+I'm going for a beer with colleagues. = Idem sa kolegama na pivo
+My sister-in-law plays the guitar. = Moja snaja svira gitaru | Moja snajka svira gitaru | Moja zaova svira gitaru
+The kum is coming with his wife. = Kum dolazi sa ženom | Kum dolazi sa suprugom
+We have to buy bread. = Moramo kupiti hleb | Treba da kupimo hleb
+We can walk. = Možemo peške | Možemo ići peške | Možemo da prošetamo
+You should call Mum. = Treba zvati mamu | Trebalo bi da zoveš mamu | Treba da pozoveš mamu | Trebalo bi da pozoveš mamu
+Is it allowed? = Da li je to dozvoljeno | Je l' može | Da li se sme
+Can you play the guitar? = Znaš li da sviraš gitaru | Umeš li svirati gitaru | Da li znaš da sviraš gitaru | Sviraš li gitaru
+We don't have to go. = Ne moramo ići
+I have to study Serbian every day. = Moram svaki dan da učim srpski | Svaki dan moram da učim srpski
+May I sit down? = Smem li da sednem | Mogu li sesti | Mogu da sednem
+May I close the window? = Smem li da zatvorim prozor | Mogu li zatvoriti prozor
+May I switch off the air conditioning? = Smem li da isključim klimu | Mogu li da ugasim klimu | Mogu li isključiti klimu
+Could you lend me a pen? = Možeš li da mi pozajmiš olovku | Da li bi mogla da mi pozajmiš olovku | Možeš li mi pozajmiti olovku | Hoćeš li da mi pozajmiš olovku | Bi li mogao da mi pozajmiš olovku
+I have a favour to ask you. = Imam molbu za tebe | Imam jednu molbu | Moram da te zamolim za uslugu | Treba mi usluga od tebe
+I owe you a beer! = Dugujem ti pivo | Dužan sam ti jedno pivo
+May I close the door? = Smem li da zatvorim vrata | Mogu li zatvoriti vrata
+Wait a moment, please. = Sačekajte malo, molim vas | Sačekajte trenutak, molim vas | Čekajte trenutak, molim vas | Samo trenutak, molim vas
+Keep going straight. = Samo pravo | Nastavi samo pravo | Idi pravo | Samo nastavi pravo
+Let's go into town! = Idemo u grad | Hajde da idemo u grad | Hajdemo u grad | Hajde u grad
+My building is the second on the left. = Moja zgrada je druga sa leve strane | Moja zgrada je druga na levoj strani
+Cross the street and go straight on. = Pređite ulicu i nastavite pravo | Pređite preko ulice i idite pravo
+Cross the street, sir. = Pređite preko ulice, gospodine
+Wait for me at the station. = Sačekaj me na stanici | Čekaj me kod stanice
+Don't forget the keys! = Nemoj da zaboraviš ključ
+Come on, come with us! = Hajde, pođi sa nama | Hajde, idemo zajedno
+Take your shoes off, please. = Izuj se, molim te | Izujte se, molim vas | Izuj cipele, molim te
+Mind the stairs! = Pazi stepenice | Čuvaj se stepenica
+Give me some water, please. = Daj mi vode, molim te | Daj mi malo vode, molim te
+Mix everything. = Izmešaj sve | Sve pomešaj | Pomešaj sve
+Pour a little water into the pot. = Sipaj malo vode u lonac | Naspi malo vode u šerpu | Stavi malo vode u šerpu
+Let it cook for an hour. = Neka se kuva jedan sat | Neka se kuva sat | Neka se krčka sat vremena
+Add a little salt and pepper. = Stavi malo soli i bibera | Dodaj malo soli i malo bibera
+Lidija taught me to make sarma. = Lidija me je naučila da spremam sarmu | Lidija me je naučila kako da pravim sarmu | Lidija me je naučila kako se pravi sarma | Lidija me je naučila praviti sarmu
+My knee hurts. = Koleno me boli
+I have toothache, I have to go to the dentist. = Boli me zub, moram da idem kod zubara | Boli me zub, moram ići kod zubara | Boli me zub, moram da idem zubaru
+I'm coughing and I have a sore throat. = Kašljem i grlo me boli
+I'll make you tea with honey and lemon. = Skuvaću ti čaj sa medom i limunom | Pripremiću ti čaj sa medom i limunom
+My leg hurts, I fell. = Noga me boli, pao sam
+I have a stomach ache from the cake. = Boli me stomak od kolača | Stomak me boli od torte
+I need something for my head. = Treba mi nešto protiv glavobolje | Potrebno mi je nešto za glavu | Treba mi nešto za glavobolju
+I have an appointment at ten. = Imam zakazano u deset | Zakazano mi je u deset
+Two tablets a day, after meals. = Dve tablete na dan, posle jela | Dve pilule dnevno, posle jela | Dve tablete dnevno, posle obroka
+I have an allergy. = Alergičan sam | Alergična sam
+I need medicine for my head. = Potreban mi je lek za glavu | Treba mi lek protiv glavobolje | Treba mi lek za glavobolju
+Why are you furious? = Zbog čega si besan
+I'm disappointed about the match. = Razočaran sam utakmicom
+Why are you sad? = Zašto si tužan | Što si tužan
+Good night, sweetheart. = Laku noć, srce moje | Laku noć, dušo | Laku noć, ljubavi
+I miss Mum. = Mama mi nedostaje | Fali mi mama
+I miss your sarma. = Tvoja sarma mi nedostaje | Fali mi tvoja sarma
+Why are you angry? = Zašto si besna | Zašto se ljutiš | Što si ljuta
+Forgive me, please. = Izvini, molim te
+I didn't know, sorry. = Nisam znao, oprosti | Izvini, nisam znao
+You're right, it's my fault. = U pravu si, ja sam kriv | Imaš pravo, moja greška | U pravu si, moja greška | Imaš pravo, moja je krivica | U pravu si, moja je krivica
+Let's make up, darling. = Hajde da se mirimo, ljubavi | Pomirimo se, ljubavi | Hajde da se pomirimo, dušo
+I won't be late again, I promise. = Neću više zakasniti, obećavam | Neću opet kasniti, obećavam | Neću više da kasnim, obećavam | Neću opet zakasniti, obećavam
+I don't know him. = Ne znam ga | Njega ne poznajem
+We're waiting for you! = Čekamo te
+I'll see you to the station. = Pratiću te do stanice | Otpratiću te do stanice
+I'm trying, but it's hard. = Trudim se, ali je naporno | Pokušavam, ali je teško | Trudim se, ali teško je
+You're joking! = Zezaš me | Zezaš se | Zafrkavaš me | Ma šališ se
+I don't remember. = Ne sećam se toga | Ne pamtim
+I think it's a good film. = Mislim da je film dobar | Mislim da je to dobar film | Po meni, to je dobar film
+I hoped you'd come. = Nadao sam se da ćeš da dođeš | Nadala sam se da ćeš doći
+I hope you'll come on Saturday. = Nadam se da ćeš da dođeš u subotu | Nadam se da dolaziš u subotu
+I'm afraid it's raining. = Plašim se da pada kiša | Bojim se da kiša pada
+I'm glad you called. = Drago mi je da si zvao | Drago mi je što si zvala | Drago mi je što si se javio | Drago mi je što si se javila
+I have the impression he's late. = Čini mi se da kasni | Imam utisak da on kasni
+I have no money. = Nemam novca | Nemam novac | Nemam pare | Nemam love
+I've got no money. = Nemam novca | Nemam novac | Nemam pare | Nemam love
+The coffees here are good. = Kafe su ovde dobre | Kafa je ovde dobra | Ovde je kafa dobra
+The children are asleep. = Deca su zaspala | Deca su na spavanju
+Everyone's at the party. = Na žurci su svi | Svi su na zabavi
+Everyone brings something. = Svi donose nešto | Svako nosi nešto | Svako nešto donosi | Svi nešto donose
+Many people live in the centre. = Mnogo ljudi živi u centru
+Una is the only one who knows the recipe. = Samo Una zna recept | Jedino Una zna recept | Una jedina zna recept
+Nobody knows when they're coming. = Niko ne zna kad stižu | Niko ne zna kad oni dolaze
+Some friends can't come. = Neki prijatelji ne mogu doći | Neki drugari ne mogu da dođu
+Novi Sad is smaller than Belgrade. = Novi Sad je manji nego Beograd
+I feel better. = Bolje mi je | Bolje se osećam | Bolje sam
+Eat less, drink more water. = Manje jedi, pij više vode | Manje jedi, više pij vode
+In winter the day is shorter. = Zimi su dani kraći | Dan je kraći zimi
+I like sarma best. = Najviše mi se sviđa sarma | Sarmu najviše volim | Sarmu volim najviše
+My favourite city is Belgrade. = Moj omiljeni grad je Beograd | Beograd je moj omiljeni grad | Najdraži grad mi je Beograd
+I choose this one. = Biram ovaj | Biram ovo | Izabraću ovu
+It's best that we go now. = Najbolje je da krenemo sad | Najbolje da idemo sad | Bolje da idemo sad | Najbolje bi bilo da idemo sad
+Back home in Italy we eat pasta. = Kod nas u Italiji se jede testenina | Kod nas u Italiji jedemo pastu | U Italiji jedemo testeninu | Kod nas u Italiji se jede pasta
+Back home Mum also cooks too much. = Kod nas mama takođe kuva previše | Kod nas i mama kuva previše | I kod nas mama kuva previše | Kod nas mama isto previše kuva
+Back home driving is different. = Kod nas se vozi drugačije | Kod nas se drugačije vozi | Kod nas je vožnja različita
+There's a big difference between Belgrade and the village. = Velika je razlika između Beograda i sela | Ima velika razlika između Beograda i sela | Postoji velika razlika između Beograda i sela | Između Beograda i sela je velika razlika
+When is the boss coming back? = Kada se vraća šef | Kada šefica dolazi
+The meeting was boring. = Sastanak je bio smaranje | Bio je dosadan sastanak
+This task is hard. = Ovo je težak zadatak
+The boss is calling me to a meeting. = Zove me šef na sastanak
+Two tickets to Novi Sad. = Dve karte do Novog Sada | Dve karte za Novi Sad, molim
+When's the next departure? = Kada je sledeći autobus | Kada je sledeći voz | Kad polazi sledeći
+Where's platform three? = Gde je treći peron | Gde je peron broj tri
+It's half an hour late. = Kasni pola sata | Kasni trideset minuta
+Arrival is at noon. = Dolazak je u dvanaest | Dolazimo u podne | Stižemo u podne
+When does the last bus leave? = Kad ide poslednji autobus | Kad kreće poslednji autobus | U koliko sati polazi poslednji autobus | U koliko polazi poslednji autobus
+Do you have a free room for tonight? = Imate li slobodnu sobu večeras | Imate li sobu za večeras | Imate li slobodnih soba za večeras
+I have a booking. = Rezervisao sam | Rezervisala sam
+The air conditioning doesn't work, and it's hot. = Klima ne radi, a vrućina je | Klima ne radi, i vruće je
+What's worth seeing in Belgrade? = Šta vredi pogledati u Beogradu | Šta treba videti u Beogradu | Šta vredi da se vidi u Beogradu
+We're sitting on the riverbank. = Sedimo na obali reke | Sedimo kraj reke | Sedimo pored reke
+How much is a ticket? = Koliko je ulaznica | Koliko košta karta | Koliko je karta | Koliko košta ulaz
+Great photo! = Super slika | Odlična fotografija | Super fotka | Odlična fotka
+Definitely try the fish here. = Obavezno ovde probaj ribu | Moraš da probaš ribu ovde | Svakako probaj ribu ovde
+Novi Sad is gorgeous. = Novi Sad je prelep | Novi Sad je divan
+The church is next to the museum. = Crkva je do muzeja | Crkva je kraj muzeja
+We're late! = Kasnimo
+Can you help me, please? = Možete li mi pomoći, molim vas | Možeš li mi pomoći, molim te | Da li biste mogli da mi pomognete, molim vas
+I need a mechanic. = Potreban mi je mehaničar | Treba mi automehaničar | Treba mi majstor
+Everything's sorted! = Sve je sređeno | Sve je u redu | Rešeno je sve
+We have a problem with the car. = Imamo problem sa kolima
+I'm working in the garden with granny. = Radim u dvorištu sa babom
+These are granny's preserves. = Ovo je babina zimnica | To je babina zimnica
+Come again, kids! = Dođite opet, deco | Navratite nam opet, deco | Svratite opet, deco
+When I was young, there was no electricity. = Kad sam bila mlada, nije bilo struje | Kad sam bio mlad, nije bilo struje | U moje vreme nije bilo struje
+I got everything done. = Sve sam završio | Sve sam završila | Sve sam uradio | Završio sam sve
+I finish work at five. = Radim do pet | Završavam posao u pet
+I managed it! = Uspelo mi je | Uspela sam
+I got a message from Mum. = Stigla mi je poruka od mame | Dobio sam poruku od mame | Mama mi je poslala poruku
+I've signed the contract for the flat. = Potpisao sam ugovor o stanu
+I was just about to call you! = Upravo sam hteo da te zovem | Baš sam hteo da te zovem | Taman sam htela da te zovem | Taman sam hteo da te pozovem | Upravo sam hteo da te pozovem
+What did you get done today? = Šta si danas uradio | Šta si danas uradila | Šta si sve uradio danas | Šta si danas završio
+I'm always forgetting my keys. = Uvek zaboravljam ključeve | Stalno zaboravim ključeve
+I used to travel a lot. = Ranije sam mnogo putovao | Pre sam mnogo putovao | Nekad sam puno putovala
+Once I fell off my bike. = Jednom sam pao sa bicikle | Jednom sam pala sa bicikla
+Suddenly Marko turned up. = Odjednom se pojavio Marko | Odjednom je Marko došao | Odjednom se Marko pojavio
+The same every time! = Uvek isto | Svaki put je isto | Svaki put ista stvar
+This time I cooked. = Ovog puta sam ja kuvao | Ovaj put sam ja kuvao | Ovog puta sam kuvao ja | Ovaj put sam ja kuvala
+I used to drink lots of coffee. = Ranije sam pio mnogo kafe | Pre sam pio mnogo kafe | Pio sam mnogo kafe
+Do you want me to help you? = Hoćeš li da ti pomognem | Da li želiš da ti pomognem | Želiš da ti pomognem | Da ti pomognem
+Let me know when you arrive. = Javi mi kad stigneš | Javi se kad stigneš | Javi mi kad dođeš
+I'll do it right away. = Odmah ću to uraditi | Odmah ću da uradim to | Odmah ću to da uradim | Uradiću odmah
+I'll wait for you. = Sačekaću te | Ja ću te čekati | Ja ću te sačekati
+If I get there earlier, I'll let you know. = Ako dođem ranije, javiću ti | Ako stignem ranije, javiću se | Ako stignem ranije, javiću ti se
+I want to buy new trainers. = Želim da kupim nove patike | Hoću nove patike | Želim kupiti nove patike | Hoću kupiti nove patike
+Call me tomorrow. = Zovi me sutra | Nazovi me sutra | Javi mi se sutra
+Come in! = Uđi | Napred | Uđite | Izvolite | Izvoli
+Sit down, sit down! = Sedni, sedni | Sednite, sednite
+Stop! = Stoj | Prestani
+Take another slice. = Uzmi još parče | Uzmi još jednu krišku
+Where did you grow up? = Gde ste odrasli
+In summer we were at the seaside. = Letos smo bili na moru | Preko leta smo bili na moru | Na leto smo bili na moru
+We played ball. = Igrali smo se loptom | Igrali smo se lopte
+It used to be different. = Pre je bilo drugačije | Ranije je bilo drugačije | Bilo je drugačije pre
+I grew up in a small town. = Odrastao sam u gradiću | Rastao sam u malom gradu
+Where were you born? = Gde si se rodio | Gde si se rodila
+I graduated in economics. = Završio sam ekonomiju | Završila sam ekonomiju | Diplomirao sam na ekonomiji | Diplomirao sam na Ekonomskom fakultetu
+I got a job after university. = Našao sam posao posle fakulteta | Dobio sam posao posle fakulteta | Našla sam posao posle fakulteta
+In the end I moved. = Na kraju sam se odselio | Na kraju sam se preselila
+I quit. = Dala sam otkaz
+I was born in Italy. = Rodio sam se u Italiji | Rodila sam se u Italiji
+How do I get in? = Kako da uđem unutra | Kako se ulazi | Kako ću da uđem
+Go past the café. = Prođi kraj kafića | Prođi pokraj kafića | Prođi kafić
+Wait, I'm coming down! = Čekaj, silazim | Sačekaj, dolazim dole
+Drop in tomorrow! = Navrati sutra | Svrati sutra do mene
+It's warm inside. = Toplo je unutra
+Go outside! = Idi napolje | Izađi van
+I'm carrying a backpack. = Nosim ruksak
+I'll take the box downstairs. = Odneću dole kutiju | Odneću kutiju u prizemlje | Sneću kutiju
+I'll bring Una. = Dovodim Unu | Povešću Unu
+I'll pick you up. = Doći ću po tebe | Idem po tebe
+Bring me some water, please. = Donesi mi malo vode, molim te | Donesi mi vodu, molim te
+We've moved in! = Uselile smo se
+Put the picture on the wall. = Okači sliku na zid | Obesi sliku na zid
+Where shall I put the shelf? = Gde da postavim policu | Gde ću da stavim policu
+Drive slowly, please. = Vozi polako, molim te | Vozite polako, molim vas
+Where shall we park? = Gde da se parkiramo | Gde ćemo da parkiramo | Gde ćemo da se parkiramo | Gde ćemo parkirati
+We're out of petrol. = Nema više benzina | Ostali smo bez benzina | Nestalo nam je benzina | Nemamo više benzina
+I paid a fine. = Kaznu sam platio
+We drove all day. = Celog dana smo vozili | Vozili smo celog dana | Ceo dan smo se vozili | Vozili smo se ceo dan
+There's traffic on the motorway. = Gužva je na autoputu | Gužva je na auto-putu | Na autoputu je gužva
+I've got one suitcase. = Imam samo jedan kofer | Imam jedan kofer
+Where's my seat? = Gde je moje mesto | Gde mi je sedište | Gde mi je mesto
+Where's your passport? = Gde je tvoj pasoš
+I'll come and get you at the airport. = Doći ću da te pokupim na aerodromu | Pokupiću te na aerodromu | Doći ću po tebe na aerodromu | Dolazim po tebe na aerodrom | Pokupiću te sa aerodroma
+Our flight's been cancelled. = Otkazan nam je let | Let nam je otkazan | Otkazali su nam let
+I'm lost! = Zalutao sam | Zalutala sam | Izgubljen sam
+I can see a church. = Vidim crkvu | Vidim jednu crkvu
+Go straight to the end of the street. = Idi do kraja ulice pravo | Samo pravo do kraja ulice | Idi pravo do kraja ulice
+Ring the intercom. = Zvoni na interfon
+Take the second street on the left. = Skreni levo u drugu ulicu | Druga ulica levo | Idi drugom ulicom levo | Skreni u drugu levo
+I'd like a coffee. = Hteo bih kafu | Želeo bih jednu kafu | Htela bih kafu | Voleo bih jednu kafu | Volela bih kafu
+I'd like to pay. = Hteo bih da platim | Htela bih da platim | Voleo bih da platim | Želeo bih platiti
+I'd much rather stay at home. = Radije bih ostao kod kuće | Radije bih ostala kod kuće | Više bih voleo da ostanem kod kuće | Najradije bih da ostanem kod kuće
+Would you like a coffee? = Da li želiš kafu | Hoćeš li kafu | Hoćeš kafu | Želiš li kafu | Da li bi htela kafu | Da li bi hteo kafu | Da li bi kafu | Da li si za kafu
+I've got one wish. = Imam želju
+I dream of the sea. = Sanjam more
+We'd like to travel. = Hteli bismo da putujemo | Želeli bismo da putujemo
+Could you help me? = Možete li da mi pomognete | Možete li mi pomoći | Da li biste mi pomogli | Biste li mi pomogli | Da li bi mogao da mi pomogneš | Možeš li da mi pomogneš
+Sorry to bother you. = Izvinite na smetnji | Izvini što te uznemiravam | Izvinite što vas uznemiravam
+I've filled in the form. = Ispunio sam formular | Popunio sam obrazac | Popunila sam formular
+No, no problem. = Ne, nije problem
+Maybe another time. = Možda drugi put | Možda nekom drugom prilikom
+I'd be grateful. = Bio bih zahvalan | Bila bih zahvalna | Bila bih vam zahvalna | Bio bih ti zahvalan
+If I had time, I'd study. = Da imam vremena, učio bih | Ako bih imao vremena, učio bih | Kad bih imala vremena, učila bih
+If I were you, I'd go. = Da sam na tvom mestu, išao bih | Da sam na tvom mestu, ja bih išao | Na tvom mestu bih išao | Da sam ti, išao bih | Ja bih na tvom mestu išao
+I'd choose the sea. = Izabrao bih more | Birao bih more | Ja bih birao more
+What would you do? = Šta bi ti radio | Šta bi ti radila | Šta bi ti uradila
+If I won the lottery, I'd stop working. = Da dobijem na lotou, prestao bih da radim | Kad bih osvojio loto, prestao bih da radim | Da dobijem na lotou, ne bih više radio | Ako bih dobio na lotou, prestao bih da radim
+If I were rich, I'd travel. = Da sam bogat, putovao bih | Da sam bogata, putovala bih | Kad bih bila bogata, putovala bih
+I've come to see you. = Došao sam da te posetim | Došao sam kod tebe u posetu
+I'm studying so that I understand. = Učim da razumem | Učim kako bih razumeo | Učim da bih razumela | Učim kako bih razumela
+I study so that I understand. = Učim da razumem | Učim kako bih razumeo | Učim da bih razumela | Učim kako bih razumela
+I practise every day. = Vežbam svakog dana | Svakog dana vežbam | Treniram svaki dan
+I'll do my best, I promise. = Daću sve od sebe, obećavam | Trudiću se, obećavam
+We're saving for a holiday. = Štedimo novac za odmor | Skupljamo za odmor | Štedimo za letovanje
+What do you say to a coffee? = Šta kažeš za kafu | Kako bi bilo da popijemo kafu | Jesi li za kafu | Hoćemo li na kafu
+It would be better to wait. = Bolje bi bilo da sačekamo | Bilo bi bolje sačekati | Bilo bi bolje čekati | Bolje da sačekamo | Bilo bi bolje da čekamo
+We pay the rent on time. = Plaćamo kiriju na vreme | Kiriju redovno plaćamo
+Sounds good! = Dobro zvuči | To zvuči dobro
+I've got a suggestion for the weekend. = Imam ideju za vikend | Imam jedan predlog za vikend
+I need some advice. = Potreban mi je savet | Trebaju mi saveti | Treba mi jedan savet
+You should study more. = Treba više da učiš | Trebalo bi više da učiš | Treba da učiš više | Trebalo bi učiti više
+Try again! = Probaj opet | Probaj ponovo | Pokušaj još jednom | Probaj još jednom
+You'd better not say anything. = Bolje ne reci ništa | Bolje je da ništa ne kažeš | Bolje ti je da ne kažeš ništa | Bolje da ćutiš | Bolje nemoj ništa da kažeš | Bolje je da ne kažeš ništa
+Thanks for the advice! = Hvala za savet | Hvala ti na savetu
+We ought to go. = Trebalo bi da krenemo | Treba da idemo | Trebalo bi da idemo | Trebalo bi poći
+It's a thing that cuts. = To je nešto što seče | To je stvar što seče | To je predmet koji seče
+I need an opener. = Potreban mi je otvarač
+What's this for? = Čemu služi ovo | Čemu ovo služi | Za šta je ovo | Za šta ovo služi
+It's for paper. = To je za papir | Za papir je | To služi za papir
+Where are the tools? = Gde je alat
+The man who works at the hardware shop. = Čovek što radi u gvožđari
+That's a man I know. = To je čovek koga znam | To je čovek kojeg poznajem | To je čovek koga poznajem | Znam tog čoveka
+The girl I work with. = Devojka s kojom radim | Cura s kojom radim
+The town I was born in. = Grad u kome sam rođen | Grad gde sam rođen | Grad u kojem sam se rodio | Grad u kojem sam rođena | Grad u kojem sam se rodila
+Who did you give the key to? = Kome si dala ključ | Kome si dao ključeve
+Whose phone is this? = Čiji je ovaj telefon | Čiji je ovaj mobilni | Čiji je to telefon
+Someone brought a dog. = Neko je doneo psa | Neko je poveo psa
+The company I work for. = Firma za koju radim | Kompanija u kojoj radim | Firma gde radim | Kompanija za koju radim
+That's what I wanted. = To je to što sam hteo | To sam hteo | To sam htela | To sam i hteo | To je ono što sam želeo
+The place where I work is in the centre. = Mesto na kojem radim je u centru | Mesto na kom radim je u centru | Mesto gde radim nalazi se u centru
+The day I arrived in Belgrade. = Dan kada sam došao u Beograd | Dan kada sam stigla u Beograd | Dan kad sam došla u Beograd
+Everything you need. = Sve što ti je potrebno | Sve što vam je potrebno
+Whoever wants to can come. = Ko hoće, može da dođe | Ko god želi, može da dođe | Ko god hoće, može doći | Ko želi, može da dođe
+The main thing is that we're together. = Glavno je što smo zajedno | Najvažnije je da smo zajedno | Bitno je da smo zajedno | Glavna stvar je da smo zajedno
+What I need is a coffee. = Ono što mi treba jeste kafa | Treba mi kafa | To što mi treba je kafa
+He's got brown eyes. = Ima braon oči | On ima braon oči | Oči su mu smeđe | On ima smeđe oči
+He's tall and thin. = On je visok i mršav
+He's about thirty. = On ima oko trideset | Ima oko trideset | Ima tridesetak godina | Ima oko trideset godina
+He looks like an actor. = Liči na glumca | Izgleda kao glumac | On izgleda kao glumac
+He's a really good man. = On je baš dobar čovek | On je stvarno dobar čovek | Stvarno je dobar čovek | Mnogo je dobar čovek
+She's a bit stubborn. = Ona je malo tvrdoglava | Pomalo je tvrdoglava
+Sometimes she's late. = Nekad kasni | Ona ponekad kasni | Ponekad ona kasni
+They get on really well. = Baš se dobro slažu | Slažu se odlično | Jako se dobro slažu | Super se slažu | Oni se super slažu | Stvarno se dobro slažu
+Just a bit! = Samo malčice | Samo mrvicu
+The area is quiet. = Kraj je tih | Područje je mirno
+There's a lot of noise. = Mnogo je bučno | Mnogo je buke | Baš je bučno | Velika je buka
+That's the old part of town. = To je stari grad | To je stari kraj grada
+The bad thing is the noise. = Mana je buka | Loša stvar je buka | Loše je što je bučno | Loše je to što je bučno
+It's well connected. = Povezano je dobro | Dobra je povezanost
+There's lots of greenery. = Mnogo je zelenila | Ima dosta zelenila | Ima puno zelenila
+He says he's late. = On kaže da kasni
+He said he'd come. = Rekao je da će da dođe
+Pass the message on to him. = Prenesi mu tu poruku | Prosledi mu poruku
+She says you should come. = Kaže da treba da dođeš | Ona kaže da treba da dođeš
+They said they'd be late. = Rekli su da će da kasne | Rekli su da će zakasniti
+He asked whether you're coming. = Pitao je dolaziš li | Pitao je da li ćeš doći
+I don't know who that is. = Ne znam ko je ono | Ne znam ko je taj | Ne znam ko je on
+I wonder what Una's planning. = Pitam se šta Una planira | Zanima me šta Una sprema | Pitam se šta sprema Una
+Do you happen to know where the post office is? = Da li možda znate gde je pošta | Znate li gde je pošta | Da li znate gde je pošta
+I've found out everything. = Sve sam saznao | Otkrio sam sve
+And then suddenly… = A onda odjednom | I tad odjednom | I onda iznenada
+While I was waiting, I was reading. = Dok sam čekala, čitala sam | Čitao sam dok sam čekao
+As soon as I walked in, everyone shouted. = Čim sam ušla, svi su viknuli | Kad sam ušao, svi su viknuli | Čim sam ušao, svi su povikali
+Then we ate the cake. = Onda smo jeli tortu | Posle smo jeli tortu | Onda smo pojeli tortu | Zatim smo pojeli tortu
+You're here at last! = Najzad si tu | Konačno si došao | Najzad si stigla | Konačno si ovde
+I don't believe it! = Ne mogu da verujem | Ma ne verujem | Nije moguće
+What bad luck! = Koja nesreća | Kakva nesreća | Koji baksuz | Kakav maler | Koji maler
+That's crazy! = To je ludilo | Ludo | Ludilo
+How funny! = Baš smešno | Kako je smešno | Što je smešno | Kako je to smešno
+So what happened next? = I šta je bilo posle | Pa šta se desilo posle | I šta se onda desilo | Pa šta je bilo onda | I šta je onda bilo | Pa šta je bilo dalje | I šta je bilo dalje
+You won't believe it! = Nećeš da veruješ | Ne možeš da veruješ | Nećeš mi verovati | Nećeš poverovati
+I was in shock. = Šokirao sam se | Bila sam u šoku | Bio sam šokiran | Bila sam šokirana
+They're going out. = Oni se zabavljaju | U vezi su | Oni su u vezi | Zajedno su | Izlaze zajedno
+They've broken up. = Raskinuli su vezu | Oni su raskinuli | Prekinuli su | Rastali su se
+When's the wedding? = Kada je venčanje
+It stays between us. = To ostaje među nama | Neka ostane među nama | Ovo ostaje među nama | To ostaje između nas | Ostaje između nas
+Who told you that? = Ko ti je rekao to | Ko ti to reče | Od koga si to čuo
+What's it about? = O čemu je reč | O čemu govori | O čemu je | O čemu se tu radi
+The main character is a policeman. = Glavni junak je policajac
+Don't give away the ending! = Nemoj mi otkriti kraj | Ne otkrivaj mi kraj | Ne odaj kraj | Nemoj da odaš kraj | Nemoj da otkriješ kraj | Ne otkrivaj kraj
+It's worth watching. = Vredi gledati | Vredi ga pogledati | Vredi da se pogleda | Vredi da ga pogledaš
+What shall we watch? = Šta ćemo da gledamo | Šta da gledamo | Šta ćemo gledati | Šta ćemo da pogledamo
+Who's the director? = Ko režira | Ko je reditelj
+In my view, it's a mistake. = Po meni je to greška | Po mom mišljenju, to je greška | Mislim da je to greška
+What do you think? = Šta misliš | Kakvo je tvoje mišljenje | Šta ti misliš o tome
+I'm convinced. = Uveren sam | Uverena sam | Siguran sam
+I don't think it's true. = Ne mislim da je istina | Mislim da to nije istina | Ne verujem da je istina | Mislim da nije tačno
+I completely agree. = Slažem se potpuno | Skroz se slažem | U potpunosti se slažem | Sasvim se slažem | Apsolutno se slažem
+Partly. = Donekle
+I wouldn't agree. = Ne bih se složila | Ne bih se slagao | Ja se ne bih složio
+You're right. = U pravu si | Ti si u pravu | Vi ste u pravu
+Let's find a compromise. = Hajde da napravimo kompromis | Nađimo kompromis | Nađimo neki kompromis | Hajde da nađemo neki kompromis
+It'll probably rain. = Verovatno će kiša | Verovatno će pasti kiša | Verovatno će da pada kiša
+On the one hand, you're right. = S jedne strane, u pravu si | Sa jedne strane, u pravu si
+In general, I like my job. = Generalno, sviđa mi se moj posao | Generalno, sviđa mi se posao | U principu, volim svoj posao | Uglavnom volim svoj posao
+In principle, I agree. = Načelno, slažem se | U principu se slažem | Načelno se slažem
+It varies. = Različito | Zavisi | Nekad ovako, nekad onako
+It depends. = Kako kad | Zavisi od toga
+I need to get more exercise. = Moram više da se krećem | Moram više da vežbam | Treba više da vežbam | Trebalo bi više da vežbam | Treba da vežbam više | Treba da se krećem više
+I sleep too little. = Premalo spavam | Malo spavam
+I've stopped smoking. = Ostavio sam cigarete | Ostavila sam cigarete | Ne pušim više | Prestala sam da pušim | Prestao sam pušiti
+I have too much work. = Previše posla imam | Zatrpan sam poslom
+I have to lose weight. = Moram smršati | Moram da oslabim | Moram da mršavim | Treba da smršam
+I've put on weight. = Dobio sam na težini | Udebljao sam se | Ugojila sam se | Dobila sam na težini | Dobio sam kile
+The advantage is that it's cheap. = Prednost je da je jeftino | Prednost je to što je jeftino
+The disadvantage is that it's expensive. = Mana je to što je skupo | Nedostatak je što je skupo | Mana je da je skupo
+Besides, the air's clean. = Pored toga, vazduh je čist | Uz to, vazduh je čist | Osim toga, čist je vazduh
+I think the opposite. = Mislim suprotno | Ja mislim obrnuto | Ja mislim obratno
+I'd still choose the city. = Ja bih ipak izabrao grad | Ja bih ipak izabrala grad | Svejedno bih izabrao grad
+All in all, it's good. = Sve u svemu, dobar je | Sve u svemu, to je dobro | Sve u svemu je dobro
+Send me the link. = Šalji mi link | Prosledi mi link
+Post the photo! = Objavi sliku | Postavi sliku | Kači sliku | Okači fotku | Objavi fotku
+The parcel's arrived. = Stigao je paket | Paket je došao
+You're always on your phone! = Uvek si na telefonu | Non-stop si na telefonu | Neprestano si na telefonu
+It's a scam! = To je prevara | To je muljaža | Prevara
+My internet isn't working. = Internet mi ne radi | Nemam internet | Moj internet ne radi
+I go out with friends. = Izlazim sa društvom | Izlazim sa drugarima
+I'm taking chocolate to the children. = Nosim deci čokolade
+I've lived in big cities. = Živela sam u velikim gradovima
+I'm talking to the new neighbours. = Razgovaram sa novim komšijama | Govorim sa novim komšijama
+Who are you talking about? = O kome to pričaš | O kome govoriš
+I liked it. = To mi se svidelo | Dopalo mi se | Sviđalo mi se | Svideo mi se
+Do you like it? = Sviđa li ti se | Dopada ti se
+I've got a favour to ask. = Imam molbu | Treba mi usluga
+How much do I owe you? = Koliko sam dužan | Koliko sam ti dužan | Koliko vam dugujem | Koliko sam vam dužan
+I feel bad about it. = Krivo mi je zbog toga | Neprijatno mi je zbog toga | Žao mi je zbog toga
+Sorry, I really can't. = Izvini, baš ne mogu | Žao mi je, stvarno ne mogu
+We're sitting in an old kafana. = Sedimo u jednoj staroj kafani
+I've got nothing against it. = Nemam ništa protiv toga | Nemam ništa protiv | Ništa nemam protiv
+I'm going towards the centre. = Idem prema centru
+We're walking along the river. = Šetamo pored reke | Šetamo kraj reke | Šetamo duž reke | Šetamo se pored reke
+We're both tired. = Obojica smo umorni | Obe smo umorne | I ti i ja smo umorni
+The two of us are going tomorrow. = Nas dvojica idemo sutra | Nas dve idemo sutra | Mi dvoje idemo sutra
+Fifty per cent. = Pedeset odsto | Pedeset procenata
+Two and a half hours. = Dva sata i po | Dva ipo sata | Dva i po časa
+How much is that in total? = Koliko je ukupno | Koliko to košta ukupno | Koliko je to sve | Koliko je sve ukupno
+I have five years' experience. = Imam pet godina radnog iskustva | Imam petogodišnje iskustvo
+I like working in a team. = Volim timski rad | Volim raditi u timu | Volim rad u timu
+Why do you want this job? = Zašto želiš taj posao | Zašto hoćete ovaj posao | Zašto želite da radite ovaj posao
+When can I start? = Kada mogu početi | Od kada mogu da počnem
+Can we move the meeting? = Možemo li pomeriti sastanak | Da li možemo da pomerimo sastanak | Možemo li da prebacimo sastanak
+The report's attached. = U prilogu je izveštaj | Izveštaj je u atačmentu
+When's the deadline? = Do kad je rok | Koji je rok | Kada je krajnji rok
+Who's in charge of this? = Ko je odgovoran za ovo | Ko vodi ovo | Ko je glavni za ovo
+Shall we take a break? = Hoćemo li da napravimo pauzu | Da napravimo pauzu | Hoćemo li na pauzu | Hajde da napravimo pauzu
+Are you coming for a drink after work? = Ideš li na piće nakon posla | Hoćeš li na piće posle posla | Dolaziš li na piće posle posla
+I'd like to open an account. = Želeo bih da otvorim račun | Želela bih da otvorim račun | Hteo bih otvoriti račun | Želim da otvorim račun
+Where's the nearest cash machine? = Gde ima bankomat | Gde je ovde bankomat
+What's the exchange rate? = Koliki je kurs | Koji je kurs
+We're saving for a flat. = Skupljamo za stan | Štedimo novac za stan
+Everything's gone up. = Sve je skuplje | Sve je poskupilo | Poskupelo je sve
+How much is the rent? = Koliko je kirija | Koliko košta kirija | Koliko iznosi kirija
+Are the bills included? = Da li su uključene režije | Da li su računi uključeni | Jesu li režije uključene u cenu
+Are pets allowed? = Da li su dozvoljeni kućni ljubimci | Da li su ljubimci dozvoljeni | Jesu li dozvoljeni ljubimci | Smeju li ljubimci | Može li sa kućnim ljubimcem
+This flat is to let. = Ovaj stan je za izdavanje | Izdaje se ovaj stan
+The washing machine's broken. = Veš mašina je pokvarena | Veš mašina se pokvarila | Mašina za veš se pokvarila | Mašina za veš je pokvarena | Pokvarila se mašina za veš | Crkla je veš mašina
+I need a repairman. = Potreban mi je majstor | Treba mi serviser
+There's a leak! = Voda curi | Curi | Curi negde voda
+It works now, thank you. = Sad radi, hvala | Hvala, sad radi
+Who's last? = Ko je zadnji
+What do I need? = Šta mi treba | Šta mi je potrebno | Šta mi sve treba
+I need a stamp. = Treba mi pečat | Treba mi marka | Treba mi poštanska marka
+When will it be ready? = Kad će da bude gotovo | Kad će biti spremno
+I've run out of patience. = Izgubio sam strpljenje | Izgubila sam strpljenje | Ponestalo mi je strpljenja | Nemam više živaca
+I have a complaint. = Imam žalbu | Imam jednu reklamaciju | Hteo bih da se žalim | Htela bih da se žalim | Imam pritužbu
+We've been waiting for an hour. = Čekamo sat vremena | Čekamo već jedan sat | Već sat vremena čekamo | Čekamo već sat
+This isn't right. = To nije u redu | Ovo nije kako treba | Ovo nije tačno | Ovo ne valja
+I'd like to speak to the manager. = Želeo bih da razgovaram sa menadžerom | Hteo bih da pričam sa šefom | Hteo bih da razgovaram sa menadžerom | Želim da razgovaram sa šefom | Htela bih da pričam sa menadžerom
+I want you to give me my money back. = Hoću da mi vratite novac | Želim da mi se vrati novac | Vratite mi novac | Želim povraćaj novca | Hoću svoj novac nazad
+Thank you for having us. = Hvala na gostoprimstvu | Hvala vam na gostoprimstvu
+To the hosts! = Za domaćine | Živeli, domaćini
+You eat the žito first. = Prvo se jede žito | Prvo jedeš žito | Žito jedeš prvo
+It's fasting food. = To je posna hrana | Ovo je posno | Posno je | To je posno
+I found the coin! = Našla sam novčić | Našao sam paru
+Today's Christmas Eve. = Badnji dan je danas | Danas je Badnje veče | Večeras je Badnje veče
+We're dyeing eggs. = Bojimo jaja | Šaramo jaja
+We're coming to the wedding! = Dolazimo na venčanje | Idemo na svadbu | Stižemo na svadbu
+Who's your best man? = Ko ti je kum | Ko je vaš kum | Ko je tvoj kum
+The groom's late! = Kasni mladoženja
+Come and dance the kolo! = Dođi u kolo | Hajde da igramo kolo | Dođi da igramo kolo | Uhvati se u kolo
+To the bride and groom! = Za mladence | Za mladu i mladoženju
+Get well! = Ozdravi | Brzo ozdravi | Brz oporavak | Želim ti brz oporavak
+I've got bad news. = Loše su vesti | Imam lošu vest | Imam jednu lošu vest
+My condolences. = Primi moje saučešće | Primite moje saučešće | Saučešće
+I'm here if you need anything. = Tu sam ako ti treba nešto | Tu sam ako ti bilo šta treba | Tu sam ako ti bilo šta zatreba | Tu sam ako ti nešto zatreba
+Shall we go for a coffee? = Hoćemo li na kafu | Hoćemo na kafu | Idemo na kafu | Idemo na kaficu | Hajde na kafu | Hoćemo li da popijemo kafu | Da odemo na kafu
+I have a little present for you. = Imam mali poklon za tebe | Imam sitnicu za tebe | Imam jedan poklončić za tebe
+Where are you, darling? = Gde si, ljubavi | Gde si, draga | Gde si, dragi | Gde si, srce
+Look, a kitty! = Gledaj, maca | Vidi macu | Pogledaj, maca | Vidi, mačkica
+How are you, Granny? = Kako si, bako | Kako si, baba | Kako ste, bako
+Just a minute! = Samo minut | Samo trenutak | Samo sekund | Samo malo | Trenutak
+In spite of everything, it was lovely. = Uprkos svemu, bilo je divno | I pored svega, bilo je lepo | Pored svega, bilo je lepo
+We're going regardless of the rain. = Idemo uprkos kiši | Idemo bez obzira što pada kiša | Bez obzira na kišu, idemo | Idemo i pored kiše
+Call me at least once. = Zovi me makar jednom | Pozovi me bar jednom | Nazovi me makar jednom | Zovi me bar jednom | Pozovi me barem jednom | Javi mi se bar jednom
+Since you're already here, sit down. = Kad si već tu, sedi | Kad si već tu, sedni | Pošto si već ovde, sedni
+Considering the price, it's good. = Za tu cenu, dobro je | S obzirom na cenu, dobar je
+That's exactly why! = Upravo zato | Zato baš | Zbog toga baš
+As soon as I finish, I'm going home. = Čim budem završio, idem kući | Idem kući čim završim
+Wait until I come. = Čekaj dok dođem | Sačekaj dok ne dođem | Čekaj da dođem | Sačekaj da dođem
+Since I've known you, I've been happy. = Otkad te znam, srećan sam | Otkad te poznajem, srećan sam | Srećan sam otkad te znam | Otkad te znam, srećna sam
+It was only when I arrived that I understood. = Tek sam shvatio kad sam stigao | Shvatio sam tek kad sam stigao | Tek kad sam stigla, shvatila sam | Tek kad sam stigao, razumeo sam
+Come whenever you want. = Dođi kad hoćeš | Dođi kad god želiš | Dođi kad želiš
+I don't have a car, so I'm walking. = Nemam auto, pa idem peške | Nemam kola, pa idem peške | Nemam kola, tako da idem peške | Nemam auto, zato idem peške
+So, we agree. = Znači, slažemo se | Dakle, dogovorili smo se
+What does that mean? = Šta to znači | Šta znači to
+First of all, we don't have time. = Prvo, nemamo vremena | Pre svega, nemamo vremena | Kao prvo, nemamo vreme
+In short, I agree. = Ukratko rečeno, slažem se | Jednom rečju, slažem se
+On one condition! = Samo pod jednim uslovom | Uz jedan uslov
+I'm coming, unless I'm working. = Dolazim, osim ako ne radim | Dolazim ako ne radim | Dolazim, sem ako radim
+Just in case. = Za svaki slučaj
+Only if you come too. = Jedino ako i ti dođeš | Samo ako dođeš i ti
+I'm asking for a raise. = Tražim veću platu | Tražiću povišicu
+I accept! = Prihvatam | Slažem se | Ja prihvatam
+Anything! = Šta god | Bilo šta | Ma bilo šta
+Whatever you want. = Šta hoćeš | Šta god želiš | Kako god hoćeš | Šta god poželiš
+Wherever you want. = Gde god želiš | Gde hoćeš | Kud god hoćeš | Bilo gde
+However you like. = Kako god želiš | Kako hoćeš | Kako želiš
+Has anyone called? = Je l' neko zvao | Da li je neko zvao | Je l' zvao neko
+Whatever! = Svejedno | Šta god | Ma nema veze | Nema veze
+If I had known, I would have come. = Da sam znala, došla bih | Da sam to znao, došao bih
+If I had time, I'd travel. = Kad bih imao vremena, putovao bih | Da imam vremena, putovala bih | Kad bih imala vremena, putovala bih
+If I'd stayed, I'd be a pilot now. = Da sam ostao, bio bih sad pilot | Da sam ostao, sada bih bio pilot | Da sam ostao, bio bih pilot
+I wanted to be a writer. = Želeo sam da budem pisac | Hteo sam da postanem pisac | Htela sam da budem pisac | Želela sam da budem pisac
+I have no regrets. = Ne žalim ni za čim | Ni za čim ne žalim | Ne kajem se ni za šta
+What would have happened if I hadn't come? = Šta bi se desilo da nisam došao | Šta bi bilo da nisam došla | Šta bi se desilo da nisam došla
+I should have told you. = Trebalo je da ti kažem to | Trebalo je to da ti kažem | Morao sam da ti kažem | Trebalo je reći ti
+You shouldn't have! = Nisi trebao | Nisi morao | Nisi trebala | Nisi morala | Nije bilo potrebe
+You could have asked me. = Mogao si me pitati | Mogla si da me pitaš | Mogla si me pitati
+Not on purpose! = Nije namerno | Nije bilo namerno
+I've learned my lesson. = Izvukao sam pouku | Naučila sam lekciju
+It isn't your fault. = To nije tvoja krivica | Nije tvoja krivica | Nisi ti kriva | Nisi kriv | Nije do tebe
+It must be late. = Mora biti da je kasno | Sigurno je kasno | Verovatno je kasno
+He's probably asleep. = Mora da spava | Sigurno spava | On verovatno spava
+It looks like he's innocent. = Izgleda da on nije kriv | Izgleda da nije kriv | Čini se da je nevin
+Don't tell me! = Ma nemoj | Ne govori mi | Nemoj da mi kažeš | Nemoj mi reći
+My phone's disappeared! = Nestao mi je telefon | Telefon mi je nestao | Moj mobilni je nestao | Izgubio mi se telefon
+I'm innocent! = Nisam kriv | Nisam kriva | Ja nisam kriv
+If only I had more time! = Kad bih samo imao više vremena | Da samo imam više vremena | Kamo sreće da imam više vremena | Kad bih bar imao više vremena
+It's a pity it's raining. = Šteta je što pada kiša | Baš šteta što pada kiša | Šteta da pada kiša
+I'm sorry I'm late. = Izvini što kasnim | Izvinite što kasnim | Izvinjavam se što kasnim | Žao mi je što sam zakasnio | Izvini što sam zakasnio
+I wish summer would come! = Kad bi došlo leto | Kad bi bar došlo leto | Da bar leto dođe | Želim da dođe leto
+Let it go! = Pusti | Ma pusti | Ostavi to | Zaboravi to
+No smoking here. = Ovde je zabranjeno pušenje | Ovde je pušenje zabranjeno | Ovde se ne sme pušiti | Ovde nije dozvoljeno pušenje
+How do you do that? = Kako to radiš | Kako se radi to | Kako to da uradim
+Nobody knows. = Niko ne zna
+The house is for sale. = Kuća je na prodaju | Prodaje se kuća
+Here you kiss three times. = Ovde se ljubimo tri puta | Ovde se ljube tri puta | Kod nas se ljubi tri puta
+Everything's finished. = Sve je gotovo | Gotovo je sve | Završeno je sve
+The flight's been cancelled. = Let su otkazali | Otkazali su let
+Nobody was injured. = Niko nije povređen | Niko nije bio povređen | Nije bilo povređenih
+Nobody's injured. = Niko nije povređen | Nema povređenih
+The bridge was destroyed in the war. = Most je uništen u ratu | Most je porušen u ratu | Srušen je most u ratu | Srušili su most u ratu
+I'm sleepy. = Pospan sam | Pospana sam
+I feel like eating something sweet. = Jede mi se slatko | Jelo bi mi se nešto slatko | Prijalo bi mi nešto slatko
+I can't be bothered. = Mrzi me | Ne mogu da se nateram
+I don't feel like going anywhere. = Nigde mi se ne ide | Ne ide mi se nikud | Mrzi me da idem igde
+I'm not in the mood for jokes. = Nije mi do šale | Nisam za šalu | Nisam raspoložena za šale | Nije mi do šala
+Get up, you're lazy! = Ustaj, lenja si | Ustani, lenčugo | Ustani, lenj si
+They say they're moving. = Kažu da se sele | Govori se da se sele
+He's supposedly ill. = On je navodno bolestan | Kažu da je bolestan
+Is it true? = Da li je istina | Je l' tačno | Da li je to istina | Je l' to istina | Da li je tačno
+I don't entirely agree. = Ne slažem se potpuno | Ne slažem se u potpunosti | Ne slažem se baš | Ne slažem se skroz | Nisam baš saglasan
+Let me finish. = Pusti me da završim | Dozvoli mi da završim | Daj da završim | Pusti da završim
+I'm sticking to my view. = Ostajem pri svom mišljenju | Ne menjam mišljenje | Ostajem pri svojem
+All right, you're right. = Dobro, imaš pravo | U redu, u pravu si | Okej, u pravu si | Važi, u pravu si
+Let's find a solution. = Nađimo rešenje | Hajde da pronađemo rešenje | Hajde da smislimo rešenje
+Try it just once! = Probaj samo jednom | Probaj makar jednom | Probaj barem jednom
+You can do it! = Možeš to | Ti to možeš | Uspećeš
+You've convinced me! = Ubedila si me | Uverio si me
+Could it be a bit cheaper? = Može li malo jevtinije | Može li manje | Je l' može malo jeftinije
+Give me a kilo of strawberries. = Dajte mi kilogram jagoda | Kilo jagoda, molim
+Does it work? = Je l' radi | Da li je ispravno | Da li radi | Radi li
+I pay in advance. = Plaćam avansno | Unapred plaćam
+Let's come to an agreement. = Hajde da se nagodimo | Dogovorimo se | Hajde da se složimo | Hajde da postignemo dogovor
+Deal! = Važi | Dogovor | Dogovorili smo se | Može
+I didn't mean it like that. = Nisam to tako mislila | Nisam to tako mislio | Nisam mislio tako | Nije tako mišljeno
+Forgive me. = Izvini | Izvini me
+How can I make it up to you? = Kako da ti se iskupim | Kako mogu da se iskupim | Kako mogu da ti se iskupim
+Let's make up. = Hajde da se mirimo | Pomirimo se
+To be honest with you… = Iskreno da ti kažem | Da budem iskren sa tobom | Da budem iskren | Da budem iskrena | Iskreno rečeno | Iskreno
+It could be better. = Može bolje | Može to i bolje | Moglo bi biti bolje | Može i bolje | Moglo bi i bolje
+It doesn't go with the shoes. = Ne ide sa cipelama | Ne slaže se sa cipelama | Ne ide na cipele
+Thanks for being honest. = Hvala na iskrenosti | Hvala što si iskrena | Hvala ti što si iskren
+What a lovely compliment! = Baš lep kompliment | Kako lep kompliment | Divan kompliment
+I may be wrong, but… = Možda nisam u pravu, ali | Možda se varam, ali | Možda nemam pravo, ali | Moguće je da grešim, ali
+I'd rather not talk about it. = Ne želim da pričam o tome | Radije ne bih o tome | Ne bih da pričam o tome | Ne bih o tome da pričam | Radije ne bih pričao o tome
+I don't know enough about it. = Ne znam dosta o tome | Ne znam mnogo o tome
+How do you see it? = Kako ti vidiš to | Kako ti gledaš na to
+Come on, man! = Ma daj, bre | Hajde, čoveče | Ajde, brate | Daj, bre
+Come on! = Hajde | Daj | Ajde
+Here I am! = Tu sam | Evo mene
+Ow, it hurts! = Jao, boli | Au, boli | Joj, to boli
+I couldn't care less! = Briga me | Baš me zabole | Nije me briga | Uopšte me nije briga
+Hey, listen! = Hej, slušaj | Ej, slušaj | Alo, slušaj
+So, it's like this… = Dakle, ovako | Elem, ovako | Znači, ovako je
+I died laughing! = Umrla sam od smeha | Crkao sam od smeha | Crkla sam od smeha
+What I'm trying to say is… = Želim da kažem | Hoću reći | Pokušavam da kažem | Ono što hoću da kažem je
+I don't get it. = Ne razumem | Ne kontam | Ne shvatam | Nije mi jasno
+And so on. = I tako dalje | I tako
+He's a really good guy. = Baš je dobar tip | On je baš dobar lik | On je stvarno dobar lik | Baš je dobar momak | Stvarno je dobar lik
+Mum's calling me. = Zove me keva | Mama me zove | Zove me mama
+I'm broke. = Švorc sam | Nemam para | Nemam pare | Bez para sam | Nemam kinte
+Shall we go for some food? = Hoćemo na klopu | Idemo da jedemo | Hoćemo li na klopu | Idemo nešto da klopamo | Hoćemo da jedemo
+What a drag! = Koji smor | Kakva dosada | Baš smor | Kakva gnjavaža
+I like him. = Sviđa mi se | On mi se sviđa | Kul mi je | Volim ga
+Damn it! = Prokletstvo | Dođavola | Do đavola | Sranje
+Don't be a fool! = Nemoj da budeš budala | Ne pravi se budala | Ne budali
+Don't swear! = Nemoj da psuješ | Nemoj psovati | Bez psovanja
+Let's go! = Hajdemo | Idemo | Krećemo | Hajde | Ajde | Hajdemo ljudi
+More slowly, please. = Sporije, molim | Malo sporije, molim te | Polakše, molim te | Polako, molim te
+Talk to you later! = Čujemo se posle | Čujemo se kasnije
+I can't hear you with this noise! = Ne čujem te od ove buke | Od buke te ne čujem | Ne mogu da te čujem od buke
+No worries! = Ne brini | Nema problema | Bez brige | Nema beda | Sve je okej
+Record a voice message. = Snimi glasovnu poruku | Snimi govornu poruku | Pošalji glasovnu | Snimi mi glasovnu
+Are you angry? = Jesi li ljut | Da li se ljutiš | Jesi li ljuta | Ljut si | Ljuta si
+You're getting on my nerves! = Nerviraš me | Ideš mi na nerve | Živciraš me
+I'm fed up! = Dosta mi je | Dosadilo mi je | Dosta mi je svega | Pun mi je kofer | Preko glave mi je
+I'm not in the mood for that. = Nisam raspoložen za to | Nije mi do toga sad | Nisam za to raspoložen
+I snapped! = Pukao sam | Pukla sam | Pukao mi film
+Calm down! = Smiri se malo | Opusti se | Polako
+Well done! = Bravo | Svaka ti čast | Odlično | Kapa dole
+Hats off! = Kapa dole | Svaka čast
+Don't play dumb! = Ne pravi se glup | Nemoj da se praviš lud | Ne pravi se blesav | Ne pravi se luda
+He's all talk. = Samo priča
+He's showing off. = Pravi se važan | Hvali se | On se hvali
+It'll do. = Može | Proći će | Poslužiće
+I'm overdrawn. = Ja sam u minusu | U dozvoljenom sam minusu
+I'm up to my neck in work. = U poslu sam do guše | Do guše sam zatrpan poslom | Zatrpan sam poslom
+I was lucky. = Imala sam sreće | Posrećilo mi se | Imao sam sreću
+You're so funny. = Baš si smešan | Baš si duhovita | Tako si duhovit | Tako si smešan | Jako si duhovit
+Seriously? = Stvarno | Ma ozbiljno | Majke ti
+I'm kidding! = Šalim se | Zezam se | Zafrkavam se | Zafrkavam te
+Do you know a good joke? = Znaš li dobar vic | Da li znaš neki dobar vic | Znaš li neku dobru šalu | Znaš li dobru šalu
+Don't talk nonsense! = Ne lupaj | Ne lupetaj | Nemoj da pričaš gluposti | Ne pričaj budalaštine
+I'm off! = Idem ja | Idem | Odoh | Palim
+There goes the bus! = Eto ode autobus | Otišao je autobus
+We made it! = Uspeli smo | Stigli smo
+On my way home, I ran into Marko. = Na putu kući sreo sam Marka | Na putu do kuće sam sreo Marka | Na putu kući sam sreo Marka | Dok sam išao kući, sreo sam Marka | Vraćajući se kući, sreo sam Marka
+Thanks to you, I passed. = Zahvaljujući tebi sam položio | Zahvaljujući tebi, prošao sam | Zahvaljujući tebi, položila sam
+He's been arrested. = Uhapsili su ga | On je uhapšen
+When he saw the police, he ran away. = Videvši policiju, pobegao je | Kad je ugledao policiju, pobegao je | Kad je video policiju, zbrisao je
+He fell asleep watching a film. = Zaspao je dok je gledao film | Zaspao je uz film | Dok je gledao film, zaspao je
+When you arrive, let me know. = Kad stigneš, javi se | Kad stigneš, javi mi | Kad dođeš, javi se | Kad stigneš, javi mi se
+If I can, I'll come. = Ako mognem, doći ću | Ako budem mogla, doći ću | Ako mogu, doći ću
+When I know, I'll tell you. = Kad saznam, reći ću ti | Kad budem znala, reći ću ti | Kad saznam, javiću ti
+Once upon a time there was an emperor. = Bio jednom car | Nekada davno bio je jedan car | Jednom davno živeo je car
+Along came a dragon! = Došao je zmaj | Pojavio se zmaj | Kad ono dođe zmaj
+It was long ago. = To je bilo davno | Davno beše | To je bilo pre mnogo vremena
+And they lived happily. = Živeli su srećno | I živeli su srećno do kraja života | I živeše srećno
+I'm writing to you about the internship. = Pišem vam u vezi sa praksom | Pišem vam povodom prakse | Obraćam vam se povodom prakse | Pišem vam zbog prakse
+Please send me the bill. = Pošaljite mi račun, molim vas | Molim vas pošaljite mi račun
+Please find attached the contract. = U prilogu vam dostavljam ugovor | U prilogu je ugovor | U prilogu se nalazi ugovor | U prilogu šaljem ugovor
+I'm not satisfied with the service. = Usluga mi se ne sviđa | Nezadovoljan sam uslugom | Nisam zadovoljna uslugom | Nezadovoljna sam uslugom
+Kind regards = Srdačno | S poštovanjem | Lep pozdrav | Lepi pozdravi
+Thank you for your reply. = Hvala na vašem odgovoru | Hvala vam što ste odgovorili | Hvala što ste odgovorili
+Can we switch to *ti*? = Možemo li preći na ti | Hoćemo li preći na ti | Hoćemo li da pređemo na ti | Možemo da pređemo na ti
+Officially we're on *Vi*. = Zvanično smo na Vi | Formalno smo na Vi
+I need time to get used to it. = Potrebno mi je vreme da se naviknem | Potrebno mi je vremena da se naviknem | Treba mi vreme da se naviknem
+Excuse me, have we met? = Izvinite, da li se poznajemo | Izvinite, poznajemo li se | Izvinite, da li se znamo
+It slipped out. = Izletelo mi je | Omaklo mi se to
+You have the floor. = Vi imate reč | Imate reč
+Sales have gone up. = Prodaja je skočila | Prodaja raste | Porasla je prodaja
+If I may add something… = Ako smem da dodam nešto | Ako smem nešto da dodam | Ako mogu dodati nešto | Da dodam nešto
+Let's sum up. = Da sumiramo | Hajde da rezimiramo | Hajde da sumiramo | Sumirajmo
+What's the next step? = Šta je sledeći korak | Šta je sledeće | Koji nam je sledeći korak
+The notice period is one month. = Otkazni rok je jedan mesec | Otkazni rok traje mesec dana | Otkazni rok traje jedan mesec
+The trial period lasts three months. = Probni period traje tri meseca | Probni rad je tri meseca | Probni period je tri meseca
+What exactly does this clause mean? = Šta tačno znači ova klauzula | Šta ova stavka tačno znači | Šta tačno ova stavka znači
+Where do I need to sign? = Gde da potpišem | Gde treba da se potpišem | Gde moram da potpišem | Gde da se potpišem | Gde potpisujem
+That's fake news. = To je lažna vest
+According to a witness, he was hungry. = Prema svedoku, bio je gladan | Po rečima svedoka, bio je gladan | Kako kaže svedok, bio je gladan
+Who scored? = Ko je postigao gol | Ko je zabio | Ko je dao
+We won by one basket. = Pobedili smo jednim košem | Dobili smo za jedan koš
+The score is two-all. = Dva-dva je | Nerešeno je dva-dva
+That was a penalty! = To je bio penal | To je penal
+It was a draw. = Bio je nerešen rezultat | Završilo se nerešeno | Bilo je izjednačeno
+It's not to my taste. = To nije po mom ukusu | Nije mi po ukusu | Nije moj stil | To nije moj ukus
+The plot is weak. = Radnja je slaba | Priča je slaba
+That film's a classic. = Taj film je klasika | To je klasik | Ovaj film je klasik
+There's no accounting for taste. = Ukusi su različiti | O ukusima ne vredi raspravljati
+In the days of Yugoslavia… = U doba Jugoslavije | Za vreme Jugoslavije | U Jugoslaviji
+It was hard in the nineties. = Teško je bilo devedesetih | Devedesetih godina je bilo teško | Devedesete su bile teške
+You don't have to answer. = Ne moraš odgovoriti | Ne moraš da odgovaraš
+I remember my youth fondly. = Rado se sećam svoje mladosti | Sećam se rado mladosti
+I need a referral. = Potreban mi je uput
+They operated on him yesterday. = Juče su ga operisali | Operisan je juče | Juče je operisan | Juče je bio operisan
+Call an ambulance! = Zovi hitnu pomoć | Pozovi hitnu | Pozovi hitnu pomoć | Zovite hitnu pomoć
+The results are good. = Rezultati su dobri | Analize su dobre
+My arm is in plaster. = Imam gips na ruci | Imam ruku u gipsu | Gips mi je na ruci
+Technology is changing everything. = Tehnologija sve menja
+Will robots replace us? = Da li će nas zameniti roboti | Hoće li nas roboti zameniti | Da li će roboti da nas zamene | Hoće li roboti da nas zamene | Hoće li roboti zameniti ljude
+I'm an optimist. = Optimista sam | Ja sam optimističan
+Come on Saturday! = Dođi u subotu
+What are we cooking? = Šta da kuvamo | Šta ćemo da kuvamo | Šta spremamo
+Make yourselves at home. = Kao kod svoje kuće | Budite kao kod kuće | Ponašajte se kao kod kuće
+To the host's health! = Za domaćina | Živeo domaćin | U domaćinovo zdravlje
+I'd like us to live by the river. = Želeo bih da živimo pored reke | Volela bih da živimo pored reke | Hteo bih da živimo pored reke | Voleo bih da živimo kraj reke | Voleo bih da živimo uz reku
+Whatever happens, it'll be fine. = Šta god se desi, biće dobro | Šta god da bude, biće dobro | Šta god bude, biće u redu | Šta god da se desi, biće dobro
+Will you marry me? = Hoćeš li se udati za mene | Hoćeš li da se oženiš mnome | Hoćeš li da mi budeš žena | Da li ćeš da se udaš za mene
+Two families, two languages. = Dve porodice i dva jezika
+What do you dream about? = Šta sanjaš | O čemu maštaš
+Translate that for me, please. = Prevedi to za mene, molim te | Prevedi mi ovo, molim te
+I get by. = Snalazim se nekako | Snađem se
+Have you heard the news? = Da li si čuo novosti | Jesi li čuo novosti | Jesi li čula vest
+Correct me if I'm wrong. = Ispravi me ako nisam u pravu | Ispravite me ako grešim
+Cheers! = Na zdravlje | Živeo
+Don't believe everything! = Nemoj svemu da veruješ | Ne veruj u sve
+Check the source. = Proveri izvor informacija
+Trust me! = Imaj poverenja u mene | Veruj mi na reč
+No way! = Nema teorije | Ma ne | Nikako | Ni slučajno
+? I'm paying in cash. = Plaćam na ruke
+? Welcome to our place! = Dobro došli u našu kuću
+? I fell in love with Italy. = Zavoleo sam Italiju | Zavolela sam Italiju
+? It's worth watching. = Vredno je gledanja
+? I love Belgrade, but I prefer Italy. = Volim Beograd, ali preferiram Italiju
+? What size is this? = Koji broj je ovo
+? I need sun cream. = Treba mi krema za sunce
+? I'm a foreigner. = Ja sam inostranac
+? The area is quiet. = Okolina je mirna | Oblast je mirna
+? He's all talk. = On je samo na rečima
+? We're saving for a holiday. = Štedimo za godišnji
+? The bad thing is the noise. = Negativna strana je buka
+? I'm asking for a raise. = Tražim da mi povećaju platu
+? It's well connected. = Dobro je povezan

@@ -1,6 +1,7 @@
 // Builds the course from the JSON files on disk, for scripts and tests (the app
 // bundles them through Vite instead).
 import { buildCourse, type Course } from '../src/content/course.ts';
+import { Answers } from '../src/content/answers.ts';
 import { Characters, Unit } from '../src/content/schema.ts';
 import { CyrillicModule } from '../src/content/cyrillic.ts';
 import { readFileSync } from 'node:fs';
@@ -12,6 +13,7 @@ export function loadCourseFromDisk(): Course {
     units.map((f) => Unit.parse(f.data)),
     Characters.parse(characters.data),
     JSON.parse(readFileSync(new URL('../content/lexicon.json', import.meta.url), 'utf8')),
+    Answers.parse(JSON.parse(readFileSync(new URL('../content/answers.json', import.meta.url), 'utf8'))),
   );
 }
 

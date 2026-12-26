@@ -34,6 +34,15 @@ export function toCyrillic(text: string): string {
 /** True when the text has any Cyrillic letter in it. */
 export const hasCyrillic = (text: string) => /[\u0400-\u052f]/.test(text);
 
+/** Cyrillic typing read as Latin: someone with a Serbian keyboard may answer in either. */
+export function toLatin(text: string): string {
+  return text.replace(/[\u0400-\u052f]/g, (ch) => {
+    const lat = PAIRS.find(([, cyr]) => cyr === ch.toLowerCase())?.[0];
+    if (!lat) return ch;
+    return ch === ch.toLowerCase() ? lat : lat[0].toUpperCase() + lat.slice(1);
+  });
+}
+
 /** The 30 letters in Latin script, in the order of the Cyrillic alphabet. */
 export const AZBUKA = 'a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split(' ');
 

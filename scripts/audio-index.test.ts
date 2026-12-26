@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { clipKey } from '../src/audio/clipKey.ts';
@@ -22,9 +22,10 @@ describe('recorded audio', () => {
   });
 
   it('has every clip file the index lists, in every voice', () => {
+    const files = new Set(Object.values(VOICE_DIR).flatMap((v) => readdirSync(join(dir, v)).map((f) => `${v}/${f}`)));
     const absent = Object.values(index.items)
       .flatMap(([h, voices]) => [...voices].map((v) => `${VOICE_DIR[v]}/${h}.mp3`))
-      .filter((f) => !existsSync(join(dir, f)));
+      .filter((f) => !files.has(f));
     expect(absent).toEqual([]);
   });
 

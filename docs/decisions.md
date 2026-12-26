@@ -405,3 +405,17 @@ Scoring, unlocking, the content and its schema, and the format of saved progress
 - **Lesson data is prepared in short bursts after opening** (`prepareNext`). Late in the course the first lesson used to
   hold up a slow phone for over two seconds.
 - **The content is checked at build time only,** not again on every start.
+
+## Fair answer checking (26 December 2026)
+
+Asked for by Alberto, after an audit of how well the app teaches. Goal: every area at its best **except speaking**, which he
+practises with a native speaker, so the app does not evaluate pronunciation.
+
+- **An answer is right if a Serb could say it.** `src/engine/serbian.ts` knows which words can be dropped, moved or swapped;
+  `content/answers.txt` holds the language data (synonyms, forms, over 1,000 alternative sentences). Lessons are unchanged.
+- **Four verdicts:** right (with "Another way" when it differs from the course), wrong, wrong only because the little words
+  (*sam, se, je*) are out of place, and **unsure**. Unsure answers don't count either way and go to Reports by themselves.
+- **"My answer is right too"** under a wrong typed answer files a report with one tap. The grade stays.
+- **Strict where it teaches:** wrong case, person, gender or clitic order is never accepted; `scripts/answers.test.ts` checks the
+  whole course. Dictation stays word for word. Typed Cyrillic is read as Latin, except in the Ćirilica module.
+- The alternatives in `answers.txt` were written for the app and have not been through the native reviewer yet.

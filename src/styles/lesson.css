@@ -156,6 +156,16 @@
   color: var(--red-ink);
 }
 
+.lesson-footer.is-unsure {
+  border-color: transparent;
+  background: var(--blue-soft);
+  color: var(--blue-ink);
+}
+
+.is-unsure .feedback-badge {
+  background: var(--blue);
+}
+
 .feedback {
   display: flex;
   align-items: flex-start;
@@ -245,6 +255,12 @@
 
 .feedback .feedback-note {
   font-weight: 600;
+}
+
+.feedback .dispute {
+  margin-top: var(--s-1);
+  padding-left: 0;
+  color: inherit;
 }
 
 .reading {
