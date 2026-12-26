@@ -1,5 +1,8 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { DeviceCheck } from '../components/DeviceCheck.tsx';
+import { wordTally } from '../engine/mastery.ts';
+import { useCourse } from '../ui/CourseContext.tsx';
+import { WordsKnown } from './WordsKnown.tsx';
 import { dayKey } from '../progress/dates.ts';
 import { clearReports, stats } from '../progress/progress.ts';
 import { reportsAsText } from '../progress/reports.ts';
@@ -17,6 +20,8 @@ const monthOf = (day: string) => new Date(`${day}T12:00`).toLocaleDateString('en
 export function MeScreen({ level }: { level: string }) {
   const progress = useProgress();
   const s = stats(progress, dayKey());
+  const course = useCourse();
+  const { words, phrases } = useMemo(() => wordTally(course, progress), [course, progress]);
   const [sound, setSound] = useState(getSettings().sound);
   const [pending, setPending] = useState<Backup | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
@@ -25,7 +30,7 @@ export function MeScreen({ level }: { level: string }) {
   const tiles: { icon: IconName; color: 'gold' | 'orange' | 'purple' | 'green' | 'blue' | 'red'; value: string; label: string }[] = [
     { icon: 'flame', color: 'orange', value: String(s.streak), label: 'Day streak' },
     { icon: 'bolt', color: 'gold', value: String(s.xp), label: 'Total XP' },
-    { icon: 'book', color: 'purple', value: String(s.wordsLearned), label: 'Words and phrases' },
+    { icon: 'book', color: 'purple', value: String(words.seen + words.learning + words.mastered), label: 'Words met' },
     { icon: 'trophy', color: 'green', value: String(s.unitsDone), label: 'Units completed' },
     { icon: 'check', color: 'blue', value: String(s.lessonsDone), label: 'Lessons done' },
     { icon: 'target', color: 'red', value: s.reviewAccuracy === null ? '–' : `${s.reviewAccuracy}%`, label: 'Review accuracy' },
@@ -72,6 +77,9 @@ export function MeScreen({ level }: { level: string }) {
           </div>
         ))}
       </div>
+
+      <h3 className="section-label">Your words</h3>
+      <WordsKnown words={words} phrases={phrases} />
 
       <h3 className="section-label">Your reports</h3>
       <div className="card backup">

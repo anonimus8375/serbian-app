@@ -453,3 +453,23 @@ Second half of the same request. Lesson content, unit order and the content sche
 - **Unclear Serbian is settled by rule, always the careful way:** an answer the rules can't judge counts neither for nor against; a word form
   that could be two things is never explained as one of them; a variant is accepted only if it is listed or follows from a rule in
   `src/engine/serbian.ts`; new sentences use only words and patterns the course already has.
+
+## Grammar comes back, words are counted honestly (26 December 2026)
+
+- **Every exercise is tagged** with the grammar cards its Serbian uses (`content/tags.json`, 19,860 exercises). The tags are worked out
+  when the content is compiled, from a table of word forms (`content/forms.txt`) and one line of rules per card
+  (`content/grammar-rules.txt`). Unit order, lesson ids and the lessons themselves are unchanged.
+- **Every card comes back in at least three later units**, about 2, 6, 16 and 40 units after its own (`content/spiral.json`; it was 4 cards
+  of 429). It is one word to write from memory in round two of a lesson, and two of them stand in each unit review. The sentence comes
+  from the later units where one has the pattern, otherwise from the card's own unit. When a card is due in Review, these sentences are used too.
+- **Exceptions, because the course ends:** cards of the last two units come back in the units that are left (0, 1 or 2 times). *A2 in one
+  page* is a summary with no pattern of its own and never comes back by itself.
+- **Careful rules for the gaps:** a word is left out only when the rules read it one way; the dictionary form is shown when the word can belong
+  to one entry only. A form that could be two cases ("vidim kuće") is never used.
+- **A typed gap now takes every form the English allows** ("Kako ste?" for "Kako si?", *umorna* for *umoran*), as whole sentences already
+  did. Not when the rest of the sentence decides: "Idi pravo, molim Vas" and "Jesi li čuo, Una?" are wrong. Three slips in the
+  sentence rules came to light and are fixed ("mora da vratite", "šta vam mislite", "za te").
+- **Seen, Learning, Mastered** replace the single count of "words and phrases". Seen: met. Learning: used or remembered at least once.
+  Mastered: written from memory on two different days since it was last forgotten, once after 21 days or more without it. All forms of a word are one
+  word. Old progress keeps its schedule; written days are counted from now on, so Mastered starts at 0 for everybody.
+- **A failed jump-ahead test gives no XP** (it gave 20, even for 0%). Other tests are unchanged.

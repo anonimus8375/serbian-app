@@ -622,6 +622,70 @@
   font-size: var(--t-s);
 }
 
+.words-known {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.words-bar {
+  display: flex;
+  gap: 2px;
+  height: 14px;
+  border-radius: var(--r-full);
+  background: var(--sunk);
+  overflow: hidden;
+}
+
+.words-known .is-seen {
+  background: var(--ink-faint);
+}
+
+.words-known .is-learning {
+  background: var(--blue);
+}
+
+.words-known .is-mastered {
+  background: var(--green-bright);
+}
+
+.words-known :is(dl, dd) {
+  margin: 0;
+}
+
+.words-known dl {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.words-known dl > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+
+.words-known dt {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  font-weight: 800;
+}
+
+.words-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--r-full);
+}
+
+.words-known dd {
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.words-known dd.muted {
+  grid-column: 1 / -1;
+  font-size: var(--t-s);
+  font-weight: 600;
+}
+
 .setting-row {
   display: flex;
   align-items: center;

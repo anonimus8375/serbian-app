@@ -3,6 +3,7 @@
 import charactersJson from '../../content/characters.json';
 import answersJson from '../../content/answers.json';
 import lexicon from '../../content/lexicon.json';
+import spiral from '../../content/spiral.json';
 import cyrillicJson from '../../content/cyrillic.json';
 import type { Answers } from './answers.ts';
 import { buildCourse, type Course } from './course.ts';
@@ -15,7 +16,7 @@ export function loadCourse(): Course {
   if (cached) return cached;
   const files = import.meta.glob('../../content/units/*.json', { eager: true, import: 'default' });
   const units = Object.values(files) as Unit[];
-  cached = buildCourse(units, charactersJson as Character[], lexicon, answersJson as unknown as Answers);
+  cached = buildCourse(units, charactersJson as Character[], lexicon, answersJson as unknown as Answers, spiral);
   return cached;
 }
 

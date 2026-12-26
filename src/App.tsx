@@ -138,7 +138,7 @@ export function App() {
             />
           )}
           {tab === 'review' && (
-            <ReviewScreen due={s.due} left={s.reviewsLeft} weak={weak} learned={s.wordsLearned} accuracy={s.reviewAccuracy} onStart={startReview} />
+            <ReviewScreen due={s.due} left={s.reviewsLeft} weak={weak} learned={s.itemsMet} accuracy={s.reviewAccuracy} onStart={startReview} />
           )}
           {tab === 'grammar' && <GrammarScreen reached={reached} extra={cyrillicCard} />}
           {tab === 'me' && <MeScreen level={level} />}

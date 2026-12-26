@@ -137,11 +137,11 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
 
   // A grammar card opens the first time its pattern appears in a lesson.
   useEffect(() => {
-    if (!isLesson || !ex?.grammar) return;
+    if (!isLesson || !ex?.grammar || step?.lookback) return; // a look-back asks first, the card is one tap away
     if (getProgress().grammarSeen.includes(ex.grammar)) return;
     const found = course.grammar.get(ex.grammar);
     if (found) setCard(found.card);
-  }, [ex, isLesson, course]);
+  }, [ex, step, isLesson, course]);
 
   const closeCard = () => {
     if (card && isLesson) updateProgress((p) => markGrammarSeen(p, card.id));
@@ -223,7 +223,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
       updateProgress((p, today) => finishLesson(p, { lessonId, xp, accuracy, items: [] }, today));
     } else {
       passed = accuracy >= PASS_ACCURACY;
-      xp = sessionXp(session.kind, { perfect });
+      xp = sessionXp(session.kind, { perfect, passed });
       if ((session.kind === 'unit-review' || session.kind === 'test-out') && passed && session.unit) {
         // Testing out passes every unit it skips; a unit review only its own.
         const units = session.kind === 'test-out' ? unitsToSkip(course, session.unit, progress) : [session.unit];
@@ -358,6 +358,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   }
 
   const tone = feedback && scored(step) ? (feedback.unsure ? 'is-unsure' : feedback.correct ? 'is-correct' : 'is-wrong') : '';
+  // The unit, not the card: a title such as “sunčano je” would give the answer away.
+  const lookbackUnit = step.lookback ? course.grammar.get(step.lookback)?.unit : undefined;
   const fresh = step.meet ? 0 : (step.fresh?.length ?? 0);
   const props = {
     checked: feedback !== null,
@@ -392,8 +394,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
           <h2 className="instruction">{ex.instruction ?? defaultInstruction(ex, course.characters[speakerOf(ex) ?? '']?.name)}</h2>
           {step.recycled && (
             <p className="new-tag recycled-tag">
-              <span>↻ Practice</span>
-              From an earlier lesson
+              <span>↻ {step.lookback ? 'Grammar you know' : 'Practice'}</span>
+              {lookbackUnit ? `From “${lookbackUnit.titleEn}”` : 'From an earlier lesson'}
             </p>
           )}
           {step.recall && !step.recycled && (

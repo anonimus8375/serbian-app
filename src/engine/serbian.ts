@@ -171,10 +171,12 @@ function otherYou(clauses: string[][], ctx: SerbianContext): string[][] | null {
   const swap = (w: string, i: number, clause: string[]): string => {
     const you = clause.some((x) => /^(si|nisi|jesi|ste|niste|jeste|bi|biste|budeš|budete)$/.test(x));
     if (!formal) {
-      if (w === 'ti' && i === 0) return 'vi';
+      // "Ti znaš" and "šta ti misliš", but "šta ti treba": there it is "to you".
+      if (w === 'ti' && (i === 0 || clause.some((x) => /[aei]š$/.test(x) && !NOT_YOU.has(x)))) return 'vi';
       if (YOU_TO_VI[w]) return YOU_TO_VI[w];
       if (/[aei]š$/.test(w) && !NOT_YOU.has(w)) return `${w.slice(0, -1)}te`;
-      if (orders.has(w)) return `${w}te`;
+      // "Vrati!", but not "mora da vrati", "neka vrati".
+      if (orders.has(w) && !clause.includes('da') && !clause.includes('neka')) return `${w}te`;
       if (you && ctx.pos(w) !== 'noun') {
         const f = toF.get(w) ?? (toM.has(w) ? w : (participleToF(w) ?? (participleToM(w) ? w : null)));
         if (f && !(ctx.pos(clause[i + 1] ?? '') === 'noun' && toF.has(w))) return `${f.slice(0, -1)}i`;
@@ -182,6 +184,7 @@ function otherYou(clauses: string[][], ctx: SerbianContext): string[][] | null {
       return w;
     }
     if (w === 'vi') return 'ti';
+    if (w === 'vas' && PREPOSITIONS.has(clause[i - 1])) return 'tebe';
     if (VI_TO_YOU[w]) return VI_TO_YOU[w];
     if (isVi(w)) return orders.has(w.slice(0, -2)) ? w.slice(0, -2) : `${w.slice(0, -2)}š`;
     if (you && /li$/.test(w) && w.length > 3) return participleToM(`${w.slice(0, -1)}a`) ?? w;
@@ -475,6 +478,9 @@ const SUBJECT_OF: [RegExp, string][] = [
 const ONE_SEX = /\((?:[^)]*\b)?(?:wo)?man\b[^)]*\)/i;
 const ONE_YOU = /\((?:[^)]*\b)?(?:polite|formal|informal|friend|several)\b[^)]*\)|\bkids\b|\bsir\b|\bmadam\b|\baunt(ie)?\b|\buncle\b|, \w+ and \w+|\byou all\b|\byourselves\b/i;
 
+/** "Did you hear, Una?": the one spoken to is a woman, or a man, whatever the speaker is. */
+const ADDRESSED = /(?:^|, )(?:una|ana|jelena|vesna|tara|sara|lidija|marko|luka|nenad|miloš|stefan|alberto)[?!.,]/i;
+
 const variantCache = new WeakMap<Answers, Map<string, string[][][]>>();
 
 /** The course's sentence in every version that depends on who speaks to whom. */
@@ -488,7 +494,8 @@ function versions(model: string, prompt: string, ctx: SerbianContext): string[][
     out = [clauses];
     const add = (v: string[][] | null) => v && out!.push(v);
     if (!ONE_YOU.test(prompt)) add(otherYou(clauses, ctx));
-    if (!ONE_SEX.test(prompt)) for (const v of [...out]) add(otherSex(v, ctx));
+    const toSomebody = ADDRESSED.test(prompt) && clauses.flat().some((w) => /^(si|nisi|jesi|budeš|ste|niste|jeste)$/.test(w));
+    if (!ONE_SEX.test(prompt) && !toSomebody) for (const v of [...out]) add(otherSex(v, ctx));
     known.set(key, out);
   }
   return out;
@@ -519,6 +526,16 @@ export function matchSerbian(input: string, accepted: readonly string[], prompt:
     }
   }
   return best;
+}
+
+/** "Idi pravo, molim Vas": a friend and a stranger in one breath. */
+export function mixesYou(sentence: string, answers: Answers): boolean {
+  const words = normalize(sentence).split(' ');
+  const orders = imperatives(answers);
+  const order = (w: string, i: number) => orders.has(w) && words[i - 1] !== 'da' && words[i - 1] !== 'neka';
+  const friend = words.some((w, i) => /^(si|nisi|jesi|ćeš|nećeš|hoćeš|budeš|nemoj|te|tebe|tebi|tobom|tvoj\p{L}*)$/u.test(w) || (/[aei]š$/.test(w) && !NOT_YOU.has(w)) || order(w, i));
+  const stranger = words.some((w) => /^(ste|niste|jeste|ćete|nećete|hoćete|budete|nemojte|vas|vam|vama|vaš\p{L}*)$/u.test(w) || (w.endsWith('te') && orders.has(w.slice(0, -2))));
+  return friend && stranger;
 }
 
 function oneSynonym(given: string[], model: string[], ctx: SerbianContext): boolean {

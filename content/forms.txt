@@ -1,0 +1,1057 @@
+# Words whose forms do not follow the rules in src/engine/forms.ts.
+#
+# `npm run content` turns this and the vocabulary into content/forms.json. The app uses it to say
+# what went wrong in an answer ("grad → gradu: after u, for where, the locative") and to find
+# sentences that use a grammar card. If a form is not certain, leave it out: the app then says nothing.
+#
+# stem= the word before most endings (otac: oc-)   pl= before plural endings (otac: očev-)
+# ov=yes/no  long plural (-ovi, -evi) or not        gpl= genitive plural    voc= calling form
+# sg = singular only   only = plural only   hard = k, g, h stay before -i   indecl = never changes
+# adj = declines like an adjective          foreign = ends in a vowel that stays (metro, metroa)
+# verbs: pres= ja form   they= oni form   past= before -la   pastm= he form   imp= ti command
+#        pass= passive (-n, -t)   aor= ja,ti/on,-,mi,vi,oni
+
+## living
+# Men and animals: the object looks like the genitive (vidim brata).
+drug prijatelj čovek momak dečak italijan srbin stranac državljanin šef programer inženjer lekar nastavnik student konobar radnik trgovac otac brat sin ujak stric rođak pas suprug sestrić bratanac tinejdžer muž vegetarijanac vozač kondukter putnik zet gost posetilac vršnjak prodavac meteorolog slavljenik saputnik igrač kum poznanik ortak saradnik sused pacijent stomatolog pedijatar ginekolog prvak pobednik stanovnik klijent tehničar radoholičar mehaničar šofer bik seljak majstor čuvar volonter dostavljač pošiljalac primalac policajac carinik doktor naslednik ljubitelj psiholog lažov prevarant licemer frizer muzičar zanatlija obućar krojač bravar stolar vodoinstalater električar ljubavnik samac glumac režiser lik voditelj gledalac producent čitalac negativac pripovedač protivnik vegan pušač nepušač pratilac korisnik influenser haker dužnik poslodavac kandidat stručnjak sekretar dobavljač pripravnik mentor blagajnik bogataš stanodavac stanar ljubimac posrednik podstanar zidar službenik notar kupac potrošač inspektor svetac sveštenik pop pravoslavac katolik musliman jevrejin anđeo đavo matičar svekar dever medo mezimac medved zamenik direktor pilot advokat kuvar pevač pisac slikar zubar vatrogasac milioner krivac svedok detektiv lopov zločinac ubica učitelj lav slon majmun tigar nosorog krokodil pingvin kengur noj orao jelen jež delfin kit novinar kralj osnivač lenjivac duh vampir vanzemaljac mačić hrčak papagaj zec veterinar instruktor konj magarac zlatar padobranac mladić političar vernik poslanik glasač vojnik komarac pauk mrav cimer burazer klinac frajer štreber pandur glupak idiot kreten debil prostak mangup vuk genije hvalisavac princ srećnik petao golub vrabac klovn pijanac komičar planinar spasilac vlasnik provalnik zatvorenik kriminalac zmaj junak vitez čarobnjak džin patuljak gospodin praktikant učesnik zakupac zakupodavac član pravnik ministar predsednik građanin urednik dopisnik penzioner golman trener navijač napadač kapiten pesnik umetnik vajar reditelj kritičar kompozitor dirigent književnik autor predak potomak pionir hirurg ortoped fizioterapeut unuk naučnik robot astronaut domaćin blizanac prevodilac početnik sagovornik šaljivdžija dečko marko miloš luka nikola stefan nenad alberto robert lopov popravljač starac krstitelj partizanovac zvezdaš
+
+## nouns
+# Fleeting a, l → o, and plurals that need saying.
+otac = stem=oc pl=očev voc=oče
+pas = stem=ps pl=ps ov=no gpl=pasa
+brat = sg voc=brate
+gospodin = sg voc=gospodine
+čovek = sg voc=čoveče
+dečko = sg
+drug = voc=druže
+prijatelj = voc=prijatelju
+sin = voc=sine
+muž = voc=mužu
+kum = voc=kume
+burazer = voc=burazeru
+stric = pl=stričev voc=striče ov=stričev
+zec = ov=zečev ins=zecom voc=zeče
+princ = ov=prinčev voc=prinče
+mesec = ins=mesecom gpl=meseci
+padež = ins=padežom
+srbin = pl=srb ov=no gpl=srba
+građanin = pl=građan gpl=građana
+državljanin = pl=državljan gpl=državljana
+jevrejin = pl=jevrej gpl=jevreja
+momak = stem=momk gpl=momaka voc=momče
+petak = stem=petk
+utorak = stem=utork
+četvrtak = stem=četvrtk
+ponedeljak = stem=ponedeljk
+doručak = stem=doručk ov=doručkov
+ručak = stem=ručk ov=ručkov
+prašak = stem=prašk ov=praškov
+sastanak = stem=sastank gpl=sastanaka
+pesak = stem=pesk sg
+šljunak = stem=šljunk sg
+pljusak = stem=pljusk ov=pljuskov
+rastanak = stem=rastank gpl=rastanaka
+polazak = stem=polask gpl=polazaka
+dolazak = stem=dolask gpl=dolazaka
+ulazak = stem=ulask gpl=ulazaka
+povratak = stem=povratk gpl=povrataka
+zadatak = stem=zadatk pl=zadatk gpl=zadataka
+izuzetak = stem=izuzetk gpl=izuzetaka
+podatak = stem=podatk gpl=podataka
+nedostatak = stem=nedostatk gpl=nedostataka
+početak = stem=početk gpl=početaka
+trenutak = stem=trenutk gpl=trenutaka
+dobitak = stem=dobitk gpl=dobitaka
+gubitak = stem=gubitk gpl=gubitaka
+zaključak = stem=zaključk gpl=zaključaka
+nastavak = stem=nastavk gpl=nastavaka
+oporavak = stem=oporavk sg
+boravak = stem=boravk gpl=boravaka
+napredak = stem=napretk sg
+pritisak = stem=pritisk gpl=pritisaka
+snimak = stem=snimk gpl=snimaka
+produžetak = stem=produžetk gpl=produžetaka
+pogodak = stem=pogotk gpl=pogodaka
+ustupak = stem=ustupk gpl=ustupaka
+lepak = stem=lepk ov=lepkov
+priključak = stem=priključk gpl=priključaka
+otisak = stem=otisk gpl=otisaka
+utisak = stem=utisk gpl=utisaka
+ćošak = stem=ćošk ov=ćoškov
+naglasak = stem=naglask gpl=naglasaka
+spisak = stem=spisk ov=spiskov
+trošak = stem=trošk ov=troškov
+višak = stem=višk ov=viškov
+patuljak = stem=patuljk gpl=patuljaka
+predak = stem=pretk gpl=predaka
+potomak = stem=potomk gpl=potomaka
+mozak = stem=mozg ov=mozgov
+zamak = stem=zamk ov=zamkov
+hrčak = stem=hrčk gpl=hrčaka
+obrazac = stem=obrasc gpl=obrazaca
+vrabac = stem=vrapc gpl=vrabaca
+svetac = stem=svec gpl=svetaca
+zanatlija = pl=zanatlij
+kašalj = stem=kašlj sg
+češalj = stem=češlj ov=češljev
+čučanj = stem=čučnj ov=čučnjev
+bubanj = stem=bubnj ov=bubnjev
+vetar = stem=vetr ov=vetrov
+centar = stem=centr
+litar = stem=litr gpl=litara
+metar = stem=metr gpl=metara
+santimetar = stem=santimetr gpl=santimetara
+ministar = stem=ministr gpl=ministara
+pedijatar = stem=pedijatr gpl=pedijatara
+svekar = stem=svekr ov=svekrov
+tigar = stem=tigr ov=tigrov
+adapter = stem=adapter
+lakat = stem=lakt ov=laktov
+nokat = stem=nokt gpl=noktiju
+akcenat = stem=akcent gpl=akcenata
+talenat = stem=talent gpl=talenata
+zajam = stem=zajm ov=zajmov
+sajam = stem=sajm ov=sajmov
+san = stem=sn ov=snov
+posao = stem=posl ov=poslov
+deo = stem=del ov=delov
+veo = stem=vel ov=velov
+ugao = stem=ugl ov=uglov
+pakao = stem=pakl sg
+anđeo = stem=anđel gpl=anđela
+petao = stem=petl ov=petlov
+orao = stem=orl ov=orlov
+smisao = stem=smisl sg
+sto = stem=stol ov=stolov
+dan = ov=no
+sat = ov=no gpl=sati
+gost = ov=no gpl=gostiju
+konj = ov=no gpl=konja
+zub = ov=no gpl=zuba
+prst = ov=no gpl=prstiju
+mrav = ov=no gpl=mrava
+minut = gpl=minuta
+put = ov=putev
+par = ov=yes
+kraj = ov=yes
+noj = ov=yes
+golub = ov=golubov
+kamen = ov=kamenov
+lažov = ov=no
+medo = sg
+taksi = pl=taksij
+radio = stem=radij foreign
+auto = sg
+metro = stem=metro foreign
+milano = stem=milan sg
+intervju = stem=intervju foreign
+kaput = ov=no
+klub = ov=yes
+maj = sg
+jun = sg
+jul = sg
+mart = sg
+mrak = sg
+sneg = ov=yes
+mir = sg
+smeh = sg
+ponos = sg
+prag = ov=yes
+đavo = stem=đavol
+ruski = adj
+hrvatski = adj
+mobilni = adj
+daljinski = adj
+zaposleni = adj
+nadređeni = adj
+osumnjičeni = adj
+hemijska = adj
+hrvatska = adj sg
+engleska = adj sg
+francuska = adj sg
+ekonomista = pli
+ateista = pli
+optimista = pli
+pesimista = pli
+specijalista = pli
+taksista = pli
+arhitekta = pli
+vođa = pl=vođ
+ujak = gpl=ujaka
+čas = ov=yes
+podatke = skip
+kvadrata = skip
+braku = skip
+raspoloženja = skip
+dokumenta = skip
+strpljenja = skip
+kapi = skip
+kondiciji = skip
+stazom = skip
+veštine = skip
+kravatu = skip
+taksu = skip
+zamenu = skip
+garanciju = skip
+popravke = skip
+liturgiju = skip
+venčanici = skip
+kovertu = skip
+sali = skip
+operaciju = skip
+zdravicu = skip
+tremu = skip
+posledice = skip
+lice = gpl=lica
+jaje = gpl=jaja
+rame = stem=ramen
+vreme = stem=vremen
+nevreme = stem=nevremen
+ime = stem=imen
+prezime = stem=prezimen
+seme = stem=semen
+dete = stem=detet pl=!
+uže = stem=užet gpl=užadi
+dugme = stem=dugmet pl=dugmić gpl=dugmića
+ćebe = stem=ćebet pl=!
+veče = stem=večer g=f
+drvo = stem=drvet pl=drv
+nebo = pl=nebes
+pile = stem=pilet pl=!
+tele = stem=telet pl=!
+prase = stem=praset pl=!
+jare = stem=jaret pl=!
+štene = stem=štenet pl=!
+kumče = stem=kumčet pl=!
+parče = stem=parčet pl=parčić gpl=parčića
+klupče = stem=klupčet
+dupe = stem=dupet
+podne = stem=podnev
+doba = indecl
+kolo = gpl=kola
+staklo = gpl=stakala
+pismo = gpl=pisama
+društvo = gpl=društava
+zrno = gpl=zrna
+platno = gpl=platna
+rebro = gpl=rebara
+jezero = gpl=jezera
+selo = gpl=sela
+mesto = gpl=mesta
+pitanje = gpl=pitanja
+majka = gpl=majki voc=majko
+devojka = gpl=devojaka voc=devojko
+sestra = gpl=sestara voc=sestro
+baba = voc=baba
+baka = hard voc=bako
+mama = voc=mama
+tata = voc=tata
+deda = voc=deda
+teča = voc=teča
+una = voc=una
+ana = voc=ana
+tara = voc=tara
+tetka = hard voc=tetka
+rođaka = hard
+mačka = hard gpl=mačaka
+patka = hard gpl=pataka
+lutka = hard gpl=lutaka
+kocka = hard
+tačka = hard gpl=tačaka
+dvotačka = hard
+žvaka = hard
+frka = hard
+ćorka = hard
+crnka = hard
+maska = hard
+guska = hard gpl=gusaka
+joga = hard sg
+liga = hard
+bitanga = hard
+četka = hard
+alatka = hard
+kaciga = hard
+vaga = hard
+psovka = hard
+kolevka = hard
+zamka = hard
+bajka = hard
+bitka = hard
+pljačka = hard
+packa = hard
+kvaka = hard
+školjka = hard
+žena = gpl=žena voc=ženo
+knjiga = gpl=knjiga
+ruka = gpl=ruku
+noga = gpl=nogu
+godina = gpl=godina
+nedelja = gpl=nedelja
+minuta = gpl=minuta
+kuća = gpl=kuća
+soba = gpl=soba
+čaša = gpl=čaša
+flaša = gpl=flaša
+kafa = gpl=kafa
+osoba = gpl=osoba
+greška = gpl=grešaka
+žurka = gpl=žurki
+igra = gpl=igara
+utakmica = gpl=utakmica
+karta = gpl=karata
+ideja = gpl=ideja
+torba = gpl=torbi
+banka = gpl=banaka
+marka = hard gpl=maraka
+trojka = hard
+kći = skip
+noć = ins=noću gpl=noći
+reč = ins=rečju
+stvar = ins=stvarju
+ljubav = ins=ljubavlju
+pomoć = ins=pomoću
+krv = ins=krvlju
+smrt = ins=smrću
+bolest = ins=bolešću
+mast = ins=mašću
+kost = ins=košću
+so = stem=sol
+jesen = ins=jeseni
+večer = ins=večeri
+peć = ins=peći
+žeđ = ins=žeđu
+glad = ins=glađu
+uši = gpl=ušiju
+oči = gpl=očiju
+
+poljubac = stem=poljupc gpl=poljubaca
+obilazak = stem=obilask gpl=obilazaka
+ćerka = hard
+
+## adjectives
+dobar = stem=dobr comp=bolj
+loš = comp=gor
+veliki = base stem=velik comp=već
+velik = comp=već
+mali = base stem=mal comp=manj
+visok = comp=viš
+nizak = stem=nisk comp=niž
+dug = comp=duž
+dugačak = stem=dugačk
+kratak = stem=kratk comp=krać
+lep = comp=lepš
+lak = comp=lakš
+mek = comp=mekš
+star = comp=starij
+mlad = comp=mlađ
+drag = comp=draž
+jak = comp=jač
+tih = comp=tiš
+brz = comp=brž
+skup = comp=skuplj
+težak = stem=tešk comp=tež
+blizak = stem=blisk comp=bliž
+dalek = comp=dalj
+širok = comp=šir
+dubok = comp=dublj
+uzak = stem=usk comp=už
+sladak = stem=slatk comp=slađ
+gorak = stem=gork comp=gorč
+tanak = stem=tank comp=tanj
+plitak = stem=plitk comp=plić
+drzak = stem=drsk nocomp
+vitak = stem=vitk nocomp
+punačak = stem=punačk nocomp
+ljut = comp=ljuć
+crn = comp=crnj
+beo = stem=bel comp=belj
+debeo = stem=debel comp=deblj
+glup = comp=gluplj
+strog = comp=strož
+blag = comp=blaž
+tvrd = comp=tvrđ
+grub = comp=grublj
+gust = comp=gušć
+topao = stem=topl comp=toplij
+svetao = stem=svetl comp=svetlij
+okrugao = stem=okrugl nocomp
+nevaljao = stem=nevaljal
+istekao = stem=istekl nocomp
+kiseo = stem=kisel
+veseo = stem=vesel
+ceo = stem=cel nocomp
+zreo = stem=zrel
+zao = stem=zl comp=gor
+oštar = stem=oštr
+hrabar = stem=hrabr
+mokar = stem=mokr
+mudar = stem=mudr
+bolestan = stem=bolesn
+izvestan = stem=izvesn
+neizvestan = stem=neizvesn
+koristan = stem=korisn
+beskoristan = stem=beskorisn
+radostan = stem=radosn
+pijan = stem=pijan
+kuvan = stem=kuvan nocomp
+razočaran = stem=razočaran nocomp
+iznerviran = stem=iznerviran nocomp
+vaspitan = stem=vaspitan
+nevaspitan = stem=nevaspitan
+motivisan = stem=motivisan
+doteran = stem=doteran
+našminkan = stem=našminkan nocomp
+rasejan = stem=rasejan
+prostran = stem=prostran
+šokiran = stem=šokiran nocomp
+odan = stem=odan
+talentovan = stem=talentovan
+očuvan = stem=očuvan
+zainteresovan = stem=zainteresovan
+začaran = stem=začaran nocomp
+roze = indecl
+braon = indecl
+teget = indecl
+bež = indecl
+lila = indecl
+kul = indecl
+super = indecl
+fer = indecl
+živ = nocomp
+
+## verbs
+pisati = pres=pišem
+napisati = pres=napišem
+upisati = pres=upišem
+dopisati = pres=dopišem
+zapisati = pres=zapišem
+potpisati = pres=potpišem
+kazati = pres=kažem
+pokazati = pres=pokažem
+dokazati = pres=dokažem
+predlagati = pres=predlažem
+lagati = pres=lažem
+slagati = pres=slažem
+odlagati = pres=odlažem
+ulagati = pres=ulažem
+izlagati = pres=izlažem
+pomagati = pres=pomažem
+vezati = pres=vežem
+povezati = pres=povežem
+obrisati = pres=obrišem
+izbrisati = pres=izbrišem
+smejati = pres=smejem
+nasmejati = pres=nasmejem
+kajati = pres=kajem
+lajati = pres=lajem
+trajati = pres=trajem
+brijati = pres=brijem
+sijati = pres=sijam
+ustajati = pres=ustajem
+ostajati = pres=ostajem
+pristajati = pres=pristajem
+nestajati = pres=nestajem
+stajati = pres=stojim imp=stoj
+postojati = pres=postojim
+bojati = pres=bojim imp=boj
+brojati = pres=brojim
+prebrojati = pres=prebrojim
+dodavati = pres=dodajem
+prodavati = pres=prodajem
+izdavati = pres=izdajem
+poznavati = pres=poznajem
+zaspati = pres=zaspim
+držati = pres=držim
+izdržati = pres=izdržim
+pridržati = pres=pridržim
+zadržati = pres=zadržim
+bežati = pres=bežim
+trčati = pres=trčim
+potrčati = pres=potrčim
+istrčati = pres=istrčim
+pretrčati = pres=pretrčim
+dotrčati = pres=dotrčim
+ćutati = pres=ćutim
+ležati = pres=ležim
+zvučati = pres=zvučim
+stati = pres=stanem
+postati = pres=postanem
+nestati = pres=nestanem
+ostati = pres=ostanem
+zastati = pres=zastanem
+pristati = pres=pristanem
+ustati = pres=ustanem
+prestati = pres=prestanem
+odustati = pres=odustanem
+rastati = pres=rastanem
+zvati = pres=zovem
+pozvati = pres=pozovem
+nazvati = pres=nazovem
+izazvati = pres=izazovem
+brati = pres=berem
+izabrati = pres=izaberem
+odabrati = pres=odaberem
+sabrati = pres=saberem
+prati = pres=perem
+oprati = pres=operem
+slati = pres=šaljem imp=šalji
+poslati = pres=pošaljem imp=pošalji
+plakati = pres=plačem
+vikati = pres=vičem
+mahati = pres=mašem
+poticati = pres=potičem
+isticati = pres=ističem
+uticati = pres=utičem
+podsticati = pres=podstičem
+preticati = pres=pretičem
+kretati = pres=krećem
+okretati = pres=okrećem
+disati = pres=dišem
+mirisati = pres=mirišem
+jahati = pres=jašem
+umirati = pres=umirem
+umivati = pres=umivam
+uživati = pres=uživam
+pozivati = pres=pozivam
+zalivati = pres=zalivam
+šaputati = pres=šapućem
+šaptati = pres=šapćem
+zviždati = pres=zviždim
+kašljati = pres=kašljem
+penjati = pres=penjem
+srati = pres=serem
+jebati = pres=jebem
+dati = pres=dam they=daju/dadu imp=daj pass=dat aor=dadoh,dade,-,-,-,dadoše
+prodati = pres=prodam pass=prodat
+predati = pres=predam pass=predat
+izdati = pres=izdam pass=izdat
+udati = pres=udam pass=udat
+dodati = pass=dodat
+poznati = pass=poznat
+otkazati = pres=otkažem
+zakazati = pres=zakažem
+ispričati = pass=ispričan
+razumeti = pres=razumem they=razumeju imp=no
+umeti = pres=umem they=umeju imp=no
+smeti = pres=smem they=smeju imp=no
+uspeti = pres=uspem they=uspeju/uspu imp=no
+izumeti = pres=izumem they=izumeju imp=no
+uzeti = pres=uzmem pass=uzet
+preuzeti = pres=preuzmem pass=preuzet
+oduzeti = pres=oduzmem pass=oduzet
+preduzeti = pres=preduzmem pass=preduzet
+početi = pres=počnem pass=početa aor=počeh,poče
+popeti = pres=popnem
+zakleti = pres=zakunem
+videti = imp=vidi pass=viđen aor=videh,vide
+uvideti = pass=uviđen
+predvideti = pass=predviđen
+gledati = pass=gledan
+hteti = skip
+biti = skip
+imati = pass=no
+nemati = pres=nemam past=no imp=nemoj pass=no
+ići = pres=idem past=iš imp=idi aor=idoh,ide
+ući = pres=uđem past=uš imp=uđi aor=uđoh,uđe
+izaći = pres=izađem past=izaš imp=izađi aor=izađoh,izađe
+doći = pres=dođem past=doš imp=dođi aor=dođoh,dođe,-,dođosmo,dođoste,dođoše
+otići = pres=odem past=otiš imp=idi aor=odoh,ode,-,odosmo,odoste,odoše
+naći = pres=nađem past=naš imp=nađi pass=nađen aor=nađoh,nađe
+preći = pres=pređem past=preš imp=pređi aor=pređoh,pređe
+proći = pres=prođem past=proš imp=prođi aor=prođoh,prođe
+sići = pres=siđem past=siš imp=siđi
+obići = pres=obiđem past=obiš imp=obiđi pass=obiđen
+prići = pres=priđem past=priš imp=priđi
+zaći = pres=zađem past=zaš imp=zađi
+snaći = pres=snađem past=snaš imp=snađi
+zaobići = pres=zaobiđem past=zaobiš imp=zaobiđi
+mimoići = pres=mimoiđem past=mimoiš imp=mimoiđi
+stići = pres=stignem past=stig imp=stigni aor=stigoh,stiže,-,stigosmo,stigoste,stigoše
+postići = pres=postignem past=postig pass=postignut
+dostići = pres=dostignem past=dostig pass=dostignut
+pomoći = pres=pomognem past=pomog imp=pomozi
+reći = pres=reknem past=rek imp=reci pass=rečen aor=rekoh,reče,-,rekosmo,rekoste,rekoše
+leći = pres=legnem past=leg imp=lezi
+prileći = pres=prilegnem past=prileg
+opeći = pres=opečem they=opeku past=opek imp=opeci pass=opečen
+ispeći = pres=ispečem they=ispeku past=ispek imp=ispeci pass=ispečen
+peći = pres=pečem they=peku past=pek imp=peci pass=pečen
+seći = pres=sečem they=seku past=sek imp=seci pass=sečen
+iseći = pres=isečem they=iseku past=isek imp=iseci pass=isečen
+poseći = pres=posečem they=poseku past=posek imp=poseci pass=posečen
+vući = pres=vučem they=vuku past=vuk imp=vuci
+svući = pres=svučem they=svuku past=svuk imp=svuci pass=svučen
+obući = pres=obučem they=obuku past=obuk imp=obuci pass=obučen
+provući = pres=provučem they=provuku past=provuk imp=provuci
+povući = pres=povučem they=povuku past=povuk imp=povuci pass=povučen
+navići = pres=naviknem past=navik pass=naviknut
+odvići = pres=odviknem past=odvik
+podići = pres=podignem past=podig pass=podignut
+dići = pres=dignem past=dig
+pobeći = pres=pobegnem past=pobeg aor=pobegoh,pobeže
+izbeći = pres=izbegnem past=izbeg
+istaći = pres=istaknem past=istak pass=istaknut
+promaći = pres=promaknem past=promak
+pući = pres=puknem past=puk
+jesti = pres=jedem past=je imp=jedi
+pojesti = pres=pojedem past=poje imp=pojedi pass=pojeden
+prejesti = pres=prejedem past=preje
+najesti = pres=najedem past=naje
+ujesti = pres=ujedem past=uje
+sesti = pres=sednem past=se imp=sedi aor=sedoh,sede
+sresti = pres=sretnem past=sre imp=sretni
+susresti = pres=susretnem past=susre
+pasti = pres=padnem past=pa aor=padoh,pade
+ispasti = pres=ispadnem past=ispa
+dopasti = pres=dopadnem past=dopa
+napasti = pres=napadnem past=napa pass=napadnut
+propasti = pres=propadnem past=propa
+ukrasti = pres=ukradem past=ukra pass=ukraden
+rasti = pres=rastem past=ras
+narasti = pres=narastem past=naras
+zarasti = pres=zarastem past=zaras
+doneti = pres=donesem past=done imp=donesi pass=donet/donesen aor=donesoh,donese
+odneti = pres=odnesem past=odne imp=odnesi pass=odnet
+podneti = pres=podnesem past=podne imp=podnesi pass=podnet
+preneti = pres=prenesem past=prene imp=prenesi pass=prenet
+poneti = pres=ponesem past=pone imp=ponesi pass=ponet
+dovesti = pres=dovedem past=dove imp=dovedi pass=doveden
+odvesti = pres=odvedem past=odve imp=odvedi pass=odveden
+provesti = pres=provedem past=prove imp=provedi pass=proveden
+razvesti = pres=razvedem past=razve imp=razvedi pass=razveden
+prevesti = pres=prevedem past=preve imp=prevedi pass=preveden
+navesti = pres=navedem past=nave imp=navedi pass=naveden
+saplesti = pres=sapletem past=saple
+plesti = pres=pletem past=ple
+spasti = pres=spasem past=spas pass=spasen
+umreti = pres=umrem past=umr pastm=umro aor=umreh,umre
+prosuti = pres=prospem past=prosu pass=prosut
+čuti = pres=čujem past=ču
+obuti = pres=obujem past=obu
+izuti = pres=izujem past=izu
+piti = pres=pijem
+popiti = pres=popijem
+ubiti = pres=ubijem
+dobiti = pres=dobijem
+razbiti = pres=razbijem
+pobiti = pres=pobijem
+sakriti = pres=sakrijem
+otkriti = pres=otkrijem
+pokriti = pres=pokrijem
+umiti = pres=umijem
+zaviti = pres=zavijem
+naliti = pres=nalijem
+zaliti = pres=zalijem
+sipati = pres=sipam
+probiti = pres=probijem
+odbiti = pres=odbijem pass=odbijen
+prebiti = pres=prebijem
+nabiti = pres=nabijem
+goreti = pres=gorim
+klizati = pres=klizam
+pušiti = pass=no
+voziti = pass=no
+napraviti = pass=napravljen
+ostaviti = pass=ostavljen
+zaboraviti = pass=zaboravljen
+platiti = pass=plaćen
+zatvoriti = pass=zatvoren
+otvoriti = pass=otvoren
+kupiti = pass=kupljen
+izgubiti = pass=izgubljen
+roditi = pass=rođen
+završiti = pass=završen
+uraditi = pass=urađen
+pustiti = pres=pustim pass=pušten
+srušiti = pass=srušen
+odmoriti = pass=odmoren
+
+moći = skip
+usisati = pres=usisam
+
+## others
+# Written out in full: case.number.gender:form, with / between forms that mean the same.
+ja = pron nom.sg.1:ja gen.sg.1:mene/me dat.sg.1:meni/mi acc.sg.1:mene/me ins.sg.1:mnom
+ti = pron nom.sg.2:ti gen.sg.2:tebe/te dat.sg.2:tebi/ti acc.sg.2:tebe/te ins.sg.2:tobom
+on = pron nom.sg.3.m:on gen.sg.3.m:njega/ga dat.sg.3.m:njemu/mu acc.sg.3.m:njega/ga ins.sg.3.m:njim/njime
+ona = pron nom.sg.3.f:ona gen.sg.3.f:nje/je dat.sg.3.f:njoj/joj acc.sg.3.f:nju/je/ju ins.sg.3.f:njom/njome
+mi = pron nom.pl.1:mi gen.pl.1:nas dat.pl.1:nama/nam acc.pl.1:nas ins.pl.1:nama
+vi = pron nom.pl.2:vi gen.pl.2:vas dat.pl.2:vama/vam acc.pl.2:vas ins.pl.2:vama
+oni = pron nom.pl.3.m:oni nom.pl.3.f:one gen.pl.3:njih/ih dat.pl.3:njima/im acc.pl.3:njih/ih ins.pl.3:njima
+sebe = pron gen:sebe acc:sebe/se dat:sebi ins:sobom
+ko = pron nom.sg:ko gen.sg:koga/kog acc.sg:koga/kog dat.sg:kome/kom ins.sg:kim/kime
+šta = pron nom.sg:šta/što acc.sg:šta/što gen.sg:čega dat.sg:čemu ins.sg:čime/čim
+neko = pron nom.sg:neko gen.sg:nekoga/nekog acc.sg:nekoga/nekog dat.sg:nekome/nekom ins.sg:nekim
+niko = pron nom.sg:niko gen.sg:nikoga/nikog acc.sg:nikoga/nikog dat.sg:nikome/nikom ins.sg:nikim
+nešto = pron nom.sg:nešto acc.sg:nešto gen.sg:nečega dat.sg:nečemu ins.sg:nečim
+ništa = pron nom.sg:ništa acc.sg:ništa gen.sg:ničega dat.sg:ničemu ins.sg:ničim
+svako = pron nom.sg:svako gen.sg:svakoga acc.sg:svakoga dat.sg:svakome
+biti = verb inf:biti pres.sg.1:sam/jesam/nisam pres.sg.2:si/jesi/nisi pres.sg.3:je/jeste/jest/nije pres.pl.1:smo/jesmo/nismo pres.pl.2:ste/jeste/niste pres.pl.3:su/jesu/nisu past.sg.m:bio past.sg.f:bila past.sg.n:bilo past.pl.m:bili past.pl.f:bile past.pl.n:bila imp.sg.2:budi imp.pl.2:budite imp.pl.1:budimo fut.sg.1:budem fut.sg.2:budeš fut.sg.3:bude fut.pl.1:budemo fut.pl.2:budete fut.pl.3:budu cond.sg.1:bih cond.sg.2:bi cond.sg.3:bi cond.pl.1:bismo cond.pl.2:biste cond.pl.3:bi inf.sg.1:biću inf.sg.2:bićeš inf.sg.3:biće inf.pl.1:bićemo inf.pl.2:bićete inf.pl.3:biće
+hteti = verb inf:hteti pres.sg.1:hoću/ću/neću pres.sg.2:hoćeš/ćeš/nećeš pres.sg.3:hoće/će/neće pres.pl.1:hoćemo/ćemo/nećemo pres.pl.2:hoćete/ćete/nećete pres.pl.3:hoće/će/neće past.sg.m:hteo past.sg.f:htela past.sg.n:htelo past.pl.m:hteli past.pl.f:htele
+moći = verb inf:moći pres.sg.1:mogu pres.sg.2:možeš pres.sg.3:može pres.pl.1:možemo pres.pl.2:možete pres.pl.3:mogu past.sg.m:mogao past.sg.f:mogla past.sg.n:moglo past.pl.m:mogli past.pl.f:mogle
+moj = pron stem=moj
+tvoj = pron stem=tvoj
+svoj = pron stem=svoj
+naš = pron stem=naš
+vaš = pron stem=vaš
+njegov = pron stem=njegov
+njen = pron stem=njen
+njihov = pron stem=njihov
+koji = pron stem=koj
+čiji = pron stem=čij
+ovaj = pron stem=ov
+taj = pron stem=t
+onaj = pron stem=on
+neki = pron stem=nek
+nikakav = pron stem=nikakv
+svaki = pron stem=svak
+kakav = pron stem=kakv
+takav = pron stem=takv
+ovakav = pron stem=ovakv
+onakav = pron stem=onakv
+nekakav = pron stem=nekakv
+kolik = pron stem=kolik
+koliki = pron stem=kolik
+isti = pron stem=ist
+sam = pron stem=sam
+sav = pron stem=sv
+jedan = pron stem=jedn
+dva = num nom.pl.m:dva acc.pl.m:dva nom.pl.n:dva acc.pl.n:dva
+dve = num nom.pl.f:dve acc.pl.f:dve
+oba = num nom.pl.m:oba nom.pl.f:obe
+
+## extra
+# Names, and words the course uses without a vocabulary entry of their own.
+una = pos=noun g=f sg voc=una hard
+tara = pos=noun g=f sg voc=tara hard
+vesna = pos=noun g=f sg voc=vesna hard
+lidija = pos=noun g=f sg voc=lidija hard
+duda = pos=noun g=f sg voc=duda hard
+ana = pos=noun g=f sg voc=ana hard
+loja = pos=noun g=f sg voc=loja hard
+sara = pos=noun g=f sg voc=sara hard
+jelena = pos=noun g=f sg voc=jelena hard
+alberto = pos=noun g=m sg living voc=alberto
+marko = pos=noun g=m sg living voc=marko
+nenad = pos=noun g=m sg living voc=nenade
+miloš = pos=noun g=m sg living voc=miloše
+stefan = pos=noun g=m sg living voc=stefane
+zoran = pos=noun g=m sg living voc=zorane
+bogdan = pos=noun g=m sg living voc=bogdane
+luka = pos=noun g=m sg living voc=luka hard
+nikola = pos=noun g=m sg living voc=nikola hard
+niš = pos=noun g=m sg
+partizan = pos=noun g=m sg
+zlatibor = pos=noun g=m sg
+kalemegdan = pos=noun g=m sg
+hristos = pos=noun g=m sg living stem=hrist
+loto = pos=noun g=m sg
+jug = pos=noun g=m sg
+sever = pos=noun g=m sg
+grčka = pos=noun g=f adj sg
+španija = pos=noun g=f sg
+drina = pos=noun g=f sg
+ljudi = pos=noun g=m nom.pl:ljudi voc.pl:ljudi gen.pl:ljudi acc.pl:ljude dat.pl:ljudima ins.pl:ljudima
+deca = pos=noun g=f nom.pl:deca voc.pl:deco gen.pl:dece acc.pl:decu dat.pl:deci ins.pl:decom
+braća = pos=noun g=f nom.pl:braća voc.pl:braćo gen.pl:braće acc.pl:braću dat.pl:braći ins.pl:braćom
+roditelj = pos=noun g=m living
+kćerka = pos=noun g=f hard
+kći = pos=noun g=f nom.sg:kći gen.sg:kćeri dat.sg:kćeri acc.sg:kćer ins.sg:kćerkom
+oko = pos=noun g=n nom.sg:oko acc.sg:oko gen.sg:oka nom.pl:oči acc.pl:oči gen.pl:očiju dat.pl:očima ins.pl:očima
+uho = pos=noun g=n nom.sg:uho/uvo acc.sg:uho/uvo gen.sg:uha/uva nom.pl:uši acc.pl:uši gen.pl:ušiju dat.pl:ušima ins.pl:ušima
+leđa = pos=noun g=n only
+naočare = pos=noun g=f only
+makaze = pos=noun g=f only
+pantalone = pos=noun g=f only
+farmerke = pos=noun g=f only
+novine = pos=noun g=f only
+titlovi = pos=noun g=m only stem=titlov
+hiljada = pos=noun g=f gpl=hiljada
+dušica = pos=noun g=f
+cipela = pos=noun g=f
+tetovaža = pos=noun g=f
+kvadratura = pos=noun g=f
+popravka = pos=noun g=f
+šansa = pos=noun g=f
+sala = pos=noun g=f
+stotina = pos=noun g=f
+trešnja = pos=noun g=f gpl=trešanja
+breskva = pos=noun g=f gpl=bresaka
+kruška = pos=noun g=f gpl=krušaka
+smokva = pos=noun g=f gpl=smokava
+kokoška = pos=noun g=f gpl=kokošaka hard
+igra = pos=noun g=f
+lista = pos=noun g=f
+priča = pos=noun g=f
+ekonomija = pos=noun g=f
+gramatika = pos=noun g=f
+garancija = pos=noun g=f
+kravata = pos=noun g=f
+trema = pos=noun g=f
+taksa = pos=noun g=f
+zamena = pos=noun g=f
+liturgija = pos=noun g=f
+koverta = pos=noun g=f
+kondicija = pos=noun g=f
+operacija = pos=noun g=f
+zdravica = pos=noun g=f
+posledica = pos=noun g=f
+venčanica = pos=noun g=f
+veština = pos=noun g=f
+staza = pos=noun g=f
+sredina = pos=noun g=f
+mapa = pos=noun g=f
+šifra = pos=noun g=f
+recenzija = pos=noun g=f
+mreža = pos=noun g=f
+karta = pos=noun g=f
+prašina = pos=noun g=f
+šetnja = pos=noun g=f
+slušalica = pos=noun g=f
+fantastika = pos=noun g=f
+tehnologija = pos=noun g=f
+inteligencija = pos=noun g=f
+medicina = pos=noun g=f
+diploma = pos=noun g=f
+cigareta = pos=noun g=f
+baterija = pos=noun g=f
+pička = pos=noun g=f
+koža = pos=noun g=f
+koza = pos=noun g=f
+duša = pos=noun g=f
+milion = pos=noun g=m gpl=miliona
+dom = pos=noun g=m
+prelaz = pos=noun g=m
+podatak = pos=noun g=m stem=podatk gpl=podataka
+brak = pos=noun g=m
+šok = pos=noun g=m
+vrt = pos=noun g=m
+tok = pos=noun g=m
+tekst = pos=noun g=m
+bog = pos=noun g=m living voc=bože
+tip = pos=noun g=m
+titl = pos=noun g=m ov=titlov
+kvadrat = pos=noun g=m
+kilometar = pos=noun g=m stem=kilometr gpl=kilometara
+turista = pos=noun g=m living pli
+sastojak = pos=noun g=m stem=sastojk gpl=sastojaka
+točak = pos=noun g=m stem=točk ov=točkov
+projekat = pos=noun g=m stem=projekt gpl=projekata
+dokument = pos=noun g=m pl=dokument
+festival = pos=noun g=m
+rukav = pos=noun g=m
+podrum = pos=noun g=m
+profesor = pos=noun g=m living
+razred = pos=noun g=m
+princip = pos=noun g=m
+list = pos=noun g=m
+spoj = pos=noun g=m
+sef = pos=noun g=m
+mleko = pos=noun g=n sg
+sniženje = pos=noun g=n
+dokumenta = pos=noun g=n only
+međuvreme = pos=noun g=n stem=međuvremen sg
+sunčanje = pos=noun g=n
+viđenje = pos=noun g=n
+izdavanje = pos=noun g=n
+produženje = pos=noun g=n
+bacanje = pos=noun g=n
+čišćenje = pos=noun g=n
+objašnjenje = pos=noun g=n
+poverenje = pos=noun g=n
+prizemlje = pos=noun g=n
+pecivo = pos=noun g=n
+selo = pos=noun g=n
+unin = pos=adj nocomp
+tarin = pos=adj nocomp
+anin = pos=adj nocomp
+vesnin = pos=adj nocomp
+milošev = pos=adj nocomp
+babin = pos=adj nocomp
+tatin = pos=adj nocomp
+mamin = pos=adj nocomp
+markov = pos=adj nocomp
+jelenin = pos=adj nocomp
+lidijin = pos=adj nocomp
+dudin = pos=adj nocomp
+radin = pos=adj nocomp
+dedin = pos=adj nocomp
+lukin = pos=adj nocomp
+albertov = pos=adj nocomp
+nikolin = pos=adj nocomp
+nenadov = pos=adj nocomp
+stefanov = pos=adj nocomp
+stari = pos=adj stem=star nocomp
+plav = pos=adj
+zelen = pos=adj
+siv = pos=adj
+smeđ = pos=adj nocomp
+žut = pos=adj
+crven = pos=adj
+jedini = pos=adj nocomp
+budući = pos=adj nocomp
+domaći = pos=adj nocomp
+radni = pos=adj nocomp
+ručni = pos=adj nocomp
+probni = pos=adj nocomp
+svečan = pos=adj
+prehlađen = pos=adj nocomp
+pospan = pos=adj
+kružni = pos=adj nocomp
+medicinski = pos=adj nocomp
+kućni = pos=adj nocomp
+tržni = pos=adj nocomp
+pešački = pos=adj nocomp
+autobuski = pos=adj nocomp
+železnički = pos=adj nocomp
+benzinski = pos=adj nocomp
+zoološki = pos=adj nocomp
+naučni = pos=adj nocomp
+krvni = pos=adj nocomp
+svršen = pos=adj nocomp
+nesvršen = pos=adj nocomp
+životni = pos=adj nocomp
+sobni = pos=adj nocomp
+sporedni = pos=adj nocomp
+severni = pos=adj nocomp
+matični = pos=adj nocomp
+radoznao = pos=adj stem=radoznal
+raspoložen = pos=adj
+romantičan = pos=adj stem=romantičn
+fleksibilan = pos=adj stem=fleksibiln
+kisel = pos=adj nocomp
+slavski = pos=adj nocomp
+badnji = pos=adj nocomp
+povratni = pos=adj nocomp
+povratna = pos=adj nocomp
+osnovni = pos=adj nocomp
+otkazni = pos=adj nocomp
+godišnji = pos=adj nocomp
+klimatski = pos=adj nocomp
+spavaći = pos=adj nocomp
+devojački = pos=adj nocomp
+momački = pos=adj nocomp
+sveti = pos=adj nocomp
+suprotan = pos=adj stem=suprotn
+lovorov = pos=adj nocomp
+kovrdžav = pos=adj
+javni = pos=adj nocomp
+pasoški = pos=adj nocomp
+poštanski = pos=adj nocomp
+večit = pos=adj
+medeni = pos=adj nocomp
+četvrti = pos=adj nocomp
+dvanaesti = pos=adj nocomp
+devetnaesti = pos=adj nocomp
+sedmi = pos=adj nocomp
+šesti = pos=adj nocomp
+osmi = pos=adj nocomp
+treći = pos=adj nocomp
+jednokrevetni = pos=adj nocomp
+dvokrevetni = pos=adj nocomp
+buvlji = pos=adj nocomp
+svakakav = pos=adj stem=svakakv nocomp
+kvadratni = pos=adj nocomp
+velik = pos=adj comp=već
+stizati = pos=verb pres=stižem
+sviđati = pos=verb
+nedostajati = pos=verb pres=nedostajem
+svideti = pos=verb
+trebati = pos=verb
+skrenuti = pos=verb
+umotati = pos=verb
+otvarati = pos=verb
+počinjati = pos=verb pres=počinjem
+plivati = pos=verb pres=plivam
+spakovati = pos=verb
+operisati = pos=verb pres=operišem
+objašnjavati = pos=verb
+brisati = pos=verb pres=brišem
+odustajati = pos=verb pres=odustajem
+ohladiti = pos=verb
+ozdraviti = pos=verb
+napuniti = pos=verb
+ustručavati = pos=verb
+usuđivati = pos=verb
+podizati = pos=verb pres=podižem
+poricati = pos=verb pres=poričem
+plesati = pos=verb pres=plešem
+stezati = pos=verb
+kriti = pos=verb pres=krijem
+šiti = pos=verb pres=šijem
+blejati = pos=verb pres=blejim
+inspirisati = pos=verb pres=inspirišem
+fotografisati = pos=verb pres=fotografišem
+promovisati = pos=verb pres=promovišem
+komentarisati = pos=verb pres=komentarišem
+rezimirati = pos=verb
+grliti = pos=verb
+hrkati = pos=verb pres=hrčem
+prilaziti = pos=verb
+otkazivati = pos=verb
+dešavati = pos=verb
+potrošiti = pos=verb
+obećati = pos=verb
+odseliti = pos=verb
+osvojiti = pos=verb
+osušiti = pos=verb
+srušiti = pos=verb
+hvalisati = pos=verb pres=hvališem
+sletati = pos=verb pres=slećem
+poletati = pos=verb pres=polećem
+skakati = pos=verb pres=skačem
+rezervisati = pos=verb pres=rezervišem
+igrati = pos=verb
+nemati = pos=verb pres=nemam past=no imp=nemoj pass=no
+kazniti = pos=verb
+umirati = pos=verb
+iznositi = pos=verb
+izneti = pos=verb pres=iznesem past=izne
+davati = pos=verb pres=dajem
+dizati = pos=verb pres=dižem
+završavati = pos=verb
+priznavati = pos=verb pres=priznajem
+rastajati = pos=verb pres=rastajem
+zapakovati = pos=verb
+uzimati = pos=verb
+razgovarati = pos=verb
+preliti = pos=verb pres=prelijem
+previti = pos=verb pres=previjem
+diktirati = pos=verb
+jebati = pos=verb pres=jebem
+plaćati = pos=verb
+uspevati = pos=verb
+sto = pos=noun g=m stem=stol ov=stolov
+sve = pos=pron nom.sg.n:sve acc.sg.n:sve gen.sg.n:svega dat.sg.n:svemu ins.sg.n:svim
+nečiji = pos=pron stem=nečij
+to = pos=pron nom.sg.n:to acc.sg.n:to gen.sg.n:toga/tog dat.sg.n:tome/tom ins.sg.n:tim/time
+vozačka = pos=noun g=f adj sg
+saobraćajna = pos=noun g=f adj sg
+lotos = skip
+slovo = pos=noun g=n gpl=slova
+teka = skip
+decembar = pos=noun g=m stem=decembr sg
+oktobar = pos=noun g=m stem=oktobr sg
+septembar = pos=noun g=m stem=septembr sg
+novembar = pos=noun g=m stem=novembr sg
+služba = pos=noun g=f gpl=službi
+čašica = pos=noun g=f
+bol = pos=noun g=m ov=bolov
+levi = pos=adj nocomp
+desni = pos=adj nocomp
+aleva = pos=adj nocomp
+potreba = pos=noun g=f
+sklad = pos=noun g=m sg
+hitna = pos=noun g=f adj sg
+raspasti = pos=verb pres=raspadnem past=raspa
+porasti = pos=verb pres=porastem past=poras
+odrasti = pos=verb pres=odrastem past=odras
+čokoladni = pos=adj nocomp
+osnova = pos=noun g=f
+stepen = pos=noun g=m
+pirinač = pos=noun g=m stem=pirinč sg
+bistar = pos=adj stem=bistr
+umreti = pos=verb pres=umrem past=umr pastm=umro aor=umreh,umre
+dugačak = pos=adj stem=dugačk
+nestajati = pos=verb pres=nestajem
+povesti = pos=verb pres=povedem past=pove imp=povedi pass=poveden

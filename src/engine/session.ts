@@ -3,7 +3,7 @@
 import { taughtUpTo, type Course } from '../content/course.ts';
 import type { Exercise, ExerciseType, GrammarCard, Lesson, Unit } from '../content/schema.ts';
 import { written } from '../content/names.ts';
-import { spokenLines, taughtTexts } from '../content/texts.ts';
+import { sentenceWithMeaning, spokenLines, taughtTexts } from '../content/texts.ts';
 import { grammarItem, isWordItem, itemKey, wordItem, type Progress } from '../progress/progress.ts';
 import { dayNumber } from '../progress/dates.ts';
 import { isWeak, retrievability, weakness, type Card } from '../progress/srs.ts';
@@ -27,6 +27,7 @@ import {
   type WordTask,
 } from './rounds.ts';
 import { shortMeaning } from './meaning.ts';
+import { returningIn, returnLessons, returnsOf, type Returning } from './spiral.ts';
 
 export interface SessionStep {
   /** Unique within the session (exercise ids repeat across lessons). */
@@ -39,6 +40,8 @@ export interface SessionStep {
   targets: string[];
   /** Brought back from an earlier lesson to practise known words again. */
   recycled?: boolean;
+  /** Grammar from an earlier unit, brought back: the card. */
+  lookback?: string;
   /** A single word asked from memory: tapping it must not show the answer. */
   recall?: boolean;
   /** New words shown on a card, with their meaning, before they are used. Not scored. */
@@ -81,6 +84,13 @@ const step = (ex: Exercise, unit: Unit, lesson: Lesson | undefined, targets: str
   lessonId: lesson?.id,
   unitId: unit.id,
   targets,
+});
+
+/** Grammar of an earlier unit, asked again. */
+const lookBackStep = (course: Course, r: Returning, n: number): SessionStep => ({
+  ...step(r.ex, r.unit, r.lesson, itemsIn(r.ex, taughtUpTo(course, r.unit.id)), n),
+  recycled: true,
+  lookback: r.back.card,
 });
 
 /** Exercises from earlier lessons mixed into each lesson, like Duolingo does. */
@@ -169,7 +179,9 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
   });
 
   const own = unitPool(course, unit).filter((p) => p.lesson.id === lesson.id && p.ex.type !== 'match');
-  const earlierSteps = recycle(course, lesson, progress, dayNumber(today), rng);
+  const backs = returningIn(course, lesson.id).map((r, i) => lookBackStep(course, r, 200 + i));
+  const backSentences = new Set(backs.map((s) => fullSentence(s.ex)));
+  const earlierSteps = recycle(course, lesson, progress, dayNumber(today), rng).filter((s) => !fullSentence(s.ex) || !backSentences.has(fullSentence(s.ex)));
   const overdue = overdueWords(progress, dayNumber(today), has)
     .filter((k) => !wanted.has(k) && !asked.includes(k) && !earlierSteps.some((s) => s.targets.includes(wordItem(k))))
     .slice(0, OVERDUE_WORDS);
@@ -177,7 +189,7 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
     const ex = wordExercise(course, k, i % 2 ? 'meaning' : 'pick', asked.length + i, rng);
     return { key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: [wordItem(k)], recall: true, recycled: true };
   });
-  const sentences = Math.max(RECALL_SENTENCES, RECALL_SIZE - 1 - asked.length - earlierSteps.length - overdueSteps.length);
+  const sentences = Math.max(RECALL_SENTENCES, RECALL_SIZE - 1 - asked.length - earlierSteps.length - overdueSteps.length - backs.length);
   const weight = (id: string) => (wanted.has(itemKey(id)) ? 3 : 1);
   const asStep = (ex: Exercise, items: string[]): SessionStep => ({ key: key(ex.id), ex, lessonId: lesson.id, unitId: unit.id, targets: items });
   // Whole sentences first, each one once: into Serbian, then into English, then listening ones made into translations.
@@ -210,7 +222,7 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
     const ex = isTranslation(s.ex) ? s.ex : harder(s.ex, new Set(s.targets.filter(isWordItem).map(itemKey)), has, rng);
     return { ...s, key: key(s.key), ex };
   });
-  const earlier = [...harderEarlier.slice(0, 1), ...overdueSteps, ...harderEarlier.slice(1)];
+  const earlier = [...backs.slice(0, 1), ...harderEarlier.slice(0, 1), ...backs.slice(1), ...overdueSteps, ...harderEarlier.slice(1)];
 
   // Pairs: the lesson's other words, topped up with the unit's words met so far.
   const pairSteps: SessionStep[] = [];
@@ -239,6 +251,9 @@ function recallSession(course: Course, unit: Unit, lesson: Lesson, progress: Pro
   }
   return { kind: 'lesson', title: lesson.title, lesson, unit, steps, round };
 }
+
+/** The Serbian sentence of an exercise, with its gap filled. */
+const fullSentence = (ex: Exercise): string | undefined => sentenceOf(ex) ?? sentenceWithMeaning(ex)?.[0];
 
 function overdueWords(progress: Progress, t: number, has: (k: string) => boolean): string[] {
   return Object.entries(progress.cards)
@@ -376,6 +391,9 @@ export function prepareNext(course: Course, progress: Progress): boolean {
 }
 const prepared = new WeakSet<Course>();
 
+/** Look-backs in a unit review. */
+const REVIEW_BACKS = 2;
+
 /** The trophy: a mix of the whole unit, plus a few items from earlier units. */
 export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.random, progress?: Progress): Session {
   const index = course.units.indexOf(unit);
@@ -387,9 +405,11 @@ export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.ra
   const own = cover(pool(course, [unit]), 15, weight, rng);
   const latest = Math.max(0, ...Object.values(progress?.cards ?? {}).map((c) => c.last));
   const isDue = (id: string) => (progress?.cards[id]?.due ?? Infinity) <= latest;
-  const earlier = cover(shuffle(pool(course, course.units.slice(0, index)), rng).slice(0, 400), 3, (id) => (isDue(id) ? 1 : 0), rng);
+  // Grammar from earlier units that came back in this one takes the place of some of the older sentences.
+  const backs = shuffle(unit.lessons.flatMap((l) => returningIn(course, l.id)), rng).slice(0, REVIEW_BACKS);
+  const earlier = cover(shuffle(pool(course, course.units.slice(0, index)), rng).slice(0, 400), backs.length ? 2 : 3, (id) => (isDue(id) ? 1 : 0), rng);
   const finale = unit.lessons.flatMap((l) => l.exercises.filter((e) => e.type === 'roleplay').map((ex) => ({ ex, lesson: l })));
-  const steps = [...shuffle([...own, ...earlier], rng)].map((p, i) => step(p.ex, p.unit, p.lesson, p.items, i));
+  const steps = shuffle([...[...own, ...earlier].map((p, i) => step(p.ex, p.unit, p.lesson, p.items, i)), ...backs.map((r, i) => lookBackStep(course, r, 100 + i))], rng);
   if (finale.length) {
     const f = pick(finale, rng);
     steps.push(step(f.ex, unit, f.lesson, itemsIn(f.ex, taughtUpTo(course, unit.id)), steps.length));
@@ -469,6 +489,7 @@ function grammarLessons(course: Course): Map<string, string[]> {
       for (const lesson of unit.lessons)
         for (const ex of lesson.exercises)
           if (ex.grammar && isReusable(ex)) map.set(ex.grammar, [...(map.get(ex.grammar) ?? []), lesson.id]);
+    for (const [card, lessons] of returnLessons(course)) map.set(card, [...(map.get(card) ?? []), ...lessons]);
   }
   return map;
 }
@@ -540,6 +561,16 @@ export function reviewSession(
     for (const id of p.asks) if (front.has(id)) byItem.set(id, [...(byItem.get(id) ?? []), p]);
   }
 
+  // A grammar pattern can also come back in the sentences chosen for its later units.
+  for (const id of front) {
+    if (isWordItem(id)) continue;
+    for (const r of returnsOf(course, itemKey(id))) {
+      if (!progress.lessons[r.lesson.id]) continue;
+      const items = itemsIn(r.ex, taughtUpTo(course, r.unit.id));
+      byItem.set(id, [...(byItem.get(id) ?? []), { ex: r.ex, unit: r.unit, lesson: r.lesson, items, asks: askedIn(r.ex, items, has) }]);
+    }
+  }
+
   interface Choice {
     p: PoolEntry;
     ex: Exercise;
@@ -564,7 +595,7 @@ export function reviewSession(
     };
     const write = mature(item);
     for (const p of byItem.get(item) ?? []) {
-      if (used.has(p.ex) || used.has(sentenceOf(p.ex) ?? p.ex)) continue;
+      if (used.has(p.ex) || used.has(fullSentence(p.ex) ?? p.ex)) continue;
       const ex = write && count('type') < MOST.typed ? typed(p.ex, rng) : p.ex;
       consider(rate(p, ex, write));
       // A sentence only read or heard so far: the due word can be left out of it, to be written.
@@ -577,7 +608,7 @@ export function reviewSession(
     return best;
   };
   const take = ({ p, ex }: Choice) => {
-    used.add(p.ex).add(sentenceOf(p.ex) ?? p.ex);
+    used.add(p.ex).add(fullSentence(p.ex) ?? p.ex);
     steps.push(step(ex, p.unit, p.lesson, p.items.filter((id) => progress.cards[id]), steps.length));
     add(ex.type);
     for (const id of askedIn(ex, p.items, has)) waiting.delete(id);
@@ -650,7 +681,7 @@ export function listeningSession(course: Course, progress: Progress, rng: Rng = 
 
 // ---------- XP ----------
 
-export function sessionXp(kind: SessionKind, opts: { perfect: boolean; repeat?: boolean }): number {
+export function sessionXp(kind: SessionKind, opts: { perfect: boolean; repeat?: boolean; passed?: boolean }): number {
   const bonus = opts.perfect ? 5 : 0;
   switch (kind) {
     case 'lesson':
@@ -659,6 +690,7 @@ export function sessionXp(kind: SessionKind, opts: { perfect: boolean; repeat?: 
     case 'unit-review':
       return 15 + bonus;
     case 'test-out':
+      return opts.passed === false ? 0 : 20; // a jump that failed taught nothing
     case 'checkpoint':
       return 20;
     default:

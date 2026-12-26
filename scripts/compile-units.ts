@@ -6,7 +6,12 @@ import { join } from 'node:path';
 import { promptsToSerbian } from '../src/content/texts.ts';
 import type { Unit, VocabEntry } from '../src/content/schema.ts';
 import { AnswersError, compileAnswers } from './answers-source.ts';
+import { compileForms, FormsError } from './forms-source.ts';
+import { parseRules, readings, RulesError } from './grammar-tags.ts';
+import { tagAndPlan } from './spiral-source.ts';
 import { compileUnit, SourceError } from './unit-source.ts';
+import { serbianTexts } from '../src/content/texts.ts';
+import { normalize } from '../src/engine/answer.ts';
 
 const ROOT = join(import.meta.dirname, '..');
 const SOURCE = join(ROOT, 'content', 'source');
@@ -16,6 +21,9 @@ const UNITS = join(ROOT, 'content', 'units');
 function save(path: string, text: string): void {
   if (!existsSync(path) || readFileSync(path, 'utf8') !== text) writeFileSync(path, text);
 }
+
+/** One entry per line: compact, and a change shows as a change to that line. */
+const lines = (o: Record<string, unknown>) => `{\n${Object.entries(o).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(',\n')}\n}\n`;
 
 export function compileAll(): { units: number; words: number } {
   const characters = JSON.parse(readFileSync(join(ROOT, 'content', 'characters.json'), 'utf8')) as { id: string }[];
@@ -60,6 +68,19 @@ export function compileAll(): { units: number; words: number } {
     save(join(ROOT, 'content', 'answers.json'), JSON.stringify(answers, null, 1) + '\n');
   } catch (e) {
     throw e instanceof AnswersError ? new SourceError(`content/answers.txt: ${e.message}`) : e;
+  }
+  // How every word changes, which grammar card each sentence uses, and when the cards come back.
+  try {
+    const used = new Set(units.flatMap((u) => u.lessons.flatMap((l) => l.exercises.flatMap(serbianTexts))).flatMap((t) => normalize(t).split(' ')));
+    const forms = compileForms(readFileSync(join(ROOT, 'content', 'forms.txt'), 'utf8'), vocab, used);
+    save(join(ROOT, 'content', 'forms.json'), lines(forms));
+    const all = readings(forms);
+    const numbers = new Set(vocab.filter((v) => v.pos === 'numeral').map((v) => v.lemma.toLowerCase()));
+    const { tags, spiral } = tagAndPlan(units, parseRules(readFileSync(join(ROOT, 'content', 'grammar-rules.txt'), 'utf8'), all, numbers), all);
+    save(join(ROOT, 'content', 'tags.json'), lines(Object.fromEntries(Object.entries(tags).map(([ex, cards]) => [ex, cards.join(' ')]))));
+    save(join(ROOT, 'content', 'spiral.json'), lines(spiral));
+  } catch (e) {
+    throw e instanceof FormsError || e instanceof RulesError ? new SourceError(e.message) : e;
   }
   return { units: files.length, words: vocab.length };
 }

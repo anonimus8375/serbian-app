@@ -24,7 +24,7 @@ describe('progress', () => {
     const s = stats(p, D1);
     expect(s.xp).toBe(15);
     expect(s.streak).toBe(1);
-    expect(s.wordsLearned).toBe(1);
+    expect(s.itemsMet).toBe(1);
     expect(s.lessonsDone).toBe(1);
     expect(dueItems(p, D1)).toEqual([]);
     expect(dueItems(p, D2)).toEqual(['w:zdravo']);

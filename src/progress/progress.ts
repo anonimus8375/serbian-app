@@ -13,6 +13,8 @@ const CardSchema = z.object({
   lapses: z.number(),
   last: z.number(),
   made: z.number().optional(),
+  typed: z.number().optional(),
+  kept: z.number().optional(),
 });
 
 const ReportSchema = z.object({
@@ -223,7 +225,7 @@ export function stats(p: Progress, today: string, can?: (id: string) => boolean)
     xp: p.xp,
     xpToday: p.days[today]?.xp ?? 0,
     practisedToday: days.includes(today),
-    wordsLearned: Object.keys(p.cards).filter(isWordItem).length,
+    itemsMet: Object.keys(p.cards).filter(isWordItem).length,
     lessonsDone: Object.keys(p.lessons).length,
     unitsDone: Object.keys(p.units).length,
     reviewAccuracy: p.reviewStats.answered ? Math.round((p.reviewStats.correct / p.reviewStats.answered) * 100) : null,

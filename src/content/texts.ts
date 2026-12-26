@@ -89,3 +89,11 @@ export function promptsToSerbian(units: readonly Unit[]): Map<string, string[]> 
       if ((ex.type === 'type' || ex.type === 'tiles') && ex.direction === 'to-sr') out.set(promptKey(ex.prompt), [...new Set([...(out.get(promptKey(ex.prompt)) ?? []), ...ex.accepted])]);
   return out;
 }
+
+/** A whole Serbian sentence with its meaning, if the exercise has one. */
+export function sentenceWithMeaning(ex: Exercise): [string, string] | undefined {
+  if (ex.type === 'listen') return ex.translation ? [ex.text, ex.translation] : undefined;
+  if (ex.type === 'tiles' || ex.type === 'type') return ex.direction === 'to-sr' ? [ex.accepted[0], ex.prompt] : [ex.prompt, ex.accepted[0]];
+  if (ex.type === 'fill') return [fillGap(ex.text, ex.accepted[0]), ex.translation];
+  return undefined;
+}

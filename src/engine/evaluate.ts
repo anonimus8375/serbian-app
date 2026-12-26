@@ -8,7 +8,7 @@ import { hasCyrillic, toLatin } from './cyrillic.ts';
 import { matchEnglish } from './english.ts';
 import { glossKey } from './gloss.ts';
 import { sameShape, wordIndex } from './nearmiss.ts';
-import { matchSerbian, type SerbianContext } from './serbian.ts';
+import { matchSerbian, mixesYou, type SerbianContext } from './serbian.ts';
 
 export interface Feedback {
   correct: boolean;
@@ -83,7 +83,11 @@ export function evaluate(ex: Exercise, typed: string, course?: Course): Feedback
       if (r.correct || ex.options || !course) return { ...r, expected };
       // The gap may be filled with another word that means the same: "sad" or "sada".
       const same = course.answers.same.some((g) => g.some((w) => checkAnswer(answer, [w]).correct) && ex.accepted.some((a) => g.some((w) => glossKey(w) === glossKey(a))));
-      return same ? { ...r, correct: true, another: true, expected } : { ...r, expected };
+      if (same) return { ...r, correct: true, another: true, expected };
+      // Or with a form the English allows as well: "Kako ste?" for "Kako si?", "umorna" for "umoran".
+      const whole = serbian(fillGap(ex.text, answer), ex.accepted.map((a) => fillGap(ex.text, a)), ex.translation, course);
+      const mixed = mixesYou(fillGap(ex.text, answer), course.answers) && !mixesYou(fillGap(ex.text, ex.accepted[0]), course.answers);
+      return whole.correct && !mixed ? { ...whole, expected } : { ...r, expected };
     }
     case 'aspect':
       return exact(answer === ex.options[ex.correct], fillGap(ex.text, ex.options[ex.correct]));

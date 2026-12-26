@@ -141,3 +141,14 @@ whole sentences. The top of the file explains the format and lists what the app 
 order, ti/Vi…), which must not be repeated there. `npm run content` compiles it and stops on a line no exercise uses.
 
 Only certainly right answers belong there: what the rules cannot judge counts neither for nor against the learner.
+
+## Word forms and grammar rules: `content/forms.txt`, `content/grammar-rules.txt`
+
+`npm run content` makes three more files from these two; none of them is edited by hand:
+
+- `content/forms.json`: how each word changes. Regular words need no line; `forms.txt` lists the exceptions (its top explains the format).
+- `content/tags.json`: which grammar cards each exercise uses. For scripts and tests only, not part of the app.
+- `content/spiral.json`: when each card comes back in later units, in which sentence, and which word is left out.
+
+**A new grammar card needs one line in `grammar-rules.txt`:** `card = pattern | pattern`, with `!` after the word to leave out, for example
+`locative = u/na {noun dat sg}!`. The test `scripts/spiral.test.ts` fails when a card does not come back often enough.

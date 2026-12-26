@@ -4,6 +4,7 @@ import { glossKey } from '../engine/gloss.ts';
 import { NO_ANSWERS, type Answers } from './answers.ts';
 import type { Character, GrammarCard, Unit as UnitT } from './schema.ts';
 import { promptKey, promptsToSerbian } from './texts.ts';
+import { parseLookBack, type LookBack, type SpiralFile } from './spiral.ts';
 
 /** Dictionary word → its part of speech; generated from the sources (content/lexicon.json). */
 export type Lexicon = Record<string, string>;
@@ -29,9 +30,11 @@ export interface Course {
   answers: Answers;
   /** English sentence (its promptKey) → every Serbian answer known for it, from all lessons and from `answers`. */
   translations: Map<string, string[]>;
+  /** Grammar from earlier units that comes back in a lesson, by lesson id (content/spiral.json). */
+  spiral: Map<string, LookBack[]>;
 }
 
-export function buildCourse(units: UnitT[], characters: Character[], lexicon: Lexicon = {}, answers: Answers = NO_ANSWERS): Course {
+export function buildCourse(units: UnitT[], characters: Character[], lexicon: Lexicon = {}, answers: Answers = NO_ANSWERS, spiral: SpiralFile = {}): Course {
   const sorted = [...units].sort((a, b) => a.id.localeCompare(b.id));
   const glossary = new Map<string, GlossHint>();
   const glossaryEn: Record<string, string> = {};
@@ -43,7 +46,8 @@ export function buildCourse(units: UnitT[], characters: Character[], lexicon: Le
   }
   const translations = promptsToSerbian(sorted);
   for (const [prompt, more] of Object.entries(answers.sentences)) translations.set(promptKey(prompt), [...(translations.get(promptKey(prompt)) ?? []), ...more]);
-  return { answers, translations, units: sorted, characters: Object.fromEntries(characters.map((c) => [c.id, c])), glossary, glossaryEn, grammar };
+  const back = new Map(Object.entries(spiral).map(([lesson, lines]) => [lesson, lines.map((l) => parseLookBack(lesson, l))]));
+  return { answers, translations, spiral: back, units: sorted, characters: Object.fromEntries(characters.map((c) => [c.id, c])), glossary, glossaryEn, grammar };
 }
 
 /** Whether a word is taught up to (and including) a unit: for when only that matters, without building a glossary. */
