@@ -46,6 +46,8 @@ interface Props {
   practisedToday: boolean;
   onStart: (node: PathNode) => void;
   onTestOut: (unit: Unit) => void;
+  /** The furthest unit a test can jump to (its id). */
+  jumpTo: string;
   onGuide: (unit: Unit) => void;
   /** The card of the optional Cyrillic module, shown where it unlocks (before B2). */
   extra?: ReactNode;
@@ -83,7 +85,7 @@ function roundText({ done, required, gold }: Rounds): string {
   return done === 0 ? `Round 1 of ${required}: learn the new words.` : `Round ${done + 1} of ${required}: the same words, now from memory.`;
 }
 
-export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart, onTestOut, onGuide, extra }: Props) {
+export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart, onTestOut, jumpTo, onGuide, extra }: Props) {
   const [open, setOpen] = useState<number | null>(null);
   const currentRef = useRef<HTMLDivElement>(null);
 
@@ -119,7 +121,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                   <h2 lang="sr-Latn">{unit.title}</h2>
                   <p className="unit-sub">{unit.titleEn}</p>
                 </div>
-                {unitLocked ? (
+                {unitLocked && unit.id > jumpTo ? null : unitLocked ? (
                   <button
                     className="unit-jump"
                     onClick={(e) => {

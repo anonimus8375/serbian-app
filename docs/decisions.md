@@ -419,3 +419,26 @@ practises with a native speaker, so the app does not evaluate pronunciation.
 - **Strict where it teaches:** wrong case, person, gender or clitic order is never accepted; `scripts/answers.test.ts` checks the
   whole course. Dictation stays word for word. Typed Cyrillic is read as Latin, except in the Ćirilica module.
 - The alternatives in `answers.txt` were written for the app and have not been through the native reviewer yet.
+
+## Honest reviews (26 December 2026)
+
+Second half of the same request. Lesson content, unit order and the content schema are unchanged.
+
+- **Saved progress keeps everything.** Cards get one optional number, `made` (how often the word was produced). Old progress and old
+  backups are brought up to date when read; the original is kept once as `srpski.progress.before-2`. The version stays 1, so an
+  older copy of the app can still read it.
+- **How it was answered decides the wait** (`src/progress/srs.ts`): picking or matching never earns more than 7 days,
+  building with tiles 21, writing or typing from memory is unlimited. A word looked up comes back the next day.
+- **One mistake marks one word** (`src/engine/evidence.ts`), two at most, instead of the whole sentence. A one-letter slip is not a
+  forgotten word. Writing one form of a word keeps its other forms waiting, but earns them nothing.
+- **Weak words can recover:** written from memory on two different days, they leave the list.
+- **A daily budget of 24 questions.** A few weak words first, then every second one the longest overdue and the rest those still likely
+  to be remembered. Each question brings back as many due words as it can. More is always allowed. With 60 or more
+  waiting, the app suggests a review before the next lesson, once a day, and never insists.
+- **Jumping ahead:** 12 units at most, at least 3 questions on each, no hints. A failed test changes no words or units; the words of a passed one
+  come back spread over a month.
+- **Checkpoints:** the 67 throwaway wrong replies ("Lift.") are now real lines from the same unit, 17 of them newly recorded
+  in the learner's voice.
+- **What a simulation says** (two rounds per lesson, two reviews a day, to the end of A2): about 1,800 items are still waiting, but
+  84% of everything met is likely remembered on any day; with one review a day it is 75%. The pile does not go away at this
+  pace, because the course teaches about 4,200 words, forms and phrases by then. It is ordered, not hidden.

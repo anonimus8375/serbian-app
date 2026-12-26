@@ -1,5 +1,7 @@
 // Takes every round of every word lesson: the right answers are accepted, no exercise is
 // malformed, and together the second rounds ask for every word the course teaches.
+import { combine } from '../src/engine/evidence.ts';
+import type { Recall } from '../src/progress/srs.ts';
 import { describe, expect, it } from 'vitest';
 import { glossKey } from '../src/engine/gloss.ts';
 import { seeded } from '../src/engine/random.ts';
@@ -62,18 +64,19 @@ describe('rounds of word lessons', () => {
       if (!node) break;
       if (node.kind === 'lesson') {
         const s = roundSession(small, node.unit, node.lesson, p, day, rng);
-        const items = new Map<string, boolean>();
+        const items = new Map<string, Recall>();
         for (const st of s.steps) {
           const ok = rng() < 0.85;
           for (const t of st.targets) {
-            items.set(t, (items.get(t) ?? true) && ok);
+            items.set(t, combine(items.get(t), ok ? 'built' : 'missed'));
             days.set(t, (days.get(t) ?? new Set()).add(day));
           }
         }
-        p = finishLesson(p, { lessonId: node.lesson.id, xp: 10, accuracy: 90, items: [...items].map(([id, correct]) => ({ id, correct })) }, day);
+        p = finishLesson(p, { lessonId: node.lesson.id, xp: 10, accuracy: 90, items: [...items].map(([id, how]) => ({ id, how })) }, day);
       } else if (node.kind === 'review') {
         for (const st of unitReviewSession(small, node.unit, rng, p).steps) {
-          p = answerReview(p, st.targets, rng() < 0.85, day);
+          const ok = rng() < 0.85;
+          p = answerReview(p, st.targets.map((id) => ({ id, how: ok ? 'built' : 'missed' })), ok, day);
           for (const t of st.targets) days.set(t, (days.get(t) ?? new Set()).add(day));
         }
         p = { ...p, units: { ...p.units, [node.unit.id]: { done: day } } };

@@ -83,8 +83,8 @@ describe('sessions', () => {
   });
 
   it('mixes exercises from finished lessons into a new lesson, due words first', () => {
-    let p = finishLesson(emptyProgress(D), { lessonId: 'a1-01-l1', xp: 10, accuracy: 50, items: [{ id: wordItem('zdravo'), correct: false }] }, D);
-    p = finishLesson(p, { lessonId: 'a1-01-l2', xp: 10, accuracy: 100, items: [{ id: wordItem('laku noć'), correct: true }] }, D);
+    let p = finishLesson(emptyProgress(D), { lessonId: 'a1-01-l1', xp: 10, accuracy: 50, items: [{ id: wordItem('zdravo'), how: 'missed' }] }, D);
+    p = finishLesson(p, { lessonId: 'a1-01-l2', xp: 10, accuracy: 100, items: [{ id: wordItem('laku noć'), how: 'recognised' }] }, D);
     const s = lessonSession(course, unit2, unit2.lessons[0], p, D, seeded(5));
     const recycled = s.steps.filter((x) => x.recycled);
     expect(recycled.length).toBeGreaterThan(0);
@@ -113,7 +113,7 @@ describe('sessions', () => {
   it('a review practises due items with exercises from finished lessons', () => {
     const p = finishLesson(
       emptyProgress(D),
-      { lessonId: 'a1-01-l1', xp: 10, accuracy: 50, items: [{ id: wordItem('zdravo'), correct: false }] },
+      { lessonId: 'a1-01-l1', xp: 10, accuracy: 50, items: [{ id: wordItem('zdravo'), how: 'missed' }] },
       D,
     );
     const s = reviewSession(course, p, D, 'review', seeded(2));
@@ -124,7 +124,7 @@ describe('sessions', () => {
   });
 
   it('falls back to a flashcard when no finished exercise has the word', () => {
-    const p = finishLesson(emptyProgress(D), { lessonId: 'a1-01-l2', xp: 10, accuracy: 0, items: [{ id: wordItem('ćao'), correct: false }] }, D);
+    const p = finishLesson(emptyProgress(D), { lessonId: 'a1-01-l2', xp: 10, accuracy: 0, items: [{ id: wordItem('ćao'), how: 'missed' }] }, D);
     const s = reviewSession(course, p, D, 'weak', seeded(3));
     expect(s.steps).toHaveLength(1);
     expect(['choice', 'type']).toContain(s.steps[0].ex.type);
@@ -137,7 +137,7 @@ describe('sessions', () => {
         lessonId: 'a1-01-l1',
         xp: 10,
         accuracy: 0,
-        items: [...Array.from({ length: 12 }, (_, i) => `w:gone${i}`), 'g:gone', 'g:greetings', wordItem('zdravo')].map((id) => ({ id, correct: false })),
+        items: [...Array.from({ length: 12 }, (_, i) => `w:gone${i}`), 'g:gone', 'g:greetings', wordItem('zdravo')].map((id) => ({ id, how: 'missed' as const })),
       },
       D,
     );

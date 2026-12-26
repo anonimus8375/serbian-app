@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { speakAuto } from '../audio/voices.ts';
 import { Avatar } from '../ui/Avatar.tsx';
 import { useCharacter } from '../ui/CourseContext.tsx';
-import { GlossText } from '../ui/GlossText.tsx';
+import { GlossText, useGloss } from '../ui/GlossText.tsx';
 import { lookOf } from '../ui/looks.ts';
 import { SpeakButton } from './SpeakButton.tsx';
 
@@ -19,6 +19,7 @@ export function ChatLine({ speaker, text, translation, autoPlay = true }: Props)
   const who = useCharacter(speaker);
   const [showTranslation, setShowTranslation] = useState(false);
   const mine = speaker === 'you';
+  const { closed, onHelp } = useGloss();
 
   useEffect(() => {
     if (autoPlay) speakAuto(text, { gender: who.gender });
@@ -39,8 +40,11 @@ export function ChatLine({ speaker, text, translation, autoPlay = true }: Props)
             <GlossText text={text} />
           </span>
         </div>
-        {translation && (
-          <button className="translate-btn" onClick={() => setShowTranslation(!showTranslation)}>
+        {translation && !closed && (
+          <button className="translate-btn" onClick={() => {
+              setShowTranslation(!showTranslation);
+              onHelp?.();
+            }}>
             {showTranslation ? translation : 'Show translation'}
           </button>
         )}

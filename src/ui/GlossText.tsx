@@ -8,6 +8,10 @@ interface Gloss {
   en: Record<string, string>;
   /** Keys of Serbian words/chunks shown as new in this exercise. */
   isNew: (key: string) => boolean;
+  /** Told when help is taken: the Serbian looked up, or nothing for a whole translation. */
+  onHelp?: (serbian?: string) => void;
+  /** A test: no hints and no translations until it is answered. */
+  closed?: boolean;
 }
 
 const GlossContext = createContext<Gloss>({ sr: {}, en: {}, isNew: () => false });
@@ -65,6 +69,7 @@ export function GlossText({ text, lang = 'sr', interactive = true, highlight = t
               onClick={(e) => {
                 e.stopPropagation();
                 if (open?.index === i) return setOpen(null);
+                gloss.onHelp?.(lang === 'sr' ? key : dict[key]);
                 if (lang === 'sr') speakNow(s.text); // inside the tap, as iOS requires
                 const word = e.currentTarget;
                 // Over two lines: point at the line that was tapped.

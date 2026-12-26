@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { stopSpeaking } from './audio/voices.ts';
 import { UpdateBanner } from './components/UpdateBanner.tsx';
 import { loadCourse, loadCyrillic } from './content/bundled.ts';
@@ -14,6 +14,8 @@ import {
   roundSession,
   testOutSession,
   unitReviewSession,
+  unitsToSkip,
+  JUMP_MAX,
   type Session,
 } from './engine/session.ts';
 import { dayKey } from './progress/dates.ts';
@@ -43,6 +45,9 @@ const TABS: { id: Tab; label: string; icon: IconName }[] = [
   { id: 'me', label: 'Me', icon: 'user' },
 ];
 
+/** So many items due that a review before the next lesson is worth suggesting. */
+const MANY_DUE = 60;
+
 export function App() {
   const course = useMemo(loadCourse, []);
   const cyrillic = useMemo(loadCyrillic, []);
@@ -52,6 +57,9 @@ export function App() {
   const [guide, setGuide] = useState<Unit | null>(null);
   const [alphabet, setAlphabet] = useState(false);
   const [testOut, setTestOut] = useState<Unit | null>(null);
+  // A lesson waiting for the answer to "Review first?", asked once a day.
+  const [asking, setAsking] = useState<PathNode | null>(null);
+  const askedOn = useRef('');
 
   const today = useToday();
   const can = useMemo(() => reviewable(course, progress), [course, progress]);
@@ -61,6 +69,8 @@ export function App() {
   // Optional, so it never blocks the path: open from the first B2 unit on.
   const cyrillicOpen = level === 'b2';
   const cyrillicCard = <CyrillicCard module={cyrillic} progress={progress} open={cyrillicOpen} onOpen={() => setAlphabet(true)} />;
+  // The furthest unit one test can jump to.
+  const jumpTo = useMemo(() => course.units.filter((u) => !progress.units[u.id])[JUMP_MAX - 1]?.id ?? 'z', [course, progress]);
   const reached = useMemo(() => new Set(reachedUnits(course, progress).map((u) => u.id)), [course, progress]);
   const weak = Object.entries(progress.cards).filter(([id, c]) => isWeak(c) && can(id)).length;
 
@@ -79,7 +89,16 @@ export function App() {
     setSession(null);
   };
 
-  const start = (node: PathNode) =>
+  const start = (node: PathNode) => {
+    const behind = s.due >= MANY_DUE && s.reviewsLeft > 0 && !getProgress().days[today]?.answers;
+    if (node.kind === 'lesson' && node.state === 'current' && behind && askedOn.current !== today) {
+      askedOn.current = today;
+      return setAsking(node);
+    }
+    begin(node);
+  };
+
+  const begin = (node: PathNode) =>
     open(
       node.kind === 'lesson'
         ? roundSession(course, node.unit, node.lesson, getProgress(), dayKey())
@@ -87,6 +106,8 @@ export function App() {
           ? checkpointSession(course, node.unit)
           : unitReviewSession(course, node.unit, Math.random, getProgress()),
     );
+
+  const jump = testOut ? unitsToSkip(course, testOut, progress).length : 0;
 
   const startReview = (mode: 'review' | 'weak' | 'listening') =>
     open(
@@ -111,12 +132,13 @@ export function App() {
               practisedToday={s.practisedToday}
               onStart={start}
               onTestOut={setTestOut}
+              jumpTo={jumpTo}
               onGuide={setGuide}
               extra={cyrillicCard}
             />
           )}
           {tab === 'review' && (
-            <ReviewScreen due={s.due} weak={weak} learned={s.wordsLearned} accuracy={s.reviewAccuracy} onStart={startReview} />
+            <ReviewScreen due={s.due} left={s.reviewsLeft} weak={weak} learned={s.wordsLearned} accuracy={s.reviewAccuracy} onStart={startReview} />
           )}
           {tab === 'grammar' && <GrammarScreen reached={reached} extra={cyrillicCard} />}
           {tab === 'me' && <MeScreen level={level} />}
@@ -135,7 +157,7 @@ export function App() {
             >
               <Icon name={t.icon} size={26} />
               <span className="tab-label">{t.label}</span>
-              {t.id === 'review' && s.due > 0 && <span className="tab-badge">{s.due > 99 ? '99+' : s.due}</span>}
+              {t.id === 'review' && s.reviewsLeft > 0 && <span className="tab-badge">{s.reviewsLeft}</span>}
             </button>
           ))}
         </nav>
@@ -151,17 +173,43 @@ export function App() {
           />
         )}
 
+        {asking && (
+          <Sheet label="Review first?" onClose={() => setAsking(null)}>
+            <h2>Review first?</h2>
+            <p className="muted">{s.due} words are waiting to come back. One short review now, about 4 minutes, keeps them from slipping away.</p>
+            <Button
+              block
+              onClick={() => {
+                setAsking(null);
+                startReview('review');
+              }}
+            >
+              Review first
+            </Button>
+            <Button
+              block
+              variant="ghost"
+              onClick={() => {
+                setAsking(null);
+                begin(asking);
+              }}
+            >
+              Go to the lesson
+            </Button>
+          </Sheet>
+        )}
+
         {testOut && (
           <Sheet label="Jump ahead?" onClose={() => setTestOut(null)}>
             <h2>Jump ahead?</h2>
             <p className="muted">
-              This is a test on everything up to and including “<strong lang="sr-Latn">{testOut.title}</strong>”. Get 80%
-              right at the first try and all those units count as done; their words go into your reviews.
+              This is a test on the {jump === 1 ? 'unit' : `${jump} units`} up to and including “<strong lang="sr-Latn">{testOut.title}</strong>”, without
+              hints. Get 80% right at the first try and {jump === 1 ? 'it counts' : 'they count'} as done; the words go into your reviews over the next month.
             </p>
             <Button
               block
               onClick={() => {
-                open(testOutSession(course, testOut));
+                open(testOutSession(course, testOut, Math.random, getProgress()));
                 setTestOut(null);
               }}
             >

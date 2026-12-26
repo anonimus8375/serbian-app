@@ -2,7 +2,7 @@
 // functions that update it. Saved by store.ts; exported and imported as JSON.
 import { z } from 'zod';
 import { dayNumber } from './dates.ts';
-import { grade, introduce, isDue, type Card } from './srs.ts';
+import { grade, introduce, isDue, type Card, type Recall } from './srs.ts';
 import { streak } from './streak.ts';
 
 const CardSchema = z.object({
@@ -12,6 +12,7 @@ const CardSchema = z.object({
   reps: z.number(),
   lapses: z.number(),
   last: z.number(),
+  made: z.number().optional(),
 });
 
 const ReportSchema = z.object({
@@ -24,7 +25,10 @@ const ReportSchema = z.object({
 });
 
 export const ProgressSchema = z.object({
+  /** Stays 1: an older version of the app can still read the file. What was added since is optional. */
   version: z.literal(1),
+  /** Which additions the saved data has been brought up to (see `upgrade`). */
+  upgraded: z.number().optional(),
   /** Day the learner started. */
   started: z.string(),
   xp: z.number(),
@@ -32,7 +36,7 @@ export const ProgressSchema = z.object({
   units: z.record(z.string(), z.object({ done: z.string(), testedOut: z.boolean().optional() })),
   /** Section checkpoints passed, by the unit that closes the section. */
   checkpoints: z.record(z.string(), z.string()).default({}),
-  days: z.record(z.string(), z.object({ xp: z.number(), lessons: z.number(), reviews: z.number() })),
+  days: z.record(z.string(), z.object({ xp: z.number(), lessons: z.number(), reviews: z.number(), answers: z.number().optional() })),
   /** Spaced-repetition cards: "w:<word or chunk>" and "g:<grammar card id>". */
   cards: z.record(z.string(), CardSchema),
   grammarSeen: z.array(z.string()),
@@ -48,9 +52,21 @@ export const grammarItem = (id: string) => `g:${id}`;
 export const isWordItem = (id: string) => id.startsWith('w:');
 export const itemKey = (id: string) => id.slice(2);
 
+/** 2: cards count how often a word was produced (`made`). */
+export const UPGRADE = 2;
+
+/** Brings older saved progress up to date. Nothing is lost: due dates, intervals and everything else stay as they are. */
+export function upgrade(p: Progress): Progress {
+  if ((p.upgraded ?? 1) >= UPGRADE) return p;
+  // Forgotten once, but right four times in a row since: that word is strong again.
+  const cards = Object.fromEntries(Object.entries(p.cards).map(([id, c]) => [id, c.made === undefined ? { ...c, made: c.lapses > 0 && c.reps >= 4 ? 2 : 0 } : c]));
+  return { ...p, cards, upgraded: UPGRADE };
+}
+
 export function emptyProgress(today: string): Progress {
   return {
     version: 1,
+    upgraded: UPGRADE,
     started: today,
     xp: 0,
     lessons: {},
@@ -64,17 +80,31 @@ export function emptyProgress(today: string): Progress {
   };
 }
 
+/** What the first attempts showed about one word or pattern (see evidence.ts). */
 export interface ItemResult {
   id: string;
-  /** Right at the first attempt. */
-  correct: boolean;
+  how: Recall;
 }
 
-function logDay(p: Progress, today: string, add: { xp?: number; lessons?: number; reviews?: number }): Progress['days'] {
+function applyResults(cards: Progress['cards'], items: readonly ItemResult[], t: number): Progress['cards'] {
+  const out = { ...cards };
+  for (const { id, how } of items) {
+    if (out[id]) out[id] = grade(out[id], how, t);
+    else if (how !== 'related') out[id] = introduce(t, { how }); // a form never met stays unmet
+  }
+  return out;
+}
+
+function logDay(p: Progress, today: string, add: { xp?: number; lessons?: number; reviews?: number; answers?: number }): Progress['days'] {
   const d = p.days[today] ?? { xp: 0, lessons: 0, reviews: 0 };
   return {
     ...p.days,
-    [today]: { xp: d.xp + (add.xp ?? 0), lessons: d.lessons + (add.lessons ?? 0), reviews: d.reviews + (add.reviews ?? 0) },
+    [today]: {
+      xp: d.xp + (add.xp ?? 0),
+      lessons: d.lessons + (add.lessons ?? 0),
+      reviews: d.reviews + (add.reviews ?? 0),
+      answers: (d.answers ?? 0) + (add.answers ?? 0),
+    },
   };
 }
 
@@ -84,12 +114,7 @@ export function finishLesson(
   r: { lessonId: string; xp: number; accuracy: number; items: ItemResult[] },
   today: string,
 ): Progress {
-  const t = dayNumber(today);
-  const cards = { ...p.cards };
-  for (const item of r.items) {
-    const card = cards[item.id];
-    cards[item.id] = card ? grade(card, item.correct, t) : introduce(t, { missed: !item.correct });
-  }
+  const cards = applyResults(p.cards, r.items, dayNumber(today));
   const prev = p.lessons[r.lessonId];
   return {
     ...p,
@@ -108,17 +133,17 @@ export function finishLesson(
   };
 }
 
-/** One answer in a review session, for the items the exercise was chosen for. */
-export function answerReview(p: Progress, itemIds: string[], correct: boolean, today: string): Progress {
-  const t = dayNumber(today);
-  const cards = { ...p.cards };
-  for (const id of itemIds) {
-    const card = cards[id];
-    cards[id] = card ? grade(card, correct, t) : introduce(t, { missed: !correct });
-  }
+/** What a jump-ahead test showed, once it is passed. */
+export function recordItems(p: Progress, items: readonly ItemResult[], today: string): Progress {
+  return { ...p, cards: applyResults(p.cards, items, dayNumber(today)) };
+}
+
+/** One answer in a review session: what it showed, and whether it was right without help. */
+export function answerReview(p: Progress, items: readonly ItemResult[], correct: boolean, today: string): Progress {
   return {
     ...p,
-    cards,
+    cards: applyResults(p.cards, items, dayNumber(today)),
+    days: logDay(p, today, { answers: 1 }),
     reviewStats: { answered: p.reviewStats.answered + 1, correct: p.reviewStats.correct + (correct ? 1 : 0) },
   };
 }
@@ -129,7 +154,8 @@ export function finishReview(p: Progress, xp: number, today: string): Progress {
 
 /**
  * A unit review was passed (or a unit tested out): the unit, its lessons and its
- * items count as done. Tested-out items start with a longer first interval.
+ * items count as done. The words of units jumped over were never practised here, so they come
+ * up for review soon, spread over a month instead of all on one day.
  */
 export function completeUnit(
   p: Progress,
@@ -138,7 +164,9 @@ export function completeUnit(
 ): Progress {
   const t = dayNumber(today);
   const cards = { ...p.cards };
-  for (const id of u.itemIds) cards[id] ??= introduce(t, { known: true });
+  u.itemIds.forEach((id, i) => {
+    cards[id] ??= introduce(t, { known: u.testedOut ? 2 + ((i * 11) % 29) : 4 });
+  });
   const lessons = { ...p.lessons };
   for (const id of u.lessonIds) lessons[id] ??= { first: today, last: today, times: 0, best: 0 };
   return {
@@ -169,6 +197,15 @@ export function clearReports(p: Progress): Progress {
 
 // ---------- Derived numbers ----------
 
+/** Exercises of review that keep up with a normal pace: two short sessions. */
+export const DAILY_REVIEW = 24;
+
+/** What is left of today's reviews: never more than fits in a day, however much is waiting. A few short of the end is done. */
+export function reviewsLeft(p: Progress, today: string, due: number): number {
+  const answered = p.days[today]?.answers ?? 0;
+  return DAILY_REVIEW - answered < 6 ? 0 : Math.min(due, DAILY_REVIEW - answered);
+}
+
 /** What is due today; `can` leaves out items that cannot come up in a review (see `reviewable`). */
 export function dueItems(p: Progress, today: string, can: (id: string) => boolean = () => true): string[] {
   const t = dayNumber(today);
@@ -180,6 +217,7 @@ export function dueItems(p: Progress, today: string, can: (id: string) => boolea
 
 export function stats(p: Progress, today: string, can?: (id: string) => boolean) {
   const days = Object.keys(p.days).filter((k) => p.days[k].lessons + p.days[k].reviews > 0);
+  const due = dueItems(p, today, can).length;
   return {
     streak: streak(days, today),
     xp: p.xp,
@@ -189,7 +227,8 @@ export function stats(p: Progress, today: string, can?: (id: string) => boolean)
     lessonsDone: Object.keys(p.lessons).length,
     unitsDone: Object.keys(p.units).length,
     reviewAccuracy: p.reviewStats.answered ? Math.round((p.reviewStats.correct / p.reviewStats.answered) * 100) : null,
-    due: dueItems(p, today, can).length,
+    due,
+    reviewsLeft: reviewsLeft(p, today, due),
   };
 }
 

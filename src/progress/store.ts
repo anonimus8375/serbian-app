@@ -3,16 +3,28 @@
 import { useSyncExternalStore } from 'react';
 import { cleanSettings, getSettings, saveSettings, type Settings } from '../settings.ts';
 import { dayKey } from './dates.ts';
-import { emptyProgress, ProgressSchema, type Progress } from './progress.ts';
+import { emptyProgress, ProgressSchema, upgrade, UPGRADE, type Progress } from './progress.ts';
 
 const KEY = 'srpski.progress';
 
-/** Saved progress, or null when it is damaged. */
+/** Saved progress, brought up to date, or null when it is damaged. */
 export function parseProgress(raw: string): Progress | null {
   try {
-    return ProgressSchema.safeParse(JSON.parse(raw)).data ?? null;
+    const found = ProgressSchema.safeParse(JSON.parse(raw)).data;
+    return found ? upgrade(found) : null;
   } catch {
     return null; // cut short: not even JSON
+  }
+}
+
+/** The first time newer code reads older progress, the file as it was is put aside. */
+function keepOriginal(raw: string): void {
+  const { upgraded = 1 } = JSON.parse(raw) as Progress;
+  const copy = `${KEY}.before-${UPGRADE}`;
+  try {
+    if (upgraded < UPGRADE && !localStorage.getItem(copy)) localStorage.setItem(copy, raw);
+  } catch {
+    // No room for a copy: the upgrade only adds fields, so it is safe without one.
   }
 }
 
@@ -21,7 +33,10 @@ function load(): Progress {
     const raw = localStorage.getItem(KEY);
     if (raw) {
       const found = parseProgress(raw);
-      if (found) return found;
+      if (found) {
+        keepOriginal(raw);
+        return found;
+      }
       // Never silently throw progress away: keep the unreadable copy aside.
       localStorage.setItem(`${KEY}.unreadable.${Date.now()}`, raw);
     }
@@ -109,7 +124,7 @@ export function readBackup(text: string): Backup {
   if (!obj || obj.app !== 'srpski') throw new Error('This file is not a Srpski backup.');
   const progress = ProgressSchema.safeParse(obj.progress);
   if (!progress.success) throw new Error('The backup is damaged or from an incompatible version.');
-  return { app: 'srpski', exportedAt: String(obj.exportedAt ?? ''), progress: progress.data, settings: { ...getSettings(), ...cleanSettings(obj.settings) } };
+  return { app: 'srpski', exportedAt: String(obj.exportedAt ?? ''), progress: upgrade(progress.data), settings: { ...getSettings(), ...cleanSettings(obj.settings) } };
 }
 
 export function restoreBackup(backup: Backup): void {

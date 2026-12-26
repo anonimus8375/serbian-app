@@ -193,7 +193,7 @@ export function withTranslations(exercises: readonly Exercise[], unit: Unit, rng
 // ---------- Harder versions of a lesson's sentences ----------
 
 /** Takes a word out of a sentence, to be typed from memory; a wanted word if there is one. */
-function gapped(ex: Exercise, sentence: string, translation: string, wanted: Set<string>, has: (k: string) => boolean, rng: Rng): Exercise | null {
+export function gapped(ex: Exercise, sentence: string, translation: string, wanted: Set<string>, has: (k: string) => boolean, rng: Rng): Exercise | null {
   const pieces = segment(sentence, has);
   const usable = pieces.filter((p) => p.key && p.key.length >= 3 && p.key.split(' ').length <= 3);
   if (pieces.length < 2 || !usable.length) return null;

@@ -263,9 +263,9 @@ qe: How many children were there in Duda's family? -> Five | Three | Two
 qe: Who was Grandpa Nikola? -> Duda's husband | Duda's brother | Duda's father
 qe: What was most of the letter about? -> Food | Love | Work
 qe: What does Duda say there's room for? -> Alberto, on the family tree | Another photo, in a new album | More guests, at the big table
-say duda: Hoćeš da vidiš pismo? = Do you want to see the letter? -> Hoću! Ko Vam ga je poslao? | Hoću! Ko ga Vam je poslao? | Pismo.
-say duda: Ima mesta za tebe, sine. = There's room for you, dear. -> Nemam ništa protiv! | Nemam ništa kroz! | Mesto.
-say una: Koliko braće i sestara je bilo? = How many brothers and sisters were there? -> Petoro. | Pet braća. | Braća.
+say duda: Hoćeš da vidiš pismo? = Do you want to see the letter? -> Hoću! Ko Vam ga je poslao? | Hoću! Ko ga Vam je poslao? | Petoro! A ko je ovaj visoki čovek pored Vas?
+say duda: Ima mesta za tebe, sine. = There's room for you, dear. -> Nemam ništa protiv! | Nemam ništa kroz! | Svake nedelje? Kako lepo!
+say una: Koliko braće i sestara je bilo? = How many brothers and sisters were there? -> Petoro. | Pet braća. | Moj muž, deda Nikola. Una ima njegove oči.
 fill: Poslao ___ ga je iz Beograda. = He sent it to her from Belgrade. -> joj | nju | ona
 aspect: Deda joj je ___ svake nedelje. = Grandpa wrote to her every week. -> *pisao | napisao :: Every week, again and again: *pisao*.
 s listen: To smo mi: petoro braće i sestara. = That's us: five brothers and sisters.

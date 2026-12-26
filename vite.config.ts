@@ -86,5 +86,7 @@ export default defineConfig({
   test: {
     include: ['src/**/*.test.ts', 'scripts/**/*.test.ts'],
     environment: 'node',
+    // Some tests go through every exercise of the course, which takes a while on a busy machine.
+    testTimeout: 30_000,
   },
 });

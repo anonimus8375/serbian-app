@@ -7,9 +7,10 @@ import { glossaryUpTo, taughtUpTo } from '../content/course.ts';
 import type { Exercise, GrammarCard } from '../content/schema.ts';
 import { spokenLines } from '../content/texts.ts';
 import { evaluate, hasSingleAnswer, type Feedback } from '../engine/evaluate.ts';
+import { combine, evidence, type Outcome } from '../engine/evidence.ts';
 import { glossKey, keysIn } from '../engine/gloss.ts';
 import { goldRounds, requiredRounds } from '../engine/rounds.ts';
-import { itemsIn, PASS_ACCURACY, reviewable, sessionXp, type Session, type SessionStep } from '../engine/session.ts';
+import { itemsIn, PASS_ACCURACY, reviewable, sessionXp, unitsToSkip, type Session, type SessionStep } from '../engine/session.ts';
 import { AspectEx } from '../exercises/AspectEx.tsx';
 import { ChoiceEx } from '../exercises/ChoiceEx.tsx';
 import { ConversationEx } from '../exercises/ConversationEx.tsx';
@@ -31,10 +32,13 @@ import {
   finishReview,
   markGrammarSeen,
   passCheckpoint,
+  recordItems,
   wordItem,
   type ItemResult,
+  reviewsLeft,
 } from '../progress/progress.ts';
 import { dayKey } from '../progress/dates.ts';
+import type { Recall } from '../progress/srs.ts';
 import { getProgress, updateProgress } from '../progress/store.ts';
 import { Button } from '../ui/Button.tsx';
 import { useCourse } from '../ui/CourseContext.tsx';
@@ -81,6 +85,12 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const step = queue[pos];
   const ex = step?.ex;
   const isLesson = session.kind === 'lesson';
+  // Tests ask what is remembered: no hints until the answer is in.
+  const isTest = session.kind === 'unit-review' || session.kind === 'checkpoint' || session.kind === 'test-out';
+  // What the first attempts showed about each word; and the help taken in this step so far.
+  const shown = useRef(new Map<string, Recall>());
+  const help = useRef({ words: new Set<string>(), hint: false });
+  const [looked, setLooked] = useState(false);
 
   // Hints: what is taught up to this unit (lessons) or everything reached (reviews).
   const gloss = useMemo(() => {
@@ -97,10 +107,16 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const glossValue = useMemo(
     // Asked for from memory: no tap hints until it is answered.
     () =>
-      step?.recall && !feedback
-        ? { sr: {}, en: {}, isNew: () => false }
-        : { sr: gloss, en: step?.closed && !feedback ? {} : course.glossaryEn, isNew: (k: string) => !!step?.fresh?.includes(k) },
-    [gloss, course, step, feedback],
+      !feedback && (step?.recall || (isTest && step?.ex.type !== 'conversation'))
+        ? { sr: {}, en: {}, isNew: () => false, closed: isTest }
+        : {
+            onHelp: (serbian?: string) => {
+              if (feedback) return;
+              if (serbian === undefined) help.current.hint = true;
+              else for (const k of [glossKey(serbian), ...keysIn(serbian, (w) => course.glossary.has(w))]) help.current.words.add(k);
+            },
+            sr: gloss, en: step?.closed && !feedback ? {} : course.glossaryEn, isNew: (k: string) => !!step?.fresh?.includes(k) },
+    [gloss, course, step, feedback, isTest],
   );
 
   // Download the session's recorded audio up front: instant playback, offline too.
@@ -136,11 +152,18 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const scored = (s: SessionStep) => s.ex.type !== 'conversation' && !s.meet;
 
   /** Records the first attempt at a step; reviews grade their items right away. Null: nobody can tell yet. */
-  const record = (s: SessionStep, correct: boolean | null) => {
+  const record = (s: SessionStep, outcome: Outcome) => {
     if (first.has(s.key)) return;
+    const correct = outcome.feedback.unsure ? null : outcome.feedback.correct;
     setFirst((m) => new Map(m).set(s.key, correct));
-    if (correct !== null && !isLesson && scored(s) && s.targets.length) {
-      updateProgress((p, today) => answerReview(p, s.targets, correct, today));
+    const { cards } = getProgress();
+    const items = evidence(course, s, outcome, help.current, (id) => cards[id]?.lapses ?? 0);
+    for (const { id, how } of items) shown.current.set(id, combine(shown.current.get(id), how));
+    const helped = items.some((i) => i.how === 'helped');
+    setLooked(helped && !!correct);
+    // A lesson is saved when it ends; a jump-ahead test only if it is passed.
+    if (correct !== null && !isLesson && session.kind !== 'test-out' && scored(s) && s.targets.length) {
+      updateProgress((p, today) => answerReview(p, items, correct && !helped, today));
     }
   };
 
@@ -149,7 +172,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     const result = evaluate(step.ex, answer, course);
     changedAt.current = performance.now();
     setFeedback(result);
-    record(step, result.unsure ? null : result.correct);
+    record(step, { feedback: result, answer });
     if (result.unsure) {
       // Neither right nor wrong: the reviewer decides, and the lesson goes on.
       setSolved((n) => n + 1);
@@ -166,9 +189,9 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   };
 
   const complete = useCallback(
-    (correct: boolean) => {
+    (correct: boolean, missed?: string[]) => {
       if (!step) return;
-      record(step, correct);
+      record(step, { feedback: { correct }, missed });
       setFeedback({ correct, accentsOff: false, expected: '' });
       setSolved((n) => n + 1);
       if (scored(step)) {
@@ -193,12 +216,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     if (isLesson && session.lesson) {
       const lessonId = session.lesson.id;
       xp = sessionXp('lesson', { perfect, repeat: (progress.lessons[lessonId]?.times ?? 0) >= goldRounds(session.lesson) });
-      // An item counts as right only if every exercise with it was right first time.
-      const items = new Map<string, boolean>();
-      for (const s of session.steps) {
-        if (first.get(s.key) !== null) for (const t of s.targets) items.set(t, (items.get(t) ?? true) && (first.get(s.key) ?? true));
-      }
-      const results: ItemResult[] = [...items].map(([id, correct]) => ({ id, correct }));
+      const results: ItemResult[] = [...shown.current].map(([id, how]) => ({ id, how }));
       updateProgress((p, today) => finishLesson(p, { lessonId, xp, accuracy, items: results }, today));
     } else if (session.cyrillicId) {
       const lessonId = session.cyrillicId;
@@ -208,9 +226,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
       passed = accuracy >= PASS_ACCURACY;
       xp = sessionXp(session.kind, { perfect });
       if ((session.kind === 'unit-review' || session.kind === 'test-out') && passed && session.unit) {
-        // Testing out passes every unit up to this one; a unit review only its own.
-        const units =
-          session.kind === 'test-out' ? course.units.slice(0, course.units.indexOf(session.unit) + 1) : [session.unit];
+        // Testing out passes every unit it skips; a unit review only its own.
+        const units = session.kind === 'test-out' ? unitsToSkip(course, session.unit, progress) : [session.unit];
         updateProgress((p, today) =>
           units.reduce((acc, u) => {
             const glossary = taughtUpTo(course, u.id);
@@ -231,6 +248,10 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
             );
           }, p),
         );
+        if (session.kind === 'test-out') {
+          const results: ItemResult[] = [...shown.current].map(([id, how]) => ({ id, how }));
+          updateProgress((p, today) => recordItems(p, results, today));
+        }
       }
       if (session.kind === 'checkpoint' && passed && session.unit) {
         const unitId = session.unit.id;
@@ -250,6 +271,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     setPos(pos + 1);
     setAnswer(null);
     setFeedback(null);
+    help.current = { words: new Set(), hint: false };
+    setLooked(false);
   };
 
   // With a real keyboard, Enter goes on once the answer is checked.
@@ -312,7 +335,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
         message={message}
         celebrate={passed}
         newWords={newKeys.map((k) => ({ word: written(k), meaning: gloss[k] ?? '' }))}
-        due={due >= REVIEW_NUDGE ? due : 0}
+        due={due >= REVIEW_NUDGE && reviewsLeft(getProgress(), dayKey(), due) > 0 ? due : 0}
         onReview={() => !tooSoon() && onReview()}
         onContinue={() => !tooSoon() && onClose()}
       />
@@ -342,6 +365,9 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     onAnswer: setAnswer,
     onSubmit: check,
     onComplete: complete,
+    onHint: () => {
+      if (!feedback) help.current.hint = true;
+    },
   };
   const extra = feedbackNote(ex);
 
@@ -426,6 +452,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
                     <RichText text={extra} />
                   </p>
                 )}
+                {looked && <p className="feedback-note">What you looked up comes back soon.</p>}
                 {!feedback.correct && !feedback.unsure && isWritten(ex) && answer && <DisputeButton key={step.key + pos} step={step} answer={answer} />}
               </div>
             </div>
@@ -575,7 +602,8 @@ type RenderProps = {
   checked: boolean;
   onAnswer: (a: string | null) => void;
   onSubmit: () => void;
-  onComplete: (correct: boolean) => void;
+  onComplete: (correct: boolean, missed?: string[]) => void;
+  onHint: () => void;
 };
 
 function renderExercise(ex: Exercise, p: RenderProps, showGrammar: () => void) {

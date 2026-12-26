@@ -14,7 +14,8 @@ export function MatchEx({ ex, onComplete }: ExerciseProps<'match'>) {
   const [sel, setSel] = useState<{ side: 'l' | 'r'; pair: number; index: number } | null>(null);
   const [matched, setMatched] = useState<Set<number>>(new Set());
   const [wrong, setWrong] = useState<string | null>(null);
-  const [mistakes, setMistakes] = useState(0);
+  /** The Serbian words paired wrong at least once. */
+  const [missed, setMissed] = useState<string[]>([]);
   const { isNew } = useGloss();
   const cyrillic = ex.pairs.some(([sr]) => hasCyrillic(sr));
 
@@ -31,9 +32,10 @@ export function MatchEx({ ex, onComplete }: ExerciseProps<'match'>) {
       setMatched(next);
       setSel(null);
       sfx.correct();
-      if (next.size === ex.pairs.length) onComplete(mistakes === 0);
+      if (next.size === ex.pairs.length) onComplete(missed.length === 0, missed);
     } else {
-      setMistakes((m) => m + 1);
+      const word = ex.pairs[side === 'l' ? pair : sel.pair][0];
+      setMissed((m) => (m.includes(word) ? m : [...m, word]));
       setWrong(`${sel.side}${sel.index} ${side}${index}`);
       setSel(null);
       sfx.wrong();

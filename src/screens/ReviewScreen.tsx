@@ -3,13 +3,15 @@ import { Icon } from '../ui/Icon.tsx';
 
 interface Props {
   due: number;
+  /** Questions left of today's reviews (see DAILY_REVIEW). */
+  left: number;
   weak: number;
   learned: number;
   accuracy: number | null;
   onStart: (mode: 'review' | 'weak' | 'listening') => void;
 }
 
-export function ReviewScreen({ due, weak, learned, accuracy, onStart }: Props) {
+export function ReviewScreen({ due, left, weak, learned, accuracy, onStart }: Props) {
   const empty = learned === 0;
   return (
     <div className="screen">
@@ -19,16 +21,20 @@ export function ReviewScreen({ due, weak, learned, accuracy, onStart }: Props) {
         <div className="hero-art" aria-hidden="true">
           <Icon name="review" size={48} />
         </div>
-        <h2>{empty ? 'Nothing to review yet' : due > 0 ? `${due} to review` : 'All caught up!'}</h2>
+        <h2>{empty ? 'Nothing to review yet' : left > 0 ? `${left} ${left === 1 ? 'question' : 'questions'} today` : due > 0 ? 'Done for today!' : 'All caught up!'}</h2>
         <p>
           {empty
             ? 'Words and phrases from your lessons come back here right before you would forget them.'
-            : due > 0
-              ? 'These are due today. Reviews are unlimited: keep going as long as you like.'
+            : left > 0
+              ? due > left
+                ? `${due} words and patterns are waiting. The ones that matter most come first, several in each question.`
+                : 'These are due today. Reviews are unlimited: keep going as long as you like.'
+              : due > 0
+              ? `${due} more can wait: the ones that matter most come first tomorrow. Or keep going, there is no limit.`
               : 'Nothing is due. You can still practise: the words due soonest come first.'}
         </p>
         <Button block variant="outline" className="on-color" disabled={empty} onClick={() => onStart('review')}>
-          {due > 0 ? 'Start review' : 'Practise anyway'}
+          {left > 0 ? 'Start review' : due > 0 ? 'Keep going' : 'Practise anyway'}
         </Button>
       </section>
 
@@ -38,7 +44,7 @@ export function ReviewScreen({ due, weak, learned, accuracy, onStart }: Props) {
         </span>
         <span className="row-text">
           <h3>Weak items</h3>
-          <span className="muted">{weak > 0 ? `${weak} ${weak === 1 ? 'thing' : 'things'} you got wrong` : 'Nothing weak right now'}</span>
+          <span className="muted">{weak > 0 ? `${weak} to get right again. Write one from memory on two days and it leaves this list` : 'Nothing weak right now'}</span>
         </span>
         <Icon name="chevron" size={20} className="faint" />
       </button>
@@ -54,7 +60,7 @@ export function ReviewScreen({ due, weak, learned, accuracy, onStart }: Props) {
         <Icon name="chevron" size={20} className="faint" />
       </button>
 
-      {accuracy !== null && <p className="muted center small">Review accuracy so far: {accuracy}%</p>}
+      {accuracy !== null && <p className="muted center small">Right without help in reviews: {accuracy}%</p>}
     </div>
   );
 }

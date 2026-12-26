@@ -10,5 +10,7 @@ export interface ExerciseProps<T extends Exercise['type']> {
   /** Enter pressed in a text box. */
   onSubmit: () => void;
   /** Interactive types (match, conversation, roleplay) report the result themselves. */
-  onComplete: (correct: boolean) => void;
+  onComplete: (correct: boolean, missed?: string[]) => void;
+  /** The hint was opened before answering. */
+  onHint?: () => void;
 }
