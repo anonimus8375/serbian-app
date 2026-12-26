@@ -724,17 +724,17 @@ export function listeningSession(course: Course, progress: Progress, rng: Rng = 
 
 export function sessionXp(kind: SessionKind, opts: { perfect: boolean; repeat?: boolean; passed?: boolean }): number {
   const bonus = opts.perfect ? 5 : 0;
+  const failed = opts.passed === false; // only tests can be failed: a poor daily review was still practice
   switch (kind) {
     case 'lesson':
     case 'text':
     case 'cyrillic':
       return (opts.repeat ? 5 : 10) + bonus;
     case 'unit-review':
-      return 15 + bonus;
+      return failed ? 0 : 15 + bonus;
     case 'test-out':
-      return opts.passed === false ? 0 : 20; // a jump that failed taught nothing
     case 'checkpoint':
-      return 20;
+      return failed ? 0 : 20;
     default:
       return 10 + bonus;
   }

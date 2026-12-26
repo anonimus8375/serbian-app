@@ -549,3 +549,5 @@ Every sentence to write (5,540) was graded again with right and wrong versions o
   the ones accepted are good Serbian as well (*idete* for *ideš*, *imate hleb?* without *li*).
 - **Old progress:** a 60-day save made with the version before the overhaul was opened with this one. Every card, date, lesson and report was
   the same, and the copy of the original was identical byte for byte.
+- **A failed unit review or checkpoint gives no XP** (they gave 15 and 20, even for 0%), like a failed jump-ahead test. XP already earned
+  stays, the day still counts for the streak, and the answers still count for the reviews. Daily reviews and lessons are unchanged.

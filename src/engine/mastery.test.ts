@@ -55,8 +55,14 @@ describe('the count of words', () => {
 });
 
 describe('XP', () => {
-  it('a failed jump earns nothing, a passed one still does', () => {
+  it('a failed test earns nothing, a passed one still does', () => {
     expect(sessionXp('test-out', { perfect: false, passed: false })).toBe(0);
     expect(sessionXp('test-out', { perfect: false, passed: true })).toBe(20);
+    expect(sessionXp('unit-review', { perfect: false, passed: false })).toBe(0);
+    expect(sessionXp('unit-review', { perfect: false, passed: true })).toBe(15);
+    expect(sessionXp('unit-review', { perfect: true, passed: true })).toBe(20);
+    expect(sessionXp('checkpoint', { perfect: false, passed: false })).toBe(0);
+    expect(sessionXp('checkpoint', { perfect: false, passed: true })).toBe(20);
+    expect(sessionXp('review', { perfect: false, passed: false })).toBe(10);
   });
 });
