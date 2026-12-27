@@ -64,9 +64,9 @@ lessons, and extra word lessons before *Your turn* widen the topic, so a unit ha
 
 | Lesson | What happens |
 | --- | --- |
-| 1. The conversation | A short dialogue in the unit's situation. You listen, read, tap words for hints, answer comprehension questions. A long one with many new words is told in two or three short lessons. |
-| 2–7. The parts | Six lessons on the dialogue's words, chunks and grammar, one piece at a time: word tiles, matching, listening, typing, fill-the-ending, aspect choice and dialogue replies. A grammar card opens the first time a new pattern appears. |
-| 8. Your turn | The same conversation again, now with you speaking (dialogue reply and branching roleplay with several valid paths). |
+| 1. The conversation | A short dialogue in the unit's situation. You listen, read, tap words for hints, answer questions about it, asked in Serbian. A long one with many new words is told in two or three short lessons. |
+| 2–7. The parts | Six lessons on the dialogue's words, chunks and grammar, one piece at a time: word tiles, matching, listening, typing, fill-the-ending, aspect choice and at most one dialogue reply per lesson. A grammar card opens the first time a new pattern appears. |
+| 8. Your turn | The same conversation again, now with you speaking (one branching roleplay with several valid paths), then sentences from it to build, type or hear. |
 | Unit review | Everything in the unit, mixed, plus items from earlier units. Passing it unlocks the next unit. You can also test out of a unit from here. |
 
 Units are grouped into **sections** of 5–7 units. Each section ends with a **checkpoint**:

@@ -31,5 +31,5 @@ export function* newWordsByLesson(course: Course): Generator<Taught> {
   }
 }
 
-export const overfull = (course: Course): string[] =>
-  [...newWordsByLesson(course)].filter((l) => l.fresh.length > MAX_NEW).map((l) => `${l.lesson.id}: ${l.fresh.length} new words, at most ${MAX_NEW} (${l.fresh.join(', ')}). Move some to a later lesson, or tell the conversation in two sittings ("## more").`);
+export const overfull = (course: Course, taught: Iterable<Taught> = newWordsByLesson(course)): string[] =>
+  [...taught].filter((l) => l.fresh.length > MAX_NEW).map((l) => `${l.lesson.id}: ${l.fresh.length} new words, at most ${MAX_NEW} (${l.fresh.join(', ')}). Move some to a later lesson, or tell the conversation in two sittings ("## more").`);

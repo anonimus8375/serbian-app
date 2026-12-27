@@ -59,6 +59,16 @@ A paragraph of text. Serbian in *asterisks* shows in blue.
 Lines starting with `|` make a table (first one is the header), `- ` spoken examples,
 `! ` a tip; anything else is a paragraph.
 
+## Forms
+
+```
+## forms
+pije ~ piti = (he, she) drinks
+```
+
+Optional, before the grammar: other forms of words already taught that only a question or a sentence uses. They get a hint
+when tapped, but never turn up as extra tiles.
+
 ## Lessons and exercises
 
 ```
@@ -75,6 +85,13 @@ exercises. It becomes lesson `…-l1b` (then `…-l1c`), so no other lesson chan
 
 **Nobody only repeats what they were told.** A reply equal to the line before it (*Dobar dan! / Dobar dan!*) is refused by
 `npm run validate`. Give the greeting back with something to go on with: *Dobar dan! Kako ste?*
+
+**Every question needs Serbian.** A question whose text and options are all English, or names only, can be answered without
+knowing a word, so `npm run validate` refuses it (`scripts/serbian-first.ts`). About a conversation, ask in Serbian with `qs:`.
+
+**One dialogue in a lesson at most**: the `talk:`, one `say`/`build` or the `roleplay:`. A second one is refused by
+`npm run validate`. Write the other replies as sentences to build, type, hear or complete. A checkpoint tells one story too;
+only a roleplay may follow it. The app keeps to the same limit in every session it puts together (`isTalk` in `src/engine/session.ts`).
 
 A lesson longer than 12 exercises is split by the compiler: it keeps 10, and the rest
 become *Extra practice* lessons of about 10 (before *Your turn*). Write as many practice
@@ -95,7 +112,8 @@ and never something that could be said there.
 | `say ana: Kako si? = How are you? -> Dobro sam. \| Laku noć. \| +Odlično!` | Dialogue reply (pick). |
 | `build ana: Kako si? = How are you? -> Dobro sam, hvala.` | Dialogue reply built from tiles. |
 | `q: Which is polite? -> Kako ste? \| Kako si?` | Question, Serbian options. |
-| `qe: “Onako” means: -> so-so \| great \| bad` | Question, English options. |
+| `qs: Gde je Una? -> U parku \| Na poslu \| Kod kuće @4` | Question in Serbian about the conversation above, Serbian options. `@4`: its fourth line proves the answer and is shown afterwards. |
+| `qe: *Onako* What does it mean? -> so-so \| great \| bad` | Question with English options: it starts with the Serbian it is about, between asterisks, which is also read aloud. |
 | `fill: ___ sam. = I'm fine. -> Dobro \| Dobar` | Fill the gap, pick. |
 | `fill type: Kako ___? = How are you? -> si` | Fill the gap, type (`/` separates accepted answers). |
 | `aspect: Juče sam ___ pismo. = I wrote a letter yesterday. -> pisao \| *napisao :: why` | Aspect choice: imperfective first, perfective second, `*` on the right one. |

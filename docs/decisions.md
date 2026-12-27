@@ -619,3 +619,25 @@ Asked for by the owner after taking Lesson 1.
   noun beside a verb count as one word; *Italijan* and *Italijanka* stay two.
 - **Wrong answers use words already met** when there are enough: listening options and extra tiles no longer bring words from later lessons.
   What is left are wrong replies written on purpose, mostly a wrong form.
+
+## Every exercise asks for Serbian, one dialogue a lesson (27 December 2026)
+
+Asked for by the owner, who met *What do you order in the café? Pizza / Coffee / Nothing, you leave*: a question in English with English answers.
+
+- **English-only questions.** All 800 multiple-choice questions were read. 623 had English options and a question in English. 573 are now asked and answered in
+  Serbian (*Šta hoće Una? Burek sa sirom / Burek sa mesom / Pljeskavicu*), and the line that proves the answer is shown afterwards. 30 start from a Serbian
+  sentence to read and hear (*Pola osam*: what time is it?), 16 have Serbian options, and 4, the café one among them, gave way to other exercises. One more
+  had Serbian options that were only names; it is asked in Serbian now.
+- **A Serbian question uses words already taught.** Where a form was missing the question was reworded, or the form got a hint (`## forms`), without
+  joining the extra tiles. The question itself cannot be tapped for its meaning when it is one single phrase of the glossary: that would be the answer.
+- **One dialogue a lesson.** 371 lessons had more than one, 551 too many; the stories had 72 more. All 627, with 4 that added nothing, are now
+  sentences: replies to put together, type, write down by ear or complete with the right form. Every lesson keeps its number and at least 6 exercises.
+- **The app too.** An opening conversation was cut in up to three pieces when it had many new words. Now the words come first, a card at a time, with a
+  sentence to put together between two cards, and the conversation is told once, whole. Nothing that returns from other lessons is a dialogue, and neither
+  are the questions of jump-ahead tests and checkpoints. A daily review has one at most, a unit review only its closing roleplay.
+- **Exception, on purpose:** the last checkpoint of the course (B2-48) tells its story and ends with a roleplay, its final test.
+- **The validator refuses both** (`scripts/serbian-first.ts`): a question without a taught Serbian word in it or in its options (names do not count), and a
+  lesson with two dialogues, as written or as given in the app.
+- **Left as they are:** questions about the longer texts. They are in English until B1-36, but stand under a Serbian text to read and hear, and each
+  answer is tied to its sentence.
+- **Saved progress** is by lesson and by word, and neither changed: nothing to convert.
