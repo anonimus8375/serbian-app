@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from 'react';
 import { cleanSettings, getSettings, saveSettings, type Settings } from '../settings.ts';
 import { dayKey } from './dates.ts';
-import { emptyProgress, ProgressSchema, upgrade, UPGRADE, type Progress } from './progress.ts';
+import { emptyProgress, ProgressSchema, upgrade, type Progress } from './progress.ts';
 
 const KEY = 'srpski.progress';
 
@@ -17,12 +17,15 @@ export function parseProgress(raw: string): Progress | null {
   }
 }
 
-/** The first time newer code reads older progress, the file as it was is put aside. */
+/** The upgrade that touched every card. Later ones only add, and storage is small: no second copy. */
+const COPIED_BEFORE = 2;
+
+/** The first time newer code reads progress older than that, the file as it was is put aside. */
 function keepOriginal(raw: string): void {
   const { upgraded = 1 } = JSON.parse(raw) as Progress;
-  const copy = `${KEY}.before-${UPGRADE}`;
+  const copy = `${KEY}.before-${COPIED_BEFORE}`;
   try {
-    if (upgraded < UPGRADE && !localStorage.getItem(copy)) localStorage.setItem(copy, raw);
+    if (upgraded < COPIED_BEFORE && !localStorage.getItem(copy)) localStorage.setItem(copy, raw);
   } catch {
     // No room for a copy: the upgrade only adds fields, so it is safe without one.
   }

@@ -5,7 +5,7 @@ import { sentencesOf } from '../content/passages.ts';
 import type { PassageEx as Passage } from '../content/schema.ts';
 import { Avatar } from '../ui/Avatar.tsx';
 import { useCharacter, useCourse } from '../ui/CourseContext.tsx';
-import { GlossText } from '../ui/GlossText.tsx';
+import { GlossText, useGloss } from '../ui/GlossText.tsx';
 import { Icon } from '../ui/Icon.tsx';
 import { lookOf } from '../ui/looks.ts';
 import { PassagePlayer, voiceOf, type Place } from './PassagePlayer.tsx';
@@ -44,6 +44,7 @@ export function PassageIntro({ text, onHeard, onSkip }: { text: Passage; onHeard
 
 /** Forms with one meaning go together: "vetar, vetra: wind". */
 function Words({ words }: { words: [string, string][] }) {
+  const { isNew } = useGloss();
   const byMeaning = new Map<string, string[]>();
   for (const [w, en] of words) byMeaning.set(en, [...(byMeaning.get(en) ?? []), w]);
   return (
@@ -51,7 +52,7 @@ function Words({ words }: { words: [string, string][] }) {
       {[...byMeaning].map(([en, forms]) => (
         <li key={en}>
           <SpeakButton text={forms[0]} small />
-          <strong lang="sr-Latn">{forms.join(', ')}</strong>
+          <strong lang="sr-Latn" className={isNew(forms[0], 'list') ? 'gloss is-new' : undefined}>{forms.join(', ')}</strong>
           <span>{en}</span>
         </li>
       ))}

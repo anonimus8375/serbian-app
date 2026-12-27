@@ -1,7 +1,6 @@
 // New words come a few at a time. Before a sentence uses more than it can explain by itself,
 // its new words are shown on a card of their own, and a long opening conversation is told
-// in parts, each with its own few words. A word is highlighted where it is new and in the
-// first sentence that uses it, not all through the lesson.
+// in parts, each with its own few words. What is marked in yellow is decided in firstseen.ts.
 import type { Course } from '../content/course.ts';
 import type { Exercise } from '../content/schema.ts';
 import { taughtTexts } from '../content/texts.ts';
@@ -15,6 +14,8 @@ import type { SessionStep } from './session.ts';
 export const NEW_AT_ONCE = 4;
 /** New words a sentence may bring by itself, when it only has to be understood. */
 export const NEW_IN_SENTENCE = 1;
+/** New words and phrases in a whole lesson: the validator refuses more (scripts/new-words.ts). */
+export const MAX_NEW = 10;
 
 /** Which words are really new to this learner: not another form of a word already met. */
 export function newWordTest(course: Course, progress: Progress) {
@@ -77,7 +78,7 @@ export function pace(course: Course, steps: readonly SessionStep[], progress: Pr
       });
     }
   };
-  /** Adds the step, highlighting the words this is the first sentence for. */
+  /** Adds the step, with the words this is the first sentence for. */
   const use = (s: SessionStep, texts: string[], own: string[]) => {
     const fresh = [...new Set([...own, ...texts.flatMap((t) => keysIn(t, has)).filter((k) => waiting.has(k))])];
     fresh.forEach((k) => {

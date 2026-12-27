@@ -47,7 +47,7 @@ export function MatchEx({ ex, onComplete }: ExerciseProps<'match'>) {
     if (matched.has(pair)) return 'match-item done';
     if (wrong?.split(' ').includes(`${side}${index}`)) return 'match-item wrong';
     if (sel?.side === side && sel.index === index) return 'match-item selected';
-    return side === 'l' && isNew(glossKey(left[index].text)) ? 'match-item is-new' : 'match-item';
+    return side === 'l' && isNew(glossKey(left[index].text), left[index].text) ? 'match-item is-new' : 'match-item';
   };
 
   return (

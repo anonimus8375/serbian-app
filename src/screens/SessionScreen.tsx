@@ -9,6 +9,7 @@ import { spokenLines } from '../content/texts.ts';
 import { explain, type Explanation } from '../engine/explain.ts';
 import { evaluate, hasSingleAnswer, type Feedback } from '../engine/evaluate.ts';
 import { combine, evidence, type Outcome } from '../engine/evidence.ts';
+import { firstSightings } from '../engine/firstseen.ts';
 import { glossKey, keysIn } from '../engine/gloss.ts';
 import { isOpen, judge } from '../engine/practice.ts';
 import { ACED, goldRounds, quickRound, requiredRounds } from '../engine/rounds.ts';
@@ -35,6 +36,7 @@ import {
   finishLesson,
   finishReview,
   markGrammarSeen,
+  markSeen,
   passCheckpoint,
   recordItems,
   wordItem,
@@ -118,10 +120,20 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   }, [course, session, isLesson]);
 
   // Words and chunks met for the first time: listed at the end, then in spaced repetition.
-  // Each is highlighted on its card and in the first sentence that uses it (see pacing.ts).
   const [newKeys] = useState(() => {
     const { cards } = getProgress();
     return [...new Set(session.steps.flatMap((s) => s.fresh ?? []))].filter((k) => !cards[wordItem(k)]);
+  });
+  // In yellow the first time ever, then never again: remembered at once, not when the lesson ends.
+  const [marker] = useState(() => {
+    let found: string[] = [];
+    const remember = () => {
+      const keys = found;
+      found = [];
+      updateProgress((p) => markSeen(p, keys));
+    };
+    // Asked for while drawing: saved right after.
+    return firstSightings(course, getProgress(), (k) => found.push(k) === 1 && queueMicrotask(remember), session.steps.find((s) => s.passage)?.passage!.text.words);
   });
   const glossValue = useMemo(
     // Asked for from memory: no tap hints until it is answered.
@@ -134,8 +146,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
               if (serbian === undefined) help.current.hint = true;
               else for (const k of [glossKey(serbian), ...keysIn(serbian, (w) => course.glossary.has(w))]) help.current.words.add(k);
             },
-            sr: gloss, en: step?.closed && !feedback ? {} : course.glossaryEn, isNew: (k: string) => !!step?.fresh?.includes(k) || (step?.passage ? k in step.passage.text.words : false) },
-    [gloss, course, step, feedback, isTest],
+            sr: gloss, en: step?.closed && !feedback ? {} : course.glossaryEn, isNew: (k: string, place: string, card?: boolean) => (!!step?.fresh?.includes(k) || (step?.passage ? k in step.passage.text.words : false)) && marker.first(k, `${pos} ${place}`, card) },
+    [gloss, course, step, feedback, isTest, marker, pos],
   );
 
   // Download the session's recorded audio up front: instant playback, offline too.

@@ -50,7 +50,8 @@ describe('saved progress', () => {
     const now = parseProgress(JSON.stringify(old))!;
     const { cards, upgraded, ...rest } = now;
     const { cards: before, ...same } = old;
-    expect(rest).toEqual(same);
+    // Its first conversation is told in two lessons since: whoever did it did both.
+    expect(rest).toEqual({ ...same, lessons: { ...same.lessons, 'a1-01-l1b': same.lessons['a1-01-l1'] } });
     expect(upgraded).toBe(UPGRADE);
     for (const [id, c] of Object.entries(before)) expect(cards[id]).toMatchObject(c);
     expect(isWeak(cards['w:dan'])).toBe(false); // right five times since

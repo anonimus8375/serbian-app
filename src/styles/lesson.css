@@ -637,18 +637,29 @@
 
 .new-word {
   --d: var(--d-s);
-  --side: color-mix(in srgb, var(--gold) 60%, var(--edge));
   display: flex;
   flex-direction: column;
   width: 100%;
   padding: var(--s-3) var(--s-4);
-  border: 2px solid color-mix(in srgb, var(--gold) 60%, var(--line));
+  border: 2px solid var(--line);
   border-radius: var(--r-m);
   background: var(--surface);
   text-align: left;
 }
 
+/* On its card, the first time ever (see firstseen.ts). */
+.new-word.is-new {
+  --side: color-mix(in srgb, var(--gold) 60%, var(--edge));
+  border-color: color-mix(in srgb, var(--gold) 60%, var(--line));
+  background: var(--gold-soft);
+}
+
+.new-word.is-new strong {
+  color: var(--gold-ink);
+}
+
 .new-word strong {
+  color: var(--ink);
   font-size: var(--t-l);
   font-weight: 900;
 }

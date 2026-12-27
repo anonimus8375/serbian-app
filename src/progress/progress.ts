@@ -43,6 +43,8 @@ export const ProgressSchema = z.object({
   /** Spaced-repetition cards: "w:<word or chunk>" and "g:<grammar card id>". */
   cards: z.record(z.string(), CardSchema),
   grammarSeen: z.array(z.string()),
+  /** Words already shown in yellow that have no card yet: a lesson left halfway (see firstseen.ts). */
+  seen: z.array(z.string()).optional(),
   reviewStats: z.object({ answered: z.number(), correct: z.number() }),
   reports: z.array(ReportSchema),
 });
@@ -55,15 +57,34 @@ export const grammarItem = (id: string) => `g:${id}`;
 export const isWordItem = (id: string) => id.startsWith('w:');
 export const itemKey = (id: string) => id.slice(2);
 
-/** 2: cards count how often a word was produced (`made`). */
-export const UPGRADE = 2;
+/**
+ * 2: cards count how often a word was produced (`made`).
+ * 3: long opening conversations are told in two or three lessons: a1-02-l1, then a1-02-l1b.
+ */
+export const UPGRADE = 3;
+
+/** The units whose first lesson was divided on 27 December 2026. Not the place for later changes. */
+export const DIVIDED = [
+  'a1-01 a1-02 a1-03 a1-06 a1-07 a1-08 a1-10 a1-11 a1-13 a1-14 a1-15 a1-16 a1-28 a1-35 a1-38 a1-41 a2-15 a2-23',
+  'a2-32 a2-49 b1-20 b1-52 b2-01 b2-03 b2-04 b2-06 b2-08 b2-09 b2-10 b2-12 b2-16 b2-19 b2-22 b2-23 b2-25 b2-33',
+  'b2-44',
+].join(' ').split(' ');
 
 /** Brings older saved progress up to date. Nothing is lost: due dates, intervals and everything else stay as they are. */
 export function upgrade(p: Progress): Progress {
-  if ((p.upgraded ?? 1) >= UPGRADE) return p;
+  const from = p.upgraded ?? 1;
+  if (from >= UPGRADE) return p;
   // Forgotten once, but right four times in a row since: that word is strong again.
   const cards = Object.fromEntries(Object.entries(p.cards).map(([id, c]) => [id, c.made === undefined ? { ...c, made: c.lapses > 0 && c.reps >= 4 ? 2 : 0 } : c]));
-  return { ...p, cards, upgraded: UPGRADE };
+  // Whoever did the whole conversation did both halves of it.
+  const lessons = { ...p.lessons };
+  for (const id of DIVIDED) {
+    const whole = lessons[`${id}-l1`];
+    if (!whole) continue;
+    lessons[`${id}-l1b`] ??= { ...whole };
+    if (id === 'b2-01') lessons[`${id}-l1c`] ??= { ...whole };
+  }
+  return { ...p, cards, lessons, upgraded: UPGRADE };
 }
 
 export function emptyProgress(today: string): Progress {
@@ -191,6 +212,11 @@ export function passCheckpoint(p: Progress, unitId: string, today: string): Prog
 
 export function markGrammarSeen(p: Progress, id: string): Progress {
   return p.grammarSeen.includes(id) ? p : { ...p, grammarSeen: [...p.grammarSeen, id] };
+}
+
+/** These words have been shown in yellow. Those with a card need no remembering here. */
+export function markSeen(p: Progress, keys: readonly string[]): Progress {
+  return { ...p, seen: [...new Set([...(p.seen ?? []), ...keys])].filter((k) => !p.cards[wordItem(k)]) };
 }
 
 export function addReport(p: Progress, report: Report): Progress {

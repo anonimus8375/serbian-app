@@ -23,6 +23,8 @@ export interface Challenge {
   rng: Rng;
   /** Has the learner met this word? */
   known: (key: string) => boolean;
+  /** Does this Serbian use a word not met yet, in any form? Such wrong answers come last. */
+  strange?: (serbian: string) => boolean;
   round?: number;
   /** The exercise shows words for the first time: go easier. */
   gentle?: boolean;
@@ -216,7 +218,9 @@ function listening(ex: Extract<Exercise, { type: 'listen' }>, c: Challenge): Exe
   const total = level(c.unit) === 'a1' ? 3 : 4;
   const variants = soundsLike(ex.text, c);
   const lines = similar(ex.text, [...(c.sentences ?? []), ...(ex.options ?? [])]);
-  const wrong = [...new Set([...variants.slice(0, total - 2), ...lines.slice(0, 3), ...variants, ...lines])];
+  // Sentences with words nobody has taught yet only when there is nothing else.
+  const met = lines.filter((l) => !c.strange?.(l));
+  const wrong = [...new Set([...variants.slice(0, total - 2), ...met.slice(0, 3), ...variants, ...met, ...lines])];
   const unlike = wrong.filter((w, i) => tellApart(w, ex.text) && wrong.findIndex((o) => heard(o) === heard(w)) === i).slice(0, total - 1);
   return { ...ex, options: shuffle([ex.text, ...unlike], c.rng) };
 }
@@ -300,7 +304,7 @@ export function sharpen(ex: Exercise, c: Challenge): Exercise {
       const traps = ex.direction === 'to-sr' ? serbianTraps(ex.accepted[0], ex.prompt, count, c) : englishTraps(ex, c).slice(0, count);
       // Too few good traps: the lesson's own extra tiles fill up.
       const own = ex.distractors.filter((d) => !LOOSE_SR.has(glossKey(d)));
-      return { ...ex, distractors: [...new Set([...traps, ...own])].slice(0, count) };
+      return { ...ex, distractors: [...new Set([...traps, ...(ex.direction === 'to-sr' && c.strange ? [...own.filter((d) => !c.strange!(d)), ...own] : own)])].slice(0, count) };
     }
     case 'listen':
       return listening(ex, c);

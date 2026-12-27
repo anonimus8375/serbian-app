@@ -12,7 +12,7 @@ import { sharpen } from './challenge.ts';
 import { readingsOf } from './forms.ts';
 import { glossKey, keysIn } from './gloss.ts';
 import { wordIndex } from './nearmiss.ts';
-import { pace } from './pacing.ts';
+import { newWordTest, pace } from './pacing.ts';
 import { practiceWords } from './practice.ts';
 import { pick, shuffle, type Rng } from './random.ts';
 import {
@@ -162,11 +162,17 @@ export function roundSession(course: Course, unit: Unit, lesson: Lesson, progres
 /** Gives every exercise of a session wrong answers worth thinking about (see challenge.ts). */
 function challenging(course: Course, session: Session, rng: Rng, progress?: Progress): Session {
   const met = new Set<string>();
+  const words = progress && newWordTest(course, progress);
   const steps = session.steps.map((s): SessionStep => {
-    s.fresh?.forEach((k) => met.add(k));
+    s.fresh?.forEach((k) => {
+      met.add(k);
+      words?.learn(k);
+    });
     if (s.meet) return s;
     const known = (k: string) => !progress || met.has(k) || !!progress.cards[wordItem(k)] || (course.glossary.get(k)?.unit ?? 'z') < s.unitId;
-    const ex = sharpen(s.ex, { course, unit: s.unitId, rng, known, round: session.round, gentle: !!s.fresh?.length, sentences: heardIn(course, s.unitId) });
+    const taught = (k: string) => (course.glossary.get(k)?.unit ?? 'z') < s.unitId;
+    const strange = words && ((sr: string) => keysIn(sr, (k) => course.glossary.has(k)).some((k) => words.isNew(k) && !taught(k)));
+    const ex = sharpen(s.ex, { course, unit: s.unitId, rng, known, strange, round: session.round, gentle: !!s.fresh?.length, sentences: heardIn(course, s.unitId) });
     return ex === s.ex ? s : { ...s, ex };
   });
   return { ...session, steps };
@@ -174,14 +180,15 @@ function challenging(course: Course, session: Session, rng: Rng, progress?: Prog
 
 const heardCache = new WeakMap<Course, Map<string, string[]>>();
 
-/** The listening sentences of a unit: wrong answers for each other. */
+/** The listening sentences of a unit and the one before: wrong answers for each other. */
 function heardIn(course: Course, unitId: string): string[] {
   let units = heardCache.get(course);
   if (!units) heardCache.set(course, (units = new Map()));
   let list = units.get(unitId);
   if (!list) {
     const unit = course.units.find((u) => u.id === unitId);
-    list = [...new Set(unit?.lessons.flatMap((l) => l.exercises.flatMap((e) => (e.type === 'listen' ? [e.text] : []))) ?? [])];
+    const before = course.units[course.units.indexOf(unit!) - 1];
+    list = [...new Set([unit, before].flatMap((u) => u?.lessons.flatMap((l) => l.exercises.flatMap((e) => (e.type === 'listen' ? [e.text] : []))) ?? []))];
     units.set(unitId, list);
   }
   return list;

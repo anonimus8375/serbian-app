@@ -18,7 +18,7 @@ export function TileBank({ tiles, lang, checked, onChange }: Props) {
   const willMove = useGlide(box);
   const { isNew } = useGloss();
   // Only once answered: before, a highlighted tile would be one that belongs in the sentence.
-  const tileClass = (t: string) => `tile${checked && lang === 'sr' && isNew(glossKey(t)) ? ' is-new' : ''}`;
+  const tileClass = (t: string, i: number) => `tile${checked && lang === 'sr' && isNew(glossKey(t), `tile ${i}`) ? ' is-new' : ''}`;
   const langAttr = lang === 'sr' ? 'sr-Latn' : 'en';
 
   const update = (next: number[]) => {
@@ -32,7 +32,7 @@ export function TileBank({ tiles, lang, checked, onChange }: Props) {
     <div ref={box}>
       <div className="answer-lines" lang={langAttr}>
         {picked.map((i) => (
-          <button key={i} data-glide={i} className={`${tileClass(tiles[i])} placed`} disabled={checked} onClick={() => update(picked.filter((p) => p !== i))}>
+          <button key={i} data-glide={i} className={`${tileClass(tiles[i], i)} placed`} disabled={checked} onClick={() => update(picked.filter((p) => p !== i))}>
             {tiles[i]}
           </button>
         ))}
@@ -43,7 +43,7 @@ export function TileBank({ tiles, lang, checked, onChange }: Props) {
             {picked.includes(i) ? (
               <span className="tile ghost">{t}</span>
             ) : (
-              <button data-glide={i} className={tileClass(t)} disabled={checked} onClick={() => update([...picked, i])}>
+              <button data-glide={i} className={tileClass(t, i)} disabled={checked} onClick={() => update([...picked, i])}>
                 {t}
               </button>
             )}
