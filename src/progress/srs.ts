@@ -22,6 +22,8 @@ export interface Card {
   typed?: number;
   /** Longest it went unasked, in days, and was still written from memory, since it was last forgotten. */
   kept?: number;
+  /** Mark of the sentence it was last practised in: the next review takes another. Says nothing about how well it is known. */
+  said?: string;
 }
 
 /** What one answer shows about one word, from least to most. */

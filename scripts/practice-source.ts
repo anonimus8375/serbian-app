@@ -12,6 +12,8 @@ export class PracticeError extends Error {}
 
 /** More is no exercise in Serbian on a phone's keyboard. */
 export const MAX_WORDS = 9;
+/** Sentences marked "back:" that a round has room for. */
+const MAX_BACK = 2;
 /** Older words named in the hint. */
 const HINTS = 3;
 const CONTENT = new Set(['noun', 'verb', 'adjective', 'adverb', 'phrase', 'interjection']);
@@ -70,6 +72,7 @@ export function compilePractice(files: ReadonlyMap<string, string>, input: Pract
     const has = (k: string) => (taught.get(k)?.unit ?? Infinity) <= n;
     const parts = unit.lessons.map((l, at) => ({ l, at })).filter(({ l }) => l.kind === 'parts');
     const load = new Map<string, number>();
+    const backLoad = new Map<string, number>();
     const items: PracticeItem[] = [];
 
     /** First lesson of the unit after which a word or card of this unit is known. */
@@ -80,8 +83,10 @@ export function compilePractice(files: ReadonlyMap<string, string>, input: Pract
       if (!line || line.startsWith('//') || line.startsWith('# ')) return;
       const at = `content/practice/${file}:${i + 1}`;
       const fail = (m: string) => void errors.push(`${at}: ${m} (${line})`);
-      const item = parse(line);
+      const back = line.startsWith('back: ');
+      const item = parse(back ? line.slice(6) : line);
       if (typeof item === 'string') return fail(item);
+      if (back) item.back = true;
       if (item.speaker && !speakers.has(item.speaker)) return fail(`unknown speaker "${item.speaker}"`);
       if (item.card && (cardUnit.get(item.card) ?? Infinity) > n) return fail(`no card "${item.card}" yet`);
       if (item.kind === 'reuse' && existing.has(normalize(item.sr[0]))) return fail('the course has this sentence already');
@@ -131,8 +136,10 @@ export function compilePractice(files: ReadonlyMap<string, string>, input: Pract
         if (card) item.card = card;
       }
       const hosts = parts.filter((p) => p.at >= host);
-      const [best] = (hosts.length ? hosts : parts.slice(-1)).sort((a, b) => (load.get(a.l.id) ?? 0) - (load.get(b.l.id) ?? 0));
-      load.set(best.l.id, (load.get(best.l.id) ?? 0) + 1);
+      const taken = back ? backLoad : load;
+      const [best] = (hosts.length ? hosts : parts.slice(-1)).sort((a, b) => (taken.get(a.l.id) ?? 0) - (taken.get(b.l.id) ?? 0));
+      taken.set(best.l.id, (taken.get(best.l.id) ?? 0) + 1);
+      if (back && taken.get(best.l.id)! > MAX_BACK) return fail(`more than ${MAX_BACK} for each lesson`);
       items.push({ ...item, id: `${id}-p${items.length + 1}`, host: best.l.id });
     });
     out.units[id] = items;

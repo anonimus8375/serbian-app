@@ -1,4 +1,4 @@
-// Lists all content not yet checked by the native reviewer (reviewed: false).
+// Lists all content marked reviewed: false.
 // Run: npm run unreviewed
 import { findUnreviewed } from '../src/content/validate.ts';
 import { loadContent, loadCyrillic } from './content-files.ts';

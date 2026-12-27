@@ -1,7 +1,7 @@
 # Writing units: the source format
 
 Each unit is one plain-text file, `content/source/a1-02.txt`. It is written to be easy to
-read and correct, also for the native reviewer: Serbian on the left, English after ` = `.
+read and correct: Serbian on the left, English after ` = `.
 `npm run content` compiles every source into `content/units/*.json` (what the app reads)
 and `content/vocab.json`; `npm run check` also validates them and plays every exercise
 automatically. Never edit the JSON by hand.
@@ -15,7 +15,7 @@ situation: Ana asks how you are; then her mother arrives and you switch to Vi.
 reviewed: yes
 ```
 
-`reviewed: yes`: the native reviewer signed off the whole course on 26 December 2026.
+`reviewed: yes`: the whole course is signed off; new units are written with it too.
 
 ## Words
 
@@ -148,7 +148,7 @@ Only certainly right answers belong there: what the rules cannot judge counts ne
 
 - `content/forms.json`: how each word changes. Regular words need no line; `forms.txt` lists the exceptions (its top explains the format).
 - `content/tags.json`: which grammar cards each exercise uses. For scripts and tests only, not part of the app.
-- `content/returns.json`: words that no later unit uses again, and the sentence of their own unit that brings them back a few units later
+- `content/returns.json`: words that no later unit uses again, not even in a `back:` sentence, and the sentence of their own unit that brings them back a few units later
   (whole when it is short, otherwise with that word to write).
 - `content/spiral.json`: when each card comes back in later units, in which sentence, and which word is left out.
 
@@ -170,6 +170,9 @@ ask una: A question in Serbian? = Its English? -> What to answer, in English. ->
 change [card-id]: Serbian. = English. -> What to change, in English. -> Serbian. || Other. = English.
 ```
 
+- `back: Serbian. = English.` brings back words that no later unit uses, in another tense, person, negative or company than the sentence they
+  were learned in. It has a sure place: in the second round of its lesson (at most two for each word lesson of the unit) or in the unit review. A word
+  brought back like this leaves `content/returns.json` by itself.
 - A plain line is a sentence to translate. It must be new and hold at least one word of an earlier unit.
 - `ask` takes a speaker id from `content/characters.json`; the card in `change` is optional (shown when the answer is wrong).
 - Every Serbian word must have been taught by that unit, in this or another form; at most 9 words in the first answer.

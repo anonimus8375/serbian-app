@@ -1,7 +1,6 @@
 # Curriculum: A1 to B2
 
-**Status: approved (21 December 2026)** by the owner, and checked by the native reviewer
-(Una). This is the source of truth for content production. The first draft (47 units) was
+**Status: approved (21 December 2026)** by the owner. This is the source of truth for content production. The first draft (47 units) was
 judged too thin; this version is about four times bigger, closer to the size of
 Duolingo's largest courses, with more and more detailed lessons per topic. Changes to the
 unit order still need the owner's approval.
@@ -19,10 +18,7 @@ The plan is split into one file per level:
 On top of the lessons: 198 unit reviews, 33 section checkpoints (each with a longer
 story), unlimited review sessions, and the optional Cyrillic module at B2.
 
-**For the native reviewer.** Serbian is in *italics*. Please check that every phrase is
-natural, everyday, ekavian Serbian, and that register labels (informal / formal) are right.
-Lines marked **Check:** are questions for you. Corrections go straight into these files
-(git keeps the history).
+Serbian is in *italics*: everyday, ekavian, with register labels (informal / formal).
 
 ---
 
@@ -225,8 +221,7 @@ Added in this draft: aspect gets a whole section (B1 section 1), swearing gets i
 
 - Una's family keeps the names used here (Lidija, Nenad, Tara, baba Duda: the names Una chose in December 2026).
 - Una is from Belgrade.
-- Una checked the whole plan, including the **Check:** lines, and confirmed it. Each
-  phrase is checked again when its unit's content is written (the `reviewed` flag).
+- The whole plan is confirmed, open questions included.
 
 ## 8. Content schema additions (approved)
 

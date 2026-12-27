@@ -76,7 +76,7 @@ export default defineConfig({
               // Safari asks for audio in byte ranges; serve those from the cached file.
               rangeRequests: true,
               cacheableResponse: { statuses: [200] },
-              expiration: { maxEntries: 40000 },
+              expiration: { maxEntries: 60000 },
             },
           },
         ],

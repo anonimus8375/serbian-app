@@ -18,6 +18,8 @@ export const PracticeItem = z.strictObject({
   sr: z.array(Text).min(1),
   /** The hint: older words the answer needs and the screen does not show, in their dictionary form. */
   words: z.array(Text),
+  /** For words that no later unit uses: asked before the others, in the place of the sentence they were learned in. */
+  back: z.literal(true).optional(),
   /** An earlier grammar card it practises. */
   card: Text.optional(),
   /** tell: the situation; ask: what to answer; change: what to change. */

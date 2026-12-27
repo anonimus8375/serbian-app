@@ -5,7 +5,13 @@ Project brief: [CLAUDE.md](CLAUDE.md). Design decisions: [docs/decisions.md](doc
 
 ## Develop
 
-Requires Node 24 or newer.
+Requires Node 24 or newer. The history also holds recordings no longer used (about 300 MB), so clone only the latest state:
+
+```
+git clone --depth 1 https://github.com/anonimus8375/serbian-app.git
+```
+
+Committing and pushing work as usual from there; `git fetch --unshallow` brings the rest if it is ever needed.
 
 ```
 npm install
@@ -13,7 +19,7 @@ npm run dev          # local dev server
 npm run check        # content validator + typecheck + tests (run before every commit)
 npm run build        # production build into dist/
 npm run preview      # serve the production build locally
-npm run unreviewed   # list content not yet checked by the native reviewer
+npm run unreviewed   # list content marked reviewed: false (none)
 ```
 
 ## Content
@@ -25,7 +31,7 @@ npm run unreviewed   # list content not yet checked by the native reviewer
 - `content/passages/<unit>.txt`: longer texts to hear and read (Stories), compiled to `content/passages.json`.
 - `content/cyrillic.json`: the optional *Ćirilica* reading module (stored in Latin script, shown in Cyrillic).
 - `content/vocab.json`: master vocabulary list.
-- Every item has a `reviewed` flag; all content was signed off on 26 December 2026 (see `docs/decisions.md`).
+- Every item has a `reviewed` flag; all content is signed off (see `docs/decisions.md`).
 - `npm run validate` fails on malformed content, duplicate ids or any Cyrillic text.
 
 ## Audio
@@ -40,7 +46,7 @@ npm run audio            # records missing clips, updates public/audio/index.jso
 npm run audio -- --prune # also deletes clips no longer used
 ```
 
-`npm run check` fails if a spoken phrase has no clip. A recording by the native speaker
+`npm run check` fails if a spoken phrase has no clip. Another recording
 can replace any clip: same file name, same folder (or a new voice folder).
 
 ## Deploy
@@ -51,4 +57,4 @@ Every push to `main` builds and deploys to GitHub Pages via
 ## Install on iPhone
 
 Open the site in Safari → Share → Add to Home Screen. The installed app works offline
-and keeps its progress storage.
+and keeps its progress storage. Sound, offline use and backups, step by step: [docs/ios-checklist.md](docs/ios-checklist.md).

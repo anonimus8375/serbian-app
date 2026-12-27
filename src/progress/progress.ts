@@ -15,6 +15,7 @@ const CardSchema = z.object({
   made: z.number().optional(),
   typed: z.number().optional(),
   kept: z.number().optional(),
+  said: z.string().optional(),
 });
 
 const ReportSchema = z.object({
@@ -86,13 +87,17 @@ export function emptyProgress(today: string): Progress {
 export interface ItemResult {
   id: string;
   how: Recall;
+  /** The sentence it stood in (`markOfStep`). */
+  said?: string;
 }
 
 function applyResults(cards: Progress['cards'], items: readonly ItemResult[], t: number): Progress['cards'] {
   const out = { ...cards };
-  for (const { id, how } of items) {
-    if (out[id]) out[id] = grade(out[id], how, t);
+  for (const { id, how, said } of items) {
+    const before = out[id];
+    if (before) out[id] = grade(before, how, t);
     else if (how !== 'related') out[id] = introduce(t, { how }); // a form never met stays unmet
+    if (said && out[id] !== before) out[id] = { ...out[id], said };
   }
   return out;
 }

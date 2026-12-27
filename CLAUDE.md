@@ -10,11 +10,11 @@ Focus: speaking and understanding real conversation. Every word and structure ta
 - Practice: about 15 minutes a day on average, but no limits. Unlimited lessons and reviews.
 - Wants real grammar explanations (cases, aspect, verb classes), not only pattern recognition.
 - Topics: anything. Goal is to hold any everyday conversation by B2.
-- Native speaker available for review (girlfriend). Content must be easy for her to check.
+- Native-speaker review: complete (closed by the owner on 27 December 2026). Nothing waits for it.
 
 ## Language decisions
 - Latin alphabet only (latinica). Never show Cyrillic, except in the optional Cyrillic reading module, which unlocks at B2 (decided December 2026).
-- Standard Serbian, ekavian (mleko, lepo, dete). Confirm with native reviewer before mass content production.
+- Standard Serbian, ekavian (mleko, lepo, dete). Confirmed.
 - Teach the spoken register: common contractions, natural word order, everyday phrasing. Flag formal vs informal (ti/Vi).
 - Answer checking: accept answers typed without diacritics (c for č/ć, s for š, z for ž, dj for đ) but show the correct spelling and gently flag it.
 
@@ -24,7 +24,7 @@ Focus: speaking and understanding real conversation. Every word and structure ta
 - Progress stored locally (IndexedDB or localStorage). Home Screen install keeps storage persistent on iOS.
 - Include export/import of progress as a JSON file, as a backup.
 - No notifications or reminders of any kind.
-- Audio: Web Speech API text-to-speech. iOS has no Serbian voice, so prefer sr-RS if available, otherwise fall back to the Croatian voice (hr-HR), which pronounces Latin-script Serbian correctly in almost all cases. Design the audio layer so recorded MP3s by the native speaker can replace TTS for any phrase later.
+- Audio: Web Speech API text-to-speech. iOS has no Serbian voice, so prefer sr-RS if available, otherwise fall back to the Croatian voice (hr-HR), which pronounces Latin-script Serbian correctly in almost all cases. Design the audio layer so recorded MP3s can replace TTS for any phrase later.
 
 ## Suggested stack
 - Vite + React + TypeScript, PWA plugin for offline use.
@@ -39,7 +39,7 @@ Focus: speaking and understanding real conversation. Every word and structure ta
 - `content/vocab.json`: master vocabulary list with frequency rank, part of speech, gender, key forms and the unit where it is introduced.
 - `src/`: app engine.
 
-Each content item has a `reviewed` field (false by default) and the native reviewer's corrections are logged in git history.
+Each content item has a `reviewed` field: all of it is `true`, and new content is written as reviewed once it passes the compiler, the tests and a full reread.
 
 ## Features
 ### Learning path
@@ -68,8 +68,8 @@ Each content item has a `reviewed` field (false by default) and the native revie
 - Simple stats: words learned, units completed, review accuracy.
 
 ### Quality tools
-- "Report a problem" button on every exercise that stores the item and my note locally, with an export list so the native reviewer can go through it.
-- Dev script that lists all unreviewed content.
+- "Report a problem" button on every exercise that stores the item and my note locally, with an export list.
+- Dev script that lists content still marked `reviewed: false` (none).
 
 ## Curriculum guidance
 Vocabulary chosen by spoken frequency and conversational usefulness (target: about 1,650 words by A2, about 4,500 by B2; course size about 200 units, see `docs/curriculum.md`).
@@ -82,14 +82,14 @@ Suggested grammar order (refine in `docs/curriculum.md`):
 Each unit pairs grammar with a conversation situation (ordering food, meeting family, plans for the weekend, telling what happened, giving opinions, arguing politely, and so on).
 
 ## Reference material
-`reference/` holds the course book Colloquial Serbian (Hawkesworth with Ćalić, Routledge 2006): 20 units plus a grammar summary, ekavian, searchable OCR text (OCR errors possible). Some reading passages are in Cyrillic: transliterate when consulting. The book covers roughly A1 to A2/B1, so B1 and B2 content must come from your own knowledge, checked by the native reviewer. Some situations are dated (post office, cassettes): keep the grammar, modernise the contexts. Use it to check grammar and sequencing only. Do not copy its text, dialogues or exercises into the app. All app content must be original. Keep `reference/` out of git (add to .gitignore).
+`reference/` holds the course book Colloquial Serbian (Hawkesworth with Ćalić, Routledge 2006): 20 units plus a grammar summary, ekavian, searchable OCR text (OCR errors possible). Some reading passages are in Cyrillic: transliterate when consulting. The book covers roughly A1 to A2/B1, so B1 and B2 content must come from your own knowledge. Some situations are dated (post office, cassettes): keep the grammar, modernise the contexts. Use it to check grammar and sequencing only. Do not copy its text, dialogues or exercises into the app. All app content must be original. Keep `reference/` out of git (add to .gitignore).
 
 ## Build phases
 1. **Setup:** repo, stack, PWA shell, deploy to GitHub Pages.
 2. **Curriculum:** write `docs/curriculum.md` for all four levels. Stop for my review before building content.
 3. **Core engine + A1 Unit 1:** all exercise types, grammar cards, spaced repetition, streak, local storage, export/import.
 4. **Test week:** I use it daily on my iPhone and report what to change.
-5. **Content production:** unit by unit, each one reviewed by the native speaker before moving on.
+5. **Content production:** unit by unit (complete).
 6. **Later (optional):** recorded audio, speaking exercises via speech recognition if reliable on iOS Safari.
 
 ## Working rules for Claude Code

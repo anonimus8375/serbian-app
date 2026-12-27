@@ -1,4 +1,5 @@
-// Words that no later unit uses again: each gets a sentence of its own unit back a few units
+// Words that no later unit uses again, not even in a sentence written to bring them back
+// ("back:" in content/practice/*.txt): each gets a sentence of its own unit back a few units
 // later, whole if it is short, otherwise with that word to write. The slot is one that a random
 // older sentence had, so nothing gets longer. See content/returns.json and src/engine/spiral.ts.
 import type { PracticeFile } from '../src/content/practice.ts';
@@ -97,8 +98,8 @@ export function planReturns(units: readonly Unit[], practice: PracticeFile, voca
   for (let n = 1; n <= last; n++) {
     const after = n > last - 2 * PATIENCE ? (n === last ? 1 : SOONER) : RETURN_AFTER;
     const ready = waiting.filter((w) => w.unit + after <= n);
-    const room = Math.min(2 * lessons[n], Math.max(lessons[n], Math.ceil(ready.length / Math.min(PATIENCE, last - n + 1)))) + IN_REVIEW;
-    for (const w of ready.slice(0, room)) {
+    const room = Math.min(2 * lessons[n], Math.max(lessons[n], Math.ceil(ready.length / Math.min(PATIENCE, last - n + 1)))) + IN_REVIEW - (practice.units[units[n].id] ?? []).filter((p) => p.back).length;
+    for (const w of ready.slice(0, Math.max(0, room))) {
       out[n].push(w.ref);
       waiting.splice(waiting.indexOf(w), 1);
     }

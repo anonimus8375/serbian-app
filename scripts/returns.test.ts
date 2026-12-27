@@ -27,8 +27,12 @@ describe('words used nowhere later come back', () => {
     expect(bad).toEqual([]);
   });
 
-  it('nearly all of them, those of the last unit aside', () => {
-    expect([...course.returns.values()].flat().length).toBeGreaterThan(1300);
+  it('nearly all of them in a new sentence, the rest in one they had', () => {
+    const written = [...course.practice.values()].flat().filter((p) => p.back);
+    expect(written.length).toBeGreaterThan(700);
+    expect([...course.returns.values()].flat().length).toBeLessThan(300);
+    // At most two for a lesson: that is what a round has room for.
+    expect([...course.practice].filter(([, list]) => list.filter((p) => p.back).length > 2).map(([id]) => id)).toEqual([]);
   });
 
   it('every one is asked in its unit: in a second round or in the review', () => {
@@ -36,17 +40,18 @@ describe('words used nowhere later come back', () => {
       const unit = course.units[number.get(id)!];
       let progress: Progress = emptyProgress(DAY);
       for (const u of course.units.slice(0, number.get(id)! + 1)) for (const l of u.lessons) progress.lessons[l.id] = { times: u === unit ? 1 : 2, best: 90, first: DAY, last: DAY };
-      const wanted = wordsReturning(course, id).map((r) => `${r.lesson.id}/${r.ex.id}/`);
+      const back = unit.lessons.flatMap((l) => (course.practice.get(l.id) ?? []).filter((p) => p.back).map((p) => `${l.id}/${p.id}/`));
+      const wanted = [...wordsReturning(course, id).map((r) => `${r.lesson.id}/${r.ex.id}/`), ...back];
       const met = new Set<string>();
       for (const l of unit.lessons.filter((x) => x.kind === 'parts')) {
         const { steps } = roundSession(course, unit, l, progress, DAY, seeded(3));
-        for (const s of steps.filter((x) => x.recycled)) {
+        for (const s of steps.filter((x) => x.recycled || x.practice?.back)) {
           met.add(s.key);
           progress = { ...progress, cards: { ...progress.cards, ...Object.fromEntries(s.targets.map((t) => [t, { due: 99999, interval: 3, ease: 2.5, reps: 1, lapses: 0, last: 20000 }])) } };
         }
       }
-      const review = unitReviewSession(course, unit, seeded(3), progress).steps.filter((s) => s.recycled && !s.lookback);
-      expect(review.length).toBe(Math.min(IN_REVIEW, wanted.length));
+      const review = unitReviewSession(course, unit, seeded(3), progress).steps.filter((s) => (s.recycled && !s.lookback) || s.practice?.back);
+      expect(review.length).toBeGreaterThanOrEqual(Math.min(IN_REVIEW, wanted.length));
       const asked = [...met, ...review.map((s) => s.key)];
       expect(wanted.filter((w) => !asked.some((k) => k.startsWith(w)))).toEqual([]);
     }

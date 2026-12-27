@@ -12,7 +12,7 @@ import { combine, evidence, type Outcome } from '../engine/evidence.ts';
 import { glossKey, keysIn } from '../engine/gloss.ts';
 import { isOpen, judge } from '../engine/practice.ts';
 import { ACED, goldRounds, quickRound, requiredRounds } from '../engine/rounds.ts';
-import { itemsIn, PASS_ACCURACY, reviewable, sessionXp, unitsToSkip, type Session, type SessionStep } from '../engine/session.ts';
+import { itemsIn, markOfStep, PASS_ACCURACY, reviewable, sessionXp, unitsToSkip, type Session, type SessionStep } from '../engine/session.ts';
 import { AspectEx } from '../exercises/AspectEx.tsx';
 import { ChoiceEx } from '../exercises/ChoiceEx.tsx';
 import { ConversationEx } from '../exercises/ConversationEx.tsx';
@@ -100,6 +100,8 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
   const isTest = session.kind === 'unit-review' || session.kind === 'checkpoint' || session.kind === 'test-out';
   // What the first attempts showed about each word; and the help taken in this step so far.
   const shown = useRef(new Map<string, Recall>());
+  /** The sentence each word was last asked in. */
+  const saidIn = useRef(new Map<string, string>());
   const help = useRef({ words: new Set<string>(), hint: false });
   const [looked, setLooked] = useState(false);
   /** Anything looked up before an answer, in the whole session. */
@@ -174,8 +176,12 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     setFirst((m) => new Map(m).set(s.key, correct));
     if (scored(s) && (help.current.hint || help.current.words.size)) aided.current = true;
     const { cards } = getProgress();
-    const items = evidence(course, s, outcome, help.current, (id) => cards[id]?.lapses ?? 0);
-    for (const { id, how } of items) shown.current.set(id, combine(shown.current.get(id), how));
+    const said = markOfStep(s);
+    const items = evidence(course, s, outcome, help.current, (id) => cards[id]?.lapses ?? 0).map((i): ItemResult => ({ ...i, said }));
+    for (const { id, how } of items) {
+      shown.current.set(id, combine(shown.current.get(id), how));
+      if (said) saidIn.current.set(id, said);
+    }
     const helped = items.some((i) => i.how === 'helped');
     setLooked(helped && !!correct);
     // A lesson is saved when it ends; a jump-ahead test only if it is passed.
@@ -183,6 +189,9 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
       updateProgress((p, today) => answerReview(p, items, correct && !helped, today));
     }
   };
+
+  /** What the whole session showed about each word. */
+  const learned = () => [...shown.current].map(([id, how]): ItemResult => ({ id, how, said: saidIn.current.get(id) }));
 
   /** What was wrong and why. Links only to grammar already met: this unit in a lesson, all units begun in a review. */
   const explained = (s: SessionStep, given: string, missed?: string[]) => {
@@ -250,7 +259,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
     if (isLesson && session.lesson) {
       const lessonId = session.lesson.id;
       xp = sessionXp('lesson', { perfect, repeat: (progress.lessons[lessonId]?.times ?? 0) >= goldRounds(session.lesson) });
-      const results: ItemResult[] = [...shown.current].map(([id, how]) => ({ id, how }));
+      const results = learned();
       const aced = session.round === 1 && accuracy >= ACED && !aided.current;
       updateProgress((p, today) => finishLesson(p, { lessonId, xp, accuracy, items: results, aced }, today));
     } else if (session.cyrillicId) {
@@ -288,7 +297,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
           }, p),
         );
         if (session.kind === 'test-out') {
-          const results: ItemResult[] = [...shown.current].map(([id, how]) => ({ id, how }));
+          const results = learned();
           updateProgress((p, today) => recordItems(p, results, today));
         }
       }

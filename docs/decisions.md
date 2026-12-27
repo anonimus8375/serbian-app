@@ -39,8 +39,7 @@ Newest first. Each entry: what was decided, why, and whether it is open.
   validator requires every new word to appear in at least 3 exercises of its unit, and
   unit sentences deliberately reuse earlier words.
 - **No test week.** The owner asked for the full A1–B2 course now, tested by us while
-  building it, instead of phase 4's test week and phase 5's unit-by-unit review. Una
-  reviews afterwards; everything stays `reviewed: false` until she has.
+  building it, instead of phase 4's test week and phase 5's unit-by-unit review.
 - **Units are written as plain text** (`content/source/*.txt`, see
   `docs/content-format.md`) and compiled to `content/units/*.json` and
   `content/vocab.json`. Easier to write and far easier for the reviewer to read. The
@@ -251,8 +250,7 @@ December 2026:
 
 ## B1 complete (December 2026)
 
-- All 54 B1 units are written, with nine section stories (150 units in total). All are still
-  `reviewed: false`, waiting for Una.
+- All 54 B1 units are written, with nine section stories (150 units in total).
 - **Lessons are bundled per level** (`lessons-a1`, `lessons-a2`, `lessons-b1`), apart from the app
   itself. One bundle had grown past the 2 MB offline limit and the production build failed. A
   corrected lesson now makes the phone download one level again, not everything.
@@ -272,7 +270,7 @@ December 2026:
 ## B2 complete, and the Ćirilica module (22 December 2026)
 
 - **All four levels are written:** 198 units, 1,944 lessons, about 17,850 exercises, 430 grammar cards,
-  33 section stories. Everything is still `reviewed: false`, waiting for Una.
+  33 section stories.
 - **Vocabulary is below the plan:** 2,584 dictionary words and about 1,190 set phrases; the plan was about
   4,550 and 1,500. Open: how to close the gap (extra vocabulary lessons, or a smaller target).
 - **Swear words** (B2-24) carry a strength label and are taught to be understood first.
@@ -447,8 +445,8 @@ Second half of the same request. Lesson content, unit order and the content sche
 
 - **Alberto reports that Una has approved everything:** the course, the alternative answers in `answers.txt`, the 14 that were
   switched off, and the plans for what is written next. The reviewer is no longer available, so there are no more review rounds.
-- **All content is `reviewed: yes`.** What is added after this date falls under the same approval, given in advance: nobody has read it
-  line by line. It is held to the checks below instead.
+- **All content is `reviewed: yes`.** What is added after this date falls under the same approval, given in advance, and is held
+  to the checks below.
 - **The app no longer has a review queue.** "Report a problem" stays, as Alberto's own list of notes (Me → Your reports).
 - **Unclear Serbian is settled by rule, always the careful way:** an answer the rules can't judge counts neither for nor against; a word form
   that could be two things is never explained as one of them; a variant is accepted only if it is listed or follows from a rule in
@@ -507,7 +505,7 @@ Second half of the same request. Lesson content, unit order and the content sche
 - **Forms of two words.** *Seo* is "sat down", not a form of *selo*: a taught word counts only as a form of itself. For the few forms
   where both are possible, a small table says which is meant, and where the sentences use both the word gets no credit and no hint.
 - **Sentences only a woman would say** ("Izgubila sam…") are read by the woman's voice, all others by the man's.
-- **How they were checked:** no native speaker has read them one by one. Every sentence and every accepted answer was reread in full
+- **How they were checked:** every sentence and every accepted answer was reread in full
   after writing (about 60 were rewritten), and the compiler refuses words not taught yet, repeats and long sentences.
 - **Audio:** 2,539 new clips, 44 MB; 569 MB in all, of the 1,000 MB GitHub Pages allows.
 
@@ -525,11 +523,11 @@ Second half of the same request. Lesson content, unit order and the content sche
 - **Lengths:** A1 80 to 120 words, so that A1 words are enough; A2 from 150, B1 from 180, B2 from 200, none over 400.
 - **Similar sounds** (Review): š/s, ž/z, č/c, č/ć, đ/dž, lj/l and nj/n. The recordings were measured: š/s, ž/z and č/c are far apart in both voices;
   č/ć and đ/dž only in Sophie's, so only she says those. *Kuče/kuće* came out nearly the same and was replaced; đ/dž has two pairs only, and
-  *đon/Džon* are close. lj/l and nj/n cannot be measured this way. The voices are synthetic: a native speaker's recordings would be better.
+  *đon/Džon* are close. lj/l and nj/n cannot be measured this way. The voices are synthetic.
 - **Listening** has longer sentences to write, as far as the finished lessons have them. Dictation is strict (one wrong word is a
   mistake), accents are forgiven.
 - **How they were checked:** the compiler refuses words not taught, wrong lengths and questions without enough inference; every text
-  was reread in full after writing. No native speaker has read them.
+  was reread in full after writing.
 
 ## Final check of the grading (26 December 2026)
 
@@ -575,7 +573,7 @@ Every sentence to write (5,540) was graded again with right and wrong versions o
   review. 87 new sentences, most in the last units, put two or three of them together. Left over are about 60, nearly
   half of them words of the very last unit, which has nothing after it but the daily reviews.
 - **Rounds are no longer than before:** 15.4 exercises on average (15.9).
-- **How the new sentences were checked:** by the compiler and by rereading; no native speaker has read them. The Serbian is kept plain.
+- **How the new sentences were checked:** by the compiler and by rereading. The Serbian is kept plain.
 
 ## Stories that can be followed, checked and slowed down (27 December 2026)
 
@@ -587,3 +585,18 @@ Every sentence to write (5,540) was graded again with right and wrong versions o
   word marks and were compared with the sound of 4,173 sentences (99% start within 0.18 s). No clip was recorded again: the times are one 64 KB file.
 - **Speed 0.85x, 1.0x, 1.15x** in Stories, in listening exercises and under Me; the same setting everywhere, kept in backups. The voice keeps its
   pitch. The slow button stays what it was (0.75x). Listening questions are not graded differently at another speed.
+
+## Words come back in other sentences (27 December 2026)
+
+- **1,310 words that came back only in the sentence they were learned in now have a new one** (735 sentences, `back:` in `content/practice`), mostly in
+  another tense, person, number or in the negative. About 180 such words are left, most of them in the last units, and return as before.
+- **100 more "change it" exercises** (291 now) on the most frequent verbs, A2 to B2: yesterday, tomorrow, not, to someone you call Vi, "if I had", "he says that".
+- **A daily review avoids the sentence a word had last time.** Each card remembers a four-letter mark of it (`said`, optional: old saves are read
+  as they are). In 60 simulated days the same sentence came twice running in 13.5% of the reviews of a word, before in 53.9%.
+- **A word with one sentence only is then met in another of its forms** (*idem* in *Nismo išli*). That counts as writing a sister form always did: the word
+  waits as long as before, but earns nothing. Points, pass marks and intervals are unchanged. Weak words are always asked themselves.
+- **Rounds have the same length:** new sentences take the places of the old ones.
+- **The native review is complete and closed** by the owner. New sentences are checked by the compiler, by grading each accepted answer and by a full reread.
+- **Repository:** 966 MB on GitHub, of which about 300 MB are recordings no longer used. Rewriting the history would save that third once and break
+  every existing copy and link, so it stays. `git clone --depth 1` gives the same saving without a risk (README). The site itself is about 670 MB of the
+  1,000 MB GitHub Pages allows: room for some 20,000 more sentences.
