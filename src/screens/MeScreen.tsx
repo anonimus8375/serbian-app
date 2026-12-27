@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { DeviceCheck } from '../components/DeviceCheck.tsx';
+import { SpeedChoice } from '../exercises/SpeedButton.tsx';
 import { wordTally } from '../engine/mastery.ts';
 import { useCourse } from '../ui/CourseContext.tsx';
 import { WordsKnown } from './WordsKnown.tsx';
@@ -23,6 +24,8 @@ export function MeScreen({ level }: { level: string }) {
   const course = useCourse();
   const { words, phrases } = useMemo(() => wordTally(course, progress), [course, progress]);
   const [sound, setSound] = useState(getSettings().sound);
+  /** How many backups were restored: their settings must show at once. */
+  const [restored, setRestored] = useState(0);
   const [pending, setPending] = useState<Backup | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
   const [confirmClear, setConfirmClear] = useState(false);
@@ -130,6 +133,10 @@ export function MeScreen({ level }: { level: string }) {
           onClick={() => setSound(saveSettings({ sound: !sound }).sound)}
         />
       </div>
+      <div className="card setting-row">
+        <span>Audio speed</span>
+        <SpeedChoice key={restored} />
+      </div>
 
       <h3 className="section-label">Device check</h3>
       <DeviceCheck />
@@ -151,6 +158,7 @@ export function MeScreen({ level }: { level: string }) {
               restoreBackup(pending);
               setPending(null);
               setSound(getSettings().sound);
+              setRestored(restored + 1);
               toast('Backup restored.');
             }}
           >

@@ -15,7 +15,9 @@
 // when the phrase has one, and only falls back to device text-to-speech otherwise.
 
 import { getSettings, saveSettings } from '../settings.ts';
-import { clipFor, loadClips, playClip, stopClip, type NeuralVoice } from './clips.ts';
+import { sentencesOf } from '../content/passages.ts';
+import { clipFor, loadClips, playClip, SLOW, stopClip, type NeuralVoice } from './clips.ts';
+import { partsOf } from './sentences.ts';
 
 /** The recorded voice in the voice setting. "neural:nicholas", from when he could be chosen, means her too. */
 export const RECORDED = 'neural:sophie';
@@ -148,6 +150,9 @@ export interface SpeakOptions {
   slow?: boolean;
   /** Sophie, unless the learner asked for Nicholas in a longer text. */
   voice?: NeuralVoice;
+  /** Only this sentence of a longer line (from 0); with `onwards`, from there to the end of the line. */
+  part?: number;
+  onwards?: boolean;
   /** Said to the end: for a text read line by line. */
   onEnd?: () => void;
   /** Cut off by something else. */
@@ -164,8 +169,11 @@ export function speakNow(text: string, opts: SpeakOptions = {}): SpeakResult {
   if (clip) {
     const s = synth();
     if (s && (s.speaking || s.pending)) s.cancel();
+    const parts = opts.part === undefined ? undefined : partsOf(text, opts.voice);
+    const part = parts?.[opts.part!];
     playClip(clip, {
-      slow: opts.slow,
+      speed: opts.slow ? SLOW : getSettings().speed,
+      ...(part && { from: part[0], ...(!opts.onwards && { to: part[1] }) }),
       onEnd: opts.onEnd,
       onCut: opts.onCut,
       onStart: () => {
@@ -193,11 +201,11 @@ function speakWithDevice(text: string, opts: SpeakOptions): SpeakResult {
   if (s.speaking || s.pending) s.cancel();
   if (s.paused) s.resume();
 
-  const u = new SpeechSynthesisUtterance(text);
+  const sentences = opts.part === undefined ? undefined : sentencesOf(text);
+  const u = new SpeechSynthesisUtterance(sentences ? sentences.slice(opts.part, opts.onwards ? undefined : opts.part! + 1).join(' ') : text);
   u.voice = v;
   u.lang = v.lang;
-  // Normal speed sounds most natural; slowed-down synthetic speech sounds robotic.
-  u.rate = opts.slow ? 0.7 : 1;
+  u.rate = opts.slow ? 0.7 : getSettings().speed;
   u.pitch = 1;
   u.onstart = () => {
     unlocked = true;

@@ -12,9 +12,9 @@ text: Cena? Dobra! Zovite odmah! = The price? Good! Call right away!
 
 new: krevet, kreveta = a bed; stolicu = a chair; bučno = noisy; na petom spratu = on the fifth floor; vrlo = very; tražite = you are looking for
 
-q ear gist: What is the advert for? -> A flat to rent | A gym | A hotel room :: “Ovo je stan za vas!”
-q ear detail: How many rooms are there to live in? -> One | Two | Three :: One room is “i dnevna soba, i spavaća soba, i trpezarija”.
-q intent: “Imate teretanu svaki dan.” What is the advert hiding? -> You have to climb five floors on foot | There’s a gym in the building | The rent is high :: “Na petom spratu. Nema lifta.”
-q inference: How quiet is the area really? -> Not quiet at all | Very quiet, day and night | Quiet at weekends :: Noisy on Fridays and Saturdays, and the station is across the road.
-q tone: Why is the price only “good”? -> They don’t want to say it | It’s the same as everywhere | It’s written on the door :: A good offer would give a number. This one says “call right away”.
+q ear gist: What is the advert for? -> A flat to rent | A gym | A hotel room | A trip to Belgrade :: “Ovo je stan za vas!”
+q ear detail: How many rooms are there to live in? -> One | Two | Three | Four :: One room is “i dnevna soba, i spavaća soba, i trpezarija”.
+q intent: “Imate teretanu svaki dan.” What is the advert hiding? -> You have to climb five floors on foot | There’s a gym in the building | The rent is high | You have to pay extra for the gym :: “Na petom spratu. Nema lifta.”
+q inference: How quiet is the area really? -> Not quiet at all | Very quiet, day and night | Quiet at weekends | Quiet, except on Mondays :: Noisy on Fridays and Saturdays, and the station is across the road. @ Bučno je samo petkom / Stanica je preko puta
+q tone: Why is the price only “good”? -> They don’t want to say it | It’s the same as everywhere | It’s written on the door | It includes all the furniture :: A good offer would give a number. This one says “call right away”. @ Cena? Dobra! / Zovite odmah
 dictate: Stan je na petom spratu. Nema lifta.

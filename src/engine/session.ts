@@ -65,7 +65,8 @@ export interface SessionStep {
   /** The line a reply answers, when a word of the reply is to be written. */
   answers?: { speaker: string; line: string; translation: string };
   /** Part of a longer text: what can be seen of it here (see passages.ts). */
-  passage?: { text: PassageEx; show: 'player' | 'text' | 'nothing' };
+  /** `at`: the sentences that answer the question. */
+  passage?: { text: PassageEx; show: 'player' | 'text' | 'nothing'; at?: [number, number][] };
 }
 
 export type SessionKind = 'lesson' | 'unit-review' | 'test-out' | 'checkpoint' | 'review' | 'weak' | 'listening' | 'sounds' | 'text' | 'cyrillic';

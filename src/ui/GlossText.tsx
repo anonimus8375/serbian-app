@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react';
 import { createPortal } from 'react-dom';
 import { segment, withPunctuation, type Piece } from '../engine/gloss.ts';
 import { speakNow } from '../audio/voices.ts';
@@ -39,9 +39,10 @@ export function GlossText({ text, lang = 'sr', interactive = true, highlight = t
   const dict = lang === 'sr' ? gloss.sr : gloss.en;
   const segments = useMemo(() => withPunctuation(segment(text, (k) => k in dict)), [text, dict]);
   const [open, setOpen] = useState<OpenHint | null>(null);
+  const root = useRef<HTMLSpanElement>(null);
 
   return (
-    <span className="gloss-text" lang={lang === 'sr' ? 'sr-Latn' : 'en'}>
+    <span ref={root} className="gloss-text" lang={lang === 'sr' ? 'sr-Latn' : 'en'}>
       {segments.map((s, i) => {
         if (!s.key) return s.text;
         const isNew = highlight && lang === 'sr' && gloss.isNew(s.key);
@@ -82,7 +83,7 @@ export function GlossText({ text, lang = 'sr', interactive = true, highlight = t
           </Glued>
         );
       })}
-      {open && <HintBubble hint={open} onClose={() => setOpen(null)} />}
+      {open && <HintBubble hint={open} owner={root} onClose={() => setOpen(null)} />}
     </span>
   );
 }
@@ -100,7 +101,7 @@ function Glued({ piece, children }: { piece: Piece; children: ReactNode }) {
   );
 }
 
-function HintBubble({ hint, onClose }: { hint: OpenHint; onClose: () => void }) {
+function HintBubble({ hint, owner, onClose }: { hint: OpenHint; owner: RefObject<HTMLElement | null>; onClose: () => void }) {
   const ref = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState<{ top: number; left: number; arrow: number; below: boolean } | null>(null);
 
@@ -118,9 +119,10 @@ function HintBubble({ hint, onClose }: { hint: OpenHint; onClose: () => void }) 
   }, [hint]);
 
   useEffect(() => {
-    // Taps on another word are handled by that word's own click.
+    // Taps on another word of the same text are handled by that word's own click.
     const close = (e: Event) => {
-      if (e.type === 'pointerdown' && (e.target as Element | null)?.closest?.('.gloss')) return;
+      const word = e.type === 'pointerdown' && (e.target as Element | null)?.closest?.('.gloss');
+      if (word && owner.current?.contains(word)) return;
       onClose();
     };
     const t = setTimeout(() => {
@@ -132,7 +134,7 @@ function HintBubble({ hint, onClose }: { hint: OpenHint; onClose: () => void }) 
       document.removeEventListener('pointerdown', close);
       window.removeEventListener('scroll', close, true);
     };
-  }, [onClose]);
+  }, [onClose, owner]);
 
   return createPortal(
     <div

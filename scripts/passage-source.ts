@@ -1,7 +1,7 @@
 // Compiles content/passages/*.txt: longer texts to listen to and read, with questions.
 // The format is described in docs/content-format.md.
 import type { PassageFile } from '../src/content/passages.ts';
-import { lineWith, passageId } from '../src/content/passages.ts';
+import { lineWith, passageId, sentencesOf } from '../src/content/passages.ts';
 import { PassageAsk, type PassageEx, type Unit } from '../src/content/schema.ts';
 import { CYRILLIC, NOT_SERBIAN } from '../src/content/validate.ts';
 import { glossKey, segment } from '../src/engine/gloss.ts';
@@ -30,6 +30,32 @@ export interface PassageInput {
   readings: Readings;
 }
 
+/** Spelling only: quotes, capitals and punctuation don't count. */
+const plain = (s: string) => ` ${wordsOf(s.toLowerCase()).join(' ')} `;
+
+/**
+ * The sentences that show the answer: those named after "@", or else the ones the explanation
+ * quotes. Of several alike, the first; null if the text does not say it.
+ */
+export function evidenceOf(p: Pick<PassageEx, 'lines'>, why: string, named?: string): [number, number][] | string {
+  const all = p.lines.flatMap((l, line) => sentencesOf(l.text).map((s, i) => ({ at: [line, i] as [number, number], text: plain(s) })));
+  const quotes = named ? named.split(' / ') : [...why.matchAll(/“([^”]+)”/g)].flatMap((m) => m[1].split('…'));
+  const found = new Map<string, [number, number]>();
+  for (const q of quotes) {
+    // A quote may run over several sentences.
+    for (const s of sentencesOf(q.trim())) {
+      const want = plain(s);
+      if (!want.trim()) continue;
+      const hit = all.find((x) => x.text === want) ?? all.find((x) => x.text.includes(want));
+      if (hit) found.set(String(hit.at), hit.at);
+      else if (named) return `the text does not say “${s}”`;
+    }
+  }
+  const out = [...found.values()].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  // Of a long quote, the end is where the answer stands.
+  return out.length ? out.slice(-3) : 'no sentence of the text shows it: name one after “ @ ”';
+}
+
 export const wordsOf = (text: string): string[] => [...text.matchAll(/\p{L}+(?:['’]\p{L}+)*/gu)].map(([w]) => w);
 
 export function compilePassages(files: ReadonlyMap<string, string>, input: PassageInput, note?: (line: string) => void): PassageFile {
@@ -48,6 +74,7 @@ export function compilePassages(files: ReadonlyMap<string, string>, input: Passa
     const names = new Set<string>();
     const groups: string[][] = [];
     const senses = new Set<string>();
+    const evidence: (string | undefined)[] = [];
     let at = '';
     const fail = (m: string) => void errors.push(`content/passages/${file}${at}: ${m}`);
 
@@ -87,9 +114,11 @@ export function compilePassages(files: ReadonlyMap<string, string>, input: Passa
         const tags = (rest ?? '').split(' ').filter(Boolean);
         const ask = PassageAsk.safeParse(tags.find((t) => t !== 'ear'));
         const [question, answers] = value.split(' -> ');
-        const [options, why] = (answers ?? '').split(' :: ');
+        const [options, reason] = (answers ?? '').split(' :: ');
+        const [why, named] = (reason ?? '').split(' @ ');
         if (!ask.success || !options || !why) return fail('expected "q [ear] gist|detail|inference|tone|intent: Question? -> right | wrong | wrong :: why"');
-        p.questions.push({ ask: ask.data, ...(tags.includes('ear') && { ear: true as const }), question, options: options.split(' | ').map((o) => o.trim()), why });
+        p.questions.push({ ask: ask.data, ...(tags.includes('ear') && { ear: true as const }), question, options: options.split(' | ').map((o) => o.trim()), why, at: [] });
+        evidence.push(named);
       } else {
         const eq = value.lastIndexOf(' = ');
         if (key !== 'text' && !speakers.has(key)) return fail(`unknown speaker "${key}"`);
@@ -101,6 +130,11 @@ export function compilePassages(files: ReadonlyMap<string, string>, input: Passa
       }
     });
     at = '';
+    p.questions.forEach((q, i) => {
+      const shown = evidenceOf(p, q.why, evidence[i]);
+      if (typeof shown === 'string') fail(`“${q.question}”: ${shown}`);
+      else q.at = shown;
+    });
 
     for (const [k, v] of Object.entries({ title: p.title, 'kind:': p.genre, 'about:': p.about })) if (!v) fail(`no ${k}`);
     const { words, fresh } = LIMITS[level];
@@ -146,7 +180,7 @@ export function compilePassages(files: ReadonlyMap<string, string>, input: Passa
     if (p.questions.some((q, i) => q.ear && i > 0 && !p.questions[i - 1].ear)) fail('questions by ear come first');
     if (p.questions.filter((q) => !['gist', 'detail'].includes(q.ask)).length < 2) fail('needs two questions on inference, tone or intent');
     for (const q of p.questions) {
-      if (new Set(q.options).size !== q.options.length || q.options.length < 3 || q.options.length > 4) fail(`“${q.question}” needs 3 or 4 different options`);
+      if (new Set(q.options).size !== q.options.length || q.options.length !== 4) fail(`“${q.question}” needs 4 different options`);
     }
     const [short, long] = DICTATION[level];
     if (!p.dictation.length || p.dictation.length > 2) fail('one or two sentences to dictate');

@@ -10,9 +10,9 @@ marko: Znaš šta? Danas ručamo u kafani. Ja častim! A za večeru… imamo jab
 
 new: crna = black; vrlo = very
 
-q ear gist: Why does Marko send the message? -> To tell Ana about lunch | To ask Ana for a recipe | To say he’s ill :: “Ja danas kuvam ručak!”
-q ear detail: What is wrong with the soup? -> There’s too much salt in it | It’s cold | There’s no chicken in it :: “Dobro, vrlo je slana.”
-q inference: What happens while he is talking? -> The chicken burns | Ana comes home | The soup falls on the floor :: “Čekaj… šta je ovo? … piletina je sad malo crna.”
-q intent: Why does he suggest the kafana? -> There’s nothing left to eat but apples | He wants to meet friends | It’s Ana’s birthday :: The soup is too salty and the chicken is black.
-q tone: “Sve je u redu.” Is it? -> No, he is trying not to worry her | Yes, lunch is ready | Yes, he is just tired :: He says it right after “Ne, ne, ne!”
+q ear gist: Why does Marko send the message? -> To tell Ana about lunch | To ask Ana for a recipe | To say he’s ill | To say he’ll be home late :: “Ja danas kuvam ručak!”
+q ear detail: What is wrong with the soup? -> There’s too much salt in it | It’s cold | There’s no chicken in it | It has burnt :: “Dobro, vrlo je slana.”
+q inference: What happens while he is talking? -> The chicken burns | Ana comes home | The soup falls on the floor | He drops his phone :: “Čekaj… šta je ovo? … piletina je sad malo crna.”
+q intent: Why does he suggest the kafana? -> There’s nothing left to eat but apples | He wants to meet friends | It’s Ana’s birthday | Ana has asked him to book a table there :: The soup is too salty and the chicken is black. @ vrlo je slana / piletina je sad malo crna
+q tone: “Sve je u redu.” Is it? -> No, he is trying not to worry her | Yes, lunch is ready | Yes, he is just tired | Yes, he has found some more chicken :: He says it right after “Ne, ne, ne!”
 dictate: Danas ručamo u kafani. Ja častim!

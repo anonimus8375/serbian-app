@@ -28,7 +28,7 @@ export default defineConfig({
               test: /[\\/]content[\\/]units[\\/]/,
               name: (id: string) => `lessons-${/([ab][12])-\d+\.json/.exec(id)?.[1] ?? 'other'}`,
             },
-            { name: 'passages', test: /[\\/]content[\\/]passages\.json/ },
+            { name: 'passages', test: /[\\/]content[\\/]passage(s|-times)\.json/ },
             { name: 'practice', test: /[\\/]content[\\/]practice\.json/ },
           ],
         },
@@ -63,7 +63,7 @@ export default defineConfig({
       workbox: {
         // Cache everything the app needs to run offline, including content JSON and the
         // audio index. The clips themselves (thousands of MP3s) are not precached: each
-        // is cached when a lesson prefetches it or it is first played.
+        // is cached when a session that uses it opens, or after it is first played.
         // A level's lessons are over Workbox's 2 MB default; without this the build fails.
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,json,webmanifest}'],

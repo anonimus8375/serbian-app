@@ -13,10 +13,10 @@ text: Kraj: devet sati. Pas je otišao ranije. = End: nine o’clock. The dog le
 
 new: stanara = tenants; produžetke = extra time; stvarni = actual; pomera = moves; pojma! = an idea; ionako = anyway; saveta! = a council; prihvaćen = adopted; doduše = admittedly; zapisničar = the minute-taker; upiše, upisano = write down, written down; tačka! = an item; krovom = the roof; nepoznata = unknown; razno = miscellaneous; zamoljen = asked; aplauzom = applause; sela! = sat down; krov, krova = the roof; predsednik, predsednika = the chairman; kućnog = of the building
 names: Kosta, Ristić, Lazić, Cvetu, Cveta, Lazića
-q ear gist: O čemu su stanari razgovarali? -> O problemima u zgradi | O utakmici | O kupovini nameštaja :: Roof, noise, a bicycle, a new chairman.
-q ear detail: Zašto je sastanak počeo kasnije? -> Zbog utakmice | Zbog kiše | Zbog psa :: “Jer je utakmica imala produžetke.”
-q inference: Ko noću pomera nameštaj? -> Gospođa Cveta | Gospodin Lazić | Niko ne zna :: She knows nothing about it, and she knows exactly where the wardrobe looks better.
-q inference: Zašto je mačka postala predsednik? -> Niko drugi nije hteo | Najpametnija je | Gospodin Lazić je to tražio :: Four minutes of silence, and then someone took the chair.
-q inference: Kakav je čovek gospodin Lazić? -> Dobar, ali to krije | Loš i sebičan | Uvek nasmejan :: He votes against, then asks the price and offers to pay first.
-q intent: Zašto je na kraju ipak „upisano“? -> Kosta hoće da svi znaju za lepu stvar | Kosta nije čuo šta ga je Lazić zamolio | Kosta ne voli Lazića :: “Zapisničar je zamoljen da to ne upiše. Upisano je.”
+q ear gist: O čemu su stanari razgovarali? -> O problemima u zgradi | O utakmici | O kupovini nameštaja | O novim komšijama :: Roof, noise, a bicycle, a new chairman. @ Prva tačka: krov / Druga tačka: buka / Treća tačka: bicikl
+q ear detail: Zašto je sastanak počeo kasnije? -> Zbog utakmice | Zbog kiše | Zbog psa | Zbog mačke :: “Jer je utakmica imala produžetke.”
+q inference: Ko noću pomera nameštaj? -> Gospođa Cveta | Gospodin Lazić | Niko ne zna | Gospodin Ristić :: She knows nothing about it, and she knows exactly where the wardrobe looks better. @ Gospođa Cveta kaže da nema pojma
+q inference: Zašto je mačka postala predsednik? -> Niko drugi nije hteo | Najpametnija je | Gospodin Lazić je to tražio | Svi su glasali za nju, čak i pas :: Four minutes of silence, and then someone took the chair. @ saglasni da nemaju vremena / ušla je u sobu i sela na stolicu
+q inference: Kakav je čovek gospodin Lazić? -> Dobar, ali to krije | Loš i sebičan | Uvek nasmejan | Nervozan i uplašen :: He votes against, then asks the price and offers to pay first. @ kaže da on nema problem sa krovom / i da će platiti prvi
+q intent: Zašto je na kraju ipak „upisano“? -> Kosta hoće da svi znaju za lepu stvar | Kosta nije čuo šta ga je Lazić zamolio | Kosta ne voli Lazića | Kosta je pogrešio i nije to primetio :: “Zapisničar je zamoljen da to ne upiše. Upisano je.”
 dictate: Nepoznata osoba svake noći oko jedan pomera nameštaj po stanu.

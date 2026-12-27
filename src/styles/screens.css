@@ -694,6 +694,10 @@
   font-weight: 800;
 }
 
+.setting-row + .setting-row {
+  margin-top: var(--s-3);
+}
+
 .backup-buttons {
   display: grid;
   grid-template-columns: 1fr 1fr;

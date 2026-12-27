@@ -1,12 +1,15 @@
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useState } from 'react';
+import { partsOf } from '../audio/sentences.ts';
+import { speakNow, usesRecordings } from '../audio/voices.ts';
+import { sentencesOf } from '../content/passages.ts';
 import type { PassageEx as Passage } from '../content/schema.ts';
 import { Avatar } from '../ui/Avatar.tsx';
 import { useCharacter, useCourse } from '../ui/CourseContext.tsx';
 import { GlossText } from '../ui/GlossText.tsx';
 import { Icon } from '../ui/Icon.tsx';
 import { lookOf } from '../ui/looks.ts';
-import { PassagePlayer, voiceOf } from './PassagePlayer.tsx';
-import { SpeakButton } from './SpeakButton.tsx';
+import { PassagePlayer, voiceOf, type Place } from './PassagePlayer.tsx';
+import { say, SpeakButton } from './SpeakButton.tsx';
 
 /** What to know before listening, and the player. The text comes only after it has been heard. */
 export function PassageIntro({ text, onHeard, onSkip }: { text: Passage; onHeard: () => void; onSkip: () => void }) {
@@ -68,28 +71,38 @@ function PassageHead({ text }: { text: Passage }) {
 
 /** The text to read, with the player on top: tap a word for its meaning. */
 export function PassageText({ text, onRead }: { text: Passage; onRead?: () => void }) {
-  const [line, setLine] = useState<number | null>(null);
+  const [place, setPlace] = useState<Place | null>(null);
   useEffect(() => onRead?.(), [onRead]);
   return (
     <div className="passage">
       {onRead && <PassageHead text={text} />}
-      <PassagePlayer text={text} onLine={setLine} />
+      <PassagePlayer text={text} onPlace={setPlace} />
       <div className="passage-text">
         {text.lines.map((l, i) => (
-          <Line key={i} line={l} on={line === i} before={text.lines[i - 1]?.speaker} name={text.cast?.[l.speaker ?? '']} />
+          <Line key={i} line={l} on={place?.[0] === i ? place[1] : null} before={text.lines[i - 1]?.speaker} name={text.cast?.[l.speaker ?? '']} />
         ))}
       </div>
     </div>
   );
 }
 
-function Line({ line, on, before, name }: { line: Passage['lines'][number]; on: boolean; before?: string; name?: string }) {
+function Line({ line, on, before, name }: { line: Passage['lines'][number]; on: number | null; before?: string; name?: string }) {
   const [translated, setTranslated] = useState(false);
+  const sentences = sentencesOf(line.text);
+  // A device voice does not say where it is: the whole line is marked.
+  const whole = on !== null && sentences.length > 1 && !(usesRecordings() && partsOf(line.text));
   return (
-    <div className={`passage-line${on ? ' is-on' : ''}`}>
+    <div className={`passage-line${on !== null ? ' is-on' : ''}`}>
       {line.speaker && line.speaker !== before && <Speaker id={line.speaker} name={name} />}
       <p>
-        <GlossText text={line.text} />
+        {sentences.map((s, i) => (
+          <Fragment key={i}>
+            {i > 0 && ' '}
+            <span className={on === i && !whole ? 'sentence is-on' : 'sentence'}>
+              <GlossText text={s} />
+            </span>
+          </Fragment>
+        ))}
       </p>
       <div className="passage-tools">
         <LineButton line={line} />
@@ -116,17 +129,58 @@ function Speaker({ id, name }: { id: string; name?: string }) {
   );
 }
 
-/** Above a question: the sound, and the text once it may be read. */
-export function PassageHelp({ text, readable }: { text: Passage; readable: boolean }) {
+type At = Passage['questions'][number]['at'];
+
+/** The sentences that give the answer, each with its sound: tap a word for its meaning. */
+export function PassageProof({ text, at }: { text: Passage; at: At }) {
+  const course = useCourse();
+  return (
+    <ul className="passage-proof">
+      {at.map(([line, sentence]) => {
+        const { text: words, speaker } = text.lines[line];
+        const sentences = sentencesOf(words);
+        return (
+          <li key={`${line}/${sentence}`}>
+            <SpeakButton text={words} small voice={voiceOf(course, speaker)} part={sentences.length > 1 ? sentence : undefined} />
+            <span>
+              <GlossText text={sentences[sentence]} />
+            </span>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+/** Above a question: the sound, the text once it may be read, and a clue that costs nothing. */
+export function PassageHelp({ text, readable, at }: { text: Passage; readable: boolean; at?: At }) {
+  const course = useCourse();
+  const [clue, setClue] = useState(false);
+  /** By ear: says the sentences that matter, one after the other. */
+  const hear = (i = 0) => {
+    const [line, sentence] = at![i];
+    const { text: words, speaker } = text.lines[line];
+    const opts = { voice: voiceOf(course, speaker), part: sentencesOf(words).length > 1 ? sentence : undefined, onEnd: () => i + 1 < at!.length && hear(i + 1) };
+    if (i === 0) say(words, opts);
+    else speakNow(words, opts);
+  };
   const [open, setOpen] = useState(false);
   return (
     <div className="passage-help">
       {open ? <PassageText text={text} /> : <PassagePlayer text={text} />}
-      {readable && (
-        <button className="link-btn" aria-expanded={open} onClick={() => setOpen(!open)}>
-          <Icon name="book" size={20} /> {open ? 'Hide the text' : 'Look at the text'}
-        </button>
-      )}
+      <div className="passage-links">
+        {readable && (
+          <button className="link-btn" aria-expanded={open} onClick={() => setOpen(!open)}>
+            <Icon name="book" size={20} /> {open ? 'Hide the text' : 'Look at the text'}
+          </button>
+        )}
+        {at && !clue && (
+          <button className="link-btn" onClick={() => (readable ? setClue(true) : hear())}>
+            <Icon name="bulb" size={20} /> {readable ? 'Clue' : 'Clue: hear the part that matters'}
+          </button>
+        )}
+      </div>
+      {at && clue && <PassageProof text={text} at={at} />}
     </div>
   );
 }

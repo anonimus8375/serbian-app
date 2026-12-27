@@ -1,8 +1,9 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { clipKey } from '../src/audio/clipKey.ts';
-import { allSpokenTexts } from '../src/audio/texts.ts';
+import { allSpokenTexts, nicholasReads } from '../src/audio/texts.ts';
+import { sentencesOf } from '../src/content/passages.ts';
 import { loadContent } from './content-files.ts';
 import { loadCourseFromDisk, loadCyrillicFromDisk } from './load-course.ts';
 
@@ -27,6 +28,28 @@ describe('recorded audio', () => {
       .flatMap(([h, voices]) => [...voices].map((v) => `${VOICE_DIR[v]}/${h}.mp3`))
       .filter((f) => !files.has(f));
     expect(absent).toEqual([]);
+  });
+
+  it('knows where every sentence of a story starts, for each voice (run `npm run audio` if not)', () => {
+    const times = JSON.parse(readFileSync(join(import.meta.dirname, '..', 'content', 'passage-times.json'), 'utf-8')) as Record<string, Partial<Record<'s' | 'n', [number, number][]>>>;
+    const course = loadCourseFromDisk();
+    const used = new Set<string>();
+    for (const [u, p] of course.passages)
+      for (const l of p.lines) {
+        const sentences = sentencesOf(l.text);
+        if (sentences.length < 2) continue;
+        const [hash] = index.items[clipKey(l.text)];
+        used.add(hash);
+        for (const v of nicholasReads(course, l.speaker) ? (['s', 'n'] as const) : (['s'] as const)) {
+          const found = times[hash]?.[v] ?? [];
+          expect(found.length, `${u}: ${l.text}`).toBe(sentences.length);
+          // In order, and none longer than the clip (48 kbit/s).
+          const flat = found.flat();
+          expect(flat, l.text).toEqual([...flat].sort((a, b) => a - b));
+          expect(flat.at(-1)! / 100, l.text).toBeLessThanOrEqual(statSync(join(dir, VOICE_DIR[v], `${hash}.mp3`)).size / 6000);
+        }
+      }
+    expect(Object.keys(times).filter((h) => !used.has(h))).toEqual([]);
   });
 
   // Walks the raw files instead of asking allSpokenTexts, which once forgot the stories.

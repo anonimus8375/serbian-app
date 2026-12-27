@@ -158,7 +158,15 @@ describe('speakNow / speakAuto', () => {
 class FakeAudio {
   static played: string[] = [];
   src = '';
+  static last: FakeAudio;
   playbackRate = 1;
+  defaultPlaybackRate = 1;
+  currentTime = 0;
+  onloadedmetadata: (() => void) | null = null;
+  onended: (() => void) | null = null;
+  constructor() {
+    FakeAudio.last = this;
+  }
   preservesPitch = true;
   onplaying: (() => void) | null = null;
   pause = vi.fn();
@@ -168,6 +176,10 @@ class FakeAudio {
   }
 }
 
+// A story line of four sentences, and the hash its clip is saved under.
+const HASH = '000f17046abcc10d';
+const LINE = 'four sentences';
+
 describe('recorded clips', () => {
   beforeEach(() => {
     vi.resetModules();
@@ -175,12 +187,12 @@ describe('recorded clips', () => {
   });
   afterEach(() => vi.unstubAllGlobals());
 
-  async function setup(settings: Record<string, string> = {}) {
+  async function setup(settings: Record<string, unknown> = {}) {
     const fake = installFakeSpeech([v('hr-HR', 'Lana')]);
     vi.stubGlobal('Audio', FakeAudio);
     vi.stubGlobal('localStorage', { getItem: () => JSON.stringify(settings), setItem: vi.fn() });
     const clips = await import('./clips.ts');
-    clips.setClipIndex({ version: 2, voices: ['sophie', 'nicholas'], items: { 'Kako si?': ['abc', 'ns'], kako: ['def', 's'] } });
+    clips.setClipIndex({ version: 2, voices: ['sophie', 'nicholas'], items: { 'Kako si?': ['abc', 'ns'], kako: ['def', 's'], [LINE]: [HASH, 's'] } });
     const voices = await import('./voices.ts');
     return { fake, voices };
   }
@@ -209,6 +221,52 @@ describe('recorded clips', () => {
     voices.speakNow('Kako si?', { voice: 'nicholas' });
     voices.speakNow('kako', { voice: 'nicholas' });
     expect(FakeAudio.played).toEqual(['/audio/nicholas/abc.mp3', '/audio/sophie/def.mp3']);
+  });
+
+  it('plays at the speed chosen in the settings, and the snail slower than that', async () => {
+    const { voices } = await setup({ speed: 1.15 });
+    voices.speakNow('Kako si?');
+    expect([FakeAudio.last.playbackRate, FakeAudio.last.defaultPlaybackRate]).toEqual([1.15, 1.15]);
+    const clips = await import('./clips.ts');
+    clips.setClipSpeed(0.85);
+    expect(FakeAudio.last.playbackRate).toBe(0.85);
+    voices.speakNow('Kako si?', { slow: true });
+    clips.setClipSpeed(1);
+    expect(FakeAudio.last.playbackRate).toBe(0.75);
+  });
+
+  it('keeps a clip for offline use once it has been played', async () => {
+    const { voices } = await setup();
+    const fetched = vi.fn(() => Promise.resolve());
+    vi.stubGlobal('fetch', fetched);
+    voices.speakNow('kako');
+    FakeAudio.last.onplaying?.();
+    FakeAudio.last.onplaying?.();
+    expect(fetched.mock.calls).toEqual([['/audio/sophie/def.mp3']]);
+  });
+
+  it('plays one sentence out of a longer line, and stops at its end', async () => {
+    vi.useFakeTimers();
+    const { voices } = await setup();
+    const { partsOf, partAt } = await import('./sentences.ts');
+    const parts = partsOf(LINE)!;
+    expect(parts.length).toBe(4);
+    parts.forEach(([a, b], i) => {
+      expect(b).toBeGreaterThan(a);
+      if (i) expect(a).toBeGreaterThanOrEqual(parts[i - 1][0]);
+      expect(partAt(parts, (a + b) / 2)).toBe(i);
+    });
+    const onEnd = vi.fn();
+    voices.speakNow(LINE, { part: 1, onEnd });
+    const el = FakeAudio.last;
+    el.onloadedmetadata?.();
+    expect(el.currentTime).toBe(parts[1][0]);
+    vi.advanceTimersByTime(100);
+    expect(onEnd).not.toHaveBeenCalled();
+    el.currentTime = parts[1][1];
+    vi.advanceTimersByTime(100);
+    expect(onEnd).toHaveBeenCalledTimes(1);
+    vi.useRealTimers();
   });
 
   it('falls back to the device voice for a phrase with no recording', async () => {

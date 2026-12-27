@@ -388,6 +388,33 @@ section > .row-card + .row-card {
 }
 
 /* ---------- Switch ---------- */
+.segmented {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--r-m);
+  background: var(--sunk);
+}
+
+.segmented button {
+  appearance: none;
+  min-width: 60px;
+  min-height: 44px;
+  padding: 0 var(--s-2);
+  border: none;
+  border-radius: calc(var(--r-m) - 3px);
+  background: none;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: var(--t-s);
+  cursor: pointer;
+}
+
+.segmented button[aria-pressed='true'] {
+  background: var(--blue-soft);
+  color: var(--blue-ink);
+}
+
 .switch {
   position: relative;
   width: 56px;

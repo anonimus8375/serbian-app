@@ -21,7 +21,7 @@ import { ChatLine } from '../exercises/ChatLine.tsx';
 import { FillEx } from '../exercises/FillEx.tsx';
 import { ListenEx } from '../exercises/ListenEx.tsx';
 import { MatchEx } from '../exercises/MatchEx.tsx';
-import { PassageHelp, PassageIntro, PassageText } from '../exercises/PassageEx.tsx';
+import { PassageHelp, PassageIntro, PassageProof, PassageText } from '../exercises/PassageEx.tsx';
 import { MeetEx } from '../exercises/MeetEx.tsx';
 import { RoleplayEx } from '../exercises/RoleplayEx.tsx';
 import { SpeakButton } from '../exercises/SpeakButton.tsx';
@@ -470,7 +470,7 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
               {canTap(ex) && 'Tap a word for its meaning'}
             </p>
           )}
-          {step.passage && ex.type === 'choice' && <PassageHelp text={step.passage.text} readable={readable || step.passage.show === 'text' || !!feedback} />}
+          {step.passage && ex.type === 'choice' && <PassageHelp text={step.passage.text} readable={readable || step.passage.show === 'text' || !!feedback} at={feedback ? undefined : step.passage.at} />}
           {ex.type === 'passage' ? (
             step.passage?.show === 'text' || readable ? (
               <PassageText text={ex} onRead={read} />
@@ -532,11 +532,13 @@ export function SessionScreen({ session, onClose, onReview }: Props) {
                     <strong lang="sr-Latn">{step.cyrillic.reading}</strong>
                   </p>
                 )}
-                {extra && (
+                {/* A reason that only quotes the text is the proof itself, below with its sound. */}
+                {extra && !(step.passage?.at && /^“[^”]+”$/.test(extra)) && (
                   <p className="feedback-note">
                     <RichText text={extra} />
                   </p>
                 )}
+                {step.passage?.at && <PassageProof text={step.passage.text} at={step.passage.at} />}
                 {why && <Mistakes notes={why.notes} onCard={(id) => setCard(course.grammar.get(id)?.card ?? null)} titleOf={(id) => course.grammar.get(id)?.card.title ?? ''} />}
                 {looked && <p className="feedback-note">What you looked up comes back soon.</p>}
                 {!feedback.correct && !feedback.unsure && isWritten(ex) && answer && <DisputeButton key={step.key + pos} step={step} answer={answer} />}

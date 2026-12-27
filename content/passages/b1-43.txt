@@ -13,10 +13,10 @@ text: „Počinjete u ponedeljak“, rekao je. „I molim vas, bez kravate. Vidi
 
 new: čekaonici = a waiting room; odelo = a suit; očevu = (his) father’s; džemperu = a jumper; sendvič, sendviča = a sandwich; izvadio = took out; žvaće = chews; pod, podu = the floor; prošlom = last; ustao! = got up; zbunjenom = confused; direktor = the director; pogledao = looked
 names: Nikola, Nikoli
-q ear gist: Zašto je Nikola tu? -> Ima razgovor za posao | Čeka lekara | Traži oca :: “Nikola je došao na razgovor za posao.”
-q ear detail: Šta čovek radi u čekaonici? -> Jede sendvič | Čita novine | Spava :: An elderly man in a jumper, “jeo sendvič”.
-q inference: Zašto Nikola neće sendvič? -> Ima tremu | Već je jeo | Ne voli šunku :: “Ne mogu ništa da jedem. Imam razgovor.”
-q inference: Zašto je izgubio stari posao? -> Rekao je istinu | Previše je radio | Kasnio je :: He owned up to a mistake although nobody knew.
-q intent: „Zato što ste to upravo rekli.“ Šta čovek hoće da kaže? -> Razgovor je već završen | Nikola priča previše | Nikola treba da ode :: He is the director. The interview took place over a sandwich.
-q inference: Zašto je Nikola dobio posao? -> Bio je iskren | Imao je lepu kravatu | Naučio je sve odgovore :: Not the sentences from the internet, but the true story.
+q ear gist: Zašto je Nikola tu? -> Ima razgovor za posao | Čeka lekara | Traži oca | Došao je na ručak :: “Nikola je došao na razgovor za posao.”
+q ear detail: Šta čovek radi u čekaonici? -> Jede sendvič | Čita novine | Spava | Piše pismo :: An elderly man in a jumper, “jeo sendvič”. @ i jeo sendvič
+q inference: Zašto Nikola neće sendvič? -> Ima tremu | Već je jeo | Ne voli šunku | Ne poznaje tog čoveka :: “Ne mogu ništa da jedem. Imam razgovor.”
+q inference: Zašto je izgubio stari posao? -> Rekao je istinu | Previše je radio | Kasnio je | Posvađao se sa klijentom :: He owned up to a mistake although nobody knew. @ Niko nije znao da sam to bio ja / Rekao sam im sam
+q intent: „Zato što ste to upravo rekli.“ Šta čovek hoće da kaže? -> Razgovor je već završen | Nikola priča previše | Nikola treba da ode | Nikola ne sme da kaže istinu :: He is the director. The interview took place over a sandwich. @ „Zato što ste to upravo rekli.“ / na kojima je pisalo „Direktor“
+q inference: Zašto je Nikola dobio posao? -> Bio je iskren | Imao je lepu kravatu | Naučio je sve odgovore | Dao mu je pola sendviča :: Not the sentences from the internet, but the true story. @ da sam na prošlom poslu pogrešio / Rekao sam im sam
 dictate: Niko nije znao da sam to bio ja.

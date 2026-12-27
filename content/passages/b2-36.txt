@@ -15,10 +15,10 @@ text: Draga Jelice, violina je stigla. Dečak mi je odsvirao jednu pesmu. Bilo j
 
 new: korisniče! = customer; toster = a toaster, toast; violinom = a violin; ocenite = rate; peče = bakes, toasts; rečenicu! = a sentence; ovakvih = like these; odsvirao = played; dotle = by then; zavoleli = fell in love with; napiše! = writes; pesmu! = a song; živ! = alive; pošaljite! = send; proizvodom = a product; ponovo! = again
 names: Branko, Lukić, Lukiću, Jelica, Jelice, Čačka
-q ear gist: Kakav je problem imao gospodin Lukić? -> Dobio je pogrešan paket | Toster mu se pokvario | Nije platio na vreme :: “Naručio sam toster. Danas je stigla violina.”
-q ear detail: Ko je naručio violinu? -> Jedan dečak | Jelica | Gospodin Lukić :: “Violinu je naručio jedan dečak iz Čačka.”
-q inference: Ko je pisao prva dva odgovora? -> Mašina | Jelica | Direktor firme :: “Da li ste probali da ga isključite i ponovo uključite?” is no way to speak of a violin.
-q intent: „To je protiv pravila. Adresa je u prilogu.“ Šta Jelica stvarno hoće? -> Da on odnese violinu dečaku | Da on prestane da piše | Da on kupi drugi toster :: One sentence for the company, the next one for the boy.
-q inference: „Bilo je užasno. Nikad nisam čuo ništa lepše.“ Kako to može? -> Loše je svirao, ali je bio srećan | Violina je bila pokvarena | Branko ne voli muziku :: It isn’t the playing that moved him.
-q tone: Kako se menja jezik ovih poruka? -> Prvo je hladan, na kraju topao | Prvo je topao, na kraju hladan | Uvek je isti :: From “Poštovani korisniče” to “Draga Jelice”.
+q ear gist: Kakav je problem imao gospodin Lukić? -> Dobio je pogrešan paket | Toster mu se pokvario | Nije platio na vreme | Violina je stigla bez adrese :: “Naručio sam toster. Danas je stigla violina.” @ naručio toster / Danas je stigla violina
+q ear detail: Ko je naručio violinu? -> Jedan dečak | Jelica | Gospodin Lukić | Majka jednog dečaka :: “Violinu je naručio jedan dečak iz Čačka.”
+q inference: Ko je pisao prva dva odgovora? -> Mašina | Jelica | Direktor firme | Direktor pošte :: “Da li ste probali da ga isključite i ponovo uključite?” is no way to speak of a violin.
+q intent: „To je protiv pravila. Adresa je u prilogu.“ Šta Jelica stvarno hoće? -> Da on odnese violinu dečaku | Da on prestane da piše | Da on kupi drugi toster | Da on vrati paket pošti :: One sentence for the company, the next one for the boy. @ to je protiv pravila / Adresa je u prilogu
+q inference: „Bilo je užasno. Nikad nisam čuo ništa lepše.“ Kako to može? -> Loše je svirao, ali je bio srećan | Violina je bila pokvarena | Branko ne voli muziku | Svirao je odlično, ali kratko :: It isn’t the playing that moved him. @ Bilo je užasno / Nikad nisam čuo ništa lepše
+q tone: Kako se menja jezik ovih poruka? -> Prvo je hladan, na kraju topao | Prvo je topao, na kraju hladan | Uvek je isti | Prvo je smešan, na kraju ljut :: From “Poštovani korisniče” to “Draga Jelice”. @ Drago nam je što ste zadovoljni / violina je stigla
 dictate: Molim vas da mi pošaljete toster i kažete šta da radim sa violinom.

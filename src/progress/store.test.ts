@@ -19,7 +19,8 @@ describe('backup', () => {
 
   it('leaves out settings that are not what they should be', () => {
     expect(cleanSettings({ sound: false, voiceURI: 'neural:sophie', other: 1 })).toEqual({ sound: false, voiceURI: 'neural:sophie' });
-    expect(cleanSettings({ sound: 'yes', voiceURI: 5 })).toEqual({});
+    expect(cleanSettings({ sound: 'yes', voiceURI: 5, speed: 3 })).toEqual({});
+    expect(cleanSettings({ speed: 1.15 })).toEqual({ speed: 1.15 });
     expect(cleanSettings(null)).toEqual({});
   });
 });

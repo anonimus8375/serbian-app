@@ -2,7 +2,7 @@
 // session is made of, and that none of it gets in the way of the path.
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { passageId } from '../src/content/passages.ts';
+import { passageId, sentencesOf } from '../src/content/passages.ts';
 import { SOUNDS } from '../src/content/sounds.ts';
 import { isNameForm } from '../src/content/validate.ts';
 import { evaluate } from '../src/engine/evaluate.ts';
@@ -66,7 +66,9 @@ describe('writing a text', () => {
     ['a line without English', changed(/ = Mina is fine.+/, ''), 'expected "Serbian. = English."'],
     ['a text that is too short', changed(/prodavacica: I još nešto.+\n/, '').replace(/prodavacica: Tata Gorane.+\n/, ''), 'a1 needs 80 to 120'],
     ['dictation the text does not say', changed('dictate: Nosi crvenu', 'dictate: Nosi plavu'), 'the text does not say'],
-    ['a question with one wrong answer', changed('| A blue shirt | A white dress', '| A blue shirt'), 'needs 3 or 4 different options'],
+    ['a question with two wrong answers', changed('| A blue shirt | A white dress', '| A blue shirt'), 'needs 4 different options'],
+    ['a proof the text does not contain', changed(/(q ear detail: .+)/, '$1 @ Nosi zelenu haljinu'), 'the text does not say “Nosi zelenu haljinu”'],
+    ['a question with nothing in the text to show', changed(/(q ear detail: .+) :: .+/, '$1 :: Everybody knows.'), 'no sentence of the text shows it'],
     ['no question by ear', changed(/q ear /g, 'q '), 'no question by ear'],
     ['a question of a kind there is not', changed('q tone:', 'q mood:'), 'expected "q [ear] gist|detail|inference|tone|intent'],
     ['Cyrillic', changed('Mina je dobro.', 'Mina je dobrо.'), 'standard Serbian in Latin letters only'],
@@ -109,6 +111,24 @@ describe('the texts', () => {
         .map((q) => `${u}: ${q.question}`),
     );
     expect(far).toEqual([]);
+    // Taking the longest of four must not do much better than guessing.
+    const all = texts.flatMap(([, t]) => t.questions);
+    const longest = all.filter(({ options: [right, ...wrong] }) => right.length > Math.max(...wrong.map((w) => w.length)));
+    expect(longest.length / all.length).toBeLessThan(0.33);
+  });
+
+  it('show for every answer the sentences that prove it', () => {
+    for (const [u, t] of texts)
+      for (const q of t.questions) {
+        expect(q.options, `${u}: ${q.question}`).toHaveLength(4);
+        for (const [line, sentence] of q.at) expect(sentencesOf(t.lines[line]?.text ?? '')[sentence], `${u}: ${q.question}`).toBeTruthy();
+      }
+  });
+
+  it('are cut into sentences without losing a letter', () => {
+    for (const [, t] of texts) for (const l of t.lines) expect(sentencesOf(l.text).join(' ')).toBe(l.text);
+    expect(sentencesOf('Vidiš je? To sam ja. „Ne!“ Pije 3 kafe… i čaj.')).toEqual(['Vidiš je?', 'To sam ja.', '„Ne!“', 'Pije 3 kafe… i čaj.']);
+    expect(sentencesOf('P. S. Kupi hleb. Hvala!')).toEqual(['P. S. Kupi hleb.', 'Hvala!']);
   });
 
   it('have a title of their own and no em dash', () => {
@@ -129,7 +149,8 @@ describe('a story', () => {
       expect(shown.indexOf('player'), u).toBe(0);
       const read = steps.findIndex((s) => s.ex.type === 'passage' && s.passage!.show === 'text');
       expect(shown.slice(0, read).every((s) => s === 'player'), u).toBe(true);
-      expect(steps.filter((s) => s.ex.type === 'choice'), u).toHaveLength(t.questions.length);
+      const asked = steps.filter((s) => s.ex.type === 'choice');
+      expect(asked.map((s) => s.passage!.at), u).toEqual(t.questions.map((q) => q.at));
       expect(steps.slice(-t.dictation.length).every((s) => s.ex.type === 'listen' && s.passage!.show === 'nothing'), u).toBe(true);
     }
   });

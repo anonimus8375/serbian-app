@@ -15,10 +15,10 @@ text: Hvala što ste gledali! Sledeće nedelje: hleb i sir. = Thanks for watchin
 
 new: pođe po zlu = goes wrong; žurbe = hurry; karamelizovano = caramelised; zavojem = a bandage; pokazuje = shows; nasmeje = smiles; kapute = coats; tiho = quietly; skidaju = take off; strah = fear; zvono! = the doorbell
 names: Bojane, Milice, Bojan, LUK
-q ear gist: Šta se dešava dok Bojan kuva? -> Skoro sve krene loše | Sve je gotovo na vreme | Gosti mu pomažu :: Burnt onion, soup all over the kitchen, a cold oven.
-q ear detail: Šta je uspelo? -> Salata | Torta | Supa :: “Salata je uspela!”
-q inference: Šta znači komentar „Bojane, LUK!“? -> Luk gori | Neko voli luk | Bojan je zaboravio da kupi luk :: He thanks her for the comment and only then sees the smoke.
-q inference: Zašto Bojan brzo prelazi na salatu? -> Nije uključio rernu | Ne voli torte | Torta je gotova :: “Neko drugi pita da li sam uključio rernu. Odlično pitanje.”
-q intent: Zašto kaže „karamelizovano“, a ne „zagorelo“? -> Neće da prizna grešku | To je tačna reč | Tako piše u receptu :: A burnt onion sounds much better with a foreign word.
-q tone: Zašto je smešno „Sledeće nedelje: hleb i sir“? -> To je jelo koje ni on ne može da pokvari | Gosti su tražili baš hleb i sir umesto pice | Bojan ne jede meso :: After the roast, the soup and the cake, his ambitions have become smaller.
+q ear gist: Šta se dešava dok Bojan kuva? -> Skoro sve krene loše | Sve je gotovo na vreme | Gosti mu pomažu | Bojan prodaje tortu :: Burnt onion, soup all over the kitchen, a cold oven. @ Ovo nije zagorelo / moja je već svuda / da li sam uključio rernu
+q ear detail: Šta je uspelo? -> Salata | Torta | Supa | Pečenje :: “Salata je uspela!”
+q inference: Šta znači komentar „Bojane, LUK!“? -> Luk gori | Neko voli luk | Bojan je zaboravio da kupi luk | Treba dodati još luka :: He thanks her for the comment and only then sees the smoke. @ Da, da, stići ćemo / Ovo nije zagorelo
+q inference: Zašto Bojan brzo prelazi na salatu? -> Nije uključio rernu | Ne voli torte | Torta je gotova | Salata mora prva na sto :: “Neko drugi pita da li sam uključio rernu. Odlično pitanje.” @ da li sam uključio rernu / Pređimo na salatu
+q intent: Zašto kaže „karamelizovano“, a ne „zagorelo“? -> Neće da prizna grešku | To je tačna reč | Tako piše u receptu | Luk je stvarno jako dobar :: A burnt onion sounds much better with a foreign word. @ Ovo nije zagorelo
+q tone: Zašto je smešno „Sledeće nedelje: hleb i sir“? -> To je jelo koje ni on ne može da pokvari | Gosti su tražili baš hleb i sir umesto pice | Bojan ne jede meso | Hleb i sir su za njega najteže jelo :: After the roast, the soup and the cake, his ambitions have become smaller. @ Sledeće nedelje: hleb i sir
 dictate: Dobar domaćin nikad ne pokazuje strah, čak ni kad mu gori kuhinja.

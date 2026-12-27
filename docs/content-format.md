@@ -198,8 +198,8 @@ text: Serbian. = English.
 new: vetar, vetra = wind; sela! = sat down
 names: Mina, Goran
 
-q ear gist: Question? -> Right | Wrong | Wrong :: Why, in English, quoting the text.
-q inference: Question? -> Right | Wrong | Wrong :: Why.
+q ear gist: Question? -> Right | Wrong | Wrong | Wrong :: Why, in English, quoting the text.
+q inference: Question? -> Right | Wrong | Wrong | Wrong :: Why. @ Words of the text / More words of it
 dictate: A sentence of the text.
 ```
 
@@ -207,7 +207,12 @@ dictate: A sentence of the text.
   reads everything; the narrator and the men are recorded with Nicholas as well, for who switches that on. At most 70 words in one. `cast:` gives a voice another name in this text only.
 - `questions: sr` puts questions and answers in Serbian (from B1-36 on); without it they are in English. The right answer comes first, the app
   mixes them. Kinds: `gist`, `detail`, `inference`, `tone`, `intent`. Four to six, at least one by ear (`ear`, these come first) and at
-  least two of the last three kinds. The right answer should not stand out by its length.
+  least two of the last three kinds. Always four options; the right answer should not stand out by its length.
+- Every question names the one to three sentences that prove its answer: the Serbian quoted in the explanation or, where it quotes none, what
+  follows ` @ ` (parts separated by ` / `; not shown). The compiler stops if the text doesn't say it. The app uses them for the
+  clue before answering and for the proof after it.
+- `npm run audio` also notes when each sentence of a clip starts and ends (`content/passage-times.json`), so that one sentence can be shown
+  and played alone. The clip itself is not touched.
 - Every Serbian word must have been taught by that unit, in this or another form, or stand in `new:` (forms with a comma, meanings
   with a semicolon) or `names:`. With `!` a known spelling gets another meaning: *sela* "sat down", not "of the village".
 

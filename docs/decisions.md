@@ -576,3 +576,14 @@ Every sentence to write (5,540) was graded again with right and wrong versions o
   half of them words of the very last unit, which has nothing after it but the daily reviews.
 - **Rounds are no longer than before:** 15.4 exercises on average (15.9).
 - **How the new sentences were checked:** by the compiler and by rereading; no native speaker has read them. The Serbian is kept plain.
+
+## Stories that can be followed, checked and slowed down (27 December 2026)
+
+- **All 84 texts and 481 questions were read again.** Every question now has four options (most had three), about as long as each other, and
+  names the sentences that prove its answer; the compiler checks that the text says them. Prompts that two options could answer were rewritten.
+- **A clue before answering, a proof after.** *Clue* plays the sentences that matter in a question by ear and shows them in one to read. After the
+  answer the same sentences are shown with sound and words to tap. A clue changes nothing in points or in what counts as passed.
+- **Sentence by sentence.** The sentence being said is highlighted, and one tap goes one sentence back. The times come from the voice service's own
+  word marks and were compared with the sound of 4,173 sentences (99% start within 0.18 s). No clip was recorded again: the times are one 64 KB file.
+- **Speed 0.85x, 1.0x, 1.15x** in Stories, in listening exercises and under Me; the same setting everywhere, kept in backups. The voice keeps its
+  pitch. The slow button stays what it was (0.75x). Listening questions are not graded differently at another speed.

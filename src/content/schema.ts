@@ -215,8 +215,10 @@ const PassageQuestion = z.strictObject({
   question: Text,
   /** The first one is right; the app shuffles them. */
   options: z.array(Text).min(3).max(4),
-  /** Shown after the answer: where the text says so. */
+  /** Shown after the answer: why it is so. */
   why: Text,
+  /** The sentences of the text that show it, as [line, sentence], both from 0: a clue before the answer, the proof after it. */
+  at: z.array(z.tuple([z.number().int().min(0), z.number().int().min(0)])).min(1).max(3),
 });
 
 /**

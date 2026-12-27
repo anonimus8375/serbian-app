@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { hasClips, loadClips } from '../audio/clips.ts';
+import { clipsKept, hasClips, loadClips } from '../audio/clips.ts';
 import { VOICE_SAMPLE } from '../audio/texts.ts';
 import {
   chooseVoice,
@@ -32,6 +32,7 @@ export function DeviceCheck() {
   const [chosen, setChosen] = useState(() => getSettings().voiceURI ?? RECORDED);
   const [showAll, setShowAll] = useState(false);
   const [persisted, setPersisted] = useState<string>('checking…');
+  const [kept, setKept] = useState<number | null>(null);
   const standalone =
     window.matchMedia('(display-mode: standalone)').matches ||
     (navigator as Navigator & { standalone?: boolean }).standalone === true;
@@ -39,6 +40,7 @@ export function DeviceCheck() {
   useEffect(() => {
     loadVoices().then(setVoices);
     loadClips().then(() => setClipsLoaded(true));
+    void clipsKept().then(setKept);
     if (navigator.storage?.persist) {
       navigator.storage
         .persist()
@@ -83,6 +85,10 @@ export function DeviceCheck() {
         <dd>{standalone ? 'Yes (Home Screen)' : 'No (browser tab)'}</dd>
         <dt>Saved progress</dt>
         <dd>{persisted}</dd>
+        <dt>Works offline</dt>
+        <dd>{navigator.serviceWorker?.controller ? 'Yes' : 'Not yet (open it again online)'}</dd>
+        <dt>Recordings kept</dt>
+        <dd>{kept === null ? 'checking…' : `${kept.toLocaleString('en-GB')} (lessons you have opened)`}</dd>
         <dt>Version</dt>
         <dd>{__APP_VERSION__}</dd>
       </dl>

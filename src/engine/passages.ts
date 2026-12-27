@@ -19,19 +19,19 @@ export const wordCount = (p: PassageEx): number => p.lines.reduce((n, l) => n + 
 
 export function passageSession(course: Course, unitId: string, rng: Rng = Math.random): Session {
   const text = course.passages.get(unitId)!;
-  const step = (name: string, ex: Exercise, show: 'player' | 'text' | 'nothing'): SessionStep => ({
+  const step = (name: string, ex: Exercise, show: 'player' | 'text' | 'nothing', at?: PassageEx['questions'][number]['at']): SessionStep => ({
     key: `${text.id}/${name}`,
     ex,
     lessonId: text.id,
     unitId,
     // Extra practice: it leaves the plan of the reviews alone.
     targets: [],
-    passage: { text, show },
+    passage: { text, show, ...(at && { at }) },
   });
   const questions = text.questions.map((q, i) => {
     const options = shuffle(q.options, rng);
     const ex: Exercise = { id: `q${i + 1}`, type: 'choice', reviewed: text.reviewed, question: q.question, optionsLang: text.lang, options, correct: options.indexOf(q.options[0]), note: q.why, ...(q.ear && { instruction: 'By ear: what did you understand?' }) };
-    return step(ex.id, ex, q.ear ? 'player' : 'text');
+    return step(ex.id, ex, q.ear ? 'player' : 'text', q.at);
   });
   const ears = text.questions.filter((q) => q.ear).length;
   const dictation = text.dictation.map((d, i) => {

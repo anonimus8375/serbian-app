@@ -1,5 +1,4 @@
-// Pre-recorded clips (natural neural voices now; the native speaker's recordings
-// later). public/audio/index.json maps each phrase to a file; see scripts/make-audio.ts.
+// Pre-recorded clips (natural neural voices). public/audio/index.json maps each phrase to a file; see scripts/make-audio.ts.
 //
 // iOS: the clip must start inside the tap, so the lookup is synchronous (the index
 // is loaded at start-up) and one audio element is reused, which keeps it unlocked
@@ -19,8 +18,8 @@ interface ClipIndex {
   items: Record<string, [string, string]>;
 }
 
-/** Speed of slow playback. */
-const SLOW = 0.75;
+/** Speed of the snail button. */
+export const SLOW = 0.75;
 
 let index: ClipIndex | undefined;
 let loading: Promise<void> | undefined;
@@ -48,35 +47,48 @@ export function setClipIndex(next: ClipIndex | undefined): void {
 export const hasClips = (): boolean => !!index;
 
 /**
- * URL of the recorded clip for this text. Sophie has read everything; Nicholas only some
+ * The recorded clip for this text. Sophie has read everything; Nicholas only some
  * lines of the longer texts, and where he has not she reads.
  */
-export function clipFor(text: string, voice: NeuralVoice = 'sophie'): string | undefined {
+export function clipIdOf(text: string, voice: NeuralVoice = 'sophie'): { hash: string; voice: NeuralVoice } | undefined {
   if (!index) return undefined;
   const key = clipKey(text);
   // A tapped word keeps its capital ("Kako"); glossary words are stored lowercase.
   const item = index.items[key] ?? index.items[key.toLowerCase()];
   if (!item) return undefined;
   const [hash, voices] = item;
-  const use = voices.includes(LETTER[voice]) ? voice : 'sophie';
-  return `${base()}audio/${use}/${hash}.mp3`;
+  return { hash, voice: voices.includes(LETTER[voice]) ? voice : 'sophie' };
+}
+
+/** Its URL. */
+export function clipFor(text: string, voice?: NeuralVoice): string | undefined {
+  const clip = clipIdOf(text, voice);
+  return clip && `${base()}audio/${clip.voice}/${clip.hash}.mp3`;
 }
 
 export interface PlayOptions {
-  slow?: boolean;
+  /** 1 = as recorded. */
+  speed?: number;
+  /** Only a part of the clip, in seconds: one sentence of a longer line. */
+  from?: number;
+  to?: number;
   onStart?: () => void;
   onFail?: (error: unknown) => void;
-  /** Played to the end. */
+  /** Played to the end, or to the end of the part. */
   onEnd?: () => void;
   /** Another clip took over, or everything was stopped. */
   onCut?: () => void;
 }
 
 let playing: PlayOptions | undefined;
+/** Watches for the end of a part. */
+let watch: ReturnType<typeof setInterval> | undefined;
+
 /** Tells the clip in progress that it is over: another one starts. */
 function cut(): void {
   const before = playing;
   playing = undefined;
+  clearInterval(watch);
   before?.onCut?.();
 }
 
@@ -88,13 +100,29 @@ export function playClip(url: string, opts: PlayOptions = {}): void {
   el.pause();
   el.src = url;
   el.preservesPitch = true;
-  el.playbackRate = opts.slow ? SLOW : 1;
-  el.onplaying = () => opts.onStart?.();
-  el.onended = () => {
+  // Safari goes back to the default when the sound starts.
+  el.defaultPlaybackRate = el.playbackRate = opts.speed ?? 1;
+  el.onloadedmetadata = () => {
+    if (playing === opts && opts.from) el.currentTime = opts.from;
+  };
+  el.onplaying = () => {
+    keep(url);
+    opts.onStart?.();
+  };
+  const end = () => {
     if (playing !== opts) return;
     playing = undefined;
+    clearInterval(watch);
     opts.onEnd?.();
   };
+  el.onended = end;
+  const { to } = opts;
+  if (to !== undefined && Number.isFinite(to))
+    watch = setInterval(() => {
+      if (playing !== opts || el.currentTime < to) return;
+      el.pause();
+      end();
+    }, 30);
   const played = el.play();
   played?.catch((e: unknown) => {
     // A newer clip interrupted this one: not a failure.
@@ -122,13 +150,34 @@ export function resumeClip(): boolean {
   return true;
 }
 
-/** Changes the speed of the clip in progress. */
-export function setClipSpeed(slow: boolean): void {
-  if (playing && element) element.playbackRate = slow ? SLOW : 1;
+/** Changes the speed of the clip in progress, unless it was asked for slowly. */
+export function setClipSpeed(speed: number): void {
+  if (playing && element && playing.speed !== SLOW) element.defaultPlaybackRate = element.playbackRate = speed;
+}
+
+/** Where the clip in progress is, in seconds. */
+export const clipTime = (): number | undefined => (playing && element ? element.currentTime : undefined);
+
+/** Clips already asked for whole since the app started. */
+const kept = new Set<string>();
+
+/** Asks for the whole file, so that it is cached: Safari plays a clip in pieces, and pieces are not. */
+function keep(url: string): void {
+  if (kept.has(url)) return;
+  kept.add(url);
+  fetch(url).catch(() => kept.delete(url));
 }
 
 /** Downloads clips ahead (e.g. for a lesson), so they play instantly and offline. */
-export function prefetchClips(texts: string[]): void {
-  const urls = new Set(texts.map((t) => clipFor(t)).filter((u): u is string => !!u));
-  for (const url of urls) fetch(url).catch(() => {});
+export function prefetchClips(texts: string[], voice?: NeuralVoice): void {
+  for (const t of texts) {
+    const url = clipFor(t, voice);
+    if (url) keep(url);
+  }
+}
+
+/** How many clips this device holds for offline use (the cache named in vite.config.ts). */
+export async function clipsKept(): Promise<number> {
+  if (typeof caches === 'undefined' || !(await caches.has('audio-clips'))) return 0;
+  return (await (await caches.open('audio-clips')).keys()).length;
 }

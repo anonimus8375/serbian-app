@@ -3,6 +3,7 @@ import { speakAuto } from '../audio/voices.ts';
 import { Options } from './Options.tsx';
 import { Icon } from '../ui/Icon.tsx';
 import { say, SpeakButton } from './SpeakButton.tsx';
+import { SpeedButton } from './SpeedButton.tsx';
 import { TextAnswer } from './TextAnswer.tsx';
 import type { ExerciseProps } from './types.ts';
 
@@ -14,6 +15,9 @@ export function ListenEx({ ex, checked, onAnswer, onSubmit, compare }: ExerciseP
       <div className="listen-buttons">
         <SpeakButton text={ex.text} big />
         <SpeakButton text={ex.text} big slow />
+      </div>
+      <div className="listen-speed">
+        <SpeedButton />
       </div>
       {ex.answer === 'type' ? (
         <TextAnswer lang="sr" placeholder="Type what you hear" checked={checked} onChange={onAnswer} onSubmit={onSubmit} rows={2} />
