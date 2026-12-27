@@ -93,8 +93,8 @@ you: Srećan rođendan, Tara! = Happy birthday, Tara!
 tara: Hvala! Imam dvadeset dve godine. = Thanks! I'm twenty-two.
 you: Ozbiljno? Ti si mlada! = Seriously? You're young!
 
-qe: How old is Tara today? -> 22 | 12 | 32
-say tara: Danas je moj rođendan! = Today is my birthday! -> Srećan rođendan! | Dobro jutro! | Nema problema.
+qs: Koliko godina ima Tara? -> Dvadeset dve | Dvanaest | Trideset dve @3
+s listen: Srećan rođendan! = Happy birthday!
 q: “Twenty”: -> dvadeset | dvanaest | dva
 s pick: Hvala! Imam dvadeset dve godine. = Thanks! I'm twenty-two.
 match: rođendan = birthday; godina = year; mlad = young; broj = number; srećan rođendan = happy birthday
@@ -108,8 +108,8 @@ una: Ja sam mlađa! = I'm younger!
 tara: A baba? Koliko ima godina? = And grandma? How old is she?
 lidija: Baba ima osamdeset pet godina. = Grandma is eighty-five.
 
-qe: How old is grandma? -> 85 | 58 | 80
-say una: Koliko imaš godina? = How old are you? -> Imam trideset dve godine. | Imam trideset dve godina. | Ja sam trideset.
+qs: Koliko godina ima baba? -> Osamdeset pet | Pedeset osam | Osamdeset @6
+s tiles-en: Koliko imaš godina? = How old are you?
 s pick: Ti znaš, Una! Imam trideset dve godine. = You know, Una! I'm thirty-two.
 s tiles-en: Baba ima osamdeset pet godina. = Grandma is eighty-five.
 match: star = old; trideset = thirty; stariji = older (masculine); mlađa = younger (feminine); osamdeset = eighty
@@ -213,7 +213,7 @@ roleplay: Your turn: Tara's birthday
 + Tačno! -> end
 - Ja sam mlađa. :: You're a man: *mlađi*. And you're older anyway!
 
-say lidija: Koliko ima godina tvoj brat? = How old is your brother? -> Ima dvadeset četiri godine. | Imam dvadeset četiri godine. | Ima dvadeset četiri godina.
+fill: ___ dvadeset četiri godine. = He's twenty-four. -> Ima | Imam
 s type: Imam dva brata i dve sestre. = I have two brothers and two sisters.
 s tiles: Broj sedam. = Number seven.
 s listen: Imam sedamdeset godina? Ne! = Am I seventy? No!
@@ -225,7 +225,7 @@ s listen: Devedeset devet, sto! = Ninety-nine, a hundred!
 s pick: Pedeset, četrdeset, trideset. = Fifty, forty, thirty.
 s tiles: Jedanaest i četiri. = Eleven and four.
 s type-en: Koliko imate godina? = How old are you?
-say vesna: Koliko imate godina? = How old are you? -> Imam trideset dve godine. | Imate trideset godina. | Sto godina.
+s type: Imam trideset dve godine. = I'm thirty-two.
 s pick: Kad ti je rođendan, Una? = When is your birthday, Una?
 s listen: Pas je star. = The dog is old.
 s tiles: Ana je mlada. = Ana is young.

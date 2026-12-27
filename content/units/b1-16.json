@@ -337,68 +337,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What would Alberto do with more time?",
-     "optionsLang": "en",
+     "question": "*Šta bi Alberto radio kad bi imao više vremena?*",
+     "optionsLang": "sr",
      "options": [
-      "Travel round the whole country",
-      "Sleep until noon",
-      "Study Serbian every day"
+      "Putovao bi",
+      "Spavao bi do podne",
+      "Učio bi srpski"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Kad bih imao više vremena, učio bih srpski svaki dan.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What would Alberto buy with the lottery money?",
-     "optionsLang": "en",
+     "question": "*Šta bi Alberto kupio?*",
+     "optionsLang": "sr",
      "options": [
-      "Nothing, he'd save it",
-      "A new car for Una",
-      "A house by the sea"
+      "Nov auto",
+      "Ništa",
+      "Kuću na moru"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Kupio bih kuću na moru i prestao bih da radim.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What would Una do with a million euros?",
-     "optionsLang": "en",
+     "question": "*Gde bi Una stavila milion evra?*",
+     "optionsLang": "sr",
      "options": [
-      "Put it in the bank",
-      "Stop working at once",
-      "Buy a house by the sea"
+      "U novu firmu",
+      "U kuću na moru",
+      "U banku"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Una: *Ništa. Stavila bih sve u banku, za budućnost.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta bi uradio kad bi imao više vremena?",
-     "translation": "What would you do if you had more time?",
-     "options": [
-      "Učio sam više.",
-      "Učio bih više.",
-      "Na uglu, kod crkve."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Učio bih više.",
+     "translation": "I'd study more.",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta bi kupio kad bi dobio na lotou?",
-     "translation": "What would you buy if you won the lottery?",
-     "options": [
-      "Kupio sam kuću na moru.",
-      "Kupio bih kuću na moru.",
-      "Iz jednog grada na moru."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'd buy a house at the seaside.",
+     "accepted": [
+      "Kupio bih kuću na moru."
      ],
-     "correct": 1
+     "distractors": [
+      "kauča",
+      "voće"
+     ]
     },
     {
      "id": "e7",
@@ -481,8 +478,8 @@
      "translation": "If Una could, she'd travel all the time.",
      "answer": "pick",
      "options": [
-      "Novac nije sve.",
       "Ne bih rizikovao.",
+      "Kad bih dobio na lotou, prestao bih da radim.",
       "Kad bi Una mogla, putovala bi stalno."
      ]
     },
@@ -522,8 +519,8 @@
       "If you came, it would be lovely."
      ],
      "distractors": [
-      "till",
-      "house"
+      "life",
+      "money"
      ]
     },
     {
@@ -607,9 +604,9 @@
      "translation": "What would you do in my place?",
      "answer": "pick",
      "options": [
-      "Ako dobiješ posao, idemo na večeru.",
       "Šta bi ti uradio na mom mestu?",
-      "Na tvom mestu, ja bih ostao."
+      "Šta bi uradio da dobiješ na lotou?",
+      "Ako biste došli, bilo bi divno."
      ]
     },
     {
@@ -632,8 +629,8 @@
       "If I were you, I'd tell her the truth."
      ],
      "distractors": [
-      "smoking",
-      "but"
+      "won",
+      "travelled"
      ]
     },
     {
@@ -731,9 +728,9 @@
      "translation": "I can't imagine life without you.",
      "answer": "pick",
      "options": [
-      "Ne mogu da zamislim život bez tebe.",
-      "Šta si kupila?",
-      "Kad bih imao novca, putovao bih."
+      "Budućnost je naša!",
+      "Šta bi izabrao, more ili planine?",
+      "Ne mogu da zamislim život bez tebe."
      ]
     },
     {
@@ -756,8 +753,8 @@
       "Imagine we had a big house."
      ],
      "distractors": [
-      "truth",
-      "belgrade"
+      "what",
+      "would"
      ]
     },
     {
@@ -856,8 +853,8 @@
      "answer": "pick",
      "options": [
       "Una je izabrala planine.",
-      "Ne smeš da izgubiš ključ.",
-      "Novac nije sve."
+      "Nije bogat, ali je srećan.",
+      "Ja bih otišao u Italiju."
      ]
     },
     {
@@ -880,8 +877,8 @@
       "It's hard to choose."
      ],
      "distractors": [
-      "buy",
-      "euros"
+      "truth",
+      "only"
      ]
     },
     {
@@ -979,9 +976,9 @@
      "translation": "I never would!",
      "answer": "pick",
      "options": [
-      "Zamisli da imamo veliku kuću.",
-      "Zamisli da imamo veliku terasu.",
-      "Ne bih nikad!"
+      "Ne bih nikad!",
+      "Ne bih nikad živeo na selu.",
+      "Šta bi uradio da dobiješ milion?"
      ]
     },
     {
@@ -1004,8 +1001,8 @@
       "I'd go to Italy."
      ],
      "distractors": [
-      "nobody",
-      "belgrade"
+      "at",
+      "future"
      ]
     },
     {
@@ -1103,9 +1100,9 @@
      "translation": "I'd give half a million to my parents.",
      "answer": "pick",
      "options": [
-      "Pola miliona bih dao roditeljima.",
-      "Zamisli da imamo veliku terasu.",
-      "Svoj posao radim dobro."
+      "Teško je izabrati.",
+      "Ana je prestala da radi subotom.",
+      "Pola miliona bih dao roditeljima."
      ]
     },
     {
@@ -1128,8 +1125,8 @@
       "I'd never stop working."
      ],
      "distractors": [
-      "with",
-      "could"
+      "novi",
+      "terrace"
      ]
     },
     {
@@ -1203,9 +1200,9 @@
      "translation": "He's not rich, but he's happy.",
      "answer": "pick",
      "options": [
+      "Ne bih nikad!",
       "Nije bogat, ali je srećan.",
-      "Ne smeš da izgubiš ključ.",
-      "U budućnosti ćemo da imamo kuću."
+      "Zamisli da imamo veliku terasu."
      ]
     },
     {
@@ -1224,9 +1221,9 @@
      "translation": "I've stopped drinking coffee in the evening.",
      "answer": "pick",
      "options": [
-      "Na mom mestu, šta bi ti uradila?",
-      "Zamisli!",
-      "Prestao sam da pijem kafu uveče."
+      "Prestao sam da pijem kafu uveče.",
+      "Stavio sam novac u banku.",
+      "Zamisli da imamo veliku kuću."
      ]
     },
     {
@@ -1246,8 +1243,8 @@
      "answer": "pick",
      "options": [
       "Šta si kupila?",
-      "Prestao sam da pijem kafu uveče.",
-      "Kako vidiš budućnost?"
+      "Pola miliona bih dao roditeljima.",
+      "Šta biste uradili da nemate posao?"
      ]
     },
     {
@@ -1266,9 +1263,9 @@
      "translation": "The future is ours!",
      "answer": "pick",
      "options": [
-      "Kad bi Una mogla, putovala bi stalno.",
-      "Na tvom mestu, ja bih ostao.",
-      "Budućnost je naša!"
+      "Bojim se rizika.",
+      "Budućnost je naša!",
+      "Kad bi Una mogla, putovala bi stalno."
      ]
     },
     {
@@ -1287,9 +1284,9 @@
      "translation": "I've only played the lottery once.",
      "answer": "pick",
      "options": [
-      "Kad bih bio bogat, ne bih radio.",
-      "Igrao sam loto samo jednom.",
-      "Šta bi uradio da izgubiš posao?"
+      "Teško je izabrati.",
+      "Na tvom mestu, ne bih rizikovao.",
+      "Igrao sam loto samo jednom."
      ]
     },
     {
@@ -1316,8 +1313,8 @@
      "translation": "Imagine you didn't work tomorrow.",
      "answer": "pick",
      "options": [
-      "Budućnost je naša!",
-      "Pola miliona bih dao roditeljima.",
+      "Volim planine zimi.",
+      "Teško je izabrati.",
       "Zamisli da sutra ne radiš."
      ]
     },
@@ -1337,9 +1334,9 @@
      "translation": "She chose Belgrade, not Novi Sad.",
      "answer": "pick",
      "options": [
-      "Na tvom mestu.",
-      "Ne bih nikad!",
-      "Izabrala je Beograd, ne Novi Sad."
+      "Izabrala je Beograd, ne Novi Sad.",
+      "Teško je izabrati.",
+      "Volim planine zimi."
      ]
     },
     {
@@ -1358,9 +1355,9 @@
      "translation": "If you get the job, we're going out for dinner.",
      "answer": "pick",
      "options": [
-      "Igraš li loto?",
+      "Kad bih imao vremena, učio bih više.",
       "Ako dobiješ posao, idemo na večeru.",
-      "Novac nije sve."
+      "Kad bih mogao, spavao bih do podne."
      ]
     },
     {
@@ -1379,9 +1376,9 @@
      "translation": "I put the money in the bank.",
      "answer": "pick",
      "options": [
-      "Šta biste uradili sa milion evra?",
+      "Ko zna šta nas čeka u budućnosti.",
       "Stavio sam novac u banku.",
-      "Ja na tvom mestu ne bih čekao."
+      "Šta bi izabrao, more ili planine?"
      ]
     },
     {
@@ -1400,9 +1397,9 @@
      "translation": "Ana has stopped working on Saturdays.",
      "answer": "pick",
      "options": [
-      "Šta biste uradili sa milion evra?",
-      "Zamisli da imamo veliku kuću.",
-      "Ana je prestala da radi subotom."
+      "Na tvom mestu, ne bih rizikovao.",
+      "Ana je prestala da radi subotom.",
+      "Kad bih bio na tvom mestu, ja bih prestao da pušim."
      ]
     },
     {
@@ -1429,8 +1426,8 @@
      "translation": "Una has travelled a lot.",
      "answer": "pick",
      "options": [
-      "Idem u banku.",
-      "Zamisli da imamo veliku kuću.",
+      "Šta bi uradio da izgubiš posao?",
+      "Šta bi uradio da dobiješ milion?",
       "Una je mnogo putovala."
      ]
     },
@@ -1450,9 +1447,9 @@
      "translation": "I always help my parents.",
      "answer": "pick",
      "options": [
-      "Kiša je prestala.",
-      "Novac nije sve.",
-      "Uvek pomažem roditeljima."
+      "Uvek pomažem roditeljima.",
+      "Kad bih imao novca, putovao bih.",
+      "Svoj telefon uvek nosim."
      ]
     },
     {
@@ -1472,8 +1469,8 @@
      "answer": "pick",
      "options": [
       "Šta bi uradio da izgubiš posao?",
-      "Idem u banku.",
-      "Šta si kupila?"
+      "Ko zna šta nas čeka u budućnosti.",
+      "Zamisli!"
      ]
     },
     {
@@ -1492,8 +1489,8 @@
      "translation": "Everyone has their own flat.",
      "answer": "pick",
      "options": [
-      "Ja bih izabrao more.",
-      "Kad bih dobio na lotou, kupio bih kuću.",
+      "Igraš li loto?",
+      "Teško je izabrati.",
       "Svako ima svoj stan."
      ]
     },
@@ -1513,9 +1510,9 @@
      "translation": "I do my job well.",
      "answer": "pick",
      "options": [
-      "Svoj posao radim dobro.",
-      "Ne smeš da izgubiš ključ.",
-      "Na tvom mestu, ja bih joj rekao istinu."
+      "Prestao sam da pijem kafu uveče.",
+      "Na tvom mestu, ja bih ostao.",
+      "Svoj posao radim dobro."
      ]
     },
     {
@@ -1542,9 +1539,9 @@
      "translation": "In the future we'll have a house.",
      "answer": "pick",
      "options": [
+      "Novac nije sve.",
       "U budućnosti ćemo da imamo kuću.",
-      "Ne smeš da izgubiš ključ.",
-      "Zamisli!"
+      "Zamisli da imamo veliku terasu."
      ]
     },
     {
@@ -1563,9 +1560,9 @@
      "translation": "Do you play the lottery?",
      "answer": "pick",
      "options": [
-      "Kad bih mogao, spavao bih do podne.",
-      "Šta bi ti uradio?",
-      "Igraš li loto?"
+      "Igraš li loto?",
+      "Ne mogu da zamislim život bez tebe.",
+      "Na mom mestu, šta bi ti uradila?"
      ]
     },
     {
@@ -1584,9 +1581,9 @@
      "translation": "There's a lot of risk.",
      "answer": "pick",
      "options": [
-      "Zamisli!",
       "Ima mnogo rizika.",
-      "Una je izabrala planine."
+      "Svoj posao radim dobro.",
+      "Zamisli da imamo veliku terasu."
      ]
     },
     {
@@ -1638,8 +1635,8 @@
       "He's the only heir."
      ],
      "distractors": [
-      "there's",
-      "go"
+      "sea",
+      "in"
      ]
     },
     {
@@ -1665,8 +1662,8 @@
       "I'd put everything into a house."
      ],
      "distractors": [
-      "can't",
-      "see"
+      "carry",
+      "ours"
      ]
     },
     {
@@ -1775,8 +1772,8 @@
       "This flat is a good investment."
      ],
      "distractors": [
-      "do",
-      "wait"
+      "afraid",
+      "carry"
      ]
     },
     {
@@ -1802,8 +1799,8 @@
       "We're going to a charity concert."
      ],
      "distractors": [
-      "and",
-      "choose"
+      "didn't",
+      "mustn't"
      ]
     },
     {
@@ -1829,8 +1826,8 @@
       "What's the cause?"
      ],
      "distractors": [
-      "all",
-      "who"
+      "did",
+      "on"
      ]
     },
     {
@@ -2012,16 +2009,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Da li bi promenio posao?",
-     "translation": "Would you change jobs?",
-     "options": [
-      "Možda, promenio sam juče.",
-      "Ja sam platio.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Maybe, for more money.",
+     "accepted": [
       "Možda, za više novca."
      ],
-     "correct": 2
+     "distractors": [
+      "piješ",
+      "milion"
+     ]
     },
     {
      "id": "e3",
@@ -2074,9 +2071,9 @@
      "translation": "That's a big risk.",
      "answer": "pick",
      "options": [
-      "Zamisli!",
-      "Kiša je prestala.",
-      "To je veliki rizik."
+      "To je veliki rizik.",
+      "Zamisli da imamo veliku terasu.",
+      "Zamisli da sutra ne radiš."
      ]
     },
     {
@@ -2095,9 +2092,9 @@
      "translation": "I'm afraid of risk.",
      "answer": "pick",
      "options": [
-      "Bojim se rizika.",
-      "Šta bi uradio da izgubiš posao?",
-      "Zamisli!"
+      "Kupio bih kuću na moru.",
+      "Nije bogat, ali je srećan.",
+      "Bojim se rizika."
      ]
     },
     {

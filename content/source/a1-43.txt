@@ -83,10 +83,10 @@ zoran: Hvala! Hoćete li domaću kafu? = Thanks! Would you like a Serbian coffee
 you: Može, hvala. = Yes, please.
 mira: Budi kao kod kuće, Alberto! = Make yourself at home, Alberto!
 
-qe: What does Alberto bring for Mira? -> Flowers | Chocolate | Wine
-qe: What does Alberto ask at the door? -> Shall he take his shoes off | What time dinner is | Where the toilet is, please
-say mira: Dobro došli! = Welcome! -> Dobar dan! Ovo je za Vas. | Dobro došli! | Ovo je za tebe, tetka.
-say zoran: Hoćete li kafu? = Would you like a coffee? -> Može, hvala. | Bolje, hvala. | Kafa je.
+qs: Šta je za Miru? -> Cveće | Čokolada | Vino @3
+qe: *Da se izujem?* What does Alberto ask at the door? -> Shall he take his shoes off | What time dinner is | Where the toilet is
+s tiles: Dobar dan! Ovo je za Vas. = Hello! This is for you.
+s listen: Može, hvala. = Sure, thanks.
 q: You give a present to Mira: -> Ovo je za Vas. | Ovo je za tebe. | Ovo je Vas.
 match: tetka = aunt; teča = uncle; poklon = present; cveće = flowers; papuče = slippers
 
@@ -170,7 +170,7 @@ roleplay: Your turn: at Mira and Zoran's door
 + Može, volim domaću kafu. -> end
 - Hoćete li kafu? :: Answer his question: *Može, hvala*.
 
-say una: Šta je za tetku? = What's for my aunt? -> Cveće i čokoladu. | Cveće i čokolada je. | Za Vas.
+s type: Cveće i čokoladu. = Flowers and chocolate.
 s type: Ovo je za Vas, teča. = This is for you, uncle.
 s tiles: Izvolite, sedite. Kafa stiže. = Please, sit down. The coffee is coming.
 s listen: Uđite, deco! = Come in, kids!

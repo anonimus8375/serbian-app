@@ -93,6 +93,14 @@
   "ostavio": {
    "en": "left (man)"
   },
+  "ostaviti": {
+   "en": "to leave (something)",
+   "vocab": "ostaviti"
+  },
+  "telefona": {
+   "en": "(of the) phone: broj telefona = phone number",
+   "vocab": "telefon"
+  },
   "signal": {
    "en": "signal",
    "vocab": "signal"
@@ -360,68 +368,64 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why can't Alberto hear Luka?",
-     "optionsLang": "en",
+     "question": "*Gde je Luka?*",
+     "optionsLang": "sr",
      "options": [
-      "He's on the train",
-      "He's at work",
-      "He's at the seaside"
+      "Na moru",
+      "Na poslu",
+      "U vozu"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Luka: *U vozu sam, prekida se veza…*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What will Luka leave?",
-     "optionsLang": "en",
+     "question": "*Šta će Luka ostaviti?*",
+     "optionsLang": "sr",
      "options": [
-      "A bag with his things",
-      "A letter on the table",
-      "A voice message"
+      "Torbu",
+      "Broj telefona",
+      "Glasovnu poruku"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Luka: *Važi! I prazna mi je baterija. Ostaviću ti glasovnu poruku.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Je l' to pekara?",
-     "translation": "Is that the bakery?",
-     "options": [
-      "Ne, izvinite, pogrešan broj.",
-      "Ne, izvinite, broj je.",
-      "Pekara je."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Ne, izvinite, pogrešan broj.",
+     "translation": "No, sorry, wrong number.",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Čuješ li me?",
-     "translation": "Can you hear me?",
-     "options": [
-      "Čujem li.",
-      "Ne čujem te dobro!",
-      "Ne čuješ me dobro!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I can't hear you well!",
+     "accepted": [
+      "Ne čujem te dobro!"
      ],
-     "correct": 1
+     "distractors": [
+      "putujete",
+      "pričam"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
      "type": "choice",
-     "question": "Calling Stefan:",
+     "question": "You see Stefan across the street: “Hi, Stefan!”",
      "optionsLang": "sr",
      "options": [
-      "Stefane!",
-      "Stefanu!",
-      "Stefan!"
+      "Zdravo, Stefan!",
+      "Zdravo, Stefanu!",
+      "Zdravo, Stefane!"
      ],
-     "correct": 0
+     "correct": 2
     },
     {
      "id": "e7",
@@ -489,9 +493,9 @@
      "translation": "Granny, how are you?",
      "answer": "pick",
      "options": [
-      "Halo, mama? Ne čujem te!",
-      "Čuješ li me?",
-      "Baba, kako si?"
+      "Pozovi me posle posla.",
+      "Baba, kako si?",
+      "Stefane, dođi!"
      ]
     },
     {
@@ -529,8 +533,8 @@
       "Son, come to lunch!"
      ],
      "distractors": [
-      "hi",
-      "leave"
+      "good",
+      "hear"
      ]
     },
     {
@@ -618,9 +622,9 @@
      "translation": "Sorry, wrong number.",
      "answer": "pick",
      "options": [
-      "Zvao sam te, nisi se javio.",
+      "Čuješ li me?",
       "Izvinite, pogrešan broj.",
-      "Možete li da me pozovete sutra?"
+      "Sad te čujem."
      ]
     },
     {
@@ -643,8 +647,8 @@
       "You have a missed call from Mum."
      ],
      "distractors": [
-      "didn't",
-      "work"
+      "up",
+      "at"
      ]
     },
     {
@@ -741,9 +745,9 @@
      "translation": "The line keeps cutting out.",
      "answer": "pick",
      "options": [
-      "Ne čujem ništa!",
-      "Prekida se veza.",
-      "Pozovi me kad možeš."
+      "Ostaviću ti glasovnu poruku.",
+      "Ostavi mi poruku posle signala.",
+      "Prekida se veza."
      ]
     },
     {
@@ -766,8 +770,8 @@
       "The line is bad, I'll call later."
      ],
      "distractors": [
-      "didn't",
-      "don't"
+      "how",
+      "three"
      ]
     },
     {
@@ -864,8 +868,8 @@
      "answer": "pick",
      "options": [
       "Zvao sam te, nisi se javio.",
-      "Nemoj da zoveš, pošalji poruku.",
-      "Ostavi mi poruku."
+      "Zovem zbog stana.",
+      "Prazna mi je baterija, zvaću te."
      ]
     },
     {
@@ -888,8 +892,8 @@
       "Let me know when you arrive."
      ],
      "distractors": [
-      "times",
-      "nenad"
+      "didn't",
+      "later"
      ]
     },
     {
@@ -987,9 +991,9 @@
      "translation": "My battery's dead.",
      "answer": "pick",
      "options": [
-      "Ostavio sam telefon kod kuće.",
       "Prazna mi je baterija.",
-      "Hvala, gospođo, doviđenja."
+      "Prekida se veza.",
+      "Nemoj da zoveš posle deset."
      ]
     },
     {
@@ -1012,8 +1016,8 @@
       "Where's the charger? The battery's dead!"
      ],
      "distractors": [
-      "number",
-      "five"
+      "una",
+      "what's"
      ]
     },
     {
@@ -1111,9 +1115,9 @@
      "translation": "Can you call me tomorrow?",
      "answer": "pick",
      "options": [
+      "Prazna mi je baterija.",
       "Možete li da me pozovete sutra?",
-      "Molim Vas da me pozovete.",
-      "Pozovi me."
+      "Gde je punjač? Baterija je prazna!"
      ]
     },
     {
@@ -1136,8 +1140,8 @@
       "Thank you, madam, goodbye."
      ],
      "distractors": [
-      "keys",
-      "know"
+      "who's",
+      "where"
      ]
     },
     {
@@ -1212,9 +1216,9 @@
      "translation": "I'll leave you a voice message.",
      "answer": "pick",
      "options": [
-      "Ostaviću ključeve kod Vesne.",
-      "Ostaviću ti glasovnu poruku.",
-      "Zovem te zbog sutra."
+      "Nenade, telefon!",
+      "Ostavio sam telefon kod kuće.",
+      "Ostaviću ti glasovnu poruku."
      ]
     },
     {
@@ -1233,9 +1237,9 @@
      "translation": "Leave me a message after the tone.",
      "answer": "pick",
      "options": [
-      "Prekida se veza.",
-      "Glasovna poruka od Luke!",
-      "Ostavi mi poruku posle signala."
+      "Ćao, brate!",
+      "Ostavi mi poruku posle signala.",
+      "Imaš propušten poziv od mame."
      ]
     },
     {
@@ -1254,9 +1258,9 @@
      "translation": "Don't call, send a message.",
      "answer": "pick",
      "options": [
-      "Zovem zbog stana.",
-      "Ostavio sam telefon kod kuće.",
-      "Nemoj da zoveš, pošalji poruku."
+      "Nemoj da zoveš, pošalji poruku.",
+      "Imaš propušten poziv od mame.",
+      "Mama, gde si?"
      ]
     },
     {
@@ -1275,9 +1279,9 @@
      "translation": "A present from Mum!",
      "answer": "pick",
      "options": [
-      "Glasovna poruka od Luke!",
-      "Možete li da me pozovete sutra?",
-      "Poklon od mame!"
+      "Poklon od mame!",
+      "Pozovi me.",
+      "Hvala, gospođo, doviđenja."
      ]
     },
     {
@@ -1296,8 +1300,8 @@
      "translation": "Can you call me after five?",
      "answer": "pick",
      "options": [
-      "Prazna mi je baterija, zvaću te.",
       "Možete li da me pozovete posle pet?",
+      "Zvao sam te, nisi se javio.",
       "Ćao, brate!"
      ]
     },
@@ -1317,7 +1321,7 @@
      "translation": "I'm sitting on the train, I arrive at six.",
      "answer": "pick",
      "options": [
-      "Mama, gde si?",
+      "Prazna mi je baterija, zvaću te.",
       "Sedim u vozu, stižem u šest.",
       "Sine, dođi na ručak!"
      ]
@@ -1338,9 +1342,9 @@
      "translation": "Who left a jacket?",
      "answer": "pick",
      "options": [
-      "Zovem zbog stana.",
-      "Ko je ostavio jaknu?",
-      "Ne čujem te dobro."
+      "Veza je odlična sad.",
+      "Halo? Ko je?",
+      "Ko je ostavio jaknu?"
      ]
     }
    ]
@@ -1388,8 +1392,8 @@
       "I have no signal in the lift."
      ],
      "distractors": [
-      "sorry",
-      "arrive"
+      "let",
+      "great"
      ]
     },
     {
@@ -1415,8 +1419,8 @@
       "Why did you hang up?"
      ],
      "distractors": [
-      "is",
-      "now"
+      "are",
+      "where's"
      ]
     },
     {
@@ -1442,8 +1446,8 @@
       "I left a message on the answering machine."
      ],
      "distractors": [
-      "luka",
-      "leave"
+      "have",
+      "bad"
      ]
     },
     {
@@ -1547,8 +1551,8 @@
       "I need a SIM card."
      ],
      "distractors": [
-      "anything",
-      "son"
+      "up",
+      "granny"
      ]
     },
     {
@@ -1574,8 +1578,8 @@
       "I have to top up my mobile."
      ],
      "distractors": [
-      "lunch",
-      "tone"
+      "after",
+      "the"
      ]
     },
     {
@@ -1601,8 +1605,8 @@
       "What's the dialling code for Serbia?"
      ],
      "distractors": [
-      "luka",
-      "train"
+      "please",
+      "great"
      ]
     },
     {
@@ -1784,16 +1788,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Halo, sine!",
-     "translation": "Hello, son!",
-     "options": [
-      "Sine je.",
-      "Dobar dan! Kako ste?",
-      "Dobar dan! Kako si sine?"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Hello! How are you? (polite)",
+     "accepted": [
+      "Dobar dan! Kako ste?"
      ],
-     "correct": 1
+     "distractors": [
+      "zovem",
+      "oprosti"
+     ]
     },
     {
      "id": "e3",
@@ -1846,9 +1850,9 @@
      "translation": "The line is great now.",
      "answer": "pick",
      "options": [
-      "Mama, gde si?",
-      "Hvala, gospođo, doviđenja.",
-      "Veza je odlična sad."
+      "Veza je odlična sad.",
+      "Ne čujem te dobro!",
+      "Poklon od mame!"
      ]
     },
     {
@@ -1867,9 +1871,9 @@
      "translation": "Hi, bro, what's up?",
      "answer": "pick",
      "options": [
-      "Ćao, brate, šta ima?",
       "Čuješ li me?",
-      "Izvinite, ko zove?"
+      "Ćao, brate, šta ima?",
+      "Prazna mi je baterija."
      ]
     },
     {

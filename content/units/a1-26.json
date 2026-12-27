@@ -303,55 +303,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Does Alberto like the Italian film?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto voli?*",
+     "optionsLang": "sr",
      "options": [
-      "Yes",
-      "No",
-      "He doesn't know it"
+      "Filmove",
+      "Vino",
+      "Koncerte"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Alberto: *Može! Volim koncerte!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto prefer, beer or wine?",
-     "optionsLang": "en",
+     "question": "*Ko najviše voli vino?*",
+     "optionsLang": "sr",
      "options": [
-      "Neither",
-      "Wine",
-      "Beer"
+      "Alberto",
+      "Marko",
+      "Una"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Una: *Ja najviše volim vino.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Sviđa ti se ovaj film?",
-     "translation": "Do you like this film?",
-     "options": [
-      "Ne sviđa mi se.",
-      "Sviđaju mi se.",
-      "Ne sviđaju mi se."
+     "type": "fill",
+     "text": "Ne ___ mi se.",
+     "translation": "I don't like it.",
+     "accepted": [
+      "sviđa"
      ],
-     "correct": 0
+     "options": [
+      "sviđa",
+      "sviđaju"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Volim koncerte!",
-     "translation": "I love concerts!",
-     "options": [
-      "Ni meni.",
-      "Sviđa ti se.",
-      "I ja!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "I ja!",
+     "translation": "Me too.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -432,9 +428,9 @@
      "translation": "Una likes wine.",
      "answer": "pick",
      "options": [
-      "Volite li kafu?",
       "Una voli vino.",
-      "Mrzim ponedeljak."
+      "Sviđaju mi se tvoji prijatelji.",
+      "Ukus je odličan!"
      ]
     },
     {
@@ -457,8 +453,8 @@
       "Do you like coffee?"
      ],
      "distractors": [
-      "i'm",
-      "belgrade"
+      "mondays",
+      "don't"
      ]
     },
     {
@@ -555,9 +551,9 @@
      "translation": "I like your friends.",
      "answer": "pick",
      "options": [
-      "Sviđaju mi se tvoji prijatelji.",
-      "Filmovi su super.",
-      "Volimo planinu."
+      "Sviđa mi se Beograd.",
+      "Šta radimo sutra?",
+      "Sviđaju mi se tvoji prijatelji."
      ]
     },
     {
@@ -610,8 +606,8 @@
       "Do you like my flat?"
      ],
      "distractors": [
-      "too",
-      "close"
+      "how",
+      "things"
      ]
     },
     {
@@ -694,9 +690,9 @@
      "translation": "I hate Mondays.",
      "answer": "pick",
      "options": [
-      "Sviđaju mi se tvoji prijatelji.",
-      "Una voli vino.",
-      "Mrzim ponedeljak."
+      "Mrzim ponedeljak.",
+      "Volim muziku.",
+      "Uopšte ne volim čaj."
      ]
     },
     {
@@ -719,8 +715,8 @@
       "Marko hates the gym."
      ],
      "distractors": [
-      "–",
-      "ana"
+      "weekend",
+      "most"
      ]
     },
     {
@@ -817,9 +813,9 @@
      "translation": "I prefer tea to coffee.",
      "answer": "pick",
      "options": [
-      "Više volim čaj nego kafu.",
-      "Volim filmove.",
-      "Volimo Beograd!"
+      "Šta ti se najviše sviđa?",
+      "Ne volim čaj.",
+      "Više volim čaj nego kafu."
      ]
     },
     {
@@ -857,8 +853,8 @@
       "What do you prefer?"
      ],
      "distractors": [
-      "tea",
-      "late"
+      "films",
+      "when"
      ]
     },
     {
@@ -951,16 +947,16 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Volite li Srbiju?",
-     "translation": "Do you love Serbia?",
-     "options": [
-      "Volim!",
-      "Voli.",
-      "Volite!"
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Volite li Srbiju?",
+     "accepted": [
+      "Do you love Serbia?"
      ],
-     "correct": 0
+     "distractors": [
+      "café",
+      "great"
+     ]
     },
     {
      "id": "e5",
@@ -970,9 +966,9 @@
      "translation": "Do you like coffee?",
      "answer": "pick",
      "options": [
-      "Sviđaju mi se tvoji prijatelji.",
-      "Volite li kafu?",
-      "Sviđa li ti se?"
+      "Večeras sam kod kuće.",
+      "Sviđaju ti se moji prijatelji?",
+      "Volite li kafu?"
      ]
     },
     {
@@ -995,8 +991,8 @@
       "How do you like Belgrade?"
      ],
      "distractors": [
-      "tonight",
-      "ćevapi"
+      "shall",
+      "my"
      ]
     },
     {
@@ -1080,16 +1076,12 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Ne volim ponedeljak.",
-     "translation": "I don't like Mondays.",
-     "options": [
-      "Ni ja!",
-      "Ni meni se.",
-      "I ja!"
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Me neither!",
+     "accepted": [
+      "Ni ja!"
      ],
-     "correct": 0,
      "note": "After *volim*: *I ja / Ni ja*. After *sviđa mi se*: *I meni / Ni meni*."
     },
     {
@@ -1100,9 +1092,9 @@
      "translation": "I like beer! – Me too!",
      "answer": "pick",
      "options": [
+      "Mrzim ovaj film.",
       "Volim pivo! – I ja!",
-      "Ne sviđa mi se uopšte.",
-      "Volite li kafu?"
+      "Marko mrzi teretanu."
      ]
     },
     {
@@ -1199,8 +1191,8 @@
       "I love the sea."
      ],
      "distractors": [
-      "tea",
-      "coffee"
+      "films",
+      "do"
      ]
     },
     {
@@ -1211,9 +1203,9 @@
      "translation": "The sea or the mountains?",
      "answer": "pick",
      "options": [
-      "Sviđa mi se ovaj grad.",
       "More ili planina?",
-      "Kako ti se sviđa Beograd?"
+      "Sviđa ti se Srbija? Volim Srbiju!",
+      "Volim Beograd, ali više volim Italiju."
      ]
     },
     {
@@ -1244,8 +1236,8 @@
       "Do you like Serbia? I love Serbia!"
      ],
      "distractors": [
-      "marko",
-      "taste"
+      "i'm",
+      "apples"
      ]
     },
     {
@@ -1256,9 +1248,9 @@
      "translation": "Una loves Italy.",
      "answer": "pick",
      "options": [
-      "Una voli Italiju.",
       "Večeras sam kod kuće.",
-      "Volite li kafu?"
+      "Mrzim ovaj film.",
+      "Una voli Italiju."
      ]
     },
     {
@@ -1295,9 +1287,9 @@
      "translation": "What do you like in Belgrade?",
      "answer": "pick",
      "options": [
-      "Ne sviđa mi se uopšte.",
-      "Uopšte ne volim čaj.",
-      "Šta ti se sviđa u Beogradu?"
+      "Volimo planinu.",
+      "Šta ti se sviđa u Beogradu?",
+      "Mrzi pivo? Ne, voli!"
      ]
     },
     {
@@ -1340,9 +1332,9 @@
      "translation": "The films are great.",
      "answer": "pick",
      "options": [
-      "Ne volim čaj.",
       "Filmovi su super.",
-      "Više volim pivo nego vino."
+      "Ne sviđa mi se uopšte.",
+      "Ni meni se ne sviđa."
      ]
     },
     {
@@ -1371,9 +1363,9 @@
      "translation": "What are we doing on Saturday?",
      "answer": "pick",
      "options": [
-      "Volim pivo! – I ja!",
-      "Volim srpski.",
-      "Šta radimo u subotu?"
+      "Volimo planinu.",
+      "Šta radimo u subotu?",
+      "Mrzim ponedeljak."
      ]
     },
     {
@@ -1404,7 +1396,7 @@
       "We love the mountains."
      ],
      "distractors": [
-      "ćevapi",
+      "my",
       "far"
      ]
     },
@@ -1416,9 +1408,9 @@
      "translation": "We love Belgrade!",
      "answer": "pick",
      "options": [
-      "Volimo Beograd!",
-      "Volim filmove.",
-      "Mrzim ovaj film."
+      "Una voli Italiju.",
+      "Sviđaju mi se ćevapi.",
+      "Volimo Beograd!"
      ]
     }
    ]
@@ -1513,16 +1505,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Šta voliš više, more ili planinu?",
-     "translation": "What do you prefer, the sea or the mountains?",
-     "options": [
-      "Volim više.",
-      "Više volim more.",
-      "More je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I prefer the sea.",
+     "accepted": [
+      "Više volim more."
      ],
-     "correct": 1
+     "distractors": [
+      "piće",
+      "kuva"
+     ]
     },
     {
      "id": "e3",
@@ -1575,9 +1567,9 @@
      "translation": "The taste is excellent!",
      "answer": "pick",
      "options": [
-      "Šta ti se sviđa?",
-      "Ukus je odličan!",
-      "Sviđa mi se Beograd."
+      "Sviđaju mi se tvoji prijatelji.",
+      "Sviđa mi se Beograd.",
+      "Ukus je odličan!"
      ]
     },
     {
@@ -1610,9 +1602,9 @@
      "translation": "The café is close.",
      "answer": "pick",
      "options": [
-      "Volim Italiju i Srbiju.",
-      "Volimo planinu.",
-      "Kafić je blizu."
+      "Šta radimo u subotu?",
+      "Kafić je blizu.",
+      "Una voli Italiju."
      ]
     }
    ]

@@ -136,6 +136,10 @@
   "niš": {
    "en": "Niš (city in the south)"
   },
+  "pekaru": {
+   "en": "bakery (as object)",
+   "vocab": "pekara"
+  },
   "zalutati": {
    "en": "to get lost",
    "vocab": "zalutati"
@@ -389,68 +393,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What can Alberto see on the left?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto vidi sa leve strane?*",
+     "optionsLang": "sr",
      "options": [
-      "A bakery",
-      "The bridge",
-      "A church"
+      "Most",
+      "Crkvu",
+      "Pekaru"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Vidim neku crkvu sa leve strane i park preko puta.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is Marko's building?",
-     "optionsLang": "en",
+     "question": "*Gde je Markova zgrada?*",
+     "optionsLang": "sr",
      "options": [
-      "Behind the park",
-      "At the start of the street",
-      "Number seven, on the corner"
+      "Iza parka",
+      "Preko puta crkve",
+      "Na uglu, broj sedam"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Marko: *Skreni u prvu ulicu desno. Naša zgrada je broj sedam, na uglu.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Marko come down?",
-     "optionsLang": "en",
+     "question": "*Šta ne radi?*",
+     "optionsLang": "sr",
      "options": [
-      "The lift is broken",
-      "The intercom is broken",
-      "Alberto has the cake"
+      "Auto",
+      "Interfon",
+      "Lift"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Vidim zgradu! Ali interfon ne radi.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Šta vidiš?",
-     "translation": "What can you see?",
-     "options": [
-      "Vidim neka crkva sa leve strane.",
-      "Sećam se, bio sam jako nervozan!",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I can see a church on the left.",
+     "accepted": [
       "Vidim neku crkvu sa leve strane."
      ],
-     "correct": 2
+     "distractors": [
+      "parfem",
+      "četrdeset"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Pozvoni na interfon.",
-     "translation": "Ring the intercom.",
-     "options": [
-      "Interfon ne radim!",
-      "Svi osim Stefana.",
-      "Interfon ne radi!"
+     "type": "fill",
+     "text": "Interfon ne ___!",
+     "translation": "The intercom doesn't work!",
+     "accepted": [
+      "radi"
      ],
-     "correct": 2
+     "options": [
+      "radi",
+      "radim"
+     ]
     },
     {
      "id": "e7",
@@ -518,9 +525,9 @@
      "translation": "We got lost in the centre.",
      "answer": "pick",
      "options": [
-      "Izvinite, gde je ova adresa?",
-      "Pozvoni dva puta.",
-      "Izgubili smo se u centru."
+      "Izgubili smo se u centru.",
+      "Interfon je kod vrata.",
+      "Idi na drugu stranu."
      ]
     },
     {
@@ -543,8 +550,8 @@
       "Look on the map where we are."
      ],
      "distractors": [
-      "second",
-      "left"
+      "we're",
+      "as"
      ]
     },
     {
@@ -642,9 +649,9 @@
      "translation": "There's some bakery on the corner.",
      "answer": "pick",
      "options": [
-      "Leti svi idu na more.",
+      "Vidim neku crkvu sa leve strane.",
       "Ima neka pekara na uglu.",
-      "Tražim ovu adresu."
+      "Marko i Ana su bili u Nišu prošle godine."
      ]
     },
     {
@@ -667,8 +674,8 @@
       "Behind the church there's a little street."
      ],
      "distractors": [
-      "close",
-      "till"
+      "bakery",
+      "going"
      ]
     },
     {
@@ -766,9 +773,9 @@
      "translation": "Could you say that again, please?",
      "answer": "pick",
      "options": [
+      "Okreni se!",
       "Možete li da ponovite, molim Vas?",
-      "Šetali smo u parku.",
-      "Čekam te kod parka."
+      "Koliko još ima?"
      ]
     },
     {
@@ -791,8 +798,8 @@
       "Excuse me, do you know where number seven is?"
      ],
      "distractors": [
-      "who",
-      "year"
+      "am",
+      "guided"
      ]
     },
     {
@@ -890,9 +897,9 @@
      "translation": "Our flat's in the middle of the street.",
      "answer": "pick",
      "options": [
+      "Hoće li kauč da uđe?",
       "Naš stan je u sredini ulice.",
-      "Lift je pokvaren, idi peške.",
-      "Ulaz je sa leve strane."
+      "Ne mogu da nađem ulaz."
      ]
     },
     {
@@ -915,8 +922,8 @@
       "Cross to the other side of the street."
      ],
      "distractors": [
-      "excuse",
-      "we're"
+      "much",
+      "guided"
      ]
     },
     {
@@ -1013,9 +1020,9 @@
      "translation": "It's warmer in the south.",
      "answer": "pick",
      "options": [
+      "Čekam neku poruku od Une.",
       "Na jugu je toplije.",
-      "Interfon je kod vrata.",
-      "Kako se zove ova ulica?"
+      "Čekam te kod parka."
      ]
     },
     {
@@ -1038,8 +1045,8 @@
       "It's cold in the north of Italy in winter."
      ],
      "distractors": [
-      "rang",
-      "there"
+      "know",
+      "left"
      ]
     },
     {
@@ -1136,9 +1143,9 @@
      "translation": "I'm waiting for you by the entrance.",
      "answer": "pick",
      "options": [
-      "Spavali smo do podne.",
+      "Okreni se!",
       "Čekam te kod ulaza.",
-      "Vidim neku crkvu sa leve strane."
+      "Sve smo nosili peške."
      ]
     },
     {
@@ -1161,8 +1168,8 @@
       "The intercom's broken, call me on my phone."
      ],
      "distractors": [
-      "all",
-      "where's"
+      "message",
+      "went"
      ]
     },
     {
@@ -1237,9 +1244,9 @@
      "translation": "I can't see the church.",
      "answer": "pick",
      "options": [
-      "Vidi na mapi gde smo.",
-      "Ima neka pekara na uglu.",
-      "Ne vidim crkvu."
+      "Ne vidim crkvu.",
+      "Na severu Italije je hladno zimi.",
+      "Interfon je pokvaren, zovi me na telefon."
      ]
     },
     {
@@ -1258,9 +1265,9 @@
      "translation": "The intercom's by the door.",
      "answer": "pick",
      "options": [
-      "Čekam neku poruku od Une.",
       "Interfon je kod vrata.",
-      "Koliko još ima?"
+      "Selidba je bila naporna.",
+      "Na jugu je toplije."
      ]
     },
     {
@@ -1279,9 +1286,9 @@
      "translation": "The move was exhausting.",
      "answer": "pick",
      "options": [
+      "Da li me čujete?",
       "Selidba je bila naporna.",
-      "Koliko još ima?",
-      "Ko te je vodio?"
+      "Nedelja je bila naporna."
      ]
     },
     {
@@ -1300,9 +1307,9 @@
      "translation": "After the move we slept all day.",
      "answer": "pick",
      "options": [
+      "Posle selidbe smo spavali ceo dan.",
       "Vidi na mapi gde smo.",
-      "Sve smo nosili peške.",
-      "Posle selidbe smo spavali ceo dan."
+      "Marko me je vodio do ulaza."
      ]
     },
     {
@@ -1321,9 +1328,9 @@
      "translation": "We carried boxes all day.",
      "answer": "pick",
      "options": [
-      "Ova adresa nije dobra.",
-      "Dan selidbe je bio užasan.",
-      "Nosili smo kutije ceo dan."
+      "Nosili smo kutije ceo dan.",
+      "Izvinite, da li znate gde je broj sedam?",
+      "Šetali smo u parku."
      ]
     },
     {
@@ -1350,9 +1357,9 @@
      "translation": "There's a little park on the corner.",
      "answer": "pick",
      "options": [
-      "Čekam te kod parka.",
       "Mali park je na uglu.",
-      "Niš je veliki grad."
+      "Marko me je vodio do ulaza.",
+      "Izgubio sam se."
      ]
     },
     {
@@ -1371,9 +1378,9 @@
      "translation": "My phone's broken.",
      "answer": "pick",
      "options": [
+      "Okreni se, vidiš li crkvu?",
       "Telefon mi je pokvaren.",
-      "Zgrada je na kraju ulice.",
-      "Kad stigneš, pozvoni na interfon."
+      "Marko i Ana su bili u Nišu prošle godine."
      ]
     },
     {
@@ -1392,9 +1399,9 @@
      "translation": "Ana's sitting in the middle.",
      "answer": "pick",
      "options": [
-      "Ima neka pekara na uglu.",
       "Ana sedi u sredini.",
-      "Spavali smo do podne."
+      "Idi pravo do kraja ulice.",
+      "Izgubio sam se."
      ]
     },
     {
@@ -1413,9 +1420,9 @@
      "translation": "Marko and Ana were in Niš last year.",
      "answer": "pick",
      "options": [
-      "Posle selidbe smo spavali ceo dan.",
+      "Imam drugu adresu.",
       "Marko i Ana su bili u Nišu prošle godine.",
-      "Nosili smo kutije na četvrti sprat."
+      "Ima neka pekara na uglu."
      ]
     },
     {
@@ -1434,9 +1441,9 @@
      "translation": "This address isn't right.",
      "answer": "pick",
      "options": [
-      "Izvinite, gde je ova adresa?",
       "Ova adresa nije dobra.",
-      "Interfon je kod vrata."
+      "Ulaz je kod parka.",
+      "Crkvu ćeš videti sa desne strane."
      ]
     },
     {
@@ -1463,9 +1470,9 @@
      "translation": "Marko was going into the flat when I arrived.",
      "answer": "pick",
      "options": [
-      "Marko je ulazio u stan kad sam stigao.",
-      "Mali park je na uglu.",
-      "Putokaz kaže: Novi Sad, pravo."
+      "Interfon je pokvaren, zovi me na telefon.",
+      "Pređi na drugu stranu ulice.",
+      "Marko je ulazio u stan kad sam stigao."
      ]
     },
     {
@@ -1485,8 +1492,8 @@
      "answer": "pick",
      "options": [
       "Okretali smo kauč pola sata.",
-      "Dan selidbe.",
-      "Ne vidim crkvu."
+      "Okreni se, vidiš li crkvu?",
+      "Ko te je vodio?"
      ]
     },
     {
@@ -1505,9 +1512,9 @@
      "translation": "The sofa won't go in.",
      "answer": "pick",
      "options": [
-      "Na telefonu mi piše da sam stigao.",
+      "Nikad nisam bio u Nišu.",
       "Kauč ne može da uđe.",
-      "Nosili smo kutije ceo dan."
+      "Leti svi idu na more."
      ]
     },
     {
@@ -1526,9 +1533,9 @@
      "translation": "Who guided you?",
      "answer": "pick",
      "options": [
-      "Idi na drugu stranu.",
-      "Ko te je vodio?",
-      "Crkvu ćeš videti sa desne strane."
+      "Sa desne strane je jedan park.",
+      "Pekara je na početku ulice.",
+      "Ko te je vodio?"
      ]
     },
     {
@@ -1547,9 +1554,9 @@
      "translation": "Can you hear me?",
      "answer": "pick",
      "options": [
-      "Interfon je pokvaren, zovi me na telefon.",
-      "Selidba je bila naporna.",
-      "Da li me čujete?"
+      "Ulaz je sa leve strane.",
+      "Da li me čujete?",
+      "Nosili smo kutije na četvrti sprat."
      ]
     },
     {
@@ -1576,9 +1583,9 @@
      "translation": "We slept till noon.",
      "answer": "pick",
      "options": [
-      "Dugo smo okretali sto.",
-      "Nedelja je bila naporna.",
-      "Spavali smo do podne."
+      "Pozvoni na interfon.",
+      "Spavali smo do podne.",
+      "Ne znam gde sam."
      ]
     },
     {
@@ -1597,9 +1604,9 @@
      "translation": "Let's go to the park.",
      "answer": "pick",
      "options": [
+      "Pekara je na početku ulice.",
       "Idemo do parka.",
-      "Niš je veliki grad.",
-      "Na jugu je toplije."
+      "Nedelja je bila naporna."
      ]
     },
     {
@@ -1618,9 +1625,9 @@
      "translation": "Go straight to the end.",
      "answer": "pick",
      "options": [
-      "Pošalji mi adresu.",
       "Idi pravo do kraja.",
-      "Na severu Italije je hladno zimi."
+      "Okreni se!",
+      "Kad stigneš, pozvoni na interfon."
      ]
     },
     {
@@ -1640,8 +1647,8 @@
      "answer": "pick",
      "options": [
       "Idi na drugu stranu.",
-      "Dok sam ulazio, zazvonio je telefon.",
-      "Na telefonu mi piše da sam stigao."
+      "Kafić je na uglu, preko puta.",
+      "Iza crkve je mala ulica."
      ]
     },
     {
@@ -1660,9 +1667,9 @@
      "translation": "I've never been to Niš.",
      "answer": "pick",
      "options": [
-      "Spavali smo do podne.",
       "Nikad nisam bio u Nišu.",
-      "Pređi na drugu stranu ulice."
+      "Ko te je vodio?",
+      "Ima neka pekara na uglu."
      ]
     },
     {
@@ -1681,9 +1688,9 @@
      "translation": "Did you sleep?",
      "answer": "pick",
      "options": [
+      "Nikad nisam bio u Nišu.",
       "Jeste li spavali?",
-      "Interfon je kod vrata.",
-      "Selidba je bila naporna."
+      "Novi Sad je na severu."
      ]
     },
     {
@@ -1702,9 +1709,9 @@
      "translation": "Novi Sad is in the north of Serbia.",
      "answer": "pick",
      "options": [
-      "Na severu Italije je hladno zimi.",
       "Na severu Srbije je Novi Sad.",
-      "Pozvoni dva puta."
+      "Iza crkve je mala ulica.",
+      "Sve smo nosili peške."
      ]
     },
     {
@@ -1760,8 +1767,8 @@
       "We got lost in the centre."
      ],
      "distractors": [
-      "awful",
-      "find"
+      "winter",
+      "sad"
      ]
     },
     {
@@ -1787,8 +1794,8 @@
       "This street is a dead end."
      ],
      "distractors": [
-      "noon",
-      "corner"
+      "entrance",
+      "how"
      ]
     },
     {
@@ -1814,8 +1821,8 @@
       "The table in the corner is free."
      ],
      "distractors": [
-      "never",
-      "send"
+      "welcome",
+      "side"
      ]
     },
     {
@@ -1915,8 +1922,8 @@
       "That's the right direction."
      ],
      "distractors": [
-      "me",
-      "sitting"
+      "bakery's",
+      "floor"
      ]
     },
     {
@@ -1942,8 +1949,8 @@
       "Follow the signs."
      ],
      "distractors": [
-      "start",
-      "let's"
+      "did",
+      "please"
      ]
     },
     {
@@ -1969,8 +1976,8 @@
       "My sense of direction is bad."
      ],
      "distractors": [
-      "excuse",
-      "left"
+      "from",
+      "till"
      ]
     },
     {
@@ -2125,16 +2132,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Kako si nas našao?",
-     "translation": "How did you find us?",
-     "options": [
-      "Čekam u redu, ima mnogo ljudi.",
-      "Izgubila sam se, ali Marko me je vodio.",
-      "Izgubio sam se, ali Marko me je vodio."
+     "type": "fill",
+     "text": "___ sam se, ali Marko me je vodio.",
+     "translation": "I got lost, but Marko guided me. (Alberto speaking)",
+     "accepted": [
+      "Izgubio"
      ],
-     "correct": 2
+     "options": [
+      "Izgubio",
+      "Izgubila"
+     ]
     },
     {
      "id": "e3",
@@ -2187,8 +2194,8 @@
      "translation": "The building's opposite the church.",
      "answer": "pick",
      "options": [
-      "Čujete li muziku?",
-      "Bar imate terasu!",
+      "Okretali smo kauč pola sata.",
+      "Nedelja je bila naporna.",
       "Zgrada je preko puta crkve."
      ]
     },
@@ -2208,9 +2215,9 @@
      "translation": "Send me the address.",
      "answer": "pick",
      "options": [
-      "Koliko još ima?",
       "Pošalji mi adresu.",
-      "Interfon je pokvaren, zovi me na telefon."
+      "Ima neka pekara na uglu.",
+      "Crkvu ćeš videti sa desne strane."
      ]
     },
     {
@@ -2294,82 +2301,79 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Why did moving day start badly?",
-    "optionsLang": "en",
+    "question": "*Šta je uradio vozač?*",
+    "optionsLang": "sr",
     "options": [
-     "It rained the whole morning",
-     "The driver was an hour late",
-     "The new flat wasn't ready"
+     "Kasnio je",
+     "Izgubio se",
+     "Zaboravio je kutije"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Marko: *Ujutru je došao kombi, ali vozač je kasnio sat vremena.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What was the problem with the sofa?",
-    "optionsLang": "en",
+    "question": "*Šta ne može da uđe u stan?*",
+    "optionsLang": "sr",
     "options": [
-     "It was too small for the new room",
-     "They forgot it in the old flat",
-     "It didn't want to go into the flat"
+     "Kauč",
+     "Krevet",
+     "Frižider"
     ],
-    "correct": 2
+    "correct": 0,
+    "note": "Marko: *A onda kauč. Kauč nije hteo da uđe u stan!*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Una say is good about the flat?",
-    "optionsLang": "en",
+    "question": "*Novi stan: šta je dobro?*",
+    "optionsLang": "sr",
     "options": [
-     "The lift",
-     "The terrace",
-     "The kitchen"
+     "Kuhinja",
+     "Lift",
+     "Terasa"
     ],
-    "correct": 1
+    "correct": 2,
+    "note": "Una: *Bar imate terasu!*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "ana",
-    "line": "Hoćete da čujete?",
-    "translation": "Do you want to hear?",
-    "options": [
-     "Bar imate terasu!",
-     "Hoćemo! Pričaj!",
-     "Hoćete! Pričaj!"
+    "type": "fill",
+    "text": "___! Pričaj!",
+    "translation": "We do! Tell us!",
+    "accepted": [
+     "Hoćemo"
     ],
-    "correct": 1
+    "options": [
+     "Hoćemo",
+     "Hoćete"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "marko",
-    "line": "Kauč nije hteo da uđe u stan!",
-    "translation": "The sofa didn't want to go into the flat!",
-    "options": [
-     "Sećam se! Pola sata smo ga okretali.",
-     "Sećam se! Pola sata smo ga okretali sutra.",
-     "Ujutru je došao kombi, ali vozač je kasnio sat vremena."
-    ],
-    "correct": 0
+    "type": "listen",
+    "text": "Sećam se! Pola sata smo ga okretali.",
+    "translation": "I remember! We were turning it for half an hour.",
+    "answer": "type"
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "ana",
-    "line": "Hvala na svemu!",
-    "translation": "Thanks for everything!",
-    "options": [
-     "Nije pokvaren, samo malo… drugačiji.",
-     "Nema na čemu! Selidba!",
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "You're welcome! Cheers!",
+    "accepted": [
      "Nema na čemu! Živeli!"
     ],
-    "correct": 2
+    "distractors": [
+     "patike",
+     "bude"
+    ]
    },
    {
     "id": "e8",
@@ -2413,9 +2417,9 @@
     "translation": "We carried boxes up to the fourth floor.",
     "answer": "pick",
     "options": [
+     "Leti svi idu na more.",
      "Nosili smo kutije na četvrti sprat.",
-     "Koliko još ima?",
-     "Pozvoni na interfon."
+     "Idi pravo do kraja."
     ]
    },
    {

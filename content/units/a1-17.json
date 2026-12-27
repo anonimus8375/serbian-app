@@ -378,58 +378,45 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How much is the water?",
-     "optionsLang": "en",
+     "question": "*Koliko košta voda?*",
+     "optionsLang": "sr",
      "options": [
-      "250 dinars",
-      "120 dinars",
-      "370 dinars"
+      "Dvesta pedeset dinara",
+      "Trista sedamdeset dinara",
+      "Sto dvadeset dinara"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Prodavačica: *Sto dvadeset dinara.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why doesn't Alberto buy the juice?",
-     "optionsLang": "en",
+     "question": "*Šta je skupo?*",
+     "optionsLang": "sr",
      "options": [
-      "He doesn't like juice",
-      "There's none",
-      "It's expensive"
+      "Sok",
+      "Voda",
+      "Kafa"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Skupo je! Može voda i jedna kafa?*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Koliko košta? Sto dvadeset dinara.",
-     "translation": "How much? 120 dinars.",
-     "options": [
-      "Izvolite.",
-      "Skupo je, hvala.",
-      "Može."
-     ],
-     "correct": 0,
-     "alsoCorrect": [
-      2
-     ]
+     "type": "listen",
+     "text": "Koliko košta? Sto dvadeset dinara.",
+     "translation": "How much is it? A hundred and twenty dinars.",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Imate li sitno?",
-     "translation": "Do you have change?",
-     "options": [
-      "Nemam, izvinite.",
-      "Nema problema.",
-      "Imam hiljadu."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Nemam, izvinite.",
+     "translation": "I don't, sorry.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -543,8 +530,8 @@
      "translation": "Two hundred dinars.",
      "answer": "pick",
      "options": [
-      "Devetsto dinara.",
-      "Imate li sitno? Nemam.",
+      "Petsto dinara.",
+      "Osamsto devedeset dinara.",
       "Dvesta dinara."
      ]
     },
@@ -564,9 +551,9 @@
      "translation": "Four hundred and twenty.",
      "answer": "pick",
      "options": [
-      "Koliko košta voda?",
-      "Beograd nije skup.",
-      "Četiristo dvadeset."
+      "Dvesta dinara.",
+      "Četiristo dvadeset.",
+      "Četiristo pedeset dinara."
      ]
     },
     {
@@ -667,9 +654,9 @@
      "translation": "Five thousand dinars.",
      "answer": "pick",
      "options": [
-      "To je skup telefon.",
-      "Pet hiljada dinara.",
-      "Imam samo hiljadu dinara."
+      "To je pet evra.",
+      "Limunada je dobra.",
+      "Pet hiljada dinara."
      ]
     },
     {
@@ -719,7 +706,7 @@
      ],
      "distractors": [
       "in",
-      "don't"
+      "only"
      ]
     },
     {
@@ -808,8 +795,8 @@
      "answer": "pick",
      "options": [
       "Koliko koštaju?",
-      "Dvesta dinara.",
-      "Limunada je dobra."
+      "Koliko košta? Sto dvadeset dinara.",
+      "Kafa nije skupa."
      ]
     },
     {
@@ -861,8 +848,8 @@
       "That's three hundred dinars."
      ],
      "distractors": [
-      "nine",
-      "price"
+      "don't",
+      "not"
      ]
     },
     {
@@ -945,9 +932,9 @@
      "translation": "It's not expensive.",
      "answer": "pick",
      "options": [
-      "Hiljadu petsto.",
-      "Nije skupo.",
-      "Kafa nije skupa."
+      "Beograd nije skup.",
+      "Kafa nije skupa.",
+      "Nije skupo."
      ]
     },
     {
@@ -1087,9 +1074,9 @@
      "translation": "A hundred dinars.",
      "answer": "pick",
      "options": [
-      "Stan košta petsto evra.",
       "Sto dinara.",
-      "Nemam pare."
+      "Stan košta petsto evra.",
+      "Dvesta trideset."
      ]
     },
     {
@@ -1142,7 +1129,7 @@
       "I don't have money."
      ],
      "distractors": [
-      "good",
+      "price",
       "do"
      ]
     },
@@ -1207,9 +1194,9 @@
      "translation": "Four hundred and fifty dinars.",
      "answer": "pick",
      "options": [
-      "Pivo je jeftino.",
-      "Četiristo pedeset dinara.",
-      "Dvesta trideset."
+      "Trista pedeset dinara.",
+      "Stan je skup.",
+      "Četiristo pedeset dinara."
      ]
     },
     {
@@ -1228,9 +1215,9 @@
      "translation": "One thousand five hundred.",
      "answer": "pick",
      "options": [
-      "Osamsto devedeset dinara.",
-      "Hiljadu petsto.",
-      "Stan košta petsto evra."
+      "Nije skupo.",
+      "Trista pedeset dinara.",
+      "Hiljadu petsto."
      ]
     },
     {
@@ -1249,9 +1236,9 @@
      "translation": "Six hundred and forty.",
      "answer": "pick",
      "options": [
-      "Pare, pare, pare!",
       "Šeststo četrdeset.",
-      "Izvolite, hiljadu."
+      "Četiristo dvadeset.",
+      "Dvesta trideset."
      ]
     },
     {
@@ -1271,7 +1258,7 @@
      "answer": "pick",
      "options": [
       "Četiristo pedeset dinara.",
-      "Sto dinara.",
+      "Nemam novac, izvinite.",
       "Trista dvadeset pet."
      ]
     },
@@ -1331,9 +1318,9 @@
      "translation": "The money is in the flat.",
      "answer": "pick",
      "options": [
-      "Šeststo četrdeset.",
       "Novac je u stanu.",
-      "Hiljadu petsto."
+      "Kafa je dobra i nije skupa.",
+      "Pare, pare, pare!"
      ]
     },
     {
@@ -1402,8 +1389,8 @@
       "Zero, one, two, three!"
      ],
      "distractors": [
-      "cheap",
-      "euros"
+      "water",
+      "thousand"
      ]
     },
     {
@@ -1429,8 +1416,8 @@
       "Do you have change? This banknote is big."
      ],
      "distractors": [
-      "three",
-      "are"
+      "a",
+      "five"
      ]
     },
     {
@@ -1563,16 +1550,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Koliko košta stan?",
-     "translation": "How much is the flat?",
-     "options": [
-      "Petsto evro.",
-      "Petsto evra.",
-      "Pet evro."
+     "type": "fill",
+     "text": "Petsto ___.",
+     "translation": "Five hundred euros.",
+     "accepted": [
+      "evra"
      ],
-     "correct": 1
+     "options": [
+      "evro",
+      "evra"
+     ]
     },
     {
      "id": "e3",
@@ -1624,9 +1611,9 @@
      "translation": "Money, money, money!",
      "answer": "pick",
      "options": [
+      "Sto dinara.",
       "Pare, pare, pare!",
-      "Kafa košta dvesta dinara.",
-      "To je trista dinara."
+      "Samo voda, hvala."
      ]
     },
     {
@@ -1645,9 +1632,9 @@
      "translation": "Just water, thanks.",
      "answer": "pick",
      "options": [
-      "Dvesta dinara.",
       "Samo voda, hvala.",
-      "Stan je skup."
+      "Sedamsto pedeset dinara.",
+      "Koliko košta? Sto dvadeset dinara."
      ]
     },
     {

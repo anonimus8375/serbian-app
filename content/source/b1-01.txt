@@ -63,6 +63,9 @@ lekove = medicines (as object)
 završim = (that) I finish
 kupuje = (he, she) buys
 
+## forms
+platila ~ platiti = paid (woman)
+
 ## english
 aspect = vid
 imperfective = nesvršeni
@@ -116,10 +119,10 @@ you: Nisam… Plaćao sam, ali sajt nije radio. = No… I was paying, but the we
 una: Klasika. A Marka? Jesi li ga pozvao za subotu? = Classic. And Marko? Did you invite him for Saturday?
 you: Jesam! Dolazi u osam. = I did! He's coming at eight.
 
-qe: What did Alberto buy? -> A book for Nenad | A present for Una | Nothing
-qe: Did he pay the bill? -> No, the website didn't work | Yes, he paid it on the website | No, Una had already paid
-say una: Jesi li kupio nešto? = Did you buy anything? -> Jesam, kupio sam knjigu. | Jesam, kupovao sam knjigu. | Predivno je, mirno!
-say una: Jesi li pročitao knjigu? = Did you finish the book? -> Jesam, pročitao sam je! | Jesam, čitao sam je! | Plava je lepša.
+qs: Šta je Alberto kupio Nenadu? -> Knjigu | Šal | Vino @4
+qs: Zašto Alberto nije platio račun? -> Sajt nije radio | Nije imao para | Una ga je već platila @8
+fill: Jesam, ___ sam knjigu. = I did, I bought a book. -> kupio | kupovao
+s listen: Jesam, pročitao sam je! = I did, I finished reading it!
 aspect: Ceo dan sam ___ poklone. = I was buying presents all day. -> *kupovao | kupio :: “All day”: the process. *Kupovao*.
 match: kupovati = to buy (impf.); kupiti = to buy (pf.); čitati = to read (impf.); pročitati = to read through (pf.); platiti = to pay (pf.)
 
@@ -219,7 +222,7 @@ roleplay: Your turn: tell Una about Saturday
 + Pozvao sam ga! -> end
 - Zvao sam ga. :: “Invite” (done): *pozvao*.
 
-say tara: Jesi li pročitao moju knjigu? = Did you read my book? -> Čitam je, još nisam završio. | Čitam je, još nisam završila. | Prvi je bolji.
+fill: Čitam je, još nisam ___. = I'm reading it, I haven't finished yet. (Alberto speaking) -> završio | završila
 s type: Otvorio sam vrata. = I opened the door.
 s tiles: Uzimam tri kafe dnevno. = I have three coffees a day.
 s listen: Ko otvara prodavnicu ujutru? = Who opens the shop in the morning?
@@ -320,6 +323,7 @@ s listen: Ko je otvorio prozor? = Who opened the window?
 s pick: Pročitao sam tvoju poruku. = I read your message.
 s listen: Hoću da pročitam celu knjigu. = I want to read the whole book.
 s pick: Račun za struju je visok. = The electricity bill is high.
+s tiles-en: Una je napisala poruku. = Una wrote a message.
 
 ## extra Again and again
 ponavljanje = repetition [n n] | Ponavljanje je najbolji način da naučiš jezik. = Repetition is the best way to learn a language. | naučiš ~ naučiti = (that) you learn

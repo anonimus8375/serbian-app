@@ -479,41 +479,43 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why can't they go into the building?",
-     "optionsLang": "en",
+     "question": "*Zašto je zgrada zatvorena?*",
+     "optionsLang": "sr",
      "options": [
-      "It's private, no visitors",
-      "It's been turned into a bank",
-      "It's being renovated"
+      "Zbog rata",
+      "Zbog renoviranja",
+      "Zbog gužve"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Nenad: *Ne, piše: \"Zatvoreno zbog renoviranja\". Već pet godina!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What happened to the old library?",
-     "optionsLang": "en",
+     "question": "*Kad je srušena stara biblioteka?*",
+     "optionsLang": "sr",
      "options": [
-      "It was destroyed in the war",
-      "It moved",
-      "It's closed on Mondays"
+      "Pre pet godina",
+      "Prošle godine",
+      "U ratu"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Nenad: *Tamo gore. Srušena je u ratu, i sve knjige su nestale u požaru.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Zašto ne idemo u muzej?",
-     "translation": "Why aren't we going to the museum?",
-     "options": [
-      "Kod nas se ljubi dva puta.",
-      "Zatvoren je zbog renoviranja.",
-      "Zatvorena je zbog renoviranja."
+     "type": "fill",
+     "text": "___ je zbog renoviranja.",
+     "translation": "The museum is closed for renovation.",
+     "accepted": [
+      "Zatvoren"
      ],
-     "correct": 1
+     "options": [
+      "Zatvoren",
+      "Zatvorena"
+     ]
     },
     {
      "id": "e5",
@@ -608,28 +610,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's in the house where Nenad lived as a student?",
-     "optionsLang": "en",
+     "question": "*Šta je sad u kući broj sedam?*",
+     "optionsLang": "sr",
      "options": [
-      "A restaurant",
-      "A library",
-      "A bank"
+      "Banka",
+      "Biblioteka",
+      "Restoran"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Nenad: *Jesam! U kući broj sedam. Sad je tu banka.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Gde si ti rođen?",
-     "translation": "Where were you born?",
-     "options": [
-      "Kod nas se ljubi dva puta.",
-      "Rođen sam u Italiji.",
-      "Rođena sam u Italiji."
+     "type": "fill",
+     "text": "___ sam u Italiji.",
+     "translation": "I was born in Italy. (Alberto speaking)",
+     "accepted": [
+      "Rođen"
      ],
-     "correct": 1
+     "options": [
+      "Rođena",
+      "Rođen"
+     ]
     },
     {
      "id": "e4",

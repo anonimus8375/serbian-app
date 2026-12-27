@@ -32,6 +32,10 @@ od mame = from Mum
 pozovete = (that) you call (polite)
 ostavio = left (man)
 
+## forms
+ostaviti ~ ostaviti = to leave (something)
+telefona ~ telefon = (of the) phone: broj telefona = phone number
+
 ## english
 wrong number = pogrešan broj
 i can't hear you well = ne čujem te dobro
@@ -86,11 +90,11 @@ you: Zvaću te kasnije, može? = I'll call you later, OK?
 luka: Važi! I prazna mi je baterija. Ostaviću ti glasovnu poruku. = OK! And my battery's dead. I'll leave you a voice message.
 you: Dobro, brate. Čujemo se! = OK, bro. Speak soon!
 
-qe: Why can't Alberto hear Luka? -> He's on the train | He's at the seaside | He's at work
-qe: What will Luka leave? -> A voice message | A letter on the table | A bag with his things
-say prodavacica: Je l' to pekara? = Is that the bakery? -> Ne, izvinite, pogrešan broj. | Ne, izvinite, broj je. | Pekara je.
-say luka: Čuješ li me? = Can you hear me? -> Ne čujem te dobro! | Ne čuješ me dobro! | Čujem li.
-q: Calling Stefan: -> Stefane! | Stefan! | Stefanu!
+qs: Gde je Luka? -> U vozu | Na moru | Na poslu @6
+qs: Šta će Luka ostaviti? -> Glasovnu poruku | Torbu | Broj telefona @8
+s listen: Ne, izvinite, pogrešan broj. = No, sorry, wrong number.
+s tiles: Ne čujem te dobro! = I can't hear you well!
+q: You see Stefan across the street: “Hi, Stefan!” -> Zdravo, Stefane! | Zdravo, Stefan! | Zdravo, Stefanu!
 match: pogrešan broj = wrong number; baterija = battery; veza = connection; glasovna poruka = voice message; propušten poziv = missed call
 
 ## lesson Calling someone by name [parts]
@@ -184,7 +188,7 @@ roleplay: Your turn: a bad call with Luka
 + Ćao, čujemo se! -> end
 - Brat, ćao! :: Calling him: *brate*.
 
-say lidija: Halo, sine! = Hello, son! -> Dobar dan! Kako ste? | Dobar dan! Kako si sine? | Sine je.
+s tiles: Dobar dan! Kako ste? = Hello! How are you? (polite)
 s type: Zovem te zbog sutra. = I'm calling you about tomorrow.
 s tiles: Nemoj da zoveš posle deset. = Don't call after ten.
 s listen: Vesna je zvala tri puta. = Vesna called three times.

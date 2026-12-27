@@ -347,20 +347,21 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What time is dinner?",
-     "optionsLang": "en",
+     "question": "*U koliko sati je večera?*",
+     "optionsLang": "sr",
      "options": [
-      "6:15",
-      "7:30",
-      "8:30"
+      "U pola devet",
+      "U šest i petnaest",
+      "U pola osam"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Alberto: *U pola osam.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What time is it when Alberto says they're late?",
+     "question": "*Pet do sedam. Kasnimo!* What time is it?",
      "optionsLang": "en",
      "options": [
       "6:55",
@@ -372,30 +373,26 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Koliko je sati?",
-     "translation": "What time is it?",
-     "options": [
-      "Šest sata.",
-      "Sat je šest.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's six fifteen now.",
+     "accepted": [
       "Sad je šest i petnaest."
      ],
-     "correct": 2
+     "distractors": [
+      "paradajz",
+      "bez"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "U koliko sati je večera?",
-     "translation": "What time is dinner?",
-     "options": [
-      "Večera je osam i pola.",
-      "Pola osam sati.",
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "At half past seven.",
+     "accepted": [
       "U pola osam."
-     ],
-     "correct": 2
+     ]
     },
     {
      "id": "e6",
@@ -476,9 +473,9 @@
      "translation": "It's ten o'clock now.",
      "answer": "pick",
      "options": [
+      "Radim do pet.",
       "Zašto kasnite?",
-      "Sad je deset sati.",
-      "Devet i deset."
+      "Sad je deset sati."
      ]
     },
     {
@@ -621,9 +618,9 @@
      "translation": "Four twenty.",
      "answer": "pick",
      "options": [
-      "U podne.",
-      "Četiri i dvadeset.",
-      "Imamo dvadeset minuta."
+      "U koliko sati?",
+      "U pet.",
+      "Četiri i dvadeset."
      ]
     },
     {
@@ -661,8 +658,8 @@
       "I'm five minutes late."
      ],
      "distractors": [
-      "what",
-      "slow"
+      "it's",
+      "watch"
      ]
     },
     {
@@ -719,7 +716,7 @@
      "id": "e1",
      "reviewed": true,
      "type": "choice",
-     "question": "“Pola osam” is:",
+     "question": "*Pola osam* What time is it?",
      "optionsLang": "en",
      "options": [
       "8:00",
@@ -733,7 +730,7 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "“Pola dva” is:",
+     "question": "*Pola dva* What time is it?",
      "optionsLang": "en",
      "options": [
       "12:30",
@@ -773,9 +770,9 @@
      "translation": "It's half past one now.",
      "answer": "pick",
      "options": [
-      "Pet do sedam.",
-      "Uvek žurim.",
-      "Sad je pola dva."
+      "Radim od devet do pet.",
+      "Sad je pola dva.",
+      "Spavam u ponoć."
      ]
     },
     {
@@ -812,8 +809,8 @@
       "Half an hour."
      ],
      "distractors": [
-      "nine",
-      "midnight"
+      "noon",
+      "five"
      ]
     },
     {
@@ -866,9 +863,9 @@
      "translation": "Ten to six.",
      "answer": "pick",
      "options": [
-      "Ponoć je.",
-      "Deset do šest.",
-      "Kasnimo! Hajde!"
+      "Uvek žurim.",
+      "Sad je podne.",
+      "Deset do šest."
      ]
     },
     {
@@ -918,8 +915,8 @@
       "Five to seven."
      ],
      "distractors": [
-      "twenty",
-      "six"
+      "nine",
+      "ten"
      ]
     },
     {
@@ -1003,9 +1000,9 @@
      "translation": "At five.",
      "answer": "pick",
      "options": [
-      "Od devet do pet.",
+      "Pet do dvanaest.",
       "U pet.",
-      "Šest i petnaest."
+      "Rano je."
      ]
     },
     {
@@ -1042,7 +1039,7 @@
       "I work until five."
      ],
      "distractors": [
-      "have",
+      "i'm",
       "in"
      ]
     },
@@ -1127,8 +1124,8 @@
      "answer": "pick",
      "options": [
       "Kasno je.",
-      "Sad je pola sedam.",
-      "Ana uvek kasni."
+      "U pola osam.",
+      "Otprilike u pet."
      ]
     },
     {
@@ -1241,7 +1238,7 @@
       "Ana is in a hurry."
      ],
      "distractors": [
-      "minutes",
+      "nine",
       "do"
      ]
     },
@@ -1253,8 +1250,8 @@
      "translation": "I go to sleep at midnight.",
      "answer": "pick",
      "options": [
-      "Četvrt do tri.",
       "Spavam u ponoć.",
+      "Večera je u pola osam.",
       "Moj sat kasni."
      ]
     },
@@ -1275,8 +1272,8 @@
      "answer": "pick",
      "options": [
       "Zašto kasnite?",
-      "Koliko je sati sad?",
-      "Četvrt do osam."
+      "Ponoć je.",
+      "Pola sata."
      ]
     },
     {
@@ -1331,7 +1328,7 @@
       "Just a second, please."
      ],
      "distractors": [
-      "half",
+      "we",
       "in"
      ]
     },
@@ -1359,7 +1356,7 @@
      ],
      "distractors": [
       "twelve",
-      "my"
+      "he's"
      ]
     },
     {
@@ -1519,16 +1516,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Kasnite!",
-     "translation": "You're late!",
-     "options": [
-      "Rano je, žurim.",
-      "Izvinite, kasnimo pet minuta.",
-      "Ja sam Alberto, novi komšija."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Sorry, we're five minutes late.",
+     "accepted": [
+      "Izvinite, kasnimo pet minuta."
      ],
-     "correct": 1
+     "distractors": [
+      "drug",
+      "mlađi"
+     ]
     },
     {
      "id": "e3",
@@ -1580,9 +1577,9 @@
      "translation": "My watch is slow.",
      "answer": "pick",
      "options": [
-      "Imamo dvadeset minuta.",
-      "Sad je jedan sat.",
-      "Moj sat kasni."
+      "Pola jedanaest.",
+      "Moj sat kasni.",
+      "Imamo dvadeset minuta."
      ]
     },
     {

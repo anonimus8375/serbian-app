@@ -468,68 +468,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto say he might have become?",
-     "optionsLang": "en",
+     "question": "*Šta bi Alberto bio u Italiji?*",
+     "optionsLang": "sr",
      "options": [
-      "A lawyer",
-      "A pilot",
-      "A chef"
+      "Pilot",
+      "Vatrogasac",
+      "Kuvar"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *U Italiji. Možda bih postao kuvar.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why was Alberto still at the party where he met Una?",
-     "optionsLang": "en",
+     "question": "*Zašto je Alberto ostao na žurci?*",
+     "optionsLang": "sr",
      "options": [
-      "Marko asked him to stay",
-      "He'd missed his bus",
-      "He was working there"
+      "Zakasnio je na autobus",
+      "Marko ga je zamolio",
+      "Radio je tamo"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Znaš šta je smešno? Da nisam zakasnio na autobus, ne bih ostao na toj žurci.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What does he regret?",
-     "optionsLang": "en",
+     "question": "*Kaješ li se, Alberto?*",
+     "optionsLang": "sr",
      "options": [
-      "Leaving Italy so early",
-      "Not having more money",
-      "Not coming earlier"
+      "Da, što nisam došao ranije.",
+      "Da, što sam došao.",
+      "Ne, ni zbog čega."
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Samo zbog jedne stvari: da sam znao, došao bih ranije.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Zašto nisi došao na žurku?",
+     "type": "listen",
+     "text": "Zašto nisi došao na žurku?",
      "translation": "Why didn't you come to the party?",
-     "options": [
-      "Neko koga ne poznajem.",
-      "Ako sam znao, doći ću!",
-      "Da sam znao, došao bih!"
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Da li da prihvatim posao?",
-     "translation": "Should I accept the job?",
-     "options": [
-      "Da sam na tvom mestu, prihvatim bih.",
-      "Da sam na tvom mestu, prihvatio bih.",
-      "Mislim da su to makaze."
+     "type": "fill",
+     "text": "Da sam na tvom mestu, ___ bih.",
+     "translation": "If I were you, I'd accept.",
+     "accepted": [
+      "prihvatio"
      ],
-     "correct": 1
+     "options": [
+      "prihvatio",
+      "prihvatim"
+     ]
     },
     {
      "id": "e7",
@@ -613,9 +610,9 @@
      "translation": "If we'd set off earlier, we'd have avoided the traffic.",
      "answer": "pick",
      "options": [
-      "Da imam vremena, putovao bih više.",
       "Da smo krenuli ranije, izbegli bismo gužvu.",
-      "Da sam znao, došao bih."
+      "Može i drukčije.",
+      "Kod nas se to kaže drukčije."
      ]
     },
     {
@@ -638,8 +635,8 @@
       "If I hadn't been tired, I would have gone out."
      ],
      "distractors": [
-      "serbian",
-      "lawyer's"
+      "same",
+      "happened"
      ]
     },
     {
@@ -743,9 +740,9 @@
      "translation": "If I were you, I'd tell her the truth.",
      "answer": "pick",
      "options": [
-      "Da je nasledio kuću, ne bi plaćao kiriju.",
-      "Da mogu ponovo, sve bih uradio isto.",
-      "Da sam na tvom mestu, rekao bih joj istinu."
+      "Da sam na tvom mestu, rekao bih joj istinu.",
+      "Šta bi bilo da se nismo sreli?",
+      "Da smo krenuli ranije, izbegli bismo gužvu."
      ]
     },
     {
@@ -768,8 +765,8 @@
       "If I knew the answer, I'd tell you."
      ],
      "distractors": [
-      "singer's",
-      "have"
+      "or",
+      "imagination"
      ]
     },
     {
@@ -871,9 +868,9 @@
      "translation": "If we'd bought that flat, we'd be rich now.",
      "answer": "pick",
      "options": [
-      "Da sam ostao, sad bih bio pilot.",
-      "Da smo kupili taj stan, sad bismo bili bogati.",
-      "Da si me pozvala, pomogao bih ti."
+      "Da sam znao, došao bih.",
+      "Da imam vremena, putovao bih.",
+      "Da smo kupili taj stan, sad bismo bili bogati."
      ]
     },
     {
@@ -896,8 +893,8 @@
       "If he'd inherited a house, he wouldn't be paying rent."
      ],
      "distractors": [
-      "tired",
-      "maid"
+      "you",
+      "we'll"
      ]
     },
     {
@@ -1000,9 +997,9 @@
      "translation": "The dentist told me: fewer sweets!",
      "answer": "pick",
      "options": [
-      "Da je učila, sad bi bila advokat.",
-      "Na ostrvu nema auta.",
-      "Zubar mi je rekao: manje slatkiša!"
+      "Zubar mi je rekao: manje slatkiša!",
+      "Da sam znao, došao bih.",
+      "Danas bih to uradio drukčije."
      ]
     },
     {
@@ -1025,8 +1022,8 @@
       "Miloš thinks he's a singer."
      ],
      "distractors": [
-      "but",
-      "woke"
+      "coincidence",
+      "there's"
      ]
     },
     {
@@ -1128,8 +1125,8 @@
      "answer": "pick",
      "options": [
       "Kaješ li se što si došao?",
-      "Probudio sam se u pet.",
-      "Naš komšija je pevač."
+      "Da sam na tvom mestu, rekao bih joj istinu.",
+      "Nasledio sam babin sat."
      ]
     },
     {
@@ -1152,8 +1149,8 @@
       "Today I'd do it differently."
      ],
      "distractors": [
-      "tell",
-      "pilot"
+      "up",
+      "expensive"
      ]
     },
     {
@@ -1256,9 +1253,9 @@
      "translation": "You saved my life!",
      "answer": "pick",
      "options": [
-      "Da sam znao, došao bih.",
+      "Da smo krenuli ranije, izbegli bismo gužvu.",
       "Spasila si mi život!",
-      "Šta bi uradio da izgubiš posao?"
+      "Kakva slučajnost!"
      ]
     },
     {
@@ -1281,8 +1278,8 @@
       "If it hadn't been for you, I'd have missed the plane."
      ],
      "distractors": [
-      "out",
-      "in"
+      "our",
+      "there'll"
      ]
     },
     {
@@ -1362,9 +1359,9 @@
      "translation": "Stefan avoided the meeting.",
      "answer": "pick",
      "options": [
-      "Stefan je izbegao sastanak.",
-      "Zubar mi je rekao: manje slatkiša!",
-      "Da je nasledio kuću, ne bi plaćao kiriju."
+      "Šta bi bilo da nisam došao?",
+      "Da nisam naučio srpski, ne bih razumeo babu.",
+      "Stefan je izbegao sastanak."
      ]
     },
     {
@@ -1384,8 +1381,8 @@
      "answer": "pick",
      "options": [
       "Brod polazi u deset.",
-      "Kajem se što nisam učio.",
-      "Stefan je izbegao sastanak."
+      "Spasila si mi život!",
+      "Zubar radi do pet."
      ]
     },
     {
@@ -1404,8 +1401,8 @@
      "translation": "Our lawyer's good but expensive.",
      "answer": "pick",
      "options": [
-      "Da sam milioner, kupio bih ostrvo.",
-      "Bila bih srećna da dođeš.",
+      "Pisac je izmislio celu priču.",
+      "Da nije padala kiša, uzeli bismo čamac.",
       "Naš advokat je dobar, ali skup."
      ]
     },
@@ -1425,8 +1422,8 @@
      "translation": "Grandad has a little boat on the Danube.",
      "answer": "pick",
      "options": [
-      "Da nisam bio umoran, izašao bih.",
-      "Da je učila, sad bi bila advokat.",
+      "Mašta je lepa, ali račun je račun.",
+      "Probaj drugde, tamo je jeftinije.",
       "Deda ima mali čamac na Dunavu."
      ]
     },
@@ -1446,9 +1443,9 @@
      "translation": "You made that up, admit it!",
      "answer": "pick",
      "options": [
-      "Ne kajem se ni zbog čega.",
+      "Da sam milioner, ne bih radio petkom.",
       "Izmislio si to, priznaj!",
-      "Da znam odgovor, rekao bih ti."
+      "Da sam znao, došao bih."
      ]
     },
     {
@@ -1489,9 +1486,9 @@
      "translation": "This painter lives in our neighbourhood.",
      "answer": "pick",
      "options": [
+      "Da sam ostao, sad bih bio pilot.",
       "Ovaj slikar živi u našem kraju.",
-      "Da si me pozvala, pomogao bih ti.",
-      "Požuri, u suprotnom ćemo zakasniti."
+      "Plati račun, u suprotnom nema struje."
      ]
     },
     {
@@ -1511,8 +1508,8 @@
      "answer": "pick",
      "options": [
       "Probaj drugde, tamo je jeftinije.",
-      "Deca imaju veliku maštu.",
-      "Zubar radi do pet."
+      "Da si me pozvala, pomogao bih ti.",
+      "Mašta je lepa, ali račun je račun."
      ]
     },
     {
@@ -1531,8 +1528,8 @@
      "translation": "Miloš woke up the whole building.",
      "answer": "pick",
      "options": [
-      "Moj deda je bio slikar.",
-      "Stefan je izbegao sastanak.",
+      "Spasila si mi život!",
+      "Brod polazi u deset.",
       "Miloš je probudio celu zgradu."
      ]
     },
@@ -1552,9 +1549,9 @@
      "translation": "What are you doing on that bed?",
      "answer": "pick",
      "options": [
-      "Šta radiš na tom krevetu?",
-      "Deca imaju veliku maštu.",
-      "Probaj drugde, tamo je jeftinije."
+      "Da si me pozvala, pomogao bih ti.",
+      "Da sam na tvom mestu, rekao bih joj istinu.",
+      "Šta radiš na tom krevetu?"
      ]
     },
     {
@@ -1564,6 +1561,20 @@
      "text": "Naš komšija je pevač.",
      "translation": "Our neighbour's a singer.",
      "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Bio bih slikar ili kuvar.",
+     "accepted": [
+      "I'd be a painter or a cook."
+     ],
+     "distractors": [
+      "woke",
+      "all"
+     ]
     }
    ]
   },
@@ -1610,8 +1621,8 @@
       "Remorse doesn't help."
      ],
      "distractors": [
-      "go",
-      "her"
+      "time",
+      "avoided"
      ]
     },
     {
@@ -1637,8 +1648,8 @@
       "I realised my mistake too late."
      ],
      "distractors": [
-      "of",
-      "children"
+      "avoided",
+      "fewer"
      ]
     },
     {
@@ -1664,8 +1675,8 @@
       "What's stopping you?"
      ],
      "distractors": [
-      "job",
-      "hurry"
+      "happened",
+      "traffic"
      ]
     },
     {
@@ -1765,8 +1776,8 @@
       "It was a fateful night."
      ],
      "distractors": [
-      "life",
-      "would"
+      "missed",
+      "again"
      ]
     },
     {
@@ -1792,8 +1803,8 @@
       "I've never gambled."
      ],
      "distractors": [
-      "island",
-      "dentist"
+      "at",
+      "the"
      ]
     },
     {
@@ -1819,8 +1830,8 @@
       "He lost everything at the casino."
      ],
      "distractors": [
-      "to",
-      "painter"
+      "bill",
+      "till"
      ]
     },
     {
@@ -1988,9 +1999,9 @@
      "translation": "It isn't a coincidence, it's fate.",
      "answer": "pick",
      "options": [
-      "Bila bih srećna da dođeš.",
+      "Spasila si mi život!",
       "To nije slučajnost, to je sudbina.",
-      "Šta radiš na tom krevetu?"
+      "Izmislio si to, priznaj!"
      ]
     },
     {
@@ -2009,9 +2020,9 @@
      "translation": "Imagination's a fine thing, but a bill's a bill.",
      "answer": "pick",
      "options": [
-      "Deda ima mali čamac na Dunavu.",
+      "Naš advokat je dobar, ali skup.",
       "Mašta je lepa, ali račun je račun.",
-      "Da je učila, sad bi bila advokat."
+      "Miloš je probudio celu zgradu."
      ]
     },
     {
@@ -2030,9 +2041,9 @@
      "translation": "Pay the bill, otherwise there'll be no electricity.",
      "answer": "pick",
      "options": [
-      "U tom slučaju nemam pitanja.",
+      "Da imam vremena, putovao bih.",
       "Plati račun, u suprotnom nema struje.",
-      "Kao mali, hteo sam da budem vatrogasac."
+      "Bila bih srećna da dođeš."
      ]
     },
     {
@@ -2051,9 +2062,9 @@
      "translation": "It can be done differently too.",
      "answer": "pick",
      "options": [
-      "Miloš misli da je pevač.",
-      "Može i drukčije.",
-      "Šta bi bilo da nisam došao?"
+      "Da sam ostao, sad bih bio pilot.",
+      "Moj deda je bio slikar.",
+      "Može i drukčije."
      ]
     },
     {

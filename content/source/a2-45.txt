@@ -103,10 +103,10 @@ nenad: Kako? = How?
 you: U Beogradu svi voze brzo. U Italiji… isto! = In Belgrade everyone drives fast. In Italy… the same!
 nenad: Živeli, onda! Za Italiju i Srbiju! = Cheers, then! To Italy and Serbia!
 
-qe: How do Italians drink coffee, says Alberto? -> Quickly, at the bar | Slowly, for two hours | Only at home, after lunch
-qe: What's the same in both countries? -> Family and driving | Coffee and food | Nothing at all, he says
-say nenad: Šta je drugačije? = What's different? -> Kafa je potpuno drugačija. | Kafa je potpuno drugačiji. | Oko osam.
-say nenad: Vi ste slični nama! = You're similar to us! -> Mnogo slični! | Mnogo sličan! | Marko, naravno.
+qs: Kako se pije kafa u Italiji? -> Brzo, na šanku | Dva sata | Samo kod kuće @2
+qs: Šta je isto u Italiji i u Srbiji? -> Nedeljni ručak | Kafa | Ništa @6
+fill: Kafa je potpuno ___. = Coffee is completely different. -> drugačija | drugačiji
+fill: Mnogo ___! = Very similar! -> slični | sličan
 q: “That's the same as at home”: -> To je isto kao kod nas. | To je isti kao kod nas. | To je isto od nas.
 match: razlika = difference; običaj = custom; kultura = culture; drugačije = different (neuter); glasno = loudly, loud
 
@@ -200,7 +200,7 @@ roleplay: Your turn: compare Italy and Serbia with Nenad
 + Potpuno isto! -> end
 - Svi vozi brzo. :: *Svi voze*.
 
-say luka: Je l' Beograd kao Italija? = Is Belgrade like Italy? -> Malo sličan, malo drugačiji. | Malo slična, malo drugačija. | Sličan je je.
+s tiles: Malo sličan, malo drugačiji. = A bit similar, a bit different.
 s type: Velika je razlika između Beograda i sela. = There's a big difference between Belgrade and the village.
 s tiles: Kod nas se večera kasno. = Back home we have dinner late.
 s listen: To je naš običaj. = That's our custom.

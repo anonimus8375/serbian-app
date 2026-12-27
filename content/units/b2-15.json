@@ -483,68 +483,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Una want?",
-     "optionsLang": "en",
+     "question": "*Šta je Una našla?*",
+     "optionsLang": "sr",
      "options": [
-      "A dog",
-      "A hamster",
-      "A bigger flat"
+      "Veći stan",
+      "Štene",
+      "Mačku"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Una: *Našla sam štene! Pogledaj sliku.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's Alberto's first argument?",
-     "optionsLang": "en",
+     "question": "*Zašto bi pas bio usamljen?*",
+     "optionsLang": "sr",
      "options": [
-      "Dogs are expensive",
-      "Una's allergic",
-      "They work all day"
+      "Una se boji pasa",
+      "Stan je mali",
+      "Ceo dan rade"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Stvar je u tome što ceo dan radimo. Bio bi usamljen.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Which animal once bit Alberto?",
-     "optionsLang": "en",
+     "question": "*Ko je ujeo Alberta kad je bio mali?*",
+     "optionsLang": "sr",
      "options": [
-      "A dog",
-      "A hamster",
-      "A tortoise"
+      "Pas",
+      "Hrčak",
+      "Kornjača"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Sad ne ujeda. Kao mali… ujeo me je hrčak.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Pas nije skup!",
-     "translation": "A dog isn't expensive!",
-     "options": [
-      "Razumem tvoj stav, ali stan je mali.",
-      "Čini mi se da je bolje da iznajmljujemo.",
-      "Razumem tvoj stav, ali stan je mala."
+     "type": "fill",
+     "text": "Razumem tvoj stav, ali stan je ___.",
+     "translation": "I understand your position, but the flat is small.",
+     "accepted": [
+      "mali"
      ],
-     "correct": 0
+     "options": [
+      "mali",
+      "mala"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "I još nešto hoću da kažem…",
-     "translation": "And there's something else I want to say…",
-     "options": [
-      "Dozvoli da ja prvo završim.",
-      "Na kraju je sve bilo u redu.",
-      "Dozvoli da ja prvo završio."
+     "type": "fill",
+     "text": "Dozvoli da ja prvo ___.",
+     "translation": "Let me finish first.",
+     "accepted": [
+      "završim"
      ],
-     "correct": 0
+     "options": [
+      "završio",
+      "završim"
+     ]
     },
     {
      "id": "e7",

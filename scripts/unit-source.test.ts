@@ -71,6 +71,20 @@ describe('unit source compiler', () => {
     expect(ex[5]).toMatchObject({ type: 'roleplay', start: 'n1' });
   });
 
+  it('asks about a conversation in Serbian, and shows the line that proves the answer', () => {
+    const asked = compileUnit(src.replace('say ana:', 'qs: Kako si? -> Dobro | Noć @2\nsay ana:'), { ...ctx, names: { you: 'Alberto' } }).unit.lessons[0].exercises[1];
+    expect(asked).toMatchObject({ type: 'choice', question: '*Kako si?*', optionsLang: 'sr', note: 'Alberto: *Dobro sam.*' });
+    expect(asked.type === 'choice' && asked.options[asked.correct]).toBe('Dobro');
+    expect(() => compileUnit(src.replace('say ana:', 'qs: Kako si? -> Dobro | Noć @9\nsay ana:'), ctx)).toThrow(/line \d+/);
+  });
+
+  it('gives a form its hint without making it a word to learn', () => {
+    const { unit: u, vocab: v } = compileUnit(src.replace('## grammar', '## forms\ndobra ~ dobro = good (feminine)\n\n## grammar'), ctx);
+    expect(u.glossary.dobra).toMatchObject({ en: 'good (feminine)' });
+    expect(v.map((x) => x.id)).toEqual(['zdravo', 'dobro', 'noc']);
+    expect(u.lessons[0].exercises.flatMap((e) => (e.type === 'tiles' ? e.distractors : []))).not.toContain('dobra');
+  });
+
   it('refuses a hint that is only the name of a card', () => {
     expect(() => compileUnit(src.replace('grammar: g1', 'hint: g1'), ctx as never)).toThrow('write "grammar: g1"');
   });

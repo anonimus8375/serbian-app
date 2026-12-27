@@ -38,6 +38,10 @@ nove = new (feminine plural)
 sa ortacima = with my mates
 s = with (short form of sa: s posla, s fakulteta)
 
+## forms
+poklonili ~ pokloniti = gave as a present (they)
+kumom ~ kum = best man, godfather (after sa)
+
 ## english
 best man = kum
 godfather = kum
@@ -88,10 +92,10 @@ you: Ćao, momci! Ja sam Alberto. = Hi, guys! I'm Alberto.
 tara: Alberto je moj budući zet. A ja sam njegova buduća svastika! = Alberto is my future brother-in-law. And I'm his future sister-in-law!
 una: Tara! = Tara!
 
-qe: Who is Bora? -> Nenad's kum | A neighbour | Tara's friend
-qe: Who are the guys in the kitchen? -> Tara's mates from uni | Colleagues from work | Neighbours
-say una: Ko je to? = Who's that? -> To je tatin kum. | To je tatin kuma. | Kum je to tata.
-say tara: Ovo je moje društvo! = This is my group of friends! -> Ćao, momci! | Ćao, momak! | Društvo je.
+qs: Ko je čika Bora? -> Nenadov kum | Komšija odozdo | Tarin drug @2
+qs: Ko su momci u kuhinji? -> Tarini ortaci | Nove komšije | Kolege sa posla @6
+fill: To je tatin ___. = That's Dad's best man. -> kum | kuma
+fill: Ćao, ___! = Hi, guys! -> momci | momak
 q: “We have new neighbours”: -> Imamo nove komšije. | Imamo novi komšija. | Imamo nove komšiji.
 match: kum = best man, godfather; kuma = maid of honour; poznanik = acquaintance; ortak = mate; društvo = group of friends
 
@@ -173,7 +177,7 @@ roleplay: Your turn: Una shows you who's who
 + Ortak! -> end
 - Ja sam tvoja buduća svastika. :: That's Tara. You're her future *zet*.
 
-say una: Ko su momci u kuhinji? = Who are the guys in the kitchen? -> Tarini ortaci. | Tarin ortak su. | Ortaci je.
+s listen: Ko su momci u kuhinji? = Who are the guys in the kitchen?
 s type: Kum dolazi sa kumom. = The kum is coming with his wife.
 s tiles: Imam dva kolege i jednu koleginicu. = I have two colleagues and one woman colleague.
 s listen: Moje društvo ide na more. = My group of friends is going to the seaside.
@@ -230,8 +234,8 @@ you: Rado! = With pleasure!
 tara: Alberto, posle ćemo da sviramo gitaru sa ortacima! = Alberto, later we're playing the guitar with my mates!
 una: A ja ću sedeti sa mamom i Anom. = And I'll sit with Mum and Ana.
 
-qe: What did they give Tara? -> A ticket for a Partizan match | A new guitar for her band | A charger for her phone
-qe: Who does Nenad support? -> Red Star | Partizan | Nobody
-qe: Where does Alberto sit? -> With Nenad and his kum | In the kitchen, with Lidija | With Tara and her mates
-say tara: Hvala vam! = Thank you! -> Nema na čemu, srećan rođendan! | Nema na čemu, srećna rođendan! | Hvala vam!
-say nenad: Sedi sa mnom! = Sit with me! -> Rado! | Rado sam! | Srećan rođendan, Tara! Sve najbolje!
+qs: Šta su poklonili Tari? -> Kartu za utakmicu | Novu gitaru | Punjač @5
+qs: Ko voli Partizan? -> Tara | Nenad | Kum @7
+qs: Sa kim Alberto sedi za stolom? -> Sa Nenadom i kumom | Sa Unom i Anom | Sa Lukom i Anom @8
+fill: Nema na čemu, ___ rođendan! = You're welcome, happy birthday! -> srećan | srećna
+s listen: Sedi sa mnom! = Sit with me!

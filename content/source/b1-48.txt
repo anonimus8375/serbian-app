@@ -84,11 +84,11 @@ sluzbenica: A gde Vam je račun za taksu? Plaća se na šalteru pet. = And where
 you: Evo računa. I fotokopija pasoša, i lična karta, i obrazac! = Here's the receipt. And a photocopy of my passport, and an ID card, and the form!
 sluzbenica: Svaka čast! Dođite sutra po potvrdu. = Well done! Come back tomorrow for the certificate.
 
-qe: What does Alberto need the certificate for? -> His new job | His flat | His car
-qe: What's missing? -> The stamp | The photocopy | The fee
-qe: When will the certificate be ready? -> Tomorrow | Today | On Friday
-say vesna: Ko je poslednji? = Who's last? -> Ja sam. | Ja si. | Ispod mašine.
-say sluzbenica: Izvolite? = Yes? -> Potrebna mi je potvrda. | Potreban mi je potvrda. | Potvrda li.
+qs: Zašto Albertu treba potvrda? -> Zbog novog posla | Zbog stana | Zbog auta @5
+qs: Šta fali? -> Pečat | Fotokopija | Obrazac @8
+qs: Kad će potvrda biti gotova? -> Sutra | Danas | U petak @12
+s listen: Ko je poslednji? = Who's last?
+fill: ___ mi je potvrda. = I need a certificate. -> Potrebna | Potreban
 fill: ___ mi je pečat. = I need a stamp. -> Potreban | Potrebna | Potrebno
 grammar: potreban
 match: potvrda = certificate; zahtev = application; obrazac = form; pečat = stamp; opština = town hall
@@ -202,6 +202,7 @@ s listen: Od šaltera do šaltera, ceo dan. = From counter to counter, all day l
 s pick: MUP ne radi vikendom. = The MUP is closed at weekends.
 s tiles: Kad dobijate rešenje? = When do you get the decision?
 s listen: Ovde dobijate pečat. = You get the stamp here.
+s tiles-en: Sutra idemo u opštinu. = Tomorrow we're going to the town hall.
 
 ## extra Papers
 izvod iz matične knjige = extract from the register [n m] | Treba mi izvod iz matične knjige. = I need an extract from the register.

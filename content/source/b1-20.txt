@@ -87,8 +87,8 @@ prodavacica: Šrafciger? = A screwdriver?
 you: Da, šrafciger! I treba mi ona stvar koju koristiš za eksere. = Yes, a screwdriver! And I need that thing you use for nails.
 prodavacica: Čekić. Šta još? = A hammer. What else?
 
-say prodavacica: Izvolite? = Can I help you? -> Treba mi ona stvar koja služi za šrafove. | Treba mi ona stvar koji služi za šrafove. | Izgubio sam se, ali Marko me je vodio.
-say prodavacica: Šta još? = What else? -> Ona stvar koju koristiš za eksere. | Ona stvar koja koristiš za eksere. | Da bih stigao na posao.
+fill: Treba mi ona stvar ___ služi za šrafove. = I need that thing that's used for screws. -> koja | koji
+fill: Ona stvar ___ koristiš za eksere. = That thing you use for nails. -> koju | koja
 fill: Treba mi ona stvar ___ otvara flaše. = I need that thing that opens bottles. -> koja | koji | koju
 s pick: Čekić. Šta još? = A hammer. What else?
 match: šrafciger = screwdriver; čekić = hammer; služi = (it) is for; šrafove = screws (as object); koristiš = you use
@@ -101,8 +101,8 @@ you: Bušilicu imam. Ili bolje: Marko ima. = I've got a drill. Or rather: Marko 
 prodavacica: Evo, sve što Vam treba. = Here's everything you need.
 you: Hvala! Mnogo ste ljubazni. = Thanks! You're very kind.
 
-qe: What's Alberto fixing? -> A shelf that fell off the wall | A door that doesn't close any more | A bike with a broken wheel
-qe: What does the shop assistant suggest instead of glue? -> A drill and screws | A hammer and nails | A roll of strong tape
+qs: Šta se desilo u sobi? -> Pala je polica | Pala je slika | Pukla je čaša @1
+qs: Lepak nije dobar. Šta treba Albertu? -> Bušilica | Čekić | Polica @2
 s pick: Onda Vam treba bušilica, ne lepak. = Then you need a drill, not glue.
 s tiles-en: Evo, sve što Vam treba. = Here's everything you need.
 match: lepak = glue; makaze = scissors; alat = tools; jače = stronger; bušilica = drill
@@ -201,7 +201,7 @@ roleplay: Your turn: get what you need without the words
 + Hvala, mnogo ste ljubazni! -> end
 - Bušilica imam. :: Object: *bušilicu*.
 
-say ana: Ko je popravio policu? = Who fixed the shelf? -> Ja! Marko mi je dao bušilicu. | Ja! Marko mi je dao bušilica. | Mislim da su to makaze.
+fill: Ja! Marko mi je dao ___. = Me! Marko gave me the drill. -> bušilicu | bušilica
 s type: Gde je alat? = Where are the tools?
 s tiles: Treba mi alat da popravim policu. = I need tools to fix the shelf.
 s listen: Moj tata ima alat za sve. = My dad's got a tool for everything.

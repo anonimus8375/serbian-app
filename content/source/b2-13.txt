@@ -110,11 +110,11 @@ you: Od čokolade. Velika. = Chocolate. Big.
 una: Sad mi se jede nešto slatko! Gde su mi štikle? = Now I feel like something sweet! Where are my heels?
 you: Tamo, ispod jastuka. Ne pitaj zašto. = There, under the pillow. Don't ask why.
 
-qe: Why doesn't Una want to go out? -> She's sleepy | She's ill | She has work
-qe: What changes her mind? -> A chocolate cake | Marko's call | The red dress
-qe: What does Alberto feel like doing, unusually? -> Dancing | Cooking | Sleeping
-say una: Hoćeš li da gledamo film? = Do you want to watch a film? -> Ne, spava mi se. | Ne, spavam mi se. | Izgrađena je pre rata, valjda.
-say marko: Idemo na piće? = Shall we go for a drink? -> Ne ide mi se nigde večeras. | Ne idem mi se nigde večeras. | Izgrađena je pre rata, valjda.
+qs: Zašto Una neće na žurku? -> Spava joj se | Bolesna je | Ima posla @4
+qs: Zbog čega se Una predomislila? -> Zbog torte | Zbog haljine | Zbog Marka @11
+qs: Šta se Albertu radi prvi put u životu? -> Igra mu se | Kuva mu se | Spava mu se @5
+fill: Ne, ___ mi se. = I don't feel like sleeping. -> spava | spavam
+fill: Ne ___ mi se nigde večeras. = I don't feel like going anywhere tonight. -> ide | idem
 fill: Ne ___ mi se da kuvam. = I can't be bothered to cook. -> da | dam | daje
 grammar: ne-da-mi-se
 match: ćebe = blanket; jastuk = pillow; pidžama = pyjamas; haljina = dress; štikle = high heels; kokice = popcorn

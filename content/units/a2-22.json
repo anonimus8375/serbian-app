@@ -121,6 +121,14 @@
    "en": "lost (woman)",
    "vocab": "izgubiti"
   },
+  "kupiti": {
+   "en": "to buy",
+   "vocab": "kupiti"
+  },
+  "zaboravila": {
+   "en": "forgot, left behind (woman)",
+   "vocab": "zaboraviti"
+  },
   "ličan": {
    "en": "personal",
    "vocab": "lican"
@@ -437,55 +445,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What will Alberto buy Lidija?",
-     "optionsLang": "en",
+     "question": "*Šta će Alberto kupiti Lidiji?*",
+     "optionsLang": "sr",
      "options": [
-      "A charger",
-      "A book",
-      "A bag"
+      "Knjigu",
+      "Torbu",
+      "Punjač"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Kupiću joj torbu. A Tara?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Tara need a charger?",
-     "optionsLang": "en",
+     "question": "*Zašto Tari treba punjač?*",
+     "optionsLang": "sr",
      "options": [
-      "Una has borrowed hers",
-      "She lost hers again",
-      "Hers is old and broken"
+      "Opet ga je izgubila",
+      "Zaboravila ga je kod Ane",
+      "Dala ga je mami"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Una: *Tari treba punjač, opet ga je izgubila.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta da kupimo tati?",
-     "translation": "What shall we buy Dad?",
-     "options": [
-      "Knjigu, sviđa mu se istorija.",
-      "Knjiga mu.",
-      "Knjigu, sviđa joj se istorija."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "A book, he likes history.",
+     "accepted": [
+      "Knjigu, sviđa mu se istorija."
      ],
-     "correct": 0
+     "distractors": [
+      "sreća",
+      "ima"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Jesi li umoran?",
-     "translation": "Are you tired?",
-     "options": [
-      "Malo, dosadno sam.",
-      "Malo, dosadno mi je.",
-      "Dosadan mi je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "A little, I'm bored.",
+     "accepted": [
+      "Malo, dosadno mi je."
      ],
-     "correct": 1
+     "distractors": [
+      "nakit",
+      "rano"
+     ]
     },
     {
      "id": "e6",
@@ -566,8 +576,8 @@
      "translation": "Tell me the truth!",
      "answer": "pick",
      "options": [
-      "To je dobra ideja!",
-      "Sviđa joj se.",
+      "Šta da joj kupim?",
+      "Treba nam još vremena.",
       "Reci mi istinu!"
      ]
     },
@@ -591,8 +601,8 @@
       "Show me the flat."
      ],
      "distractors": [
-      "truth",
-      "please"
+      "they're",
+      "funny"
      ]
     },
     {
@@ -690,8 +700,8 @@
      "translation": "I'll buy her a bag.",
      "answer": "pick",
      "options": [
-      "A njima? Njima je dosadno.",
-      "Smešno mi je.",
+      "Mama nam je kuvala ručak.",
+      "Dosadno mi je.",
       "Kupiću joj torbu."
      ]
     },
@@ -745,8 +755,8 @@
       "Send him a message."
      ],
      "distractors": [
-      "we",
-      "charger"
+      "bored",
+      "needs"
      ]
     },
     {
@@ -833,9 +843,9 @@
      "translation": "We'll buy them a present.",
      "answer": "pick",
      "options": [
-      "Važno mi je.",
-      "Kupićemo im poklon.",
-      "Reci mi istinu!"
+      "Kupi hleb, molim te.",
+      "Pokaži mi stan.",
+      "Kupićemo im poklon."
      ]
     },
     {
@@ -858,8 +868,8 @@
       "Mum cooked lunch for us."
      ],
      "distractors": [
-      "don't",
-      "give"
+      "history",
+      "book"
      ]
     },
     {
@@ -957,9 +967,9 @@
      "translation": "He needs a charger.",
      "answer": "pick",
      "options": [
-      "A njima? Njima je dosadno.",
-      "Dosadno mi je.",
-      "Treba mu punjač."
+      "Daj mi telefon.",
+      "Treba mu punjač.",
+      "Kupi joj parfem."
      ]
     },
     {
@@ -982,8 +992,8 @@
       "He doesn't like sarma."
      ],
      "distractors": [
-      "without",
-      "shall"
+      "more",
+      "please"
      ]
     },
     {
@@ -1080,8 +1090,8 @@
      "translation": "I don't get it.",
      "answer": "pick",
      "options": [
-      "Reci mi istinu!",
-      "Treba nam još vremena.",
+      "Nama je dosadno, a njima nije.",
+      "Kupi hleb, molim te.",
       "Nije mi jasno."
      ]
     },
@@ -1105,8 +1115,8 @@
       "I find it funny."
      ],
      "distractors": [
-      "history",
-      "bag"
+      "and",
+      "you're"
      ]
     },
     {
@@ -1208,9 +1218,9 @@
      "translation": "To whom? To her.",
      "answer": "pick",
      "options": [
-      "Javiću vam.",
       "Dosadno mi je.",
-      "Kome? Njoj."
+      "Kome? Njoj.",
+      "Jasno mi je, hvala."
      ]
     },
     {
@@ -1233,8 +1243,8 @@
       "We're bored, but they aren't."
      ],
      "distractors": [
-      "it's",
-      "buy"
+      "let",
+      "sarma"
      ]
     },
     {
@@ -1313,9 +1323,9 @@
      "translation": "What do they need?",
      "answer": "pick",
      "options": [
-      "Šta da joj kupim za rođendan?",
-      "Iskreno, ne znam.",
-      "Šta im treba?"
+      "Šta im treba?",
+      "Smešno mi je.",
+      "Nama je dosadno, a njima nije."
      ]
     },
     {
@@ -1334,8 +1344,8 @@
      "translation": "I find it funny when you speak Serbian.",
      "answer": "pick",
      "options": [
-      "Sviđa joj se.",
-      "Pokaži nam stan!",
+      "A njima? Njima je dosadno.",
+      "Kupiću ti kafu.",
       "Smešno mi je kad pričaš srpski."
      ]
     },
@@ -1355,8 +1365,8 @@
      "translation": "It's important to me that you come.",
      "answer": "pick",
      "options": [
-      "Njemu se ne sviđa.",
-      "Čudno, ali smešno!",
+      "Hoću da znam istinu.",
+      "Ne znam šta da joj kupim.",
       "Važno mi je da dođeš."
      ]
     },
@@ -1376,9 +1386,9 @@
      "translation": "I don't know what to buy her.",
      "answer": "pick",
      "options": [
-      "Treba nam još vremena.",
+      "Daj mi telefon.",
       "Ne znam šta da joj kupim.",
-      "Smešno mi je kad pričaš srpski."
+      "Da li je potrebno?"
      ]
     },
     {
@@ -1398,8 +1408,8 @@
      "answer": "pick",
      "options": [
       "Kupićemo kartu sutra.",
-      "Šta im treba?",
-      "Jasno mi je, hvala."
+      "Reci nam šta se desilo.",
+      "Sviđa joj se torba."
      ]
     },
     {
@@ -1426,9 +1436,9 @@
      "translation": "I have an idea!",
      "answer": "pick",
      "options": [
-      "Imam ideju!",
-      "Smešno mi je.",
-      "Tebi je hladno? Meni nije."
+      "Knjigu, sviđa mu se istorija.",
+      "Sviđa joj se.",
+      "Imam ideju!"
      ]
     },
     {
@@ -1447,9 +1457,9 @@
      "translation": "That's a good idea!",
      "answer": "pick",
      "options": [
+      "Imam ideju!",
       "To je dobra ideja!",
-      "Smešno mi je.",
-      "Reci mi istinu!"
+      "Treba mu punjač."
      ]
     },
     {
@@ -1468,9 +1478,9 @@
      "translation": "Tell me the truth, please.",
      "answer": "pick",
      "options": [
-      "To je dobra ideja!",
-      "Dosadno mi je.",
-      "Reci mi istinu, molim te."
+      "Reci mi istinu, molim te.",
+      "Nama je dosadno, a njima nije.",
+      "Nije mi jasno šta hoćeš."
      ]
     },
     {
@@ -1489,8 +1499,8 @@
      "translation": "I'll ask Una what she needs.",
      "answer": "pick",
      "options": [
-      "Pošalji mi poruku.",
-      "Meni se sviđa, a tebi?",
+      "Iskreno, malo sam umorna.",
+      "Pošalji mu poruku.",
       "Pitaću Unu šta joj treba."
      ]
     },
@@ -1510,9 +1520,23 @@
      "translation": "And them? They're bored.",
      "answer": "pick",
      "options": [
-      "Sviđa joj se torba.",
-      "Reci mi istinu, molim te.",
-      "A njima? Njima je dosadno."
+      "Sviđa joj se.",
+      "A njima? Njima je dosadno.",
+      "Važno mi je da dođeš."
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Iskreno, malo sam umorna.",
+     "accepted": [
+      "Honestly, I'm a bit tired."
+     ],
+     "distractors": [
+      "not",
+      "shall"
      ]
     }
    ]
@@ -1556,8 +1580,8 @@
       "I want the present to be personal."
      ],
      "distractors": [
-      "honestly",
-      "shall"
+      "funny",
+      "an"
      ]
     },
     {
@@ -1583,7 +1607,7 @@
       "Your idea is really original."
      ],
      "distractors": [
-      "for",
+      "that's",
       "tomorrow"
      ]
     },
@@ -1685,8 +1709,8 @@
       "I want to surprise her."
      ],
      "distractors": [
-      "show",
-      "feels"
+      "ask",
+      "honestly"
      ]
     },
     {
@@ -1712,8 +1736,8 @@
       "Mum will be delighted."
      ],
      "distractors": [
-      "come",
-      "arrive"
+      "speak",
+      "little"
      ]
     },
     {
@@ -1873,16 +1897,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Šta da kupim Uni?",
-     "translation": "What should I buy Una?",
-     "options": [
-      "Kupi mu parfem.",
-      "Kupi ona parfem.",
-      "Kupi joj parfem."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Kupi joj parfem.",
+     "translation": "Buy her a perfume.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1934,9 +1952,9 @@
      "translation": "Strange, but funny!",
      "answer": "pick",
      "options": [
-      "Čudno, ali smešno!",
-      "Ne znam šta da joj kupim.",
-      "Da li je potrebno?"
+      "Iskreno, malo sam umorna.",
+      "Kupićemo im poklon.",
+      "Čudno, ali smešno!"
      ]
     },
     {
@@ -1955,9 +1973,9 @@
      "translation": "It takes time.",
      "answer": "pick",
      "options": [
-      "Šta da mu kupim?",
-      "Ne sviđa mu se sarma.",
-      "Potrebno je vreme."
+      "Potrebno je vreme.",
+      "Hoću da znam istinu.",
+      "Reci mi istinu, molim te."
      ]
     },
     {

@@ -391,55 +391,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who brings cakes?",
-     "optionsLang": "en",
+     "question": "*Ko im donosi kolače?*",
+     "optionsLang": "sr",
      "options": [
-      "Una",
       "Lidija",
+      "Tetka Mira",
       "Vesna"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Imam! Vesna nam donosi kolače.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How many cakes does Lidija make?",
-     "optionsLang": "en",
+     "question": "*Koliko kolača pravi Lidija?*",
+     "optionsLang": "sr",
      "options": [
-      "Ten",
-      "Three",
-      "Five"
+      "Pet",
+      "Deset",
+      "Tri"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Jesu! Lidija pravi deset kolača.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Ko su ovi ljudi?",
-     "translation": "Who are these people?",
-     "options": [
-      "Moji prijatelji.",
-      "Moji prijatelj.",
-      "Moje prijatelji."
+     "type": "fill",
+     "text": "___ prijatelji.",
+     "translation": "My friends.",
+     "accepted": [
+      "Moji"
      ],
-     "correct": 0
+     "options": [
+      "Moje",
+      "Moji"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Imaš dobre komšije?",
-     "translation": "Do you have good neighbours?",
-     "options": [
-      "Imam, odličan je.",
-      "Imam, odlične su.",
-      "Komšije su."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I do, they're excellent.",
+     "accepted": [
+      "Imam, odlične su."
      ],
-     "correct": 1
+     "distractors": [
+      "prijateljica",
+      "ranije"
+     ]
     },
     {
      "id": "e6",
@@ -520,9 +522,9 @@
      "translation": "I have good neighbours.",
      "answer": "pick",
      "options": [
+      "Gde su mi naočare?",
       "Imam dobre komšije.",
-      "Ko kuva hranu? Mama.",
-      "Vesna donosi kolače subotom."
+      "Ko donosi pivo?"
      ]
     },
     {
@@ -560,8 +562,8 @@
       "The sisters are in the kitchen."
      ],
      "distractors": [
-      "here",
-      "car"
+      "have",
+      "tara"
      ]
     },
     {
@@ -644,9 +646,9 @@
      "translation": "The tables are full of people.",
      "answer": "pick",
      "options": [
-      "Kakvi su ljudi u Italiji?",
+      "Pas ima dva uha i četiri noge.",
       "Stolovi su puni ljudi.",
-      "Odlične su!"
+      "Kakvi su tvoji prijatelji?"
      ]
     },
     {
@@ -669,8 +671,8 @@
       "The phones are on the table."
      ],
      "distractors": [
-      "still",
-      "and"
+      "slava",
+      "beautiful"
      ]
     },
     {
@@ -768,9 +770,9 @@
      "translation": "Do I have two sisters? No, I have one brother.",
      "answer": "pick",
      "options": [
+      "Ko donosi pivo?",
       "Imam dve sestre? Nemam, imam jednog brata.",
-      "Pozvali smo sve prijatelje.",
-      "Jabuke su domaće."
+      "Gde su ključevi?"
      ]
     },
     {
@@ -793,8 +795,8 @@
       "The apples are local."
      ],
      "distractors": [
-      "many",
-      "full"
+      "too",
+      "big"
      ]
     },
     {
@@ -891,8 +893,8 @@
      "translation": "Do you have brothers?",
      "answer": "pick",
      "options": [
+      "Kupi lepe jabuke.",
       "Sela su lepa leti.",
-      "Ovo je torta sa slave.",
       "Imaš li braću?"
      ]
     },
@@ -916,8 +918,8 @@
       "He has blue eyes and big ears."
      ],
      "distractors": [
-      "your",
-      "hands"
+      "what",
+      "sea"
      ]
     },
     {
@@ -1015,9 +1017,9 @@
      "translation": "Where are my glasses?",
      "answer": "pick",
      "options": [
+      "Deca spavaju.",
       "Gde su mi naočare?",
-      "Ljudi ovde su ljubazni.",
-      "Imam dobre kolege."
+      "Volim male gradove."
      ]
     },
     {
@@ -1040,8 +1042,8 @@
       "Nenad reads the newspaper every morning."
      ],
      "distractors": [
-      "is",
-      "send"
+      "in",
+      "this"
      ]
     },
     {
@@ -1138,8 +1140,8 @@
      "answer": "pick",
      "options": [
       "Upoznao sam nove kolege.",
-      "Volim hranu u Srbiji.",
-      "Lidija pravi velike kolače."
+      "Volim moje komšije.",
+      "Deca spavaju do devet."
      ]
     },
     {
@@ -1162,8 +1164,8 @@
       "We invited all our friends."
      ],
      "distractors": [
-      "sisters",
-      "send"
+      "neighbours",
+      "this"
      ]
     },
     {
@@ -1241,9 +1243,9 @@
      "translation": "People in Belgrade are friendly.",
      "answer": "pick",
      "options": [
+      "Gde spavaju gosti?",
       "Ljudi u Beogradu su ljubazni.",
-      "Imam dobre kolege.",
-      "Ima plave oči i velike uši."
+      "Kolači sa slave su još u frižideru."
      ]
     },
     {
@@ -1262,9 +1264,9 @@
      "translation": "People here are friendly.",
      "answer": "pick",
      "options": [
-      "Gledam slike: gradove, sela, more.",
       "Ljudi ovde su ljubazni.",
-      "Gde spavaju gosti?"
+      "Pet kolača? Previše!",
+      "Vrata su otvorena, uđite!"
      ]
     },
     {
@@ -1283,9 +1285,9 @@
      "translation": "Who's bringing the beer?",
      "answer": "pick",
      "options": [
+      "Hrana i piće su na stolu.",
       "Ko donosi pivo?",
-      "Vrata su otvorena.",
-      "Svi su u kuhinji."
+      "Imamo goste večeras."
      ]
     },
     {
@@ -1304,9 +1306,9 @@
      "translation": "We have guests tonight.",
      "answer": "pick",
      "options": [
-      "Hrana je odlična.",
-      "Volimo goste.",
-      "Imamo goste večeras."
+      "Volim hranu u Srbiji.",
+      "Imamo goste večeras.",
+      "Gde su mi naočare?"
      ]
     },
     {
@@ -1325,9 +1327,9 @@
      "translation": "Who cooks the food? Mum.",
      "answer": "pick",
      "options": [
-      "Imamo goste večeras.",
+      "Pošalji mi slike!",
       "Ko kuva hranu? Mama.",
-      "Pozvali smo sve."
+      "Odlične su!"
      ]
     },
     {
@@ -1354,9 +1356,9 @@
      "translation": "Are they good? They are!",
      "answer": "pick",
      "options": [
-      "Kakvi su ljudi u Italiji?",
       "Jesu li dobri? Jesu!",
-      "Volim hranu u Srbiji."
+      "Imam dobre kolege.",
+      "Nenad čita novine svako jutro."
      ]
     },
     {
@@ -1375,9 +1377,9 @@
      "translation": "What are people like in Italy?",
      "answer": "pick",
      "options": [
-      "Srbija ima lepe gradove.",
       "Kakvi su ljudi u Italiji?",
-      "Imam male ruke."
+      "Srbija ima lepe gradove.",
+      "Hrana i piće su na stolu."
      ]
     },
     {
@@ -1396,9 +1398,9 @@
      "translation": "Five cakes? Too many!",
      "answer": "pick",
      "options": [
-      "Ljudi u Beogradu su ljubazni.",
-      "Pet kolača? Previše!",
-      "Deca spavaju."
+      "Ovo su naši kumovi.",
+      "Ovde su svi dobri ljudi.",
+      "Pet kolača? Previše!"
      ]
     },
     {
@@ -1417,9 +1419,9 @@
      "translation": "You have beautiful eyes.",
      "answer": "pick",
      "options": [
-      "Imaš lepe oči.",
-      "Volim male gradove.",
-      "Nenad čita novine."
+      "Volimo goste.",
+      "Kolači su odlični!",
+      "Imaš lepe oči."
      ]
     },
     {
@@ -1438,9 +1440,9 @@
      "translation": "I have small hands.",
      "answer": "pick",
      "options": [
-      "Unina kola su stara.",
-      "Znam ga sa fakulteta.",
-      "Imam male ruke."
+      "Imam male ruke.",
+      "Stolovi su puni hrane.",
+      "Imam dobre komšije."
      ]
     },
     {
@@ -1467,9 +1469,9 @@
      "translation": "These are our kumovi.",
      "answer": "pick",
      "options": [
-      "Volim decu.",
-      "Jesu li deca kod kuće? Jesu.",
-      "Ovo su naši kumovi."
+      "Koga ste pozvali?",
+      "Ovo su naši kumovi.",
+      "Ko kuva hranu? Mama."
      ]
     },
     {
@@ -1488,9 +1490,9 @@
      "translation": "A cake from aunt Mira!",
      "answer": "pick",
      "options": [
-      "Kolači su na stolu.",
+      "Upoznao sam nove kolege.",
       "Kolač od tetke Mire!",
-      "Unina kola su stara."
+      "Ko čita knjigu?"
      ]
     },
     {
@@ -1509,9 +1511,9 @@
      "translation": "Is the car open? It is.",
      "answer": "pick",
      "options": [
-      "Kola su otvorena? Jesu.",
-      "Volim hranu u Srbiji.",
-      "Gde su ključevi?"
+      "Unini prijatelji su super.",
+      "Nemam para.",
+      "Kola su otvorena? Jesu."
      ]
     },
     {
@@ -1530,9 +1532,9 @@
      "translation": "The tables are full of food.",
      "answer": "pick",
      "options": [
-      "Stolovi su puni hrane.",
-      "Vrata su otvorena, uđite!",
-      "Moji prijatelji su ovde."
+      "Ko donosi pivo?",
+      "Gledam stare slike.",
+      "Stolovi su puni hrane."
      ]
     },
     {
@@ -1551,9 +1553,9 @@
      "translation": "The relatives are here.",
      "answer": "pick",
      "options": [
+      "Sestre su u kuhinji.",
       "Rođaci su tu.",
-      "Pošalji mi slike!",
-      "Volimo goste."
+      "Ovde su kafe dobre."
      ]
     },
     {
@@ -1580,9 +1582,9 @@
      "translation": "I know him from university.",
      "answer": "pick",
      "options": [
-      "Deca spavaju.",
-      "Jabuke su domaće.",
-      "Znam ga sa fakulteta."
+      "Telefoni su na stolu.",
+      "Znam ga sa fakulteta.",
+      "Imaš li braću?"
      ]
     },
     {
@@ -1601,9 +1603,9 @@
      "translation": "This is the cake from the slava.",
      "answer": "pick",
      "options": [
-      "Hrana je odlična.",
-      "Ovde su kafe dobre.",
-      "Ovo je torta sa slave."
+      "Ko donosi pivo?",
+      "Ovo je torta sa slave.",
+      "Gde su mi naočare?"
      ]
     },
     {
@@ -1622,9 +1624,9 @@
      "translation": "Send me the photos!",
      "answer": "pick",
      "options": [
+      "Imam dobre komšije.",
       "Pošalji mi slike!",
-      "Upoznao sam nove kolege.",
-      "Imam dobre komšije."
+      "Imam male ruke."
      ]
     },
     {
@@ -1643,9 +1645,9 @@
      "translation": "Una's friends are great.",
      "answer": "pick",
      "options": [
-      "Novine su na stolu.",
       "Unini prijatelji su super.",
-      "Hrana je odlična."
+      "Kakvi su tvoji prijatelji?",
+      "Svi su u kuhinji."
      ]
     },
     {
@@ -1664,9 +1666,9 @@
      "translation": "Who's reading the book?",
      "answer": "pick",
      "options": [
-      "Telefoni? Ne za stolom!",
-      "Ko čita knjigu?",
-      "Volim decu."
+      "Gde su ključevi?",
+      "Prijatelji sa fakulteta su ovde.",
+      "Ko čita knjigu?"
      ]
     },
     {
@@ -1694,8 +1696,8 @@
      "answer": "pick",
      "options": [
       "Odlične su!",
-      "Gde su mi naočare?",
-      "Hrana i piće su na stolu."
+      "Nemam para.",
+      "Imam dve sestre? Nemam, imam jednog brata."
      ]
     },
     {
@@ -1714,9 +1716,9 @@
      "translation": "Who did you invite?",
      "answer": "pick",
      "options": [
+      "Ljudi su ljubazni ovde.",
       "Koga ste pozvali?",
-      "Kupi lepe jabuke.",
-      "Upoznao sam nove kolege."
+      "Ima dva uha, a ništa ne čuje!"
      ]
     },
     {
@@ -1735,9 +1737,9 @@
      "translation": "Where are the guests sleeping?",
      "answer": "pick",
      "options": [
-      "Imaš li braću?",
-      "Volim moje prijatelje.",
-      "Gde spavaju gosti?"
+      "Gde spavaju gosti?",
+      "Gde su ključevi?",
+      "Imaš li braću?"
      ]
     },
     {
@@ -1756,9 +1758,9 @@
      "translation": "The food is excellent.",
      "answer": "pick",
      "options": [
-      "Volim velike gradove? Ne, male!",
+      "Volim decu.",
       "Hrana je odlična.",
-      "Upoznao sam nove kolege."
+      "Srbija ima lepe gradove."
      ]
     },
     {
@@ -1777,9 +1779,9 @@
      "translation": "The strawberries are excellent.",
      "answer": "pick",
      "options": [
-      "Ko donosi pivo?",
-      "Jagode su odlične.",
-      "Kola su otvorena? Jesu."
+      "Stolovi su puni.",
+      "Svi su u kuhinji.",
+      "Jagode su odlične."
      ]
     },
     {
@@ -1790,10 +1792,18 @@
      "translation": "Do I love big towns? No, small ones!",
      "answer": "pick",
      "options": [
-      "Gde su mi naočare?",
-      "Volim velike gradove? Ne, male!",
-      "Kolači sa slave su još u frižideru."
+      "Stolovi su puni hrane.",
+      "Vrata su otvorena.",
+      "Volim velike gradove? Ne, male!"
      ]
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Ko su ovi ljudi?",
+     "translation": "Who are these people?",
+     "answer": "type"
     }
    ]
   },
@@ -1832,8 +1842,8 @@
       "That was a friendly call."
      ],
      "distractors": [
-      "italy",
-      "coffees"
+      "like",
+      "one"
      ]
     },
     {
@@ -1859,8 +1869,8 @@
       "We have a common plan."
      ],
      "distractors": [
-      "nenad",
-      "children"
+      "money",
+      "cakes"
      ]
     },
     {
@@ -1993,16 +2003,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Ko su tvoji prijatelji u Italiji?",
-     "translation": "Who are your friends in Italy?",
-     "options": [
-      "Stari prijatelji sa fakulteta.",
-      "Stare prijatelji sa fakulteta.",
-      "Preko prijatelja, na moru."
+     "type": "fill",
+     "text": "___ prijatelji sa fakulteta.",
+     "translation": "Old friends from university.",
+     "accepted": [
+      "Stari"
      ],
-     "correct": 0
+     "options": [
+      "Stari",
+      "Stare"
+     ]
     },
     {
      "id": "e3",
@@ -2045,8 +2055,8 @@
      "answer": "pick",
      "options": [
       "Pas ima dva uha i četiri noge.",
-      "Vidim prijatelje u kafiću.",
-      "Ima plave oči i velike uši."
+      "Gledam stare slike.",
+      "Pozvali smo sve."
      ]
     },
     {
@@ -2075,9 +2085,9 @@
      "translation": "Towns in Serbia aren't big.",
      "answer": "pick",
      "options": [
-      "Jagode su odlične.",
       "Gradovi u Srbiji nisu veliki.",
-      "Pozvali smo sve."
+      "Imam dobre komšije.",
+      "Ljudi su ljubazni ovde."
      ]
     },
     {

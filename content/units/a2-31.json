@@ -381,55 +381,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where are the trainers?",
-     "optionsLang": "en",
+     "question": "*Gde su patike?*",
+     "optionsLang": "sr",
      "options": [
-      "On the table",
-      "Under the bed",
-      "In the jacket"
+      "Na stolu",
+      "U jakni",
+      "Ispod kreveta"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Una: *Ispod kreveta. I obuci jaknu, hladno je.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where are the keys?",
-     "optionsLang": "en",
+     "question": "*Gde su ključevi?*",
+     "optionsLang": "sr",
      "options": [
-      "Under the bed",
-      "In the jacket",
-      "On the table"
+      "Ispod kreveta",
+      "U jakni",
+      "Na stolu"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *Smiri se! Evo ih, u jakni su.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Požuri!",
-     "translation": "Hurry up!",
-     "options": [
-      "Čekajte malo!",
-      "Požuri je.",
-      "Čekaj malo!"
+     "type": "fill",
+     "text": "___ malo!",
+     "translation": "Wait a bit! (to a friend)",
+     "accepted": [
+      "Čekaj"
      ],
-     "correct": 2
+     "options": [
+      "Čekajte",
+      "Čekaj"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Jedi nešto!",
-     "translation": "Eat something!",
-     "options": [
-      "Jedi je.",
-      "Nemaš vremena!",
-      "Nemam vremena!"
+     "type": "fill",
+     "text": "___ vremena!",
+     "translation": "I don't have time!",
+     "accepted": [
+      "Nemam"
      ],
-     "correct": 2
+     "options": [
+      "Nemaš",
+      "Nemam"
+     ]
     },
     {
      "id": "e6",
@@ -510,9 +512,9 @@
      "translation": "Tell me the truth.",
      "answer": "pick",
      "options": [
-      "Ne znam gde da stavim jaknu.",
-      "Pij vodu.",
-      "Reci mi istinu."
+      "Reci mi istinu.",
+      "Ne brini za mene.",
+      "Ne znam gde da stavim jaknu."
      ]
     },
     {
@@ -535,7 +537,7 @@
       "Come here, kids!"
      ],
      "distractors": [
-      "raining",
+      "nothing",
       "eight"
      ]
     },
@@ -634,9 +636,9 @@
      "translation": "Sit down, please.",
      "answer": "pick",
      "options": [
-      "Stepenice su tamo.",
-      "Sedi, molim te.",
-      "Ajde, požuri!"
+      "Reci mi istinu.",
+      "Daj mi to!",
+      "Sedi, molim te."
      ]
     },
     {
@@ -674,7 +676,7 @@
       "Drink your coffee, then let's go."
      ],
      "distractors": [
-      "take",
+      "put",
       "eat"
      ]
     },
@@ -759,9 +761,9 @@
      "translation": "Don't worry, everything will be fine.",
      "answer": "pick",
      "options": [
+      "Ajde, smiri se.",
       "Ne brini, sve će biti u redu.",
-      "Ne brini za mene.",
-      "Skini cipele, molim te."
+      "Pij vodu."
      ]
     },
     {
@@ -784,8 +786,8 @@
       "Don't, please!"
      ],
      "distractors": [
-      "the",
-      "doing"
+      "forget",
+      "car"
      ]
     },
     {
@@ -881,9 +883,9 @@
      "translation": "Hurry up, the bus is leaving!",
      "answer": "pick",
      "options": [
-      "Gde da stavim kofer?",
-      "Požuri, autobus kreće!",
-      "Požurite, voz kreće!"
+      "Pazi, vruće je!",
+      "Dođi ovamo, sine!",
+      "Požuri, autobus kreće!"
      ]
     },
     {
@@ -906,8 +908,8 @@
       "Come on, calm down."
      ],
      "distractors": [
-      "over",
-      "find"
+      "drink",
+      "shoes"
      ]
     },
     {
@@ -1004,9 +1006,9 @@
      "translation": "Put your jacket on, it's cold.",
      "answer": "pick",
      "options": [
-      "Požurite, deco!",
-      "Obuci jaknu, hladno je.",
-      "Nemoj da brineš."
+      "Kad kreće voz?",
+      "Evo ih!",
+      "Obuci jaknu, hladno je."
      ]
     },
     {
@@ -1029,7 +1031,7 @@
       "Listen, please!"
      ],
      "distractors": [
-      "to",
+      "tell",
       "you're"
      ]
     },
@@ -1128,8 +1130,8 @@
      "translation": "Careful, it's hot!",
      "answer": "pick",
      "options": [
-      "Požurite, voz kreće!",
-      "Ne pij previše kafe.",
+      "Stepenice su tamo.",
+      "Pazite, stepenice!",
       "Pazi, vruće je!"
      ]
     },
@@ -1153,8 +1155,8 @@
       "Calm down, it's nothing."
      ],
      "distractors": [
-      "forget",
-      "you're"
+      "leaves",
+      "over"
      ]
     },
     {
@@ -1229,9 +1231,9 @@
      "translation": "Give me that, please.",
      "answer": "pick",
      "options": [
-      "Ajde, dođi sa nama!",
-      "Daj mi to, molim te.",
-      "Stavi telefon na sto."
+      "Obuci jaknu.",
+      "Pij vodu.",
+      "Daj mi to, molim te."
      ]
     },
     {
@@ -1250,9 +1252,9 @@
      "translation": "I can't find my phone.",
      "answer": "pick",
      "options": [
-      "Požurite, voz kreće!",
-      "Ne brini za mene.",
-      "Ne mogu da nađem telefon."
+      "Ajde, požuri!",
+      "Ne mogu da nađem telefon.",
+      "Pazi, auto!"
      ]
     },
     {
@@ -1272,8 +1274,8 @@
      "answer": "pick",
      "options": [
       "Možeš li da nađeš ključeve?",
-      "Ajde, požuri!",
-      "Pij vodu, vruće je."
+      "Nemoj da zaboraviš ključeve!",
+      "Ajde, idemo!"
      ]
     },
     {
@@ -1292,9 +1294,9 @@
      "translation": "When does the train leave?",
      "answer": "pick",
      "options": [
-      "Pazite na decu!",
-      "Kad kreće voz?",
-      "Daj mi telefon, molim te."
+      "Dođite ovamo, deco!",
+      "Slušaj ovo!",
+      "Kad kreće voz?"
      ]
     },
     {
@@ -1313,9 +1315,9 @@
      "translation": "Where should I put the suitcase?",
      "answer": "pick",
      "options": [
-      "Obuci jaknu.",
-      "Gde da stavim kofer?",
-      "Jedi, ukusno je!"
+      "Pij vodu, vruće je.",
+      "Autobus kreće u osam.",
+      "Gde da stavim kofer?"
      ]
     },
     {
@@ -1343,8 +1345,8 @@
      "answer": "pick",
      "options": [
       "Jedite polako, ima vremena.",
-      "Pij vodu, vruće je.",
-      "Ajde, dođi sa nama!"
+      "Stepenice su tamo.",
+      "Pij vodu, vruće je."
      ]
     },
     {
@@ -1363,9 +1365,9 @@
      "translation": "Hurry up, the train is leaving!",
      "answer": "pick",
      "options": [
+      "Dođi ovamo!",
       "Požurite, voz kreće!",
-      "Jedite, jedite, ima još!",
-      "Ajde, dođi sa nama!"
+      "Jedite, jedite, ima još!"
      ]
     },
     {
@@ -1384,9 +1386,9 @@
      "translation": "You can't find your keys? They're in your jacket!",
      "answer": "pick",
      "options": [
-      "Pij vodu, vruće je.",
+      "Uzmi kišobran, pada kiša.",
       "Ne možeš da nađeš ključeve? U jakni su!",
-      "Nemoj da brineš."
+      "Jedite, deco!"
      ]
     },
     {
@@ -1405,9 +1407,9 @@
      "translation": "Eat, kids!",
      "answer": "pick",
      "options": [
+      "Smiri se.",
       "Skini jaknu, toplo je.",
-      "Jedite, deco!",
-      "Slušajte me!"
+      "Jedite, deco!"
      ]
     },
     {
@@ -1427,8 +1429,8 @@
      "answer": "pick",
      "options": [
       "Slušajte me!",
-      "Dođi ovamo!",
-      "Gde da stavim kofer?"
+      "Ajde, idemo!",
+      "Pazi!"
      ]
     }
    ]
@@ -1476,8 +1478,8 @@
       "Put your shoes on, we're late!"
      ],
      "distractors": [
-      "it",
-      "careful"
+      "let's",
+      "there"
      ]
     },
     {
@@ -1503,8 +1505,8 @@
       "Button up your jacket, it's cold!"
      ],
      "distractors": [
-      "suitcase",
-      "coffee"
+      "it",
+      "let's"
      ]
     },
     {
@@ -1623,8 +1625,8 @@
       "Put your phone away, we're eating!"
      ],
      "distractors": [
-      "car",
-      "find"
+      "mind",
+      "there"
      ]
     },
     {
@@ -1650,8 +1652,8 @@
       "Don't hurry me!"
      ],
      "distractors": [
-      "when",
-      "leaves"
+      "they're",
+      "bus"
      ]
     },
     {
@@ -1784,16 +1786,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Šta da radim?",
-     "translation": "What should I do?",
-     "options": [
-      "Sedi i jedi!",
-      "Posle pet.",
-      "Sediš i jedeš je!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Sit down and eat!",
+     "accepted": [
+      "Sedi i jedi!"
      ],
-     "correct": 0
+     "distractors": [
+      "zanimljiv",
+      "od"
+     ]
     },
     {
      "id": "e3",
@@ -1845,9 +1847,9 @@
      "translation": "Put the keys on the table.",
      "answer": "pick",
      "options": [
-      "Požurite, voz kreće!",
-      "Slušaj, imam ideju.",
-      "Stavi ključeve na sto."
+      "Slušajte me!",
+      "Stavi ključeve na sto.",
+      "Slušaj, imam ideju."
      ]
     },
     {
@@ -1867,8 +1869,8 @@
      "answer": "pick",
      "options": [
       "Slušaj ovo!",
-      "Obuci jaknu, hladno je.",
-      "Gde da stavim kofer?"
+      "Jedite, jedite, ima još!",
+      "Daj mi telefon, molim te."
      ]
     },
     {

@@ -97,12 +97,11 @@ nenad: Bravo! = Well done!
 you: Hvala! Ne znam puno, ali učim. = Thanks! I don't know much, but I'm learning.
 una: Polako, molim te! = Slowly, please!
 
-qe: Why does Alberto say “Ne razumem”? -> Nenad speaks too fast | He's tired | He doesn't like Nenad
+qe: *Ne razumem. Polako, molim vas.* Why do you say this to Nenad? -> He speaks too fast | You are tired | You want to go home
 q: How do you ask someone to slow down? -> Polako, molim vas. | Brzo, molim vas. | Hvala lepo.
-say nenad: Ti učiš srpski? = You're learning Serbian? -> Da, učim srpski. | Ne razumem srpski. | Zovem se Alberto.
-say nenad: Kako si? Šta ima? = How are you? What's up? -> Izvinite, ne razumem. | Nema na čemu. | Doviđenja.
-do: He spoke too fast. Tell him you don't understand.
-qe: “Malo” means: -> a little | a lot | slowly
+s tiles: Da, učim srpski. = Yes, I'm learning Serbian.
+s tiles: Izvinite, ne razumem. = Sorry, I don't understand.
+qe: *Malo* What does it mean? -> a little | a lot | slowly
 match: ne razumem = I don't understand; polako = slowly; malo = a little; ali = but; učim = I'm learning
 
 ## lesson I don't understand [parts]
@@ -163,16 +162,16 @@ s listen: Šta znači reč “brzo”? = What does the word “brzo” mean?
 say ana: Polako! = Slowly! -> Šta znači “polako”? | Hvala lepo. | Zovem se Alberto.
 do: You don't know the word. Ask what it means.
 s pick: Ne znam šta znači. = I don't know what it means.
-qe: “Reč” means: -> word | name | language
+qe: *Reč* What does it mean? -> word | name | language
 s type: Šta znači? = What does it mean?
 s tiles-en: “Polako” znači “slowly”. = “Polako” means “slowly”.
 s type-en: Ne znam ovu reč. = I don't know this word / I don't know that word
 match: šta znači = what does it mean; reč = word; znači = means; ne znam = I don't know
 
 ## lesson Sounds lj and nj [parts]
-qe: How do you say lj, as in “ljubav” (love)? -> Like gli in Italian “famiglia” | Like l + y in “yes”, two sounds | Like j in “jam”
+q: Which word has the sound of “gli” in Italian “famiglia”? -> prijatelj | polako | malo
 grammar: sounds-lj-nj
-qe: How do you say nj? -> Like gn in Italian “gnocchi” | Like n + y, two separate sounds | Like ng in English “sing”
+q: Which word has the sound of “gn” in Italian “gnocchi”? -> doviđenja | znam | noć
 grammar: sounds-lj-nj
 s listen: Doviđenja, hvala. = Goodbye, thanks.
 s pick: Polako, molim vas. = Slowly, please.
@@ -183,7 +182,7 @@ s type-en: Brzo, molim te! = Quickly, please / Fast, please
 s listen: Razumete? = Do you understand? (polite)
 say vesna: Razumete? = Do you understand? -> Da, razumem. | Molim te. | Laku noć.
 s tiles: Ne znaš? = You don't know?
-say una: Znaš? = Do you know? -> Ne znam. | Ne razumeš. | Važi.
+s listen: Zdravo, Alberto! Kako si? Šta ima? = Hi, Alberto! How are you? What's up?
 s pick: Učim engleski i srpski. = I'm learning English and Serbian.
 s listen: Engleski? Malo. = English? A little.
 s tiles-en: Kako se kaže na italijanskom? = How do you say it in Italian?
@@ -212,8 +211,9 @@ roleplay: Your turn: keep up with Una's father
 + “Bravo”! -> end
 - Ne znam. :: You do know: it's the same, *bravo*!
 
-say una: Razumeš? = Do you understand? -> Malo. Polako, molim te. | Ne, hvala. | Doviđenja.
+s tiles: Malo. Polako, molim te. = A bit. Slowly, please.
 s type: Ne razumem, ponovi, molim te. = I don't understand, say it again, please.
 s tiles: Kako se kaže na srpskom? = How do you say it in Serbian?
 s listen: Šta znači reč “brzo”? = What does the word “brzo” mean?
 s type-en: Ne znam puno, ali učim. = I don't know much, but I'm learning / I don't know a lot, but I'm learning
+s listen: Razumete srpski? = You understand Serbian? (polite)

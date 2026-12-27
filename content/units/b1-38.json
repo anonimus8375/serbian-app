@@ -367,68 +367,67 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who does Vesna talk about all day?",
-     "optionsLang": "en",
+     "question": "*O kome Vesna priča ceo dan?*",
+     "optionsLang": "sr",
      "options": [
-      "The children",
-      "Her colleagues",
-      "Her neighbours"
+      "O komšijama",
+      "O kolegama",
+      "O deci"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Ovde svi znaju sve. Vesna ceo dan priča o svojim komšijama.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who is the chocolate for?",
-     "optionsLang": "en",
+     "question": "*Za koga je čokolada?*",
+     "optionsLang": "sr",
      "options": [
-      "Marko, for his birthday",
-      "Vesna, for looking after the cat",
-      "The children from the building"
+      "Za Marka",
+      "Za Vesnu",
+      "Za decu iz zgrade"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Nosim je deci iz zgrade. Sa njima učim srpski.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Luka think big cities are like?",
-     "optionsLang": "en",
+     "question": "*Šta Luka misli o velikim gradovima?*",
+     "optionsLang": "sr",
      "options": [
-      "Nobody knows their neighbours",
-      "Everyone knows everyone",
-      "They're full of children"
+      "Niko ne zna komšije",
+      "Svi znaju sve",
+      "Puni su dece"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Luka: *Sa komšijama? U velikim gradovima niko ne zna komšije!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Sa kim izlaziš?",
-     "translation": "Who do you go out with?",
-     "options": [
-      "Izađi na sledećoj stanici.",
-      "Sa prijateljima i kolegama.",
-      "Sa prijatelji i kolege."
-     ],
-     "correct": 1
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "With friends and colleagues.",
+     "accepted": [
+      "Sa prijateljima i kolegama."
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "O kome priča Vesna?",
-     "translation": "Who does Vesna talk about?",
-     "options": [
-      "Pređi ulicu, tu je.",
-      "O svojim komšije.",
-      "O svojim komšijama."
+     "type": "fill",
+     "text": "O svojim ___.",
+     "translation": "About her neighbours.",
+     "accepted": [
+      "komšijama"
      ],
-     "correct": 2
+     "options": [
+      "komšijama",
+      "komšije"
+     ]
     },
     {
      "id": "e7",
@@ -513,8 +512,8 @@
      "answer": "pick",
      "options": [
       "Radim sa dobrim kolegama.",
-      "U velikim gradovima…",
-      "Hvala svim mojim prijateljima!"
+      "On je samo poznanik, nije prijatelj.",
+      "U velikim gradovima ljudi žive brzo."
      ]
     },
     {
@@ -537,8 +536,8 @@
       "I trust my friends."
      ],
      "distractors": [
-      "we",
-      "lived"
+      "good",
+      "we"
      ]
     },
     {
@@ -628,9 +627,9 @@
      "translation": "I play football with my mates.",
      "answer": "pick",
      "options": [
-      "Una se igra sa decom.",
+      "Igram fudbal sa drugovima.",
       "Baba čita deci.",
-      "Igram fudbal sa drugovima."
+      "Hvala svim mojim prijateljima!"
      ]
     },
     {
@@ -653,8 +652,8 @@
       "I often hang out with the neighbours."
      ],
      "distractors": [
-      "now",
-      "easy"
+      "i'm",
+      "much"
      ]
     },
     {
@@ -752,9 +751,9 @@
      "translation": "You should help old people.",
      "answer": "pick",
      "options": [
-      "Pomažem prijateljima.",
-      "Treba pomoći starim ljudima.",
-      "Idem na piće sa kolegama."
+      "On je samo poznanik, nije prijatelj.",
+      "Imam mnogo poznanika, a malo prijatelja.",
+      "Treba pomoći starim ljudima."
      ]
     },
     {
@@ -777,8 +776,8 @@
       "I'm writing to friends in Italy."
      ],
      "distractors": [
-      "stories",
-      "work"
+      "like",
+      "help"
      ]
     },
     {
@@ -872,9 +871,9 @@
      "translation": "There isn't much work in the villages.",
      "answer": "pick",
      "options": [
-      "Na selima nema mnogo posla.",
-      "Na poslu imam dosta poznanika.",
-      "Često se družim sa komšijama."
+      "Vesna priča sa ženama iz zgrade.",
+      "Živeli su na selima, a sad žive u gradovima.",
+      "Na selima nema mnogo posla."
      ]
     },
     {
@@ -897,8 +896,8 @@
       "The cafés were full of people."
      ],
      "distractors": [
-      "like",
-      "writing"
+      "football",
+      "new"
      ]
     },
     {
@@ -995,9 +994,9 @@
      "translation": "We're going to the seaside with our friends.",
      "answer": "pick",
      "options": [
+      "Naročito volim da pričam sa starim ljudima.",
       "Idemo na more sa našim prijateljima.",
-      "Na poslu imam dosta poznanika.",
-      "Pomažem ljudima."
+      "Živeo sam u velikim gradovima."
      ]
     },
     {
@@ -1020,8 +1019,8 @@
       "Nenad loves talking about old friends."
      ],
      "distractors": [
-      "ran",
-      "for"
+      "she",
+      "with"
      ]
     },
     {
@@ -1124,8 +1123,8 @@
       "He's only an acquaintance, he's not a friend."
      ],
      "distractors": [
-      "my",
-      "girl"
+      "going",
+      "loves"
      ]
     },
     {
@@ -1207,9 +1206,9 @@
      "translation": "I've got a lot of acquaintances, but few friends.",
      "answer": "pick",
      "options": [
-      "Drugovi su već stigli.",
+      "Često se družim sa komšijama.",
       "Imam mnogo poznanika, a malo prijatelja.",
-      "Hvala svim mojim prijateljima!"
+      "Naročito volim da učim od ljudi."
      ]
     },
     {
@@ -1228,9 +1227,9 @@
      "translation": "They used to live in villages, and now they live in cities.",
      "answer": "pick",
      "options": [
-      "Idemo na more sa našim prijateljima.",
-      "Živeli su na selima, a sad žive u gradovima.",
-      "Radim sa dobrim kolegama."
+      "Idem na more sa mojim roditeljima.",
+      "Zašto se više ne družiš sa njima?",
+      "Živeli su na selima, a sad žive u gradovima."
      ]
     },
     {
@@ -1250,8 +1249,8 @@
      "answer": "pick",
      "options": [
       "Zašto se više ne družiš sa njima?",
-      "Družiš li se još sa Stefanom?",
-      "On je samo poznanik, nije prijatelj."
+      "Volim kafu, naročito ujutru.",
+      "Rekli smo svim komšijama za žurku."
      ]
     },
     {
@@ -1262,9 +1261,9 @@
      "translation": "Ana's in a café with her girl friends.",
      "answer": "pick",
      "options": [
-      "O kome pričaš?",
-      "Družiš li se još sa Stefanom?",
-      "Ana je u kafiću sa drugaricama."
+      "Ana je u kafiću sa drugaricama.",
+      "Drugaricama je kupila cveće.",
+      "Verujem našim ljudima."
      ]
     },
     {
@@ -1283,9 +1282,9 @@
      "translation": "I trust our people.",
      "answer": "pick",
      "options": [
-      "Imam mnogo poznanika, a malo prijatelja.",
-      "Zadovoljan sam novim kolegama.",
-      "Verujem našim ljudima."
+      "U malim gradovima je život jeftiniji.",
+      "Verujem našim ljudima.",
+      "Pričam sa novim komšijama."
      ]
     },
     {
@@ -1296,10 +1295,32 @@
      "translation": "I love coffee, especially in the morning.",
      "answer": "pick",
      "options": [
-      "Treba pomoći starim ljudima.",
+      "Idem na piće sa kolegama.",
       "Volim kafu, naročito ujutru.",
-      "Idem sa kolegama."
+      "Naročito volim da učim od ljudi."
      ]
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sa dobrim ljudima je sve lako.",
+     "accepted": [
+      "With good people everything is easy."
+     ],
+     "distractors": [
+      "from",
+      "lot"
+     ]
+    },
+    {
+     "id": "e12",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Volim da radim sa decom.",
+     "translation": "I like working with children.",
+     "answer": "type"
     }
    ]
   },
@@ -1342,8 +1363,8 @@
       "The gathering is at our place."
      ],
      "distractors": [
-      "are",
-      "una's"
+      "granny",
+      "few"
      ]
     },
     {
@@ -1369,8 +1390,8 @@
       "I love hanging out with them."
      ],
      "distractors": [
-      "few",
-      "cafés"
+      "old",
+      "chocolate"
      ]
     },
     {
@@ -1479,8 +1500,8 @@
       "We're very close."
      ],
      "distractors": [
-      "it's",
-      "trust"
+      "on",
+      "the"
      ]
     },
     {
@@ -1506,8 +1527,8 @@
       "You're my support."
      ],
      "distractors": [
-      "there's",
-      "an"
+      "like",
+      "drink"
      ]
     },
     {
@@ -1533,8 +1554,8 @@
       "We rely on each other."
      ],
      "distractors": [
-      "learning",
-      "why"
+      "we're",
+      "i've"
      ]
     },
     {
@@ -1737,9 +1758,9 @@
      "translation": "My mates play football on Sundays.",
      "answer": "pick",
      "options": [
-      "Drugaricama je kupila cveće.",
-      "Moji drugovi igraju fudbal nedeljom.",
-      "Drugovi su već stigli."
+      "U malim gradovima je život jeftiniji.",
+      "Pričam sa ljudima.",
+      "Moji drugovi igraju fudbal nedeljom."
      ]
     },
     {
@@ -1758,9 +1779,9 @@
      "translation": "I'm going to the seaside with my parents.",
      "answer": "pick",
      "options": [
-      "Pričam sa novim komšijama.",
+      "Drugovi su već stigli.",
       "Idem na more sa mojim roditeljima.",
-      "O kome pričaš?"
+      "Una se igra sa decom."
      ]
     },
     {
@@ -1779,9 +1800,9 @@
      "translation": "It's easy to work with good people.",
      "answer": "pick",
      "options": [
-      "O kome pričaš?",
       "Lako je raditi sa dobrim ljudima.",
-      "Volim kafu, naročito ujutru."
+      "Sreo sam jednog poznanika.",
+      "Družiš li se još sa Stefanom?"
      ]
     },
     {
@@ -1801,8 +1822,8 @@
      "answer": "pick",
      "options": [
       "U starim knjigama su najbolje priče.",
-      "Imam mnogo poznanika, a malo prijatelja.",
-      "Sve je u knjigama."
+      "Nosim čokoladu deci.",
+      "Ana je u kafiću sa drugaricama."
      ]
     }
    ]

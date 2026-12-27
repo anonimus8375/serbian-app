@@ -126,11 +126,11 @@ you: Jedite sve. Recite da je sarma odlična. I nikad ne pitajte za derbi. = Eat
 turista: Hvala! A šta je to… sarma? = Thank you! And what's… sarma?
 you: Joj, brate. Imaš li vremena za ručak? = Oh, bro. Have you got time for lunch?
 
-qe: What's the tourist looking for? -> The fortress | The station | A restaurant
-qe: Why did both of them come to Serbia? -> Because of a girl | Because of a job | Because of studies
-qe: What should the tourist never ask about? -> The derby | The sarma | The weather
-say turista: Vi ste iz Beograda? = Are you from Belgrade? -> Ne, ali tu sam kod kuće. | Ne, ali tu sam kod kuću. | Mala kuća pored mora, i ti.
-say turista: Pravim mnogo grešaka… = I make lots of mistakes… -> Svaki početak je težak! | Svaka početak je teška! | Mala kuća pored mora, i ti.
+qs: Šta traži početnik? -> Tvrđavu | Muzej | Restoran @1
+qs: Zašto su obojica došla u Srbiju? -> Zbog devojke | Zbog posla | Zbog fakulteta @6
+qs: Za šta početnik ne treba da pita? -> Za derbi | Za sarmu | Za vreme @10
+fill: Ne, ali tu sam kod ___. = No, but I'm at home here. -> kuće | kuću
+s listen: Pravim mnogo grešaka… = I make lots of mistakes…
 fill: Svaki ___ je težak. = Every beginning is hard. -> početak | početka | početku
 grammar: after-b2
 match: prevodilac = interpreter; početnik = beginner; greške = mistakes; vrh = top; krug = circle; ćaskanje = small talk
@@ -419,14 +419,14 @@ duda: Koji, sine? = Which one, son?
 you: Ovaj koji svi razumeju, baba. "Ima još?" = The one everybody understands, Granny. "Is there any more?"
 duda: Ima još! Uvek ima još! = There's more! There's always more!
 
-qe: Where does the story take place? -> In Duda's yard | At the seaside in Italy | In Alberto's flat
-qe: What do Lidija and Alberto's mother both want? -> Each other's recipes | To go home early | A bigger kitchen
-qe: What are Nenad and Alberto's father talking about? -> Different things, and they don't mind | The same football match, and they're arguing | Politics, and Una has to translate it all
-qe: Which three words did Alberto know at the beginning? -> Hello, thank you and beer | Yes, no and please | Hello, love and coffee
-qe: What does everybody at the table understand? -> "Is there any more?" | "Excuse me, please" | "Good night, everybody"
-say duda: Je l' ti mama gladna? = Is your mum hungry? -> Kaže da nije, ali daj joj još. | Kažeš da nije, ali daj joj još. | Mama pita kako se pravi sarma. I to je tajna.
-say lidija: Kako da kažem tvojoj mami hvala? = How do I say thank you to your mum? -> Samo je zagrli, razumeće. | Samo ga zagrli, razumeju. | Nenade, on priča o Italiji, a ti o Zvezdi.
-say marko: Govor je bio dobar, kume! = The speech was good, kum! -> Hvala! Imao sam dobre učitelje. | Hvala! Imao sam dobri učitelji. | Pa šta? Obojica smo tužni!
+qs: Zašto baba kaže "Stojim dobro, a ti sedi"? -> Luka je pogrešio jednu reč | Luka je umoran | Nema više stolica @3
+qs: Šta Lidija hoće da zna? -> Kako se pravi testenina | Kako se pravi sarma | Kad idu kući @5
+qs: O čemu priča Albertov tata? -> O Italiji | O Zvezdi | O poslu @9
+qs: Koje je tri reči Alberto znao na početku? -> Zdravo, hvala i pivo | Da, ne i molim | Zdravo, ljubav i kafa @13
+qs: Šta svi za stolom razumeju? -> "Ima još?" | "Izvinite, molim vas." | "Laku noć svima!" @17
+fill: ___ da nije, ali daj joj još. = She says she isn't, but give her more. -> Kaže | Kažeš
+s tiles: Samo je zagrli, razumeće. = Just hug her, she'll understand.
+s listen: Hvala! Imao sam dobre učitelje. = Thank you! I had good teachers.
 roleplay: The final test: you, your family and a very long table
 @n1 duda: Alberto, zlato, šta kaže tvoj tata? = Alberto, dear, what's your dad saying?
 + Kaže da ovako nije jeo u životu! -> n2

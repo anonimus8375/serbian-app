@@ -136,6 +136,10 @@
   "nemoj": {
    "en": "don't (to a friend): nemoj to da kažeš = don't say that"
   },
+  "puši": {
+   "en": "(he, she) smokes",
+   "vocab": "pusiti"
+  },
   "dozvola": {
    "en": "permit",
    "vocab": "dozvola"
@@ -382,55 +386,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "When does Luka have to bring the car back?",
-     "optionsLang": "en",
+     "question": "*Do kada Luka mora da vrati auto?*",
+     "optionsLang": "sr",
      "options": [
-      "By midnight",
-      "Tomorrow",
-      "By eight"
+      "Do sutra",
+      "Do podne",
+      "Do osam"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Tara: *Dobro. Ali moraš da vratiš auto do osam, imam obaveze.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Can Luka smoke in the car?",
-     "optionsLang": "en",
+     "question": "*Sme li Luka da puši u autu?*",
+     "optionsLang": "sr",
      "options": [
-      "Only with the window open",
-      "No, it's forbidden",
-      "Yes"
+      "Sme ako otvori prozor",
+      "Sme",
+      "Ne sme"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Tara: *Ne smeš! Zabranjeno je.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Znaš li da voziš?",
-     "translation": "Can you drive?",
-     "options": [
-      "Znaš, naravno!",
-      "Vozim li.",
-      "Znam, naravno!"
+     "type": "fill",
+     "text": "___, naravno!",
+     "translation": "I can, of course!",
+     "accepted": [
+      "Znam"
      ],
-     "correct": 2
+     "options": [
+      "Znaš",
+      "Znam"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Smem li da pušim?",
-     "translation": "Am I allowed to smoke?",
-     "options": [
-      "Ne smeš!",
-      "Smeš li.",
-      "Ne moraš!"
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Ne smeš!",
+     "translation": "You mustn't!",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -465,10 +465,6 @@
       [
        "moguće",
        "possible"
-      ],
-      [
-       "nemoguće",
-       "impossible"
       ]
      ]
     }
@@ -511,9 +507,9 @@
      "translation": "Luka has to bring the car back by eight.",
      "answer": "pick",
      "options": [
-      "To je moguće?",
       "Luka mora da vrati auto do osam.",
-      "Treba da sipaš gorivo pre puta."
+      "Smem li da pušim ovde?",
+      "Ovde je pušenje zabranjeno? Da, zabranjeno je pušenje."
      ]
     },
     {
@@ -552,7 +548,7 @@
      ],
      "distractors": [
       "can't",
-      "until"
+      "book"
      ]
     },
     {
@@ -636,9 +632,9 @@
      "translation": "Can you help me?",
      "answer": "pick",
      "options": [
-      "Možeš li da mi pomogneš?",
-      "Šta piju? Pivo.",
-      "Možemo da idemo peške."
+      "Mogu li da uzmem tvoj auto?",
+      "Imam obaveze, moram da idem.",
+      "Možeš li da mi pomogneš?"
      ]
     },
     {
@@ -661,8 +657,8 @@
       "He can't come, he's ill."
      ],
      "distractors": [
-      "anything",
-      "go"
+      "have",
+      "will"
      ]
     },
     {
@@ -760,9 +756,9 @@
      "translation": "We should go, it's late.",
      "answer": "pick",
      "options": [
-      "Ne moraš da dođeš.",
       "Treba da idemo, kasno je.",
-      "Smem li da uđem?"
+      "Telefon je u autu.",
+      "Ovde ne smeš da pušiš."
      ]
     },
     {
@@ -786,7 +782,7 @@
      ],
      "distractors": [
       "has",
-      "need"
+      "day"
      ]
     },
     {
@@ -884,9 +880,9 @@
      "translation": "No smoking.",
      "answer": "pick",
      "options": [
+      "Nemoguće je da je već osam!",
       "Zabranjeno je pušenje.",
-      "Ne znam da kuvam sarmu.",
-      "Ne može da dođe, bolestan je."
+      "Možemo da idemo peške."
      ]
     },
     {
@@ -924,8 +920,8 @@
       "Children aren't allowed to drink coffee."
      ],
      "distractors": [
-      "he's",
-      "kafana"
+      "watch",
+      "he's"
      ]
     },
     {
@@ -1013,9 +1009,9 @@
      "translation": "I can't cook sarma.",
      "answer": "pick",
      "options": [
-      "Mogu li da uđem?",
-      "Ne znam da kuvam sarmu.",
-      "Mogu li da uzmem tvoj auto?"
+      "Moraš da mi doneseš hleb.",
+      "Ne volim da sedim u autu.",
+      "Ne znam da kuvam sarmu."
      ]
     },
     {
@@ -1038,8 +1034,8 @@
       "Luka can drive."
      ],
      "distractors": [
-      "about",
-      "swim"
+      "kafana",
+      "about"
      ]
     },
     {
@@ -1137,9 +1133,9 @@
      "translation": "You don't have to bring anything.",
      "answer": "pick",
      "options": [
-      "Ne moraš.",
+      "Telefon je u autu.",
       "Ne moraš ništa da doneseš.",
-      "Nemoj, molim te!"
+      "Tara ne sme da vozi posle piva."
      ]
     },
     {
@@ -1162,8 +1158,8 @@
       "You don't have to, but you can."
      ],
      "distractors": [
-      "who's",
-      "can't"
+      "too",
+      "no"
      ]
     },
     {
@@ -1238,9 +1234,9 @@
      "translation": "Is he allowed to drink? He isn't, he's driving!",
      "answer": "pick",
      "options": [
-      "Zabranjeno je.",
-      "Nemoguće je da je već osam!",
-      "Da li sme da pije? Ne sme, vozi!"
+      "Gorivo? Treba da sipaš.",
+      "Da li sme da pije? Ne sme, vozi!",
+      "Ne moraš, ali možeš."
      ]
     },
     {
@@ -1259,9 +1255,9 @@
      "translation": "Is smoking forbidden in the kafana?",
      "answer": "pick",
      "options": [
-      "Una mora da vrati knjigu.",
-      "Ne može da dođe, bolestan je.",
-      "Zabranjeno je pušenje u kafani?"
+      "Zabranjeno je pušenje u kafani?",
+      "Mogu li da uzmem tvoj auto?",
+      "Una mora da vrati knjigu."
      ]
     },
     {
@@ -1280,9 +1276,9 @@
      "translation": "You don't have to worry.",
      "answer": "pick",
      "options": [
-      "Imam previše obaveza.",
-      "Možemo da idemo sutra.",
-      "Ne moraš da brineš."
+      "Treba da vrati ključeve.",
+      "Ne moraš da brineš.",
+      "Imam obaveze, moram da idem."
      ]
     },
     {
@@ -1301,9 +1297,9 @@
      "translation": "Will you bring beer?",
      "answer": "pick",
      "options": [
-      "Moram da idem.",
+      "Ne smeš!",
       "Hoćeš da doneseš pivo?",
-      "Ne moraš, ali možeš."
+      "Šta hoćeš da kažeš?"
      ]
     },
     {
@@ -1322,8 +1318,8 @@
      "translation": "You should fill up before the trip.",
      "answer": "pick",
      "options": [
-      "Umeš li da sviraš gitaru?",
-      "Gosti ne smeju da sviraju posle deset.",
+      "Deca ne smeju da piju kafu.",
+      "Šta treba da radim?",
       "Treba da sipaš gorivo pre puta."
      ]
     },
@@ -1351,9 +1347,9 @@
      "translation": "Don't say that!",
      "answer": "pick",
      "options": [
-      "Ko sme da vozi?",
-      "Zabranjeno je pušenje u kafani?",
-      "Nemoj to da kažeš!"
+      "Ne moraš da brineš.",
+      "Nemoj to da kažeš!",
+      "Tara ne sme da vozi posle piva."
      ]
     },
     {
@@ -1372,9 +1368,9 @@
      "translation": "You should buy a ticket.",
      "answer": "pick",
      "options": [
-      "Ne treba da brineš.",
-      "Nemoj da kasniš!",
-      "Treba da kupiš kartu."
+      "Una mora da radi do sedam.",
+      "Treba da kupiš kartu.",
+      "Zabranjeno je."
      ]
     },
     {
@@ -1393,9 +1389,9 @@
      "translation": "Can we now?",
      "answer": "pick",
      "options": [
-      "Treba da kupiš kartu.",
       "Možemo li sad?",
-      "Gorivo? Treba da sipaš."
+      "Zabranjeno je pušenje u kafani?",
+      "Ko sme da vozi?"
      ]
     },
     {
@@ -1414,9 +1410,9 @@
      "translation": "May I come in now?",
      "answer": "pick",
      "options": [
-      "Mogu li?",
-      "Treba da vrati ključeve.",
-      "Smem li da uđem sad?"
+      "Smem li da uđem sad?",
+      "Ne smeš!",
+      "Nemoguće je da je već osam!"
      ]
     },
     {
@@ -1435,9 +1431,9 @@
      "translation": "He should give the keys back.",
      "answer": "pick",
      "options": [
-      "Šta treba da radim?",
+      "Ne znam da kuvam sarmu.",
       "Treba da vrati ključeve.",
-      "Ovde je pušenje zabranjeno? Da, zabranjeno je pušenje."
+      "To je moguće?"
      ]
     },
     {
@@ -1464,9 +1460,9 @@
      "translation": "The phone is in the car.",
      "answer": "pick",
      "options": [
+      "Ne volim da sedim u autu.",
       "Telefon je u autu.",
-      "Treba da učim.",
-      "Ne moraš ništa da doneseš."
+      "Možemo li sad?"
      ]
     },
     {
@@ -1485,9 +1481,9 @@
      "translation": "The children drink juice.",
      "answer": "pick",
      "options": [
-      "Smem li da uđem sad?",
-      "Da li sme da pije? Ne sme, vozi!",
-      "Deca piju sok."
+      "Treba da učim.",
+      "Deca piju sok.",
+      "Nemoguće!"
      ]
     },
     {
@@ -1506,8 +1502,8 @@
      "translation": "Guests aren't allowed to play music after ten.",
      "answer": "pick",
      "options": [
-      "Šta hoćeš da kažeš?",
-      "Tara ne sme da vozi posle piva.",
+      "Treba da sipaš gorivo pre puta.",
+      "Mogu li da uzmem tvoj auto?",
       "Gosti ne smeju da sviraju posle deset."
      ]
     },
@@ -1535,9 +1531,9 @@
      "translation": "Don't be late!",
      "answer": "pick",
      "options": [
-      "Gosti ne smeju da sviraju posle deset.",
-      "Moraš da probaš sarmu!",
-      "Nemoj da kasniš!"
+      "Nemoguće je da je već osam!",
+      "Nemoj da kasniš!",
+      "Ne mogu da dođem sutra."
      ]
     },
     {
@@ -1556,8 +1552,8 @@
      "translation": "You don't need to worry about me.",
      "answer": "pick",
      "options": [
-      "Treba da sipaš gorivo pre puta.",
-      "Treba da zoveš mamu.",
+      "Nemoguće!",
+      "Moraš da vratiš novac.",
       "Ne treba da brineš za mene."
      ]
     }
@@ -1606,8 +1602,8 @@
       "Do you have a permit?"
      ],
      "distractors": [
-      "drive",
-      "it's"
+      "already",
+      "smoking"
      ]
     },
     {
@@ -1633,8 +1629,8 @@
       "There's a smoking ban here."
      ],
      "distractors": [
-      "speak",
-      "it's"
+      "tell",
+      "ticket"
      ]
     },
     {
@@ -1660,8 +1656,8 @@
       "I haven't broken any rule."
      ],
      "distractors": [
-      "isn't",
-      "help"
+      "bring",
+      "isn't"
      ]
     },
     {
@@ -1762,7 +1758,7 @@
      ],
      "distractors": [
       "keys",
-      "take"
+      "by"
      ]
     },
     {
@@ -1788,8 +1784,8 @@
       "There's a notice in the lift."
      ],
      "distractors": [
-      "that",
-      "anything"
+      "children",
+      "saturday"
      ]
     },
     {
@@ -1815,8 +1811,8 @@
       "This exercise is easy."
      ],
      "distractors": [
-      "yes",
-      "guests"
+      "serbian",
+      "book"
      ]
     },
     {
@@ -1971,16 +1967,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Moraš li da radiš u subotu?",
-     "translation": "Do you have to work on Saturday?",
-     "options": [
-      "Moram li.",
-      "Ne moram, srećom.",
-      "Ne smem, srećom."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Ne moram, srećom.",
+     "translation": "I don't have to, luckily.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -2033,8 +2023,8 @@
      "translation": "It's possible, we'll see.",
      "answer": "pick",
      "options": [
-      "Treba da kupiš kartu.",
-      "Ko sme da vozi?",
+      "Deca smeju da gledaju film? Smeju.",
+      "Zabranjeno je.",
       "Moguće je, videćemo."
      ]
     },
@@ -2054,9 +2044,9 @@
      "translation": "I have too many things to do.",
      "answer": "pick",
      "options": [
-      "Deca ne smeju da piju kafu.",
-      "Moguće je, videćemo.",
-      "Imam previše obaveza."
+      "Imam previše obaveza.",
+      "Zabranjeno je pušenje u kafani?",
+      "Moraš da mi doneseš hleb."
      ]
     },
     {

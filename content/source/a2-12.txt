@@ -94,10 +94,10 @@ konobar: Može. Toliko? = Sure. Is that all?
 you: Toliko, hvala. = That's all, thanks.
 konobar: Par minuta, stiže! = A couple of minutes, it's coming!
 
-qe: How many people are there? -> Five | Four | Three
-qe: What does Ana want? -> Tea | Juice | Coffee
-say konobar: Koliko vas je? = How many of you are there? -> Ima nas pet. | Ima nas pet osobe. | Pet nas je ima.
-say konobar: Šta ćete? = What will you have? -> Dve kafe i tri piva. | Dva kafe i tri pivo. | Dve kafa i tri piva.
+qs: Za koliko osoba je sto? -> Za pet | Za četiri | Za tri @2
+qs: Šta hoće Ana? -> Čaj | Sok | Kafu @5
+s type: Ima nas pet. = There are five of us.
+fill: Dve ___ i tri piva. = Two coffees and three beers. -> kafe | kafa
 q: “Two coffees”: -> dve kafe | dva kafe | dve kafa
 match: osoba = person; nekoliko = a few; jednom = once; porcija = portion; toliko = that much
 
@@ -196,7 +196,7 @@ roleplay: Your turn: order for the group
 + Da, toliko. Hvala! -> end
 - Toliko je pet. :: Just *Toliko, hvala*.
 
-say jelena: Koliko puta nedeljno ideš u teretanu? = How many times a week do you go to the gym? -> Tri puta. | Tri jednom. | Tri puta je.
+s type: Tri puta. = Three times.
 s type: Dve kafe i tri čaja. = Two coffees and three teas.
 s tiles: Imamo dve porcije. = We have two portions.
 s listen: Ima nas četiri? Ne, pet! = Are there four of us? No, five!
@@ -209,6 +209,7 @@ s pick: Jedna osoba ili dve? = One person or two?
 s listen: Šta ćete da popijete? = What would you like to drink?
 s pick: A za jelo? Ćevapi! = And to eat? Ćevapi!
 s listen: Šta ima za jelo? = What is there to eat?
+s listen: Koliko puta nedeljno ideš u teretanu? = How many times a week do you go to the gym?
 
 ## extra Roughly ten, or double
 desetina = about ten [n f] | Ima nas desetina. = There are about ten of us.

@@ -184,6 +184,10 @@
   "kupuje": {
    "en": "(he, she) buys"
   },
+  "platila": {
+   "en": "paid (woman)",
+   "vocab": "platiti"
+  },
   "ponavljanje": {
    "en": "repetition",
    "vocab": "ponavljanje"
@@ -385,55 +389,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Alberto buy?",
-     "optionsLang": "en",
+     "question": "*Šta je Alberto kupio Nenadu?*",
+     "optionsLang": "sr",
      "options": [
-      "Nothing",
-      "A present for Una",
-      "A book for Nenad"
+      "Vino",
+      "Knjigu",
+      "Šal"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Jesam, kupio sam knjigu za tvog tatu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Did he pay the bill?",
-     "optionsLang": "en",
+     "question": "*Zašto Alberto nije platio račun?*",
+     "optionsLang": "sr",
      "options": [
-      "No, the website didn't work",
-      "No, Una had already paid",
-      "Yes, he paid it on the website"
+      "Sajt nije radio",
+      "Nije imao para",
+      "Una ga je već platila"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Nisam… Plaćao sam, ali sajt nije radio.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Jesi li kupio nešto?",
-     "translation": "Did you buy anything?",
-     "options": [
-      "Jesam, kupio sam knjigu.",
-      "Jesam, kupovao sam knjigu.",
-      "Predivno je, mirno!"
+     "type": "fill",
+     "text": "Jesam, ___ sam knjigu.",
+     "translation": "I did, I bought a book.",
+     "accepted": [
+      "kupio"
      ],
-     "correct": 0
+     "options": [
+      "kupio",
+      "kupovao"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Jesi li pročitao knjigu?",
-     "translation": "Did you finish the book?",
-     "options": [
-      "Jesam, čitao sam je!",
-      "Plava je lepša.",
-      "Jesam, pročitao sam je!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Jesam, pročitao sam je!",
+     "translation": "I did, I finished reading it!",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -514,9 +514,9 @@
      "translation": "I was reading the book for two hours.",
      "answer": "pick",
      "options": [
-      "Ne volim gramatiku.",
-      "Treba otvoriti prozor.",
-      "Čitao sam knjigu dva sata."
+      "Uzimam tri kafe dnevno.",
+      "Čitao sam knjigu dva sata.",
+      "Završio sam."
      ]
     },
     {
@@ -567,8 +567,8 @@
       "I studied Serbian all day."
      ],
      "distractors": [
-      "who's",
-      "got"
+      "by",
+      "have"
      ]
     },
     {
@@ -652,9 +652,9 @@
      "translation": "I love reading.",
      "answer": "pick",
      "options": [
-      "Video sam tvog tatu.",
-      "Hoćeš da te zovem sutra?",
-      "Volim da čitam."
+      "Ko plaća? Ja ću da platim.",
+      "Volim da čitam.",
+      "Zašto uzimaš moju jaknu?"
      ]
     },
     {
@@ -677,8 +677,8 @@
       "I don't like studying grammar."
      ],
      "distractors": [
-      "aspect",
-      "film"
+      "imperfective",
+      "ours"
      ]
     },
     {
@@ -777,8 +777,8 @@
      "answer": "pick",
      "options": [
       "Ko plaća? Ja ću da platim.",
-      "Završio sam posao.",
-      "Moram da završim projekat."
+      "Hoću da počnem odmah.",
+      "Klasika, opet kasni!"
      ]
     },
     {
@@ -801,7 +801,7 @@
       "I buy bread every day."
      ],
      "distractors": [
-      "an",
+      "should",
       "interesting"
      ]
     },
@@ -904,9 +904,9 @@
      "translation": "Marko used to come every Saturday.",
      "answer": "pick",
      "options": [
+      "Nije lako početi.",
       "Marko je dolazio svake subote.",
-      "Una uvek kupuje previše.",
-      "Moram da pročitam mejl."
+      "Pozvao sam goste, a oni su dolazili ceo dan."
      ]
     },
     {
@@ -929,7 +929,7 @@
       "Who took my phone?"
      ],
      "distractors": [
-      "started",
+      "film",
       "cash"
      ]
     },
@@ -1033,8 +1033,8 @@
      "answer": "pick",
      "options": [
       "Završio sam posao.",
-      "Uvek plaćam karticom.",
-      "Volim da učim reči."
+      "Sutra kupujem novi telefon.",
+      "Volim da učim srpski."
      ]
     },
     {
@@ -1058,7 +1058,7 @@
      ],
      "distractors": [
       "going",
-      "coffee"
+      "took"
      ]
     },
     {
@@ -1194,8 +1194,8 @@
      "translation": "I invited the guests, and they kept arriving all day.",
      "answer": "pick",
      "options": [
-      "Treba kupiti hleb.",
-      "Pozvao sam Marka na žurku.",
+      "Završio sam.",
+      "Kupio sam knjigu za tvog brata.",
       "Pozvao sam goste, a oni su dolazili ceo dan."
      ]
     },
@@ -1257,8 +1257,8 @@
      "translation": "We need to buy bread.",
      "answer": "pick",
      "options": [
-      "Pozvao sam Marka na žurku.",
-      "Uzmi jednu!",
+      "Klasika!",
+      "Uzimam tri kafe dnevno.",
       "Treba kupiti hleb."
      ]
     },
@@ -1278,9 +1278,9 @@
      "translation": "We need to open the window.",
      "answer": "pick",
      "options": [
-      "Moram da završim do pet.",
+      "Kada će se otvoriti nova prodavnica?",
       "Treba otvoriti prozor.",
-      "Nesvršeni vid: radim, radim, radim…"
+      "Kupio sam knjigu za tvog brata."
      ]
     },
     {
@@ -1299,9 +1299,9 @@
      "translation": "I like paying by card.",
      "answer": "pick",
      "options": [
-      "Pročitao sam.",
       "Volim da plaćam karticom.",
-      "Dolazio je kod nas svaki dan."
+      "Pročitao sam sve što si napisala.",
+      "Ko otvara prodavnicu ujutru?"
      ]
     },
     {
@@ -1320,9 +1320,9 @@
      "translation": "You don't have to take everything.",
      "answer": "pick",
      "options": [
-      "Čitati, pročitati.",
       "Ne moraš da uzimaš sve.",
-      "Ne treba otvarati prozor zimi."
+      "Otvorio sam vrata.",
+      "Kada počinje film?"
      ]
     },
     {
@@ -1341,9 +1341,9 @@
      "translation": "Tomorrow I'm buying a new phone.",
      "answer": "pick",
      "options": [
-      "Imam vremena do petka.",
-      "Treba kupiti hleb.",
-      "Sutra kupujem novi telefon."
+      "Pozvao sam Marka.",
+      "Sutra kupujem novi telefon.",
+      "Pročitao sam onu knjigu!"
      ]
     },
     {
@@ -1370,9 +1370,9 @@
      "translation": "You should buy local.",
      "answer": "pick",
      "options": [
-      "Hoćeš da te zovem sutra?",
-      "Kupio sam knjigu za tvog brata.",
-      "Treba kupovati domaće."
+      "Nije lako početi.",
+      "Treba kupovati domaće.",
+      "Ne smeš otvarati vrata noću."
      ]
     },
     {
@@ -1391,9 +1391,9 @@
      "translation": "Imperfective aspect: kupovati. Perfective aspect: kupiti.",
      "answer": "pick",
      "options": [
-      "Ne volim da učim gramatiku.",
+      "Kupio sam poklon.",
       "Nesvršeni vid: kupovati. Svršeni vid: kupiti.",
-      "Baba je dolazila kod nas leti."
+      "Ljudi su dolazili ceo dan."
      ]
     },
     {
@@ -1412,9 +1412,9 @@
      "translation": "Perfective aspect: the job is done.",
      "answer": "pick",
      "options": [
-      "Tražim prodavnicu.",
-      "Svršeni vid: posao je gotov.",
-      "Mama kupuje poklone za sve."
+      "Svaki dan kupujem hleb, ali danas sam kupio i kolač.",
+      "Kupujem hleb svaki dan.",
+      "Svršeni vid: posao je gotov."
      ]
     },
     {
@@ -1433,9 +1433,9 @@
      "translation": "When will the new shop open?",
      "answer": "pick",
      "options": [
-      "Nesvršeni vid: kupovati. Svršeni vid: kupiti.",
-      "Kada će se otvoriti nova prodavnica?",
-      "Volim da učim reči."
+      "Vid je težak, ali je važno.",
+      "Treba otvoriti prozor.",
+      "Kada će se otvoriti nova prodavnica?"
      ]
     },
     {
@@ -1455,8 +1455,8 @@
      "answer": "pick",
      "options": [
       "Ne smeš otvarati vrata noću.",
-      "Uzmi jednu!",
-      "Uzimaš li lek?"
+      "Čitati, pročitati.",
+      "Posao završavam u pet."
      ]
     },
     {
@@ -1483,9 +1483,9 @@
      "translation": "Do you want me to call you tomorrow?",
      "answer": "pick",
      "options": [
-      "Hoćeš da te zovem sutra?",
-      "Pročitao sam onu knjigu!",
-      "Račun za struju je visok."
+      "Una je napisala poruku.",
+      "Plaćati karticom je lako.",
+      "Hoćeš da te zovem sutra?"
      ]
     },
     {
@@ -1504,9 +1504,9 @@
      "translation": "We can start now.",
      "answer": "pick",
      "options": [
-      "Pročitao sam onu knjigu!",
+      "Jesam, pročitao sam je!",
       "Možemo početi sad.",
-      "Pozvao sam Marka na žurku."
+      "Una mi je napisala poruku."
      ]
     },
     {
@@ -1525,9 +1525,9 @@
      "translation": "It's hard to start early every day.",
      "answer": "pick",
      "options": [
-      "Pročitao sam onu knjigu!",
+      "Treba dolaziti na vreme.",
       "Teško je počinjati svaki dan rano.",
-      "Kada će se otvoriti nova prodavnica?"
+      "Ne volim plaćati gotovinom."
      ]
     },
     {
@@ -1546,9 +1546,9 @@
      "translation": "I have to finish the project.",
      "answer": "pick",
      "options": [
-      "Ko otvara prodavnicu ujutru?",
-      "Baba je dolazila kod nas leti.",
-      "Moram da završim projekat."
+      "Uzeo sam ključeve.",
+      "Moram da završim projekat.",
+      "Ko kupuje hleb danas?"
      ]
     },
     {
@@ -1567,9 +1567,9 @@
      "translation": "Finishing work late is boring.",
      "answer": "pick",
      "options": [
-      "Završavati posao kasno je dosadno.",
-      "Baba je dolazila kod nas leti.",
-      "Ko otvara prodavnicu ujutru?"
+      "Kupio sam poklone.",
+      "Treba uzeti kišobran.",
+      "Završavati posao kasno je dosadno."
      ]
     },
     {
@@ -1597,8 +1597,8 @@
      "answer": "pick",
      "options": [
       "Volim da učim reči.",
-      "Nesvršeni vid: radim, radim, radim…",
-      "Počeo je da pada sneg."
+      "Počeo je da pada sneg.",
+      "Kupio sam poklon."
      ]
     },
     {
@@ -1617,9 +1617,9 @@
      "translation": "You don't have to take a taxi, there's a bus.",
      "answer": "pick",
      "options": [
-      "Kupio sam poklone.",
+      "Hoću da počnem odmah.",
       "Ne moraš uzimati taksi, ima autobus.",
-      "Uvek uzimam kafu sa mlekom."
+      "Sutra počinjem novi posao, a Una počinje u ponedeljak."
      ]
     },
     {
@@ -1646,9 +1646,9 @@
      "translation": "You need to take the medicine three times a day.",
      "answer": "pick",
      "options": [
+      "Moram da završim ovo danas.",
       "Treba uzimati lek tri puta dnevno.",
-      "Završio sam posao.",
-      "Kupio sam knjigu za tvog brata."
+      "Učio sam srpski."
      ]
     },
     {
@@ -1667,9 +1667,9 @@
      "translation": "You should arrive on time.",
      "answer": "pick",
      "options": [
-      "Volim da čitam.",
+      "Moram da završim ovo danas.",
       "Treba dolaziti na vreme.",
-      "Treba završiti do petka."
+      "Kada počinje utakmica?"
      ]
     },
     {
@@ -1688,9 +1688,9 @@
      "translation": "I kept trying to pay, and finally I paid!",
      "answer": "pick",
      "options": [
-      "Pročitao sam tvoju poruku.",
-      "Plaćao sam, plaćao, i konačno sam platio!",
-      "Sutra kupujem novi telefon."
+      "Pozvao sam Marka na žurku.",
+      "Nove reči, svaki dan!",
+      "Plaćao sam, plaćao, i konačno sam platio!"
      ]
     }
    ]
@@ -1717,9 +1717,9 @@
      "translation": "Mum used to come every Saturday.",
      "answer": "pick",
      "options": [
-      "Mama je dolazila svake subote.",
-      "Uvek uzimam kafu sa mlekom.",
-      "Kupovao sam poklone ceo dan."
+      "Jesam, pročitao sam je!",
+      "Možeš uzeti moj kišobran.",
+      "Mama je dolazila svake subote."
      ]
     },
     {
@@ -1738,9 +1738,9 @@
      "translation": "Did you manage?",
      "answer": "pick",
      "options": [
-      "Volim da učim srpski.",
-      "Posao završavam u pet.",
-      "Jesi li uspeo?"
+      "Jesi li uspeo?",
+      "Pročitao sam.",
+      "Ko je otvorio prozor?"
      ]
     },
     {
@@ -1759,9 +1759,9 @@
      "translation": "Typical!",
      "answer": "pick",
      "options": [
-      "Moram da počnem da učim.",
-      "Klasika!",
-      "Svršeni vid: posao je gotov."
+      "Sutra počinjem novi posao, a Una počinje u ponedeljak.",
+      "Film je počeo.",
+      "Klasika!"
      ]
     },
     {
@@ -1780,9 +1780,9 @@
      "translation": "I bought the presents.",
      "answer": "pick",
      "options": [
+      "Treba platiti račun do petka.",
       "Kupio sam poklone.",
-      "Nove reči, svaki dan!",
-      "Treba plaćati na vreme."
+      "Klasika!"
      ]
     },
     {
@@ -1801,9 +1801,9 @@
      "translation": "I took your jacket, sorry!",
      "answer": "pick",
      "options": [
-      "Sutra kupujem novi telefon.",
       "Uzeo sam tvoju jaknu, izvini!",
-      "Teško je počinjati svaki dan rano."
+      "Naučio sam nove reči.",
+      "Kada počinje utakmica?"
      ]
     }
    ]
@@ -1830,9 +1830,9 @@
      "translation": "I've learned to cook.",
      "answer": "pick",
      "options": [
+      "Nisam uspeo da kupim kartu.",
       "Naučio sam da kuvam.",
-      "Imam vremena do petka.",
-      "Svake subote idemo na pijacu."
+      "Treba uzimati lek tri puta dnevno."
      ]
     },
     {
@@ -1852,8 +1852,8 @@
      "answer": "pick",
      "options": [
       "Pročitao sam onu knjigu!",
-      "Petkom završavam ranije.",
-      "Kada počinje utakmica?"
+      "Sutra počinjem novi posao, a Una počinje u ponedeljak.",
+      "Ne volim završavati kasno."
      ]
     },
     {
@@ -1872,9 +1872,9 @@
      "translation": "Paying by card is easy.",
      "answer": "pick",
      "options": [
-      "Ceo dan sam učio srpski.",
       "Plaćati karticom je lako.",
-      "Volim da učim reči."
+      "Ko je otvorio prozor?",
+      "Pročitao sam tvoju poruku."
      ]
     },
     {
@@ -1893,9 +1893,9 @@
      "translation": "It's easy to start, hard to finish.",
      "answer": "pick",
      "options": [
-      "Uzimao sam autobus svaki dan.",
-      "Lako je početi, teško je završiti.",
-      "Počeo je da pada sneg."
+      "Ne volim da počnem rano.",
+      "Treba uzimati lek tri puta dnevno.",
+      "Lako je početi, teško je završiti."
      ]
     },
     {
@@ -1914,9 +1914,9 @@
      "translation": "Every Saturday we go to the market.",
      "answer": "pick",
      "options": [
+      "Uvek završavam kasno.",
       "Svake subote idemo na pijacu.",
-      "Ljudi su dolazili ceo dan.",
-      "Plaćati karticom je lako."
+      "Ne volim plaćati gotovinom."
      ]
     }
    ]
@@ -1943,8 +1943,8 @@
      "translation": "I've got time until Friday.",
      "answer": "pick",
      "options": [
-      "Mama kupuje poklone za sve.",
-      "Marko je dolazio svake subote.",
+      "Klasika, opet kasni!",
+      "Završio sam.",
       "Imam vremena do petka."
      ]
     },
@@ -1964,9 +1964,9 @@
      "translation": "Tomorrow I start a new job, and Una starts on Monday.",
      "answer": "pick",
      "options": [
-      "Ne volim da uzimam lekove.",
       "Sutra počinjem novi posao, a Una počinje u ponedeljak.",
-      "Kada počinje film?"
+      "Dolazio je kod nas svaki dan.",
+      "Kupovao sam poklone ceo dan."
      ]
     },
     {
@@ -1985,9 +1985,9 @@
      "translation": "I'm afraid to start.",
      "answer": "pick",
      "options": [
-      "Volim da učim reči.",
-      "Učio sam srpski.",
-      "Bojim se da počnem."
+      "Ko te je naučio?",
+      "Bojim se da počnem.",
+      "Lako je početi, teško je završiti."
      ]
     },
     {
@@ -2006,9 +2006,9 @@
      "translation": "I'm looking for a shop.",
      "answer": "pick",
      "options": [
-      "Uzeo sam ih.",
       "Tražim prodavnicu.",
-      "Treba platiti račun do petka."
+      "Uvek završavam kasno.",
+      "Kupio sam knjigu za tvog brata."
      ]
     },
     {
@@ -2027,9 +2027,9 @@
      "translation": "New words, every day!",
      "answer": "pick",
      "options": [
-      "Hoću da pročitam celu knjigu.",
       "Nove reči, svaki dan!",
-      "Kada počinje film?"
+      "Treba učiti, ne samo gledati.",
+      "Ana je dolazila svaki dan."
      ]
     }
    ]
@@ -2056,9 +2056,9 @@
      "translation": "I saw your dad.",
      "answer": "pick",
      "options": [
-      "Prodavnica se otvara u sedam.",
       "Video sam tvog tatu.",
-      "Ne volim završavati posao kasno."
+      "Treba platiti račun do petka.",
+      "Učio sam srpski."
      ]
     },
     {
@@ -2077,9 +2077,9 @@
      "translation": "Are you taking the medicine?",
      "answer": "pick",
      "options": [
-      "Petkom završavam ranije.",
-      "Kupio sam poklon za Unu.",
-      "Uzimaš li lek?"
+      "Ko kupuje hleb danas?",
+      "Uzimaš li lek?",
+      "Idem u prodavnicu."
      ]
     },
     {
@@ -2098,9 +2098,9 @@
      "translation": "Learning Serbian is interesting.",
      "answer": "pick",
      "options": [
+      "Naučio sam da kuvam.",
       "Učiti srpski je zanimljivo.",
-      "Nove reči, svaki dan!",
-      "Uzeo sam ih."
+      "Ko kupuje hleb danas?"
      ]
     },
     {
@@ -2119,9 +2119,9 @@
      "translation": "Take the medicines after meals.",
      "answer": "pick",
      "options": [
-      "Uvek završavam kasno.",
-      "Moram da pročitam mejl.",
-      "Pij lekove posle jela."
+      "Pij lekove posle jela.",
+      "Pročitao sam tvoju poruku.",
+      "Moram da platim račun."
      ]
     },
     {
@@ -2140,9 +2140,9 @@
      "translation": "Granny used to come to ours in summer.",
      "answer": "pick",
      "options": [
-      "Učio sam srpski.",
       "Baba je dolazila kod nas leti.",
-      "Mama kupuje poklone za sve."
+      "Kupio sam knjigu za tvog brata.",
+      "Treba pozvati babu."
      ]
     }
    ]
@@ -2169,9 +2169,9 @@
      "translation": "Who's buying bread today?",
      "answer": "pick",
      "options": [
-      "Kupujem hleb svaki dan.",
-      "Klasika, opet kasni!",
-      "Ko kupuje hleb danas?"
+      "Ljudi su dolazili ceo dan.",
+      "Ko kupuje hleb danas?",
+      "Volim da plaćam karticom."
      ]
     },
     {
@@ -2190,9 +2190,9 @@
      "translation": "I used to take the bus every day.",
      "answer": "pick",
      "options": [
-      "Volim da čitam, ali nemam vremena.",
+      "Pročitao sam.",
       "Uzimao sam autobus svaki dan.",
-      "Pročitao sam onu knjigu!"
+      "Klasika!"
      ]
     },
     {
@@ -2211,9 +2211,9 @@
      "translation": "I don't like finishing work late.",
      "answer": "pick",
      "options": [
-      "Vid je težak, ali je važno.",
-      "Una mi je napisala poruku.",
-      "Ne volim završavati posao kasno."
+      "Ne volim završavati posao kasno.",
+      "Moram da počnem da učim.",
+      "Una uvek kupuje previše."
      ]
     },
     {
@@ -2232,9 +2232,9 @@
      "translation": "The bakery opens at six.",
      "answer": "pick",
      "options": [
+      "Plaćati karticom je lako.",
       "Pekara se otvara u šest.",
-      "Ne volim da počnem rano.",
-      "Video sam tvog tatu."
+      "Čitao sam knjigu dva sata."
      ]
     },
     {
@@ -2253,9 +2253,9 @@
      "translation": "I read your message.",
      "answer": "pick",
      "options": [
-      "Uvek plaćam karticom.",
-      "Pročitao sam onu knjigu!",
-      "Pročitao sam tvoju poruku."
+      "Svake subote idemo na pijacu.",
+      "Pročitao sam tvoju poruku.",
+      "Uvek plaćam karticom."
      ]
     },
     {
@@ -2274,9 +2274,23 @@
      "translation": "The electricity bill is high.",
      "answer": "pick",
      "options": [
+      "Klasika!",
       "Račun za struju je visok.",
-      "Klasika, opet kasni!",
-      "Mama kupuje poklone za sve."
+      "Baba je dolazila kod nas leti."
+     ]
+    },
+    {
+     "id": "e13",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Una je napisala poruku.",
+     "accepted": [
+      "Una wrote a message."
+     ],
+     "distractors": [
+      "typical",
+      "is"
      ]
     }
    ]
@@ -2317,7 +2331,7 @@
      ],
      "distractors": [
       "afraid",
-      "reading"
+      "bought"
      ]
     },
     {
@@ -2343,8 +2357,8 @@
       "Why do you always put everything off?"
      ],
      "distractors": [
-      "shopping",
-      "can"
+      "ana",
+      "granny"
      ]
     },
     {
@@ -2477,16 +2491,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Jesi li pročitao moju knjigu?",
-     "translation": "Did you read my book?",
-     "options": [
-      "Čitam je, još nisam završio.",
-      "Čitam je, još nisam završila.",
-      "Prvi je bolji."
+     "type": "fill",
+     "text": "Čitam je, još nisam ___.",
+     "translation": "I'm reading it, I haven't finished yet. (Alberto speaking)",
+     "accepted": [
+      "završio"
      ],
-     "correct": 0
+     "options": [
+      "završila",
+      "završio"
+     ]
     },
     {
      "id": "e3",
@@ -2539,8 +2553,8 @@
      "translation": "Ana used to come every day.",
      "answer": "pick",
      "options": [
-      "Ne moraš uzimati taksi, ima autobus.",
-      "Klasika!",
+      "Treba platiti račun do petka.",
+      "Ne volim gramatiku.",
       "Ana je dolazila svaki dan."
      ]
     },
@@ -2560,9 +2574,9 @@
      "translation": "I love studying Serbian.",
      "answer": "pick",
      "options": [
-      "Treba pozvati babu.",
       "Volim da učim srpski.",
-      "Otvorio sam vrata."
+      "Ne volim završavati posao kasno.",
+      "Dolazio je kod nas svaki dan."
      ]
     },
     {

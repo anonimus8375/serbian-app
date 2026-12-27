@@ -318,55 +318,50 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto bring for Mira?",
-     "optionsLang": "en",
+     "question": "*Šta je za Miru?*",
+     "optionsLang": "sr",
      "options": [
-      "Wine",
-      "Chocolate",
-      "Flowers"
+      "Cveće",
+      "Vino",
+      "Čokolada"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Tetka Mira: *Cveće! Hvala, nije trebalo!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto ask at the door?",
+     "question": "*Da se izujem?* What does Alberto ask at the door?",
      "optionsLang": "en",
      "options": [
-      "Where the toilet is, please",
-      "What time dinner is",
-      "Shall he take his shoes off"
+      "Where the toilet is",
+      "Shall he take his shoes off",
+      "What time dinner is"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "mira",
-     "line": "Dobro došli!",
-     "translation": "Welcome!",
-     "options": [
-      "Ovo je za tebe, tetka.",
-      "Dobro došli!",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Hello! This is for you.",
+     "accepted": [
       "Dobar dan! Ovo je za Vas."
      ],
-     "correct": 2
+     "distractors": [
+      "jedna",
+      "spisak"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "zoran",
-     "line": "Hoćete li kafu?",
-     "translation": "Would you like a coffee?",
-     "options": [
-      "Može, hvala.",
-      "Kafa je.",
-      "Bolje, hvala."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Može, hvala.",
+     "translation": "Sure, thanks.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -447,9 +442,9 @@
      "translation": "Come in, please.",
      "answer": "pick",
      "options": [
-      "Hvala na poklonu!",
-      "Hvala na poklonu.",
-      "Uđite, molim Vas."
+      "Kod nas je uvek domaća kafa.",
+      "Uđite, molim Vas.",
+      "Hoćete li kafu?"
      ]
     },
     {
@@ -487,8 +482,8 @@
       "This is my aunt Mira."
      ],
      "distractors": [
-      "sit",
-      "welcome"
+      "hello",
+      "take"
      ]
     },
     {
@@ -575,9 +570,9 @@
      "translation": "I have a present for you.",
      "answer": "pick",
      "options": [
-      "Sedite tu, molim Vas.",
       "Imam poklon za Vas.",
-      "Hvala, nije trebalo!"
+      "Uđite, molim Vas.",
+      "Uđi, Tara!"
      ]
     },
     {
@@ -614,8 +609,8 @@
       "The chocolate is for uncle."
      ],
      "distractors": [
-      "thank",
-      "you're"
+      "shall",
+      "off"
      ]
     },
     {
@@ -703,9 +698,9 @@
      "translation": "Where are the slippers?",
      "answer": "pick",
      "options": [
-      "Hvala na poklonu!",
-      "Gde su papuče?",
-      "Hvala, nije trebalo, stvarno!"
+      "Dobro došli, gosti!",
+      "Uđi, Tara!",
+      "Gde su papuče?"
      ]
     },
     {
@@ -728,8 +723,8 @@
       "The slippers are in front of the door."
      ],
      "distractors": [
-      "your",
-      "too"
+      "serbian",
+      "darling"
      ]
     },
     {
@@ -828,8 +823,8 @@
      "answer": "pick",
      "options": [
       "Izvolite, sedite.",
-      "Izvolite papuče.",
-      "Hvala, nije trebalo, stvarno!"
+      "Uđi, Tara!",
+      "Kod nas uvek papuče!"
      ]
     },
     {
@@ -867,8 +862,8 @@
       "Make yourself at home."
      ],
      "distractors": [
-      "it's",
-      "for"
+      "aunt",
+      "nice"
      ]
     },
     {
@@ -951,9 +946,9 @@
      "translation": "Yes, please.",
      "answer": "pick",
      "options": [
-      "Hvala, nije trebalo!",
-      "Hoćete li domaću kafu?",
-      "Može, hvala."
+      "Može, hvala.",
+      "Hoćete li kafu?",
+      "Teča Zoran je u kuhinji."
      ]
     },
     {
@@ -990,8 +985,8 @@
       "Serbian coffee is good."
      ],
      "distractors": [
-      "would",
-      "you're"
+      "your",
+      "darling"
      ]
     },
     {
@@ -1052,9 +1047,9 @@
      "translation": "Sit here, darling.",
      "answer": "pick",
      "options": [
-      "Uđite, molim Vas.",
-      "Sedi ovde, ljubavi.",
-      "Deco, kafa!"
+      "Ovo je mali poklon.",
+      "Hvala na poklonu!",
+      "Sedi ovde, ljubavi."
      ]
     },
     {
@@ -1087,9 +1082,9 @@
      "translation": "Today we're guests at my aunt's.",
      "answer": "pick",
      "options": [
-      "Izvolite papuče.",
       "Danas smo gosti kod tetke.",
-      "Može, hvala."
+      "Tetka kuva dobru domaću kafu.",
+      "Hvala, nije trebalo!"
      ]
     },
     {
@@ -1102,8 +1097,8 @@
       "It's always nice at my aunt's."
      ],
      "distractors": [
-      "great",
-      "you"
+      "for",
+      "some"
      ]
     },
     {
@@ -1140,9 +1135,9 @@
      "translation": "I have a present for uncle too.",
      "answer": "pick",
      "options": [
+      "Volim domaću kafu.",
       "Imam poklon i za teču.",
-      "Čokolada je za teču.",
-      "Dobro došli, gosti!"
+      "Sedite tu, molim Vas."
      ]
     },
     {
@@ -1183,8 +1178,8 @@
       "This is a present for my aunt."
      ],
      "distractors": [
-      "coffee",
-      "our"
+      "sure",
+      "the"
      ]
     },
     {
@@ -1196,8 +1191,8 @@
      "answer": "pick",
      "options": [
       "Hvala na poklonu!",
-      "Gosti su tu!",
-      "Može, hvala."
+      "Volim domaću kafu.",
+      "Lep Vam je stan!"
      ]
     }
    ]
@@ -1245,8 +1240,8 @@
       "The shoes are in the hall."
      ],
      "distractors": [
-      "off",
-      "down"
+      "great",
+      "shall"
      ]
     },
     {
@@ -1272,8 +1267,8 @@
       "Flowers and a box of chocolates! Thank you!"
      ],
      "distractors": [
-      "kitchen",
-      "guest"
+      "uncle",
+      "is"
      ]
     },
     {
@@ -1299,8 +1294,8 @@
       "Come over for a neighbourly coffee!"
      ],
      "distractors": [
-      "in",
-      "uncle"
+      "is",
+      "have"
      ]
     },
     {
@@ -1455,16 +1450,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta je za tetku?",
-     "translation": "What's for my aunt?",
-     "options": [
-      "Cveće i čokolada je.",
-      "Cveće i čokoladu.",
-      "Za Vas."
-     ],
-     "correct": 1
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Flowers and chocolate.",
+     "accepted": [
+      "Cveće i čokoladu."
+     ]
     },
     {
      "id": "e3",
@@ -1518,8 +1509,8 @@
      "answer": "pick",
      "options": [
       "Mi smo gosti kod tetke.",
-      "Domaća kafa je dobra.",
-      "Gde su papuče?"
+      "Sedi ovde, ljubavi.",
+      "Da se izujem? Može."
      ]
     },
     {
@@ -1538,9 +1529,9 @@
      "translation": "Welcome, guests!",
      "answer": "pick",
      "options": [
-      "Gosti su tu!",
-      "Mi smo gosti kod tetke.",
-      "Dobro došli, gosti!"
+      "Cveće je za tetku.",
+      "Dobro došli, gosti!",
+      "Izvolite, sedite. Kafa stiže."
      ]
     },
     {

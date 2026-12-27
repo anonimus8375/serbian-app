@@ -360,55 +360,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Jelena look like?",
-     "optionsLang": "en",
+     "question": "*Šta ima Jelena?*",
+     "optionsLang": "sr",
      "options": [
-      "Short, blonde hair",
-      "Short, short hair",
-      "Tall, long black hair"
+      "Kratku i crnu kosu",
+      "Dugu i crnu kosu",
+      "Kratku i plavu kosu"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Una: *Visoka je i ima dugu crnu kosu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What is Marko like?",
-     "optionsLang": "en",
+     "question": "*Kakav je Marko?*",
+     "optionsLang": "sr",
      "options": [
-      "Serious",
-      "Funny",
-      "Tall"
+      "Ozbiljan",
+      "Smešan",
+      "Visok"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *Ne, Marko je nizak i ima kratku kosu. Jako je smešan!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "you",
-     "line": "Kako izgleda?",
-     "translation": "What does she look like?",
-     "options": [
-      "Ima visoka.",
-      "Visok je i ima dugu kosu.",
-      "Visoka je i ima dugu kosu."
+     "type": "fill",
+     "text": "___ je i ima dugu kosu.",
+     "translation": "She's tall and has long hair.",
+     "accepted": [
+      "Visoka"
      ],
-     "correct": 2
+     "options": [
+      "Visok",
+      "Visoka"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kakva je Jelena?",
-     "translation": "What's Jelena like?",
-     "options": [
-      "Jako je draga.",
-      "Kakva je.",
-      "Jako je drag."
+     "type": "fill",
+     "text": "Jako je ___.",
+     "translation": "She's really sweet.",
+     "accepted": [
+      "draga"
      ],
-     "correct": 0
+     "options": [
+      "draga",
+      "drag"
+     ]
     },
     {
      "id": "e6",
@@ -431,10 +433,6 @@
       [
        "visok",
        "tall (m)"
-      ],
-      [
-       "nizak",
-       "short (m)"
       ],
       [
        "kosa",

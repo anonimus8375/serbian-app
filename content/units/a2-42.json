@@ -100,6 +100,10 @@
   "svake nedelje": {
    "en": "every week"
   },
+  "rođake": {
+   "en": "relatives (as object)",
+   "vocab": "rodjak"
+  },
   "pojedini": {
    "en": "certain, some",
    "vocab": "pojedini"
@@ -328,55 +332,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who are the two extra guests?",
-     "optionsLang": "en",
+     "question": "*Koga još Una zove?*",
+     "optionsLang": "sr",
      "options": [
-      "Alberto's colleagues",
-      "Una's old school friends",
-      "Una's cousins"
+      "Rođake sa sela",
+      "Drugarice iz škole",
+      "Kolege s posla"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *I neke stare drugarice iz škole.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why is Alberto cooking?",
-     "optionsLang": "en",
+     "question": "*Šta samo Alberto zna da pravi?*",
+     "optionsLang": "sr",
      "options": [
-      "Una can't cook and is hungry",
-      "He's the only one who can make sarma",
-      "Lidija is busy and asked him to"
+      "Kolače",
+      "Sarmu",
+      "Picu"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *Ti si jedini koji zna da pravi sarmu!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Koga zovemo?",
-     "translation": "Who shall we invite?",
-     "options": [
-      "Svi naši prijatelji je!",
-      "Sve naše prijatelje!",
-      "Sutra ujutru, ako može."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "All our friends!",
+     "accepted": [
+      "Sve naše prijatelje!"
      ],
-     "correct": 1
+     "distractors": [
+      "zabranjeno",
+      "košulju"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Obe su drage.",
-     "translation": "Both are nice.",
-     "options": [
-      "Super, neka dođu obe!",
-      "Stare prijatelje.",
-      "Super, neka dođu oba!"
+     "type": "fill",
+     "text": "Super, neka dođu ___!",
+     "translation": "Great, let both girls come!",
+     "accepted": [
+      "obe"
      ],
-     "correct": 0
+     "options": [
+      "oba",
+      "obe"
+     ]
     },
     {
      "id": "e6",
@@ -458,8 +464,8 @@
      "answer": "pick",
      "options": [
       "Sve je u frižideru.",
-      "Idemo kod babe svake nedelje.",
-      "Mnogi ljudi žive u centru."
+      "Mnogi ljudi žive u centru.",
+      "Niko ne zna kad dolaze."
      ]
     },
     {
@@ -497,8 +503,8 @@
       "We invited everyone."
      ],
      "distractors": [
-      "friends",
-      "has"
+      "the",
+      "knew"
      ]
     },
     {
@@ -582,9 +588,9 @@
      "translation": "Is every week boring? No!",
      "answer": "pick",
      "options": [
+      "Svake nedelje idem kod mame.",
       "Svaka nedelja je dosadna? Ne!",
-      "Mnogi ljudi žive u centru.",
-      "Ostalo je za sutra."
+      "Ti si jedini koji zna."
      ]
     },
     {
@@ -607,8 +613,8 @@
       "We go to granny's every week."
      ],
      "distractors": [
-      "everyone",
-      "streets"
+      "can't",
+      "didn't"
      ]
     },
     {
@@ -705,9 +711,9 @@
      "translation": "The others have left.",
      "answer": "pick",
      "options": [
-      "Niko nije znao.",
-      "Dobri prijatelji.",
-      "Ostali su otišli."
+      "Ostali su otišli.",
+      "Svi kažu da je dobar.",
+      "Svaki dan."
      ]
     },
     {
@@ -730,8 +736,8 @@
       "The others (women) are in the kitchen."
      ],
      "distractors": [
-      "we",
-      "didn't"
+      "whole",
+      "honour)"
      ]
     },
     {
@@ -828,9 +834,9 @@
      "translation": "You're the only one who knows.",
      "answer": "pick",
      "options": [
-      "Ti si jedini koji zna.",
-      "Svako ima svoje mišljenje.",
-      "Mnogi kažu da je Beograd lep."
+      "Svako donosi nešto.",
+      "Dobri prijatelji.",
+      "Ti si jedini koji zna."
      ]
     },
     {
@@ -868,8 +874,8 @@
       "Both are good."
      ],
      "distractors": [
-      "study",
-      "thing"
+      "party",
+      "rest"
      ]
     },
     {
@@ -952,9 +958,9 @@
      "translation": "Young people go into town.",
      "answer": "pick",
      "options": [
-      "Svaka čast!",
+      "Ovde su ljudi ljubazni.",
       "Mladi ljudi idu u grad.",
-      "Svi su znali osim mene!"
+      "Ti si jedini koji zna."
      ]
     },
     {
@@ -992,8 +998,8 @@
       "People here are friendly."
      ],
      "distractors": [
-      "every",
-      "nobody"
+      "their",
+      "whole"
      ]
     },
     {
@@ -1036,6 +1042,14 @@
        "old friends"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Koga zovemo?",
+     "translation": "Who shall we invite?",
+     "answer": "type"
     }
    ]
   },
@@ -1076,8 +1090,8 @@
      "answer": "pick",
      "options": [
       "Svi su znali osim mene!",
-      "Svi su na žurci.",
-      "Niko nije hteo da ide kući."
+      "Svaki dan učim srpski.",
+      "Mnogi ljudi žive u centru."
      ]
     },
     {
@@ -1100,8 +1114,8 @@
       "Everyone or no one!"
      ],
      "distractors": [
-      "flat",
-      "they"
+      "for",
+      "nice"
      ]
     },
     {
@@ -1159,6 +1173,20 @@
        "some"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Naše drage komšije dolaze.",
+     "accepted": [
+      "Our dear neighbours are coming."
+     ],
+     "distractors": [
+      "every",
+      "about"
+     ]
     }
    ]
   },
@@ -1176,9 +1204,9 @@
      "translation": "Well done, excellent sarma!",
      "answer": "pick",
      "options": [
-      "Gosti dolaze u osam.",
-      "Svi su znali osim mene!",
-      "Svaka čast, odlična sarma!"
+      "Svi ili niko!",
+      "Svaka čast, odlična sarma!",
+      "U malom stanu, mnogo ljudi!"
      ]
     },
     {
@@ -1198,8 +1226,8 @@
      "answer": "pick",
      "options": [
       "Ona je drugarica iz škole.",
-      "Neki ljudi ne vole sarmu.",
-      "Mnogi ljudi žive u centru."
+      "Niko nije došao na vreme.",
+      "Idemo kod babe svake nedelje."
      ]
     },
     {
@@ -1218,9 +1246,9 @@
      "translation": "The guests are coming at eight.",
      "answer": "pick",
      "options": [
-      "Svaka čast, odlična sarma!",
       "Gosti dolaze u osam.",
-      "Ovde su ljudi ljubazni."
+      "Ovde su ljudi ljubazni.",
+      "Mladi ljudi idu u grad."
      ]
     },
     {
@@ -1231,9 +1259,9 @@
      "translation": "The rest is for tomorrow.",
      "answer": "pick",
      "options": [
-      "Jedina stvar je gužva.",
+      "Svaki dan učim srpski.",
       "Ostalo je za sutra.",
-      "Niko nije znao."
+      "Ovde su ljudi ljubazni."
      ]
     },
     {
@@ -1252,9 +1280,9 @@
      "translation": "Every week we play football.",
      "answer": "pick",
      "options": [
-      "Idemo kod babe svake nedelje.",
-      "Ostali su otišli.",
-      "Svake nedelje igramo fudbal."
+      "Niste znali?",
+      "Svake nedelje igramo fudbal.",
+      "Svi vole sarmu."
      ]
     },
     {
@@ -1273,9 +1301,9 @@
      "translation": "Everyone says he's good.",
      "answer": "pick",
      "options": [
-      "Svako donosi nešto.",
-      "Svake nedelje igramo fudbal.",
-      "Svi kažu da je dobar."
+      "Svi kažu da je dobar.",
+      "Gosti dolaze u osam.",
+      "Svi vole sarmu."
      ]
     },
     {
@@ -1302,9 +1330,9 @@
      "translation": "In a small flat, lots of people!",
      "answer": "pick",
      "options": [
+      "Stari prijatelji su najbolji.",
       "U malom stanu, mnogo ljudi!",
-      "Ti si jedini koji zna.",
-      "Svaki dan."
+      "Svi vole sarmu."
      ]
     },
     {
@@ -1324,8 +1352,8 @@
      "answer": "pick",
      "options": [
       "Svi su znali!",
-      "Svaka čast, odlična sarma!",
-      "Hleb je tu, a ostalo imamo."
+      "Svaki dan učim srpski.",
+      "Ti si jedini."
      ]
     }
    ]
@@ -1373,8 +1401,8 @@
       "Some people don't drink coffee."
      ],
      "distractors": [
-      "something",
-      "friend"
+      "belgrade",
+      "friends"
      ]
     },
     {
@@ -1400,8 +1428,8 @@
       "I have no plan at all."
      ],
      "distractors": [
-      "serbian",
-      "some"
+      "the",
+      "came"
      ]
     },
     {
@@ -1427,8 +1455,8 @@
       "This cat is nobody's."
      ],
      "distractors": [
-      "like",
-      "guests"
+      "well",
+      "fridge"
      ]
     },
     {
@@ -1583,16 +1611,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Koliko gostiju dolazi?",
-     "translation": "How many guests are coming?",
-     "options": [
-      "Sve naše prijatelji, oko petnaest.",
-      "Svi naši prijatelji, oko petnaest.",
-      "Stari prijatelji sa fakulteta."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Svi naši prijatelji, oko petnaest.",
+     "translation": "All our friends, about fifteen.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1645,9 +1667,9 @@
      "translation": "Both flats are small.",
      "answer": "pick",
      "options": [
-      "Svi su na žurci.",
-      "Oba stana su mala.",
-      "Neki prijatelji ne mogu da dođu."
+      "Sve je u frižideru.",
+      "Una je jedina koja zna recept.",
+      "Oba stana su mala."
      ]
     },
     {
@@ -1666,9 +1688,9 @@
      "translation": "The whole town is out on the streets.",
      "answer": "pick",
      "options": [
-      "Svi ili niko!",
       "Ceo grad je na ulici.",
-      "Niko nije došao na vreme."
+      "Ostali su otišli.",
+      "Ovde su ljudi ljubazni."
      ]
     },
     {

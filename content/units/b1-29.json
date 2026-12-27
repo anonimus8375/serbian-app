@@ -349,68 +349,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What happened on Monday?",
-     "optionsLang": "en",
+     "question": "*Šta ne radi od ponedeljka?*",
+     "optionsLang": "sr",
      "options": [
-      "Stefan lost his keys",
-      "Stefan's car broke down",
-      "Stefan met a girl on the bus"
+      "Lift u zgradi",
+      "Stefanov auto",
+      "Stefanov telefon"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Stefan: *U ponedeljak mi se pokvario auto na autoputu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where did he meet the girl?",
-     "optionsLang": "en",
+     "question": "*Gde je Stefan upoznao devojku?*",
+     "optionsLang": "sr",
      "options": [
-      "On the motorway",
-      "At work",
-      "At the garage"
+      "Na autoputu",
+      "U servisu",
+      "Na poslu"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Stefan: *Ali u servisu sam upoznao jednu devojku. Isto je čekala auto.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What are they doing tomorrow?",
-     "optionsLang": "en",
+     "question": "*Gde Stefan ide sutra?*",
+     "optionsLang": "sr",
      "options": [
-      "Staying at home, resting",
-      "Fixing Stefan's car",
-      "Going out for dinner"
+      "Na put",
+      "Na posao",
+      "Na večeru sa devojkom"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Stefan: *Sutra idemo na večeru.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Pokvario mi se auto.",
+     "type": "listen",
+     "text": "Pokvario mi se auto.",
      "translation": "My car broke down.",
-     "options": [
-      "Svaka čast!",
-      "Pouzdan i duhovit.",
-      "Kakav baksuz!"
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Upoznao sam jednu devojku.",
-     "translation": "I met a girl.",
-     "options": [
-      "Devojka sa kojom Una radi.",
-      "Ma nemoj! Pričaj!",
-      "Kakav baksuz! Pričaj!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "No way! Tell me!",
+     "accepted": [
+      "Ma nemoj! Pričaj!"
      ],
-     "correct": 1
+     "distractors": [
+      "vozom",
+      "italijanski"
+     ]
     },
     {
      "id": "e7",
@@ -493,9 +490,9 @@
      "translation": "That's incredible!",
      "answer": "pick",
      "options": [
-      "Zaglavio se lift.",
       "To je neverovatno!",
-      "Bože, kako je kasno!"
+      "To je bilo pravo čudo.",
+      "Ovu nedelju imam mnogo posla."
      ]
     },
     {
@@ -518,8 +515,8 @@
       "I was in shock."
      ],
      "distractors": [
-      "next",
-      "week"
+      "end",
+      "with"
      ]
     },
     {
@@ -617,9 +614,9 @@
      "translation": "God, what a disaster.",
      "answer": "pick",
      "options": [
-      "Pa šta je bilo posle?",
-      "Pao sam od smeha.",
-      "Bože, kakva katastrofa."
+      "Smejao sam se kao lud.",
+      "Bože, kakva katastrofa.",
+      "Mnogo sam se smejao."
      ]
     },
     {
@@ -642,8 +639,8 @@
       "I'm sorry, that's awful."
      ],
      "distractors": [
-      "vesna's",
-      "everyone"
+      "music",
+      "well"
      ]
     },
     {
@@ -741,9 +738,9 @@
      "translation": "That's crazy!",
      "answer": "pick",
      "options": [
-      "Svi su bili u šoku.",
-      "To je ludo!",
-      "Kakvu muziku voliš?"
+      "To je neverovatna priča.",
+      "Da li si lud?",
+      "To je ludo!"
      ]
     },
     {
@@ -766,8 +763,8 @@
       "You're crazy!"
      ],
      "distractors": [
-      "got",
-      "it's"
+      "raining",
+      "una"
      ]
     },
     {
@@ -865,9 +862,9 @@
      "translation": "I laughed a lot.",
      "answer": "pick",
      "options": [
-      "Bio je šok za sve.",
+      "Smejao sam se ceo dan.",
       "Mnogo sam se smejao.",
-      "Neverovatan je taj film!"
+      "Neverovatno, ali istinito!"
      ]
     },
     {
@@ -890,8 +887,8 @@
       "I can't stop laughing."
      ],
      "distractors": [
-      "mess",
-      "is"
+      "bad",
+      "all"
      ]
     },
     {
@@ -989,9 +986,9 @@
      "translation": "And then?",
      "answer": "pick",
      "options": [
-      "Ko se udaje?",
+      "To je neverovatno!",
       "I onda?",
-      "To je bilo pravo čudo."
+      "Svi su bili u šoku."
      ]
     },
     {
@@ -1014,8 +1011,8 @@
       "How did it end?"
      ],
      "distractors": [
-      "garage",
-      "was"
+      "and",
+      "married"
      ]
     },
     {
@@ -1114,8 +1111,8 @@
      "answer": "pick",
      "options": [
       "Bio je to pravi haos.",
-      "Zaglavio sam se u gužvi.",
-      "U kuhinji je haos."
+      "Una je čekala autobus.",
+      "Neverovatna priča!"
      ]
     },
     {
@@ -1138,8 +1135,8 @@
       "In the end everything was brilliant."
      ],
      "distractors": [
-      "true",
-      "believe"
+      "mess",
+      "impossible"
      ]
     },
     {
@@ -1214,9 +1211,9 @@
      "translation": "The wedding was a disaster.",
      "answer": "pick",
      "options": [
-      "Kakvu tortu hoćeš?",
-      "Bože, kakva katastrofa.",
-      "Svadba je bila katastrofa."
+      "Svadba je bila katastrofa.",
+      "Ne verujem! Ozbiljno?",
+      "Svi su bili u šoku."
      ]
     },
     {
@@ -1235,9 +1232,9 @@
      "translation": "If you manage it, it'll be a miracle.",
      "answer": "pick",
      "options": [
+      "Svadba je leti.",
       "Ako uspeš, to će biti čudo.",
-      "Kakav šok!",
-      "Desilo mi se nešto neverovatno."
+      "To je neverovatna priča."
      ]
     },
     {
@@ -1256,9 +1253,9 @@
      "translation": "I laughed like mad.",
      "answer": "pick",
      "options": [
-      "To je neverovatna priča.",
-      "Smejao sam se kao lud.",
-      "Ne verujem ti!"
+      "Kako smešno!",
+      "Ko se udaje?",
+      "Smejao sam se kao lud."
      ]
     },
     {
@@ -1277,9 +1274,9 @@
      "translation": "God, it's so late!",
      "answer": "pick",
      "options": [
-      "Sjajno izgledaš!",
       "Bože, kako je kasno!",
-      "Ne mogu da prestanem."
+      "Desilo mi se nešto neverovatno.",
+      "Una je čekala autobus."
      ]
     },
     {
@@ -1298,9 +1295,9 @@
      "translation": "It was a shock for everyone.",
      "answer": "pick",
      "options": [
-      "Bio je šok za sve.",
-      "Nećeš verovati!",
-      "Plakala je od smeha."
+      "Kako smešno!",
+      "Kakvu muziku voliš?",
+      "Bio je šok za sve."
      ]
     },
     {
@@ -1328,8 +1325,8 @@
      "answer": "pick",
      "options": [
       "Svadba je leti.",
-      "Sjajno izgledaš!",
-      "Bio je to pravi haos."
+      "Kako se završilo?",
+      "Smejao sam se ceo dan."
      ]
     },
     {
@@ -1348,9 +1345,9 @@
      "translation": "She cried laughing.",
      "answer": "pick",
      "options": [
-      "Zaglavio sam se u gužvi.",
-      "Čekala sam te sat vremena!",
-      "Plakala je od smeha."
+      "Neverovatno, ali istinito!",
+      "Plakala je od smeha.",
+      "Neverovatna priča!"
      ]
     },
     {
@@ -1369,9 +1366,9 @@
      "translation": "This week I've got a lot of work.",
      "answer": "pick",
      "options": [
+      "Nemoguće!",
       "Ovu nedelju imam mnogo posla.",
-      "Zvuči neverovatno, ali je istinito.",
-      "Auto je još u servisu."
+      "Svadba je bila katastrofa."
      ]
     },
     {
@@ -1390,9 +1387,9 @@
      "translation": "What kind of cake do you want?",
      "answer": "pick",
      "options": [
+      "Desilo mi se nešto neverovatno.",
       "Kakvu tortu hoćeš?",
-      "U kuhinji je haos.",
-      "Una je čekala autobus."
+      "Čekala sam te sat vremena!"
      ]
     },
     {
@@ -1411,9 +1408,9 @@
      "translation": "Vesna's daughter's getting married!",
      "answer": "pick",
      "options": [
-      "Bože, kako je kasno!",
-      "Auto je još u servisu.",
-      "Vesnina ćerka se udaje!"
+      "Smejao sam se ceo dan.",
+      "Vesnina ćerka se udaje!",
+      "I onda?"
      ]
     },
     {
@@ -1441,8 +1438,8 @@
      "answer": "pick",
      "options": [
       "Čekala sam te sat vremena!",
-      "Kako smešno!",
-      "Stvarno? Pričaj sve!"
+      "Nemoguće!",
+      "I onda?"
      ]
     },
     {
@@ -1461,9 +1458,9 @@
      "translation": "I got stuck in traffic.",
      "answer": "pick",
      "options": [
-      "Zaglavio sam se u gužvi.",
-      "U kuhinji je haos.",
-      "Pao sam od smeha."
+      "Zvuči neverovatno, ali je istinito.",
+      "Neverovatno, ali istinito!",
+      "Zaglavio sam se u gužvi."
      ]
     },
     {
@@ -1482,9 +1479,9 @@
      "translation": "It sounds incredible, but it's true.",
      "answer": "pick",
      "options": [
-      "Una je čekala autobus.",
-      "Zvuči neverovatno, ali je istinito.",
-      "U kuhinji je haos."
+      "Kakav šok!",
+      "Bože, kakva katastrofa.",
+      "Zvuči neverovatno, ali je istinito."
      ]
     },
     {
@@ -1503,8 +1500,8 @@
      "translation": "That film's incredible!",
      "answer": "pick",
      "options": [
+      "To je ludo!",
       "Neverovatan je taj film!",
-      "To je bilo pravo čudo.",
       "Pa? Šta ti je rekla?"
      ]
     },
@@ -1524,9 +1521,9 @@
      "translation": "When I start talking, I can't stop.",
      "answer": "pick",
      "options": [
-      "I onda?",
-      "Nemoguće!",
-      "Kad počnem da pričam, ne mogu da prestanem."
+      "Ako uspeš, to će biti čudo.",
+      "Kad počnem da pričam, ne mogu da prestanem.",
+      "Bože, kakva katastrofa."
      ]
     },
     {
@@ -1545,8 +1542,8 @@
      "translation": "I fell about laughing.",
      "answer": "pick",
      "options": [
-      "Una je čekala autobus.",
-      "I onda?",
+      "Ma nemoj! Svaka čast!",
+      "Bože, kako je kasno!",
       "Pao sam od smeha."
      ]
     }
@@ -1595,8 +1592,8 @@
       "I was astonished."
      ],
      "distractors": [
-      "it",
-      "look"
+      "seriously",
+      "done"
      ]
     },
     {
@@ -1622,8 +1619,8 @@
       "I was horrified when I saw it."
      ],
      "distractors": [
-      "fell",
-      "are"
+      "garage",
+      "lift's"
      ]
     },
     {
@@ -1649,8 +1646,8 @@
       "This is a disgrace!"
      ],
      "distractors": [
-      "everything",
-      "the"
+      "joking",
+      "sounds"
      ]
     },
     {
@@ -1750,8 +1747,8 @@
       "The concert was awesome!"
      ],
      "distractors": [
-      "luck",
-      "laughed"
+      "hour",
+      "then"
      ]
     },
     {
@@ -1777,8 +1774,8 @@
       "What enthusiasm!"
      ],
      "distractors": [
-      "whole",
-      "it"
+      "no",
+      "everyone"
      ]
     },
     {
@@ -1804,8 +1801,8 @@
       "Grandma just sighed."
      ],
      "distractors": [
-      "true",
-      "waiting"
+      "start",
+      "true"
      ]
     },
     {
@@ -1960,16 +1957,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Moja ćerka se udaje!",
-     "translation": "My daughter's getting married!",
-     "options": [
-      "Liči na neku glumicu.",
-      "Ma nemoj! Svaka čast!",
-      "Ma nemoj! Kakav baksuz!"
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Ma nemoj! Svaka čast!",
+     "translation": "No way! Well done!",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -2022,9 +2013,9 @@
      "translation": "That's an incredible story.",
      "answer": "pick",
      "options": [
-      "Ovu nedelju imam mnogo posla.",
+      "Neverovatna priča!",
       "To je neverovatna priča.",
-      "To je bilo pravo čudo."
+      "Vesnina ćerka se udaje!"
      ]
     },
     {
@@ -2043,9 +2034,9 @@
      "translation": "It was brilliant!",
      "answer": "pick",
      "options": [
-      "Bilo je sjajno!",
-      "Smejao sam se kao lud.",
-      "Ko se udaje?"
+      "Kakav baksuz, opet pada kiša!",
+      "Vesnina ćerka se udaje!",
+      "Bilo je sjajno!"
      ]
     },
     {

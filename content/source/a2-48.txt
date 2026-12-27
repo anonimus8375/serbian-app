@@ -37,6 +37,9 @@ uključena = included (feminine)
 recepciju = reception (as object)
 peškire = towels (as object)
 
+## forms
+ostaju ~ ostajati = (they) stay
+
 ## english
 i have a booking = imam rezervaciju
 booking = rezervacija
@@ -84,10 +87,10 @@ you: Hvala! = Thank you!
 una: Alberto… klima ne radi, a vruće je! = Alberto… the air conditioning doesn't work, and it's hot!
 you: Idem na recepciju. = I'm going to reception.
 
-qe: How many nights do they stay? -> Two | One | Three
-qe: What's the problem in the room? -> The air conditioning doesn't work | It's noisy because of the street | There are no towels in the bathroom
-say recepcija: Izvolite? = Can I help you? -> Imam rezervaciju na ime Alberto. | Imam rezervacija na ime Alberto. | Sve naše prijatelje!
-say una: Da li je doručak uključen? = Is breakfast included? -> Jeste, od sedam. | Jesam, od sedam. | Drugačija, brza!
+qs: Koliko noći ostaju? -> Dve | Jednu | Tri @3
+qs: Šta ne radi u sobi? -> Klima | Televizor | Lift @9
+fill: Imam ___ na ime Alberto. = I have a booking in the name of Alberto. -> rezervaciju | rezervacija
+fill: ___, od sedam. = Yes, it is, from seven. -> Jeste | Jesam
 q: “For two nights”: -> za dve noći | za dva noći | za dve noć
 match: rezervacija = booking; recepcija = reception; pasoš = passport; lična karta = ID card; peškiri = towels
 
@@ -180,7 +183,7 @@ roleplay: Your turn: check in and sort a problem
 + Zvaću recepciju. -> end
 - Klima ne radim. :: The AC: *klima ne radi*.
 
-say luka: Kakav je hotel? = What's the hotel like? -> Mali, ali lep. | Mala, ali lepa. | Na godišnjem.
+s tiles-en: Kakav je hotel? = What's the hotel like?
 s type: Rezervacija je za petak. = The booking is for Friday.
 s tiles: Imamo sobu za dve noći. = We have a room for two nights.
 s listen: Gde je recepcija? = Where's reception?

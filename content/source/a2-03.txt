@@ -95,10 +95,10 @@ you: Ona je videla novčanik u liftu! = She saw the wallet in the lift!
 una: Super! Šta je rekla? = Great! What did she say?
 you: Rekla je: „Alberto, opet?“ = She said: “Alberto, again?”
 
-qe: Where did Una and her friends go? -> Into town | To the cinema | To Ana's
-qe: Who found the wallet? -> Vesna | Una | Alberto
-say una: Kad si došao kući? = When did you get home? -> Došao sam u dva. | Došla sam u dva. | Došao kući je.
-say una: Šta si jeo? = What did you eat? -> Jeo sam pljeskavicu. | Jela sam pljeskavicu. | Jeo pljeskavicu sam.
+qs: Gde je Una išla sinoć? -> U grad | U bioskop | Na selo @2
+qs: Ko je video novčanik? -> Vesna | Una | Marko @9
+fill: ___ sam u dva. = I came at two. (Alberto speaking) -> Došao | Došla
+fill: ___ sam pljeskavicu. = I ate a pljeskavica. (Alberto speaking) -> Jeo | Jela
 q: Alberto: “I couldn't sleep”: -> Nisam mogao da spavam. | Nisam mogu da spavam. | Nisam mogao spavam.
 match: išao = went (m); došao = came (m); video = saw (m); jeo = ate (m); rekao = said (m)
 
@@ -198,7 +198,7 @@ roleplay: Your turn: tell Una about your night
 + Izgubio sam ključeve… -> end
 - Izgubio ključeve sam. :: *Sam* goes second: *Izgubio sam ključeve*.
 
-say marko: Video si utakmicu? = Did you see the match? -> Da! Bila je super. | Da! Videla sam. | Video je.
+s tiles: Da! Bila je super. = Yes! It was great.
 s type: Otišao sam kući u deset. = I went home at ten.
 s tiles: Ana je došla, a Marko je otišao. = Ana came, and Marko left.
 s listen: Jeli smo i pili do jedan. = We ate and drank until one.

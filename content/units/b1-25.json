@@ -480,68 +480,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's close to Alberto's flat?",
-     "optionsLang": "en",
+     "question": "*Šta je blizu stana?*",
+     "optionsLang": "sr",
      "options": [
-      "A big park, a school and a gym",
-      "The airport and the motorway",
-      "The bakery, the market, the chemist's"
+      "Bolnica i škola",
+      "Pekara, pijaca i apoteka",
+      "Aerodrom i autoput"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Odličan. Živimo u centru, sve je blizu: pekara, pijaca, apoteka.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "When is it noisy?",
-     "optionsLang": "en",
+     "question": "*Kad je bučno?*",
+     "optionsLang": "sr",
      "options": [
-      "At night, on Fridays and Saturdays",
-      "Every morning, because of the school",
-      "Never, it's the quietest street in town"
+      "Noću, petkom i subotom",
+      "Svako jutro",
+      "Nikad"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Bučno je noću, petkom i subotom. Ali naša ulica je mirna.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the bad thing about the centre?",
-     "optionsLang": "en",
+     "question": "*Šta je skupo u centru?*",
+     "optionsLang": "sr",
      "options": [
-      "No transport",
-      "High rents",
-      "No shops"
+      "Prevoz",
+      "Hrana",
+      "Kirija"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Alberto: *Dobro je povezano. Autobus, tramvaj, sve. Ali kirija je skupa.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Kakav je kraj?",
-     "translation": "What's the area like?",
-     "options": [
-      "Mirna je i sve je blizu.",
-      "Silazim, odmah sam dole!",
-      "Miran je i sve je blizu."
+     "type": "fill",
+     "text": "___ je i sve je blizu.",
+     "translation": "The area is quiet and everything is near.",
+     "accepted": [
+      "Miran"
      ],
-     "correct": 2
+     "options": [
+      "Mirna",
+      "Miran"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "A prevoz?",
-     "translation": "And transport?",
-     "options": [
-      "Dobro je povezan.",
-      "Pouzdan i duhovit.",
-      "Dobro je povezano."
+     "type": "fill",
+     "text": "Dobro je ___.",
+     "translation": "It's well connected.",
+     "accepted": [
+      "povezano"
      ],
-     "correct": 2
+     "options": [
+      "povezan",
+      "povezano"
+     ]
     },
     {
      "id": "e7",
@@ -624,9 +627,9 @@
      "translation": "The neighbours downstairs have a dog.",
      "answer": "pick",
      "options": [
-      "Sve je blizu.",
-      "Ovaj kraj je dobar za studente.",
-      "Komšije odozdo imaju psa."
+      "Komšije odozdo imaju psa.",
+      "Karte za autobus kupujem na trafici.",
+      "Kirija za studente je skupa."
      ]
     },
     {
@@ -649,8 +652,8 @@
       "Behind the building there's a little park."
      ],
      "distractors": [
-      "or",
-      "vesna"
+      "rented",
+      "nice"
      ]
     },
     {
@@ -748,9 +751,9 @@
      "translation": "The hairdresser's right next to the bakery.",
      "answer": "pick",
      "options": [
+      "Kalemegdan je najlepši deo grada.",
       "Frizer je odmah pored pekare.",
-      "Javni prevoz je jeftin.",
-      "Sve je blizu."
+      "Ovaj kraj je dobro povezan sa centrom."
      ]
     },
     {
@@ -773,8 +776,8 @@
       "The health centre's in the next street."
      ],
      "distractors": [
-      "hall",
-      "till"
+      "musician",
+      "friday"
      ]
     },
     {
@@ -872,9 +875,9 @@
      "translation": "The noise doesn't bother me.",
      "answer": "pick",
      "options": [
-      "Buka me ne smeta.",
-      "Buka je užasna.",
-      "Stari deo grada je lep."
+      "Živim u potkrovlju.",
+      "Ne volim buku.",
+      "Buka me ne smeta."
      ]
     },
     {
@@ -897,8 +900,8 @@
       "The neighbour played the guitar all night."
      ],
      "distractors": [
-      "midnight",
-      "centre's"
+      "city",
+      "i"
      ]
     },
     {
@@ -995,9 +998,9 @@
      "translation": "The streets in the centre are small.",
      "answer": "pick",
      "options": [
-      "Iza zgrade je mali park.",
+      "Idem kod frizera u subotu.",
       "Ulice u centru su male.",
-      "Sve je blizu."
+      "Kraj je miran."
      ]
     },
     {
@@ -1020,8 +1023,8 @@
       "Kalemegdan is the most beautiful part of town."
      ],
      "distractors": [
-      "like",
-      "got"
+      "well",
+      "morning"
      ]
     },
     {
@@ -1119,9 +1122,9 @@
      "translation": "On the one hand it's expensive, on the other it's nice.",
      "answer": "pick",
      "options": [
-      "Bučno je noću.",
+      "Sviramo zajedno nekad.",
       "S jedne strane je skupo, s druge strane je lepo.",
-      "Bilo je zabavno!"
+      "Imamo novog komšiju."
      ]
     },
     {
@@ -1144,8 +1147,8 @@
       "The good thing is that we've got Vesna."
      ],
      "distractors": [
-      "beautiful",
-      "all"
+      "use",
+      "this"
      ]
     },
     {
@@ -1202,6 +1205,14 @@
        "kiosk"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Znate li za novog komšiju?",
+     "translation": "Do you know about the new neighbour?",
+     "answer": "type"
     }
    ]
   },
@@ -1242,9 +1253,9 @@
      "translation": "This area is well connected with the centre.",
      "answer": "pick",
      "options": [
-      "Sviramo zajedno nekad.",
-      "Dom zdravlja je blizu.",
-      "Ovaj kraj je dobro povezan sa centrom."
+      "U opštini je uvek gužva.",
+      "Ovaj kraj je dobro povezan sa centrom.",
+      "Ko pravi tu buku?"
      ]
     },
     {
@@ -1267,8 +1278,8 @@
       "For students I'd recommend the centre."
      ],
      "distractors": [
-      "evening",
-      "lots"
+      "bakery",
+      "nice"
      ]
     },
     {
@@ -1326,6 +1337,20 @@
        "played"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne mogu da podnesem buku!",
+     "accepted": [
+      "I can't stand the noise!"
+     ],
+     "distractors": [
+      "close",
+      "greenery"
+     ]
     }
    ]
   },
@@ -1343,9 +1368,9 @@
      "translation": "There's a bus and a tram to the centre.",
      "answer": "pick",
      "options": [
+      "Stanujem u prizemlju.",
       "Do centra ima autobus i tramvaj.",
-      "Frizer je odmah pored pekare.",
-      "Ovo naselje je novo."
+      "Buka je problem u centru."
      ]
     },
     {
@@ -1364,9 +1389,9 @@
      "translation": "I'm going to the hairdresser's on Saturday.",
      "answer": "pick",
      "options": [
-      "Zbog buke ne mogu da spavam.",
-      "Idem kod frizera u subotu.",
-      "Sve je blizu."
+      "Buka je problem u centru.",
+      "Ima mnogo buke od kafića.",
+      "Idem kod frizera u subotu."
      ]
     },
     {
@@ -1385,9 +1410,9 @@
      "translation": "The part of town where I live is old.",
      "answer": "pick",
      "options": [
-      "Ovaj kraj je dobar za studente.",
-      "Deo grada gde živim je star.",
-      "Stanujem blizu centra."
+      "Buka je problem u centru.",
+      "Sve je blizu.",
+      "Deo grada gde živim je star."
      ]
     },
     {
@@ -1406,9 +1431,9 @@
      "translation": "The musician in our building plays every evening.",
      "answer": "pick",
      "options": [
-      "Dom zdravlja je blizu.",
+      "S jedne strane.",
       "Muzičar iz zgrade svira svako veče.",
-      "Živim u potkrovlju."
+      "Javni prevoz je jeftin."
      ]
     },
     {
@@ -1427,9 +1452,9 @@
      "translation": "It's noisy, but it's fun.",
      "answer": "pick",
      "options": [
-      "Trafika je na uglu.",
-      "Bučno je, ali je zabavno.",
-      "Karte za autobus kupujem na trafici."
+      "S druge strane, kirija je skupa.",
+      "Imamo novog komšiju.",
+      "Bučno je, ali je zabavno."
      ]
     },
     {
@@ -1456,9 +1481,9 @@
      "translation": "There's always a queue at the town hall.",
      "answer": "pick",
      "options": [
-      "U opštini je uvek gužva.",
-      "Sa Tarom je uvek zabavno.",
-      "Idem na posao prevozom, ne autom."
+      "Selim se u Beograd!",
+      "Kraj je miran.",
+      "U opštini je uvek gužva."
      ]
     },
     {
@@ -1477,9 +1502,9 @@
      "translation": "Who's making that noise?",
      "answer": "pick",
      "options": [
-      "Ko pravi tu buku?",
-      "Ne selim se, ostajem.",
-      "Ako hoćeš mir, idi na Novi Beograd."
+      "Dobra strana je što imamo Vesnu.",
+      "Svirao je gitaru do ponoći.",
+      "Ko pravi tu buku?"
      ]
     },
     {
@@ -1498,9 +1523,9 @@
      "translation": "The area is well connected to the centre.",
      "answer": "pick",
      "options": [
-      "Jelena traži stan na Novom Beogradu.",
-      "Stanujem na petom spratu.",
-      "Kraj je dobro povezan sa centrom."
+      "Ima mnogo zelenila.",
+      "Kraj je dobro povezan sa centrom.",
+      "Zbog buke ne mogu da spavam."
      ]
     },
     {
@@ -1519,9 +1544,9 @@
      "translation": "I'm going to the hairdresser's tomorrow.",
      "answer": "pick",
      "options": [
-      "Javni prevoz je jeftin.",
       "Idem kod frizera sutra.",
-      "Svirao je gitaru do ponoći."
+      "Ne volim buku.",
+      "Koristim javni prevoz."
      ]
     },
     {
@@ -1540,9 +1565,9 @@
      "translation": "There's a park and a bakery in the area.",
      "answer": "pick",
      "options": [
+      "Sve je blizu.",
       "U naselju ima park i pekara.",
-      "Svirao je u kafiću.",
-      "Idem kod frizera sutra."
+      "Sa Tarom je uvek zabavno."
      ]
     },
     {
@@ -1569,9 +1594,9 @@
      "translation": "There's lots of greenery in New Belgrade.",
      "answer": "pick",
      "options": [
-      "Iza zgrade je mali park.",
-      "Komšije odozdo imaju psa.",
-      "Na Novom Beogradu ima mnogo zelenila."
+      "Na Novom Beogradu ima mnogo zelenila.",
+      "Ako nije previše bučno.",
+      "Javni prevoz je jeftin."
      ]
     },
     {
@@ -1591,8 +1616,8 @@
      "answer": "pick",
      "options": [
       "Živim u potkrovlju.",
-      "Ovaj kraj je dobro povezan sa centrom.",
-      "Imamo novog komšiju."
+      "Za studente preporučujem centar.",
+      "Ovaj kraj je dobro povezan sa centrom."
      ]
     },
     {
@@ -1612,8 +1637,8 @@
      "answer": "pick",
      "options": [
       "Treba da se prijaviš do petka.",
-      "S druge strane, kirija je skupa.",
-      "Iznajmili smo potkrovlje."
+      "Volim naš kraj.",
+      "S jedne strane."
      ]
     },
     {
@@ -1632,9 +1657,9 @@
      "translation": "I'm not moving, I'm staying.",
      "answer": "pick",
      "options": [
-      "Ne selim se, ostajem.",
-      "Svirao je u kafiću.",
-      "Karte za autobus kupujem na trafici."
+      "Ako nije previše bučno.",
+      "Trafika radi do ponoći.",
+      "Ne selim se, ostajem."
      ]
     },
     {
@@ -1653,8 +1678,8 @@
      "translation": "I live near the centre.",
      "answer": "pick",
      "options": [
-      "Stanujem na petom spratu.",
-      "Volim zelenilo.",
+      "Javni prevoz radi do ponoći.",
+      "Stari deo grada je lep.",
       "Stanujem blizu centra."
      ]
     },
@@ -1682,9 +1707,9 @@
      "translation": "There's a bakery in the street.",
      "answer": "pick",
      "options": [
-      "U opštini je uvek gužva.",
-      "Kraj je dobro povezan sa centrom.",
-      "U ulici ima pekara."
+      "U ulici ima pekara.",
+      "Ne mogu da podnesem buku!",
+      "Bučno je, ali je zabavno."
      ]
     },
     {
@@ -1703,9 +1728,9 @@
      "translation": "The noise is awful.",
      "answer": "pick",
      "options": [
-      "Kraj je miran i lep.",
-      "Buka je užasna.",
-      "Moraš da se prijaviš u opštini."
+      "Živim u potkrovlju.",
+      "Zelenilo je važno za grad.",
+      "Buka je užasna."
      ]
     },
     {
@@ -1724,9 +1749,9 @@
      "translation": "It's always fun with Tara.",
      "answer": "pick",
      "options": [
-      "Novi komšija.",
-      "Za studente preporučujem centar.",
-      "Sa Tarom je uvek zabavno."
+      "Zelenilo je važno za grad.",
+      "Sa Tarom je uvek zabavno.",
+      "Živimo na petom spratu, a Vesna živi iznad nas."
      ]
     },
     {
@@ -1745,9 +1770,9 @@
      "translation": "Greenery matters for a city.",
      "answer": "pick",
      "options": [
-      "Dom zdravlja je u ulici pored.",
       "Zelenilo je važno za grad.",
-      "Novi Beograd je povezan sa centrom."
+      "Ima mnogo buke.",
+      "Novi Beograd je novi deo grada i ima mnogo zelenila."
      ]
     },
     {
@@ -1766,9 +1791,9 @@
      "translation": "The attic flat is warm in summer.",
      "answer": "pick",
      "options": [
-      "Dom zdravlja je blizu.",
-      "Potkrovlje je toplo leti.",
-      "Kraj je miran."
+      "Sa Tarom je uvek zabavno.",
+      "Ne volim buku.",
+      "Potkrovlje je toplo leti."
      ]
     },
     {
@@ -1787,9 +1812,9 @@
      "translation": "The traffic was awful.",
      "answer": "pick",
      "options": [
-      "S jedne strane je skupo, s druge strane je lepo.",
-      "Ne selim se, ostajem.",
-      "Gužva je bila užasna."
+      "U opštini je uvek gužva.",
+      "Gužva je bila užasna.",
+      "Treba da se prijaviš do petka."
      ]
     },
     {
@@ -1808,9 +1833,9 @@
      "translation": "When do you have to register?",
      "answer": "pick",
      "options": [
-      "Stanujem na petom spratu.",
-      "Gužva je bila užasna.",
-      "Kada treba da se prijaviš?"
+      "Idem na posao prevozom, ne autom.",
+      "Kada treba da se prijaviš?",
+      "Dom zdravlja je blizu."
      ]
     },
     {
@@ -1829,9 +1854,9 @@
      "translation": "Rent for students is expensive.",
      "answer": "pick",
      "options": [
-      "Kirija za studente je skupa.",
-      "Ovaj kraj je dobar za studente.",
-      "Pas komšija odozdo laje svako jutro."
+      "Potkrovlje je malo, ali lepo.",
+      "Idem kod frizera sutra.",
+      "Kirija za studente je skupa."
      ]
     }
    ]
@@ -1883,8 +1908,8 @@
       "The surroundings are quiet."
      ],
      "distractors": [
-      "street",
-      "families"
+      "too",
+      "awful"
      ]
     },
     {
@@ -1910,8 +1935,8 @@
       "This is the central park."
      ],
      "distractors": [
-      "going",
-      "sleep"
+      "connected",
+      "about"
      ]
     },
     {
@@ -1937,8 +1962,8 @@
       "The area is lively and full of cafés."
      ],
      "distractors": [
-      "go",
-      "shall"
+      "evening",
+      "every"
      ]
     },
     {
@@ -2069,8 +2094,8 @@
       "Is this area safe?"
      ],
      "distractors": [
-      "bus",
-      "night"
+      "barks",
+      "attic"
      ]
     },
     {
@@ -2096,8 +2121,8 @@
       "This bend is dangerous."
      ],
      "distractors": [
-      "street",
-      "hand"
+      "buy",
+      "behind"
      ]
     },
     {
@@ -2123,8 +2148,8 @@
       "That's an abandoned house."
      ],
      "distractors": [
-      "always",
-      "saturday"
+      "walk",
+      "shall"
      ]
     },
     {
@@ -2247,8 +2272,8 @@
       "What are they building next to the school?"
      ],
      "distractors": [
-      "played",
-      "an"
+      "want",
+      "been"
      ]
     },
     {
@@ -2274,8 +2299,8 @@
       "The construction has been going on for two years."
      ],
      "distractors": [
-      "guitar",
-      "he"
+      "till",
+      "go"
      ]
     },
     {
@@ -2380,8 +2405,8 @@
       "It's hard to find a good craftsman."
      ],
      "distractors": [
-      "lives",
-      "kiosk"
+      "streets",
+      "go"
      ]
     },
     {
@@ -2407,8 +2432,8 @@
       "Is this tailor good?"
      ],
      "distractors": [
-      "car",
-      "want"
+      "and",
+      "got"
      ]
     },
     {
@@ -2434,8 +2459,8 @@
       "The coat is at the dry cleaner's."
      ],
      "distractors": [
-      "downstairs",
-      "a"
+      "there's",
+      "doesn't"
      ]
     },
     {
@@ -2531,8 +2556,8 @@
       "I've lost my key, I need a locksmith."
      ],
      "distractors": [
-      "problem",
-      "on"
+      "can't",
+      "where"
      ]
     },
     {
@@ -2558,8 +2583,8 @@
       "Call the plumber!"
      ],
      "distractors": [
-      "small",
-      "nice"
+      "from",
+      "you"
      ]
     },
     {
@@ -2719,16 +2744,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Znate li za novog komšiju?",
-     "translation": "Do you know about the new neighbour?",
-     "options": [
-      "Nismo, ko je?",
-      "Nisam, ko si?",
-      "Na Vas, naravno!"
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Nismo, ko je?",
+     "translation": "We don't, who is it?",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -2781,9 +2800,9 @@
      "translation": "Noise is a problem in the centre.",
      "answer": "pick",
      "options": [
-      "Kraj je miran.",
       "Buka je problem u centru.",
-      "Naša ulica je mirna."
+      "Gužva je bila užasna.",
+      "Deo grada gde živim je star."
      ]
     },
     {
@@ -2803,8 +2822,8 @@
      "answer": "pick",
      "options": [
       "Javni prevoz je jeftin.",
-      "Komšije odozdo imaju psa.",
-      "Sa Tarom je uvek zabavno."
+      "Sve je blizu.",
+      "Pas komšija odozdo laje svako jutro."
      ]
     },
     {
@@ -2888,82 +2907,85 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Vesna complain about?",
-    "optionsLang": "en",
+    "question": "*Šta smeta Vesni?*",
+    "optionsLang": "sr",
     "options": [
-     "The new neighbour played guitar till midnight",
-     "Alberto parked his car in front of her door",
-     "His dog barked the whole night, till morning"
+     "Komšija je svirao do ponoći",
+     "Pas laje celu noć",
+     "Albertov auto je ispred vrata"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Vesna: *Zanimljivo? Svirao je gitaru do ponoći! Ja to ne mogu da podnesem.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "How does Miloš know Tara?",
-    "optionsLang": "en",
+    "question": "*Odakle Miloš zna Taru?*",
+    "optionsLang": "sr",
     "options": [
-     "From work, they share an office",
-     "From university, they play together",
-     "She's his cousin from Niš"
+     "Sa fakulteta",
+     "Sa posla",
+     "Sa mora"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Miloš: *Sa fakulteta. Sviramo zajedno nekad. U subotu imamo koncert, dođite!*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "Where's the concert?",
-    "optionsLang": "en",
+    "question": "*Gde je koncert?*",
+    "optionsLang": "sr",
     "options": [
-     "In the centre",
-     "In a park",
-     "At Miloš's flat"
+     "Kod Miloša",
+     "U centru",
+     "U parku"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Miloš: *U centru. Dođite i Vi, gospođo!*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "milos",
-    "line": "Izvinite za sinoć.",
-    "translation": "Sorry about last night.",
-    "options": [
-     "Nema problema. Ti si Alberto.",
-     "Nema problema. Ja sam Alberto.",
-     "Hoćemo! Gde je?"
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "No problem. I'm Alberto.",
+    "accepted": [
+     "Nema problema. Ja sam Alberto."
     ],
-    "correct": 1
+    "distractors": [
+     "volim",
+     "hteo"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "milos",
-    "line": "Dođite na koncert!",
-    "translation": "Come to the concert!",
-    "options": [
-     "Hoćemo! Gde je?",
-     "Hoćete! Gde je?",
-     "Nema problema. Ja sam Alberto. Odakle si?"
+    "type": "fill",
+    "text": "___! Gde je?",
+    "translation": "We will! Where is it?",
+    "accepted": [
+     "Hoćemo"
     ],
-    "correct": 0
+    "options": [
+     "Hoćemo",
+     "Hoćete"
+    ]
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "vesna",
-    "line": "Ne mogu da podnesem buku!",
-    "translation": "I can't stand the noise!",
-    "options": [
-     "Ali on je dobra momak, Vesna.",
-     "Hoćemo! Gde je?",
-     "Ali on je dobar momak, Vesna."
+    "type": "fill",
+    "text": "Ali on je ___ momak, Vesna.",
+    "translation": "But he's a good guy, Vesna.",
+    "accepted": [
+     "dobar"
     ],
-    "correct": 2
+    "options": [
+     "dobra",
+     "dobar"
+    ]
    },
    {
     "id": "e8",
@@ -2981,9 +3003,9 @@
     "translation": "We've got a new neighbour.",
     "answer": "pick",
     "options": [
-     "Imamo novog komšiju.",
-     "Naša ulica je mirna.",
-     "Komšija je svirao gitaru celu noć."
+     "Dom zdravlja je u ulici pored.",
+     "Dobra strana je što je sve blizu.",
+     "Imamo novog komšiju."
     ]
    },
    {

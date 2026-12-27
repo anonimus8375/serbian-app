@@ -112,11 +112,11 @@ una: Uvek ima. = There always is.
 you: Čekaj… a zašto se Lidija smejala? = Wait… then why did Lidija laugh?
 una: Zato što si to rekao savršeno, budalo! = Because you said it perfectly, you fool!
 
-qe: What did Alberto say to Lidija? -> A medium-strength swear word | Nothing at all, he was silent and red | A strong insult about her cooking
-qe: Where should you not use even the mild ones? -> In front of parents and grandparents | Among friends, when you're playing cards | In the car, when you're stuck in traffic
-qe: How did Lidija react? -> She laughed | She was offended | She left the room
-say lidija: Zašto kasniš? = Why are you late? -> Izvinite, velika je gužva! | Jebiga, velika je gužva! | Boli me dupe!
-say marko: Izgubili smo, jebiga. = We lost, oh well. -> Šta da se radi, biće bolje. | Sto mu gromova, pobedili smo! | Miran je i sve je blizu.
+qs: Ko je čuo "jebiga"? -> Lidija | Duda | Nenad @2
+qs: Gde to ne može? -> Pred mamom | Među drugovima | Kod Marka @7
+qs: A šta je uradila Lidija? -> Smejala se | Bila je ljuta | Plakala je @14
+s tiles: Izvinite, velika je gužva! = Sorry, there's a lot of traffic!
+s listen: Šta da se radi, biće bolje. = What can you do, it'll get better.
 fill: ___ mu, opet kiša! = Damn it, rain again! -> Majku | Majka | Majke
 grammar: swear-scale
 match: psovka = swear word; uvreda = insult; budala = fool; glupak = stupid person; majku mu = damn it (mild); dođavola = to hell (mild)
@@ -189,7 +189,7 @@ s pick: Na poslu ne psujem. = I don't swear at work.
 s type: Ne psuj! = Don't swear!
 s tiles-en: Psovke su prvo što stranac nauči. = Swear words are the first thing a foreigner learns.
 say direktorka: Izgubili smo klijenta. = We've lost a client. -> To je jako loša vest. | Kakvo sranje! | Jebiga, nema veze.
-say duda: Mačka je pojela tvoj kolač! = The cat's eaten your cake! -> Joj, baba, kakva šteta! | Majku mu, baba, kakva šteta! | Od mog ćaleta.
+s tiles: Joj, baba, kakva šteta! = Oh, Grandma, what a pity!
 s type-en: Ne psuj pred decom! = Don't swear in front of the children! / Don't swear in front of the kids! / No swearing in front of the children!
 match: psujem = I swear; psuj = swear!; psuje = swears; psovke = swear words; uvreda = insult
 

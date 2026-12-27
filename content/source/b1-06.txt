@@ -81,10 +81,10 @@ nenad: Nismo imali televizor. Bilo je to drugo vreme. A ti? Gde si odrastao? = W
 you: Odrastao sam na moru. Svako leto smo bili na plaži ceo dan. = I grew up by the sea. Every summer we were on the beach all day.
 nenad: To je lepo sećanje! = That's a lovely memory!
 
-qe: How did Nenad get to school? -> He walked five kilometres | He took the first bus | He rode his father's bike
-qe: Where did Alberto grow up? -> By the sea | In a village | In Belgrade
-say nenad: Gde si odrastao? = Where did you grow up? -> Odrastao sam na moru. | Odrastao si na moru. | Na moru je.
-say nenad: Šta ste radili leti? = What did you do in summer? -> Plivali smo i igrali loptu. | Idemo na more sutra. | Čim završim posao.
+qs: Kako je Nenad išao u školu? -> Peške | Autobusom | Biciklom @3
+qs: Gde je Alberto odrastao? -> Na moru | Na selu | U Beogradu @8
+s tiles: Odrastao sam na moru. = I grew up by the sea.
+s listen: Plivali smo i igrali loptu. = We swam and played ball.
 aspect: Kad sam bio mali, svako leto smo ___ na more. = When I was little, every summer we went to the seaside. -> *išli | otišli :: Every summer, a habit: *išli*.
 match: škola = school; selu = village (location); moru = sea (location); raspust = school holidays; sećanje = memory
 
@@ -180,7 +180,7 @@ roleplay: Your turn: tell Nenad about your childhood
 + Jeste, bilo je to drugo vreme. -> end
 - Sećam se tog dana sutra. :: Mixed up. Try *Sećam se da je uvek bilo sunčano.*
 
-say lidija: Sećaš li se kad si prvi put došao kod nas? = Do you remember when you first came to us? -> Sećam se, bio sam jako nervozan! | Sećaš se, bio si nervozan! | Odrastao sam na moru.
+s tiles: Sećam se, bio sam jako nervozan! = I remember, I was very nervous!
 s type: Odrastao sam u malom gradu. = I grew up in a small town.
 s tiles: Kad sam bio mali, mnogo sam čitao. = When I was little, I read a lot.
 s listen: Kad je bila mala, Una je htela da bude lekar. = When she was little, Una wanted to be a doctor.

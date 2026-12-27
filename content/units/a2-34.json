@@ -423,55 +423,53 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Since when has Alberto had a sore throat?",
-     "optionsLang": "en",
+     "question": "*Od kada Alberta boli grlo?*",
+     "optionsLang": "sr",
      "options": [
-      "Since yesterday",
-      "Since Saturday",
-      "For a week"
+      "Od subote",
+      "Od juče",
+      "Od ponedeljka"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Dobar dan. Treba mi nešto za grlo. Boli me od juče.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How often should he take the medicine?",
-     "optionsLang": "en",
+     "question": "*Kad Alberto treba da pije lek?*",
+     "optionsLang": "sr",
      "options": [
-      "Twice a day, before bed",
-      "Once a day, before breakfast",
-      "Three times a day, after meals"
+      "Jednom dnevno, pre doručka",
+      "Dva puta dnevno, pre spavanja",
+      "Tri puta dnevno, posle jela"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Prodavačica: *Evo, sirup za kašalj i tablete za grlo. Pijte tri puta dnevno, posle jela.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Izvolite?",
-     "translation": "Can I help you?",
-     "options": [
-      "Treba mi grlo.",
-      "Treba mi nešto za grlo.",
-      "Grlo je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I need something for my throat.",
+     "accepted": [
+      "Treba mi nešto za grlo."
      ],
-     "correct": 1
+     "distractors": [
+      "dvanaest",
+      "jako"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Od kada Vas boli?",
-     "translation": "Since when has it been hurting?",
-     "options": [
-      "Od juče.",
-      "Do juče.",
-      "Juče od."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Since yesterday.",
+     "accepted": [
+      "Od juče."
+     ]
     },
     {
      "id": "e6",
@@ -553,8 +551,8 @@
      "answer": "pick",
      "options": [
       "Bio sam u apoteci.",
-      "Kašljem cele nedelje.",
-      "Noću kašljem više."
+      "Od juče.",
+      "Moram da zakažem termin."
      ]
     },
     {
@@ -577,8 +575,8 @@
       "The medicine is expensive."
      ],
      "distractors": [
-      "hurting",
-      "ill"
+      "years",
+      "bit"
      ]
     },
     {
@@ -676,9 +674,9 @@
      "translation": "This is a good medicine for flu.",
      "answer": "pick",
      "options": [
-      "Sledeći put idem odmah kod lekara.",
-      "Pre spavanja popijem čaj.",
-      "Ovo je dobar lek za grip."
+      "Ovo je dobar lek za grip.",
+      "Pij sirup pre spavanja.",
+      "Učim srpski od prošle godine."
      ]
     },
     {
@@ -701,8 +699,8 @@
       "Do I need a prescription?"
      ],
      "distractors": [
-      "taking",
-      "my"
+      "check-up",
+      "have"
      ]
     },
     {
@@ -800,8 +798,8 @@
      "translation": "Since when have you had a temperature?",
      "answer": "pick",
      "options": [
-      "Bolestan sam od ponedeljka.",
-      "Lekar je rekao: tri tablete dnevno.",
+      "Pozovite hitnu!",
+      "Prehlađen sam od subote.",
       "Od kada imaš temperaturu?"
      ]
     },
@@ -840,8 +838,8 @@
       "I've been learning Serbian since last year."
      ],
      "distractors": [
-      "sleep",
-      "tablet"
+      "a",
+      "two"
      ]
     },
     {
@@ -924,8 +922,8 @@
      "answer": "pick",
      "options": [
       "Imate li termin za sutra?",
-      "Imate li nešto protiv bolova?",
-      "Pijem tabletu pre jela."
+      "Hteo bih da zakažem pregled.",
+      "Treba mi nešto za stomak."
      ]
     },
     {
@@ -948,8 +946,8 @@
       "The next slot is on Friday."
      ],
      "distractors": [
-      "after",
-      "tablets"
+      "rakija",
+      "you"
      ]
     },
     {
@@ -1047,9 +1045,9 @@
      "translation": "One tablet before meals.",
      "answer": "pick",
      "options": [
-      "Treba mi lek za glavu.",
       "Jednu tabletu pre jela.",
-      "Nemoj da piješ lek bez vode."
+      "Imate li nešto protiv bolova?",
+      "Pijem tabletu pre jela."
      ]
     },
     {
@@ -1072,8 +1070,8 @@
       "Take the syrup before bed."
      ],
      "distractors": [
-      "allergies",
-      "meals"
+      "i've",
+      "time"
      ]
     },
     {
@@ -1170,9 +1168,9 @@
      "translation": "I'm allergic to honey.",
      "answer": "pick",
      "options": [
-      "Kašljem od ponedeljka.",
+      "Treba mi nešto za glavu i grlo.",
       "Imam alergiju na med.",
-      "Imate li alergiju?"
+      "Imate li nešto protiv bolova?"
      ]
     },
     {
@@ -1195,8 +1193,8 @@
       "Quick, call an ambulance!"
      ],
      "distractors": [
-      "are",
-      "temperature"
+      "you",
+      "since"
      ]
     },
     {
@@ -1270,9 +1268,9 @@
      "translation": "At night I cough more.",
      "answer": "pick",
      "options": [
-      "Zakaži pregled, molim te.",
       "Posle jela.",
-      "Noću kašljem više."
+      "Noću kašljem više.",
+      "Pozovite hitnu!"
      ]
     },
     {
@@ -1291,8 +1289,8 @@
      "translation": "We need to book a check-up.",
      "answer": "pick",
      "options": [
-      "Imam termin u deset.",
-      "Sledeći put idem odmah kod lekara.",
+      "Pozovite hitnu!",
+      "Od juče.",
       "Treba zakazati pregled."
      ]
     },
@@ -1320,9 +1318,9 @@
      "translation": "I'll book it tomorrow morning.",
      "answer": "pick",
      "options": [
-      "Treba mi nešto za glavu.",
-      "Sledeći termin je u petak.",
-      "Zakazaću sutra ujutru."
+      "Zakazaću sutra ujutru.",
+      "Učim srpski od prošle godine.",
+      "Lek je skup."
      ]
     },
     {
@@ -1341,9 +1339,9 @@
      "translation": "Take a tablet and sleep.",
      "answer": "pick",
      "options": [
+      "Kašljem od ponedeljka.",
       "Uzmi tabletu i spavaj.",
-      "Bio sam bolestan cele nedelje.",
-      "Boli me od juče."
+      "Pre spavanja popijem čaj."
      ]
     },
     {
@@ -1362,8 +1360,8 @@
      "translation": "I've been coughing all week.",
      "answer": "pick",
      "options": [
-      "Treba mi recept.",
-      "Treba zakazati pregled.",
+      "Gde je apoteka?",
+      "Ovo je dobar lek za grip.",
       "Kašljem cele nedelje."
      ]
     }
@@ -1391,9 +1389,9 @@
      "translation": "I need something for my head and throat.",
      "answer": "pick",
      "options": [
-      "Nemoj da piješ lek bez vode.",
-      "Od juče.",
-      "Treba mi nešto za glavu i grlo."
+      "Dve tablete dnevno, posle jela.",
+      "Treba mi nešto za glavu i grlo.",
+      "Imate li sirup za kašalj?"
      ]
     },
     {
@@ -1412,9 +1410,9 @@
      "translation": "Why are you coughing?",
      "answer": "pick",
      "options": [
-      "Zašto kašlješ?",
-      "Zakazaću pregled za petak.",
-      "Pij jednu tabletu dnevno."
+      "Sirup je dobar za kašalj.",
+      "Treba mi nešto za grlo.",
+      "Zašto kašlješ?"
      ]
     },
     {
@@ -1433,9 +1431,9 @@
      "translation": "You can't do without a doctor.",
      "answer": "pick",
      "options": [
-      "Bio sam bolestan cele nedelje.",
-      "Bez lekara ne možeš.",
-      "Imate li termin za sutra?"
+      "Moram da zakažem pregled kod zubara.",
+      "Idi kod lekara, molim te.",
+      "Bez lekara ne možeš."
      ]
     },
     {
@@ -1454,9 +1452,9 @@
      "translation": "I work from Monday to Friday.",
      "answer": "pick",
      "options": [
+      "Apoteka radi do deset.",
       "Radim od ponedeljka do petka.",
-      "Ovo je dobar lek za grip.",
-      "Pijem tabletu pre jela."
+      "Sirup je dobar za kašalj."
      ]
     },
     {
@@ -1475,8 +1473,8 @@
      "translation": "Next time I'm going straight to the doctor.",
      "answer": "pick",
      "options": [
-      "Kašljem od ponedeljka.",
-      "Zakazao sam pregled.",
+      "Ana je na moru dve nedelje.",
+      "Imate li alergiju?",
       "Sledeći put idem odmah kod lekara."
      ]
     }
@@ -1504,9 +1502,9 @@
      "translation": "Ana is at the seaside for two weeks.",
      "answer": "pick",
      "options": [
-      "Pre spavanja popijem čaj.",
-      "Treba mi recept.",
-      "Ana je na moru dve nedelje."
+      "Imam alergiju.",
+      "Ana je na moru dve nedelje.",
+      "Moram da zakažem pregled kod zubara."
      ]
     },
     {
@@ -1525,9 +1523,9 @@
      "translation": "I take a tablet before meals.",
      "answer": "pick",
      "options": [
-      "Nemoj da piješ lek bez vode.",
-      "Pozovite hitnu!",
-      "Pijem tabletu pre jela."
+      "Treba mi lek za glavu.",
+      "Pijem tabletu pre jela.",
+      "Bez lekara ne možeš."
      ]
     },
     {
@@ -1538,8 +1536,8 @@
      "translation": "Book an appointment for me.",
      "answer": "pick",
      "options": [
-      "Pijte tri puta dnevno.",
-      "Bio sam bolestan cele nedelje.",
+      "Od juče.",
+      "Zakazao sam termin za dve nedelje.",
       "Zakaži termin za mene."
      ]
     },
@@ -1549,6 +1547,14 @@
      "type": "listen",
      "text": "Bio sam bolestan cele nedelje.",
      "translation": "I was ill all week.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Malo rakije?",
+     "translation": "A bit of rakija?",
      "answer": "type"
     }
    ]
@@ -1600,8 +1606,8 @@
       "Where is your surgery?"
      ],
      "distractors": [
-      "a",
-      "all"
+      "can't",
+      "book"
      ]
     },
     {
@@ -1627,8 +1633,8 @@
       "What symptoms do you have?"
      ],
      "distractors": [
-      "on",
-      "my"
+      "to",
+      "take"
      ]
     },
     {
@@ -1654,8 +1660,8 @@
       "The blood test is fine."
      ],
      "distractors": [
-      "it's",
-      "years"
+      "friday",
+      "appointment"
      ]
     },
     {
@@ -1786,8 +1792,8 @@
       "These are nose drops."
      ],
      "distractors": [
-      "check-up",
-      "week"
+      "and",
+      "something"
      ]
     },
     {
@@ -1813,8 +1819,8 @@
       "Do you have hair gel?"
      ],
      "distractors": [
-      "on",
-      "why"
+      "yesterday",
+      "please"
      ]
     },
     {
@@ -1840,8 +1846,8 @@
       "This pill is big!"
      ],
      "distractors": [
-      "belgrade",
-      "for"
+      "yesterday",
+      "and"
      ]
     },
     {
@@ -1964,8 +1970,8 @@
       "I've been on an antibiotic for a week."
      ],
      "distractors": [
-      "good",
-      "ten"
+      "year",
+      "its"
      ]
     },
     {
@@ -1991,7 +1997,7 @@
       "Does this medicine have side effects?"
      ],
      "distractors": [
-      "slot",
+      "stomach",
       "we"
      ]
     },
@@ -2093,8 +2099,8 @@
       "The dentist works until five."
      ],
      "distractors": [
-      "head",
-      "cough"
+      "allergy",
+      "belgrade"
      ]
     },
     {
@@ -2120,8 +2126,8 @@
       "The child has the paediatrician tomorrow."
      ],
      "distractors": [
-      "saturday",
-      "ambulance"
+      "bit",
+      "better"
      ]
     },
     {
@@ -2281,16 +2287,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lekar",
-     "line": "Šta Vas boli?",
-     "translation": "What hurts?",
-     "options": [
-      "Grlo, od juče.",
-      "Dvadesetog marta.",
-      "Grlo, do juče."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "My throat, since yesterday.",
+     "accepted": [
+      "Grlo, od juče."
+     ]
     },
     {
      "id": "e3",
@@ -2342,9 +2344,9 @@
      "translation": "The doctor said: three tablets a day.",
      "answer": "pick",
      "options": [
-      "Lekar je rekao: tri tablete dnevno.",
-      "Treba mi nešto za glavu.",
-      "Brzo, pozovite hitnu pomoć!"
+      "Da li mi treba recept?",
+      "Hteo bih da zakažem pregled.",
+      "Lekar je rekao: tri tablete dnevno."
      ]
     },
     {
@@ -2364,8 +2366,8 @@
      "answer": "pick",
      "options": [
       "Pregled je u deset.",
-      "Lek je skup.",
-      "Treba mi nešto za grlo."
+      "Posle jela.",
+      "Zakazao sam termin za dve nedelje."
      ]
     },
     {
@@ -2444,68 +2446,65 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Lidija say is the best medicine?",
-    "optionsLang": "en",
+    "question": "*Šta je najbolji lek, po Lidiji?*",
+    "optionsLang": "sr",
     "options": [
-     "Rakija",
-     "Soup",
-     "Tea"
+     "Supa",
+     "Čaj",
+     "Rakija"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Lidija: *Sedi, sedi. Jedi supu, to je najbolji lek!*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Why can't Alberto drink rakija?",
-    "optionsLang": "en",
+    "question": "*Zašto Alberto ne sme da pije rakiju?*",
+    "optionsLang": "sr",
     "options": [
-     "He's taking tablets",
-     "He doesn't like it",
-     "He's driving"
+     "Vozi auto",
+     "Ne voli je",
+     "Pije tablete"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Una: *Tata, nemoj! Pije tablete.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "How good is Alberto's sarma, says Una?",
-    "optionsLang": "en",
+    "question": "*Kakva je Albertova sarma?*",
+    "optionsLang": "sr",
     "options": [
-     "Like Lidija's",
-     "Better than Lidija's",
-     "Terrible"
+     "Kao Lidijina",
+     "Dobra, ali mala",
+     "Nije dobra"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Alberto: *Jesam! Una kaže da je kao Vaša.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "nenad",
-    "line": "Malo rakije?",
-    "translation": "A bit of rakija?",
-    "options": [
-     "Sedi, sedi. Jedi supu, to je najbolji lek!",
-     "Hvala, ali ne moram.",
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "Thanks, but I'm not allowed.",
+    "accepted": [
      "Hvala, ali ne smem."
     ],
-    "correct": 2
+    "distractors": [
+     "skrenimo",
+     "baš"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "lidija",
-    "line": "Kako si?",
-    "translation": "How are you?",
-    "options": [
-     "Bolje sam, hvala.",
-     "Dobar sam, hvala.",
-     "Jesam! Una kaže da je kao Vaša."
-    ],
-    "correct": 0
+    "type": "listen",
+    "text": "Bolje sam, hvala.",
+    "translation": "I'm better, thanks.",
+    "answer": "type"
    }
   ]
  }

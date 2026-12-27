@@ -104,10 +104,10 @@ you: Jesu! Lidija pravi deset kolača. = They are! Lidija makes ten cakes.
 luka: Ovde ljudi stvarno vole hranu. = People here really love food.
 you: I kafu, i rakiju, i goste! = And coffee, and rakija, and guests!
 
-qe: Who brings cakes? -> Vesna | Lidija | Una
-qe: How many cakes does Lidija make? -> Ten | Five | Three
-say luka: Ko su ovi ljudi? = Who are these people? -> Moji prijatelji. | Moje prijatelji. | Moji prijatelj.
-say luka: Imaš dobre komšije? = Do you have good neighbours? -> Imam, odlične su. | Imam, odličan je. | Komšije su.
+qs: Ko im donosi kolače? -> Vesna | Lidija | Tetka Mira @4
+qs: Koliko kolača pravi Lidija? -> Deset | Pet | Tri @8
+fill: ___ prijatelji. = My friends. -> Moji | Moje
+s tiles: Imam, odlične su. = I do, they're excellent.
 q: “These are my friends”: -> Ovo su moji prijatelji. | Ovo je moji prijatelji. | Ovo su moj prijatelji.
 match: braća = brothers; uši = ears; novine = newspaper; kolači = cakes; stolovi = tables
 
@@ -202,7 +202,7 @@ roleplay: Your turn: show Luka your photos
 + Tačno, i kafu i rakiju! -> end
 - Ljudi voli hranu. :: *Ljudi vole*.
 
-say tara: Ko su tvoji prijatelji u Italiji? = Who are your friends in Italy? -> Stari prijatelji sa fakulteta. | Stare prijatelji sa fakulteta. | Preko prijatelja, na moru.
+fill: ___ prijatelji sa fakulteta. = Old friends from university. -> Stari | Stare
 s type: Kolači su na stolu. = The cakes are on the table.
 s tiles: Imam dva uha i dve ruke. = I have two ears and two hands.
 s listen: Ima dva uha, a ništa ne čuje! = He's got two ears, and he can't hear a thing!
@@ -261,6 +261,7 @@ s pick: Hrana je odlična. = The food is excellent.
 s listen: Hrana i piće su na stolu. = The food and drinks are on the table.
 s pick: Jagode su odlične. = The strawberries are excellent.
 s pick: Volim velike gradove? Ne, male! = Do I love big towns? No, small ones!
+s listen: Ko su ovi ljudi? = Who are these people?
 
 ## extra Friendly and human
 prijateljski = friendly [adj] | To je bio prijateljski poziv. = That was a friendly call.

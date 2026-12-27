@@ -36,6 +36,9 @@ kod = at (someone's place) [prep]
 kod babe = at grandma's
 šalim se = I'm joking, just kidding
 
+## forms
+ide ~ ići = (he, she) goes
+
 ## english
 monday = ponedeljak
 tuesday = utorak
@@ -92,10 +95,10 @@ ana: Ja idem u teretanu svaki dan! = I go to the gym every day!
 you: Svaki dan? Ozbiljno? = Every day? Seriously?
 ana: Šalim se. U ponedeljak i u sredu. = Just kidding. On Monday and Wednesday.
 
-qe: What day is it? -> Thursday | Friday | Monday
-qe: When does Ana really go to the gym? -> Monday and Wednesday | Saturday and Sunday | Every single day
-say ana: Koji je danas dan? = What day is it today? -> Danas je četvrtak. | Danas je u četvrtak. | Četvrtak dan.
-say ana: Šta radiš subotom? = What do you do on Saturdays? -> Idem u teretanu. | Subota je. | Zato što radim.
+qs: Koji je danas dan? -> Četvrtak | Petak | Ponedeljak @2
+qs: Kada Ana ide u teretanu? -> U ponedeljak i u sredu | Subotom | Svaki dan @9
+s tiles: Danas je četvrtak. = Today is Thursday.
+s type: Idem u teretanu. = I go to the gym.
 q: “On Saturdays”: -> subotom | u subotu | subota
 match: ponedeljak = Monday; petak = Friday; subota = Saturday; nedelja = Sunday; četvrtak = Thursday
 
@@ -192,7 +195,7 @@ roleplay: Your turn: tell Ana about your week
 + U nedelju? Ne, izvini. Sledeće nedelje? -> end
 - Vidimo se u nedelja. :: After *u*: *u nedelju*.
 
-say vesna: Kada ste kod kuće? = When are you at home? -> Petkom. | Petak je. | Juče.
+s listen: Kada ste kod kuće? = When are you at home?
 s type: Sledeće nedelje radim od ponedeljka do petka. = Next week I work from Monday to Friday.
 s tiles: Prekosutra je subota. = The day after tomorrow is Saturday.
 s listen: Vidimo se u petak! = See you on Friday!
@@ -203,3 +206,4 @@ s type-en: Šalim se! = Just kidding! / I'm joking!
 s listen: Kod babe je super. = It's great at grandma's.
 s pick: Ko je kod kuće? = Who is at home?
 s pick: Šalim se, danas je sreda. = Just kidding, today is Wednesday.
+s listen: Petkom radim od kuće. = On Fridays I work from home.

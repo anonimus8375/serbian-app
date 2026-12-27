@@ -112,10 +112,10 @@ you: A Tara? = And Tara?
 una: Tara sa tatom, da pričaju o fudbalu! = Tara with Dad, so they can talk about football!
 you: Super plan! = Great plan!
 
-qe: How is Luka coming? -> By plane | By train | By bus
-qe: Who is going to the airport with Alberto? -> Tara | Una | Nenad
-say una: Sa kim ideš? = Who are you going with? -> Sa Tarom. | Sa Tara. | Tarom sa.
-say tara: Hoćeš da idem sa tobom? = Do you want me to come with you? -> Hoću, idi sa mnom! | Hoću, idi sa tobom! | Sa mnom ja.
+qs: Kako stiže Luka? -> Avionom | Vozom | Autobusom @2
+qs: Sa kim Alberto ide na aerodrom? -> Sa Tarom | Sa Unom | Sa Nenadom @4
+fill: Sa ___. = With Tara. -> Tarom | Tara
+s listen: Hoću, idi sa mnom! = I do, go with me!
 q: “By plane”: -> avionom | sa avionom | na avionom
 match: sa kim = with whom?; sa mnom = with me; sa tobom = with you; sa njim = with him; aerodrom = airport
 
@@ -213,7 +213,7 @@ roleplay: Your turn: plan Luka's arrival with Una
 + Tara sa tatom. -> end
 - Sa tata. :: Instrumental: *sa tatom*.
 
-say luka: Sa kim živiš? = Who do you live with? -> Sa Unom, naravno! | Sa Una, naravno! | Unom je.
+fill: Sa ___, naravno! = With Una, of course! -> Unom | Una
 s type: Pričao sam sa šefom. = I talked to my boss.
 s tiles: Idemo kolima ili autobusom? = Are we going by car or by bus?
 s listen: Hoćete li sa nama na pivo? = Will you come for a beer with us?

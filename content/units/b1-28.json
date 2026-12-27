@@ -391,68 +391,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Marko do at the start?",
-     "optionsLang": "en",
+     "question": "*Gde je Marko pozvao Alberta?*",
+     "optionsLang": "sr",
      "options": [
-      "Called the police about the noise",
-      "Baked a cake for Una",
-      "Invited Alberto for a beer"
+      "Na utakmicu",
+      "Na pivo",
+      "Na večeru"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Zamisli! U početku je sve bilo normalno. Marko me je pozvao na pivo.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What happened as soon as Alberto walked in?",
-     "optionsLang": "en",
+     "question": "*Šta su svi viknuli?*",
+     "optionsLang": "sr",
      "options": [
-      "Someone switched on the lights and everyone shouted Surprise",
-      "Nothing at all, because nobody had come yet",
-      "The cake fell off the table and everyone started laughing"
+      "Srećan put!",
+      "Iznenađenje!",
+      "Živeli!"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Čim sam ušao, neko je upalio svetla, i odjednom su svi viknuli: Iznenađenje!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Who was at the party?",
-     "optionsLang": "en",
+     "question": "*Ko je bio na žurci?*",
+     "optionsLang": "sr",
      "options": [
-      "Everyone, even Vesna",
-      "Only Una and Tara",
-      "Only Marko and Ana"
+      "Svi, čak i Vesna",
+      "Samo Una i Tara",
+      "Samo Marko i Ana"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Svi! Lidija, Nenad, Tara sa Sarom, Ana, Jelena, čak i Vesna. Zatim su svi pevali, a ja sam ugasio sveće.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "I onda?",
-     "translation": "And then?",
-     "options": [
-      "Čim sam ulazio, svi su vikali juče.",
-      "Čim sam ušao, svi su viknuli: Iznenađenje!",
-      "Mislim da je to Miloš, novi komšija."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "As soon as I came in, everyone shouted: Surprise!",
+     "accepted": [
+      "Čim sam ušao, svi su viknuli: Iznenađenje!"
      ],
-     "correct": 1
+     "distractors": [
+      "šteta",
+      "dolazili"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Jesi li plakao?",
-     "translation": "Did you cry?",
-     "options": [
-      "Malo, ne smej se!",
-      "Malo, ne smeješ se!",
-      "Na Vas, naravno!"
+     "type": "fill",
+     "text": "Malo, ne ___ se!",
+     "translation": "A little, don't laugh!",
+     "accepted": [
+      "smej"
      ],
-     "correct": 0
+     "options": [
+      "smeješ",
+      "smej"
+     ]
     },
     {
      "id": "e7",
@@ -547,8 +550,8 @@
      "answer": "pick",
      "options": [
       "Stan je bio u mraku.",
-      "Sedeli smo u kafiću i pričali.",
-      "Pre nego što sam ugasio sveće, zaželeo sam želju."
+      "U mraku nisam video ništa.",
+      "Bilo je kasno."
      ]
     },
     {
@@ -571,8 +574,8 @@
       "We were sitting in the café, talking."
      ],
      "distractors": [
-      "you",
-      "messages"
+      "light",
+      "end"
      ]
     },
     {
@@ -670,9 +673,9 @@
      "translation": "Suddenly everyone shouted: Surprise!",
      "answer": "pick",
      "options": [
-      "Ko je upalio svetla?",
       "Odjednom su svi viknuli: Iznenađenje!",
-      "Pre nego što dođeš, javi se."
+      "Zatim su svi pevali.",
+      "Sve je bilo normalno."
      ]
     },
     {
@@ -695,8 +698,8 @@
       "Suddenly the phone rang."
      ],
      "distractors": [
-      "came",
-      "waited"
+      "know",
+      "having"
      ]
     },
     {
@@ -795,8 +798,8 @@
      "answer": "pick",
      "options": [
       "Dok si ti spavao, ja sam spremila sve.",
-      "Čim sam ušao.",
-      "Imaš nove poruke."
+      "Bilo je kasno.",
+      "Pre nego što dođeš, javi se."
      ]
     },
     {
@@ -833,8 +836,8 @@
       "In the meantime, Una was making the cake."
      ],
      "distractors": [
-      "can't",
-      "beer"
+      "came",
+      "off"
      ]
     },
     {
@@ -918,9 +921,9 @@
      "translation": "As soon as we arrived, it started raining.",
      "answer": "pick",
      "options": [
-      "Čak ni Vesna nije ništa rekla.",
       "Čim smo stigli, počela je kiša.",
-      "Neko je upalio svetla."
+      "Najzad si stigao!",
+      "Svi su viknuli u isto vreme."
      ]
     },
     {
@@ -943,8 +946,8 @@
       "Let me know as soon as you arrive."
      ],
      "distractors": [
-      "hugged",
-      "una"
+      "made",
+      "shouted"
      ]
     },
     {
@@ -1042,8 +1045,8 @@
      "translation": "Then everyone sang.",
      "answer": "pick",
      "options": [
-      "Tara je čak donela gitaru.",
-      "U međuvremenu, Una je spremala tortu.",
+      "Una je upalila sveće na torti.",
+      "Bilo je kasno i padala je kiša.",
       "Zatim su svi pevali."
      ]
     },
@@ -1067,8 +1070,8 @@
       "Before you come, let me know."
      ],
      "distractors": [
-      "we",
-      "our"
+      "with",
+      "raining"
      ]
     },
     {
@@ -1166,9 +1169,9 @@
      "translation": "In the end Una hugged me.",
      "answer": "pick",
      "options": [
+      "Sara plače od sreće.",
       "Na kraju me je Una zagrlila.",
-      "U početku je sve bilo normalno.",
-      "Ko je palio svetla?"
+      "Neko je upalio svetla."
      ]
     },
     {
@@ -1191,8 +1194,8 @@
       "Luckily, nobody saw."
      ],
      "distractors": [
-      "sara's",
-      "last"
+      "in",
+      "marko"
      ]
     },
     {
@@ -1267,9 +1270,9 @@
      "translation": "Everyone shouted at the same time.",
      "answer": "pick",
      "options": [
-      "Na kraju me je Una zagrlila.",
-      "Una je spremala iznenađenje nedelju dana.",
-      "Svi su viknuli u isto vreme."
+      "I onda odjednom…",
+      "Svi su viknuli u isto vreme.",
+      "Kako se završilo?"
      ]
     },
     {
@@ -1289,8 +1292,8 @@
      "answer": "pick",
      "options": [
       "Pevali smo celu noć.",
-      "U međuvremenu, Una je spremala tortu.",
-      "Na torti su bile sveće i moje ime."
+      "Upalila je svetlo i videla nas.",
+      "U međuvremenu, Una je spremala tortu."
      ]
     },
     {
@@ -1309,9 +1312,9 @@
      "translation": "She hugged me and kissed me.",
      "answer": "pick",
      "options": [
+      "Najzad smo stigli kući.",
       "Zagrlila me je i poljubila.",
-      "Čim smo stigli, počela je kiša.",
-      "Sačekao sam Unu ispred kuće."
+      "Imaš nove poruke."
      ]
     },
     {
@@ -1330,8 +1333,8 @@
      "translation": "In the dark I couldn't see anything.",
      "answer": "pick",
      "options": [
-      "Plakala je od sreće.",
-      "Pre nego što dođeš, javi se.",
+      "Iznenada je počela muzika.",
+      "Čim su upalili svetla, videli smo tortu.",
       "U mraku nisam video ništa."
      ]
     },
@@ -1352,8 +1355,8 @@
      "answer": "pick",
      "options": [
       "To nije normalno!",
-      "Dok sam čekao, čitao sam.",
-      "Una je upalila sveće na torti."
+      "I onda odjednom…",
+      "Čim sam ušao, upalili su svetla."
      ]
     },
     {
@@ -1380,9 +1383,9 @@
      "translation": "Una was sending me messages all day.",
      "answer": "pick",
      "options": [
-      "Pre nego što dođeš, javi se.",
-      "U međuvremenu.",
-      "Una mi je slala poruke ceo dan."
+      "Una mi je slala poruke ceo dan.",
+      "Čim sam ušao.",
+      "U mraku nisam video ništa."
      ]
     },
     {
@@ -1401,9 +1404,9 @@
      "translation": "Everyone was shouting with joy.",
      "answer": "pick",
      "options": [
-      "Zatim smo jeli tortu.",
-      "Upalili su svetla.",
-      "Svi su vikali od sreće."
+      "Svi su vikali od sreće.",
+      "Una je upalila sveće na torti.",
+      "Posle toga smo jeli tortu."
      ]
     },
     {
@@ -1422,9 +1425,9 @@
      "translation": "How did it end?",
      "answer": "pick",
      "options": [
-      "Nažalost, torta je bila mala za sve.",
       "Kako se završilo?",
-      "Šta si zaželeo?"
+      "U početku je sve bilo normalno.",
+      "Iznenada je počela muzika."
      ]
     },
     {
@@ -1443,9 +1446,9 @@
      "translation": "How did it start?",
      "answer": "pick",
      "options": [
-      "Posle toga.",
-      "Kako je počelo?",
-      "Čim je Una videla tortu, počela je da plače."
+      "Sara plače od sreće.",
+      "Najzad smo stigli kući.",
+      "Kako je počelo?"
      ]
     },
     {
@@ -1464,8 +1467,8 @@
      "translation": "They switched on the lights.",
      "answer": "pick",
      "options": [
-      "Svi su vikali i smejali se.",
       "Upalili su svetla.",
+      "Čim sam ušao.",
       "I onda odjednom…"
      ]
     },
@@ -1493,9 +1496,9 @@
      "translation": "Even Vesna came!",
      "answer": "pick",
      "options": [
-      "Sara plače od sreće.",
-      "Sedeli smo u kafiću i pričali.",
-      "Došla je čak i Vesna!"
+      "Posle toga.",
+      "Došla je čak i Vesna!",
+      "Najzad smo stigli kući."
      ]
     },
     {
@@ -1514,9 +1517,9 @@
      "translation": "She switched on the light and saw us.",
      "answer": "pick",
      "options": [
-      "U međuvremenu, Una je spremala tortu.",
-      "Javi mi čim stigneš.",
-      "Upalila je svetlo i videla nas."
+      "Ko je palio sveće?",
+      "Upalila je svetlo i videla nas.",
+      "To nije normalno!"
      ]
     },
     {
@@ -1536,8 +1539,8 @@
      "answer": "pick",
      "options": [
       "Sve je počelo u kafiću.",
-      "Bilo je kasno.",
-      "I onda odjednom…"
+      "U početku je sve bilo normalno.",
+      "Una je spremala iznenađenje nedelju dana."
      ]
     },
     {
@@ -1556,9 +1559,9 @@
      "translation": "She cried with happiness.",
      "answer": "pick",
      "options": [
-      "Plakala je od sreće.",
-      "Una je spremala iznenađenje nedelju dana.",
-      "I onda odjednom."
+      "I onda odjednom.",
+      "Sačekao sam Unu ispred kuće.",
+      "Plakala je od sreće."
      ]
     },
     {
@@ -1577,9 +1580,9 @@
      "translation": "While I was working, Una was getting everything ready.",
      "answer": "pick",
      "options": [
-      "U međuvremenu, Una je spremala tortu.",
+      "U međuvremenu.",
       "Dok sam radio, Una je spremala sve.",
-      "Čak ni Vesna nije ništa rekla."
+      "Čim sam ušao, svi su viknuli."
      ]
     },
     {
@@ -1598,9 +1601,9 @@
      "translation": "Who was lighting the candles?",
      "answer": "pick",
      "options": [
-      "Ugasio sam sveće iz prvog puta!",
-      "Ko je palio sveće?",
-      "Zagrlila me je i poljubila."
+      "Zaželeo sam želju.",
+      "Sve je počelo u kafiću.",
+      "Ko je palio sveće?"
      ]
     },
     {
@@ -1619,7 +1622,7 @@
      "translation": "Tara even brought her guitar.",
      "answer": "pick",
      "options": [
-      "Dok sam čekao, čitao sam.",
+      "Zaželeo sam želju.",
       "Najzad!",
       "Tara je čak donela gitaru."
      ]
@@ -1677,8 +1680,8 @@
       "Suddenly I caught sight of a dog."
      ],
      "distractors": [
-      "nenad",
-      "at"
+      "small",
+      "goodnight"
      ]
     },
     {
@@ -1704,8 +1707,8 @@
       "He always turns up when it's lunchtime."
      ],
      "distractors": [
-      "everyone",
-      "laughing"
+      "left",
+      "in"
      ]
     },
     {
@@ -1731,8 +1734,8 @@
       "What a twist!"
      ],
      "distractors": [
-      "name",
-      "walked"
+      "light",
+      "having"
      ]
     },
     {
@@ -1832,8 +1835,8 @@
       "I stopped in front of the door."
      ],
      "distractors": [
-      "surprise",
-      "vesna"
+      "lit",
+      "not"
      ]
     },
     {
@@ -1859,8 +1862,8 @@
       "I thought it was the end."
      ],
      "distractors": [
-      "got",
-      "bed"
+      "me",
+      "not"
      ]
     },
     {
@@ -1886,8 +1889,8 @@
       "Luckily, nobody was home."
      ],
      "distractors": [
-      "brought",
-      "switching"
+      "you",
+      "music"
      ]
     },
     {
@@ -2042,16 +2045,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Je l' bilo lepo iznenađenje?",
-     "translation": "Was it a nice surprise?",
-     "options": [
-      "Divno! Hvala što ste došli.",
-      "Divno! Hvala što si došla.",
-      "Visok, ćelav, sa bradom."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Divno! Hvala što ste došli.",
+     "translation": "Wonderful! Thank you for coming.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -2104,9 +2101,9 @@
      "translation": "Switch on the light, I can't see a thing!",
      "answer": "pick",
      "options": [
-      "Čim sam video Vesnu, znao sam da je to iznenađenje.",
+      "Na kraju me je Una zagrlila.",
       "Upali svetlo, ništa ne vidim!",
-      "Ko je palio svetla?"
+      "Iznenada."
      ]
     },
     {
@@ -2125,9 +2122,9 @@
      "translation": "Una lit the candles on the cake.",
      "answer": "pick",
      "options": [
-      "Srećom, niko nije video.",
+      "Poljubila me je za laku noć.",
       "Una je upalila sveće na torti.",
-      "Una mi je slala poruke ceo dan."
+      "Sara plače od sreće."
      ]
     },
     {

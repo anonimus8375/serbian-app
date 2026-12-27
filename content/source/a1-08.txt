@@ -98,8 +98,8 @@ you: Živim u Beogradu, u centru. = I live in Belgrade, in the centre.
 lidija: U stanu? = In a flat?
 you: Da, stan je mali, ali je u centru. = Yes, the flat is small, but it's in the centre.
 
-qe: Where does Alberto live? -> In a flat in the centre | In a village near Belgrade | In a house with his brother
-say lidija: Gde živiš? = Where do you live? -> Živim u Beogradu. | Iz Italije sam. | Zovem se Alberto.
+qs: Gde živi Alberto? -> U Beogradu, u centru | U kući, daleko | Na selu @2
+s tiles-en: Da, stan je mali, ali je u centru. = Yes, the flat is small, but it's in the centre.
 s pick: Gde živiš, Alberto? = Where do you live, Alberto?
 s tiles-en: Živim u Beogradu, u centru. = I live in Belgrade, in the centre.
 match: gde = where; stan = flat; gde živiš = where do you live?; živim = I live; u Beogradu = in Belgrade
@@ -112,8 +112,8 @@ you: Tu, blizu. Nije daleko. = Here, close by. It's not far.
 lidija: Mi živimo u kući, daleko. = We live in a house, far away.
 una: Kuća je velika, ali je daleko. = The house is big, but it's far.
 
-qe: Where do Una's parents live? -> In a big house, far away | In a small flat in the centre | In Italy, by the sea
-say lidija: Da li je stan daleko? = Is the flat far? -> Nije, blizu je. | Jeste, blizu je. | Mali je.
+qs: Gde živi Lidija? -> U kući, daleko | U stanu, blizu | U centru @4
+s listen: Nije, blizu je. = No, it's near.
 q: “We live together” is: -> Mi živimo zajedno. | Oni žive zajedno. | Mi smo zajedno.
 s pick: Tu, blizu. Nije daleko. = Here, close by. It's not far.
 match: kuća = house; blizu = near; daleko = far; mama = mum, mom; zajedno = together
@@ -214,7 +214,7 @@ roleplay: Your turn: answer Una's mother
 + Mi živimo zajedno. -> end
 - Oni žive zajedno. :: You and Una: *Mi živimo zajedno*.
 
-say ana: Gde živi Una? = Where does Una live? -> U Beogradu, u centru. | Iz Srbije. | Nema problema.
+s type: U Beogradu, u centru. = In Belgrade, in the centre.
 s type: Živim u centru, blizu. = I live in the centre, close by.
 s tiles: Gde žive tvoja mama i Tara? = Where do your mum and Tara live?
 s listen: Stan je mali, ali je super. = The flat is small, but it's great.

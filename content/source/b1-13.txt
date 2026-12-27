@@ -44,6 +44,9 @@ okretali = were turning (plural) [v impf okretati]
 ulazio = was going in (man) [v impf ulaziti]
 Niš = Niš (city in the south)
 
+## forms
+pekaru ~ pekara = bakery (as object)
+
 ## english
 side = strane / stranu
 on the left = sa leve strane
@@ -97,11 +100,11 @@ marko: Dva minuta peške. Kad stigneš, pozvoni na interfon. = Two minutes on fo
 you: Vidim zgradu! Ali interfon ne radi. = I can see the building! But the intercom isn't working.
 marko: Da, pokvaren je. Čekaj, silazim! = Yes, it's broken. Wait, I'm coming down!
 
-qe: What can Alberto see on the left? -> A church | A bakery | The bridge
-qe: Where is Marko's building? -> Number seven, on the corner | At the start of the street | Behind the park
-qe: Why does Marko come down? -> The intercom is broken | Alberto has the cake | The lift is broken
-say marko: Šta vidiš? = What can you see? -> Vidim neku crkvu sa leve strane. | Vidim neka crkva sa leve strane. | Sećam se, bio sam jako nervozan!
-say marko: Pozvoni na interfon. = Ring the intercom. -> Interfon ne radi! | Interfon ne radim! | Svi osim Stefana.
+qs: Šta Alberto vidi sa leve strane? -> Crkvu | Pekaru | Most @3
+qs: Gde je Markova zgrada? -> Na uglu, broj sedam | Preko puta crkve | Iza parka @6
+qs: Šta ne radi? -> Interfon | Lift | Auto @9
+s tiles: Vidim neku crkvu sa leve strane. = I can see a church on the left.
+fill: Interfon ne ___! = The intercom doesn't work! -> radi | radim
 match: strane = side (genitive); kraju = end (location); interfon = intercom; pozvoni = ring; uglu = corner (location)
 
 ## lesson Where am I? [parts]
@@ -195,7 +198,7 @@ roleplay: Your turn: guide yourself to Marko's
 + Niko ne otvara! -> end
 - Pozvoni ti! :: You're the one at the door: *Interfon ne radi!*
 
-say ana: Kako si nas našao? = How did you find us? -> Izgubio sam se, ali Marko me je vodio. | Izgubila sam se, ali Marko me je vodio. | Čekam u redu, ima mnogo ljudi.
+fill: ___ sam se, ali Marko me je vodio. = I got lost, but Marko guided me. (Alberto speaking) -> Izgubio | Izgubila
 s type: Skreni u drugu ulicu levo. = Take the second street on the left.
 s tiles: Ulaz je kod parka. = The entrance is by the park.
 s listen: Ne mogu da nađem ulaz. = I can't find the entrance.
@@ -277,12 +280,12 @@ marko: Nije pokvaren, samo malo… drugačiji. = It's not broken, just a bit… 
 una: Bar imate terasu! = At least you've got a terrace!
 ana: Tako je. Živeli! I hvala na svemu! = That's right. Cheers! And thanks for everything!
 
-qe: Why did moving day start badly? -> The driver was an hour late | The new flat wasn't ready | It rained the whole morning
-qe: What was the problem with the sofa? -> It didn't want to go into the flat | They forgot it in the old flat | It was too small for the new room
-qe: What does Una say is good about the flat? -> The terrace | The lift | The kitchen
-say ana: Hoćete da čujete? = Do you want to hear? -> Hoćemo! Pričaj! | Hoćete! Pričaj! | Bar imate terasu!
-say marko: Kauč nije hteo da uđe u stan! = The sofa didn't want to go into the flat! -> Sećam se! Pola sata smo ga okretali. | Sećam se! Pola sata smo ga okretali sutra. | Ujutru je došao kombi, ali vozač je kasnio sat vremena.
-say ana: Hvala na svemu! = Thanks for everything! -> Nema na čemu! Živeli! | Nema na čemu! Selidba! | Nije pokvaren, samo malo… drugačiji.
+qs: Šta je uradio vozač? -> Kasnio je | Izgubio se | Zaboravio je kutije @3
+qs: Šta ne može da uđe u stan? -> Kauč | Krevet | Frižider @6
+qs: Novi stan: šta je dobro? -> Terasa | Lift | Kuhinja @10
+fill: ___! Pričaj! = We do! Tell us! -> Hoćemo | Hoćete
+s listen: Sećam se! Pola sata smo ga okretali. = I remember! We were turning it for half an hour.
+s tiles: Nema na čemu! Živeli! = You're welcome! Cheers!
 aspect: Ceo dan smo ___ kutije. = We carried boxes all day. -> *nosili | doneli :: All day, the activity: *nosili*.
 aspect: Na kraju je kauč ___ u stan. = In the end the sofa went into the flat. -> ulazio | *ušao :: It finally happened: *ušao*.
 s listen: Vozač je kasnio sat vremena. = The driver was an hour late.

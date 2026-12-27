@@ -78,6 +78,10 @@
   "pitate": {
    "en": "you ask (Vi)"
   },
+  "misli": {
+   "en": "(he, she) thinks",
+   "vocab": "misliti"
+  },
   "zagonetka": {
    "en": "riddle",
    "vocab": "zagonetka"
@@ -291,68 +295,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Marko ask Alberto?",
-     "optionsLang": "en",
+     "question": "*Šta je Marko pitao Alberta?*",
+     "optionsLang": "sr",
      "options": [
-      "Where Una is this weekend",
-      "Whether he's free on Saturday",
-      "Whether he likes chocolate cake"
+      "Da li je slobodan u subotu",
+      "Gde je Una",
+      "Da li voli tortu"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Stalno priča na telefonu i šapuće. A Marko me je pitao da li sam slobodan u subotu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Lidija ask?",
-     "optionsLang": "en",
+     "question": "*Šta je Lidija pitala?*",
+     "optionsLang": "sr",
      "options": [
-      "What cake he likes",
-      "When his birthday is",
-      "Whether he's ill"
+      "Kad je Albertov rođendan",
+      "Koju tortu Alberto voli",
+      "Da li je Alberto bolestan"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Možda. Ali zašto je Lidija pitala koju tortu volim?*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto suspect?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto misli, za šta se Una sprema?*",
+     "optionsLang": "sr",
      "options": [
-      "Una is ill and won't tell him",
-      "A surprise for his birthday",
-      "Tara is moving to another town"
+      "Za njegov rođendan",
+      "Za selidbu",
+      "Za put"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Ti uvek znaš sve. Pitam se da li je ovo za moj rođendan.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "O čemu pričaš?",
-     "translation": "What are you talking about?",
-     "options": [
-      "Pitam se šta Una sprema.",
-      "Pitam se šta Una sprema juče.",
-      "Devojka sa kojom Una radi."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Pitam se šta Una sprema.",
+     "translation": "I wonder what Una's planning.",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Da li si slobodan u subotu?",
-     "translation": "Are you free on Saturday?",
-     "options": [
-      "Mislim da si. Zašto pitaš?",
-      "Onaj ko je poslednji stigao!",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I think I am. Why do you ask? (to a friend)",
+     "accepted": [
       "Mislim da jesam. Zašto pitaš?"
      ],
-     "correct": 2
+     "distractors": [
+      "trebalo",
+      "tast"
+     ]
     },
     {
      "id": "e7",
@@ -435,9 +436,9 @@
      "translation": "She asked whether I like chocolate.",
      "answer": "pick",
      "options": [
-      "Zašto pitate?",
+      "Hvala na informaciji, mnogo ste mi pomogli.",
       "Pitala je da li volim čokoladu.",
-      "Hvala na informaciji."
+      "Znate li možda koliko košta?"
      ]
     },
     {
@@ -476,8 +477,8 @@
       "Ask him whether he's got time."
      ],
      "distractors": [
-      "great",
-      "truth"
+      "the",
+      "una's"
      ]
     },
     {
@@ -561,9 +562,9 @@
      "translation": "Do you know where Una is?",
      "answer": "pick",
      "options": [
+      "Pitala je da li dolazimo.",
       "Znaš li gde je Una?",
-      "Ko čuva decu večeras?",
-      "Proveri da li je sve u redu."
+      "Ne znam ko je to."
      ]
     },
     {
@@ -586,8 +587,8 @@
       "I don't know when the film starts."
      ],
      "distractors": [
-      "i'm",
-      "about"
+      "coming",
+      "asking"
      ]
     },
     {
@@ -685,8 +686,8 @@
      "translation": "I wonder who ate my cake.",
      "answer": "pick",
      "options": [
-      "To je tajna, ne govori ništa.",
-      "Kad saznam, javiću ti.",
+      "Ne znam ko je zvao.",
+      "Proveri da li je sve u redu.",
       "Pitam se ko je pojeo moj kolač."
      ]
     },
@@ -710,8 +711,8 @@
       "Do you know who's coming tonight?"
      ],
      "distractors": [
-      "looking",
-      "where"
+      "anything",
+      "this"
      ]
     },
     {
@@ -809,9 +810,9 @@
      "translation": "I don't know whether to go.",
      "answer": "pick",
      "options": [
-      "Ne znam da li da idem.",
-      "Pitam se šta Una sprema.",
-      "Znate li možda gde je pošta?"
+      "Pitate li me nešto?",
+      "Pitao je da li dolaziš.",
+      "Ne znam da li da idem."
      ]
     },
     {
@@ -834,8 +835,8 @@
       "I wonder why she isn't answering."
      ],
      "distractors": [
-      "say",
-      "kids"
+      "key",
+      "time"
      ]
     },
     {
@@ -933,9 +934,9 @@
      "translation": "Do you happen to know how much it costs?",
      "answer": "pick",
      "options": [
+      "Da li biste mi rekli kad polazi autobus?",
       "Znate li možda koliko košta?",
-      "Treba mi jedna informacija.",
-      "Čudan je ovaj dan."
+      "Sve je nekako čudno ove nedelje."
      ]
     },
     {
@@ -958,8 +959,8 @@
       "Do you know whether the chemist's is open?"
      ],
      "distractors": [
-      "of",
-      "asked"
+      "where",
+      "wonder"
      ]
     },
     {
@@ -1056,9 +1057,9 @@
      "translation": "How did you find out?",
      "answer": "pick",
      "options": [
-      "Kako si otkrio?",
       "Informacija je dobra.",
-      "Volim čokoladnu tortu."
+      "Ne znam gde je Una.",
+      "Kako si otkrio?"
      ]
     },
     {
@@ -1081,8 +1082,8 @@
       "It's a secret, don't say anything."
      ],
      "distractors": [
-      "granny",
-      "are"
+      "this",
+      "you've"
      ]
     },
     {
@@ -1157,9 +1158,9 @@
      "translation": "Check whether everything's OK.",
      "answer": "pick",
      "options": [
+      "Ne znam ko je zvao.",
       "Proveri da li je sve u redu.",
-      "Pitam se šta radi.",
-      "Ne znam da li mogu da čuvam tajnu."
+      "Da li biste mi rekli kad polazi autobus?"
      ]
     },
     {
@@ -1178,9 +1179,9 @@
      "translation": "Thanks for the information.",
      "answer": "pick",
      "options": [
-      "Proveri da li je sve u redu.",
+      "Ne želim da otkrijem tajnu.",
       "Hvala na informaciji.",
-      "Ne znam ko je to."
+      "Znate li možda koliko košta?"
      ]
     },
     {
@@ -1199,9 +1200,9 @@
      "translation": "I was completely confused.",
      "answer": "pick",
      "options": [
-      "Danas si nekako čudan.",
-      "Bio sam potpuno zbunjen.",
-      "Proveri gde je stanica."
+      "Pitam se.",
+      "Ne znam gde je Una.",
+      "Bio sam potpuno zbunjen."
      ]
     },
     {
@@ -1220,9 +1221,9 @@
      "translation": "You're somehow strange today.",
      "answer": "pick",
      "options": [
-      "Čuvam tvoju tajnu.",
+      "Možeš li da proveriš kad polazi voz?",
       "Danas si nekako čudan.",
-      "Možeš li da proveriš kad polazi voz?"
+      "Sve je nekako čudno ove nedelje."
      ]
     },
     {
@@ -1241,9 +1242,9 @@
      "translation": "I don't know whether I can keep a secret.",
      "answer": "pick",
      "options": [
-      "Hoću da saznam istinu.",
-      "Moram da proverim da li je sve spremno.",
-      "Ne znam da li mogu da čuvam tajnu."
+      "Mislim da jesam. Zašto pitaš?",
+      "Ne znam da li mogu da čuvam tajnu.",
+      "Saznao sam sve."
      ]
     },
     {
@@ -1270,9 +1271,9 @@
      "translation": "What's going on here?",
      "answer": "pick",
      "options": [
-      "Pitam se zašto ne odgovara.",
+      "Da li znate da li je apoteka otvorena?",
       "Šta se dešava ovde?",
-      "Ne znam ko je to."
+      "Ne znam ko je zvao."
      ]
     },
     {
@@ -1291,8 +1292,8 @@
      "translation": "I need one more piece of information.",
      "answer": "pick",
      "options": [
-      "Znaš li možda kad počinje utakmica?",
-      "Gde mogu da nađem informaciju o autobusu?",
+      "Tara nikad ne čuva tajnu.",
+      "Ne znam ko ti je to rekao.",
       "Treba mi još jedna informacija."
      ]
     },
@@ -1312,9 +1313,9 @@
      "translation": "She made a chocolate cake.",
      "answer": "pick",
      "options": [
+      "Znate li možda gde je pošta?",
       "Napravila je čokoladnu tortu.",
-      "Šta se dešava ovde?",
-      "Da li biste mi rekli kad polazi autobus?"
+      "Ne znam ko je to."
      ]
     },
     {
@@ -1326,8 +1327,8 @@
      "answer": "pick",
      "options": [
       "Hvala Vam na informaciji.",
-      "Treba mi jedna informacija.",
-      "Da li biste mi rekli kad polazi autobus?"
+      "Saznao sam sve.",
+      "Pitam se ko je pojeo moj kolač."
      ]
     },
     {
@@ -1346,7 +1347,7 @@
      "translation": "Granny keeps hens.",
      "answer": "pick",
      "options": [
-      "Ne znam gde je.",
+      "Hoću da saznam ko je to uradio.",
       "Pitala je da li volim čokoladu.",
       "Baba čuva kokoške."
      ]
@@ -1367,9 +1368,9 @@
      "translation": "Why is she whispering?",
      "answer": "pick",
      "options": [
+      "Pitao je da li dolaziš.",
       "Zašto šapuće?",
-      "Saznao sam šta Una sprema!",
-      "Znaš li ko dolazi večeras?"
+      "Saznao sam šta Una sprema!"
      ]
     }
    ]
@@ -1396,9 +1397,9 @@
      "translation": "Do you want to check?",
      "answer": "pick",
      "options": [
-      "Tara nikad ne čuva tajnu.",
-      "Hoćeš da proveriš?",
-      "Ne znam gde je."
+      "Šta se dešava ovde?",
+      "Moraš da proveriš telefon.",
+      "Hoćeš da proveriš?"
      ]
     },
     {
@@ -1417,8 +1418,8 @@
      "translation": "Why do you ask?",
      "answer": "pick",
      "options": [
+      "Možeš li da proveriš kad polazi voz?",
       "Zašto pitate?",
-      "Napravila je čokoladnu tortu.",
       "Bio sam potpuno zbunjen."
      ]
     },
@@ -1438,9 +1439,9 @@
      "translation": "Who's looking after the kids tonight?",
      "answer": "pick",
      "options": [
-      "Možeš li da proveriš kad polazi voz?",
-      "Ne znam da li mogu da čuvam tajnu.",
-      "Ko čuva decu večeras?"
+      "Hvala Vam na informaciji.",
+      "Ko čuva decu večeras?",
+      "Pitao je da li dolaziš."
      ]
     },
     {
@@ -1492,8 +1493,8 @@
       "I have a riddle for you."
      ],
      "distractors": [
-      "much",
-      "tomorrow"
+      "called",
+      "good"
      ]
     },
     {
@@ -1519,8 +1520,8 @@
       "You guessed it!"
      ],
      "distractors": [
-      "never",
-      "that's"
+      "cake",
+      "chemist's"
      ]
     },
     {
@@ -1617,8 +1618,8 @@
       "Thank you for your interest."
      ],
      "distractors": [
-      "stop",
-      "don't"
+      "out",
+      "enough"
      ]
     },
     {
@@ -1644,8 +1645,8 @@
       "I'm in two minds."
      ],
      "distractors": [
-      "keep",
-      "say"
+      "go",
+      "out"
      ]
     },
     {
@@ -1778,16 +1779,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Koju tortu voliš?",
-     "translation": "What cake do you like?",
-     "options": [
-      "Volim čokoladnu. Zašto pitaš?",
-      "Volim čokoladnu. Zašto pitate?",
-      "Ima oko pedeset, mislim."
+     "type": "fill",
+     "text": "Volim čokoladnu. Zašto ___?",
+     "translation": "I like chocolate cake. Why do you ask? (polite)",
+     "accepted": [
+      "pitate"
      ],
-     "correct": 1
+     "options": [
+      "pitate",
+      "pitaš"
+     ]
     },
     {
      "id": "e3",
@@ -1839,9 +1840,9 @@
      "translation": "We'll see tomorrow.",
      "answer": "pick",
      "options": [
-      "Videćemo sutra.",
-      "Možeš li da proveriš kad polazi voz?",
-      "Ne znam da li da idem."
+      "Otkrio sam jedan odličan restoran.",
+      "Gde mogu da nađem informaciju o autobusu?",
+      "Videćemo sutra."
      ]
     },
     {
@@ -1860,8 +1861,8 @@
      "translation": "I've discovered an excellent restaurant.",
      "answer": "pick",
      "options": [
-      "Ne znam gde sam ostavio ključeve.",
-      "Pitam se zašto ne odgovara.",
+      "Čuvam tvoju tajnu.",
+      "Pitaj ga da li ima vremena.",
       "Otkrio sam jedan odličan restoran."
      ]
     },

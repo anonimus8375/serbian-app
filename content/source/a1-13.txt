@@ -120,9 +120,9 @@ you: Imam jednog brata. Nemam sestru. = I have one brother. I don't have a siste
 nenad: Kako se zove tvoj brat? = What's your brother's name?
 you: Zove se Luka. Vidite, ovo je slika. = His name is Luka. Look, this is a photo.
 
-qe: Does Alberto have a sister? -> No, only a brother | Yes, one sister | Yes, two sisters
-say lidija: Imaš li brata ili sestru? = Do you have a brother or a sister? -> Imam jednog brata. | Imam jedan brat. | Ima brata.
-say nenad: Kako se zove tvoj brat? = What's your brother's name? -> Zove se Luka. | Zovem se Luka. | Ima Luka.
+qs: Ko je Luka? -> Albertov brat | Unin brat | Lidijin brat @4
+s tiles-en: Imaš li brata ili sestru? = Do you have a brother or a sister?
+fill: ___ se Luka. = His name is Luka. -> Zove | Zovem
 s pick: Imam jednog brata. Nemam sestru. = I have one brother. I don't have a sister.
 match: brat = brother; sestra = sister; porodica = family; imaš li = do you have…?; imam = I have
 
@@ -135,7 +135,7 @@ you: To je moja baka. I moja mačka! = That's my grandma. And my cat!
 lidija: Imate mačku? I mi imamo mačku! = You have a cat? We have a cat too!
 una: Mama, i baba ima mačku. = Mum, grandma has a cat too.
 
-qe: What pet do Una's parents have? -> A cat | A dog | Nothing
+qs: Ko ima mačku? -> Nenad i Lidija | Tara i Marko | Vesna @5
 q: “These are my parents”: -> Ovo su moji roditelji. | Ovo je moji roditelji. | Ovo su moj roditelji.
 s pick: Ovo su moji roditelji, mama i tata. = These are my parents, mum and dad.
 s tiles-en: To je moja baka. I moja mačka! = That's my grandma. And my cat!
@@ -238,7 +238,7 @@ roleplay: Your turn: tell Una's parents about your family
 + Imamo mačku. I vi imate mačku, je l' tako? -> end
 - Imamo mačka. :: An animal as object: *mačku*.
 
-say ana: Imaš li brata? = Do you have a brother? -> Imam, zove se Luka. | Imam brat. | Ima brata.
+s type: Imam, zove se Luka. = I do, his name is Luka.
 s type: Imam jednu sestru i jednog brata. = I have one sister and one brother.
 s tiles: Moja porodica je u Italiji. = My family is in Italy.
 s listen: Imamo mačku, nemamo psa. = We have a cat, we don't have a dog.
@@ -265,6 +265,7 @@ s tiles-en: Imaš baku? = Do you have a grandma?
 s pick: Una ima babu? Ima. = Does Una have a grandma? She does.
 s listen: Imaš li dedu? = Do you have a grandpa?
 s type-en: Nemam ni brata ni sestru. = I have neither a brother nor a sister / I don't have a brother or a sister
+s tiles: Imam jedan stan u centru. = I have a flat in the centre.
 
 ## extra Husbands, wives, aunts
 suprug = husband (polite) [n m] | Ovo je moj suprug. = This is my husband.

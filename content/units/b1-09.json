@@ -107,6 +107,10 @@
   "pokupiš": {
    "en": "(that) you pick up"
   },
+  "pokupiti": {
+   "en": "to pick up",
+   "vocab": "pokupiti"
+  },
   "pošiljka": {
    "en": "shipment, parcel",
    "vocab": "posiljka"
@@ -375,55 +379,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who fetches granny Duda?",
-     "optionsLang": "en",
+     "question": "*Kad će Alberto pokupiti babu?*",
+     "optionsLang": "sr",
      "options": [
-      "Alberto, in the morning",
-      "Nenad, after lunch",
-      "Una, in the evening"
+      "Uveče",
+      "Posle ručka",
+      "Ujutru"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Mogu. Pokupiću je ujutru i dovešću je do podne.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who's making the cakes?",
-     "optionsLang": "en",
+     "question": "*Ko pravi kolače?*",
+     "optionsLang": "sr",
      "options": [
       "Lidija",
-      "Una",
-      "Granny Duda"
+      "Baba Duda",
+      "Una"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Una: *Mama ih pravi, a ja ću ih odneti kod mame večeras.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Možeš li da odeš po babu?",
-     "translation": "Can you go and fetch granny?",
-     "options": [
-      "Mogu, pokupiću je ujutru.",
-      "Mogu, doneću je ujutru.",
-      "Baba, sve je domaće."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I can, I'll pick her up in the morning.",
+     "accepted": [
+      "Mogu, pokupiću je ujutru."
      ],
-     "correct": 0
+     "distractors": [
+      "čim",
+      "nemoguće"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Doneću ti kafu.",
-     "translation": "I'll bring you a coffee.",
-     "options": [
-      "Slični vama!",
-      "Hvala, odneću ti!",
-      "Hvala, ljubavi!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Hvala, ljubavi!",
+     "translation": "Thanks, love!",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -506,9 +506,9 @@
      "translation": "I can't carry everything on my own.",
      "answer": "pick",
      "options": [
-      "Ne mogu sve da nosim sam.",
       "Una je donela kolače.",
-      "Sve smo kupili sami."
+      "Ne mogu sve da nosim sam.",
+      "Idem po babu."
      ]
     },
     {
@@ -531,8 +531,8 @@
       "Who's carrying the box?"
      ],
      "distractors": [
-      "bring",
-      "in"
+      "mum's",
+      "can"
      ]
     },
     {
@@ -629,9 +629,9 @@
      "translation": "Una brought the cakes.",
      "answer": "pick",
      "options": [
-      "Doveo sam i Marka, nadam se da je u redu.",
+      "Vino za slavu, baba.",
       "Una je donela kolače.",
-      "Odnela sam kolače kod mame."
+      "Odvedi me na večeru!"
      ]
     },
     {
@@ -654,8 +654,8 @@
       "Who took my backpack?"
      ],
      "distractors": [
-      "two",
-      "carry"
+      "village",
+      "when"
      ]
     },
     {
@@ -754,8 +754,8 @@
      "answer": "pick",
      "options": [
       "Marko je doveo Anu.",
-      "Usput kupi vino i odnesi kolače kod mojih.",
-      "Pokupi me ispred kuće."
+      "Odvešću te kući.",
+      "Odvedi me na večeru!"
      ]
     },
     {
@@ -794,8 +794,8 @@
       "Can I bring Jelena too?"
      ],
      "distractors": [
-      "i'll",
-      "always"
+      "backpack",
+      "at"
      ]
     },
     {
@@ -879,9 +879,9 @@
      "translation": "Nenad took Tara to the match.",
      "answer": "pick",
      "options": [
-      "Nenad je odveo Taru na utakmicu.",
-      "Idem po babu u selo.",
-      "Kad treba da je pokupiš?"
+      "Odvedi Jelenu do stanice.",
+      "Usput ću kupiti hleb.",
+      "Nenad je odveo Taru na utakmicu."
      ]
     },
     {
@@ -904,8 +904,8 @@
       "I'll take the kids to the park."
      ],
      "distractors": [
-      "pick",
-      "flowers"
+      "village",
+      "we"
      ]
     },
     {
@@ -1003,9 +1003,9 @@
      "translation": "I'll buy bread on the way.",
      "answer": "pick",
      "options": [
-      "Odvešću decu u park.",
-      "Odneo sam tvoj ranac u sobu.",
-      "Usput ću kupiti hleb."
+      "Dovedi i Unu!",
+      "Usput ću kupiti hleb.",
+      "Mogu li da dovedem i Jelenu?"
      ]
     },
     {
@@ -1028,8 +1028,8 @@
       "Can you pick me up after work?"
      ],
      "distractors": [
-      "too",
-      "their"
+      "just",
+      "morning"
      ]
     },
     {
@@ -1125,9 +1125,9 @@
      "translation": "There's a slava at my parents'.",
      "answer": "pick",
      "options": [
-      "Odneo sam tvoj ranac u sobu.",
       "Kod mojih je slava.",
-      "Ko je doveo psa?"
+      "Nenad je odveo Taru na utakmicu.",
+      "Kese su u autu."
      ]
     },
     {
@@ -1150,8 +1150,8 @@
       "After the slava I'll take granny home."
      ],
      "distractors": [
-      "ana",
-      "brought"
+      "there",
+      "kitchen"
      ]
     },
     {
@@ -1226,9 +1226,9 @@
      "translation": "Put everything in bags.",
      "answer": "pick",
      "options": [
-      "Pokupiću te u osam.",
+      "Jelena je donela vino.",
       "Stavi sve u kese.",
-      "Ne moraš ništa da doneseš."
+      "Marko je doveo Anu."
      ]
     },
     {
@@ -1247,9 +1247,9 @@
      "translation": "I left the box downstairs.",
      "answer": "pick",
      "options": [
-      "Idem po babu u selo.",
+      "Ko nosi kutiju?",
       "Kutiju sam ostavio dole.",
-      "Pokupiću te."
+      "Kese su u autu."
      ]
     },
     {
@@ -1268,8 +1268,8 @@
      "translation": "Give me the box, I'll take it.",
      "answer": "pick",
      "options": [
-      "Idem po babu u selo.",
-      "Šta nosiš?",
+      "Doneli su kolače.",
+      "Odnesi ovo u kuhinju, molim te.",
       "Daj mi kutiju, ja ću je odneti."
      ]
     },
@@ -1289,9 +1289,9 @@
      "translation": "Take Jelena to the station.",
      "answer": "pick",
      "options": [
+      "Vino za slavu, baba.",
       "Odvedi Jelenu do stanice.",
-      "Kod mojih je slava.",
-      "Pokupiću te u osam."
+      "Ne brini, dolaze sami."
      ]
     },
     {
@@ -1310,9 +1310,9 @@
      "translation": "I brought Marko too, I hope that's OK.",
      "answer": "pick",
      "options": [
-      "Una je odnela kese u auto.",
-      "Kod mojih je uvek puno ljudi.",
-      "Doveo sam i Marka, nadam se da je u redu."
+      "Ne moraš ništa da doneseš.",
+      "Doveo sam i Marka, nadam se da je u redu.",
+      "Mogu li da dovedem i Jelenu?"
      ]
     },
     {
@@ -1339,9 +1339,9 @@
      "translation": "Pick me up at the station.",
      "answer": "pick",
      "options": [
-      "Pokupi me na stanici.",
-      "Ko nosi ranac? Ja nosim.",
-      "Usput kupi vino i odnesi kolače kod mojih."
+      "Odvešću te kući.",
+      "Una je donela kolače.",
+      "Pokupi me na stanici."
      ]
     },
     {
@@ -1360,9 +1360,9 @@
      "translation": "We bought everything ourselves.",
      "answer": "pick",
      "options": [
-      "Nosim dve kese.",
-      "Kad treba da je pokupiš?",
-      "Sve smo kupili sami."
+      "Sve smo kupili sami.",
+      "Šta su doneli Marko i Ana?",
+      "Marko je doveo Anu."
      ]
     },
     {
@@ -1381,9 +1381,9 @@
      "translation": "I'll bring you the backpack tomorrow.",
      "answer": "pick",
      "options": [
-      "Doveo sam i Marka, nadam se da je u redu.",
-      "Pokupiću te.",
-      "Doneću ti ranac sutra."
+      "Doneću ti ranac sutra.",
+      "Doneću ti kafu.",
+      "Idemo na slavu."
      ]
     },
     {
@@ -1402,9 +1402,9 @@
      "translation": "They brought cakes.",
      "answer": "pick",
      "options": [
-      "Una je donela kolače.",
+      "Ne moraš ništa da doneseš.",
       "Doneli su kolače.",
-      "Odvedi me na večeru!"
+      "Odneću kutiju dole."
      ]
     },
     {
@@ -1423,9 +1423,9 @@
      "translation": "Where shall I pick you up?",
      "answer": "pick",
      "options": [
-      "Gde je moj ranac?",
-      "Ko je doveo psa?",
-      "Gde da te pokupim?"
+      "Ne mogu sve da nosim sam.",
+      "Gde da te pokupim?",
+      "Una je odnela kese u auto."
      ]
     },
     {
@@ -1444,9 +1444,9 @@
      "translation": "Can you pick up Tara?",
      "answer": "pick",
      "options": [
+      "Ne mogu sve da nosim sam.",
       "Možeš li da pokupiš Taru?",
-      "Marko i Ana dolaze sami.",
-      "Doveo sam i Marka, nadam se da je u redu."
+      "Nenad je odveo Taru na utakmicu."
      ]
     },
     {
@@ -1465,8 +1465,8 @@
      "translation": "You don't have to go now.",
      "answer": "pick",
      "options": [
-      "Marko je doveo Anu.",
-      "Usput sam svratio do Vesne.",
+      "Ne moraš ništa da doneseš.",
+      "Možeš li da pokupiš Taru?",
       "Ne moraš da odeš sad."
      ]
     },
@@ -1487,8 +1487,8 @@
      "answer": "pick",
      "options": [
       "Jelena je donela vino.",
-      "Ko je odneo moj ranac?",
-      "Doneću ti kafu."
+      "Doveo sam i Marka, nadam se da je u redu.",
+      "Dovešću babu do podne."
      ]
     }
    ]
@@ -1540,8 +1540,8 @@
       "Your parcel has arrived."
      ],
      "distractors": [
-      "granny",
-      "don't"
+      "do",
+      "bread"
      ]
     },
     {
@@ -1567,8 +1567,8 @@
       "Who's the sender?"
      ],
      "distractors": [
-      "everything",
-      "pick"
+      "parents'",
+      "my"
      ]
     },
     {
@@ -1595,7 +1595,7 @@
      ],
      "distractors": [
       "her",
-      "dropped"
+      "you"
      ]
     },
     {
@@ -1726,8 +1726,8 @@
       "Can you give me a lift home?"
      ],
      "distractors": [
-      "that",
-      "cakes"
+      "kitchen",
+      "please"
      ]
     },
     {
@@ -1753,8 +1753,8 @@
       "We need a trailer."
      ],
      "distractors": [
-      "home",
-      "brought"
+      "front",
+      "things"
      ]
     },
     {
@@ -1780,8 +1780,8 @@
       "Don't push me!"
      ],
      "distractors": [
-      "give",
-      "flowers"
+      "fetch",
+      "brought"
      ]
     },
     {
@@ -1963,16 +1963,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Sine, šta nosiš?",
-     "translation": "Son, what are you carrying?",
-     "options": [
-      "Vino, baba, odnesi ga.",
-      "Sećam se, bio sam jako nervozan!",
-      "Vino za slavu, baba."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Vino za slavu, baba.",
+     "translation": "Wine for the slava, Grandma.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -2024,9 +2018,9 @@
      "translation": "You don't have to bring anything.",
      "answer": "pick",
      "options": [
-      "Ne moraš ništa da doneseš.",
-      "Ne mogu sve da nosim sam.",
-      "Dovedi i Unu!"
+      "Usput ću kupiti hleb.",
+      "Šta nosiš?",
+      "Ne moraš ništa da doneseš."
      ]
     },
     {
@@ -2045,9 +2039,9 @@
      "translation": "I took your backpack to the room.",
      "answer": "pick",
      "options": [
-      "Stavi sve u kese.",
       "Odneo sam tvoj ranac u sobu.",
-      "Odveo sam babu kući."
+      "Marko je doveo Anu.",
+      "Šta nosiš?"
      ]
     },
     {

@@ -46,6 +46,9 @@ ponesemo = (that) we take along [v pf poneti]
 sobi = room (location): u sobi = in the room
 na četvrtom spratu = on the fourth floor
 
+## forms
+nose ~ nositi = (they) carry
+
 ## english
 moving (flat) = selimo se / seliš se / sele se
 van = kombi
@@ -96,11 +99,11 @@ marko: Četvrti. = The fourth.
 you: Onda ti plaćaš pivo! = Then the beer's on you!
 ana: Dogovoreno. Pravimo žurku za useljenje u subotu! = Deal. We're having a housewarming party on Saturday!
 
-qe: What do they carry first? -> The boxes | The sofa | The bed
-qe: What's in the heavy box? -> Books | Plates | Clothes
-qe: What's the problem with the new flat? -> There's no lift | It's small and dark | It has no terrace
-say ana: Pazi, teško je! = Careful, it's heavy! -> Polako… Gde da ga stavim? | Polako… Gde ga je stavio? | Ja sam platio.
-say marko: Pravimo useljenje u subotu! = We're having a housewarming on Saturday! -> Super, doći ćemo! | Super, iselili smo se! | Po mom mišljenju, Ana.
+qs: Šta nose prvo? -> Kutije | Kauč | Krevet @3
+qs: Zašto je kutija teška? -> Tu su knjige | Tu je hrana | Tu su patike @4
+qs: Šta nema novi stan? -> Lift | Terasu | Kuhinju @7
+s tiles: Polako… Gde da ga stavim? = Slowly… Where should I put it?
+s tiles: Super, doći ćemo! = Great, we'll come!
 match: kombi = van; nameštaj = furniture; kutije = boxes; orman = wardrobe; useljenje = housewarming
 
 ## lesson Packing [parts]
@@ -195,7 +198,7 @@ roleplay: Your turn: help Marko and Ana move
 + Odlično! Šta da donesemo? -> end
 - Srećan rođendan! :: Wrong party! *Super, doći ćemo!*
 
-say una: Šta da kupimo Marku i Ani za useljenje? = What shall we get Marko and Ana for the housewarming? -> Jednu lepu lampu. | Jednu lepu lampa. | Posle pet.
+fill: Jednu lepu ___. = A nice lamp. -> lampu | lampa
 s type: Gde da stavim policu? = Where shall I put the shelf?
 s tiles: Stavi stolice na terasu. = Put the chairs on the terrace.
 s listen: Polica je pala! = The shelf's fallen down!

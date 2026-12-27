@@ -495,68 +495,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why doesn't Una want to go out?",
-     "optionsLang": "en",
+     "question": "*Zašto Una neće na žurku?*",
+     "optionsLang": "sr",
      "options": [
-      "She's ill",
-      "She has work",
-      "She's sleepy"
+      "Bolesna je",
+      "Spava joj se",
+      "Ima posla"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Una: *To je bilo u sredu. Sad mi se spava.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What changes her mind?",
-     "optionsLang": "en",
+     "question": "*Zbog čega se Una predomislila?*",
+     "optionsLang": "sr",
      "options": [
-      "A chocolate cake",
-      "Marko's call",
-      "The red dress"
+      "Zbog Marka",
+      "Zbog haljine",
+      "Zbog torte"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Od čokolade. Velika.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto feel like doing, unusually?",
-     "optionsLang": "en",
+     "question": "*Šta se Albertu radi prvi put u životu?*",
+     "optionsLang": "sr",
      "options": [
-      "Dancing",
-      "Cooking",
-      "Sleeping"
+      "Igra mu se",
+      "Spava mu se",
+      "Kuva mu se"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *A meni se igra, prvi put u životu!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hoćeš li da gledamo film?",
-     "translation": "Do you want to watch a film?",
-     "options": [
-      "Ne, spavam mi se.",
-      "Ne, spava mi se.",
-      "Izgrađena je pre rata, valjda."
+     "type": "fill",
+     "text": "Ne, ___ mi se.",
+     "translation": "I don't feel like sleeping.",
+     "accepted": [
+      "spava"
      ],
-     "correct": 1
+     "options": [
+      "spavam",
+      "spava"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Idemo na piće?",
-     "translation": "Shall we go for a drink?",
-     "options": [
-      "Ne ide mi se nigde večeras.",
-      "Ne idem mi se nigde večeras.",
-      "Izgrađena je pre rata, valjda."
+     "type": "fill",
+     "text": "Ne ___ mi se nigde večeras.",
+     "translation": "I don't feel like going anywhere tonight.",
+     "accepted": [
+      "ide"
      ],
-     "correct": 0
+     "options": [
+      "ide",
+      "idem"
+     ]
     },
     {
      "id": "e7",

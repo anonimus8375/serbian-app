@@ -136,11 +136,11 @@ mira: Ne može i jare i pare, Zorane! = You can't have your cake and eat it, Zor
 you: Možda majstor može da popravi motor? = Maybe a mechanic can fix the engine?
 zoran: Može. Kaže: hiljadu evra. = He can. He says: a thousand euros.
 
-qe: What didn't Zoran check? -> The engine | The price | The colour
-qe: What does Mira say he bought? -> A pig in a poke | A real bargain | An old tractor
-qe: How much will the repair cost? -> A thousand euros | Two hundred euros | Nothing
-say marko: Ovaj sat je zlatan, samo deset evra! = This watch is gold, only ten euros! -> Nisam ja pao s kruške! | Nisam ja pao iz kruške! | Pitaj Taru, pravi se lud.
-say una: Hoću veliki stan i malu kiriju. = I want a big flat and a small rent. -> Ne može i jare i pare! | Ne može i jare ni pare! | Dosadan. Direktor lupa gluposti.
+qs: Šta Zoran nije gledao? -> Motor | Cenu | Vrata @2
+qs: Šta je Zoran kupio, po Miri? -> Mačku u džaku | Dobar auto | Stari traktor @6
+qs: Koliko će platiti majstora? -> Hiljadu evra | Dvesta evra | Ništa @14
+s tiles: Nisam ja pao s kruške! = I wasn't born yesterday!
+s listen: Ne može i jare i pare! = You can't have your cake and eat it!
 fill: Do ___ sam u poslu. = I'm up to my neck in work. -> guše | gušu | guša
 grammar: up-to-neck
 match: koza = goat; ovca = sheep; svinja = pig; bubreg = kidney; džak = sack; kočnice = brakes

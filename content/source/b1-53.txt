@@ -79,11 +79,11 @@ you: Naravno da dolazim. I ne brini za posao. = Of course I'm coming. And don't 
 stefan: Hvala, brate. To mi mnogo znači. = Thanks, bro. That means a lot to me.
 you: Drži se. Tu sam ako ti nešto treba. = Hang in there. I'm here if you need anything.
 
-qe: Who has died? -> Stefan's grandfather | Stefan's father, after an illness | Stefan's old boss
-qe: When is the funeral? -> Tomorrow at noon | On Sunday morning | Tonight at eight
-qe: What does Alberto tell Stefan not to worry about? -> Work | Money | The flowers
-say stefan: Deda je preminuo sinoć. = Granddad passed away last night. -> Moje saučešće, Stefane. | Svaka čast, Stefane. | Ja sam.
-say stefan: Ne moraš da dolaziš. = You don't have to come. -> Naravno da dolazim. | Naravno da dolaziš. | Skoro je gotov.
+qs: Ko je preminuo? -> Stefanov deda | Stefanov otac | Stefanov šef @2
+qs: Kad je sahrana? -> Sutra u podne | U nedelju ujutru | Večeras u osam @8
+qs: Za šta Stefan ne treba da brine? -> Za posao | Za pare | Za cveće @9
+s tiles: Moje saučešće, Stefane. = My condolences, Stefan.
+fill: Naravno da ___. = Of course I'm coming. -> dolazim | dolaziš
 fill: Žao mi je zbog tvog ___. = I'm sorry for your loss. -> gubitka | gubitak
 grammar: condolences
 match: saučešće = condolences; sahrana = funeral; groblje = cemetery; gubitak = loss; podrška = support

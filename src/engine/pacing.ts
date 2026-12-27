@@ -1,6 +1,6 @@
 // New words come a few at a time. Before a sentence uses more than it can explain by itself,
-// its new words are shown on a card of their own, and a long opening conversation is told
-// in parts, each with its own few words. What is marked in yellow is decided in firstseen.ts.
+// its new words are shown on a card of their own. A conversation is never cut in pieces: its words
+// come first, card by card, with a sentence to put together in between. What is marked in yellow is decided in firstseen.ts.
 import type { Course } from '../content/course.ts';
 import type { Exercise } from '../content/schema.ts';
 import { taughtTexts } from '../content/texts.ts';
@@ -8,9 +8,10 @@ import { written } from '../content/names.ts';
 import { itemKey, isWordItem, type Progress } from '../progress/progress.ts';
 import { keysIn } from './gloss.ts';
 import { wordIndex } from './nearmiss.ts';
+import { toTranslate } from './rounds.ts';
 import type { SessionStep } from './session.ts';
 
-/** New words shown together, and new words in one part of a conversation. */
+/** New words shown together. */
 export const NEW_AT_ONCE = 4;
 /** New words a sentence may bring by itself, when it only has to be understood. */
 export const NEW_IN_SENTENCE = 1;
@@ -29,12 +30,13 @@ export function newWordTest(course: Course, progress: Progress) {
   };
   [...keys].forEach(learn);
   const known = (key: string) => keys.has(key) || families.has(at.get(key)?.family ?? key);
-  const isNew = (key: string) => {
+  /** `soon`: families on their way in, just before this word. */
+  const isNew = (key: string, soon?: ReadonlySet<string>) => {
     const w = at.get(key);
     if (!w || keys.has(key)) return false;
     if (!w.chunk) return !families.has(w.family);
     // "u školi" is nothing new after "u" and "škola"; "svaka čast" is.
-    return w.pos === 'phrase' || key.split(' ').some((part) => at.has(part) && !known(part));
+    return w.pos === 'phrase' || key.split(' ').some((part) => at.has(part) && !known(part) && !soon?.has(at.get(part)!.family));
   };
   return { isNew, learn };
 }
@@ -47,7 +49,7 @@ const needsWords = (ex: Exercise) =>
   (ex.type === 'listen' && ex.answer === 'type') ||
   (ex.type === 'fill' && !ex.options);
 
-export function pace(course: Course, steps: readonly SessionStep[], progress: Progress, unit: string, itemsIn: (ex: Exercise) => string[]): SessionStep[] {
+export function pace(course: Course, steps: readonly SessionStep[], progress: Progress, unit: string, itemsIn: (ex: Exercise) => string[], rng: () => number = Math.random): SessionStep[] {
   const { isNew, learn } = newWordTest(course, progress);
   const { at } = wordIndex(course);
   const has = (k: string) => (course.glossary.get(k)?.unit ?? 'z') <= unit;
@@ -58,18 +60,24 @@ export function pace(course: Course, steps: readonly SessionStep[], progress: Pr
   const newIn = (texts: string[]) => {
     const families = new Set<string>();
     return [...new Set(texts.flatMap((t) => keysIn(t, has)))].filter((k) => {
-      if (!isNew(k)) return false;
+      if (!isNew(k, families)) return false;
       const w = at.get(k)!;
       const family = w.chunk ? k : w.family;
       return !families.has(family) && !!families.add(family);
     });
   };
 
-  const meet = (keys: string[], from: SessionStep) => {
-    // Five words make two cards of 3 and 2, not of 4 and 1.
+  /** Five words make two cards of 3 and 2, not of 4 and 1. */
+  const onCards = (keys: string[]) => {
     const cards = Math.ceil(keys.length / NEW_AT_ONCE);
-    for (let i = 0; i < cards; i++) {
-      const some = keys.slice(Math.ceil((i * keys.length) / cards), Math.ceil(((i + 1) * keys.length) / cards));
+    return Array.from({ length: cards }, (_, i) => keys.slice(Math.ceil((i * keys.length) / cards), Math.ceil(((i + 1) * keys.length) / cards)));
+  };
+  /** A line of the conversation as a sentence to translate. */
+  const sentence = (line: { text: string; translation: string }, i: number) =>
+    toTranslate({ id: `try-${i}`, type: 'listen', reviewed: true, text: line.text, translation: line.translation, answer: 'type' }, course.units.find((u) => u.id === unit)!, rng);
+
+  const meet = (keys: string[], from: SessionStep) => {
+    for (const some of onCards(keys)) {
       const ex: Exercise = { id: `new-${out.length}`, type: 'match', reviewed: true, instruction: some.length > 1 ? 'Meet the new words' : 'Meet a new word', pairs: some.map((k) => [written(k), course.glossary.get(k)!.en]) };
       out.push({ key: `${from.key}/new${out.length}`, ex, lessonId: from.lessonId, unitId: from.unitId, targets: [], meet: true, fresh: some });
       some.forEach((k) => {
@@ -92,29 +100,21 @@ export function pace(course: Course, steps: readonly SessionStep[], progress: Pr
     const { ex } = s;
     if (s.recycled) return void out.push(s);
     if (ex.type === 'conversation') {
-      const parts: (typeof ex.lines)[] = [[]];
-      let count = 0;
-      const seen = new Set<string>();
-      ex.lines.forEach((line, i) => {
-        const more = newIn([line.text]).filter((k) => !seen.has(k));
-        const part = parts[parts.length - 1];
-        // Two lines at least make a conversation, unless the first alone is full of new words.
-        const full = count + more.length > NEW_AT_ONCE + (part.length < 2 ? 1 : 0);
-        if (part.length && full && (i < ex.lines.length - 1 || count + more.length > NEW_AT_ONCE + 1)) {
-          parts.push([]);
-          count = 0;
-        }
-        parts[parts.length - 1].push(line);
-        more.forEach((k) => seen.add(k));
-        count += more.length;
+      const texts = ex.lines.map((l) => l.text);
+      const words = newIn(texts);
+      const cards = onCards(words);
+      const tried = new Set<string>();
+      cards.forEach((some, i) => {
+        meet(some, { ...s, key: `${s.key}/${i}` });
+        if (i === cards.length - 1) return;
+        // Before the next card, a sentence to put together with the words of this one.
+        const line = ex.lines.find((l) => !tried.has(l.text) && !newIn([l.text]).length && keysIn(l.text, has).some((k) => some.includes(k)) && sentence(l, i));
+        if (!line) return;
+        tried.add(line.text);
+        const task = sentence(line, i)!;
+        use({ ...s, key: `${s.key}/try${i}`, ex: task, targets: itemsIn(task) }, [line.text], []);
       });
-      parts.forEach((lines, i) => {
-        const texts = lines.map((l) => l.text);
-        const words = newIn(texts);
-        if (words.length) meet(words, { ...s, key: `${s.key}/${i}` });
-        const part: Exercise = { ...ex, lines, instruction: i ? 'The conversation goes on' : ex.instruction };
-        use({ ...s, key: i ? `${s.key}/part${i}` : s.key, ex: part, targets: parts.length > 1 ? itemsIn(part) : s.targets }, texts, []);
-      });
+      use(s, texts, []);
       return;
     }
     const texts = taughtTexts(ex);

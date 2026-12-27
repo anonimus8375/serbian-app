@@ -81,11 +81,11 @@ luka: Sa decom učiš srpski? = You learn Serbian with kids?
 you: Naravno! Sa ljudima u kafićima pričam o poslu, a sa decom o svemu. = Of course! With people in cafés I talk about work, and with kids about everything.
 luka: Onda je ova čokolada za njih, a ona druga za mene? = So this chocolate's for them, and the other one's for me?
 
-qe: Who does Vesna talk about all day? -> Her neighbours | Her colleagues | The children
-qe: Who is the chocolate for? -> The children from the building | Marko, for his birthday | Vesna, for looking after the cat
-qe: What does Luka think big cities are like? -> Nobody knows their neighbours | Everyone knows everyone | They're full of children
-say luka: Sa kim izlaziš? = Who do you go out with? -> Sa prijateljima i kolegama. | Sa prijatelji i kolege. | Izađi na sledećoj stanici.
-say luka: O kome priča Vesna? = Who does Vesna talk about? -> O svojim komšijama. | O svojim komšije. | Pređi ulicu, tu je.
+qs: O kome Vesna priča ceo dan? -> O komšijama | O kolegama | O deci @4
+qs: Za koga je čokolada? -> Za decu iz zgrade | Za Marka | Za Vesnu @8
+qs: Šta Luka misli o velikim gradovima? -> Niko ne zna komšije | Svi znaju sve | Puni su dece @3
+s type: Sa prijateljima i kolegama. = With friends and colleagues.
+fill: O svojim ___. = About her neighbours. -> komšijama | komšije
 fill: Izlazim sa ___. = I go out with friends. -> prijateljima | prijatelji | prijatelja
 grammar: plural-cases
 match: prijateljima = friends; komšijama = neighbours; kolegama = colleagues; deci = children; ljudima = people
@@ -199,6 +199,8 @@ s pick: Ana je u kafiću sa drugaricama. = Ana's in a café with her girl friend
 s listen: Drugaricama je kupila cveće. = She bought flowers for her friends.
 s pick: Verujem našim ljudima. = I trust our people.
 s pick: Volim kafu, naročito ujutru. = I love coffee, especially in the morning.
+s tiles-en: Sa dobrim ljudima je sve lako. = With good people everything is easy.
+s listen: Volim da radim sa decom. = I like working with children.
 
 ## extra Together again
 okupljanje = gathering [n n] | Okupljanje je kod nas. = The gathering is at our place.

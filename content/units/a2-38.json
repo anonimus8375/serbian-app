@@ -95,6 +95,10 @@
   "ovog": {
    "en": "this (masculine, as object: ovog čoveka)"
   },
+  "visoki": {
+   "en": "tall (the tall one, masculine)",
+   "vocab": "visok"
+  },
   "primetiti": {
    "en": "to notice",
    "vocab": "primetiti"
@@ -364,55 +368,53 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is Una?",
-     "optionsLang": "en",
+     "question": "*Gde je Una?*",
+     "optionsLang": "sr",
      "options": [
-      "On the left",
-      "At the entrance",
-      "At home"
+      "Levo",
+      "Kod kuće",
+      "Kod ulaza"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Una: *Ovde sam, levo. Vidiš li me?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who is the tall guy?",
-     "optionsLang": "en",
+     "question": "*Ko je visoki momak?*",
+     "optionsLang": "sr",
      "options": [
-      "Tara",
-      "Jelena's brother",
-      "Marko's colleague"
+      "Markov kolega",
+      "Anin drug",
+      "Jelenin brat"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Marko: *To je Jelenin brat. Znaš li ga?*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Vidiš li me?",
-     "translation": "Can you see me?",
-     "options": [
-      "Vidim te!",
-      "Vidiš me!",
-      "Vidim je."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "I can see you!",
+     "accepted": [
+      "Vidim te!"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Znaš li ga?",
-     "translation": "Do you know him?",
-     "options": [
-      "Ne znam ti.",
-      "Ne poznajem ih.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't know him.",
+     "accepted": [
       "Ne poznajem ga."
      ],
-     "correct": 2
+     "distractors": [
+      "upoznao",
+      "ideš"
+     ]
     },
     {
      "id": "e6",
@@ -494,8 +496,8 @@
      "answer": "pick",
      "options": [
       "Čekaš li me?",
-      "Volim je.",
-      "Vidim te!"
+      "Vidim te!",
+      "Ne poznajem ga."
      ]
     },
     {
@@ -533,8 +535,8 @@
       "I don't understand you."
      ],
      "distractors": [
-      "asking",
-      "time"
+      "town",
+      "please"
      ]
     },
     {
@@ -618,9 +620,9 @@
      "translation": "I saw him yesterday.",
      "answer": "pick",
      "options": [
-      "Volim te.",
       "Video sam ga juče.",
-      "Gde su ključevi? Ne vidim ih."
+      "Čekam te kod ulaza.",
+      "Marko nas vozi kući."
      ]
     },
     {
@@ -658,8 +660,8 @@
       "Where's the cake? I ate it."
      ],
      "distractors": [
-      "at",
-      "town"
+      "her",
+      "him"
      ]
     },
     {
@@ -742,9 +744,9 @@
      "translation": "Drive us home, please.",
      "answer": "pick",
      "options": [
-      "Ispratiću te do vrata.",
-      "Ovo je za tebe.",
-      "Vozi nas kući, molim te."
+      "Vozi nas kući, molim te.",
+      "Ko je poznaje? Una je poznaje.",
+      "Volim je."
      ]
     },
     {
@@ -767,8 +769,8 @@
       "Where are the keys? I can't see them."
      ],
      "distractors": [
-      "i've",
-      "without"
+      "waiting",
+      "mum"
      ]
     },
     {
@@ -865,9 +867,9 @@
      "translation": "I'm waiting for her, not you.",
      "answer": "pick",
      "options": [
-      "Čekam nju, ne tebe.",
-      "Čekaš li me?",
-      "Poklon je za nju."
+      "Zvaću mamu sutra.",
+      "Zvaću te posle koncerta.",
+      "Čekam nju, ne tebe."
      ]
     },
     {
@@ -890,8 +892,8 @@
       "Them, I don't know."
      ],
      "distractors": [
-      "her",
-      "at"
+      "out",
+      "you're"
      ]
     },
     {
@@ -989,9 +991,9 @@
      "translation": "We're going to their place.",
      "answer": "pick",
      "options": [
+      "Koga zoveš?",
       "Idemo kod njih.",
-      "Zvaću te posle koncerta.",
-      "Poznaješ li ovog čoveka?"
+      "Ispratiću vas, gospođo."
      ]
     },
     {
@@ -1014,8 +1016,8 @@
       "I'm not going without you."
      ],
      "distractors": [
-      "entrance",
-      "their"
+      "everyone",
+      "every"
      ]
     },
     {
@@ -1112,8 +1114,8 @@
      "answer": "pick",
      "options": [
       "Hoćeš da te vozim?",
-      "Znaš li Vesnu? Poznajem je.",
-      "Pitaj Unu, ona zna."
+      "Volim je.",
+      "Video sam ga juče."
      ]
     },
     {
@@ -1136,8 +1138,8 @@
       "Tara is driving me to the airport."
      ],
      "distractors": [
-      "present",
-      "where's"
+      "arriving",
+      "when"
      ]
     },
     {
@@ -1212,9 +1214,9 @@
      "translation": "Who are you calling?",
      "answer": "pick",
      "options": [
+      "Čekamo vas.",
       "Koga zoveš?",
-      "Pitaću ih.",
-      "Ne poznajem ga."
+      "Čekam te kod ulaza."
      ]
     },
     {
@@ -1233,9 +1235,9 @@
      "translation": "When are you arriving?",
      "answer": "pick",
      "options": [
+      "Poznaješ li ovog čoveka?",
       "Kad stižete?",
-      "Marko nas vozi kući.",
-      "Gde su ključevi? Ne vidim ih."
+      "Marko poznaje sve u gradu."
      ]
     },
     {
@@ -1254,8 +1256,8 @@
      "translation": "We're waiting for you at the entrance.",
      "answer": "pick",
      "options": [
-      "Marko nas vozi kući.",
-      "Hoćeš da te vozim?",
+      "Ovo je za tebe.",
+      "Znaš li ga?",
       "Čekamo vas kod ulaza."
      ]
     },
@@ -1275,9 +1277,9 @@
      "translation": "Who knows her? Una knows her.",
      "answer": "pick",
      "options": [
-      "Idemo kod njih.",
+      "Vidiš li me?",
       "Ko je poznaje? Una je poznaje.",
-      "Gde je torta? Pojeo sam je."
+      "Koga zoveš?"
      ]
     },
     {
@@ -1297,8 +1299,8 @@
      "answer": "pick",
      "options": [
       "Kupiću ovog puta ja.",
-      "Pitam te nešto.",
-      "Pitaću ih."
+      "Vidiš li me?",
+      "Ne razumem te."
      ]
     },
     {
@@ -1326,8 +1328,8 @@
      "answer": "pick",
      "options": [
       "Stižete li na vreme?",
-      "Volim tebe, ne njega!",
-      "Volim je."
+      "Znaš li Vesnu? Poznajem je.",
+      "Poklon je za nju."
      ]
     },
     {
@@ -1348,7 +1350,7 @@
      "options": [
       "Posle koncerta idemo na piće.",
       "Čekamo vas kod ulaza.",
-      "Vidiš li Marka?"
+      "Znaš li Vesnu? Poznajem je."
      ]
     },
     {
@@ -1367,9 +1369,9 @@
      "translation": "I'll call you after the concert.",
      "answer": "pick",
      "options": [
-      "Ovog puta vozim ja.",
-      "Ovo je za tebe.",
-      "Zvaću te posle koncerta."
+      "Zvaću te posle koncerta.",
+      "Vozi nas kući, molim te.",
+      "Hoćeš da te vozim?"
      ]
     },
     {
@@ -1417,8 +1419,8 @@
       "Did you notice my new dress?"
      ],
      "distractors": [
-      "sit",
-      "home"
+      "i'm",
+      "time"
      ]
     },
     {
@@ -1444,8 +1446,8 @@
       "I sit and watch the city."
      ],
      "distractors": [
-      "who",
-      "not"
+      "man",
+      "waiting"
      ]
     },
     {
@@ -1519,8 +1521,8 @@
       "Who's that waving to us?"
      ],
      "distractors": [
-      "yesterday",
-      "i"
+      "but",
+      "see"
      ]
     },
     {
@@ -1546,8 +1548,8 @@
       "You can touch him."
      ],
      "distractors": [
-      "place",
-      "please"
+      "mum",
+      "present"
      ]
     },
     {
@@ -1707,16 +1709,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Ko te je zvao?",
-     "translation": "Who called you?",
-     "options": [
-      "Mama te je zvala.",
-      "Mama me je zvala.",
-      "Stavi ga u sobu."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Mum called me.",
+     "accepted": [
+      "Mama me je zvala."
      ],
-     "correct": 1
+     "distractors": [
+      "viče",
+      "oluja"
+     ]
     },
     {
      "id": "e3",
@@ -1769,9 +1771,9 @@
      "translation": "Do you know Vesna? I know her.",
      "answer": "pick",
      "options": [
-      "Pitaj mamu!",
-      "Znaš li Vesnu? Poznajem je.",
-      "Sedi pored mene."
+      "Zovi me kad stigneš.",
+      "Video sam ga juče.",
+      "Znaš li Vesnu? Poznajem je."
      ]
     },
     {
@@ -1790,9 +1792,9 @@
      "translation": "Do you know this man?",
      "answer": "pick",
      "options": [
-      "Poznaješ li ovog čoveka?",
       "Pitaću ih.",
-      "Čekamo vas kod ulaza."
+      "Ne poznajem nju, ali poznajem njega.",
+      "Poznaješ li ovog čoveka?"
      ]
     },
     {

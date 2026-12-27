@@ -562,68 +562,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's happened to sales?",
-     "optionsLang": "en",
+     "question": "*Za koliko je porasla prodaja?*",
+     "optionsLang": "sr",
      "options": [
-      "They haven't changed since last year",
-      "They've fallen by twelve percent",
-      "They've gone up twenty percent"
+      "Za dvanaest procenata",
+      "Za dvadeset procenata",
+      "Nije porasla"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Hvala. Da počnem sa brojkama: prodaja je porasla za dvadeset procenata.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does the projector show?",
-     "optionsLang": "en",
+     "question": "*Kakva je to slika?*",
+     "optionsLang": "sr",
      "options": [
-      "The table",
-      "A video of a dog",
-      "A photo of a beach"
+      "Slika psa",
+      "Slika sa svadbe",
+      "Slika sa plaže"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Direktorka: *Je l' to… plaža?*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What do they need?",
-     "optionsLang": "en",
+     "question": "*Šta im još treba?*",
+     "optionsLang": "sr",
      "options": [
-      "A new projector",
-      "One more person",
-      "More fish"
+      "Još jedan čovek",
+      "Više vremena",
+      "Novi projektor"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Da rezimiramo: prodaja raste, treba nam još jedan čovek.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "direktorka",
-     "line": "Prelazimo na drugu tačku. Pitanja?",
-     "translation": "We're moving on to the second item. Questions?",
-     "options": [
-      "Reč imate Vi nešto o prvoj…",
-      "Ako mogu da dodam nešto o prvoj…",
-      "Na Vi, dok ona ne predloži \"ti\"."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "If I may add something about the first one…",
+     "accepted": [
+      "Ako mogu da dodam nešto o prvoj…"
      ],
-     "correct": 1
+     "distractors": [
+      "gvožđara",
+      "razbio"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "…i onda smo išli na plažu, a riba…",
-     "translation": "…and then we went to the beach, and the fish…",
-     "options": [
-      "Reč imate Vi, riba!",
-      "Da se vratimo na temu!",
-      "Princeza! Zmaj samo hoće da jede."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Let's get back to the point!",
+     "accepted": [
+      "Da se vratimo na temu!"
      ],
-     "correct": 1
+     "distractors": [
+      "duži",
+      "smetam"
+     ]
     },
     {
      "id": "e7",
@@ -711,9 +714,9 @@
      "translation": "Who's taking the minutes today?",
      "answer": "pick",
      "options": [
+      "Ako mogu da dodam nešto…",
       "Sledeći korak je razgovor sa bankom.",
-      "Ko piše zapisnik danas?",
-      "Želim da vam predstavim rezultate."
+      "Ko piše zapisnik danas?"
      ]
     },
     {
@@ -736,8 +739,8 @@
       "The agenda's on the board."
      ],
      "distractors": [
-      "meeting",
-      "excuse"
+      "off",
+      "which"
      ]
     },
     {
@@ -844,9 +847,9 @@
      "translation": "Sales have fallen by five percent.",
      "answer": "pick",
      "options": [
-      "Želim da vam predstavim rezultate.",
-      "Da rezimiramo.",
-      "Prodaja je pala za pet procenata."
+      "Prodaja je pala za pet procenata.",
+      "Prelazimo na prvu tačku.",
+      "Saglasan sam sa predlogom."
      ]
     },
     {
@@ -869,8 +872,8 @@
       "As you can see in the table, the figures are good."
      ],
      "distractors": [
-      "every",
-      "against"
+      "to",
+      "day"
      ]
     },
     {
@@ -977,9 +980,9 @@
      "translation": "We've got off the point.",
      "answer": "pick",
      "options": [
-      "Kao što vidite u tabeli, brojke su dobre.",
-      "Skrenuli smo s teme.",
-      "Saglasan sam."
+      "Dobar dan svima, možemo li da počnemo?",
+      "Prodaja je porasla za deset procenata.",
+      "Skrenuli smo s teme."
      ]
     },
     {
@@ -1002,8 +1005,8 @@
       "Let's get back to the point, please."
      ],
      "distractors": [
-      "with",
-      "fallen"
+      "what",
+      "only"
      ]
     },
     {
@@ -1107,7 +1110,7 @@
      "answer": "pick",
      "options": [
       "Nismo svi saglasni.",
-      "Predstavi se, molim te.",
+      "U brojkama nisam dobar.",
       "Prošlog leta smo bili na moru."
      ]
     },
@@ -1131,8 +1134,8 @@
       "Let's see what's for and what's against."
      ],
      "distractors": [
-      "send",
-      "we"
+      "near",
+      "figures"
      ]
     },
     {
@@ -1238,8 +1241,8 @@
      "translation": "Let's sum up before the break.",
      "answer": "pick",
      "options": [
-      "Sala je zauzeta do dva.",
-      "Predstavi se, molim te.",
+      "Šta je na dnevnom redu?",
+      "Prodaja je pala za pet procenata.",
       "Da rezimiramo pre pauze."
      ]
     },
@@ -1263,8 +1266,8 @@
       "We're voting: who's for, and who's against?"
      ],
      "distractors": [
-      "me",
-      "it"
+      "you're",
+      "dinars"
      ]
     },
     {
@@ -1368,9 +1371,9 @@
      "translation": "Everybody has their own tasks.",
      "answer": "pick",
      "options": [
-      "Da se vratimo na temu.",
-      "Grčka je blizu, a more je toplo.",
-      "Svako ima svoje zadatke."
+      "Da se vratimo na temu, molim vas.",
+      "Svako ima svoje zadatke.",
+      "Vi ste zaduženi za muziku."
      ]
     },
     {
@@ -1393,8 +1396,8 @@
       "The next step is talking to the bank."
      ],
      "distractors": [
-      "hundred",
-      "sure"
+      "ten",
+      "hello"
      ]
     },
     {
@@ -1456,6 +1459,14 @@
        "the first item"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Prelazimo na drugu tačku. Pitanja?",
+     "translation": "We're moving on to the second item. Questions?",
+     "answer": "type"
     }
    ]
   },
@@ -1473,9 +1484,9 @@
      "translation": "Introduce yourself, please.",
      "answer": "pick",
      "options": [
-      "Deset hiljada koraka dnevno!",
       "Predstavi se, molim te.",
-      "Direktorka je saglasna, idemo!"
+      "Želim da vam predstavim rezultate.",
+      "Koji je sledeći korak?"
      ]
     },
     {
@@ -1495,8 +1506,8 @@
      "answer": "pick",
      "options": [
       "Čekamo rezultate ispita.",
-      "Da se vratimo na temu, molim vas.",
-      "Na dnevnom redu je samo jedna stvar."
+      "Ako mogu da dodam nešto…",
+      "Skrenuli smo s teme, a sat ide."
      ]
     },
     {
@@ -1515,9 +1526,9 @@
      "translation": "The rent's gone up again!",
      "answer": "pick",
      "options": [
-      "Na dnevnom redu je samo jedna stvar.",
-      "Svako ima svoje zadatke.",
-      "Kirija je porasla opet!"
+      "Kirija je porasla opet!",
+      "Koji je sledeći korak?",
+      "Glasamo: pica ili ćevapi?"
      ]
     },
     {
@@ -1536,8 +1547,8 @@
      "translation": "One percent is nothing.",
      "answer": "pick",
      "options": [
-      "Da rezimiramo.",
-      "Skrenuli smo s teme.",
+      "Imamo novi projektor za filmove!",
+      "Dnevni red je na tabli.",
       "Jedan procenat nije ništa."
      ]
     },
@@ -1557,9 +1568,9 @@
      "translation": "Granny's against it, and that's that!",
      "answer": "pick",
      "options": [
-      "Sto procenata si siguran?",
-      "Baba je protiv, i kraj!",
-      "Tabla je crna, a brojke su bele."
+      "Grčka ili Italija ovog leta?",
+      "Kakve cipele tražite?",
+      "Baba je protiv, i kraj!"
      ]
     },
     {
@@ -1586,9 +1597,9 @@
      "translation": "The manager agrees, let's go!",
      "answer": "pick",
      "options": [
-      "Direktorka je saglasna, idemo!",
-      "Svaki predlog ima za i protiv.",
-      "Baba je protiv, i kraj!"
+      "Saglasan sam.",
+      "Hajde da vidimo šta je za, a šta protiv.",
+      "Direktorka je saglasna, idemo!"
      ]
     },
     {
@@ -1607,7 +1618,7 @@
      "translation": "We're in charge of the food.",
      "answer": "pick",
      "options": [
-      "Koji je sledeći korak?",
+      "Pošalji svima zapisnik.",
       "Kirija je porasla opet!",
       "Za hranu smo zaduženi mi."
      ]
@@ -1628,9 +1639,9 @@
      "translation": "What's on the agenda?",
      "answer": "pick",
      "options": [
-      "Da se vratimo na temu, molim vas.",
-      "Vi ste zaduženi za muziku.",
-      "Šta je na dnevnom redu?"
+      "Šta je na dnevnom redu?",
+      "Skrenuli smo s teme, a sat ide.",
+      "Nismo svi saglasni."
      ]
     },
     {
@@ -1649,9 +1660,9 @@
      "translation": "Greece or Italy this summer?",
      "answer": "pick",
      "options": [
-      "Kakve cipele tražite?",
-      "Grčka ili Italija ovog leta?",
-      "Selo ima svoje za i protiv."
+      "U brojkama nisam dobar.",
+      "Zapisnik ima dve strane.",
+      "Grčka ili Italija ovog leta?"
      ]
     },
     {
@@ -1671,8 +1682,8 @@
      "answer": "pick",
      "options": [
       "Prošlog leta smo bili na moru.",
-      "Dozvolite da se predstavim.",
-      "Čekamo rezultate ispita."
+      "Prošlog leta je bilo toplije.",
+      "Šta je na dnevnom redu?"
      ]
     },
     {
@@ -1691,9 +1702,9 @@
      "translation": "Which topic did you choose?",
      "answer": "pick",
      "options": [
-      "Ukratko: brojke su dobre, a kafa loša.",
-      "Koju temu si izabrao?",
-      "Na dnevnom redu je samo jedna stvar."
+      "Prodaja je pala za pet procenata.",
+      "Una nije saglasna.",
+      "Koju temu si izabrao?"
      ]
     },
     {
@@ -1712,9 +1723,9 @@
      "translation": "What kind of shoes are you looking for?",
      "answer": "pick",
      "options": [
+      "Za hranu smo zaduženi mi.",
       "Kakve cipele tražite?",
-      "Dnevni red je kratak.",
-      "Da rezimiramo: imamo plan i tri zadatka."
+      "Cena je pala za dvesta dinara."
      ]
     },
     {
@@ -1782,8 +1793,8 @@
       "I can't attend the meeting."
      ],
      "distractors": [
-      "music",
-      "taken"
+      "ćevapi",
+      "tasks"
      ]
     },
     {
@@ -1809,8 +1820,8 @@
       "Each participant has five minutes."
      ],
      "distractors": [
-      "village",
-      "before"
+      "respect",
+      "next"
      ]
     },
     {
@@ -1836,8 +1847,8 @@
       "Thank you for your participation."
      ],
      "distractors": [
-      "dinars",
-      "point"
+      "white",
+      "sure"
      ]
     },
     {
@@ -1968,8 +1979,8 @@
       "Look at the next slide."
      ],
      "distractors": [
-      "room's",
-      "taking"
+      "films",
+      "choose"
      ]
     },
     {
@@ -1995,8 +2006,8 @@
       "We're analysing the results."
      ],
      "distractors": [
-      "hundred",
-      "warm"
+      "and",
+      "sure"
      ]
     },
     {
@@ -2022,8 +2033,8 @@
       "The voting is over."
      ],
      "distractors": [
-      "against",
-      "projector"
+      "sort",
+      "break"
      ]
     },
     {
@@ -2150,8 +2161,8 @@
       "We've approved your proposal."
      ],
      "distractors": [
-      "pizza",
-      "may"
+      "voting",
+      "second"
      ]
     },
     {
@@ -2177,8 +2188,8 @@
       "I'm asking for a pay rise."
      ],
      "distractors": [
-      "agenda",
-      "day"
+      "about",
+      "exam"
      ]
     },
     {
@@ -2204,8 +2215,8 @@
       "Profit is higher than last year."
      ],
      "distractors": [
-      "italy",
-      "back"
+      "by",
+      "go"
      ]
     },
     {
@@ -2305,8 +2316,8 @@
       "That advert is everywhere."
      ],
      "distractors": [
-      "working",
-      "music"
+      "respect",
+      "granny's"
      ]
     },
     {
@@ -2332,8 +2343,8 @@
       "We've advertised the flat."
      ],
      "distractors": [
-      "agree",
-      "we're"
+      "its",
+      "start"
      ]
     },
     {
@@ -2359,8 +2370,8 @@
       "The singer is promoting a new album."
      ],
      "distractors": [
-      "respect",
-      "seaside"
+      "can",
+      "good"
      ]
     },
     {
@@ -2528,9 +2539,9 @@
      "translation": "We've got a new projector for films!",
      "answer": "pick",
      "options": [
-      "Koji je sledeći korak?",
       "Imamo novi projektor za filmove!",
-      "Una nije saglasna."
+      "Vi ste zaduženi za muziku.",
+      "Skrenuli smo s teme, a sat ide."
      ]
     },
     {
@@ -2541,9 +2552,9 @@
      "translation": "The minutes are two pages long.",
      "answer": "pick",
      "options": [
+      "Glasamo: ko je za, a ko protiv?",
       "Zapisnik ima dve strane.",
-      "Svaki predlog ima za i protiv.",
-      "Koji je sledeći korak?"
+      "Piši na tabli, ne na zidu!"
      ]
     },
     {
@@ -2562,9 +2573,9 @@
      "translation": "The hall's small for a hundred guests.",
      "answer": "pick",
      "options": [
-      "Prošlog leta smo bili na moru.",
       "Sala je mala za sto gostiju.",
-      "Grčka ili Italija ovog leta?"
+      "Ne volim ovu temu.",
+      "Reč imate Vi."
      ]
     },
     {
@@ -2583,9 +2594,9 @@
      "translation": "Write on the board, not on the wall!",
      "answer": "pick",
      "options": [
-      "Piši na tabli, ne na zidu!",
-      "Pošalji svima zapisnik.",
-      "Sledeći korak je razgovor sa bankom."
+      "Do cilja imamo još dva koraka.",
+      "Dobar dan svima, možemo li da počnemo?",
+      "Piši na tabli, ne na zidu!"
      ]
     },
     {
@@ -2604,9 +2615,9 @@
      "translation": "I'm not good with figures.",
      "answer": "pick",
      "options": [
+      "Dozvolite da se predstavim.",
       "Grčka ili Italija ovog leta?",
-      "U brojkama nisam dobar.",
-      "Želim da vam predstavim rezultate."
+      "U brojkama nisam dobar."
      ]
     }
    ]

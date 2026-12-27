@@ -32,6 +32,9 @@ prilogu = attachment (location): u prilogu = attached
 direktorku = manager (woman, object)
 pošaljem = (that) I send [v pf poslati]
 
+## forms
+gotovo ~ gotov = ready, finished (neuter)
+
 ## english
 in charge of = zadužen za / zadužena za
 responsible = odgovoran
@@ -80,11 +83,11 @@ you: Prezentacija je gotova, ali izveštaj još nije gotov. Mogu li da ga pošal
 direktorka: Može, sastanak je pomeren za petak. = You can, the meeting's been moved to Friday.
 stefan: Vidiš? A sad, idemo na pauzu. Cela ekipa pije kafu u kuhinji. = You see? And now, let's take a break. The whole gang's having coffee in the kitchen.
 
-qe: When is the report due? -> By the end of the day | By the end of the week | On Friday morning
-qe: What's already finished? -> The presentation | The whole report | The meeting with the boss
-qe: When's the meeting now? -> On Friday | Tomorrow | Today
-say stefan: Ko je zadužen za izveštaj? = Who's in charge of the report? -> Ja sam zadužen za njega. | Ja sam zadužena za njega. | Skoro je gotov.
-say direktorka: Kako ide izveštaj? = How's the report coming along? -> Skoro je gotov. | Skoro je gotova. | Dva i po sata.
+qs: Kad je rok za izveštaj? -> Danas | Sutra ujutru | U petak @5
+qs: Šta je već gotovo? -> Prezentacija | Izveštaj | Sastanak @9
+qs: Kad je sastanak? -> U petak | Sutra | Danas @10
+fill: Ja sam ___ za njega. = I'm in charge of it. (Alberto speaking) -> zadužen | zadužena
+fill: Skoro je ___. = The report is almost finished. -> gotov | gotova
 fill: Poslaću ti to do ___ dana. = I'll send you that by the end of the day. -> kraja | kraj | kraju
 grammar: deadlines
 match: izveštaj = report; prezentacija = presentation; odeljenje = department; budžet = budget; rokovi = deadlines

@@ -95,10 +95,10 @@ una: Dobro. Ja sam upravo završila posao. Gladna sam! = OK. I've just finished 
 you: Idemo na pljeskavicu? = Shall we go for a pljeskavica?
 una: Idemo! = Let's go!
 
-qe: Has Alberto eaten? -> Not yet | Yes, already | Yes, at work
-qe: Did Alberto send the email? -> No, he didn't get round to it | Yes, he sent it this morning | Una sent it for him
-say una: Jesi li jeo? = Have you eaten? -> Još nisam. | Još nije. | Četrdeset dva.
-say una: Jesi li video poruku? = Did you see the message? -> Jesam. | Jesi. | Jeste li.
+qs: Da li je Alberto već jeo? -> Još nije | Jeste, kod kuće | Jeste, na poslu @2
+qs: Da li je Alberto poslao mejl? -> Nije stigao | Jeste, sinoć | Jeste, upravo sad @6
+fill: Još ___. = Not yet, I haven't. -> nisam | nije
+s tiles-en: Jesi li video poruku? = Did you see the message?
 q: “I haven't eaten yet”: -> Još nisam jeo. | Još jeo nisam. | Još sam nisam jeo.
 match: jesi li = did you…?; jesam = yes, I did; još nisam = not yet; poslao = sent (m); odgovorio = replied (m)
 
@@ -197,7 +197,7 @@ roleplay: Your turn: Una checks on you
 + Nisam, još nisam. -> end
 - Nikad sam bio u Nišu. :: *Nikad* needs a negative: *Nikad nisam bio*.
 
-say ana: Jesi li čuo za Marka? = Have you heard about Marko? -> Nisam. Šta je bilo? | Nisi. Šta je bilo? | Čula sam.
+fill: ___. Šta je bilo? = I haven't. What happened? -> Nisam | Nisi
 s type: Jesi li završio? = Have you finished?
 s tiles: Još nismo jeli. = We haven't eaten yet.
 s listen: Jesi li ikad bio na moru zimi? = Have you ever been to the seaside in winter?

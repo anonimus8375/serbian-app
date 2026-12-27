@@ -278,55 +278,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is Alberto going first?",
-     "optionsLang": "en",
+     "question": "*Gde ide Alberto?*",
+     "optionsLang": "sr",
      "options": [
-      "To Ana's, by bus",
-      "Home, to change",
-      "To Marko's, in town"
+      "Kod Marka",
+      "Na posao",
+      "Kod Ane"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Idem u grad, kod Marka.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is Una going?",
-     "optionsLang": "en",
+     "question": "*Gde ide Una?*",
+     "optionsLang": "sr",
      "options": [
-      "To the centre",
-      "To Ana's",
-      "To work"
+      "U centar",
+      "Kod Ane",
+      "Kod Marka"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *A ja idem kod Ane. Dolaziš li posle?*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde ideš?",
-     "translation": "Where are you going?",
-     "options": [
-      "Idem u grad.",
-      "Ja sam u gradu.",
-      "Idem u gradu."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm going into town.",
+     "accepted": [
+      "Idem u grad."
      ],
-     "correct": 0
+     "distractors": [
+      "učiš",
+      "tu"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Dolaziš li posle?",
-     "translation": "Are you coming afterwards?",
-     "options": [
-      "Dolazim!",
-      "Idem kući!",
-      "Dolaziš!"
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dolaziš li posle?",
+     "accepted": [
+      "Are you coming afterwards?"
      ],
-     "correct": 0
+     "distractors": [
+      "or",
+      "lunch"
+     ]
     },
     {
      "id": "e6",
@@ -407,8 +409,8 @@
      "translation": "We're going to the centre.",
      "answer": "pick",
      "options": [
-      "Kada ideš kući?",
-      "Idemo na pijacu.",
+      "Idemo kući?",
+      "Idem u grad.",
       "Idemo u centar."
      ]
     },
@@ -448,8 +450,8 @@
       "Marko is going to work."
      ],
      "distractors": [
-      "five",
-      "no"
+      "the",
+      "are"
      ]
     },
     {
@@ -567,9 +569,9 @@
      "translation": "We're going to the market.",
      "answer": "pick",
      "options": [
-      "Marko je u parku.",
-      "Idem u grad, vraćam se u osam.",
-      "Idemo na pijacu."
+      "Ja sam kod Une.",
+      "Idemo na pijacu.",
+      "Idem u restoran."
      ]
     },
     {
@@ -592,8 +594,8 @@
       "I'm going to the market."
      ],
      "distractors": [
-      "where",
-      "come"
+      "darling",
+      "am"
      ]
     },
     {
@@ -702,8 +704,8 @@
      "translation": "Is Una at the market? No, she's going to the market.",
      "answer": "pick",
      "options": [
+      "Dođi sutra kod mene!",
       "Una je na pijaci? Ne, ide na pijacu.",
-      "Idem kod Une.",
       "Idem u bioskop, Una je u bioskopu."
      ]
     },
@@ -727,8 +729,8 @@
       "I'm going to the cinema, Una is at the cinema."
      ],
      "distractors": [
-      "go",
-      "i"
+      "i'll",
+      "way"
      ]
     },
     {
@@ -833,8 +835,8 @@
      "translation": "Shall we go home?",
      "answer": "pick",
      "options": [
-      "Dolazim!",
       "Idemo kući?",
+      "Idem kući.",
       "Dolazi li Una?"
      ]
     },
@@ -858,8 +860,8 @@
       "It's late, I'm going home."
      ],
      "distractors": [
-      "market",
-      "i'll"
+      "lunch",
+      "have"
      ]
     },
     {
@@ -942,9 +944,9 @@
      "translation": "Come to my place!",
      "answer": "pick",
      "options": [
-      "Idem u grad, vraćam se u osam.",
-      "Dođi kod mene!",
-      "Ja sam kod Une."
+      "Na poslu sam, idem kući u pet.",
+      "Idemo u centar.",
+      "Dođi kod mene!"
      ]
     },
     {
@@ -967,8 +969,8 @@
       "Lunch is at grandma's."
      ],
      "distractors": [
-      "back",
-      "ten"
+      "on",
+      "be"
      ]
     },
     {
@@ -1065,9 +1067,9 @@
      "translation": "I'm leaving at ten.",
      "answer": "pick",
      "options": [
-      "Dolazim!",
       "Odlazim u deset.",
-      "Idem na pijacu."
+      "Idemo u restoran.",
+      "Idem u grad."
      ]
     },
     {
@@ -1104,8 +1106,8 @@
       "I'm coming back late."
      ],
      "distractors": [
-      "the",
-      "today"
+      "marko's",
+      "here"
      ]
     },
     {
@@ -1249,16 +1251,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Dolaziš kod mene?",
-     "translation": "Are you coming to my place?",
-     "options": [
-      "Kod tebe sam.",
-      "Dolazim, stižem!",
-      "Idem kod mene."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Dolazim, stižem!",
+     "translation": "I'm coming, I'm on my way!",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1310,9 +1306,9 @@
      "translation": "Is Una coming?",
      "answer": "pick",
      "options": [
-      "Danas sam kod kuće? Ne, idem u grad.",
-      "Marko je u parku.",
-      "Dolazi li Una?"
+      "Dolazi li Una?",
+      "Dođi sutra kod mene!",
+      "Vraćam se kasno."
      ]
     },
     {

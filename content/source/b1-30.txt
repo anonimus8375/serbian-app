@@ -76,11 +76,11 @@ you: Ostaje među nama, obećavam. = It stays between us, I promise.
 vesna: Alberto! Jeste li čuli? Navodno su se Marko i Ana verili! = Alberto! Have you heard? Apparently Marko and Ana got engaged!
 you: Vesna… ko Vam je to rekao?! = Vesna… who told you that?!
 
-qe: What's the news? -> Marko and Ana are engaged | Ana and Marko broke up | Ana is having a baby
-qe: Where did Marko propose? -> At Kalemegdan | At home | In a restaurant
-qe: Who already knows? -> Vesna, somehow | Lidija, of course | Nobody yet
-say una: Jesi li čuo za Marka? = Have you heard about Marko? -> Ne, šta je bilo? | Ne, šta sam bio? | Ja! Marko mi je dao bušilicu.
-say una: Nemoj nikom da kažeš! = Don't tell anyone! -> Ostaje među nama, obećavam. | Reći ću Vesni! | Neki muzičar, novi komšija.
+qs: Šta je novo? -> Marko i Ana su vereni | Marko i Ana su raskinuli | Ana čeka bebu @3
+qs: Gde je Marko zaprosio Anu? -> Na Kalemegdanu | Kod kuće | U restoranu @5
+qs: Ko već zna tajnu? -> Vesna | Lidija | Niko @9
+s tiles: Ne, šta je bilo? = No, what happened?
+s tiles: Ostaje među nama, obećavam. = It stays between us, I promise.
 fill: Marko i Ana su se ___. = Marko and Ana got engaged. -> verili | raskinuli | razveli
 match: trač = gossip; vereni = engaged; raskinuli = broke up; trudna = pregnant; navodno = apparently
 
@@ -175,7 +175,7 @@ roleplay: Your turn: Una's big news
 + Stvarno? Ništa ne znam! -> end
 - Ko ti je to rekao? :: To Vesna, *Vi*: *Ko Vam je to rekao?*
 
-say marko: Jesi li čuo? Verili smo se! = Have you heard? We've got engaged! -> Čestitam, brate! Svaka čast! | Čestitam, brate! Kakav baksuz! | Divna, ali malo tvrdoglava.
+s listen: Čestitam, brate! Svaka čast! = Congratulations, mate! Well done!
 s type: Ko ti je to rekao? = Who told you that?
 s tiles: Kažu da se zabavljaju. = They say they're going out.
 s listen: Marko i Ana su vereni već nedelju dana. = Marko and Ana have been engaged for a week.
@@ -203,6 +203,8 @@ s listen: Šetali smo po Kalemegdanu. = We went for a walk round Kalemegdan.
 s pick: Ana se seli kod Marka? Ne, Marko i Ana već žive zajedno. = Is Ana moving in with Marko? No, Marko and Ana already live together.
 s listen: Kupila sam haljinu za svadbu. = I've bought a dress for the wedding.
 s pick: Tara se zabavlja sa Sarom. = Tara's going out with Sara.
+s tiles-en: Zašto je raskinula sa njim? = Why did she break up with him?
+s listen: Vesna voli tračeve. = Vesna likes gossip.
 
 ## extra Gossip
 ogovarati = to gossip about [v impf] | Nemoj da ogovaraš komšije. = Don't gossip about the neighbours. | ogovaraš = you gossip about

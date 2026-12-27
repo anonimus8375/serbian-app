@@ -298,55 +298,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What will they do if it's nice?",
-     "optionsLang": "en",
+     "question": "*Gde idu ako bude lepo?*",
+     "optionsLang": "sr",
      "options": [
-      "Go to the mountain",
-      "Stay at home",
-      "Go to the cinema"
+      "U bioskop",
+      "Na planinu",
+      "Na more"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Zavisi od vremena. Ako bude lepo, idemo na planinu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "When is Una coming?",
-     "optionsLang": "en",
+     "question": "*Hoće li Una doći?*",
+     "optionsLang": "sr",
      "options": [
-      "If she finishes work",
-      "At nine, as always",
-      "Never, she's ill"
+      "Hoće, ako završi posao",
+      "Neće, bolesna je",
+      "Hoće, u devet"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Ako završi posao. Inače, idemo ti i ja.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "A ako pada kiša?",
-     "translation": "And if it rains?",
-     "options": [
-      "Ako kiša.",
-      "Onda idemo u bioskopu.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Then we're going to the cinema.",
+     "accepted": [
       "Onda idemo u bioskop."
      ],
-     "correct": 2
+     "distractors": [
+      "znaš",
+      "dobru"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Hoćeš li doći?",
-     "translation": "Will you come?",
-     "options": [
-      "Ako uspem.",
-      "Pola kile, molim.",
-      "Ako uspeš."
+     "type": "fill",
+     "text": "Ako ___.",
+     "translation": "If I manage.",
+     "accepted": [
+      "uspem"
      ],
-     "correct": 0
+     "options": [
+      "uspem",
+      "uspeš"
+     ]
     },
     {
      "id": "e6",
@@ -428,7 +430,7 @@
      "answer": "pick",
      "options": [
       "Kad stignemo, idemo na plažu.",
-      "Ako budeš imao vremena, zovi me.",
+      "Ako ne možeš, nema veze.",
       "Ako bude sunčano, idemo na plažu."
      ]
     },
@@ -467,8 +469,8 @@
       "We're staying at home if it's cold."
      ],
      "distractors": [
-      "by",
-      "great"
+      "sleep",
+      "town"
      ]
     },
     {
@@ -552,9 +554,9 @@
      "translation": "If you can't, never mind.",
      "answer": "pick",
      "options": [
-      "Ako bude lepo.",
-      "Ako ne možeš, nema veze.",
-      "Zavisi od Luke."
+      "Sve zavisi od Une.",
+      "Ako bude puno ljudi, idemo kući.",
+      "Ako ne možeš, nema veze."
      ]
     },
     {
@@ -577,8 +579,8 @@
       "If you're tired, go to sleep."
      ],
      "distractors": [
-      "sunny",
-      "manage"
+      "want",
+      "time"
      ]
     },
     {
@@ -676,9 +678,9 @@
      "translation": "If we have money, we'll go to the seaside.",
      "answer": "pick",
      "options": [
-      "Kad stigneš, javi se.",
       "Ako budemo imali para, idemo na more.",
-      "Ako budeš gladan, ima hrane u frižideru."
+      "Ako bude puno ljudi, idemo kući.",
+      "Zavisi."
      ]
     },
     {
@@ -701,8 +703,8 @@
       "If we have work, we'll stay at home."
      ],
      "distractors": [
-      "tired",
-      "film"
+      "a",
+      "over"
      ]
     },
     {
@@ -799,8 +801,8 @@
      "translation": "When we arrive, we'll go to the beach.",
      "answer": "pick",
      "options": [
-      "Kad stigneš na more, javi se.",
-      "Ako bude lepo, idemo na planinu.",
+      "Inače, idemo sutra.",
+      "Onda idemo u bioskop.",
       "Kad stignemo, idemo na plažu."
      ]
     },
@@ -824,8 +826,8 @@
       "When I arrive, it'll be late."
      ],
      "distractors": [
-      "swim",
-      "room"
+      "come",
+      "swim"
      ]
     },
     {
@@ -922,9 +924,9 @@
      "translation": "Take a jacket, otherwise you'll be cold.",
      "answer": "pick",
      "options": [
-      "Ako ne možeš, nema veze.",
-      "Uzmi jaknu, inače će ti biti hladno.",
-      "Ako budemo imali vremena, idemo kod babe."
+      "Kad stigneš kući, zovi me.",
+      "Kad stignem, biće kasno.",
+      "Uzmi jaknu, inače će ti biti hladno."
      ]
     },
     {
@@ -947,8 +949,8 @@
       "If not, never mind."
      ],
      "distractors": [
-      "take",
-      "cinema"
+      "sunny",
+      "home"
      ]
     },
     {
@@ -1044,9 +1046,9 @@
      "translation": "If I manage, I'll come earlier.",
      "answer": "pick",
      "options": [
-      "Javi mi do pet, inače idem sam.",
       "Ako uspem, doći ću ranije.",
-      "Ako budemo imali posla, ostajemo kod kuće."
+      "Ako bude sunčano, idemo na plažu.",
+      "Inače, idemo sutra."
      ]
     },
     {
@@ -1069,8 +1071,8 @@
       "If I don't manage, I'll call you."
      ],
      "distractors": [
-      "never",
-      "a"
+      "five",
+      "marko"
      ]
     },
     {
@@ -1144,9 +1146,9 @@
      "translation": "It depends on Luka.",
      "answer": "pick",
      "options": [
-      "Idemo, inače nema mesta!",
       "Zavisi od Luke.",
-      "Ako budeš u gradu, javi se."
+      "Došao sam ranije.",
+      "Ako bude lepo, idemo na planinu."
      ]
     },
     {
@@ -1165,8 +1167,8 @@
      "translation": "When we get home, we'll watch a film!",
      "answer": "pick",
      "options": [
-      "Inače, sve je u redu.",
-      "Ako uspem.",
+      "Javi mi do pet, inače idem sam.",
+      "Kad Una završi posao, idemo u grad.",
       "Kad stignemo kući, gledamo film!"
      ]
     },
@@ -1186,9 +1188,9 @@
      "translation": "I came earlier.",
      "answer": "pick",
      "options": [
+      "Ako budemo imali vremena, idemo kod babe.",
       "Ako Una dođe, biće super.",
-      "Došao sam ranije.",
-      "Kad stigneš kući, zovi me."
+      "Došao sam ranije."
      ]
     },
     {
@@ -1207,9 +1209,9 @@
      "translation": "If Marko finishes early, he's coming.",
      "answer": "pick",
      "options": [
-      "Zavisi.",
-      "Ako Marko završi rano, dolazi.",
-      "Kad stigneš kući, zovi me."
+      "Ako bude lepo, kupaćemo se.",
+      "Ako ne možeš, nema veze.",
+      "Ako Marko završi rano, dolazi."
      ]
     }
    ]
@@ -1253,8 +1255,8 @@
       "We have two possibilities."
      ],
      "distractors": [
-      "let",
-      "the"
+      "all",
+      "there"
      ]
     },
     {
@@ -1280,8 +1282,8 @@
       "That's just an assumption."
      ],
      "distractors": [
-      "cold",
-      "time"
+      "never",
+      "i'll"
      ]
     },
     {
@@ -1441,16 +1443,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hoćeš da ideš sa nama?",
-     "translation": "Do you want to come with us?",
-     "options": [
-      "Ako budem imao vremena.",
-      "Tri puta.",
-      "Ako budem imala vremena."
+     "type": "fill",
+     "text": "Ako budem ___ vremena.",
+     "translation": "If I have time. (Alberto speaking)",
+     "accepted": [
+      "imao"
      ],
-     "correct": 0
+     "options": [
+      "imao",
+      "imala"
+     ]
     },
     {
      "id": "e3",
@@ -1503,9 +1505,9 @@
      "translation": "If I'm free, I'll call you.",
      "answer": "pick",
      "options": [
+      "Zavisi.",
       "Ako budem slobodan, zvaću te.",
-      "Ako pada kiša, ostajemo kod kuće.",
-      "Ostajemo kod kuće ako bude hladno."
+      "Ako ne bude lepo, idemo u bioskop."
      ]
     },
     {
@@ -1525,8 +1527,8 @@
      "answer": "pick",
      "options": [
       "Ostajemo kod kuće, pada kiša.",
-      "Zavisi od vremena.",
-      "Ako Marko završi rano, dolazi."
+      "Ako bude lepo, kupaćemo se.",
+      "Ako budeš gladan, ima hrane u frižideru."
      ]
     },
     {

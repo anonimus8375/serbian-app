@@ -117,11 +117,11 @@ nenad: Ne. Ne! Izjednačio je Partizan?! = No. No! Partizan's equalised?!
 tara: Jedan-jedan! Najlepši derbi! = One-all! The most beautiful derby ever!
 you: Nerešeno. Savršeno za ručak u nedelju. = A draw. Perfect for Sunday lunch.
 
-qe: Which team does Nenad support? -> Zvezda | Partizan | Neither
-qe: Who scored the last goal? -> Zvezda's own goalkeeper | The referee, by accident | A Partizan striker, with his head
-qe: Why's Alberto glad about the draw? -> Nobody will argue at lunch | He'd bet some money on it | He wants to watch extra time
-say nenad: Je l' bio penal?! = Was that a penalty?! -> Bio je penal, naravno! | Bila je penal, naravno! | Za sve koji dele semenke.
-say tara: Za koga navijaš? = Who do you support? -> Za sve koji dele semenke. | Za svi koji dele semenke. | U velikoj sali, u deset.
+qs: Za šta je Alberto na kraju? -> Za semenke | Za Zvezdu | Za Partizan @8
+qs: Ko je dao poslednji gol? -> Golman Zvezde | Sudija | Alberto @10
+qs: Ko je pobedio na kraju? -> Niko, nerešeno je | Zvezda | Partizan @13
+fill: ___ je penal, naravno! = It was a penalty, of course! -> Bio | Bila
+fill: Za ___ koji dele semenke. = For everyone who shares their sunflower seeds. -> sve | svi
 fill: Navijam za ___. = I support Zvezda. -> Zvezdu | Zvezda | Zvezde
 grammar: at-the-match
 match: golman = goalkeeper; faul = foul; penal = penalty; navijač = fan; derbi = derby

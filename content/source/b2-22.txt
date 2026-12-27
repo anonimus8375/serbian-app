@@ -121,9 +121,9 @@ you: Ne kapiram. Gde ste spavali? = I don't get it. Where did you sleep?
 tara: U kolima. Mislim, Sara je spavala, a ja sam slušala žabe. = In the car. I mean, Sara slept, and I listened to the frogs.
 you: Romantično! = Romantic!
 
-qe: What did Miloš forget? -> The tent | The guitar | The food
-qe: What did Tara hear all night? -> Frogs | Miloš's guitar | The neighbours
-say tara: Nema signala, nema šatora, kapiraš? = No signal, no tent, you get it? -> Kapiram. Bukvalno katastrofa! | Kapiraš. Bukvalno katastrofa! | Taksista, on je duhovit.
+qs: Šta je Miloš zaboravio? -> Šator | Gitaru | Hranu @5
+qs: Šta je Tara slušala celu noć? -> Žabe | Gitaru | Komarce @7
+fill: ___. Bukvalno katastrofa! = I get it. Literally a disaster! -> Kapiram | Kapiraš
 s pick: Bukvalno katastrofa. Komarci kao helikopteri! = Literally a disaster. Mosquitoes like helicopters!
 match: komarac = mosquito; žaba = frog; muva = fly; kampovanje = camping; bukvalno = literally
 
@@ -136,8 +136,8 @@ tara: Ma ne! Pauk! U njegovoj vreći za spavanje! = No! A spider! In his sleepin
 you: Umro bih od smeha! = I'd have died laughing!
 tara: Da skratim: nikad više. Do sledećeg vikenda. = To cut it short: never again. Until next weekend.
 
-qe: Why did Miloš scream? -> There was a spider in his sleeping bag | Lightning hit the car next to his tent | Sara scared him with a torch in the dark
-say sara: Znači, ono, kao, idemo ili ne? = So, like, are we going or not? -> Mislim da idemo. | Misliš da idemo. | Mojim kolima!
+qs: Zašto je Miloš vrisnuo? -> Zbog pauka | Zbog žabe | Zbog kiše @4
+fill: ___ da idemo. = I think we're going. -> Mislim | Misliš
 fill: Umro sam od ___! = I died laughing! -> smeha | smehu | smešno
 grammar: fillers
 s pick: Zbog groma? = Because of the thunder?
@@ -273,6 +273,9 @@ s listen: Komarci su loši, ali pauk je gori. = Mosquitoes are bad, but a spider
 s listen: U tome je problem. = That's the problem.
 s pick: Spavanje je moj hobi. = Sleeping is my hobby.
 s listen: Ko je pojeo moj čips? = Who's eaten my crisps?
+s listen: Nema signala, nema šatora, kapiraš? = No signal, no tent, you get it?
+s tiles-en: Spavali smo bez šatora. = We slept without a tent.
+s tiles-en: Bez šatora nema kampovanja! = No camping without a tent!
 
 ## extra What a story
 anegdota = anecdote [n f] | Znam jednu dobru anegdotu. = I know a good anecdote. | anegdotu = anecdote (as object)

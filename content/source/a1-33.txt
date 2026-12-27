@@ -87,10 +87,10 @@ una: Imam dve karte. = I have two tickets.
 una: Ovde silazimo! = We get off here!
 you: Super. Posle idemo peške do restorana. = Great. Afterwards we walk to the restaurant.
 
-qe: Why don't they take the bus? -> There's traffic | It's expensive | There's no bus
-qe: How do they go in the end? -> By tram | By taxi | On foot all the way
-say una: Kako idemo? = How are we going? -> Tramvajem. | Tramvaj. | Sa tramvaj.
-say una: Imaš li kartu? = Do you have a ticket? -> Imam. | Imaš. | Karta je.
+qs: Zašto ne idu autobusom? -> Zato što je gužva | Zato što je skupo | Zato što je daleko @3
+qs: Kako idu u centar? -> Tramvajem | Taksijem | Autobusom @5
+s listen: Kako idemo? = How are we going?
+s tiles-en: Imaš li kartu? = Do you have a ticket?
 q: “By bus”: -> autobusom | sa autobusom | u autobus
 match: autobus = bus; tramvaj = tram; taksi = taxi; voz = train; karta = ticket
 
@@ -138,7 +138,7 @@ s pick: Pet minuta peške. = Five minutes on foot.
 s type: Idem peške na posao. = I walk to work.
 s tiles-en: Bicikl ili peške? = Bike or on foot?
 s listen: Tara ide peške. = Tara is walking.
-qe: “Peške” means: -> on foot | by bike | by car
+qe: *Peške* What does it mean? -> on foot | by bike | by car
 s type-en: Idemo peške do restorana? = Shall we walk to the restaurant?
 match: peške = on foot; bicikl = bike; gužva = traffic; voz = train
 
@@ -186,7 +186,7 @@ roleplay: Your turn: get to the centre
 + Važi! -> end
 - Silazim ovde, ćao! :: You're together! Say *Važi!*
 
-say marko: Kako ideš na posao? = How do you get to work? -> Autobusom. | Autobus. | Sa autobusom.
+s listen: Kako ideš na posao? = How do you get to work?
 s type: Idemo tramvajem ili peške? = Shall we go by tram or on foot?
 s tiles: Koji tramvaj ide do centra? = Which tram goes to the centre?
 s listen: Vozač, ovde silazim! = Driver, I'm getting off here!

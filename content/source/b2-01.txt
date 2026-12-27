@@ -134,8 +134,8 @@ marko: Rekao sam vam: oblaci su crni, idemo kući. = I told you: the clouds are 
 ana: Rekao si, a ipak si prvi krenuo! = You did, and still you were the first to set off!
 marko: Dobro, sad smo mokri, bez obzira na to ko je kriv. = All right, now we're wet, regardless of whose fault it is.
 
-say ana: Pada kiša, a mi idemo na vrh? = It's raining, and we're going to the summit? -> Idemo, bez obzira na kišu! | Idemo, bez obzira na kiša! | Devojka sa kojom Una radi.
-say una: Jesi li umoran? = Are you tired? -> Jesam, ali ipak idem do vrha. | Jesam, iako ipak idem do vrh. | To je čovek koji živi dole.
+fill: Idemo, bez obzira na ___! = We're going regardless of the rain. -> kišu | kiša
+s tiles: Jesam, ali ipak idem do vrha. = I am, but I'm still going to the top.
 s tiles-en: Na stazi, mislim. = On the path, I think.
 s pick: Rekao si, a ipak si prvi krenuo! = You did, and still you were the first to set off!
 match: staza = path; oblaci = clouds; iako = although, even though; tek = only, not until; mrak = dark, darkness
@@ -147,8 +147,8 @@ marko: Medved! Ovde ima medveda! = A bear! There are bears here!
 you: To je ptica, Marko. Mala ptica. = It's a bird, Marko. A little bird.
 ana: Vidim jezero! I naš šator, pod drvetom! = I can see the lake! And our tent, under the tree!
 
-qe: What did Marko think he heard? -> A bear | A bird | A car
-qe: Where is the tent? -> Under a tree by the lake | At the summit, in the wind | In a field near the road
+qs: Šta Marko misli da je u šumi? -> Medved | Ptica | Pas @2
+qs: Gde je šator? -> Pod drvetom | Na vrhu planine | Pored puta @4
 s pick: Šta je to? Nešto je u šumi! = What's that? There's something in the forest!
 s tiles-en: Vidim jezero! I naš šator, pod drvetom! = I can see the lake! And our tent, under the tree!
 match: šuma = forest; jezero = lake; vrh = summit; medved = bear; ptica = bird
@@ -161,7 +161,7 @@ marko: Znate šta? Uprkos svemu, ovo je najbolji vikend ove godine. = You know w
 una: Iako ćeš sutra opet da se žališ. = Even though you'll be complaining again tomorrow.
 marko: Naravno. Ali ipak dolazim i sledeći put! = Of course. But I'm still coming next time too!
 
-qe: What does Marko say about the weekend in the end? -> It's the best this year | It was a mistake | He's never coming back
+qs: Kakav je bio vikend, po Marku? -> Najbolji ove godine | Dosadan | Skup i hladan @3
 fill: ___ svemu, bilo je lepo. = In spite of everything, it was lovely. -> Uprkos | Iako | Mada
 grammar: despite
 s pick: Iako ćeš sutra opet da se žališ. = Even though you'll be complaining again tomorrow.

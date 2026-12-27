@@ -92,10 +92,10 @@ vesna: Ozbiljno? Bravo! A radite u centru, je l' tako? = Seriously? Bravo! And y
 you: Tačno. Kako znate? = Exactly. How do you know?
 vesna: Ja znam sve u zgradi! = I know everything in the building!
 
-qe: Why does Alberto live in Belgrade? -> Because his girlfriend is from here | Because he has a job here | Because his parents are Serbian
-qe: How does Vesna know so much? -> She knows everything in the building | Una told her everything | She reads it in the newspaper
-say vesna: Vi ste novi komšija? = Are you the new neighbour? -> Da, ja sam Alberto. | Ne, ja sam Vesna. | Zato što.
-say vesna: Zašto živite u Beogradu? = Why do you live in Belgrade? -> Zato što je moja devojka odavde. | Zašto je moja devojka odavde. | U liftu.
+qs: Zašto Alberto živi u Beogradu? -> Zato što je Una odavde | Zato što je Vesna komšinica | Zato što govori engleski @6
+qs: Šta zna Vesna? -> Sve u zgradi | Srpski i engleski | Ništa @11
+s tiles: Da, ja sam Alberto. = Yes, I'm Alberto.
+s listen: Zato što je moja devojka odavde. = Because my girlfriend is from here.
 q: “Seriously?”: -> Ozbiljno? | Tačno. | Zato.
 match: zašto = why; zato što = because; komšinica = neighbour (woman); ozbiljno = seriously; tačno = exactly
 
@@ -196,7 +196,7 @@ roleplay: Your turn: answer Vesna's questions
 + Tako je. A Vi, kada radite? -> end
 - Zašto? :: She wants a yes: *Tačno* or *Tako je*.
 
-say marko: Zašto ne pričaš srpski? = Why aren't you speaking Serbian? -> Ali pričam srpski! | Zato što pričam. | Kada pričam.
+s tiles: Ali pričam srpski! = But I am speaking Serbian!
 s type: Kada je Una kod kuće? = When is Una at home?
 s tiles: Koliko jezika govori Vesna? = How many languages does Vesna speak?
 s listen: Koji je tvoj komšija? = Which one is your neighbour?
@@ -205,3 +205,4 @@ s pick: Komšinica zna sve. = The neighbour knows everything.
 s listen: Ko zna? = Who knows?
 s tiles: Una je kod kuće. = Una is at home.
 s type-en: Vesna zna sve. = Vesna knows everything
+s tiles-en: Vesna je u liftu. = Vesna is in the lift.

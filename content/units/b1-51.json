@@ -380,68 +380,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does the first red egg do?",
-     "optionsLang": "en",
+     "question": "*Šta radi prvo crveno jaje?*",
+     "optionsLang": "sr",
      "options": [
-      "It protects the house",
-      "You eat it before breakfast",
-      "It brings money and luck"
+      "Čuva pare",
+      "Donosi pare",
+      "Čuva kuću"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Baba Duda: *To je prvo jaje. Ono čuva kuću celu godinu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who wins the egg contest in the end?",
-     "optionsLang": "en",
+     "question": "*Ko je na kraju pobedio?*",
+     "optionsLang": "sr",
      "options": [
       "Tara",
       "Duda",
       "Alberto"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Tara: *Baba! Kako si pobedila? Je l' to pravo jaje?*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "When is Christmas in Serbia?",
-     "optionsLang": "en",
+     "question": "*Kad je Božić u Srbiji?*",
+     "optionsLang": "sr",
      "options": [
-      "On the twenty-fifth of December",
-      "On the seventh of January",
-      "On the first of January"
+      "Sedmog januara",
+      "Prvog januara",
+      "Dvadeset petog decembra"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Baba Duda: *Sedmog januara, sine. Dođi, pa ćeš videti!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Hristos vaskrse!",
-     "translation": "Christ is risen!",
-     "options": [
-      "Vaistinu se rodi!",
-      "Hvala, takođe!",
-      "Vaistinu vaskrse!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Vaistinu vaskrse!",
+     "translation": "He is risen indeed!",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Tvoje jaje se razbilo!",
-     "translation": "Your egg broke!",
-     "options": [
-      "Dobro, ti si pobedila.",
-      "Dobro, ti si pobedio.",
-      "Taksista, on je duhovit."
+     "type": "fill",
+     "text": "Dobro, ti si ___.",
+     "translation": "OK, you won. (to a woman)",
+     "accepted": [
+      "pobedila"
      ],
-     "correct": 0
+     "options": [
+      "pobedio",
+      "pobedila"
+     ]
     },
     {
      "id": "e7",
@@ -525,8 +522,8 @@
      "answer": "pick",
      "options": [
       "Ja ne postim, a Duda posti.",
-      "Vaistinu se rodi!",
-      "Božić je sedmog januara."
+      "Ja ne postim.",
+      "Vaistinu se rodi!"
      ]
     },
     {
@@ -649,9 +646,9 @@
      "translation": "Nenad bought the oak branch at the market.",
      "answer": "pick",
      "options": [
-      "Hristos se rodi!",
-      "Nenad je kupio badnjak na pijaci.",
-      "Božić je sedmog januara."
+      "Badnjak gori celu noć.",
+      "Srećna Nova godina!",
+      "Nenad je kupio badnjak na pijaci."
      ]
     },
     {
@@ -675,7 +672,7 @@
      ],
      "distractors": [
       "break",
-      "a"
+      "česnica"
      ]
     },
     {
@@ -774,9 +771,9 @@
      "translation": "Who found the coin?",
      "answer": "pick",
      "options": [
+      "Kad je Uskrs ove godine?",
       "Ko je našao novčić?",
-      "Moje jaje se razbilo.",
-      "Vaistinu se rodi, sine!"
+      "Moji roditelji su katolici."
      ]
     },
     {
@@ -799,7 +796,7 @@
       "The česnica is a bread for Christmas."
      ],
      "distractors": [
-      "dinner",
+      "has",
       "place"
      ]
     },
@@ -898,9 +895,9 @@
      "translation": "Granny's the best at dyeing eggs.",
      "answer": "pick",
      "options": [
+      "Na Badnji dan je kod nas lepo.",
       "Baba zna najbolje farbati jaja.",
-      "Ja ne postim.",
-      "Hristos se rodi, Lidija!"
+      "Kad je Uskrs ove godine?"
      ]
     },
     {
@@ -924,7 +921,7 @@
      ],
      "distractors": [
       "where's",
-      "first"
+      "friday"
      ]
     },
     {
@@ -1031,9 +1028,9 @@
      "translation": "I don't fast, but Duda does.",
      "answer": "pick",
      "options": [
-      "Uveče gori badnjak.",
-      "Ja ne postim, a Duda posti.",
-      "Ko je našao novčić?"
+      "Zvezda je pobedila!",
+      "Česnica se jede na Božić.",
+      "Ja ne postim, a Duda posti."
      ]
     },
     {
@@ -1056,8 +1053,8 @@
       "Serbs are mostly Orthodox."
      ],
      "distractors": [
-      "neighbour",
-      "holidays"
+      "holidays",
+      "parents"
      ]
     },
     {
@@ -1155,9 +1152,9 @@
      "translation": "How are you spending the holidays?",
      "answer": "pick",
      "options": [
-      "Badnjak je ispred kuće.",
-      "Kako provodiš praznike?",
-      "Srbi su većinom pravoslavni."
+      "Katolici slave Božić u decembru.",
+      "Srećni praznici!",
+      "Kako provodiš praznike?"
      ]
     },
     {
@@ -1180,7 +1177,7 @@
       "For the holidays we're going to Granny's."
      ],
      "distractors": [
-      "christ",
+      "seventh",
       "let's"
      ]
     },
@@ -1264,9 +1261,9 @@
      "translation": "Do you want to dye eggs with us?",
      "answer": "pick",
      "options": [
+      "Una je pobedila!",
       "Hoćeš li farbati jaja sa nama?",
-      "Zvezda je pobedila!",
-      "Una i ja slavimo dva puta!"
+      "Farbamo jaja."
      ]
     },
     {
@@ -1285,9 +1282,9 @@
      "translation": "Careful with the eggs!",
      "answer": "pick",
      "options": [
+      "Badnjak je ispred kuće.",
       "Polako sa jajima!",
-      "Post traje četrdeset dana.",
-      "Mi smo pravoslavni, a oni su katolici."
+      "Česnica se jede na Božić."
      ]
     },
     {
@@ -1306,9 +1303,9 @@
      "translation": "We're Orthodox, and they're Catholics.",
      "answer": "pick",
      "options": [
-      "Ako se jaje razbije, uzmi moje.",
-      "Badnjak gori celu noć.",
-      "Mi smo pravoslavni, a oni su katolici."
+      "Moje jaje se razbilo.",
+      "Mi smo pravoslavni, a oni su katolici.",
+      "Pazi da se ne razbije!"
      ]
     },
     {
@@ -1327,9 +1324,9 @@
      "translation": "Una won!",
      "answer": "pick",
      "options": [
-      "Danas je Badnji dan.",
-      "Polako sa jajima!",
-      "Una je pobedila!"
+      "Una je pobedila!",
+      "Na Badnji dan cela porodica večera zajedno.",
+      "Baba posti petkom."
      ]
     },
     {
@@ -1348,9 +1345,9 @@
      "translation": "Red Star won!",
      "answer": "pick",
      "options": [
-      "Una i ja slavimo dva puta!",
-      "Za praznike idemo kod babe.",
-      "Zvezda je pobedila!"
+      "Zvezda je pobedila!",
+      "Vaistinu vaskrse!",
+      "Ja ne postim."
      ]
     }
    ]
@@ -1378,8 +1375,8 @@
      "answer": "pick",
      "options": [
       "Partizan je pobedio sinoć.",
-      "Hajde da farbamo!",
-      "Ja ne postim, a Duda posti."
+      "Mi smo pravoslavni, a oni su katolici.",
+      "Vaistinu se rodi!"
      ]
     },
     {
@@ -1398,9 +1395,9 @@
      "translation": "If your egg breaks, take mine.",
      "answer": "pick",
      "options": [
+      "Našao sam novčić!",
       "Ako se jaje razbije, uzmi moje.",
-      "Božić je sedmog januara.",
-      "Hoćeš li farbati jaja sa nama?"
+      "Božić je sedmog januara."
      ]
     },
     {
@@ -1419,9 +1416,9 @@
      "translation": "We also celebrate twice.",
      "answer": "pick",
      "options": [
-      "Badnjak je ispred kuće.",
-      "Mi takođe slavimo dva puta.",
-      "Božić je sedmog januara."
+      "Kad je Uskrs ove godine?",
+      "Božić je sedmog januara.",
+      "Mi takođe slavimo dva puta."
      ]
     }
    ]
@@ -1469,8 +1466,8 @@
       "We spend Christmas Eve at home."
      ],
      "distractors": [
-      "was",
-      "and"
+      "for",
+      "una"
      ]
     },
     {
@@ -1523,8 +1520,8 @@
       "Easter lunch is at Grandma's."
      ],
      "distractors": [
-      "red",
-      "seventh"
+      "always",
+      "christmas"
      ]
     },
     {
@@ -1628,8 +1625,8 @@
       "We talk about religion gently."
      ],
      "distractors": [
-      "how",
-      "for"
+      "year",
+      "bread"
      ]
     },
     {
@@ -1656,7 +1653,7 @@
      ],
      "distractors": [
       "take",
-      "fast"
+      "morning"
      ]
     },
     {
@@ -1682,8 +1679,8 @@
       "His grandpa was Jewish."
      ],
      "distractors": [
-      "whole",
-      "fridays"
+      "today's",
+      "fasts"
      ]
     },
     {
@@ -1806,7 +1803,7 @@
       "You're my angel!"
      ],
      "distractors": [
-      "playing",
+      "broke",
       "house"
      ]
     },
@@ -1833,8 +1830,8 @@
       "This beach is paradise."
      ],
      "distractors": [
-      "for",
-      "česnica"
+      "bread",
+      "who"
      ]
     },
     {
@@ -2008,8 +2005,8 @@
      "answer": "pick",
      "options": [
       "Hristos vaskrse!",
-      "Bili smo svi srećni.",
-      "Srbi su većinom pravoslavni."
+      "Ja ne postim.",
+      "Na Badnji dan cela porodica večera zajedno."
      ]
     },
     {
@@ -2028,9 +2025,9 @@
      "translation": "Christ is born, Lidija!",
      "answer": "pick",
      "options": [
-      "Na Badnji dan cela porodica večera zajedno.",
-      "Hristos se rodi, Lidija!",
-      "Ja ne postim."
+      "Farbamo jaja u petak.",
+      "Uveče gori badnjak.",
+      "Hristos se rodi, Lidija!"
      ]
     },
     {
@@ -2049,9 +2046,9 @@
      "translation": "Christmas Eve is lovely at our place.",
      "answer": "pick",
      "options": [
-      "Mi takođe slavimo dva puta.",
-      "Na Badnji dan je kod nas lepo.",
-      "Za praznike idemo kod babe."
+      "Baba posti petkom.",
+      "Katolici slave Božić u decembru.",
+      "Na Badnji dan je kod nas lepo."
      ]
     },
     {
@@ -2070,9 +2067,9 @@
      "translation": "The oak branch is in front of the house.",
      "answer": "pick",
      "options": [
-      "Mi smo pravoslavni, a oni su katolici.",
-      "Baba zna najbolje farbati jaja.",
-      "Badnjak je ispred kuće."
+      "Na Badnji dan cela porodica večera zajedno.",
+      "Badnjak je ispred kuće.",
+      "Hoćeš li farbati jaja sa nama?"
      ]
     },
     {
@@ -2083,9 +2080,9 @@
      "translation": "Where's the Christmas bread?",
      "answer": "pick",
      "options": [
-      "Našao sam novčić!",
       "Gde je česnica?",
-      "Katolici slave Božić u decembru."
+      "Farbamo jaja.",
+      "Srećni praznici!"
      ]
     }
    ]

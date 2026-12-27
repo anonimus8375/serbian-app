@@ -86,10 +86,10 @@ you: Kako? = How?
 una: Taman sam počela da radim kad je pao sa stola. = I'd just started working when it fell off the table.
 you: Ne brini, popraviću ga. Danas sam majstor! = Don't worry, I'll fix it. Today I'm a handyman!
 
-qe: What did Alberto fix? -> The washing machine | His old laptop | The neighbour's bike
-qe: What happened to Una's laptop? -> It fell off the table | Nothing, she just lost it | It was stolen on the bus
-say una: Jesi li uspeo? = Did you manage? -> Jesam, prodao sam ga! | Jesam, prodavao sam ga! | Moji prijatelji.
-say una: Pokvarila sam laptop. = I broke the laptop. -> Ne brini, popraviću ga. | Ne brini, popravio si ga. | Laptop je.
+qs: Šta je Alberto popravio? -> Veš mašinu | Laptop | Bicikl @2
+qs: Šta se desilo? Gde je Unin laptop? -> Pao je sa stola | Izgubila ga je | Dala ga je Tari @9
+fill: Jesam, ___ sam ga! = I did, I sold it! -> prodao | prodavao
+s tiles: Ne brini, popraviću ga. = Don't worry, I'll fix it.
 aspect: Konačno sam ___ mašinu! = I've finally fixed the machine! -> *popravio | popravljao :: It works now, the result: *popravio*.
 match: popravio = fixed; pokvario = broke; prodao = sold; dobio = got; potpisao = signed
 
@@ -184,7 +184,7 @@ roleplay: Your turn: tell Una about your day
 + Kako? Popraviću ga, ne brini. -> end
 - Pokvario sam ga. :: Una broke it, not you. Say *Popraviću ga*.
 
-say tara: Šta je bilo sa autom? = What happened with the car? -> Pokvario se, ali sam ga popravio. | Pokvario je, ali sam popravio je. | Kasno, imam puno posla.
+s tiles: Pokvario se, ali sam ga popravio. = It broke down, but I fixed it.
 s type: Prodao sam stari telefon. = I sold my old phone.
 s tiles: Dobio sam poklon od Une. = I got a present from Una.
 s listen: Promenila je posao! = She's changed jobs!
@@ -221,6 +221,9 @@ s listen: Krenuli smo kasno. = We set off late.
 s pick: Una je promenila stan. = Una changed flats.
 s listen: Mama je promenila sve u kuhinji. = Mum changed everything in the kitchen.
 s pick: Jeste li uspeli? = Did you manage?
+s tiles-en: Da li je ugovor potpisan? = Is the contract signed?
+s listen: Hoću da prodam auto. = I want to sell the car.
+s tiles-en: Dobio sam platu! = I got my salary!
 
 ## extra Get it done
 obaviti = to get done, to carry out [v pf] | Moram danas to da obavim. = I have to get it done today. | obavim = I get done

@@ -615,68 +615,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where can you buy tickets?",
-     "optionsLang": "en",
+     "question": "*Gde se kupuju karte?*",
+     "optionsLang": "sr",
      "options": [
-      "On the internet only",
-      "From the monkey",
-      "At the entrance"
+      "Kod kaveza",
+      "Na ulazu",
+      "Preko interneta"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Ovde piše: karte se kupuju na ulazu. Ali kako se to radi?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What isn't allowed at the zoo?",
-     "optionsLang": "en",
+     "question": "*Šta se ne radi u zoološkom vrtu?*",
+     "optionsLang": "sr",
      "options": [
-      "Feeding the animals",
-      "Taking pictures",
-      "Bringing children"
+      "Ne sedi se",
+      "Životinje se ne hrane",
+      "Ne peva se"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *\"Životinje se ne hrane.\" Šteta, imam pola bureka.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What happened to the burek?",
-     "optionsLang": "en",
+     "question": "*Ko je uzeo burek?*",
+     "optionsLang": "sr",
      "options": [
-      "The lion ate it",
-      "Alberto threw it away",
-      "A monkey took it"
+      "Lav",
+      "Majmun",
+      "Una"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Ana: *Alberto, pazi! Ma ne… uzeo ga je!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kako se ovo koristi?",
-     "translation": "How do you use this?",
-     "options": [
-      "Pritisni se dugme i čekaj.",
-      "Kod kuće, pretpostavljam. Spavao sam.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Press the button and wait.",
+     "accepted": [
       "Pritisni dugme i čekaj."
      ],
-     "correct": 2
+     "distractors": [
+      "mlađa",
+      "kuhinja"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Je l' mogu ovde da pušim?",
-     "translation": "Can I smoke here?",
-     "options": [
-      "Pritisni dugme i čekaj.",
-      "Ne, ovde se ne puši ja.",
-      "Ne, ovde se ne puši."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Ne, ovde se ne puši.",
+     "translation": "No, there's no smoking here.",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -760,9 +757,9 @@
      "translation": "No parking here.",
      "answer": "pick",
      "options": [
-      "Ubaci sto dinara i pritisni dugme.",
       "Ovde se ne parkira.",
-      "Kad se kaže \"samo jednu kafu\", ostaje se tri sata."
+      "Kavez je prazan! Gde je lav?",
+      "Lav spava ceo dan."
      ]
     },
     {
@@ -785,8 +782,8 @@
       "You don't touch a snake!"
      ],
      "distractors": [
-      "entrance",
-      "sale"
+      "in",
+      "talk"
      ]
     },
     {
@@ -890,9 +887,9 @@
      "translation": "How do you say \"gurni\" in English?",
      "answer": "pick",
      "options": [
-      "Životinje se ne hrane.",
+      "Kako se to radi?",
       "Kako se kaže \"gurni\" na engleskom?",
-      "Vidiš li slona?"
+      "Pritisni dugme."
      ]
     },
     {
@@ -915,8 +912,8 @@
       "Sarma is cooked slowly, for three hours."
      ],
      "distractors": [
-      "where",
-      "i'm"
+      "after",
+      "burek"
      ]
     },
     {
@@ -1019,9 +1016,9 @@
      "translation": "One doesn't do that!",
      "answer": "pick",
      "options": [
-      "O tome se ne priča.",
-      "To se ne radi!",
-      "Prvo se pritisne dugme."
+      "Uputstva su na nemačkom.",
+      "Ne diraj to!",
+      "To se ne radi!"
      ]
     },
     {
@@ -1044,8 +1041,8 @@
       "We have dinner late here."
      ],
      "distractors": [
-      "drunk",
-      "you"
+      "shop",
+      "under"
      ]
     },
     {
@@ -1149,8 +1146,8 @@
      "translation": "This house is for sale.",
      "answer": "pick",
      "options": [
-      "Lav spava ceo dan.",
-      "U zoološkom vrtu ima i medveda.",
+      "Kanta je puna.",
+      "Ovde se ne puši.",
       "Ova kuća se prodaje."
      ]
     },
@@ -1174,8 +1171,8 @@
       "Eggs are bought at the market, not in the shop!"
      ],
      "distractors": [
-      "throw",
-      "recycled"
+      "insert",
+      "snake's"
      ]
     },
     {
@@ -1277,8 +1274,8 @@
      "translation": "You don't throw rubbish out of the window!",
      "answer": "pick",
      "options": [
-      "Ovde se ne puši.",
-      "Sarma se kuva polako, tri sata.",
+      "Kad se kaže \"samo jednu kafu\", ostaje se tri sata.",
+      "Zmija spava ispod kamena.",
       "Đubre se ne baca kroz prozor!"
      ]
     },
@@ -1302,8 +1299,8 @@
       "Plastic goes in this bin."
      ],
      "distractors": [
-      "can",
-      "isn't"
+      "best",
+      "whoever"
      ]
     },
     {
@@ -1405,9 +1402,9 @@
      "translation": "You're expected to try everything.",
      "answer": "pick",
      "options": [
-      "Očekuje se da probaš sve.",
-      "Životinje se ne hrane.",
-      "Ovde se ljubi tri puta."
+      "Zoološki vrt je otvoren do osam.",
+      "Ovde se ne puši.",
+      "Očekuje se da probaš sve."
      ]
     },
     {
@@ -1430,8 +1427,8 @@
       "When people say \"just one coffee\", they stay three hours."
      ],
      "distractors": [
-      "see",
-      "don't"
+      "snake",
+      "cooks"
      ]
     },
     {
@@ -1511,9 +1508,9 @@
      "translation": "Who's going to feed the cat?",
      "answer": "pick",
      "options": [
-      "Ko će hraniti mačku?",
-      "Una odlično parkira.",
-      "To se ne radi!"
+      "Kako se to radi?",
+      "Jaja se kupuju na pijaci, a ne u prodavnici!",
+      "Ko će hraniti mačku?"
      ]
     },
     {
@@ -1532,9 +1529,9 @@
      "translation": "Take the rubbish out, please.",
      "answer": "pick",
      "options": [
-      "Kaže se da slon ništa ne zaboravlja.",
-      "Na slavi se prvo jede žito.",
-      "Baci đubre, molim te."
+      "Baci đubre, molim te.",
+      "Ubaci dva evra.",
+      "Vrata: gurni ili povuci?"
      ]
     },
     {
@@ -1553,9 +1550,9 @@
      "translation": "The door: push or pull?",
      "answer": "pick",
      "options": [
-      "Kod nas se večera kasno.",
+      "To se ne radi!",
       "Vrata: gurni ili povuci?",
-      "Ubaci dva evra."
+      "Staklo se reciklira, a papir isto."
      ]
     },
     {
@@ -1574,8 +1571,8 @@
      "translation": "Plastic gets recycled here too.",
      "answer": "pick",
      "options": [
-      "Una odlično parkira.",
-      "Pravilo je jednostavno: ne baca se đubre.",
+      "Plastika ide u ovu kantu.",
+      "Ova kuća se prodaje.",
       "Ovde se reciklira i plastika."
      ]
     },
@@ -1595,9 +1592,9 @@
      "translation": "Insert a hundred dinars and press the button.",
      "answer": "pick",
      "options": [
+      "Pritisni dugme.",
       "Ubaci sto dinara i pritisni dugme.",
-      "Una odlično parkira.",
-      "Đubre se ne baca kroz prozor!"
+      "Zmija se ne dira!"
      ]
     },
     {
@@ -1638,8 +1635,8 @@
      "translation": "Snow is expected tomorrow.",
      "answer": "pick",
      "options": [
-      "U zoološkom vrtu ima i medveda.",
-      "U Italiji se kapućino ne pije posle ručka.",
+      "Kod nas je pravilo: ko kuva, ne pere sudove.",
+      "Jaja se kupuju na pijaci, a ne u prodavnici!",
       "Sutra se očekuje sneg."
      ]
     },
@@ -1659,8 +1656,8 @@
      "translation": "There's the elephant!",
      "answer": "pick",
      "options": [
-      "Gde se ovde može nešto popiti?",
-      "Životinje se ne hrane.",
+      "Ne, ovde se ne puši.",
+      "Staklo se reciklira, a papir isto.",
       "Eno slona!"
      ]
     },
@@ -1681,8 +1678,8 @@
      "answer": "pick",
      "options": [
       "Gde se ovde parkira?",
-      "Vrata: gurni ili povuci?",
-      "Plastika ide u ovu kantu."
+      "Povuci vrata, ne gurni ih!",
+      "Bojim se zmija."
      ]
     },
     {
@@ -1742,8 +1739,8 @@
       "The tiger sleeps all day."
      ],
      "distractors": [
-      "drink",
-      "that"
+      "snow",
+      "out"
      ]
     },
     {
@@ -1769,8 +1766,8 @@
       "The hippo is in the water."
      ],
      "distractors": [
-      "simple",
-      "well"
+      "us",
+      "push"
      ]
     },
     {
@@ -1796,8 +1793,8 @@
       "A camel can go a long time without water."
      ],
      "distractors": [
-      "turkish-style",
-      "who's"
+      "stay",
+      "in"
      ]
     },
     {
@@ -1928,8 +1925,8 @@
       "Penguins are my favourite."
      ],
      "distractors": [
-      "an",
-      "rock"
+      "insert",
+      "afraid"
      ]
     },
     {
@@ -1955,8 +1952,8 @@
       "A kangaroo jumps really far."
      ],
      "distractors": [
-      "eight",
-      "bin"
+      "pull",
+      "till"
      ]
     },
     {
@@ -1982,8 +1979,8 @@
       "A bat sleeps by day."
      ],
      "distractors": [
-      "burek",
-      "we"
+      "simple",
+      "times"
      ]
     },
     {
@@ -2106,8 +2103,8 @@
       "We saw a deer in the forest."
      ],
      "distractors": [
-      "talk",
-      "glass"
+      "burek",
+      "snow"
      ]
     },
     {
@@ -2133,8 +2130,8 @@
       "The squirrel is hiding food."
      ],
      "distractors": [
-      "rock",
-      "times"
+      "where",
+      "goes"
      ]
     },
     {
@@ -2239,8 +2236,8 @@
       "Are there sharks here?"
      ],
      "distractors": [
-      "the",
-      "you"
+      "house",
+      "can"
      ]
     },
     {
@@ -2266,8 +2263,8 @@
       "The whale is the biggest animal in the world."
      ],
      "distractors": [
-      "recycled",
-      "rule"
+      "dinars",
+      "you"
      ]
     },
     {
@@ -2293,8 +2290,8 @@
       "A crab goes sideways."
      ],
      "distractors": [
-      "best",
-      "cooks"
+      "sleeps",
+      "no"
      ]
     },
     {
@@ -2386,8 +2383,8 @@
       "What does the sign say?"
      ],
      "distractors": [
-      "who",
-      "an"
+      "lunch",
+      "asleep"
      ]
     },
     {
@@ -2413,8 +2410,8 @@
       "Dogs are allowed in here."
      ],
      "distractors": [
-      "german",
-      "floor"
+      "so",
+      "full"
      ]
     },
     {
@@ -2552,9 +2549,9 @@
      "translation": "The lion sleeps all day.",
      "answer": "pick",
      "options": [
-      "U Srbiji se ljubi tri puta.",
-      "Kod nas je pravilo: ko kuva, ne pere sudove.",
-      "Lav spava ceo dan."
+      "Ubaci dva evra.",
+      "Lav spava ceo dan.",
+      "To se ne radi!"
      ]
     },
     {
@@ -2581,9 +2578,9 @@
      "translation": "I'm afraid of snakes.",
      "answer": "pick",
      "options": [
-      "Bojim se zmija.",
-      "Kod nas je pravilo: ko kuva, ne pere sudove.",
-      "Baci đubre, molim te."
+      "Zoološki vrt je otvoren do osam.",
+      "Kanta je puna.",
+      "Bojim se zmija."
      ]
     },
     {
@@ -2602,9 +2599,9 @@
      "translation": "There are bears at the zoo too.",
      "answer": "pick",
      "options": [
-      "Kuća se prodaje.",
-      "Gde se ovde može nešto popiti?",
-      "U zoološkom vrtu ima i medveda."
+      "Eno slona!",
+      "U zoološkom vrtu ima i medveda.",
+      "Kuća se prodaje."
      ]
     },
     {
@@ -2623,9 +2620,9 @@
      "translation": "The zoo's open till eight.",
      "answer": "pick",
      "options": [
-      "Đubre se ne baca kroz prozor!",
-      "Ovde se prodaje najbolji burek.",
-      "Zoološki vrt je otvoren do osam."
+      "Ovde se ljubi tri puta.",
+      "Zoološki vrt je otvoren do osam.",
+      "Ne diraj to!"
      ]
     },
     {

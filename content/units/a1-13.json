@@ -466,42 +466,43 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Does Alberto have a sister?",
-     "optionsLang": "en",
+     "question": "*Ko je Luka?*",
+     "optionsLang": "sr",
      "options": [
-      "Yes, two sisters",
-      "Yes, one sister",
-      "No, only a brother"
+      "Unin brat",
+      "Lidijin brat",
+      "Albertov brat"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Zove se Luka. Vidite, ovo je slika.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Imaš li brata ili sestru?",
-     "translation": "Do you have a brother or a sister?",
-     "options": [
-      "Imam jedan brat.",
-      "Imam jednog brata.",
-      "Ima brata."
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imaš li brata ili sestru?",
+     "accepted": [
+      "Do you have a brother or a sister?"
      ],
-     "correct": 1
+     "distractors": [
+      "dad",
+      "together"
+     ]
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Kako se zove tvoj brat?",
-     "translation": "What's your brother's name?",
-     "options": [
-      "Zovem se Luka.",
-      "Ima Luka.",
-      "Zove se Luka."
+     "type": "fill",
+     "text": "___ se Luka.",
+     "translation": "His name is Luka.",
+     "accepted": [
+      "Zove"
      ],
-     "correct": 2
+     "options": [
+      "Zove",
+      "Zovem"
+     ]
     },
     {
      "id": "e5",
@@ -511,9 +512,9 @@
      "translation": "I have one brother. I don't have a sister.",
      "answer": "pick",
      "options": [
-      "Nemamo decu.",
-      "Moj deda je iz Srbije? Ne, iz Italije.",
-      "Imam jednog brata. Nemam sestru."
+      "Lidijina ćerka je Tara.",
+      "Imam jednog brata. Nemam sestru.",
+      "Una ima babu? Ima."
      ]
     },
     {
@@ -593,14 +594,15 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What pet do Una's parents have?",
-     "optionsLang": "en",
+     "question": "*Ko ima mačku?*",
+     "optionsLang": "sr",
      "options": [
-      "A cat",
-      "Nothing",
-      "A dog"
+      "Tara i Marko",
+      "Vesna",
+      "Nenad i Lidija"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Lidija: *Imate mačku? I mi imamo mačku!*"
     },
     {
      "id": "e3",
@@ -623,9 +625,9 @@
      "translation": "These are my parents, mum and dad.",
      "answer": "pick",
      "options": [
-      "Ovo su moji roditelji, mama i tata.",
-      "Ovo je moja baba.",
-      "Moj brat živi u Italiji."
+      "Una ima sestru, Taru.",
+      "Pas je mali.",
+      "Ovo su moji roditelji, mama i tata."
      ]
     },
     {
@@ -638,8 +640,8 @@
       "That's my grandma. And my cat!"
      ],
      "distractors": [
-      "daughter",
-      "parents"
+      "dog",
+      "town"
      ]
     },
     {
@@ -707,9 +709,9 @@
      "translation": "These are my parents.",
      "answer": "pick",
      "options": [
-      "Moja mačka je mala.",
-      "Imam jedan telefon.",
-      "Ovo su moji roditelji."
+      "Ovo su moji roditelji.",
+      "Luka je moj brat.",
+      "Nemam ni psa ni mačku."
      ]
     },
     {
@@ -732,8 +734,8 @@
       "My father is a doctor."
      ],
      "distractors": [
-      "and",
-      "where"
+      "aunt",
+      "serbia"
      ]
     },
     {
@@ -864,9 +866,9 @@
      "translation": "My brother lives in Italy.",
      "answer": "pick",
      "options": [
-      "Moj brat živi u Italiji.",
-      "Rođaka i tetka žive zajedno.",
-      "Vidite, ovo je moj brat."
+      "Moji roditelji žive u Italiji.",
+      "Ovo je moja mama.",
+      "Moj brat živi u Italiji."
      ]
     },
     {
@@ -889,8 +891,8 @@
       "I don't have a brother or a sister."
      ],
      "distractors": [
-      "town",
-      "that's"
+      "son",
+      "where's"
      ]
     },
     {
@@ -998,9 +1000,9 @@
      "translation": "Do you have children?",
      "answer": "pick",
      "options": [
-      "Moja tetka je nastavnica.",
-      "Nemamo decu.",
-      "Imate li decu?"
+      "Lidijina ćerka je Tara.",
+      "Imate li decu?",
+      "Imaju psa."
      ]
     },
     {
@@ -1023,8 +1025,8 @@
       "You don't have a dog?"
      ],
      "distractors": [
-      "belgrade",
-      "sister"
+      "sister",
+      "italy"
      ]
     },
     {
@@ -1111,8 +1113,8 @@
      "answer": "pick",
      "options": [
       "Baka i deda žive na selu.",
-      "Moj brat živi u Italiji.",
-      "Moja mačka je mala."
+      "Moja mačka je mala.",
+      "Nemam brata ni sestru."
      ]
     },
     {
@@ -1149,8 +1151,8 @@
       "The neighbour has a dog."
      ],
      "distractors": [
-      "aunt",
-      "cat"
+      "daughter",
+      "family"
      ]
     },
     {
@@ -1264,9 +1266,9 @@
      "translation": "My aunt is a teacher.",
      "answer": "pick",
      "options": [
-      "Ovo su moji roditelji, mama i tata.",
-      "Nemam sestru.",
-      "Moja tetka je nastavnica."
+      "Moja tetka je nastavnica.",
+      "Imaju sina i ćerku.",
+      "Imam jednog brata. Nemam sestru."
      ]
     },
     {
@@ -1289,8 +1291,8 @@
       "My cousin is a student."
      ],
      "distractors": [
-      "don't",
-      "home"
+      "and",
+      "the"
      ]
     },
     {
@@ -1398,9 +1400,9 @@
      "translation": "They have a dog and a cat.",
      "answer": "pick",
      "options": [
-      "Imaju psa i mačku.",
-      "Nemaš psa?",
-      "Imamo mačku, nemamo psa."
+      "Nemam ni brata ni sestru.",
+      "Moj sin? Nemam sina.",
+      "Imaju psa i mačku."
      ]
     },
     {
@@ -1431,8 +1433,8 @@
       "The children are at home."
      ],
      "distractors": [
-      "have",
-      "look"
+      "speaks",
+      "phone"
      ]
     },
     {
@@ -1498,8 +1500,8 @@
      "answer": "pick",
      "options": [
       "Moj sin? Nemam sina.",
-      "Imam jednu sestru i jednog brata.",
-      "Gde je pas?"
+      "Imaju sina i ćerku.",
+      "Nemamo psa."
      ]
     },
     {
@@ -1552,8 +1554,8 @@
       "The cousin and the aunt live together."
      ],
      "distractors": [
-      "working",
-      "at"
+      "brother",
+      "belgrade"
      ]
     },
     {
@@ -1574,9 +1576,9 @@
      "translation": "Look, that's a cat!",
      "answer": "pick",
      "options": [
-      "Moja majka je iz Italije.",
       "Vidite, to je mačka!",
-      "Imaju psa."
+      "Moja majka je iz Italije.",
+      "Baba živi u gradu? Ne, na selu."
      ]
     },
     {
@@ -1613,9 +1615,9 @@
      "translation": "Where are your parents?",
      "answer": "pick",
      "options": [
-      "Imam jednu sestru i jednog brata.",
-      "Moj ujak živi u Beogradu.",
-      "Gde su tvoji roditelji?"
+      "Moja tetka je nastavnica.",
+      "Gde su tvoji roditelji?",
+      "Deda govori italijanski."
      ]
     },
     {
@@ -1660,8 +1662,8 @@
       "Do you have a grandma?"
      ],
      "distractors": [
-      "home",
-      "speaks"
+      "teacher",
+      "luka"
      ]
     },
     {
@@ -1672,9 +1674,9 @@
      "translation": "Does Una have a grandma? She does.",
      "answer": "pick",
      "options": [
-      "Moja mačka je mala.",
       "Una ima babu? Ima.",
-      "Una ima babu na selu."
+      "Imaju psa.",
+      "Vidite, to je mačka!"
      ]
     },
     {
@@ -1694,6 +1696,20 @@
      "accepted": [
       "I have neither a brother nor a sister",
       "I don't have a brother or a sister"
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have a flat in the centre.",
+     "accepted": [
+      "Imam jedan stan u centru."
+     ],
+     "distractors": [
+      "tačno",
+      "tata"
      ]
     }
    ]
@@ -1737,8 +1753,8 @@
       "This is my husband."
      ],
      "distractors": [
-      "sister",
-      "have"
+      "family",
+      "where's"
      ]
     },
     {
@@ -1765,8 +1781,8 @@
       "My aunt lives in the countryside."
      ],
      "distractors": [
-      "at",
-      "children"
+      "name",
+      "son"
      ]
     },
     {
@@ -1867,8 +1883,8 @@
       "My nephew is a student."
      ],
      "distractors": [
-      "italy",
-      "look"
+      "luka",
+      "italian"
      ]
     },
     {
@@ -1894,8 +1910,8 @@
       "Do you have a nephew?"
      ],
      "distractors": [
-      "and",
-      "programmer"
+      "working",
+      "doctor"
      ]
     },
     {
@@ -2051,16 +2067,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Imaš li brata?",
-     "translation": "Do you have a brother?",
-     "options": [
-      "Imam brat.",
-      "Imam, zove se Luka.",
-      "Ima brata."
-     ],
-     "correct": 1
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "I do, his name is Luka.",
+     "accepted": [
+      "Imam, zove se Luka."
+     ]
     },
     {
      "id": "e3",
@@ -2113,9 +2125,9 @@
      "translation": "Luka is my brother.",
      "answer": "pick",
      "options": [
-      "Gde je pas?",
-      "Komšija ima psa.",
-      "Luka je moj brat."
+      "Luka je moj brat.",
+      "Rođaka i tetka žive zajedno.",
+      "Imam jednog brata. Nemam sestru."
      ]
     },
     {

@@ -107,6 +107,14 @@
   "vikendom": {
    "en": "at weekends"
   },
+  "prirodu": {
+   "en": "nature (as object)",
+   "vocab": "priroda"
+  },
+  "kafiće": {
+   "en": "cafés (as object)",
+   "vocab": "kafic"
+  },
   "gradski": {
    "en": "city (adj), urban",
    "vocab": "gradski"
@@ -395,68 +403,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why couldn't Tara live in the village?",
-     "optionsLang": "en",
+     "question": "*Zašto Tara ne bi mogla da živi na selu?*",
+     "optionsLang": "sr",
      "options": [
-      "It's too expensive",
-      "It's too noisy",
-      "There's nothing there"
+      "Skupo je",
+      "Nema ničega",
+      "Bučno je"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Tara: *Mana je što nema ničega. Do bolnice ima sat vremena!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Duda like about the village?",
-     "optionsLang": "en",
+     "question": "*Šta Duda voli na selu?*",
+     "optionsLang": "sr",
      "options": [
-      "The new cinema and the cafés",
-      "Peace, nature and clean air",
-      "The traffic, because it's livelier"
+      "Mir, prirodu i čist vazduh",
+      "Kafiće i bioskop",
+      "Gužvu"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Baba Duda: *A zašto, dete? Ovde ima mira, ima prirode, vazduh je čist!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What's Alberto's verdict?",
-     "optionsLang": "en",
+     "question": "*Šta bi Alberto izabrao?*",
+     "optionsLang": "sr",
      "options": [
-      "The city, but the country at weekends",
-      "He doesn't answer, he changes the subject",
-      "The village, always and in every season"
+      "Samo selo",
+      "Grad, a vikendom selo",
+      "Selo, a vikendom grad"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Sve u svemu, ipak bih izabrao grad. Ali vikendom selo!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Šta bi ti izabrao?",
-     "translation": "What would you choose?",
-     "options": [
-      "Ipak bih izabrao grad.",
-      "Grad, izabrala.",
-      "Ipak bi izabrao grad."
+     "type": "fill",
+     "text": "Ipak ___ izabrao grad.",
+     "translation": "I'd still choose the city.",
+     "accepted": [
+      "bih"
      ],
-     "correct": 0
+     "options": [
+      "bi",
+      "bih"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Je l' lepo ovde, sine?",
-     "translation": "Is it nice here, dear?",
-     "options": [
-      "Jeste, vazduh je čista i ima mira.",
-      "Jeste, vazduh je čist i ima mira.",
-      "Bilo je kasno, i sedeli smo u kafiću."
+     "type": "fill",
+     "text": "Jeste, vazduh je ___ i ima mira.",
+     "translation": "Yes, the air is clean and there's peace.",
+     "accepted": [
+      "čist"
      ],
-     "correct": 1
+     "options": [
+      "čist",
+      "čista"
+     ]
     },
     {
      "id": "e7",

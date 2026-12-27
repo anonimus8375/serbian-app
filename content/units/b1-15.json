@@ -336,68 +336,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why is Alberto at the office?",
-     "optionsLang": "en",
+     "question": "*Zašto je Alberto došao?*",
+     "optionsLang": "sr",
      "options": [
-      "To get a driving licence",
-      "To pay a fine",
-      "To renew his residence permit"
+      "Zbog produženja boravka",
+      "Zbog nove vozačke",
+      "Zbog kazne"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Dobar dan. Izvinite što smetam. Došao sam zbog produženja boravka.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's missing?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto nema?*",
+     "optionsLang": "sr",
      "options": [
-      "His signature on the form",
-      "A photo for the card",
-      "A copy of his passport"
+      "Kopiju pasoša",
+      "Formular",
+      "Pasoš"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Službenica: *Treba. Imate li je?*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "When will he come back?",
-     "optionsLang": "en",
+     "question": "*Kad Alberto treba da dođe?*",
+     "optionsLang": "sr",
      "options": [
-      "Never, he gives up",
-      "Next week, to counter five",
-      "Tomorrow, to counter three"
+      "Sutra, na šalter tri",
+      "Sledeće nedelje",
+      "Sutra, na šalter pet"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Službenica: *Nije problem. Dođite sutra, na šalter tri.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "sluzbenica",
-     "line": "Pasoš i formular, molim.",
-     "translation": "Passport and form, please.",
-     "options": [
-      "Izvoli. Objasni mi formular.",
-      "Izvolite. Da li biste mogli da mi objasnite formular?",
-      "Izgubio sam se, ali Marko me je vodio."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Here you are. Could you explain the form to me?",
+     "accepted": [
+      "Izvolite. Da li biste mogli da mi objasnite formular?"
      ],
-     "correct": 1
+     "distractors": [
+      "stanica",
+      "čuvaj"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "sluzbenica",
-     "line": "Imate li kopiju pasoša?",
-     "translation": "Have you got a copy of your passport?",
-     "options": [
-      "Da budemo svi zdravi.",
-      "Nažalost, nemam. Doneću je sutra.",
-      "Nažalost, imam. Doneću je juče."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Unfortunately, I don't have it. I'll bring it tomorrow.",
+     "accepted": [
+      "Nažalost, nemam. Doneću je sutra."
      ],
-     "correct": 1
+     "distractors": [
+      "trećoj",
+      "pomogneš"
+     ]
     },
     {
      "id": "e7",
@@ -465,9 +468,9 @@
      "translation": "Could you speak more slowly?",
      "answer": "pick",
      "options": [
-      "Da li biste mogli da govorite sporije?",
-      "Moj boravak važi još mesec dana.",
-      "Fali mi jedna kopija."
+      "Ako nije problem.",
+      "Ko je na redu?",
+      "Da li biste mogli da govorite sporije?"
      ]
     },
     {
@@ -490,8 +493,8 @@
       "Could you explain to me?"
      ],
      "distractors": [
-      "passport",
-      "understand"
+      "copy",
+      "do"
      ]
     },
     {
@@ -589,9 +592,9 @@
      "translation": "If it's no trouble, I'll bring it tomorrow.",
      "answer": "pick",
      "options": [
-      "Da li bi ti smetalo da pozovem i Jelenu?",
-      "Žao mi je, nažalost ne stižem.",
-      "Ako nije problem, doneću to sutra."
+      "Da li biste mogli da mi napišete recept?",
+      "Ako nije problem, doneću to sutra.",
+      "Treba mi kopija pasoša i jedna fotografija."
      ]
     },
     {
@@ -614,7 +617,7 @@
       "I don't want to bother you, but I have a question."
      ],
      "distractors": [
-      "won't",
+      "friday",
       "open"
      ]
     },
@@ -713,9 +716,9 @@
      "translation": "I need a copy of the passport and one photo.",
      "answer": "pick",
      "options": [
-      "Dobar dan, doktore.",
-      "Bio bih Vam zahvalan.",
-      "Treba mi kopija pasoša i jedna fotografija."
+      "Da li bi ti smetalo da sednem ovde?",
+      "Treba mi kopija pasoša i jedna fotografija.",
+      "Moj potpis je ružan."
      ]
     },
     {
@@ -738,7 +741,7 @@
       "Which counter? Counter three."
      ],
      "distractors": [
-      "to",
+      "i",
       "nice"
      ]
     },
@@ -837,9 +840,9 @@
      "translation": "I'd be grateful if you explained what to do.",
      "answer": "pick",
      "options": [
-      "Moj potpis je ružan.",
       "Bio bih Vam zahvalan ako mi objasnite šta da radim.",
-      "Bio bih Vam zahvalan."
+      "Hvala, doktore, zaista ste ljubazni.",
+      "Doktore, da li bi bilo moguće da dođem sutra?"
      ]
     },
     {
@@ -862,8 +865,8 @@
       "Could you write that down for me?"
      ],
      "distractors": [
-      "won't",
-      "want"
+      "friday",
+      "grateful"
      ]
     },
     {
@@ -961,8 +964,8 @@
      "translation": "Would you mind if I sat here?",
      "answer": "pick",
      "options": [
-      "Izvinite što smetam.",
-      "Ako nije problem, doneću to sutra.",
+      "Izvinite što smetam tako kasno.",
+      "Dugo čekate?",
       "Da li bi ti smetalo da sednem ovde?"
      ]
     },
@@ -987,7 +990,7 @@
      ],
      "distractors": [
       "got",
-      "a"
+      "it's"
      ]
     },
     {
@@ -1084,9 +1087,9 @@
      "translation": "Thanks, but I'd rather not.",
      "answer": "pick",
      "options": [
-      "Hvala, ali ne bih.",
-      "Nenade, da li biste mi pomogli sa autom?",
-      "Da li biste mogli da ponovite?"
+      "Treba mi kopija pasoša i jedna fotografija.",
+      "Popunio je formular na šalteru.",
+      "Hvala, ali ne bih."
      ]
     },
     {
@@ -1109,7 +1112,7 @@
       "Unfortunately I can't tomorrow, but I can on Friday."
      ],
      "distractors": [
-      "thank",
+      "down",
       "open"
      ]
     },
@@ -1185,9 +1188,9 @@
      "translation": "My signature's ugly.",
      "answer": "pick",
      "options": [
-      "Nažalost, sutra ne mogu, ali u petak mogu.",
       "Moj potpis je ružan.",
-      "Ručamo kod Uninih u nedelju."
+      "Da li biste mogli da mi objasnite?",
+      "Ne, nema problema!"
      ]
     },
     {
@@ -1206,9 +1209,9 @@
      "translation": "There's a big queue at the counter.",
      "answer": "pick",
      "options": [
-      "Nažalost, ne mogu.",
+      "Potpišite i ovde, molim Vas.",
       "Na šalteru je velika gužva.",
-      "Ako nije problem, ja bih platio karticom."
+      "Treba mi nova fotografija za boravak."
      ]
     },
     {
@@ -1227,9 +1230,9 @@
      "translation": "Who's next?",
      "answer": "pick",
      "options": [
-      "Popunio sam formular.",
       "Ko je sledeći na redu?",
-      "Popunite formular, molim Vas."
+      "Popunite formular.",
+      "Popunio je formular na šalteru."
      ]
     },
     {
@@ -1248,8 +1251,8 @@
      "translation": "I need a new photo for the permit.",
      "answer": "pick",
      "options": [
-      "Da li biste mogli da mi napišete recept?",
-      "Moj boravak važi još mesec dana.",
+      "Da li biste mogli da govorite sporije?",
+      "Nažalost, šalter danas ne radi.",
       "Treba mi nova fotografija za boravak."
      ]
     },
@@ -1269,9 +1272,9 @@
      "translation": "I've got a new photo.",
      "answer": "pick",
      "options": [
-      "Da li bi ti smetalo da pozovem i Jelenu?",
-      "Imam novu fotografiju.",
-      "Ko je sledeći na redu?"
+      "Popunio je formular na šalteru.",
+      "Nažalost, šalter danas ne radi.",
+      "Imam novu fotografiju."
      ]
     },
     {
@@ -1298,9 +1301,9 @@
      "translation": "I really don't know.",
      "answer": "pick",
      "options": [
+      "Da li biste mogli da mi napišete recept?",
       "Zaista ne znam.",
-      "Imate li kopiju pasoša?",
-      "Fali Vam potpis."
+      "Izvinite što smetam."
      ]
     },
     {
@@ -1319,9 +1322,9 @@
      "translation": "He answered politely.",
      "answer": "pick",
      "options": [
+      "Ko je na redu?",
       "Odgovorio je ljubazno.",
-      "Ako nije problem, doneću to sutra.",
-      "Da li biste mogli da ponovite?"
+      "Da li biste mogli da mi pomognete?"
      ]
     },
     {
@@ -1340,9 +1343,9 @@
      "translation": "Sorry to bother you so late.",
      "answer": "pick",
      "options": [
-      "Hvala, doktore, zaista ste ljubazni.",
-      "Izvinite što smetam tako kasno.",
-      "Da li bi ti smetalo da sednem ovde?"
+      "Ovde sam zbog produženja boravka.",
+      "Hvala, ali ne bih.",
+      "Izvinite što smetam tako kasno."
      ]
     },
     {
@@ -1362,8 +1365,8 @@
      "answer": "pick",
      "options": [
       "Dugo čekate?",
-      "Ne, nema problema.",
-      "Da li biste mogli da ponovite?"
+      "Potpišite i ovde, molim Vas.",
+      "Žao mi je, nažalost ne stižem."
      ]
     },
     {
@@ -1382,9 +1385,9 @@
      "translation": "I'm here to renew my permit.",
      "answer": "pick",
      "options": [
-      "Nažalost, ne mogu.",
-      "Potpišite ovde.",
-      "Ovde sam zbog produženja boravka."
+      "Ovde sam zbog produženja boravka.",
+      "Nažalost, sutra ne mogu, ali u petak mogu.",
+      "Ručamo kod Uninih u nedelju."
      ]
     },
     {
@@ -1411,8 +1414,8 @@
      "translation": "A new photo is needed too.",
      "answer": "pick",
      "options": [
-      "Da li bi Vam smetalo da otvorim prozor?",
-      "Objasnite mi, molim Vas.",
+      "Bez boravka ne mogu da radim.",
+      "Dobar dan, doktore.",
       "Treba i jedna nova fotografija."
      ]
     },
@@ -1432,9 +1435,9 @@
      "translation": "We're having lunch at Una's parents' on Sunday.",
      "answer": "pick",
      "options": [
-      "Izvinite što smetam tako kasno.",
       "Ručamo kod Uninih u nedelju.",
-      "Treba mi kopija pasoša i jedna fotografija."
+      "Da li bi ti smetalo da sednem ovde?",
+      "Moj boravak važi još mesec dana."
      ]
     },
     {
@@ -1453,9 +1456,9 @@
      "translation": "Pay at counter two.",
      "answer": "pick",
      "options": [
-      "Objasnite mi, molim Vas.",
-      "Ne bih da smetam, ali imam jedno pitanje.",
-      "Platite na šalteru dva."
+      "Da li bi ti smetalo da pozovem i Jelenu?",
+      "Platite na šalteru dva.",
+      "Popunio je formular na šalteru."
      ]
     },
     {
@@ -1474,8 +1477,8 @@
      "translation": "Your address is missing.",
      "answer": "pick",
      "options": [
-      "Izvinite što smetam.",
-      "Gde je potpis? Fali potpis.",
+      "Ne bih da smetam, ali imam jedno pitanje.",
+      "Ako Vam ne smeta, ja bih išao.",
       "Fali Vam adresa."
      ]
     },
@@ -1485,6 +1488,14 @@
      "type": "listen",
      "text": "Dobar dan, doktore.",
      "translation": "Good morning, doctor.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Popunio je formular na šalteru.",
+     "translation": "He filled in the form at the counter.",
      "answer": "type"
     }
    ]
@@ -1528,7 +1539,7 @@
       "Your son is very polite."
      ],
      "distractors": [
-      "not",
+      "rather",
       "open"
      ]
     },
@@ -1555,8 +1566,8 @@
       "Thank you for your kindness."
      ],
      "distractors": [
-      "another",
-      "don't"
+      "maybe",
+      "be"
      ]
     },
     {
@@ -1657,8 +1668,8 @@
       "Turn the music up!"
      ],
      "distractors": [
-      "big",
-      "rather"
+      "there's",
+      "thanks"
      ]
     },
     {
@@ -1684,8 +1695,8 @@
       "Sorry for the disturbance."
      ],
      "distractors": [
-      "fill",
-      "i'll"
+      "a",
+      "please"
      ]
     },
     {
@@ -1845,16 +1856,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Da li bi ti smetalo da Nenad sedi pored tebe?",
-     "translation": "Would you mind Nenad sitting next to you?",
-     "options": [
-      "Ne, nema problema!",
-      "Da, nema problema!",
-      "Stare prijatelje."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "No, no problem.",
+     "accepted": [
+      "Ne, nema problema!"
      ],
-     "correct": 0
+     "distractors": [
+      "putovao",
+      "uključi"
+     ]
     },
     {
      "id": "e3",
@@ -1907,9 +1918,9 @@
      "translation": "Excuse me, where's the counter for residence permits?",
      "answer": "pick",
      "options": [
-      "Ako Vam ne smeta, ja bih išao.",
-      "Bio bih Vam zahvalan.",
-      "Izvinite, gde je šalter za boravak?"
+      "Popunite ovaj formular do kraja.",
+      "Izvinite, gde je šalter za boravak?",
+      "Ne, nema problema."
      ]
     },
     {
@@ -1928,9 +1939,9 @@
      "translation": "Fill this form in completely.",
      "answer": "pick",
      "options": [
-      "Odgovorio je ljubazno.",
-      "Popunite formular, molim Vas.",
-      "Popunite ovaj formular do kraja."
+      "Doktore, da li bi bilo moguće da dođem sutra?",
+      "Popunite ovaj formular do kraja.",
+      "Nažalost, šalter danas ne radi."
      ]
     },
     {

@@ -469,55 +469,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What do they buy?",
-     "optionsLang": "en",
+     "question": "*Šta hoće Alberto i Una?*",
+     "optionsLang": "sr",
      "options": [
-      "Potatoes, cheese and eggs",
-      "Only tomatoes, for a salad",
-      "Tomatoes, peppers and strawberries"
+      "Krompir i jaja",
+      "Samo paradajz",
+      "Paradajz, paprike i jagode"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Odlično je. Dajte mi kilo paradajza i pola kile paprike.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where are the tomatoes from?",
-     "optionsLang": "en",
+     "question": "*Odakle je paradajz?*",
+     "optionsLang": "sr",
      "options": [
-      "From the village",
-      "From the shop",
-      "From Italy"
+      "Iz Nemačke",
+      "Iz sela",
+      "Iz Italije"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Prodavačica: *Domaće, iz sela! Probajte!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Još nešto?",
-     "translation": "Anything else?",
-     "options": [
-      "Jagode kilo.",
-      "Kilo jagoda, molim.",
-      "Kilo jagode, molim."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "A kilo of strawberries, please.",
+     "accepted": [
+      "Kilo jagoda, molim."
      ],
-     "correct": 1
+     "distractors": [
+      "mama",
+      "čaj"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "you",
-     "line": "Je l' domaće?",
-     "translation": "Is it local?",
-     "options": [
-      "Je l' je.",
-      "Domaće, u selo.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Local, from the village!",
+     "accepted": [
       "Domaće, iz sela!"
      ],
-     "correct": 2
+     "distractors": [
+      "zatvori",
+      "kod"
+     ]
     },
     {
      "id": "e6",
@@ -552,10 +554,6 @@
       [
        "litar",
        "litre"
-      ],
-      [
-       "komad",
-       "piece"
       ]
      ]
     }
@@ -599,8 +597,8 @@
      "answer": "pick",
      "options": [
       "Litar mleka, molim Vas.",
-      "Jagode su domaće?",
-      "Pola kile sira."
+      "Može malo jeftinije?",
+      "Ima još piva?"
      ]
     },
     {
@@ -653,8 +651,8 @@
       "Do you have any cheese?"
      ],
      "distractors": [
-      "is",
-      "potatoes"
+      "little",
+      "slice"
      ]
     },
     {
@@ -741,9 +739,9 @@
      "translation": "Two kilos of potatoes.",
      "answer": "pick",
      "options": [
-      "Flaša vode, molim.",
-      "Imamo kilo grožđa.",
-      "Dva kila krompira."
+      "Dva kila krompira.",
+      "Paradajz je svež?",
+      "Ima još piva?"
      ]
     },
     {
@@ -766,8 +764,8 @@
       "A kilo of strawberries is expensive."
      ],
      "distractors": [
-      "you",
-      "lots"
+      "milk",
+      "peppers"
      ]
     },
     {
@@ -864,8 +862,8 @@
      "translation": "There's no milk in the fridge.",
      "answer": "pick",
      "options": [
-      "Pola kile paradajza.",
       "Nema mleka u frižideru.",
+      "Jagode su domaće?",
       "Malo vina? Može!"
      ]
     },
@@ -889,8 +887,8 @@
       "There are lots of grapes now."
      ],
      "distractors": [
-      "bit",
-      "is"
+      "dinars",
+      "tomatoes"
      ]
     },
     {
@@ -987,8 +985,8 @@
      "translation": "A piece of bread?",
      "answer": "pick",
      "options": [
-      "Flaša vode, molim.",
-      "Na pijaci je sve sveže.",
+      "Jedan komad sira, molim.",
+      "Nema mleka u frižideru.",
       "Parče hleba?"
      ]
     },
@@ -1012,8 +1010,8 @@
       "One piece of cheese, please."
      ],
      "distractors": [
-      "eight",
-      "today"
+      "lots",
+      "bottle"
      ]
     },
     {
@@ -1096,9 +1094,9 @@
      "translation": "Are the tomatoes fresh?",
      "answer": "pick",
      "options": [
-      "Dajte mi kilo krompira.",
-      "Dve flaše piva, molim.",
-      "Paradajz je svež?"
+      "Jedan komad sira, molim.",
+      "Paradajz je svež?",
+      "Litar mleka, molim Vas."
      ]
     },
     {
@@ -1135,8 +1133,8 @@
       "The cheese is homemade, from the village."
      ],
      "distractors": [
-      "there's",
-      "to"
+      "more",
+      "expensive"
      ]
     },
     {
@@ -1224,9 +1222,9 @@
      "translation": "It's expensive! Can it be cheaper?",
      "answer": "pick",
      "options": [
-      "Pola kile sira.",
-      "Skupo je! Može jeftinije?",
-      "Sir je domaći, iz sela."
+      "Malo vina? Može!",
+      "Litar mleka, molim Vas.",
+      "Skupo je! Može jeftinije?"
      ]
     },
     {
@@ -1263,8 +1261,8 @@
       "Watermelon is cheap in summer."
      ],
      "distractors": [
-      "water",
-      "saturdays"
+      "saturdays",
+      "lots"
      ]
     },
     {
@@ -1308,6 +1306,20 @@
        "strawberries"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koliko košta grožđe?",
+     "accepted": [
+      "How much are the grapes?"
+     ],
+     "distractors": [
+      "water",
+      "it"
+     ]
     }
    ]
   },
@@ -1325,9 +1337,9 @@
      "translation": "Three bottles of beer and a little coffee.",
      "answer": "pick",
      "options": [
-      "Pola kile sira.",
-      "Tri flaše piva i malo kafe.",
-      "Imamo kilo grožđa."
+      "Hoćeš malo vode?",
+      "Skupo je! Može jeftinije?",
+      "Tri flaše piva i malo kafe."
      ]
     },
     {
@@ -1346,9 +1358,9 @@
      "translation": "Is there any more beer?",
      "answer": "pick",
      "options": [
-      "Dajte mi pola kile sira.",
-      "Sveže, domaće, iz sela!",
-      "Ima još piva?"
+      "Ima još piva?",
+      "Dve flaše vina!",
+      "Malo sira i malo hleba."
      ]
     },
     {
@@ -1367,9 +1379,9 @@
      "translation": "Another slice of cake?",
      "answer": "pick",
      "options": [
-      "Može malo jeftinije?",
-      "Još jedno parče torte?",
-      "Lubenica je dva kila? Ne, pet!"
+      "Dajte mi kilo krompira.",
+      "Lubenica je jeftina, a jagode nisu.",
+      "Još jedno parče torte?"
      ]
     },
     {
@@ -1381,8 +1393,8 @@
      "answer": "pick",
      "options": [
       "Hleb je domaći?",
-      "Malo vina? Može!",
-      "Paradajz je svež?"
+      "Imamo mnogo sira.",
+      "Imate li svež sir?"
      ]
     },
     {
@@ -1402,8 +1414,8 @@
      "answer": "pick",
      "options": [
       "Parče torte i malo kafe?",
-      "Paprike su jeftinije danas.",
-      "Može malo jeftinije?"
+      "Dajte mi pola kile sira.",
+      "Lubenica je jeftina leti."
      ]
     },
     {
@@ -1422,9 +1434,9 @@
      "translation": "The cheese is from the village.",
      "answer": "pick",
      "options": [
-      "Jagode su domaće?",
-      "Litar mleka i flaša vode.",
-      "Sir je iz sela."
+      "Sir je iz sela.",
+      "Parče torte i malo kafe?",
+      "Sir je domaći, iz sela."
      ]
     },
     {
@@ -1443,9 +1455,9 @@
      "translation": "Peppers are cheaper today.",
      "answer": "pick",
      "options": [
-      "Imamo kilo grožđa.",
-      "Paprike su jeftinije danas.",
-      "Dajte mi kilo krompira."
+      "Litar mleka, molim Vas.",
+      "Parče hleba?",
+      "Paprike su jeftinije danas."
      ]
     },
     {
@@ -1464,9 +1476,9 @@
      "translation": "Are the grapes local?",
      "answer": "pick",
      "options": [
-      "Grožđe je domaće?",
-      "Dajte mi kilo krompira.",
-      "Dva kila krompira, molim."
+      "Može parče torte?",
+      "Parče hleba?",
+      "Grožđe je domaće?"
      ]
     },
     {
@@ -1526,8 +1538,8 @@
       "A kilo of courgettes, please."
      ],
      "distractors": [
-      "piece",
-      "here"
+      "expensive",
+      "bread"
      ]
     },
     {
@@ -1553,8 +1565,8 @@
       "Children don't like broccoli."
      ],
      "distractors": [
-      "milk",
-      "but"
+      "bottles",
+      "ok"
      ]
     },
     {
@@ -1580,8 +1592,8 @@
       "The lettuce is really fresh."
      ],
      "distractors": [
-      "cake",
-      "strawberries"
+      "grapes",
+      "and"
      ]
     },
     {
@@ -1712,8 +1724,8 @@
       "Today we're having peas for lunch."
      ],
      "distractors": [
-      "litre",
-      "tomatoes"
+      "little",
+      "please"
      ]
     },
     {
@@ -1739,8 +1751,8 @@
       "Radishes are a bit hot."
      ],
      "distractors": [
-      "everything",
-      "do"
+      "slice",
+      "there"
      ]
     },
     {
@@ -1766,8 +1778,8 @@
       "Do you have aubergine?"
      ],
      "distractors": [
-      "potatoes",
-      "saturdays"
+      "saturdays",
+      "cheese"
      ]
     },
     {
@@ -1894,8 +1906,8 @@
       "Soup without celery isn't soup."
      ],
      "distractors": [
-      "little",
-      "peppers"
+      "fridge",
+      "any"
      ]
     },
     {
@@ -1921,8 +1933,8 @@
       "The seller is from the village."
      ],
      "distractors": [
-      "kilo",
-      "sure"
+      "bottle",
+      "kilo"
      ]
     },
     {
@@ -1948,8 +1960,8 @@
       "Tomato, cheese and dill."
      ],
      "distractors": [
-      "no",
-      "village"
+      "from",
+      "is"
      ]
     },
     {
@@ -2045,8 +2057,8 @@
       "Quince isn't sweet."
      ],
      "distractors": [
-      "five",
-      "ok"
+      "more",
+      "for"
      ]
     },
     {
@@ -2072,7 +2084,7 @@
       "The blackberries are from the village."
      ],
      "distractors": [
-      "two",
+      "grapes",
       "can"
      ]
     },
@@ -2178,8 +2190,8 @@
       "The sour cherry cake is excellent."
      ],
      "distractors": [
-      "cheap",
-      "fridge"
+      "slice",
+      "saturdays"
      ]
     },
     {
@@ -2205,8 +2217,8 @@
       "I want orange juice."
      ],
      "distractors": [
-      "is",
-      "excellent"
+      "for",
+      "here"
      ]
     },
     {
@@ -2232,8 +2244,8 @@
       "Pineapple is too expensive."
      ],
      "distractors": [
-      "saturdays",
-      "bottle"
+      "beer",
+      "are"
      ]
     },
     {
@@ -2388,16 +2400,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta treba da kupimo?",
-     "translation": "What do we need to buy?",
-     "options": [
-      "Treba je.",
-      "Litar mleko i malo hleb.",
-      "Litar mleka i malo hleba."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Litar mleka i malo hleba.",
+     "translation": "A litre of milk and some bread.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -2449,9 +2455,9 @@
      "translation": "The market opens at six.",
      "answer": "pick",
      "options": [
-      "Koliko je kilo?",
-      "Kilo jagoda je skupo.",
-      "Pijaca radi od šest."
+      "Pola kile paradajza.",
+      "Pijaca radi od šest.",
+      "Imate li sira?"
      ]
     },
     {
@@ -2471,8 +2477,8 @@
      "answer": "pick",
      "options": [
       "Kafa je jeftina ovde.",
-      "Jagode su domaće?",
-      "Grožđe je domaće?"
+      "Grožđe je domaće?",
+      "Imamo mnogo sira."
      ]
     },
     {

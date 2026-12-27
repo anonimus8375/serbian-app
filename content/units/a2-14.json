@@ -101,6 +101,10 @@
   "čeka": {
    "en": "(he, she) waits, is waiting"
   },
+  "kupi": {
+   "en": "(that he, she) buys; buy! (to a friend)",
+   "vocab": "kupiti"
+  },
   "masa": {
    "en": "mass, crowd",
    "vocab": "masa"
@@ -331,55 +335,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How many guests are there?",
-     "optionsLang": "en",
+     "question": "*Koliko gostiju ima?*",
+     "optionsLang": "sr",
      "options": [
-      "About thirty",
-      "Five",
-      "Fifty-five"
+      "Oko trideset",
+      "Pedeset pet",
+      "Oko pet"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Una: *Oko trideset. I gomila dece!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How old is Lidija?",
-     "optionsLang": "en",
+     "question": "*Koliko godina ima Lidija?*",
+     "optionsLang": "sr",
      "options": [
-      "Fifty exactly",
-      "Fifty-five",
-      "Thirty-five"
+      "Pedeset pet",
+      "Trideset",
+      "Trideset pet"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Lidija: *Pedeset pet! Ne pitaj…*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Vidi koliko ljudi!",
-     "translation": "Look how many people!",
-     "options": [
-      "Kolika ljudi!",
-      "Kolika gužva!",
-      "Koliko je čovek."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Kolika gužva!",
+     "translation": "What a crowd!",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Hvala za šal!",
-     "translation": "Thanks for the scarf!",
-     "options": [
-      "Šal je.",
-      "Nema na čemu! Srećan rođendan!",
-      "Nema na čemu, rođendan je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You're welcome! Happy birthday!",
+     "accepted": [
+      "Nema na čemu! Srećan rođendan!"
      ],
-     "correct": 1
+     "distractors": [
+      "smeće",
+      "novo"
+     ]
     },
     {
      "id": "e6",
@@ -461,8 +461,8 @@
      "answer": "pick",
      "options": [
       "Koliko ljudi dolazi?",
-      "Stotine ljudi na trgu!",
-      "Pre deset godina."
+      "Dva čoveka i jedna žena.",
+      "Una me čeka."
      ]
     },
     {
@@ -500,8 +500,8 @@
       "There are loads of people in the kafana."
      ],
      "distractors": [
-      "here",
-      "that's"
+      "i've",
+      "much"
      ]
     },
     {
@@ -585,9 +585,9 @@
      "translation": "How many guests were there?",
      "answer": "pick",
      "options": [
-      "Previše ljudi!",
+      "Pre deset godina.",
       "Koliko gostiju je bilo?",
-      "Koliko dece ima Ana?"
+      "Stotine ljudi na trgu!"
      ]
     },
     {
@@ -625,8 +625,8 @@
       "There were lots of children at the party."
      ],
      "distractors": [
-      "has",
-      "eight"
+      "park",
+      "birthday"
      ]
     },
     {
@@ -711,8 +711,8 @@
      "answer": "pick",
      "options": [
       "Bili smo tamo deset dana.",
-      "Koliko dece ima Ana?",
-      "Izgledate odlično, Lidija!"
+      "Stotine poruka!",
+      "Oko trideset."
      ]
     },
     {
@@ -765,8 +765,8 @@
       "Fifty-five candles on the cake!"
      ],
      "distractors": [
-      "one",
-      "home"
+      "hundreds",
+      "time"
      ]
     },
     {
@@ -849,9 +849,9 @@
      "translation": "Too little time, too much work!",
      "answer": "pick",
      "options": [
-      "Premalo vremena, previše posla!",
-      "Na torti je pedeset pet sveća.",
-      "Ima dovoljno za sve."
+      "Pet sati sam spavao.",
+      "Ima dovoljno za sve.",
+      "Premalo vremena, previše posla!"
      ]
     },
     {
@@ -874,8 +874,8 @@
       "Too much food, too few people!"
      ],
      "distractors": [
-      "here",
-      "five"
+      "look",
+      "bread"
      ]
     },
     {
@@ -973,9 +973,9 @@
      "translation": "I slept five hours.",
      "answer": "pick",
      "options": [
-      "Većina gostiju je otišla.",
       "Pet sati sam spavao.",
-      "Deset ljudi je bilo tamo."
+      "Kakav red!",
+      "Pedeset pet sveća na torti!"
      ]
     },
     {
@@ -998,8 +998,8 @@
       "How many children does Ana have?"
      ],
      "distractors": [
-      "thought",
-      "friends"
+      "sleep",
+      "that's"
      ]
     },
     {
@@ -1097,8 +1097,8 @@
      "answer": "pick",
      "options": [
       "Ima red za kupatilo.",
-      "Čekam u redu.",
-      "Koliko stvari imaš!"
+      "Većina ljudi je u gradu.",
+      "Koliko hrane!"
      ]
     },
     {
@@ -1135,8 +1135,8 @@
       "Most people are waiting in the queue."
      ],
      "distractors": [
-      "be",
-      "three"
+      "i'm",
+      "crowd"
      ]
     },
     {
@@ -1197,9 +1197,9 @@
      "translation": "You look great, Lidija!",
      "answer": "pick",
      "options": [
-      "Kolika gužva u gradu!",
-      "Izgledate odlično, Lidija!",
-      "Imam previše stvari."
+      "Previše hrane, premalo ljudi!",
+      "Puno prijatelja.",
+      "Izgledate odlično, Lidija!"
      ]
     },
     {
@@ -1218,9 +1218,9 @@
      "translation": "Don't ask how much it cost!",
      "answer": "pick",
      "options": [
+      "Čekam pet minuta.",
       "Ne pitaj koliko je koštao!",
-      "Koliko stvari imaš!",
-      "Većina ljudi je u gradu."
+      "Ima red za kupatilo."
      ]
     },
     {
@@ -1239,9 +1239,9 @@
      "translation": "There are fifty-five candles on the cake.",
      "answer": "pick",
      "options": [
+      "Kolika gužva!",
       "Na torti je pedeset pet sveća.",
-      "Koliko dece ima Ana?",
-      "Kolika gužva u gradu!"
+      "Stotine poruka!"
      ]
     },
     {
@@ -1260,9 +1260,9 @@
      "translation": "I thought you were at home.",
      "answer": "pick",
      "options": [
-      "Čekam u redu.",
+      "Imaš dovoljno para?",
       "Mislio sam da si kod kuće.",
-      "Ima dovoljno za sve."
+      "Imam previše stvari."
      ]
     },
     {
@@ -1281,9 +1281,9 @@
      "translation": "I sleep seven hours a day.",
      "answer": "pick",
      "options": [
+      "Ne pitaj koliko je koštao!",
       "Spavam sedam sati dnevno.",
-      "Stotine poruka!",
-      "Pijem tri kafe dnevno."
+      "Premalo vremena, previše posla!"
      ]
     },
     {
@@ -1302,9 +1302,9 @@
      "translation": "Una is waiting for me.",
      "answer": "pick",
      "options": [
+      "Čekam pet minuta.",
       "Una me čeka.",
-      "Izgledate umorno.",
-      "Puno prijatelja."
+      "Spavam sedam sati dnevno."
      ]
     },
     {
@@ -1323,9 +1323,9 @@
      "translation": "So much food!",
      "answer": "pick",
      "options": [
-      "U kafani je gomila ljudi.",
-      "Una me čeka.",
-      "Koliko hrane!"
+      "Dva čoveka i jedna žena.",
+      "Koliko hrane!",
+      "Koliko dece ima Ana?"
      ]
     },
     {
@@ -1377,8 +1377,8 @@
       "There's a mass of people in the square."
      ],
      "distractors": [
-      "been",
-      "hundreds"
+      "about",
+      "were"
      ]
     },
     {
@@ -1404,8 +1404,8 @@
       "The restaurant is always overcrowded."
      ],
      "distractors": [
-      "been",
-      "square"
+      "till",
+      "cost"
      ]
     },
     {
@@ -1565,16 +1565,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Koliko ljudi je bilo na žurci?",
-     "translation": "How many people were at the party?",
-     "options": [
-      "Oko trideset.",
-      "Ljudi je.",
-      "Oko trideset čoveka."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "About thirty.",
+     "accepted": [
+      "Oko trideset."
+     ]
     },
     {
      "id": "e3",
@@ -1627,9 +1623,9 @@
      "translation": "There were too few chairs.",
      "answer": "pick",
      "options": [
-      "Pet sati sam spavao.",
       "Bilo je premalo stolica.",
-      "Gomila dece se igra u parku."
+      "Mislio sam da si kod kuće.",
+      "Kolika gužva!"
      ]
     },
     {
@@ -1648,9 +1644,9 @@
      "translation": "We have enough time.",
      "answer": "pick",
      "options": [
-      "Imamo dovoljno vremena.",
-      "Na torti je pedeset pet sveća.",
-      "Izgledate umorno."
+      "Koliko dece ima Ana?",
+      "Koliko gostiju je bilo?",
+      "Imamo dovoljno vremena."
      ]
     },
     {
@@ -1729,68 +1725,59 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "How long was Alberto in the shopping centre?",
-    "optionsLang": "en",
+    "question": "*Koliko je Alberto bio u tržnom centru?*",
+    "optionsLang": "sr",
     "options": [
-     "Three hours",
-     "One hour",
-     "All day"
+     "Tri sata",
+     "Ceo dan",
+     "Jedan sat"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Alberto: *Stvarno? Bio sam u tržnom centru tri sata!*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Was the scarf on sale?",
-    "optionsLang": "en",
+    "question": "*Kakav je bio popust?*",
+    "optionsLang": "sr",
     "options": [
-     "Yes, fifty percent off",
-     "Yes, twenty percent off",
-     "No, it was full price"
+     "Nije bilo popusta",
+     "Pedeset odsto",
+     "Dvadeset odsto"
     ],
-    "correct": 1
+    "correct": 2,
+    "note": "Alberto: *Ne pitaj! Ali bilo je dvadeset odsto popusta.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "Who told Alberto to buy red?",
-    "optionsLang": "en",
+    "question": "*Ko je rekao Albertu da kupi crveni šal?*",
+    "optionsLang": "sr",
     "options": [
-     "Una",
      "Tara",
-     "Nobody"
+     "Niko",
+     "Una"
     ],
-    "correct": 2
+    "correct": 1,
+    "note": "Alberto: *Niko. Mislio sam da mama voli crvenu.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Mama kaže da je šal super!",
-    "translation": "Mum says the scarf is great!",
-    "options": [
-     "Stvarno? Super!",
-     "Ne pitaj! Ali bilo je dvadeset odsto popusta.",
-     "Niko. Mislio sam da mama voli crvenu."
-    ],
-    "correct": 0
+    "type": "listen",
+    "text": "Stvarno? Super!",
+    "translation": "Really? Great!",
+    "answer": "type"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Koliko je koštao?",
-    "translation": "How much did it cost?",
-    "options": [
-     "Voli! Nosi ga ceo dan.",
-     "Ne pitaj!",
-     "Ne pitaj je!"
-    ],
-    "correct": 1
+    "type": "listen",
+    "text": "Ne pitaj!",
+    "translation": "Don't ask!",
+    "answer": "type"
    }
   ]
  }

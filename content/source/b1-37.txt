@@ -41,6 +41,10 @@ mrežama = networks (location): na mrežama = on social media
 karticu = card (object)
 mačke = cats [n f]
 
+## forms
+mejlove ~ mejl = emails (as object)
+pogleda ~ pogledati = (he, she) takes a look
+
 ## english
 social media = društvene mreže
 app = aplikacija / aplikaciju
@@ -91,11 +95,11 @@ tara: Nije. Traže broj kartice, a ona nema karticu! = No. They want a card numb
 you: Odlično! Obriši poruku. I nikad ne daj lozinku ni podatke. = Excellent! Delete the message. And never give out passwords or details.
 una: Vidiš? Baba je pametna žena. = You see? Granny's a clever woman.
 
-qe: What does Una think Alberto looks at on his phone? -> Cats | The news | Emails
-qe: How do they know the message is a scam? -> Duda never orders anything online | The link doesn't open on Duda's phone | Tara has sent it to everyone as a joke
-qe: Why didn't Duda give her card number? -> She hasn't got a card | She lost it | She doesn't trust Tara
-say una: Šta radiš na telefonu ceo dan? = What do you do on your phone all day? -> Samo pratim vesti! | Samo provodiš vesti! | Zato što spavam premalo.
-say tara: Baba je dobila poruku i link. = Granny got a message and a link. -> To je prevara! Obriši poruku. | To je dostava! Okači poruku. | Neko koga ne poznajem.
+qs: Šta Alberto gleda na telefonu, po Uni? -> Mačke | Vesti | Mejlove @3
+qs: Kako znaju da je poruka prevara? -> Baba ništa ne naručuje preko interneta | Link ne radi | Poruka je na engleskom @7
+qs: Zašto baba nije dala broj kartice? -> Nema karticu | Izgubila je karticu | Zaboravila je broj @9
+fill: Samo ___ vesti! = I'm just following the news! -> pratim | provodiš
+s tiles: To je prevara! Obriši poruku. = It's a scam! Delete the message.
 fill: Previše vremena ___ na telefonu. = I spend too much time on my phone. -> provodim | trošim | pratim
 grammar: spending-time
 match: prevara = scam; paket = parcel; lozinka = password; link = link; podatke = details (object)
@@ -273,13 +277,13 @@ lidija: Dobro pitanje! Nenade, ko je pojeo kolače? = Good question! Nenad, who 
 nenad: Čekaj, neko me zove! Moram da se javim. = Wait, somebody's calling me! I have to answer.
 una: Tata! Ti pereš sudove! = Dad! You're doing the dishes!
 
-qe: What does Una suggest? -> A dinner without phones | A dinner in a restaurant | A diet
-qe: What happens to the first person who looks at their phone? -> They wash the dishes | They pay for dinner | They cook
-qe: What does Lidija ask Nenad? -> Who ate the cakes | Who called | Whether he smokes
-qe: Who does the dishes in the end? -> Nenad | Tara | Alberto
-say una: Večera bez telefona. Šta misliš? = A dinner without phones. What do you think? -> Po meni, to je dobra ideja. | Po tebi, to je dobra ideja. | Dobro pitanje! Nenade, ko je pojeo kolače?
-say tara: To nije pošteno! = That's not fair! -> Ne slažem se, Tara. | Ne slažeš se, Tara. | Niko ne zove u nedelju, sine.
-say nenad: Ko je u pravu: selo ili grad? = Who's right: country or city? -> Zavisi. Kako ide dijeta? | Zavisi. Kako idem dijeta? | Zavisi. Šta ako neko zove?
+qs: Šta Una predlaže? -> Večeru bez telefona | Večeru u restoranu | Večeru bez kolača @1
+qs: Šta radi onaj ko prvi pogleda u telefon? -> Pere sudove | Plaća večeru | Kuva @6
+qs: Šta Lidija pita Nenada? -> Ko je pojeo kolače | Ko zove | Da li puši @11
+qs: Ko na kraju pere sudove? -> Nenad | Tara | Alberto @13
+s tiles-en: Večera bez telefona. Šta misliš? = A dinner without phones. What do you think?
+fill: Ne ___ se, Tara. = I don't agree, Tara. -> slažem | slažeš
+fill: Zavisi. Kako ___ dijeta? = It depends. How's the diet going? -> ide | idem
 aspect: Nenade, ko je ___ kolače? = Nenad, who ate the cakes? -> jeo | *pojeo :: They're all gone: *pojeo*.
 s listen: Ko prvi gleda u telefon, pere sudove! = Whoever looks at their phone first does the dishes!
 s pick: U moje vreme smo razgovarali. = In my day we used to talk.

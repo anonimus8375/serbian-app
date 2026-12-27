@@ -47,6 +47,10 @@ na tvrđavi = at the fortress
 obalu = riverbank (as object)
 otići = go, leave [v pf inf]
 
+## forms
+vide ~ videti = (that they) see
+crkvu ~ crkva = church (as object)
+
 ## english
 what's worth seeing = šta vredi videti
 it's worth = vredi
@@ -93,8 +97,8 @@ you: Šta vredi videti? = What's worth seeing?
 jelena: Obavezno tvrđava! Petrovaradin, na obali Dunava. = Definitely the fortress! Petrovaradin, on the bank of the Danube.
 una: Prvo kafa na trgu, pa tvrđava. = First coffee in the square, then the fortress.
 
-qe: What does Jelena say they must see? -> The fortress | The museum | The church
-say you: Šta vredi videti? = What's worth seeing? -> Obavezno tvrđava! | Obavezno tvrđavu je! | U devet.
+qs: Šta obavezno treba da vide? -> Tvrđavu | Muzej | Crkvu @3
+s listen: Šta vredi videti? = What's worth seeing?
 s pick: Obavezno tvrđava! Petrovaradin, na obali Dunava. = Definitely the fortress! Petrovaradin, on the bank of the Danube.
 s tiles-en: Prvo kafa na trgu, pa tvrđava. = First coffee in the square, then the fortress.
 match: tvrđava = fortress; crkva = church; spomenik = monument; reka = river; šta vredi videti = what's worth seeing?
@@ -109,8 +113,8 @@ you: Hvala! Pogled na Dunav je predivan. = Thanks! The view of the Danube is gor
 jelena: Uveče idemo na obalu, ima puno kafića. = In the evening we're going to the riverbank, there are lots of cafés.
 una: Bilo je predivno! Hvala, Jelena! = It was wonderful! Thanks, Jelena!
 
-qe: Until when is the museum open? -> Until five | Until ten | All night
-say una: Možete li da nas slikate? = Could you take a photo of us? -> Naravno! | Naravno je! | Slikate.
+qs: Do kada radi muzej? -> Do pet | Do deset | Do podne @2
+s listen: Možete li da nas slikate? = Could you take a photo of us?
 q: “Until when is the museum open?”: -> Do kada radi muzej? | Do kada muzej je? | Kada radi do muzej?
 s pick: Hvala! Pogled na Dunav je predivan. = Thanks! The view of the Danube is gorgeous.
 match: muzej = museum; ulaznica = (entrance) ticket; pogled = view; predivan = gorgeous (masculine); na obalu = to the riverbank
@@ -203,7 +207,7 @@ roleplay: Your turn: plan the day with Jelena
 + Jelena, slikaj nas! -> end
 - Slikaj me. :: Both of you: *slikaj nas*.
 
-say marko: Šta si video u Novom Sadu? = What did you see in Novi Sad? -> Tvrđavu i Dunav. | Tvrđava i Dunava. | U devet.
+s tiles: Tvrđavu i Dunav. = The fortress and the Danube.
 s type: Crkva je pored muzeja. = The church is next to the museum.
 s tiles: Ulaz je tamo. = The entrance is over there.
 s listen: Na obali ima puno kafića. = There are lots of cafés on the riverbank.

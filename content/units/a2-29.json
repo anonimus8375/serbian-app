@@ -368,55 +368,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who does Alberto meet on the train?",
-     "optionsLang": "en",
+     "question": "*Koga je Alberto sreo u vozu?*",
+     "optionsLang": "sr",
      "options": [
-      "Jelena, from work",
-      "Vesna, the neighbour",
-      "A stranger with a dog"
+      "Jelenu",
+      "Vesnu",
+      "Stefana"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Vesna! Šta radite ovde?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What favour does Vesna ask?",
-     "optionsLang": "en",
+     "question": "*Zašto Vesna zove Alberta u subotu?*",
+     "optionsLang": "sr",
      "options": [
-      "To call her daughter",
-      "To water her plants",
-      "To feed her dog"
+      "Dolazi joj ćerka",
+      "Treba zaliti cveće",
+      "Treba joj punjač"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Vesna: *Da li biste mogli da dođete kod mene u subotu? Treba zaliti cveće.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Smeta li Vam?",
-     "translation": "Do you mind?",
-     "options": [
-      "Smeta li.",
-      "Smeta, slobodno.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't mind, go ahead.",
+     "accepted": [
       "Ne smeta, slobodno."
      ],
-     "correct": 2
+     "distractors": [
+      "tenis",
+      "čime"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Da li biste mogli da mi pozajmite punjač?",
-     "translation": "Could you lend me a charger?",
-     "options": [
-      "Svakako, pozajmite.",
-      "Svakako, izvolite.",
-      "Mogli ste."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Svakako, izvolite.",
+     "translation": "Of course, here you are.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -497,9 +493,9 @@
      "translation": "Sorry, it's taken.",
      "answer": "pick",
      "options": [
-      "Izvinite, zauzeto je.",
-      "Mnogo sam ti zahvalan.",
-      "Zahvalan sam, stvarno."
+      "Svakako.",
+      "Možete li da mi pomognete?",
+      "Izvinite, zauzeto je."
      ]
     },
     {
@@ -522,7 +518,7 @@
       "Go ahead, please!"
      ],
      "distractors": [
-      "come",
+      "can",
       "alberto"
      ]
     },
@@ -622,8 +618,8 @@
      "answer": "pick",
      "options": [
       "Smeta li ti muzika?",
-      "Da li bi mogla da mi pozajmiš punjač?",
-      "Isključi telefon, molim te."
+      "Una mi je mnogo pomogla, zahvalan sam joj.",
+      "Zahvalan sam, stvarno."
      ]
     },
     {
@@ -661,8 +657,8 @@
       "It bothers me a little, sorry."
      ],
      "distractors": [
-      "umbrella",
-      "sit"
+      "pen",
+      "mind"
      ]
     },
     {
@@ -745,9 +741,9 @@
      "translation": "Do you mind if I switch off the light?",
      "answer": "pick",
      "options": [
-      "Uključi televizor, utakmica je!",
       "Smeta li ti ako isključim svetlo?",
-      "Ne smeta."
+      "Ne smeta, naravno!",
+      "Da li bi mogao da mi pomogneš?"
      ]
     },
     {
@@ -770,8 +766,8 @@
       "Switch on the air conditioning, it's hot!"
      ],
      "distractors": [
-      "ask",
-      "help"
+      "have",
+      "isn't"
      ]
     },
     {
@@ -869,9 +865,9 @@
      "translation": "Could you close the door?",
      "answer": "pick",
      "options": [
-      "Dužan sam ti pivo!",
       "Da li bi mogao da zatvoriš vrata?",
-      "Možeš li da mi pozajmiš kišobran?"
+      "Možeš li da zatvoriš vrata?",
+      "Smem li da uključim klimu?"
      ]
     },
     {
@@ -894,8 +890,8 @@
       "Can you lend me an umbrella?"
      ],
      "distractors": [
-      "ask",
-      "thanks"
+      "have",
+      "sad"
      ]
     },
     {
@@ -993,8 +989,8 @@
      "translation": "No problem, of course.",
      "answer": "pick",
      "options": [
-      "Svakako, slobodno.",
-      "Bila sam kod ćerke za vikend.",
+      "Recite, gospodine.",
+      "Isključi telefon, molim te.",
       "Nema problema, svakako."
      ]
     },
@@ -1018,8 +1014,8 @@
       "That's a big favour!"
      ],
      "distractors": [
-      "tv",
-      "free"
+      "on",
+      "course"
      ]
     },
     {
@@ -1116,8 +1112,8 @@
      "translation": "You're welcome, that's what friends are for.",
      "answer": "pick",
      "options": [
-      "Smeta li ti muzika?",
-      "Je l' slobodno?",
+      "Zahvalna sam mami za sve.",
+      "Isključi telefon, molim te.",
       "Nema na čemu, za to su prijatelji."
      ]
     },
@@ -1141,7 +1137,7 @@
       "I'm grateful, really."
      ],
      "distractors": [
-      "to",
+      "earlier",
       "saturday"
      ]
     },
@@ -1217,9 +1213,9 @@
      "translation": "Put the music on!",
      "answer": "pick",
      "options": [
-      "Bila sam kod ćerke za vikend.",
+      "Dužan sam ti pivo!",
       "Uključi muziku!",
-      "Da li bi mogla da mi pozajmiš punjač?"
+      "Mnogo sam ti zahvalan."
      ]
     },
     {
@@ -1238,8 +1234,8 @@
      "translation": "Thanks, I owe you! (woman)",
      "answer": "pick",
      "options": [
-      "Zahvalan sam ti za sve.",
-      "Malo mi smeta, izvinite.",
+      "Uključi televizor, utakmica je!",
+      "Da li bi mogao da mi pomogneš?",
       "Hvala, dužna sam ti!"
      ]
     },
@@ -1259,9 +1255,9 @@
      "translation": "Could you help me? (polite)",
      "answer": "pick",
      "options": [
-      "Smem li da uključim klimu?",
-      "Da li biste mogli da mi pomognete?",
-      "Uključi muziku!"
+      "Ana mi je mnogo pomogla.",
+      "Uključi muziku!",
+      "Da li biste mogli da mi pomognete?"
      ]
     },
     {
@@ -1280,9 +1276,9 @@
      "translation": "Please do me a favour.",
      "answer": "pick",
      "options": [
+      "Recite mi, molim Vas.",
       "Molim te da mi učiniš uslugu.",
-      "Da li bi mogao da zatvoriš vrata?",
-      "Izvinite, zauzeto je."
+      "Da li bi mogla da mi pozajmiš punjač?"
      ]
     },
     {
@@ -1293,9 +1289,9 @@
      "translation": "I'm asking you for a favour.",
      "answer": "pick",
      "options": [
-      "Mogu li da isključim klimu?",
-      "Tražim od tebe uslugu.",
-      "Mogu li da sednem ovde?"
+      "Ko će zaliti cveće?",
+      "Ne smeta, slobodno.",
+      "Tražim od tebe uslugu."
      ]
     },
     {
@@ -1330,9 +1326,9 @@
      "translation": "Thank you, madam, I owe you!",
      "answer": "pick",
      "options": [
+      "Imam jednu molbu za tebe.",
       "Hvala, gospođo, dužna sam Vam!",
-      "Bila sam kod ćerke za vikend.",
-      "Mogu li da sednem?"
+      "Molim Vas da mi pomognete."
      ]
     },
     {
@@ -1351,9 +1347,9 @@
      "translation": "Who helped you? Una helped me.",
      "answer": "pick",
      "options": [
+      "Dužan sam ti.",
       "Ko ti je pomogao? Una mi je pomogla.",
-      "Ko će zaliti cveće?",
-      "Ne smeta."
+      "Bila sam kod ćerke za vikend."
      ]
     },
     {
@@ -1372,9 +1368,9 @@
      "translation": "Please help me.",
      "answer": "pick",
      "options": [
+      "Nema na čemu, za to su prijatelji.",
       "Molim Vas da mi pomognete.",
-      "Ovo mesto je slobodno?",
-      "Uključi klimu, vruće je!"
+      "To je velika usluga!"
      ]
     },
     {
@@ -1393,9 +1389,9 @@
      "translation": "Go on, sir.",
      "answer": "pick",
      "options": [
-      "Je l' slobodno?",
+      "Smeta li Vam ako otvorim prozor?",
       "Recite, gospodine.",
-      "Zahvalna sam mami za sve."
+      "Uključi televizor, utakmica je!"
      ]
     },
     {
@@ -1414,9 +1410,9 @@
      "translation": "Switch off the light, let's go.",
      "answer": "pick",
      "options": [
-      "Mogu li da isključim klimu?",
       "Isključi svetlo, idemo.",
-      "Smeta li ti svetlo?"
+      "Je l' slobodno?",
+      "Hvala, gospođo, dužna sam Vam!"
      ]
     },
     {
@@ -1427,9 +1423,9 @@
      "translation": "I'm grateful to Mum for everything.",
      "answer": "pick",
      "options": [
-      "Hvala, gospođo, dužna sam Vam!",
       "Zahvalna sam mami za sve.",
-      "Ko ti je pomogao? Una mi je pomogla."
+      "Da li bi mogla da mi pozajmiš punjač?",
+      "Možeš li da mi pozajmiš kišobran?"
      ]
     },
     {
@@ -1448,8 +1444,8 @@
      "translation": "Will you close the window?",
      "answer": "pick",
      "options": [
-      "Smeta li ti muzika?",
-      "Svakako.",
+      "Una mi je mnogo pomogla, zahvalan sam joj.",
+      "Zahvalna sam ti, Alberto.",
       "Hoćeš da zatvoriš prozor?"
      ]
     },
@@ -1555,7 +1551,7 @@
       "Can you hold the door for me?"
      ],
      "distractors": [
-      "tv",
+      "on",
       "everything"
      ]
     },
@@ -1582,8 +1578,8 @@
       "I have no complaints."
      ],
      "distractors": [
-      "is",
-      "problem"
+      "ahead",
+      "favour"
      ]
     },
     {
@@ -1738,16 +1734,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Smeta li ti ako dođe i Marko?",
-     "translation": "Do you mind if Marko comes too?",
-     "options": [
-      "Smeta li.",
-      "Smeta, naravno!",
-      "Ne smeta, naravno!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Ne smeta, naravno!",
+     "translation": "I don't mind, of course!",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1800,9 +1790,9 @@
      "translation": "Switch off the TV, let's go!",
      "answer": "pick",
      "options": [
-      "Isključi televizor, idemo!",
-      "Recite, gospodine.",
-      "Mogu li da sednem ovde?"
+      "Smeta li ti svetlo?",
+      "Ovo mesto je zauzeto.",
+      "Isključi televizor, idemo!"
      ]
     },
     {
@@ -1821,8 +1811,8 @@
      "translation": "I'm grateful to you for everything.",
      "answer": "pick",
      "options": [
-      "Imam jednu molbu.",
-      "Imam jednu molbu za tebe.",
+      "Klima ne radi.",
+      "Da li bi mogao da mi pomogneš?",
       "Zahvalan sam ti za sve."
      ]
     },

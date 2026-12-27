@@ -82,11 +82,11 @@ you: Nemam, nažalost. Ako nije problem, doneću je sutra. = I haven't, unfortun
 sluzbenica: Nije problem. Dođite sutra, na šalter tri. = No problem. Come tomorrow, to counter three.
 you: Zaista hvala, mnogo ste ljubazni. = Thank you so much, you're very kind.
 
-qe: Why is Alberto at the office? -> To renew his residence permit | To get a driving licence | To pay a fine
-qe: What's missing? -> A copy of his passport | His signature on the form | A photo for the card
-qe: When will he come back? -> Tomorrow, to counter three | Next week, to counter five | Never, he gives up
-say sluzbenica: Pasoš i formular, molim. = Passport and form, please. -> Izvolite. Da li biste mogli da mi objasnite formular? | Izvoli. Objasni mi formular. | Izgubio sam se, ali Marko me je vodio.
-say sluzbenica: Imate li kopiju pasoša? = Have you got a copy of your passport? -> Nažalost, nemam. Doneću je sutra. | Nažalost, imam. Doneću je juče. | Da budemo svi zdravi.
+qs: Zašto je Alberto došao? -> Zbog produženja boravka | Zbog nove vozačke | Zbog kazne @2
+qs: Šta Alberto nema? -> Kopiju pasoša | Pasoš | Formular @7
+qs: Kad Alberto treba da dođe? -> Sutra, na šalter tri | Sutra, na šalter pet | Sledeće nedelje @9
+s tiles: Izvolite. Da li biste mogli da mi objasnite formular? = Here you are. Could you explain the form to me?
+s tiles: Nažalost, nemam. Doneću je sutra. = Unfortunately, I don't have it. I'll bring it tomorrow.
 match: formular = form; potpis = signature; šalter = counter; boravak = residence permit; nažalost = unfortunately
 
 ## lesson Formal requests [parts]
@@ -180,7 +180,7 @@ roleplay: Your turn: renew your residence permit
 + Hvala Vam puno! Doviđenja. -> end
 - Hvala ti! :: To the clerk, *Vi*: *Hvala Vam!*
 
-say lidija: Da li bi ti smetalo da Nenad sedi pored tebe? = Would you mind Nenad sitting next to you? -> Ne, nema problema! | Da, nema problema! | Stare prijatelje.
+s tiles: Ne, nema problema! = No, no problem.
 s type: Bio bih Vam zahvalan. = I'd be grateful.
 s tiles: Da li biste mogli da sačekate malo? = Could you wait a little?
 s listen: Ako nije problem, ja bih platio karticom. = If it's no trouble, I'd pay by card.
@@ -217,6 +217,7 @@ s pick: Platite na šalteru dva. = Pay at counter two.
 s listen: Fali mi jedna kopija. = I'm missing one copy.
 s pick: Fali Vam adresa. = Your address is missing.
 s listen: Dobar dan, doktore. = Good morning, doctor.
+s listen: Popunio je formular na šalteru. = He filled in the form at the counter.
 
 ## extra Polite people
 učtiv = polite [adj] | Vaš sin je jako učtiv. = Your son is very polite.

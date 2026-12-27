@@ -374,55 +374,58 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where was Alberto on Saturday?",
-     "optionsLang": "en",
+     "question": "*Gde je Alberto bio u subotu?*",
+     "optionsLang": "sr",
      "options": [
-      "At work, in the office",
-      "At Marko's birthday party",
-      "In the village, at granny's"
+      "Na žurci",
+      "Na poslu",
+      "Na selu"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Bio sam na selu, kod babe Dude.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How was the weather in the village?",
-     "optionsLang": "en",
+     "question": "*Kakvo je bilo vreme na selu?*",
+     "optionsLang": "sr",
      "options": [
-      "Hot",
-      "Cold",
-      "Rainy"
+      "Sunčano",
+      "Hladno",
+      "Toplo"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Bilo je lepo, ali hladno.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Gde si bio u subotu?",
-     "translation": "Where were you on Saturday?",
-     "options": [
-      "Sam bio kod babe.",
-      "Bio sam kod babe.",
-      "Bila sam kod babe."
+     "type": "fill",
+     "text": "___ sam kod babe.",
+     "translation": "I was at Grandma's. (Alberto speaking)",
+     "accepted": [
+      "Bio"
      ],
-     "correct": 1
+     "options": [
+      "Bio",
+      "Bila"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kako je bilo?",
-     "translation": "How was it?",
-     "options": [
-      "Bilo je lepo!",
-      "Bila je lepo!",
-      "Bio je lepo!"
+     "type": "fill",
+     "text": "___ je lepo!",
+     "translation": "It was lovely!",
+     "accepted": [
+      "Bilo"
      ],
-     "correct": 0
+     "options": [
+      "Bilo",
+      "Bio",
+      "Bila"
+     ]
     },
     {
      "id": "e6",
@@ -503,9 +506,9 @@
      "translation": "I was in town.",
      "answer": "pick",
      "options": [
+      "Gde si bila, ljubavi?",
       "Bio sam u gradu.",
-      "Gde ste bili?",
-      "Gde si bio sinoć?"
+      "Bio sam kod babe."
      ]
     },
     {
@@ -543,8 +546,8 @@
       "We were at the cinema."
      ],
      "distractors": [
-      "wasn't",
-      "hard"
+      "trip",
+      "granny's"
      ]
     },
     {
@@ -627,9 +630,9 @@
      "translation": "Where were you at the weekend?",
      "answer": "pick",
      "options": [
+      "Marko je bio na žurci.",
       "Gde ste bili za vikend?",
-      "Bilo je lepo.",
-      "Prošle nedelje sam bio bolestan."
+      "Gde je bila Tara?"
      ]
     },
     {
@@ -666,8 +669,8 @@
       "Marko was at the party."
      ],
      "distractors": [
-      "day",
-      "people"
+      "lovely",
+      "night"
      ]
     },
     {
@@ -751,9 +754,9 @@
      "translation": "We had a lovely weekend.",
      "answer": "pick",
      "options": [
-      "Bilo je lepo.",
-      "Gde si bio?",
-      "Imali smo lep vikend."
+      "Imali smo lep vikend.",
+      "Una je imala težak dan.",
+      "Prošle godine sam bio na odmoru, na moru."
      ]
     },
     {
@@ -791,8 +794,8 @@
       "We had little work."
      ],
      "distractors": [
-      "was",
-      "you"
+      "the",
+      "seaside"
      ]
     },
     {
@@ -876,9 +879,9 @@
      "translation": "The film was good.",
      "answer": "pick",
      "options": [
-      "Bilo je lepo.",
-      "Film je bio dobar.",
-      "Gde si bila, ljubavi?"
+      "Bilo je puno ljudi.",
+      "Imali smo malo posla.",
+      "Film je bio dobar."
      ]
     },
     {
@@ -915,8 +918,8 @@
       "The party was excellent."
      ],
      "distractors": [
-      "cold",
-      "terrible"
+      "grandma's",
+      "crowd"
      ]
     },
     {
@@ -1000,9 +1003,9 @@
      "translation": "There were lots of people in the kafana.",
      "answer": "pick",
      "options": [
-      "Žurka je bila odlična.",
-      "Imao sam lep dan.",
-      "U kafani je bilo puno ljudi."
+      "U kafani je bilo puno ljudi.",
+      "Ljudi su bili super.",
+      "Imao sam mnogo posla."
      ]
     },
     {
@@ -1025,8 +1028,8 @@
       "There wasn't a crowd in town."
      ],
      "distractors": [
-      "the",
-      "excellent"
+      "home",
+      "had"
      ]
     },
     {
@@ -1123,8 +1126,8 @@
      "translation": "The trip was long.",
      "answer": "pick",
      "options": [
-      "U gradu nije bilo gužve.",
-      "Imali smo malo posla.",
+      "Imao sam lep dan.",
+      "Ljudi su bili super.",
       "Putovanje je bilo dugo."
      ]
     },
@@ -1148,8 +1151,8 @@
       "Una was on holiday."
      ],
      "distractors": [
-      "weekend",
-      "cinema"
+      "grandma's",
+      "granny's"
      ]
     },
     {
@@ -1248,8 +1251,8 @@
       "Una is very sociable."
      ],
      "distractors": [
-      "atmosphere",
-      "had"
+      "darling",
+      "weekend"
      ]
     },
     {
@@ -1275,8 +1278,8 @@
       "I want to visit my grandma."
      ],
      "distractors": [
-      "atmosphere",
-      "gym"
+      "lovely",
+      "work"
      ]
     },
     {
@@ -1373,8 +1376,8 @@
       "Last week we were at the fair."
      ],
      "distractors": [
-      "ana",
-      "a"
+      "lots",
+      "people"
      ]
     },
     {
@@ -1400,8 +1403,8 @@
       "There were a lot of visitors."
      ],
      "distractors": [
-      "you",
-      "film"
+      "week",
+      "gym"
      ]
     },
     {
@@ -1534,16 +1537,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Kako si proveo vikend?",
-     "translation": "How was your weekend?",
-     "options": [
-      "Bio sam kod babe. Bilo je lepo.",
-      "Bila sam kod babe.",
-      "Proveo je lepo."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Bio sam kod babe. Bilo je lepo.",
+     "translation": "I was at Grandma's. It was nice.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1596,9 +1593,9 @@
      "translation": "Everyone was there.",
      "answer": "pick",
      "options": [
+      "Prošlog vikenda smo bili na selu.",
       "Svi su bili tamo.",
-      "Imali smo lep vikend.",
-      "Film je bio dobar."
+      "Bilo je puno ljudi na žurci."
      ]
     },
     {
@@ -1617,9 +1614,9 @@
      "translation": "I had a lovely day.",
      "answer": "pick",
      "options": [
-      "Una je imala težak dan.",
-      "Gde si bila, ljubavi?",
-      "Imao sam lep dan."
+      "Nije bilo gužve.",
+      "Imao sam lep dan.",
+      "Gde je bila utakmica?"
      ]
     },
     {
@@ -1638,8 +1635,8 @@
      "translation": "The trip was lovely.",
      "answer": "pick",
      "options": [
-      "Gde je bila utakmica?",
-      "Bio sam kod kuće.",
+      "Gde ste bili?",
+      "Putovanje je bilo dugo.",
       "Putovanje je bilo lepo."
      ]
     },
@@ -1660,8 +1657,8 @@
      "answer": "pick",
      "options": [
       "Gde je bila utakmica?",
-      "Stefan je imao mnogo posla prošle nedelje.",
-      "Bilo je super!"
+      "Gde si bila, ljubavi?",
+      "Imao sam težak dan."
      ]
     },
     {
@@ -1680,9 +1677,9 @@
      "translation": "It was hot at the seaside.",
      "answer": "pick",
      "options": [
-      "Putovanje je bilo dugo.",
-      "Ljudi su bili super.",
-      "Na moru je bilo vruće."
+      "Bio sam kod babe. Bilo je lepo.",
+      "Na moru je bilo vruće.",
+      "Svi su bili tamo."
      ]
     }
    ]

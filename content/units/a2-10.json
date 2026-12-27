@@ -364,55 +364,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "When is Tara coming?",
-     "optionsLang": "en",
+     "question": "*Kad dolazi Tara?*",
+     "optionsLang": "sr",
      "options": [
-      "On Sunday",
-      "On Friday around five",
-      "On Saturday morning"
+      "U nedelju",
+      "U petak, oko pet",
+      "U subotu ujutru"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Tara: *U petak, oko pet.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How does Alberto get to work?",
-     "optionsLang": "en",
+     "question": "*Kako Alberto ide na posao?*",
+     "optionsLang": "sr",
      "options": [
-      "By car, with Una",
-      "On foot, ten minutes",
-      "By bus, half an hour"
+      "Peške",
+      "Autobusom",
+      "Taksijem"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Jeste. Od kuće do posla idem peške, deset minuta.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Kad si slobodan?",
-     "translation": "When are you free?",
-     "options": [
-      "Posle pet.",
-      "Do slobodan.",
-      "Posle pet je."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Posle pet.",
+     "translation": "After five.",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Je l' stan blizu centra?",
-     "translation": "Is the flat near the centre?",
-     "options": [
-      "Blizu centar.",
-      "Jeste, blizu je.",
-      "Centra je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Yes, it's near.",
+     "accepted": [
+      "Jeste, blizu je."
      ],
-     "correct": 1
+     "distractors": [
+      "kola",
+      "neće"
+     ]
     },
     {
      "id": "e6",
@@ -494,8 +490,8 @@
      "answer": "pick",
      "options": [
       "Idem do kuće.",
-      "Volim sve osim piva.",
-      "Posle ručka."
+      "Kafa bez mleka.",
+      "Iz grada do sela ima sat vremena."
      ]
     },
     {
@@ -533,8 +529,8 @@
       "From Belgrade to Novi Sad it's an hour."
      ],
      "distractors": [
-      "why",
-      "near"
+      "village",
+      "that's"
      ]
     },
     {
@@ -617,9 +613,9 @@
      "translation": "Tara is from Belgrade.",
      "answer": "pick",
      "options": [
-      "Pre ručka popijem kafu.",
-      "Tara je iz Beograda.",
-      "Umesto toga, idemo u park."
+      "Idem po hleb.",
+      "Došao sam iz Beograda.",
+      "Tara je iz Beograda."
      ]
     },
     {
@@ -643,7 +639,7 @@
      ],
      "distractors": [
       "except",
-      "hundred"
+      "ill"
      ]
     },
     {
@@ -741,9 +737,9 @@
      "translation": "The bakery is next to the flat.",
      "answer": "pick",
      "options": [
-      "Od Beograda do Novog Sada ima sat vremena.",
       "Pekara je pored stana.",
-      "Izašao sam iz kuće rano."
+      "Vozim te do kuće.",
+      "Idem do kuće."
      ]
     },
     {
@@ -766,7 +762,7 @@
       "We live near the centre."
      ],
      "distractors": [
-      "dinner",
+      "were",
       "sugar"
      ]
     },
@@ -865,9 +861,9 @@
      "translation": "After dinner we watch a series.",
      "answer": "pick",
      "options": [
+      "Bilo je oko sto ljudi.",
       "Posle večere gledamo seriju.",
-      "Umesto kafe, pijem čaj.",
-      "Pekara je pored stana."
+      "Od kuće do posla idem peške."
      ]
     },
     {
@@ -905,8 +901,8 @@
       "Before lunch I have a coffee."
      ],
      "distractors": [
-      "because",
-      "study"
+      "wine",
+      "arriving"
      ]
     },
     {
@@ -989,9 +985,9 @@
      "translation": "I'm late because of work.",
      "answer": "pick",
      "options": [
-      "Vozim te do kuće.",
+      "Umesto piva, pili smo vino.",
       "Kasnim zbog posla.",
-      "Od kuće do posla."
+      "Živimo blizu centra."
      ]
     },
     {
@@ -1014,8 +1010,8 @@
       "I was ill, that's why I didn't work."
      ],
      "distractors": [
-      "flat",
-      "with"
+      "no",
+      "of"
      ]
     },
     {
@@ -1117,8 +1113,8 @@
      "translation": "A coffee without sugar, please.",
      "answer": "pick",
      "options": [
-      "Baba živi blizu sela? Ne, na selu.",
-      "Kafana je blizu stana.",
+      "Jelena dolazi iz Novog Sada.",
+      "Zbog toga.",
       "Kafa bez šećera, molim."
      ]
     },
@@ -1142,8 +1138,8 @@
       "Over the weekend we were at granny's."
      ],
      "distractors": [
-      "staying",
-      "was"
+      "there's",
+      "there"
      ]
     },
     {
@@ -1204,9 +1200,9 @@
      "translation": "That's why I love Belgrade.",
      "answer": "pick",
      "options": [
-      "Kasnim zbog posla.",
+      "Idemo u šetnju?",
       "Zbog toga volim Beograd.",
-      "Idemo u šetnju?"
+      "Oko pet."
      ]
     },
     {
@@ -1225,9 +1221,9 @@
      "translation": "Shall we go to the kafana tonight?",
      "answer": "pick",
      "options": [
-      "Umesto kafe, pijem čaj.",
-      "Idem kući posle posla.",
-      "Idemo u kafanu večeras?"
+      "Idemo u kafanu večeras?",
+      "Radim od devet do pet.",
+      "Idem do kuće po jaknu."
      ]
     },
     {
@@ -1246,9 +1242,9 @@
      "translation": "It's an hour to the village.",
      "answer": "pick",
      "options": [
+      "Do sela ima sat vremena.",
       "Baba živi blizu sela? Ne, na selu.",
-      "Idem po Unu na posao.",
-      "Do sela ima sat vremena."
+      "Umesto toga, kuvam ja!"
      ]
     },
     {
@@ -1268,8 +1264,8 @@
      "answer": "pick",
      "options": [
       "Idem do kuće po jaknu.",
-      "Umesto piva, pili smo vino.",
-      "Umesto kafe, pijem čaj."
+      "Osim Une.",
+      "Posle toga sam spavao."
      ]
     },
     {
@@ -1289,8 +1285,8 @@
      "answer": "pick",
      "options": [
       "Idem po hleb.",
-      "Posle toga sam spavao.",
-      "Do sela ima sat vremena."
+      "Došao sam iz Beograda.",
+      "Vozim te do kuće."
      ]
     },
     {
@@ -1309,9 +1305,9 @@
      "translation": "Does granny live near the village? No, in the village.",
      "answer": "pick",
      "options": [
-      "Od Beograda do Novog Sada ima sat vremena.",
-      "Baba živi blizu sela? Ne, na selu.",
-      "Kasnim zbog posla."
+      "Kafa bez mleka.",
+      "Došao sam iz Beograda.",
+      "Baba živi blizu sela? Ne, na selu."
      ]
     },
     {
@@ -1330,8 +1326,8 @@
      "translation": "Shall we go for a walk?",
      "answer": "pick",
      "options": [
-      "Tara je kod nas preko vikenda.",
-      "Pre ručka popijem kafu.",
+      "Posle ručka idem u šetnju.",
+      "Nema toga u Italiji!",
       "Idemo u šetnju?"
      ]
     }
@@ -1380,8 +1376,8 @@
       "My morning bus is late."
      ],
      "distractors": [
-      "dinner",
-      "bread"
+      "of",
+      "sad"
      ]
     },
     {
@@ -1407,8 +1403,8 @@
       "The night bus goes to the centre."
      ],
      "distractors": [
-      "were",
-      "hundred"
+      "five",
+      "is"
      ]
     },
     {
@@ -1434,8 +1430,8 @@
       "The distance from the flat to work isn't great."
      ],
      "distractors": [
-      "except",
-      "that's"
+      "on",
+      "pick"
      ]
     },
     {
@@ -1590,16 +1586,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Ko je bio na žurci?",
-     "translation": "Who was at the party?",
-     "options": [
-      "Svi osim Stefan.",
-      "Svi osim Stefana.",
-      "Osim je."
+     "type": "fill",
+     "text": "Svi osim ___.",
+     "translation": "Everyone except Stefan.",
+     "accepted": [
+      "Stefana"
      ],
-     "correct": 1
+     "options": [
+      "Stefana",
+      "Stefan"
+     ]
     },
     {
      "id": "e3",
@@ -1652,9 +1648,9 @@
      "translation": "From town to the village it's an hour.",
      "answer": "pick",
      "options": [
-      "Iz grada smo došli kasno.",
+      "Idem po hleb.",
       "Iz grada do sela ima sat vremena.",
-      "Od kuće do posla."
+      "Bio sam bolestan, zbog toga nisam radio."
      ]
     },
     {
@@ -1673,9 +1669,9 @@
      "translation": "After that I slept.",
      "answer": "pick",
      "options": [
+      "Pekara je pored stana.",
       "Posle toga sam spavao.",
-      "Koliko ima od stana do centra?",
-      "Živimo blizu centra."
+      "Idem do kuće."
      ]
     },
     {

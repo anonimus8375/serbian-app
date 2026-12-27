@@ -309,55 +309,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is Una?",
-     "optionsLang": "en",
+     "question": "*Kakav je stan bez Une?*",
+     "optionsLang": "sr",
      "options": [
-      "At Lidija's, for lunch",
-      "In Italy, on holiday",
-      "In Niš, for work"
+      "Miran",
+      "Čist",
+      "Prazan"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Dobro, ali nedostaješ mi. Stan je prazan bez tebe.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "When is Una coming back?",
-     "optionsLang": "en",
+     "question": "*Kad Una dolazi kući?*",
+     "optionsLang": "sr",
      "options": [
-      "Not before next week",
-      "Tomorrow morning",
-      "On Friday evening"
+      "Sledeće nedelje",
+      "U petak uveče",
+      "Sutra ujutru"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Una: *U petak uveče. Još tri dana.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Nedostaješ mi!",
-     "translation": "I miss you!",
-     "options": [
-      "I ja tebi!",
-      "I ti meni!",
-      "Nedostaje mi."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "I ti meni!",
+     "translation": "I miss you too!",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Ljubim te!",
-     "translation": "Kisses!",
-     "options": [
-      "Volim ga!",
-      "Ljubim te i ja!",
-      "Loše, kašljem."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Kisses from me too!",
+     "accepted": [
+      "Ljubim te i ja!"
      ],
-     "correct": 1
+     "distractors": [
+      "farmerke",
+      "zagrli"
+     ]
     },
     {
      "id": "e6",
@@ -438,9 +434,9 @@
      "translation": "I miss Italy.",
      "answer": "pick",
      "options": [
-      "Ti si moje srce.",
-      "Ljubim te, dušo moja.",
-      "Nedostaje mi Italija."
+      "Planiramo venčanje? Polako!",
+      "Nedostaje mi Italija.",
+      "Ljubim te, dušo."
      ]
     },
     {
@@ -478,8 +474,8 @@
       "I miss Italian coffee."
      ],
      "distractors": [
-      "flat",
-      "alberto"
+      "the",
+      "is"
      ]
     },
     {
@@ -562,9 +558,9 @@
      "translation": "Hugs!",
      "answer": "pick",
      "options": [
-      "Stan je prazan bez tebe.",
+      "Nedostaje mi italijanska kafa.",
       "Grlim te!",
-      "Nedostaje mi Italija."
+      "Laku noć, srce."
      ]
     },
     {
@@ -587,7 +583,7 @@
       "Sweet dreams, darling."
      ],
      "distractors": [
-      "heart",
+      "you're",
       "barely"
      ]
     },
@@ -690,8 +686,8 @@
      "translation": "Kisses, see you tomorrow.",
      "answer": "pick",
      "options": [
-      "Ti si moje srce.",
-      "Italijanska muzika je lepa.",
+      "Mama pita kad je venčanje!",
+      "Ljubim te i ja!",
       "Ljubim te, vidimo se sutra."
      ]
     },
@@ -715,8 +711,8 @@
       "Una is in love with Alberto."
      ],
      "distractors": [
-      "we",
-      "do"
+      "are",
+      "slowly"
      ]
     },
     {
@@ -813,9 +809,9 @@
      "translation": "The flat is empty without you.",
      "answer": "pick",
      "options": [
-      "Jedva čekam da te vidim.",
-      "Hoćeš da živimo zajedno? Već živimo!",
-      "Stan je prazan bez tebe."
+      "Frižider je prazan!",
+      "Stan je prazan bez tebe.",
+      "Nedostaje mi mama."
      ]
     },
     {
@@ -838,8 +834,8 @@
       "I miss your hugs."
      ],
      "distractors": [
-      "goodnight",
-      "give"
+      "one",
+      "alberto"
      ]
     },
     {
@@ -936,8 +932,8 @@
      "answer": "pick",
      "options": [
       "Hoćeš da živimo zajedno? Već živimo!",
-      "Nedostaje mi more.",
-      "Grlim te!"
+      "Zaljubljen sam kao prvi dan.",
+      "Ovo je italijanska kafa."
      ]
     },
     {
@@ -960,8 +956,8 @@
       "Mum is asking when the wedding is!"
      ],
      "distractors": [
-      "already",
-      "give"
+      "together",
+      "alberto"
      ]
     },
     {
@@ -1035,9 +1031,9 @@
      "translation": "Do you miss me?",
      "answer": "pick",
      "options": [
-      "Nedostaješ mi.",
-      "Mnogo mi značiš.",
-      "Nedostajem ti?"
+      "Laku noć, srce.",
+      "Nedostajem ti?",
+      "Jedan poljubac za laku noć."
      ]
     },
     {
@@ -1056,9 +1052,9 @@
      "translation": "The fridge is empty!",
      "answer": "pick",
      "options": [
-      "Frižider je prazan!",
-      "Grlim te i ljubim.",
-      "Mnogo mi značiš."
+      "Videćemo!",
+      "Ovo je italijanska kafa.",
+      "Frižider je prazan!"
      ]
     },
     {
@@ -1077,9 +1073,9 @@
      "translation": "I barely made it!",
      "answer": "pick",
      "options": [
-      "Nedostaje mi italijanska kafa.",
-      "Ti si moje srce.",
-      "Jedva sam stigao!"
+      "Nedostaješ mi.",
+      "Jedva sam stigao!",
+      "Una je zaljubljena."
      ]
     },
     {
@@ -1098,9 +1094,9 @@
      "translation": "Italian music is lovely.",
      "answer": "pick",
      "options": [
-      "Nedostaješ mi mnogo.",
-      "Italijanska pica je najbolja? Možda!",
-      "Italijanska muzika je lepa."
+      "Vraćaš se kasno?",
+      "Italijanska muzika je lepa.",
+      "Mnogo mi značiš."
      ]
     },
     {
@@ -1119,9 +1115,9 @@
      "translation": "We're planning a holiday in Greece.",
      "answer": "pick",
      "options": [
-      "Kad se vratiš, idemo na večeru.",
       "Planiramo letovanje u Grčkoj.",
-      "Jedva čekam petak!"
+      "I ti meni!",
+      "Frižider je prazan!"
      ]
     },
     {
@@ -1140,9 +1136,9 @@
      "translation": "Are you coming back late?",
      "answer": "pick",
      "options": [
-      "Ovo je italijanska kafa.",
-      "Vraćaš se kasno?",
-      "Idemo na more zajedno."
+      "Zaljubljen sam kao prvi dan.",
+      "Ljubim te.",
+      "Vraćaš se kasno?"
      ]
     }
    ]
@@ -1186,8 +1182,8 @@
       "A long-distance relationship is hard."
      ],
      "distractors": [
-      "go",
-      "hugs"
+      "we'll",
+      "to"
      ]
     },
     {
@@ -1213,8 +1209,8 @@
       "I can't wait for our meeting."
      ],
      "distractors": [
-      "hug",
-      "are"
+      "sea",
+      "dinner"
      ]
     },
     {
@@ -1311,8 +1307,8 @@
       "Una and Ana are inseparable."
      ],
      "distractors": [
-      "kiss",
-      "it's"
+      "give",
+      "your"
      ]
     },
     {
@@ -1338,7 +1334,7 @@
       "I love your tenderness."
      ],
      "distractors": [
-      "lot",
+      "mum",
       "late"
      ]
     },
@@ -1472,16 +1468,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Nedostaje ti Una?",
-     "translation": "Do you miss Una?",
-     "options": [
-      "Mnogo mi nedostaje.",
-      "Una je.",
-      "Mnogo mi nedostaješ."
+     "type": "fill",
+     "text": "Mnogo mi ___.",
+     "translation": "I miss her a lot.",
+     "accepted": [
+      "nedostaje"
      ],
-     "correct": 0
+     "options": [
+      "nedostaješ",
+      "nedostaje"
+     ]
     },
     {
      "id": "e3",
@@ -1534,9 +1530,9 @@
      "translation": "One goodnight kiss.",
      "answer": "pick",
      "options": [
+      "Ljubim te.",
       "Jedan poljubac za laku noć.",
-      "Nedostaje mi Una.",
-      "Idemo na more zajedno."
+      "Šta planiramo za vikend?"
      ]
     },
     {
@@ -1556,8 +1552,8 @@
      "answer": "pick",
      "options": [
       "Nedostaje mi more.",
-      "Volim te.",
-      "Mama pita kad je venčanje!"
+      "Hoćeš da živimo zajedno? Već živimo!",
+      "Nedostaje mi mama."
      ]
     },
     {

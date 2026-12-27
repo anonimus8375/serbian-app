@@ -521,68 +521,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who's cooking tonight?",
-     "optionsLang": "en",
+     "question": "*Ko je danas domaćin?*",
+     "optionsLang": "sr",
      "options": [
       "Alberto",
-      "Una",
-      "Lidija"
+      "Nenad",
+      "Una"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Una je danas gost. Ja sam domaćin!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How many pies did Alberto bake?",
-     "optionsLang": "en",
+     "question": "*Koja pita je dobra?*",
+     "optionsLang": "sr",
      "options": [
-      "Two",
-      "One",
-      "Three"
+      "Druga",
+      "Treća",
+      "Prva"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Ja sam je ispekao, baba. Tri puta. Treća je dobra.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Who's the last guest?",
-     "optionsLang": "en",
+     "question": "*Ko je poslednji gost?*",
+     "optionsLang": "sr",
      "options": [
-      "Deda Sveta",
-      "Marko's boss",
-      "Vesna's son"
+      "Vesna",
+      "Sveta",
+      "Marko"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Deda Sveta: *Dobro veče! Kasnim li?*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Mogu li da pomognem?",
-     "translation": "Can I help?",
-     "options": [
-      "Ne, ne! Vi ste gosti. Izvolite, sedite!",
-      "Boli me kičma, treba mi uput.",
-      "Ne, ne! Vi ste gost. Izvolite, sedi!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "No, no! You're guests. Please, sit down!",
+     "accepted": [
+      "Ne, ne! Vi ste gosti. Izvolite, sedite!"
      ],
-     "correct": 0
+     "distractors": [
+      "proveo",
+      "plavu"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Hvala, pun sam!",
-     "translation": "Thanks, I'm full!",
-     "options": [
-      "\"Danas ću govoriti o…\"",
-      "Ma hajde, samo malo! Ima još!",
-      "Ma hajde, samo mala! Ima još!"
+     "type": "fill",
+     "text": "Ma hajde, samo ___! Ima još!",
+     "translation": "Oh come on, just a little! There's more!",
+     "accepted": [
+      "malo"
      ],
-     "correct": 1
+     "options": [
+      "malo",
+      "mala"
+     ]
     },
     {
      "id": "e7",
@@ -670,9 +673,9 @@
      "translation": "They're coming to our place for the first time.",
      "answer": "pick",
      "options": [
-      "Uzmite još malo, ima još!",
       "Dolaze prvi put kod nas.",
-      "Stolnjak je beo, pazi na vino!"
+      "Stavi paprike i sirće u činiju.",
+      "Šta kuvamo?"
      ]
     },
     {
@@ -695,8 +698,8 @@
       "We've got eight guests, and six chairs."
      ],
      "distractors": [
-      "pasta's",
-      "wine"
+      "place",
+      "bed"
      ]
     },
     {
@@ -795,9 +798,9 @@
      "translation": "Pasta cooks for ten minutes.",
      "answer": "pick",
      "options": [
-      "Osećajte se kao kod kuće! Kafa ili sok?",
+      "Zelena ili crvena paprika?",
       "Testenina se kuva deset minuta.",
-      "Dođite u subotu!"
+      "Gde je sirće?"
      ]
     },
     {
@@ -820,8 +823,8 @@
       "Cooking for eight people is no joke."
      ],
      "distractors": [
-      "red",
-      "minutes"
+      "morning",
+      "pasta's"
      ]
     },
     {
@@ -919,9 +922,9 @@
      "translation": "You don't have to take your shoes off.",
      "answer": "pick",
      "options": [
-      "Ova pršuta je najbolja.",
       "Ne morate da skidate cipele.",
-      "Osećajte se kao kod kuće! Kafa ili sok?"
+      "U zdravlje domaćina!",
+      "Šta kuvamo?"
      ]
     },
     {
@@ -944,8 +947,8 @@
       "The hostess is looking for the new tablecloth."
      ],
      "distractors": [
-      "who",
-      "alberto"
+      "cooked",
+      "it's"
      ]
     },
     {
@@ -1048,9 +1051,9 @@
      "translation": "I cooked everything myself!",
      "answer": "pick",
      "options": [
-      "Testo je u frižideru.",
-      "Sve sam sam skuvao!",
-      "Spremio je večeru za njih dvoje."
+      "Probajte ovu pršutu, iz Italije je!",
+      "Dodaj mi tu činiju, molim te.",
+      "Sve sam sam skuvao!"
      ]
     },
     {
@@ -1073,8 +1076,8 @@
       "There's a little meat left in the pan."
      ],
      "distractors": [
-      "at",
-      "watching"
+      "shoes",
+      "sit"
      ]
     },
     {
@@ -1181,9 +1184,9 @@
      "translation": "Let's drink to Duda!",
      "answer": "pick",
      "options": [
+      "Osećajte se kao kod kuće.",
       "Hajde da nazdravimo za Dudu!",
-      "Mama je skuvala ručak za sve.",
-      "Spremio sam ti krevet."
+      "Mama je skuvala ručak za sve."
      ]
     },
     {
@@ -1206,8 +1209,8 @@
       "This family's mine now too."
      ],
      "distractors": [
-      "pan",
-      "table"
+      "an",
+      "for"
      ]
     },
     {
@@ -1310,9 +1313,9 @@
      "translation": "I've prepared a bit of pie for you to take.",
      "answer": "pick",
      "options": [
-      "Sve sam sam skuvao!",
-      "Činija je puna jabuka.",
-      "Spremio sam vam malo pite za put."
+      "Ko nije probao prase?",
+      "Spremio sam vam malo pite za put.",
+      "Treba nam veći stolnjak."
      ]
     },
     {
@@ -1335,8 +1338,8 @@
       "Next time at our place!"
      ],
      "distractors": [
-      "now",
-      "slava"
+      "makes",
+      "down"
      ]
     },
     {
@@ -1411,9 +1414,9 @@
      "translation": "Where's the vinegar?",
      "answer": "pick",
      "options": [
-      "Šta te opušta?",
-      "Prvo pršuta i sir, pa supa.",
-      "Gde je sirće?"
+      "Tava je još vruća.",
+      "Gde je sirće?",
+      "Kuvanje me opušta."
      ]
     },
     {
@@ -1424,9 +1427,9 @@
      "translation": "The peppers are for ajvar.",
      "answer": "pick",
      "options": [
+      "Domaćica je umorna, ali srećna.",
       "Paprike su za ajvar.",
-      "Vi ste prvi put kod nas, izvolite!",
-      "Ostalo je malo mesa u tavi."
+      "Činija je puna jabuka."
      ]
     },
     {
@@ -1445,9 +1448,9 @@
      "translation": "The pasta's ready, to the table!",
      "answer": "pick",
      "options": [
-      "Uzmite još malo!",
-      "Šta te opušta?",
-      "Testenina je gotova, za sto!"
+      "Kuvanje za osam ljudi nije šala.",
+      "Testenina je gotova, za sto!",
+      "Ostalo je malo mesa u tavi."
      ]
     },
     {
@@ -1466,8 +1469,8 @@
      "translation": "Duda makes the pie dough.",
      "answer": "pick",
      "options": [
-      "Kuvanje za osam ljudi nije šala.",
-      "Činija je puna jabuka.",
+      "Dođite u subotu!",
+      "Paprike su za ajvar.",
       "Testo za pitu pravi Duda."
      ]
     },
@@ -1487,9 +1490,9 @@
      "translation": "The piglet's for the slava.",
      "answer": "pick",
      "options": [
+      "Kuvanje za osam ljudi nije šala.",
       "Pitu sam ispekao jutros.",
-      "Prase je za slavu.",
-      "Domaćica traži novi stolnjak."
+      "Prase je za slavu."
      ]
     },
     {
@@ -1508,9 +1511,9 @@
      "translation": "Who cooked the soup?",
      "answer": "pick",
      "options": [
-      "Kuvanje za osam ljudi nije šala.",
-      "Probajte ovu pršutu, iz Italije je!",
-      "Ko je skuvao supu?"
+      "Kuvanje me opušta.",
+      "Ko je skuvao supu?",
+      "Ova porodica je sad i moja."
      ]
     }
    ]
@@ -1537,9 +1540,9 @@
      "translation": "I baked the pie this morning.",
      "answer": "pick",
      "options": [
-      "Dođite u subotu!",
-      "Pitu sam ispekao jutros.",
-      "Domaćica je umorna, ali srećna."
+      "Prase je za slavu.",
+      "Dolaze prvi put kod nas.",
+      "Pitu sam ispekao jutros."
      ]
     },
     {
@@ -1558,9 +1561,9 @@
      "translation": "He's prepared dinner for the two of them.",
      "answer": "pick",
      "options": [
-      "Da nazdravimo za ljubav i dobru hranu!",
+      "Mama je skuvala ručak za sve.",
       "Spremio je večeru za njih dvoje.",
-      "Dođite u subotu!"
+      "Stavi paprike i sirće u činiju."
      ]
     },
     {
@@ -1580,8 +1583,8 @@
      "answer": "pick",
      "options": [
       "Domaćica je umorna, ali srećna.",
-      "Pozvali smo celu porodicu.",
-      "Una je skuvala kafu."
+      "Spremio sam ti krevet.",
+      "Uzmite još malo, ima još!"
      ]
     },
     {
@@ -1600,9 +1603,9 @@
      "translation": "Have a good trip and a nice holiday!",
      "answer": "pick",
      "options": [
-      "Šta kuvamo?",
+      "Kuvanje me opušta.",
       "Srećan put i lep odmor!",
-      "Pitajte domaćina gde je kupatilo."
+      "Spremio je večeru za njih dvoje."
      ]
     },
     {
@@ -1621,9 +1624,9 @@
      "translation": "What relaxes you?",
      "answer": "pick",
      "options": [
+      "Uzmite još malo!",
       "Šta te opušta?",
-      "Ova tava je teška!",
-      "Ova porodica je sad i moja."
+      "Pozvali smo celu porodicu."
      ]
     },
     {
@@ -1650,9 +1653,9 @@
      "translation": "A green or a red pepper?",
      "answer": "pick",
      "options": [
-      "Ne morate da skidate cipele.",
+      "Mama je skuvala ručak za sve.",
       "Zelena ili crvena paprika?",
-      "Činija je puna jabuka."
+      "Kuvanje me opušta."
      ]
     },
     {
@@ -1712,8 +1715,8 @@
       "The coffee is on the tray."
      ],
      "distractors": [
-      "of",
-      "invited"
+      "then",
+      "careful"
      ]
     },
     {
@@ -1739,8 +1742,8 @@
       "Pass me the cutlery."
      ],
      "distractors": [
-      "piglet's",
-      "no"
+      "prepared",
+      "hour"
      ]
     },
     {
@@ -1766,8 +1769,8 @@
       "Bring a jug of water."
      ],
      "distractors": [
-      "ready",
-      "family"
+      "chairs",
+      "we've"
      ]
     },
     {
@@ -1890,8 +1893,8 @@
       "This is my favourite mug."
      ],
      "distractors": [
-      "two",
-      "dough's"
+      "prosciutto",
+      "looking"
      ]
     },
     {
@@ -1917,8 +1920,8 @@
       "Put the ajvar in a small bowl."
      ],
      "distractors": [
-      "try",
-      "pan"
+      "looking",
+      "new"
      ]
     },
     {
@@ -2023,8 +2026,8 @@
       "Snacks go with rakija."
      ],
      "distractors": [
-      "got",
-      "hostess"
+      "everything",
+      "joke"
      ]
     },
     {
@@ -2050,8 +2053,8 @@
       "I love pickled peppers."
      ],
      "distractors": [
-      "italy",
-      "hour"
+      "lunch",
+      "table"
      ]
     },
     {
@@ -2077,8 +2080,8 @@
       "Did you feed the dog?"
      ],
      "distractors": [
-      "prepared",
-      "cooked"
+      "trainers",
+      "little"
      ]
     },
     {
@@ -2174,8 +2177,8 @@
       "The bread is warm and crispy."
      ],
      "distractors": [
-      "we",
-      "tonight"
+      "invited",
+      "dinner"
      ]
     },
     {
@@ -2201,8 +2204,8 @@
       "Coffee is bitter without sugar."
      ],
      "distractors": [
-      "i'm",
-      "standing"
+      "ready",
+      "hostess"
      ]
     },
     {
@@ -2299,8 +2302,8 @@
       "What a smell! What are you cooking?"
      ],
      "distractors": [
-      "tried",
-      "don't"
+      "fridge",
+      "bit"
      ]
     },
     {
@@ -2326,8 +2329,8 @@
       "I love the aroma of coffee."
      ],
      "distractors": [
-      "we've",
-      "ready"
+      "hostess",
+      "lunch"
      ]
     },
     {
@@ -2473,9 +2476,9 @@
      "translation": "We need a bigger tablecloth.",
      "answer": "pick",
      "options": [
-      "Muzika me opušta posle posla.",
-      "Osećajte se kao kod kuće.",
-      "Treba nam veći stolnjak."
+      "Treba nam veći stolnjak.",
+      "Hvala što ste došli!",
+      "U zdravlje domaćina!"
      ]
     },
     {
@@ -2494,9 +2497,9 @@
      "translation": "Pass me that bowl, please.",
      "answer": "pick",
      "options": [
-      "Pozvali smo celu porodicu.",
-      "Dodaj mi tu činiju, molim te.",
-      "Ova porodica je sad i moja."
+      "Dođite u subotu, ja kuvam!",
+      "Srećan put, javite se kad stignete!",
+      "Dodaj mi tu činiju, molim te."
      ]
     },
     {
@@ -2515,9 +2518,9 @@
      "translation": "The pan's still hot.",
      "answer": "pick",
      "options": [
-      "Obuci kecelju, kuvamo!",
-      "Jaja su u tavi.",
-      "Tava je još vruća."
+      "Da nazdravimo! U zdravlje domaćina!",
+      "Tava je još vruća.",
+      "Srećan put i lep odmor!"
      ]
     },
     {
@@ -2536,9 +2539,9 @@
      "translation": "Nice apron, Alberto!",
      "answer": "pick",
      "options": [
+      "Hvala što ste došli!",
       "Lepa kecelja, Alberto!",
-      "Zašto skidate jakne? Idemo odmah!",
-      "Testo je na stolu, a mačka ga gleda."
+      "Spremio je večeru za njih dvoje."
      ]
     },
     {

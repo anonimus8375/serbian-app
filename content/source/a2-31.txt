@@ -90,10 +90,10 @@ una: Smiri se! Evo ih, u jakni su. = Calm down! Here they are, they're in the ja
 you: Hvala, ljubavi. Ajde, idemo! = Thanks, darling. Come on, let's go!
 una: Pazi, stepenice! = Careful, the stairs!
 
-qe: Where are the trainers? -> Under the bed | On the table | In the jacket
-qe: Where are the keys? -> In the jacket | Under the bed | On the table
-say una: Požuri! = Hurry up! -> Čekaj malo! | Čekajte malo! | Požuri je.
-say una: Jedi nešto! = Eat something! -> Nemam vremena! | Nemaš vremena! | Jedi je.
+qs: Gde su patike? -> Ispod kreveta | Na stolu | U jakni @3
+qs: Gde su ključevi? -> U jakni | Ispod kreveta | Na stolu @9
+fill: ___ malo! = Wait a bit! (to a friend) -> Čekaj | Čekajte
+fill: ___ vremena! = I don't have time! -> Nemam | Nemaš
 q: “Don't worry” (to a friend): -> Nemoj da brineš. | Nemoj brineš. | Ne brineš.
 match: požuri = hurry up; pazi = careful!; smiri se = calm down; ovamo = over here; čekaj malo = hang on
 
@@ -187,7 +187,7 @@ roleplay: Your turn: a rushed morning with Una
 + Evo ih, u jakni! Ajde, idemo! -> end
 - Nemoj brineš. :: *Nemoj da brineš*.
 
-say tara: Šta da radim? = What should I do? -> Sedi i jedi! | Sediš i jedeš je! | Posle pet.
+s tiles: Sedi i jedi! = Sit down and eat!
 s type: Daj mi vodu, molim te. = Give me some water, please.
 s tiles: Dođi ovamo, sine! = Come here, son!
 s listen: Ne pij previše kafe. = Don't drink too much coffee.

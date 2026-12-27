@@ -94,12 +94,12 @@ una: I kilo jagoda. Može malo jeftinije? = And a kilo of strawberries. Can you 
 prodavacica: Može, za vas petsto. = Sure, for you five hundred.
 you: Hvala! Prijatno! = Thank you! Goodbye!
 
-qe: What do they buy? -> Tomatoes, peppers and strawberries | Only tomatoes, for a salad | Potatoes, cheese and eggs
-qe: Where are the tomatoes from? -> From the village | From Italy | From the shop
-say prodavacica: Još nešto? = Anything else? -> Kilo jagoda, molim. | Kilo jagode, molim. | Jagode kilo.
-say you: Je l' domaće? = Is it local? -> Domaće, iz sela! | Domaće, u selo. | Je l' je.
+qs: Šta hoće Alberto i Una? -> Paradajz, paprike i jagode | Samo paradajz | Krompir i jaja @6
+qs: Odakle je paradajz? -> Iz sela | Iz Italije | Iz Nemačke @5
+s tiles: Kilo jagoda, molim. = A kilo of strawberries, please.
+s tiles: Domaće, iz sela! = Local, from the village!
 q: “A kilo of tomatoes”: -> kilo paradajza | kilo paradajz | kila paradajz
-match: kilo = kilo; pola kile = half a kilo; flaša = bottle; litar = litre; komad = piece
+match: kilo = kilo; pola kile = half a kilo; flaša = bottle; litar = litre
 
 ## lesson Genitive endings [parts]
 s tiles: Kilo paradajza, molim. = A kilo of tomatoes, please.
@@ -173,6 +173,7 @@ s tiles-en: Lubenica je jeftina leti. = Watermelon is cheap in summer.
 s listen: Dobro, za Vas osamsto. = OK, for you eight hundred.
 s type-en: Može malo jeftinije? = Can it be a bit cheaper? / Can you make it a bit cheaper?
 match: jeftinije = cheaper; može malo jeftinije = can you make it cheaper?; paprike = peppers; jagode = strawberries
+s tiles-en: Koliko košta grožđe? = How much are the grapes?
 
 ## lesson Your turn: at the market [your-turn]
 roleplay: Your turn: buy vegetables at the market
@@ -193,7 +194,7 @@ roleplay: Your turn: buy vegetables at the market
 + Izvolite. Hvala, prijatno! -> end
 - Može malo jeftino? :: *Jeftinije* (cheaper).
 
-say una: Šta treba da kupimo? = What do we need to buy? -> Litar mleka i malo hleba. | Litar mleko i malo hleb. | Treba je.
+s listen: Litar mleka i malo hleba. = A litre of milk and some bread.
 s type: Imate li svež sir? = Do you have fresh cheese?
 s tiles: Imamo kilo grožđa. = We have a kilo of grapes.
 s listen: Jedna lubenica, molim. = One watermelon, please.

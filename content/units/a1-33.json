@@ -329,55 +329,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why don't they take the bus?",
-     "optionsLang": "en",
+     "question": "*Zašto ne idu autobusom?*",
+     "optionsLang": "sr",
      "options": [
-      "There's no bus",
-      "It's expensive",
-      "There's traffic"
+      "Zato što je daleko",
+      "Zato što je gužva",
+      "Zato što je skupo"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Una: *Linija dvadeset šest. Ali gužva je!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How do they go in the end?",
-     "optionsLang": "en",
+     "question": "*Kako idu u centar?*",
+     "optionsLang": "sr",
      "options": [
-      "By taxi",
-      "On foot all the way",
-      "By tram"
+      "Tramvajem",
+      "Autobusom",
+      "Taksijem"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Una: *Taksi je skup. Idemo tramvajem?*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kako idemo?",
+     "type": "listen",
+     "text": "Kako idemo?",
      "translation": "How are we going?",
-     "options": [
-      "Tramvaj.",
-      "Sa tramvaj.",
-      "Tramvajem."
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Imaš li kartu?",
-     "translation": "Do you have a ticket?",
-     "options": [
-      "Imaš.",
-      "Karta je.",
-      "Imam."
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Imaš li kartu?",
+     "accepted": [
+      "Do you have a ticket?"
      ],
-     "correct": 2
+     "distractors": [
+      "late",
+      "take"
+     ]
     },
     {
      "id": "e6",
@@ -458,9 +454,9 @@
      "translation": "Which bus goes to the centre?",
      "answer": "pick",
      "options": [
+      "Marko vozi.",
       "Koji autobus ide do centra?",
-      "Taksi je skup.",
-      "Vozim ja!"
+      "Auto je mali."
      ]
     },
     {
@@ -498,8 +494,8 @@
       "This line goes to the centre."
      ],
      "distractors": [
-      "bus",
-      "italy"
+      "do",
+      "small"
      ]
     },
     {
@@ -582,9 +578,9 @@
      "translation": "We're going by taxi.",
      "answer": "pick",
      "options": [
-      "Koji autobus ide do centra, molim vas?",
-      "Idemo taksijem.",
-      "Tara ide peške."
+      "Vozač, ovde silazim!",
+      "Voz je skup?",
+      "Idemo taksijem."
      ]
     },
     {
@@ -621,8 +617,8 @@
       "Is the driver Serbian? He is."
      ],
      "distractors": [
-      "expensive",
-      "old"
+      "where's",
+      "goes"
      ]
     },
     {
@@ -705,9 +701,9 @@
      "translation": "Marko is driving.",
      "answer": "pick",
      "options": [
-      "Vozač, ovde silazim!",
+      "Koji autobus ide do centra?",
       "Marko vozi.",
-      "Auto je star, ali vozi."
+      "Karta je za autobus."
      ]
     },
     {
@@ -730,8 +726,8 @@
       "Do you have a car?"
      ],
      "distractors": [
-      "walking",
-      "he"
+      "line",
+      "let's"
      ]
     },
     {
@@ -819,9 +815,9 @@
      "translation": "Five minutes on foot.",
      "answer": "pick",
      "options": [
-      "Pet minuta peške.",
-      "Tara ide peške.",
-      "Idemo taksijem."
+      "Auto je mali.",
+      "Idemo peške do restorana?",
+      "Pet minuta peške."
      ]
     },
     {
@@ -844,8 +840,8 @@
       "Bike or on foot?"
      ],
      "distractors": [
-      "there's",
-      "walking"
+      "train",
+      "town"
      ]
     },
     {
@@ -860,7 +856,7 @@
      "id": "e7",
      "reviewed": true,
      "type": "choice",
-     "question": "“Peške” means:",
+     "question": "*Peške* What does it mean?",
      "optionsLang": "en",
      "options": [
       "by bike",
@@ -940,8 +936,8 @@
      "translation": "I have two tickets.",
      "answer": "pick",
      "options": [
-      "Gde je karta?",
-      "Volim da idem peške.",
+      "Una ide sa mnom.",
+      "Onda idemo peške.",
       "Imam dve karte."
      ]
     },
@@ -965,8 +961,8 @@
       "The ticket is for the bus."
      ],
      "distractors": [
-      "go",
-      "behind"
+      "do",
+      "we're"
      ]
     },
     {
@@ -1063,9 +1059,9 @@
      "translation": "Una is going with me.",
      "answer": "pick",
      "options": [
+      "Imaš li kola?",
       "Una ide sa mnom.",
-      "Idemo tramvajem.",
-      "Koji autobus ide do centra?"
+      "Hajde da uzmemo taksi."
      ]
     },
     {
@@ -1149,9 +1145,9 @@
      "translation": "Is the train expensive?",
      "answer": "pick",
      "options": [
-      "Hajde da uzmemo taksi.",
-      "Vozim ja!",
-      "Voz je skup?"
+      "Imaš li kartu?",
+      "Voz je skup?",
+      "Taksi je skup."
      ]
     },
     {
@@ -1172,8 +1168,8 @@
       "A taxi to the restaurant, please."
      ],
      "distractors": [
-      "do",
-      "marko"
+      "ticket",
+      "here"
      ]
     },
     {
@@ -1192,9 +1188,9 @@
      "translation": "Who's driving?",
      "answer": "pick",
      "options": [
-      "Hajde da uzmemo taksi, kasno je.",
-      "Ko vozi?",
-      "Volim da idem peške."
+      "Gužva je u gradu.",
+      "Pet minuta peške.",
+      "Ko vozi?"
      ]
     },
     {
@@ -1223,8 +1219,8 @@
      "translation": "Do you have a bike?",
      "answer": "pick",
      "options": [
-      "Ova linija ide do centra.",
-      "Silazim ovde.",
+      "Imaš li kartu?",
+      "Karta je za autobus.",
       "Imaš li bicikl?"
      ]
     }
@@ -1277,8 +1273,8 @@
       "I go to work by trolleybus."
      ],
      "distractors": [
-      "here",
-      "restaurant"
+      "it's",
+      "here"
      ]
     },
     {
@@ -1304,8 +1300,8 @@
       "I don't have a car, I ride a scooter."
      ],
      "distractors": [
-      "coming",
-      "five"
+      "please",
+      "do"
      ]
     },
     {
@@ -1332,8 +1328,8 @@
       "I have a ticket, but where's the ticket inspector?"
      ],
      "distractors": [
-      "please",
-      "this"
+      "let's",
+      "walking"
      ]
     },
     {
@@ -1531,16 +1527,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kako ideš na posao?",
+     "type": "listen",
+     "text": "Kako ideš na posao?",
      "translation": "How do you get to work?",
-     "options": [
-      "Autobus.",
-      "Sa autobusom.",
-      "Autobusom."
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1592,9 +1582,9 @@
      "translation": "There's traffic in town.",
      "answer": "pick",
      "options": [
-      "Taksi je skup.",
-      "Gužva je u gradu.",
-      "Gde je taksi?"
+      "Vozač je Srbin? Jeste.",
+      "Idemo kolima ili vozom?",
+      "Gužva je u gradu."
      ]
     },
     {

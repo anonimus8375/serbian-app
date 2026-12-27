@@ -366,68 +366,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who has died?",
-     "optionsLang": "en",
+     "question": "*Ko je preminuo?*",
+     "optionsLang": "sr",
      "options": [
-      "Stefan's grandfather",
-      "Stefan's father, after an illness",
-      "Stefan's old boss"
+      "Stefanov šef",
+      "Stefanov otac",
+      "Stefanov deda"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Stefan: *Nije. Deda je preminuo sinoć.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "When is the funeral?",
-     "optionsLang": "en",
+     "question": "*Kad je sahrana?*",
+     "optionsLang": "sr",
      "options": [
-      "Tomorrow at noon",
-      "Tonight at eight",
-      "On Sunday morning"
+      "Sutra u podne",
+      "Večeras u osam",
+      "U nedelju ujutru"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Stefan: *Sutra u podne. Ne moraš da dolaziš.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto tell Stefan not to worry about?",
-     "optionsLang": "en",
+     "question": "*Za šta Stefan ne treba da brine?*",
+     "optionsLang": "sr",
      "options": [
-      "The flowers",
-      "Money",
-      "Work"
+      "Za pare",
+      "Za cveće",
+      "Za posao"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Naravno da dolazim. I ne brini za posao.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Deda je preminuo sinoć.",
-     "translation": "Granddad passed away last night.",
-     "options": [
-      "Ja sam.",
-      "Moje saučešće, Stefane.",
-      "Svaka čast, Stefane."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "My condolences, Stefan.",
+     "accepted": [
+      "Moje saučešće, Stefane."
      ],
-     "correct": 1
+     "distractors": [
+      "nisam",
+      "stresa"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Ne moraš da dolaziš.",
-     "translation": "You don't have to come.",
-     "options": [
-      "Naravno da dolaziš.",
-      "Naravno da dolazim.",
-      "Skoro je gotov."
+     "type": "fill",
+     "text": "Naravno da ___.",
+     "translation": "Of course I'm coming.",
+     "accepted": [
+      "dolazim"
      ],
-     "correct": 1
+     "options": [
+      "dolazim",
+      "dolaziš"
+     ]
     },
     {
      "id": "e7",
@@ -510,9 +513,9 @@
      "translation": "Get well soon!",
      "answer": "pick",
      "options": [
-      "Tuga traži vreme.",
       "Oporavi se brzo!",
-      "Moje saučešće."
+      "Reci samo par reči.",
+      "Brzo se oporavio."
      ]
     },
     {
@@ -535,8 +538,8 @@
       "Granny was ill, but she's fine now."
      ],
      "distractors": [
-      "how",
-      "i"
+      "many",
+      "have"
      ]
     },
     {
@@ -638,9 +641,9 @@
      "translation": "She passed away on Monday.",
      "answer": "pick",
      "options": [
-      "Ovo je sat mog dede.",
-      "Preminula je u ponedeljak.",
-      "Bolest je bila duga i teška."
+      "Tu sam ako ti nešto treba.",
+      "Imam loše vesti.",
+      "Preminula je u ponedeljak."
      ]
     },
     {
@@ -663,8 +666,8 @@
       "The illness was long and hard."
      ],
      "distractors": [
-      "on",
-      "say"
+      "what",
+      "every"
      ]
     },
     {
@@ -762,9 +765,9 @@
      "translation": "May God rest his soul.",
      "answer": "pick",
      "options": [
-      "Baba je bila bolesna, ali je sad dobro.",
-      "Njena mačka je umrla.",
-      "Bog da mu dušu prosti."
+      "Bog da mu dušu prosti.",
+      "Zagrli je, treba joj podrška.",
+      "Nedostaje mi svaki dan."
      ]
     },
     {
@@ -787,8 +790,8 @@
       "It's a great loss for all of us."
      ],
      "distractors": [
-      "sad",
-      "man"
+      "we're",
+      "bought"
      ]
     },
     {
@@ -891,8 +894,8 @@
      "answer": "pick",
      "options": [
       "Svi idemo na sahranu.",
-      "Nemoj da pitaš previše.",
-      "Kakva tuga!"
+      "Imam loše vesti.",
+      "Preminula je u ponedeljak."
      ]
     },
     {
@@ -915,8 +918,8 @@
       "The cemetery's near the church."
      ],
      "distractors": [
-      "questions",
-      "got"
+      "at",
+      "know"
      ]
     },
     {
@@ -1014,9 +1017,9 @@
      "translation": "Your support means a lot to me.",
      "answer": "pick",
      "options": [
-      "Zagrli je, treba joj podrška.",
-      "Tvoja podrška mi mnogo znači.",
-      "Svi idemo na sahranu."
+      "Žao mi je zbog tvog gubitka.",
+      "Oporavi se!",
+      "Tvoja podrška mi mnogo znači."
      ]
     },
     {
@@ -1039,7 +1042,7 @@
       "I miss him every day."
      ],
      "distractors": [
-      "me",
+      "need",
       "friday"
      ]
     },
@@ -1143,9 +1146,9 @@
      "translation": "Grief takes time.",
      "answer": "pick",
      "options": [
+      "Brzo se oporavio.",
       "Tuga traži vreme.",
-      "Baba je bila bolesna, ali je sad dobro.",
-      "Moje saučešće."
+      "Žao mi je zbog tvog gubitka."
      ]
     },
     {
@@ -1168,8 +1171,8 @@
       "Don't say: I know how you feel."
      ],
      "distractors": [
-      "him",
-      "if"
+      "is",
+      "day"
      ]
     },
     {
@@ -1243,9 +1246,9 @@
      "translation": "Hug Mum for me.",
      "answer": "pick",
      "options": [
-      "Tvoja podrška mi mnogo znači.",
       "Zagrli mamu za mene.",
-      "Baba je bila bolesna, ali je sad dobro."
+      "Tu sam ako ti nešto treba.",
+      "Bog da mu dušu prosti, bio je dobar čovek."
      ]
     },
     {
@@ -1256,9 +1259,9 @@
      "translation": "I remember your granddad.",
      "answer": "pick",
      "options": [
-      "Moje saučešće.",
-      "Sećam se tvog dede.",
-      "Njena mačka je umrla."
+      "Kaže se: Bog da mu dušu prosti.",
+      "Brzo se oporavio.",
+      "Sećam se tvog dede."
      ]
     },
     {
@@ -1277,8 +1280,8 @@
      "translation": "It was always lovely at Granddad's.",
      "answer": "pick",
      "options": [
-      "Žao mi je zbog tvog gubitka.",
-      "Moje saučešće.",
+      "Nemoj da pitaš previše.",
+      "Zagrli mamu za mene.",
       "Kod dede je uvek bilo lepo."
      ]
     },
@@ -1321,8 +1324,8 @@
      "answer": "pick",
      "options": [
       "Kakva tuga!",
-      "Preminula je u ponedeljak.",
-      "Imam loše vesti."
+      "Kupio sam cveće za groblje.",
+      "Tvoja podrška mi mnogo znači."
      ]
     }
    ]
@@ -1370,8 +1373,8 @@
       "His death took us by surprise."
      ],
      "distractors": [
-      "this",
-      "i"
+      "when's",
+      "near"
      ]
     },
     {
@@ -1397,8 +1400,8 @@
       "I'm dying of laughter!"
      ],
      "distractors": [
-      "all",
-      "what"
+      "just",
+      "all"
      ]
     },
     {
@@ -1424,8 +1427,8 @@
       "The farewell was short."
      ],
      "distractors": [
-      "cemetery",
-      "rest"
+      "are",
+      "cat"
      ]
     },
     {
@@ -1521,8 +1524,8 @@
       "We share your grief."
      ],
      "distractors": [
-      "now",
-      "are"
+      "means",
+      "i"
      ]
     },
     {
@@ -1548,8 +1551,8 @@
       "You're a great comfort to me."
      ],
      "distractors": [
-      "funeral",
-      "at"
+      "at",
+      "sad"
      ]
     },
     {
@@ -1650,7 +1653,7 @@
       "We're taking flowers to the grave."
      ],
      "distractors": [
-      "soul",
+      "illness",
       "for"
      ]
     },
@@ -1677,8 +1680,8 @@
       "The old chest is in the attic."
      ],
      "distractors": [
-      "cemetery's",
-      "i"
+      "friends",
+      "granddad's"
      ]
     },
     {
@@ -1851,8 +1854,8 @@
      "translation": "May God rest his soul, he was a good man.",
      "answer": "pick",
      "options": [
-      "Drži se.",
-      "Nemoj da pitaš previše.",
+      "Oporavi se brzo!",
+      "Tu sam ako ti nešto treba.",
       "Bog da mu dušu prosti, bio je dobar čovek."
      ]
     },
@@ -1872,9 +1875,9 @@
      "translation": "He had an operation on Friday.",
      "answer": "pick",
      "options": [
-      "Izrazi mu saučešće.",
-      "Imao je operaciju u petak.",
-      "Žao mi je zbog tvog gubitka."
+      "Groblje je iza crkve.",
+      "Moje saučešće.",
+      "Imao je operaciju u petak."
      ]
     },
     {
@@ -1887,7 +1890,7 @@
      "options": [
       "Brzo se oporavio.",
       "Kupio sam cveće za groblje.",
-      "Ne moraš ništa da kažeš, samo ga zagrli."
+      "Tu sam ako ti nešto treba."
      ]
     },
     {
@@ -1898,9 +1901,9 @@
      "translation": "Her cat died.",
      "answer": "pick",
      "options": [
-      "Zagrli mamu za mene.",
-      "Oporavio sam se, ne brini.",
-      "Njena mačka je umrla."
+      "Njena mačka je umrla.",
+      "Drži se, brate.",
+      "Žao mi je zbog tvog gubitka."
      ]
     },
     {
@@ -1920,8 +1923,8 @@
      "answer": "pick",
      "options": [
       "Moja baba je preminula prošle godine.",
-      "Ne moraš ništa da kažeš, samo ga zagrli.",
-      "Žao mi je zbog tvog gubitka."
+      "Imao je operaciju u petak.",
+      "Oporavi se brzo!"
      ]
     },
     {

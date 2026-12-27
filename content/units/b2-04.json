@@ -465,28 +465,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What do the results show?",
-     "optionsLang": "en",
+     "question": "*Šta se vidi na grafikonu?*",
+     "optionsLang": "sr",
      "options": [
-      "Nothing's changed",
-      "Sales have fallen",
-      "Sales have grown"
+      "Prodaja raste",
+      "Prodaja pada",
+      "Prodaja je ista"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Kao prvo, rezultati. Kao što vidite na grafikonu, prodaja raste.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Zašto idemo peške?",
-     "translation": "Why are we walking?",
-     "options": [
-      "Nema autobusa, tako što nemamo izbora.",
-      "Nema autobusa, tako da nemamo izbora.",
-      "Visok, ćelav, sa bradom."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There's no bus, so we have no choice.",
+     "accepted": [
+      "Nema autobusa, tako da nemamo izbora."
      ],
-     "correct": 1
+     "distractors": [
+      "odeljenju",
+      "kapućino"
+     ]
     },
     {
      "id": "e4",
@@ -512,9 +513,9 @@
      "translation": "Go ahead, Alberto. The audience is waiting!",
      "answer": "pick",
      "options": [
-      "Na kraju krajeva, uspeh nije sve.",
-      "Izvolite, Alberto. Publika čeka!",
-      "Kao prvo, nemamo vremena."
+      "Koji je tvoj zaključak?",
+      "Smanjili su mi platu!",
+      "Izvolite, Alberto. Publika čeka!"
      ]
     },
     {
@@ -599,41 +600,43 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's happening with the competition in Italy?",
-     "optionsLang": "en",
+     "question": "*Šta se dešava na italijanskom tržištu?*",
+     "optionsLang": "sr",
      "options": [
-      "There isn't any",
-      "It's down",
-      "It's growing fast"
+      "Nema konkurencije",
+      "Ima pad",
+      "Sve raste"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Na italijanskom tržištu ima pad. Stoga je ovo naša prilika.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What is Alberto's conclusion?",
-     "optionsLang": "en",
+     "question": "*Šta im treba, po Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "He must move to Milan before the end of the year",
-      "Somebody's needed in Milan, but not every day",
-      "They should leave Italy and open an office in Niš"
+      "Neko u Milanu",
+      "Nova firma",
+      "Bolji grafikon"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Ukratko: treba nam neko u Milanu. Ali ne mora svaki dan.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "direktorka",
-     "line": "Dakle, koji je Vaš zaključak?",
-     "translation": "So what's your conclusion?",
-     "options": [
-      "Ukratko: prodaja raste.",
-      "Ukratko: prodaja rastem.",
-      "Kad god hoćete, baba!"
+     "type": "fill",
+     "text": "Ukratko: prodaja ___.",
+     "translation": "In short: sales are growing.",
+     "accepted": [
+      "raste"
      ],
-     "correct": 0
+     "options": [
+      "raste",
+      "rastem"
+     ]
     },
     {
      "id": "e5",
@@ -644,8 +647,8 @@
      "answer": "pick",
      "options": [
       "A konkurencija?",
-      "Ćuti, što znači da je ljuta.",
-      "Kao prvo, nemamo vremena."
+      "Kao prvo, nemamo vremena.",
+      "Tvoj doktor je u pravu."
      ]
     },
     {
@@ -715,8 +718,8 @@
      "answer": "pick",
      "options": [
       "Konkurencija je jaka, tako da moramo biti bolji.",
-      "Pritom, on ne govori ni engleski.",
-      "Govorite jasno i polako."
+      "Ukratko, bilo je super.",
+      "Pritom, on ne govori ni engleski."
      ]
     },
     {
@@ -739,8 +742,8 @@
       "Besides, we don't even have enough people."
      ],
      "distractors": [
-      "english",
-      "what's"
+      "this",
+      "attention"
      ]
     },
     {
@@ -843,9 +846,9 @@
      "translation": "The deadline's Friday. So we're working tomorrow too.",
      "answer": "pick",
      "options": [
+      "Stoga smo odlučili da ostanemo.",
       "Rok je u petak. Prema tome, radimo i sutra.",
-      "Kirija je mala, a pritom je stan u centru.",
-      "Prodaja raste, tako da je direktorka zadovoljna."
+      "Ukratko, bilo je super."
      ]
     },
     {
@@ -868,8 +871,8 @@
       "The costs are high. So we have to reduce them."
      ],
      "distractors": [
-      "all's",
-      "steady"
+      "at",
+      "growth"
      ]
     },
     {
@@ -972,9 +975,9 @@
      "translation": "We've increased revenue by five per cent.",
      "answer": "pick",
      "options": [
-      "Danas ću govoriti o našem tržištu.",
-      "Povećali smo prihod za pet procenata.",
-      "Troškove plaća firma."
+      "Ova tabela je važna.",
+      "Na kraju krajeva, uspeh nije sve.",
+      "Povećali smo prihod za pet procenata."
      ]
     },
     {
@@ -997,8 +1000,8 @@
       "She's silent, which means she's angry."
      ],
      "distractors": [
-      "thank",
-      "rent"
+      "wine",
+      "isn't"
      ]
     },
     {
@@ -1114,9 +1117,9 @@
      "translation": "Firstly, you're late. Secondly, where's the wine?",
      "answer": "pick",
      "options": [
-      "Pritom nemamo ni dovoljno ljudi.",
+      "Kao prvo, kasniš. Kao drugo, gde je vino?",
       "Povećali smo prihod za pet procenata.",
-      "Kao prvo, kasniš. Kao drugo, gde je vino?"
+      "Ne slažem se sa tim uslovima."
      ]
     },
     {
@@ -1139,8 +1142,8 @@
       "As you can see on the chart, this quarter's the best."
      ],
      "distractors": [
-      "every",
-      "go"
+      "singing",
+      "quarter"
      ]
     },
     {
@@ -1243,9 +1246,9 @@
      "translation": "What's your conclusion?",
      "answer": "pick",
      "options": [
-      "Nemam auto, tako da idem peške.",
-      "Gledajte, ovo je tabela za prošli kvartal.",
-      "Koji je tvoj zaključak?"
+      "Pričali smo o uslovima.",
+      "Koji je tvoj zaključak?",
+      "Veliki pad cena, samo danas!"
      ]
     },
     {
@@ -1268,8 +1271,8 @@
       "When all's said and done, success isn't everything."
      ],
      "distractors": [
-      "company",
-      "mean"
+      "can",
+      "or"
      ]
     },
     {
@@ -1370,8 +1373,8 @@
      "translation": "Granny always wants attention.",
      "answer": "pick",
      "options": [
-      "Kao prvo, kasniš. Kao drugo, gde je vino?",
-      "Troškove plaća firma.",
+      "Kirija je mala, a pritom je stan u centru.",
+      "Kao drugo, ovo je naš najveći uspeh.",
       "Baba uvek traži pažnju."
      ]
     },
@@ -1395,8 +1398,8 @@
       "Speak clearly and slowly."
      ],
      "distractors": [
-      "or",
-      "company"
+      "manager's",
+      "what's"
      ]
     },
     {
@@ -1484,8 +1487,8 @@
      "answer": "pick",
      "options": [
       "Rezultati stižu sutra.",
-      "Ne slažem se sa tim uslovima.",
-      "Publika je bila odlična."
+      "U ovom kvartalu radimo više.",
+      "A konkurencija?"
      ]
     },
     {
@@ -1504,8 +1507,8 @@
      "translation": "Besides, he doesn't even speak English.",
      "answer": "pick",
      "options": [
+      "Povećali smo prihod za pet procenata.",
       "Dakle, idemo ili ne idemo?",
-      "Ukratko, slažem se.",
       "Pritom, on ne govori ni engleski."
      ]
     },
@@ -1526,8 +1529,8 @@
      "answer": "pick",
      "options": [
       "Stoga Vas molim za odgovor.",
-      "Deset procenata je mnogo.",
-      "Konkurencija je jaka, tako da moramo biti bolji."
+      "U ovom kvartalu radimo više.",
+      "Veliki pad cena, samo danas!"
      ]
     },
     {
@@ -1546,9 +1549,9 @@
      "translation": "I don't understand this chart.",
      "answer": "pick",
      "options": [
-      "Govorite jasno i polako.",
       "Ne razumem ovaj grafikon.",
-      "Kirija je mala, a pritom je stan u centru."
+      "Kao što vidite na grafikonu, ovaj kvartal je najbolji.",
+      "Večera je bila veliki uspeh."
      ]
     },
     {
@@ -1597,9 +1600,9 @@
      "translation": "You've grown, darling!",
      "answer": "pick",
      "options": [
-      "Nemam auto, tako da idem peške.",
-      "Ukratko, slažem se.",
-      "Porasla si, dušo!"
+      "Kao prvo, hvala svima.",
+      "Porasla si, dušo!",
+      "Prema tome, ti si u pravu."
      ]
     },
     {
@@ -1618,9 +1621,9 @@
      "translation": "Your doctor's right.",
      "answer": "pick",
      "options": [
+      "Večera je bila veliki uspeh.",
       "Tvoj doktor je u pravu.",
-      "Gledajte, ovo je tabela za prošli kvartal.",
-      "Rok je u petak. Prema tome, radimo i sutra."
+      "Izvolite, Alberto. Publika čeka!"
      ]
     },
     {
@@ -1640,8 +1643,8 @@
      "answer": "pick",
      "options": [
       "Pričali smo o uslovima.",
-      "Gledajte, ovo je tabela za prošli kvartal.",
-      "Stoga smo odlučili da ostanemo."
+      "Tvoj doktor je u pravu.",
+      "Ne razumem ovaj grafikon."
      ]
     },
     {
@@ -1693,8 +1696,8 @@
       "Here's a short summary."
      ],
      "distractors": [
-      "happy",
-      "success"
+      "coming",
+      "go"
      ]
     },
     {
@@ -1720,8 +1723,8 @@
       "That's a significant difference."
      ],
      "distractors": [
-      "firstly",
-      "slowly"
+      "car",
+      "small"
      ]
     },
     {
@@ -1894,9 +1897,9 @@
      "translation": "The market grows every year.",
      "answer": "pick",
      "options": [
-      "Šta to znači?",
-      "Tržište raste svake godine.",
-      "Moramo da smanjimo šećer, kaže doktor."
+      "Na kraju krajeva, to je samo posao.",
+      "Kao što vidite na grafikonu, ovaj kvartal je najbolji.",
+      "Tržište raste svake godine."
      ]
     },
     {
@@ -1916,8 +1919,8 @@
      "answer": "pick",
      "options": [
       "Ovo nije rast, ovo je pad!",
-      "Kao prvo, kasniš. Kao drugo, gde je vino?",
-      "Baba uvek traži pažnju."
+      "Kao prvo, nemamo vremena.",
+      "Tržište je malo. Stoga idemo u inostranstvo."
      ]
     },
     {
@@ -1936,9 +1939,9 @@
      "translation": "Our income's small.",
      "answer": "pick",
      "options": [
+      "Deset procenata je mnogo.",
       "Šta to znači?",
-      "Naš prihod je mali.",
-      "Kao prvo, nemamo vremena."
+      "Naš prihod je mali."
      ]
     },
     {
@@ -1957,9 +1960,9 @@
      "translation": "They've put our rent up.",
      "answer": "pick",
      "options": [
+      "Pričali smo o uslovima.",
       "Povećali su nam kiriju.",
-      "Kao drugo, ovo je naš najveći uspeh.",
-      "Ukratko, bilo je super."
+      "Hvala na pažnji."
      ]
     },
     {
@@ -1970,9 +1973,9 @@
      "translation": "This quarter we're working more.",
      "answer": "pick",
      "options": [
-      "Kao što vidite na grafikonu, ovaj kvartal je najbolji.",
-      "U ovom kvartalu radimo više.",
-      "Pričali smo o uslovima."
+      "Prema tome, ti si u pravu.",
+      "Prodaja raste, tako da je direktorka zadovoljna.",
+      "U ovom kvartalu radimo više."
      ]
     }
    ]

@@ -79,12 +79,12 @@ ana: Imaš i terasu! = You have a balcony too!
 you: Da, i kraj je miran. Komšije su fine. = Yes, and the neighbourhood is quiet. The neighbours are nice.
 ana: Super! Baš lep stan. = Great! A really nice flat.
 
-qe: Which floor is the flat on? -> Third | First | Fifth
-qe: What does Ana like? -> The flat is bright and has a balcony | The area is noisy but close to work | The building has a new lift
-say ana: Na kom si spratu? = Which floor are you on? -> Na trećem spratu. | Na terasi. | U kupatilu.
-say ana: Gde je kupatilo? = Where's the bathroom? -> Tu, pored kuhinje. | Kupatilo je. | U kupatilo.
+qs: Gde je stan? -> Na trećem spratu | U kući, na selu | Daleko, u Italiji @2
+qs: Šta je pored kuhinje? -> Kupatilo | Terasa | Lift @6
+s tiles: Na trećem spratu. = On the third floor.
+s tiles: Tu, pored kuhinje. = There, next to the kitchen.
 q: “There's no lift”: -> Nema lifta. | Nema lift. | Nije lift.
-match: soba = room; kuhinja = kitchen; kupatilo = bathroom; terasa = balcony; miran = quiet
+match: soba = room; kuhinja = kitchen; terasa = balcony; miran = quiet
 
 ## lesson Rooms [parts]
 s tiles: Ovo je dnevna soba. = This is the living room.
@@ -143,6 +143,7 @@ s listen: Hodnik nije svetao. = The hall isn't bright.
 fill: Moj kraj je ___. = My neighbourhood is quiet. -> miran | mirna
 s type-en: Ovaj grad je bučan. = This city is noisy
 match: svetao = bright; miran = quiet; bučan = noisy; kraj = neighbourhood
+s listen: Treći sprat, molim. = Third floor, please.
 
 ## lesson My neighbourhood [parts]
 s tiles: Komšije su fine. = The neighbours are nice.
@@ -154,6 +155,7 @@ s listen: Park je u kraju. = The park is in the neighbourhood.
 say ana: Kakav je kraj? = What's the neighbourhood like? -> Miran je. Komšije su fine. | Mirna je. | Kraj je.
 s type-en: Kraj je miran i lep. = The neighbourhood is quiet and nice
 match: komšije = neighbours; fin = nice; fine = nice (plural); u kraju = in the neighbourhood
+s tiles-en: Koji sprat? Treći? = Which floor? The third?
 
 ## lesson Your turn: showing your flat [your-turn]
 roleplay: Your turn: show Ana your flat
@@ -173,7 +175,7 @@ roleplay: Your turn: show Ana your flat
 + Malo je bučan, ali je lep. -> end
 - Mirna je. :: *Kraj* is masculine: *miran je*.
 
-say una: Gde je mačka? = Where's the cat? -> Na terasi. | Na terasa. | Nije loše.
+s listen: Na terasi. = On the terrace.
 s type: Stan ima terasu i dve sobe. = The flat has a balcony and two rooms.
 s tiles: Spavaća soba je mala? = Is the bedroom small?
 s listen: Hodnik je mali. = The hall is small.

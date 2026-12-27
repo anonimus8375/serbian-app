@@ -81,8 +81,8 @@ you: Volim sport. Igram fudbal subotom. = I like sport. I play football on Satur
 tara: I ja! A košarka? = Me too! And basketball?
 you: Ne igram košarku. Ali plivam često. = I don't play basketball. But I swim often.
 
-qe: When does Alberto play football? -> On Saturdays | Every day | Never
-say tara: Šta radiš u slobodno vreme? = What do you do in your free time? -> Igram fudbal i plivam. | Slobodno vreme. | Igraš fudbal.
+qs: Kada Alberto igra fudbal? -> Subotom | Petkom | Svaki dan @2
+s tiles: Igram fudbal i plivam. = I play football and swim.
 s pick: Volim sport. Igram fudbal subotom. = I like sport. I play football on Saturdays.
 s tiles-en: Ne igram košarku. Ali plivam često. = I don't play basketball. But I swim often.
 match: sport = sport; fudbal = football; često = often; tenis = tennis; u slobodno vreme = in your free time
@@ -96,8 +96,8 @@ you: Una i ja retko izlazimo. Volim da šetam sa Unom. = Una and I rarely go out
 tara: I putujete, je l' tako? = And you travel, right?
 you: Tačno, putujemo često. = Right, we travel often.
 
-qe: What does Tara never do? -> Swim | Run | Go out
-say tara: Izlaziš li često? = Do you go out often? -> Ne, retko izlazim. | Ne, nikad izlazim. | Ja sam Unin dečko.
+qs: Ko nikad ne pliva? -> Tara | Alberto | Una @1
+s listen: Ne, retko izlazim. = No, I rarely go out.
 q: “I never swim”: -> Nikad ne plivam. | Nikad plivam. | Ne nikad plivam.
 s pick: Ja nikad ne plivam. Ponekad trčim. = I never swim. Sometimes I run.
 match: nikad = never; ponekad = sometimes; trčim = I run; izlaziš = you go out; obično = usually
@@ -196,7 +196,7 @@ roleplay: Your turn: talk about your free time
 + Ne mogu u subotu. Drugi put? -> end
 - Igraš fudbal. :: Answer the invitation: *Može!*
 
-say una: Šta radiš subotom? = What do you do on Saturdays? -> Obično igram fudbal. | Obično igraš fudbal. | U pola osam.
+fill: Obično ___ fudbal. = I usually play football. -> igram | igraš
 s type: Ponekad izlazimo petkom. = Sometimes we go out on Fridays.
 s tiles: Nikad ne igram košarku. = I never play basketball.
 s listen: Igraš li često tenis? = Do you often play tennis?
@@ -214,6 +214,7 @@ s type-en: Putujete li često? = Do you travel often?
 s listen: Putujete zajedno? = Are you travelling together?
 s pick: Plivaš li često? = Do you swim often?
 s type-en: Ne plivaš? = You don't swim?
+s listen: Nemam slobodno vreme! = I have no free time!
 
 ## extra Quiet hobbies
 šah = chess [n m] | Da li igraš šah? = Do you play chess?

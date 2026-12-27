@@ -419,55 +419,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How is Luka coming?",
-     "optionsLang": "en",
+     "question": "*Kako stiže Luka?*",
+     "optionsLang": "sr",
      "options": [
-      "By train",
-      "By bus",
-      "By plane"
+      "Avionom",
+      "Vozom",
+      "Autobusom"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *U petak, avionom iz Italije.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who is going to the airport with Alberto?",
-     "optionsLang": "en",
+     "question": "*Sa kim Alberto ide na aerodrom?*",
+     "optionsLang": "sr",
      "options": [
-      "Una",
-      "Tara",
-      "Nenad"
+      "Sa Unom",
+      "Sa Tarom",
+      "Sa Nenadom"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Sa Tarom. Ona ide sa mnom, ima auto.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Sa kim ideš?",
-     "translation": "Who are you going with?",
-     "options": [
-      "Sa Tarom.",
-      "Tarom sa.",
-      "Sa Tara."
+     "type": "fill",
+     "text": "Sa ___.",
+     "translation": "With Tara.",
+     "accepted": [
+      "Tarom"
      ],
-     "correct": 0
+     "options": [
+      "Tarom",
+      "Tara"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Hoćeš da idem sa tobom?",
-     "translation": "Do you want me to come with you?",
-     "options": [
-      "Sa mnom ja.",
-      "Hoću, idi sa mnom!",
-      "Hoću, idi sa tobom!"
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Hoću, idi sa mnom!",
+     "translation": "I do, go with me!",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -548,9 +544,9 @@
      "translation": "Una was with her mum.",
      "answer": "pick",
      "options": [
-      "Deco, za sto!",
-      "Između nas.",
-      "Una je bila sa mamom."
+      "Sedim u kafiću.",
+      "Una je bila sa mamom.",
+      "Idem sa prijateljem."
      ]
     },
     {
@@ -693,8 +689,8 @@
      "answer": "pick",
      "options": [
       "Pričao sam sa njim juče.",
-      "Sedi između Une i mene.",
-      "Avionom."
+      "Hoćemo li sa vama na more?",
+      "Ne gledaj me tako!"
      ]
     },
     {
@@ -718,7 +714,7 @@
      ],
      "distractors": [
       "i'll",
-      "lunch"
+      "is"
      ]
     },
     {
@@ -820,8 +816,8 @@
      "answer": "pick",
      "options": [
       "Pričamo o svemu.",
-      "Poslaću ti mejlom.",
-      "Za stolom."
+      "Ko sedi za stolom?",
+      "Poslaću ti mejlom."
      ]
     },
     {
@@ -859,8 +855,8 @@
       "I eat with a knife and fork."
      ],
      "distractors": [
-      "have",
-      "my"
+      "tara",
+      "cinema"
      ]
     },
     {
@@ -944,9 +940,9 @@
      "translation": "The bag is under the bed.",
      "answer": "pick",
      "options": [
-      "Volim da sedim sa tatom i pričam o fudbalu.",
-      "Javiću ti mejlom.",
-      "Torba je ispod kreveta."
+      "Torba je ispod kreveta.",
+      "Pričao sam sa šefom.",
+      "Volim da sedim sa tatom i pričam o fudbalu."
      ]
     },
     {
@@ -1068,8 +1064,8 @@
      "answer": "pick",
      "options": [
       "Svi su za stolom, idemo!",
-      "Za stolom.",
-      "Iznad nas živi Vesna."
+      "Sedimo za stolom ceo dan.",
+      "Ana živi sa Markom."
      ]
     },
     {
@@ -1189,9 +1185,9 @@
      "translation": "Who did you talk to?",
      "answer": "pick",
      "options": [
+      "Luka sedi između nas.",
       "Sa kim si pričao?",
-      "Pričaju o fudbalu ceo dan.",
-      "Sa kim?"
+      "Gde sediš?"
      ]
     },
     {
@@ -1290,9 +1286,9 @@
      "translation": "Sit between Una and me.",
      "answer": "pick",
      "options": [
-      "Ne volim da sedim ceo dan.",
-      "Una je bila sa mamom.",
-      "Sedi između Une i mene."
+      "Sedi između Une i mene.",
+      "Bio sam sa devojkom u bioskopu.",
+      "Javiću ti mejlom."
      ]
     },
     {
@@ -1311,8 +1307,8 @@
      "translation": "I'll let you know by email.",
      "answer": "pick",
      "options": [
-      "Sa kim živiš? Sa devojkom.",
-      "Poslao sam ti mejlom.",
+      "Una je bila sa mamom.",
+      "Između nas.",
       "Javiću ti mejlom."
      ]
     },
@@ -1332,8 +1328,8 @@
      "translation": "We sit at the table and talk.",
      "answer": "pick",
      "options": [
-      "Idem sa prijateljem.",
-      "Hoćeš da ideš sa nama?",
+      "Hoću, idi sa mnom!",
+      "Sa kim si bio juče?",
       "Sedimo za stolom i pričamo."
      ]
     },
@@ -1353,9 +1349,9 @@
      "translation": "I was in town with my sister.",
      "answer": "pick",
      "options": [
+      "Sedim u kafiću.",
       "Bila sam sa sestrom u gradu.",
-      "Idem sa tobom.",
-      "Idem u bioskop sa Unom."
+      "Hoću, idi sa mnom!"
      ]
     },
     {
@@ -1374,8 +1370,8 @@
      "translation": "Don't look at me like that!",
      "answer": "pick",
      "options": [
-      "Ne gledaj telefon za stolom!",
       "Hoćeš da ideš sa nama?",
+      "Bila sam sa njom u gradu.",
       "Ne gledaj me tako!"
      ]
     },
@@ -1403,9 +1399,9 @@
      "translation": "The phone is under the bed.",
      "answer": "pick",
      "options": [
+      "Živim sa devojkom u Beogradu.",
       "Telefon je ispod kreveta.",
-      "Ana živi sa Markom.",
-      "Bila sam sa sestrom u gradu."
+      "Između nas."
      ]
     },
     {
@@ -1425,8 +1421,8 @@
      "answer": "pick",
      "options": [
       "Volim da sedim sa tatom i pričam o fudbalu.",
-      "Torba je ispod kreveta.",
-      "Pričaju o fudbalu ceo dan."
+      "Hoćeš da ideš sa nama?",
+      "Idem na pivo sa prijateljem."
      ]
     },
     {
@@ -1446,8 +1442,8 @@
      "answer": "pick",
      "options": [
       "Sedimo za stolom ceo dan.",
-      "Pričao sam sa Lukom.",
-      "Pričao sam sa bratom."
+      "Idem u bioskop sa Unom.",
+      "Pričao sam sa Lukom."
      ]
     },
     {
@@ -1466,9 +1462,9 @@
      "translation": "Are you sitting with me?",
      "answer": "pick",
      "options": [
-      "Idem na posao autobusom.",
-      "Torba je ispod kreveta.",
-      "Sediš sa mnom?"
+      "Sediš sa mnom?",
+      "Idemo kolima ili autobusom?",
+      "Ana živi sa Markom."
      ]
     },
     {
@@ -1488,8 +1484,8 @@
      "answer": "pick",
      "options": [
       "Meso jedem nožem.",
-      "Ne volim da sedim ceo dan.",
-      "Avionom."
+      "Sa kim?",
+      "Deco, za sto!"
      ]
     },
     {
@@ -1516,9 +1512,9 @@
      "translation": "I wrote the note by hand.",
      "answer": "pick",
      "options": [
-      "Gledaj, sneg!",
-      "Luka dolazi avionom.",
-      "Napisao sam poruku rukom."
+      "Napisao sam poruku rukom.",
+      "Sedimo za stolom.",
+      "Svi su za stolom, idemo!"
      ]
     },
     {
@@ -1537,9 +1533,9 @@
      "translation": "I eat salad with a fork.",
      "answer": "pick",
      "options": [
-      "Luka je stigao avionom.",
       "Jedem salatu viljuškom.",
-      "Pljeskavica se jede rukom."
+      "Pričao sam sa šefom.",
+      "Telefon je ispod kreveta."
      ]
     },
     {
@@ -1558,9 +1554,9 @@
      "translation": "I live with my girlfriend in Belgrade.",
      "answer": "pick",
      "options": [
+      "Sa kim si bio juče?",
       "Živim sa devojkom u Beogradu.",
-      "Sedimo za stolom ceo dan.",
-      "Hoćeš da ideš sa nama?"
+      "Luka dolazi avionom."
      ]
     },
     {
@@ -1579,9 +1575,9 @@
      "translation": "Do you want to sit with us?",
      "answer": "pick",
      "options": [
-      "Sedimo za stolom.",
-      "Ne gledaj me tako!",
-      "Hoćeš da sediš sa nama?"
+      "Hoćeš da sediš sa nama?",
+      "Sa mnom.",
+      "Napisao sam poruku rukom."
      ]
     },
     {
@@ -1600,9 +1596,9 @@
      "translation": "I talked to my boss about everything.",
      "answer": "pick",
      "options": [
-      "Sa kim?",
+      "Ne volim da sedim ceo dan.",
       "Pričao sam sa šefom o svemu.",
-      "Iznad nas živi Vesna."
+      "Sediš sa mnom?"
      ]
     },
     {
@@ -1622,8 +1618,8 @@
      "answer": "pick",
      "options": [
       "Deco, za sto!",
-      "Volim da pričam o svemu.",
-      "Ko je bio sa njim?"
+      "Viljuškom ili rukom?",
+      "Volim da pričam o svemu."
      ]
     },
     {
@@ -1832,16 +1828,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Sa kim živiš?",
-     "translation": "Who do you live with?",
-     "options": [
-      "Unom je.",
-      "Sa Una, naravno!",
-      "Sa Unom, naravno!"
+     "type": "fill",
+     "text": "Sa ___, naravno!",
+     "translation": "With Una, of course!",
+     "accepted": [
+      "Unom"
      ],
-     "correct": 2
+     "options": [
+      "Una",
+      "Unom"
+     ]
     },
     {
      "id": "e3",
@@ -1893,9 +1889,9 @@
      "translation": "Luka came by plane.",
      "answer": "pick",
      "options": [
+      "Bila sam sa njom u gradu.",
       "Sediš sa mnom?",
-      "Luka je stigao avionom.",
-      "Hoćeš sa mnom?"
+      "Luka je stigao avionom."
      ]
     },
     {
@@ -1914,9 +1910,9 @@
      "translation": "Who was with him?",
      "answer": "pick",
      "options": [
-      "Za stolom.",
-      "Sa kim živiš? Sa devojkom.",
-      "Ko je bio sa njim?"
+      "Hoćemo li sa vama na more?",
+      "Ko je bio sa njim?",
+      "Idemo kolima ili autobusom?"
      ]
     },
     {

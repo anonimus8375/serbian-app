@@ -89,6 +89,10 @@
   "zbog ničega": {
    "en": "over nothing, for no reason"
   },
+  "nađu": {
+   "en": "(they) find",
+   "vocab": "naci"
+  },
   "uveren": {
    "en": "convinced",
    "vocab": "uveren"
@@ -322,55 +326,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does the forecast say?",
-     "optionsLang": "en",
+     "question": "*Šta kaže prognoza?*",
+     "optionsLang": "sr",
      "options": [
-      "Rain",
-      "Storms",
-      "Sunny"
+      "Biće oluja",
+      "Padaće kiša",
+      "Biće sunčano"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Mislim da neće. Prognoza kaže sunčano.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who recommended the restaurant?",
-     "optionsLang": "en",
+     "question": "*Ko kaže da je restoran dobar?*",
+     "optionsLang": "sr",
      "options": [
+      "Una",
       "Marko",
-      "Lidija",
       "Stefan"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Siguran sam! Stefan kaže da je najbolji u gradu.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta misliš?",
-     "translation": "What do you think?",
-     "options": [
-      "Mislim da je u pravu.",
-      "Mislim je u pravu.",
-      "Misliš da."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Mislim da je u pravu.",
+     "translation": "I think he's right.",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Jesi li siguran?",
-     "translation": "Are you sure?",
-     "options": [
-      "Sigurna sam!",
-      "Siguran sam!",
-      "Siguran si."
+     "type": "fill",
+     "text": "___ sam!",
+     "translation": "I'm sure! (Alberto speaking)",
+     "accepted": [
+      "Siguran"
      ],
-     "correct": 1
+     "options": [
+      "Siguran",
+      "Sigurna"
+     ]
     },
     {
      "id": "e6",
@@ -451,9 +451,9 @@
      "translation": "I think Una is right.",
      "answer": "pick",
      "options": [
+      "Nadam se da ćemo uspeti.",
       "Mislim da Una ima pravo.",
-      "Imam utisak da je ljut.",
-      "Imam utisak da te voli."
+      "Mislim da je u pravu."
      ]
     },
     {
@@ -491,8 +491,8 @@
       "You're right."
      ],
      "distractors": [
-      "about",
-      "really"
+      "have",
+      "doubt"
      ]
     },
     {
@@ -576,8 +576,8 @@
      "answer": "pick",
      "options": [
       "Nadam se da ćeš uspeti.",
-      "Imam utisak da je ljut.",
-      "Bojim se da ćemo zakasniti."
+      "Misliš da Marko zna?",
+      "Nisam siguran."
      ]
     },
     {
@@ -600,8 +600,8 @@
       "I hope you're not angry."
      ],
      "distractors": [
-      "glad",
-      "about"
+      "because",
+      "food"
      ]
     },
     {
@@ -698,9 +698,9 @@
      "translation": "I'm afraid I don't have time.",
      "answer": "pick",
      "options": [
-      "Ljut je zbog ničega.",
+      "Zašto mi ne veruješ?",
       "Bojim se da nemam vremena.",
-      "Drago mi je što si zvao."
+      "Požuri, da ne zakasnimo!"
      ]
     },
     {
@@ -723,8 +723,8 @@
       "I'm afraid he'll be late."
      ],
      "distractors": [
-      "had",
-      "sure"
+      "we're",
+      "met"
      ]
     },
     {
@@ -822,9 +822,9 @@
      "translation": "I'm glad you like it.",
      "answer": "pick",
      "options": [
-      "Požuri, ne želim da zakasnimo!",
+      "Požuri, da ne zakasnimo!",
       "Drago mi je što ti se sviđa.",
-      "Ljut je zbog ničega."
+      "Nadam se da ćemo uspeti."
      ]
     },
     {
@@ -847,8 +847,8 @@
       "I'm glad we met."
      ],
      "distractors": [
-      "be",
-      "sad"
+      "reason",
+      "be"
      ]
     },
     {
@@ -946,9 +946,9 @@
      "translation": "Una isn't sure.",
      "answer": "pick",
      "options": [
-      "Siguran sam!",
-      "Sumnjam da će doći.",
-      "Una nije sigurna."
+      "Bojim se da je kasno.",
+      "Una nije sigurna.",
+      "Bojim se da nemam vremena."
      ]
     },
     {
@@ -986,8 +986,8 @@
       "I doubt he'll come."
      ],
      "distractors": [
-      "other",
-      "blame"
+      "too",
+      "your"
      ]
     },
     {
@@ -1070,9 +1070,9 @@
      "translation": "What's your opinion?",
      "answer": "pick",
      "options": [
-      "Kakvo je tvoje mišljenje?",
-      "Drago mi je što ti se sviđa.",
-      "Mislim da je to dobra ideja."
+      "To je moje mišljenje.",
+      "Bojim se da ne radi danas.",
+      "Kakvo je tvoje mišljenje?"
      ]
     },
     {
@@ -1095,8 +1095,8 @@
       "That's my opinion."
      ],
      "distractors": [
-      "on",
-      "like"
+      "to",
+      "she'll"
      ]
     },
     {
@@ -1170,9 +1170,9 @@
      "translation": "It's hard to succeed without help.",
      "answer": "pick",
      "options": [
-      "Teško je uspeti bez pomoći.",
-      "Bojim se da je kasno.",
-      "Jesi li siguran?"
+      "Požuri, ne želim da zakasnimo!",
+      "Zašto mi ne veruješ?",
+      "Teško je uspeti bez pomoći."
      ]
     },
     {
@@ -1191,9 +1191,9 @@
      "translation": "Hurry, so we're not late!",
      "answer": "pick",
      "options": [
-      "Požuri, da ne zakasnimo!",
-      "Bojim se da nemam vremena.",
-      "Po mom mišljenju, Una je u pravu."
+      "Nadam se.",
+      "Bojim se da je kasno.",
+      "Požuri, da ne zakasnimo!"
      ]
     },
     {
@@ -1212,9 +1212,9 @@
      "translation": "Do you believe me?",
      "answer": "pick",
      "options": [
-      "Ljut je zbog ničega.",
       "Veruješ li mi?",
-      "Drago mi je što si zvao."
+      "Po mom mišljenju, Una je u pravu.",
+      "Posvađali smo se zbog ničega."
      ]
     },
     {
@@ -1233,9 +1233,9 @@
      "translation": "Everyone's waiting for you!",
      "answer": "pick",
      "options": [
-      "Kakvo je tvoje mišljenje?",
       "Svi čekaju tebe!",
-      "Ne želim da pričam o tome."
+      "To je moje mišljenje.",
+      "Drago mi je što si zvao."
      ]
     },
     {
@@ -1254,9 +1254,9 @@
      "translation": "Stefan knows nothing about food.",
      "answer": "pick",
      "options": [
-      "Ljut je zbog ničega.",
-      "Šta misliš?",
-      "Stefan ne zna ništa o hrani."
+      "Čekam te ispred restorana.",
+      "Stefan ne zna ništa o hrani.",
+      "Tužna je zbog ničega? Ne, zbog filma!"
      ]
     },
     {
@@ -1275,9 +1275,9 @@
      "translation": "He's angry for no reason.",
      "answer": "pick",
      "options": [
-      "Imam utisak da te voli.",
+      "Bojim se da ćemo zakasniti.",
       "Ljut je zbog ničega.",
-      "Bojim se da je kasno."
+      "Siguran si da je danas?"
      ]
     },
     {
@@ -1296,9 +1296,9 @@
      "translation": "Is she sad for no reason? No, because of the film!",
      "answer": "pick",
      "options": [
+      "Bojim se da ne radi danas.",
       "Tužna je zbog ničega? Ne, zbog filma!",
-      "Sumnjam da će doći.",
-      "Nadam se da je dobro."
+      "Drago mi je što smo se upoznali."
      ]
     },
     {
@@ -1358,8 +1358,8 @@
       "I'm convinced everything will be fine."
      ],
      "distractors": [
-      "other",
-      "everyone's"
+      "late",
+      "over"
      ]
     },
     {
@@ -1385,8 +1385,8 @@
       "Your story isn't convincing."
      ],
      "distractors": [
-      "talk",
-      "late"
+      "saturday",
+      "the"
      ]
     },
     {
@@ -1412,8 +1412,8 @@
       "What's the chance of rain?"
      ],
      "distractors": [
-      "impression",
-      "came"
+      "well",
+      "have"
      ]
     },
     {
@@ -1595,16 +1595,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Misliš da Marko zna?",
+     "type": "listen",
+     "text": "Misliš da Marko zna?",
      "translation": "Do you think Marko knows?",
-     "options": [
-      "Sumnjam je.",
-      "Sumnjam.",
-      "Mislim je."
-     ],
-     "correct": 1
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1656,9 +1650,9 @@
      "translation": "I hope you're well.",
      "answer": "pick",
      "options": [
-      "Svi čekaju tebe!",
       "Nadam se da si dobro.",
-      "Nadam se da će biti lepo vreme."
+      "Nadam se da je dobro.",
+      "Po mom mišljenju, Una je u pravu."
      ]
     },
     {
@@ -1677,9 +1671,9 @@
      "translation": "He's obviously to blame.",
      "answer": "pick",
      "options": [
+      "Imam utisak da te voli.",
       "Očigledno je kriv.",
-      "Ne želim da zakasnimo.",
-      "Bojim se da će zakasniti."
+      "Mislim da je u pravu."
      ]
     },
     {
@@ -1768,68 +1762,65 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Why do they argue?",
-    "optionsLang": "en",
+    "question": "*Šta Una i Alberto ne mogu da nađu?*",
+    "optionsLang": "sr",
     "options": [
-     "Alberto forgot to book a table",
-     "Una is late, as always",
-     "They can't find the restaurant"
+     "Restoran",
+     "Telefon",
+     "Auto"
     ],
-    "correct": 2
+    "correct": 0,
+    "note": "Una: *Gde je restoran? Kasnimo!*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Where was the restaurant?",
-    "optionsLang": "en",
+    "question": "*Gde je bio restoran?*",
+    "optionsLang": "sr",
     "options": [
-     "In a completely different street",
-     "On the left, a long way off",
-     "On the right, close by"
+     "Levo, daleko",
+     "Desno, blizu",
+     "Pored parka"
     ],
-    "correct": 2
+    "correct": 1,
+    "note": "Alberto: *Eto ga! Bio je desno, blizu nas.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "How does it end?",
-    "optionsLang": "en",
+    "question": "*Šta Alberto hoće sad?*",
+    "optionsLang": "sr",
     "options": [
-     "They make up",
-     "Alberto leaves",
-     "Una goes home"
+     "Da jedemo kod kuće",
+     "Da idemo kući",
+     "Da se pomirimo"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Alberto: *Izvini i ti. Hajde da se pomirimo. Gladan sam!*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Rekao si da znaš!",
-    "translation": "You said you knew!",
-    "options": [
-     "Eto ga! Bio je desno, blizu nas.",
-     "Znao si!",
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "I knew, but I'm not sure!",
+    "accepted": [
      "Znao sam, ali nisam siguran!"
     ],
-    "correct": 2
+    "distractors": [
+     "sok",
+     "filmovi"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Izvini, ljubavi.",
-    "translation": "Sorry, darling.",
-    "options": [
-     "Izvini i ja. Hajde da se pomirimo.",
-     "Mislim da je levo. Ili desno… Nisam siguran.",
-     "Izvini i ti. Hajde da se pomirimo."
-    ],
-    "correct": 2
+    "type": "listen",
+    "text": "Izvini i ti. Hajde da se pomirimo.",
+    "translation": "I'm sorry too. Let's make up.",
+    "answer": "type"
    }
   ]
  }

@@ -107,6 +107,10 @@
   "godišnjicu": {
    "en": "anniversary (as object)"
   },
+  "vodi": {
+   "en": "(he, she) takes (somebody somewhere)",
+   "vocab": "voditi"
+  },
   "uvredljiv": {
    "en": "insulting, offensive",
    "vocab": "uvredljiv"
@@ -374,55 +378,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why is Una upset?",
-     "optionsLang": "en",
+     "question": "*Zašto je Una razočarana?*",
+     "optionsLang": "sr",
      "options": [
-      "He lost the keys to the flat",
-      "He forgot their anniversary",
-      "He was late for dinner again"
+      "Alberto nije kuvao večeru",
+      "Alberto je zaboravio godišnjicu",
+      "Alberto je izgubio ključeve"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *Naša godišnjica! Rezervisala sam večeru, a ti si bio na utakmici.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How does Alberto make it up to her?",
-     "optionsLang": "en",
+     "question": "*Gde Alberto vodi Unu sutra?*",
+     "optionsLang": "sr",
      "options": [
-      "Dinner wherever she wants",
-      "A big bunch of flowers",
-      "A trip to the seaside"
+      "Na more",
+      "Na utakmicu",
+      "Na večeru"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Oprosti mi. Sutra te vodim na večeru, gde hoćeš.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Ljuta sam!",
-     "translation": "I'm angry!",
-     "options": [
-      "Izvini, nisam hteo.",
-      "Ljut si.",
-      "Izvini, nisam htela."
+     "type": "fill",
+     "text": "Izvini, nisam ___.",
+     "translation": "Sorry, I didn't mean to. (Alberto speaking)",
+     "accepted": [
+      "hteo"
      ],
-     "correct": 0
+     "options": [
+      "htela",
+      "hteo"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Ko je kriv?",
-     "translation": "Whose fault is it?",
-     "options": [
-      "Ja sam kriva.",
-      "Kriv je ti.",
-      "Ja sam kriv."
+     "type": "fill",
+     "text": "Ja sam ___.",
+     "translation": "It's my fault. (Alberto speaking)",
+     "accepted": [
+      "kriv"
      ],
-     "correct": 2
+     "options": [
+      "kriv",
+      "kriva"
+     ]
     },
     {
      "id": "e6",
@@ -503,8 +509,8 @@
      "translation": "Are you angry with me?",
      "answer": "pick",
      "options": [
-      "Una je kriva? Ne, niko nije kriv.",
-      "Hajde da se pomirimo, ljubavi.",
+      "Sutra te vodim na večeru.",
+      "Obećavam da neću zaboraviti.",
       "Ljut si na mene?"
      ]
     },
@@ -528,8 +534,8 @@
       "I'm not angry, everything's fine."
      ],
      "distractors": [
-      "the",
-      "anniversary"
+      "whose",
+      "isn't"
      ]
     },
     {
@@ -626,9 +632,9 @@
      "translation": "It's my fault.",
      "answer": "pick",
      "options": [
-      "Sledeći put neću zaboraviti.",
-      "Moja greška.",
-      "Ja sam kriv."
+      "Nisam mislio da je važno.",
+      "Ja sam kriv.",
+      "Neću više kasniti, obećavam."
      ]
     },
     {
@@ -666,8 +672,8 @@
       "Sorry, I didn't mean to be angry."
      ],
      "distractors": [
-      "mistake",
-      "please"
+      "who",
+      "silly"
      ]
     },
     {
@@ -750,8 +756,8 @@
      "translation": "I didn't want you to be sad.",
      "answer": "pick",
      "options": [
-      "Šta je važno? Da smo zajedno.",
-      "Obećavam da neću zaboraviti.",
+      "Una je kriva? Ne, niko nije kriv.",
+      "Objasni mi, ne razumem.",
       "Nisam hteo da budeš tužna."
      ]
     },
@@ -775,8 +781,8 @@
       "It was silly of me."
      ],
      "distractors": [
-      "who",
-      "let"
+      "funny",
+      "match"
      ]
     },
     {
@@ -873,9 +879,9 @@
      "translation": "It's not your fault.",
      "answer": "pick",
      "options": [
-      "Obećavam.",
-      "Posvađali smo se juče.",
-      "Nije tvoja greška."
+      "Sledeći put neću zaboraviti.",
+      "Nije tvoja greška.",
+      "Posvađali smo se juče."
      ]
     },
     {
@@ -898,8 +904,8 @@
       "Is it Una's fault? No, nobody's to blame."
      ],
      "distractors": [
-      "happened",
-      "late"
+      "match",
+      "tomorrow"
      ]
     },
     {
@@ -996,9 +1002,9 @@
      "translation": "We had a fight, but we made up.",
      "answer": "pick",
      "options": [
+      "Hajde da se pomirimo.",
       "Posvađali smo se, ali smo se pomirili.",
-      "Dosta, molim vas!",
-      "Kriva sam, izvini."
+      "Obećavaš da ćeš doći?"
      ]
     },
     {
@@ -1021,8 +1027,8 @@
       "It was stupid."
      ],
      "distractors": [
-      "come",
-      "fault"
+      "didn't",
+      "let"
      ]
     },
     {
@@ -1118,8 +1124,8 @@
      "translation": "Next time I won't forget.",
      "answer": "pick",
      "options": [
-      "Imaš pravo, ja sam kriv.",
-      "Ljut si na mene?",
+      "Jeste li bili na utakmici? Jesmo!",
+      "Objasni mi šta se desilo.",
       "Sledeći put neću zaboraviti."
      ]
     },
@@ -1143,8 +1149,8 @@
       "This is my mistake, sorry."
      ],
      "distractors": [
-      "right",
-      "fight"
+      "next",
+      "up"
      ]
     },
     {
@@ -1218,9 +1224,9 @@
      "translation": "Are you angry? No, we've made up.",
      "answer": "pick",
      "options": [
-      "Izvini, nisam hteo.",
-      "Posvađali smo se, ali smo se pomirili.",
-      "Jesi li ljut? Nisam, pomirili smo se."
+      "Jesi li ljut? Nisam, pomirili smo se.",
+      "Bez fudbala za godišnjicu!",
+      "Hajde da se pomirimo, ljubavi."
      ]
     },
     {
@@ -1240,8 +1246,8 @@
      "answer": "pick",
      "options": [
       "Obećavaš da ćeš doći?",
-      "Imaš pravo.",
-      "Svađa nije dobra."
+      "Ko je zaboravio godišnjicu? Ja!",
+      "Film je glup, ali smešan."
      ]
     },
     {
@@ -1260,9 +1266,9 @@
      "translation": "I was at the match with Marko.",
      "answer": "pick",
      "options": [
-      "Vodim mamu kod lekara.",
-      "Bio sam na utakmici sa Markom.",
-      "Žao mi je, stvarno."
+      "Film je glup, ali smešan.",
+      "Da objasnim…",
+      "Bio sam na utakmici sa Markom."
      ]
     },
     {
@@ -1281,9 +1287,9 @@
      "translation": "You mustn't be late for work.",
      "answer": "pick",
      "options": [
+      "Izvini, zaboravio sam.",
       "Ne smeš kasniti na posao.",
-      "Hajde da se pomirimo.",
-      "Jeste li bili na utakmici? Jesmo!"
+      "Posvađali smo se juče."
      ]
     },
     {
@@ -1302,9 +1308,9 @@
      "translation": "The film is stupid, but funny.",
      "answer": "pick",
      "options": [
-      "Hajde da se pomirimo.",
-      "Film je glup, ali smešan.",
-      "Sutra te vodim na večeru."
+      "Nisam znao.",
+      "Posvađali smo se, ali smo se pomirili.",
+      "Film je glup, ali smešan."
      ]
     },
     {
@@ -1331,9 +1337,9 @@
      "translation": "What's important? That we're together.",
      "answer": "pick",
      "options": [
-      "Ne smeš kasniti na posao.",
       "To je bilo glupo.",
-      "Šta je važno? Da smo zajedno."
+      "Šta je važno? Da smo zajedno.",
+      "Objasni mi šta se desilo."
      ]
     },
     {
@@ -1352,9 +1358,9 @@
      "translation": "For our anniversary we're going to the seaside.",
      "answer": "pick",
      "options": [
-      "Za godišnjicu idemo na more.",
       "Nisam ljuta, samo sam umorna.",
-      "Obećavam."
+      "Za godišnjicu idemo na more.",
+      "Obećavaš da ćeš doći?"
      ]
     },
     {
@@ -1373,9 +1379,9 @@
      "translation": "Come on, let's make up.",
      "answer": "pick",
      "options": [
+      "Posvađali smo se, ali smo se pomirili.",
       "Ajde, pomirimo se.",
-      "Vodim mamu kod lekara.",
-      "Pomirimo se, molim te."
+      "Vodim mamu kod lekara."
      ]
     },
     {
@@ -1395,8 +1401,8 @@
      "answer": "pick",
      "options": [
       "Uvek obećavaš!",
-      "Obećavam da neću zaboraviti.",
-      "Hajde da se pomirimo, ljubavi."
+      "Sledeći put neću zaboraviti.",
+      "Vodim mamu kod lekara."
      ]
     }
    ]
@@ -1440,8 +1446,8 @@
       "That was insulting!"
      ],
      "distractors": [
-      "our",
-      "mum's"
+      "a",
+      "(woman)"
      ]
     },
     {
@@ -1467,8 +1473,8 @@
       "Why did you accuse me?"
      ],
      "distractors": [
-      "an",
-      "up"
+      "work",
+      "anniversary"
      ]
     },
     {
@@ -1577,8 +1583,8 @@
       "You're doing that out of spite!"
      ],
      "distractors": [
-      "good",
-      "not"
+      "please",
+      "blame"
      ]
     },
     {
@@ -1604,8 +1610,8 @@
       "Are you still sulking?"
      ],
      "distractors": [
-      "next",
-      "this"
+      "what's",
+      "easy"
      ]
     },
     {
@@ -1631,8 +1637,8 @@
       "After a fight comes making up."
      ],
      "distractors": [
-      "understand",
-      "any"
+      "make",
+      "happened"
      ]
     },
     {
@@ -1814,16 +1820,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Opet ste se posvađali?",
-     "translation": "Have you had a fight again?",
-     "options": [
-      "Jesmo, ali smo se pomirili je.",
-      "Jesmo, ali smo se pomirili.",
-      "Tri puta dnevno, posle jela."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We have, but we made up.",
+     "accepted": [
+      "Jesmo, ali smo se pomirili."
      ],
-     "correct": 1
+     "distractors": [
+      "ružan",
+      "gomila"
+     ]
     },
     {
      "id": "e3",
@@ -1878,8 +1884,8 @@
      "answer": "pick",
      "options": [
       "Svađa nije dobra.",
-      "Bio sam na utakmici sa Markom.",
-      "Sutra te vodim na večeru."
+      "Moja greška.",
+      "Objasni mi, ne razumem."
      ]
     },
     {
@@ -1899,8 +1905,8 @@
      "answer": "pick",
      "options": [
       "Oprosti mi, bio sam glup.",
-      "Kriva sam, izvini.",
-      "Oprosti mi, molim te."
+      "Nisam znao da je danas.",
+      "Posvađali smo se, ali smo se pomirili."
      ]
     },
     {

@@ -96,10 +96,10 @@ you: Bravo! Nedostajaćeš mi. = Well done! I'll miss you.
 stefan: I ti meni. Idemo na piće posle posla? = Me too. Shall we go for a drink after work?
 you: Važi! Posle sastanka… = OK! After the meeting…
 
-qe: When is the deadline? -> On Friday | Today | Next week
-qe: Why is Stefan changing jobs? -> Better pay and no overtime | He doesn't like Alberto | He's moving to Italy
-say stefan: Imaš li vremena? = Do you have time? -> Ne baš, imam sastanak. | Ne baš, imaš sastanak. | Drugi, jeftiniji je.
-say stefan: Menjam posao! = I'm changing jobs! -> Ozbiljno? Bravo! | Ozbiljno? Menjam. | Posao je.
+qs: Kad je rok? -> U petak | Danas | Sledeće nedelje @2
+qs: Šta kaže Stefan? Zašto menja posao? -> Plata je bolja | Šefica je na godišnjem | Alberto mu smeta @7
+fill: Ne baš, ___ sastanak. = Not really, I have a meeting. -> imam | imaš
+s listen: Ozbiljno? Bravo! = Seriously? Well done!
 q: “The boss (a woman) is on leave”: -> Šefica je na godišnjem. | Šefica je na posao. | Šef je na godišnjem odmor.
 match: rok = deadline; projekat = project; zadatak = task; klijent = client; plata = salary
 
@@ -193,7 +193,7 @@ roleplay: Your turn: Monday with Stefan
 + Može, posle sastanka. -> end
 - Idemo na piće posle posla. :: Answer him: *Važi!*
 
-say vesna: Kako je na poslu? = How's work? -> Puno posla, ali dobro. | Puno posao, ali dobro. | Posao je.
+fill: Puno ___, ali dobro. = Lots of work, but good. -> posla | posao
 s type: Šef me zove na sastanak. = The boss is calling me to a meeting.
 s tiles: Imam novi zadatak. = I have a new task.
 s listen: Klijenti su zadovoljni. = The clients are happy.
@@ -230,6 +230,7 @@ s pick: Internet je spor danas. = The internet is slow today.
 s listen: Srećno, Stefane! = Good luck, Stefan!
 s pick: Mama je zadovoljna. = Mum is happy.
 s pick: Una je zadovoljna. = Una is happy.
+s listen: Danas mi je poslednji dan. = Today is my last day.
 
 ## extra Files and folders
 fajl = file [n m] | Pošalji mi taj fajl. = Send me that file.
@@ -262,8 +263,8 @@ stefan: Može. I hvala na svemu, kolega. Bio si najbolji kolega. = Sure. And tha
 you: I ti. Javi se! Vidimo se za vikend? = You too. Keep in touch! See you at the weekend?
 stefan: Naravno. Srećno meni! = Of course. Good luck to me!
 
-qe: Why is Stefan changing jobs? -> Better pay, no overtime | He was fired last week | He's moving abroad with Ana
-qe: What's the new boss like? -> Young and very nice | Old and very strict | Always angry
-qe: Who pays for the drinks? -> Alberto | Stefan | The boss
-say stefan: Danas mi je poslednji dan. = Today is my last day. -> Već? Nedostajaćeš mi! | Već? Nedostajem ti! | Ona je na godišnjem, ali nemoj da kažeš!
-say stefan: Hvala na svemu, kolega! = Thanks for everything, colleague! -> I tebi! Javi se! | I tebi je! | Bolja od naše?
+qs: Šta Stefan neće raditi u novoj firmi? -> Prekovremeno | Od kuće | Sa kolegama @5
+qs: Kakva je nova šefica? -> Mlada i fina | Stara i dosadna | Uvek ljuta @7
+qs: Ko časti? -> Alberto | Stefan | Šefica @10
+s listen: Već? Nedostajaćeš mi! = Already? I'll miss you!
+s tiles: I tebi! Javi se! = Thank you too! Keep in touch!

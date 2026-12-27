@@ -84,6 +84,14 @@
    "en": "in the evening",
    "vocab": "uvece"
   },
+  "popije": {
+   "en": "(he, she) drinks, has (a coffee)",
+   "vocab": "popiti"
+  },
+  "doručkuje": {
+   "en": "(he, she) has breakfast",
+   "vocab": "doruckovati"
+  },
   "umivati se": {
    "en": "to wash one's face",
    "vocab": "umivati-se"
@@ -311,55 +319,53 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto do first?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto radi prvo?*",
+     "optionsLang": "sr",
      "options": [
-      "Goes to the gym",
-      "Has a shower",
-      "Has a coffee"
+      "Doručkuje",
+      "Popije kafu",
+      "Tušira se"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Ustajem u sedam. Prvo popijem kafu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does he do after work?",
-     "optionsLang": "en",
+     "question": "*Gde ide Alberto posle posla?*",
+     "optionsLang": "sr",
      "options": [
-      "Sleeps on the sofa",
-      "Cooks for Una",
-      "Goes to the gym"
+      "U teretanu",
+      "Kod Marka",
+      "U bioskop"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Posle posla idem u teretanu, a uveče kuvam sa Unom.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "U koliko sati ustaješ?",
-     "translation": "What time do you get up?",
-     "options": [
-      "Ustaješ u sedam.",
-      "Budim se sedam.",
-      "Ustajem u sedam."
+     "type": "fill",
+     "text": "___ u sedam.",
+     "translation": "I get up at seven.",
+     "accepted": [
+      "Ustajem"
      ],
-     "correct": 2
+     "options": [
+      "Ustajem",
+      "Ustaješ"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "A posle posla?",
-     "translation": "And after work?",
-     "options": [
-      "Idem u teretanu.",
-      "Pre posla.",
-      "Posao je."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "I go to the gym.",
+     "accepted": [
+      "Idem u teretanu."
+     ]
     },
     {
      "id": "e6",
@@ -382,10 +388,6 @@
       [
        "ustajem",
        "I get up"
-      ],
-      [
-       "budim",
-       "(I) wake"
       ],
       [
        "tuširam",
@@ -440,9 +442,9 @@
      "translation": "Una wakes up early.",
      "answer": "pick",
      "options": [
-      "Ujutru radim, uveče odmaram.",
-      "Una se budi rano.",
-      "Petkom radim od kuće."
+      "Uveče idem u teretanu.",
+      "Laku noć! Ležem.",
+      "Una se budi rano."
      ]
     },
     {
@@ -480,8 +482,8 @@
       "What time do you get up?"
      ],
      "distractors": [
-      "breakfast",
-      "we're"
+      "ready",
+      "for"
      ]
     },
     {
@@ -564,9 +566,9 @@
      "translation": "I get dressed quickly.",
      "answer": "pick",
      "options": [
-      "Uveče kuvam.",
-      "Una spava, a ja čitam.",
-      "Oblačim se brzo."
+      "Uveče gledamo seriju.",
+      "Oblačim se brzo.",
+      "Una se sprema, a ja čekam."
      ]
     },
     {
@@ -589,8 +591,8 @@
       "Una is getting ready."
      ],
      "distractors": [
-      "for",
-      "saturdays"
+      "every",
+      "lunch"
      ]
     },
     {
@@ -691,9 +693,9 @@
      "translation": "Before work I have a coffee.",
      "answer": "pick",
      "options": [
-      "Uveče kuvam.",
-      "Oblačim se brzo.",
-      "Pre posla popijem kafu."
+      "Spremam se!",
+      "Pre posla popijem kafu.",
+      "Una se sprema, a ja čekam."
      ]
     },
     {
@@ -716,8 +718,8 @@
       "I have lunch at two."
      ],
      "distractors": [
-      "saturdays",
-      "waiting"
+      "five",
+      "who's"
      ]
     },
     {
@@ -800,8 +802,8 @@
      "translation": "I come back home at six.",
      "answer": "pick",
      "options": [
-      "Posle doručka idem na posao.",
-      "Uglavnom radim u kancelariji.",
+      "Una se sprema.",
+      "Ujutru radim, uveče odmaram.",
       "Vraćam se kući u šest."
      ]
     },
@@ -825,8 +827,8 @@
       "What do you do in the evening?"
      ],
      "distractors": [
-      "for",
-      "on"
+      "back",
+      "first"
      ]
     },
     {
@@ -908,9 +910,9 @@
      "translation": "Una is sleeping, and I'm reading.",
      "answer": "pick",
      "options": [
-      "Kada ležeš?",
       "Una spava, a ja čitam.",
-      "Spremam se za posao."
+      "Budim se u sedam.",
+      "Radim od devet do pet."
      ]
     },
     {
@@ -933,8 +935,8 @@
       "When do you go to bed?"
      ],
      "distractors": [
-      "work",
-      "wake"
+      "two",
+      "and"
      ]
     },
     {
@@ -1031,8 +1033,8 @@
      "answer": "pick",
      "options": [
       "Posle doručka idem na posao.",
-      "Uveče gledamo seriju.",
-      "Oblačim se i idem na posao."
+      "Spremam se!",
+      "Una se sprema."
      ]
     },
     {
@@ -1055,8 +1057,8 @@
       "Before work I go to the gym."
      ],
      "distractors": [
-      "what",
-      "on"
+      "saturdays",
+      "quickly"
      ]
     },
     {
@@ -1145,8 +1147,8 @@
       "I wash my face, then I get dressed."
      ],
      "distractors": [
-      "are",
-      "early"
+      "seven",
+      "time"
      ]
     },
     {
@@ -1172,8 +1174,8 @@
       "Una is combing her hair."
      ],
      "distractors": [
-      "shower",
-      "home"
+      "to",
+      "wake"
      ]
     },
     {
@@ -1200,8 +1202,8 @@
       "I like a nap after work."
      ],
      "distractors": [
-      "and",
-      "late"
+      "early",
+      "we're"
      ]
     },
     {
@@ -1356,16 +1358,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Kada se budiš subotom?",
-     "translation": "When do you wake up on Saturdays?",
-     "options": [
-      "Kasno, u deset.",
-      "Deset sati je.",
-      "Kasno se budiš."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Late, at ten.",
+     "accepted": [
+      "Kasno, u deset."
+     ]
     },
     {
      "id": "e3",
@@ -1417,9 +1415,9 @@
      "translation": "When do you come back home?",
      "answer": "pick",
      "options": [
-      "Posle posla idem kući.",
-      "Kada se vraćaš kući?",
-      "Uglavnom se budim u sedam."
+      "Ko se tušira sad?",
+      "Una se sprema.",
+      "Kada se vraćaš kući?"
      ]
     },
     {
@@ -1440,8 +1438,8 @@
       "Why aren't you getting ready?"
      ],
      "distractors": [
-      "now",
-      "morning"
+      "and",
+      "time"
      ]
     },
     {
@@ -1460,9 +1458,9 @@
      "translation": "Who's in the shower now?",
      "answer": "pick",
      "options": [
-      "Oblačim se i idem na posao.",
+      "Onda se spremam.",
       "Ko se tušira sad?",
-      "Budim se u sedam."
+      "Uglavnom radim u kancelariji."
      ]
     },
     {
@@ -1473,10 +1471,18 @@
      "translation": "There's no breakfast today.",
      "answer": "pick",
      "options": [
-      "Una se budi rano.",
       "Danas nema doručka.",
-      "Posle posla idem kući."
+      "Una se budi rano.",
+      "Kada ležeš?"
      ]
+    },
+    {
+     "id": "e13",
+     "reviewed": true,
+     "type": "listen",
+     "text": "U koliko sati ustaješ subotom?",
+     "translation": "What time do you get up on Saturdays?",
+     "answer": "type"
     }
    ]
   }

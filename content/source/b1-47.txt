@@ -84,11 +84,11 @@ you: Una će reći da sam to ja. Koliko sam dužan? = Una will say it was me. Ho
 majstor: Pet hiljada, bez računa. = Five thousand, without a receipt.
 you: Sa računom, molim Vas! = With a receipt, please!
 
-qe: What must Alberto do before the repairman comes? -> Turn off the water and the machine | Call Una and ask her where the bill is | Clean the kitchen and move the table
-qe: What was blocking the pipe? -> A sock | A key | Ice
-qe: What does Alberto want at the end? -> A receipt | A discount | A new machine
-say majstor: Odakle curi? = Where's it leaking from? -> Ispod mašine. | Ispod mašina. | Do kraja dana.
-say majstor: Pet hiljada, bez računa. = Five thousand, without a receipt. -> Sa računom, molim Vas. | Sa račun, molim Vas. | Odličan! Svetao i namešten.
+qs: Šta Alberto prvo treba da uradi? -> Da zatvori vodu | Da zove Unu | Da otvori prozor @4
+qs: Zašto je cev bila zapušena? -> U njoj je bila čarapa | U njoj je bio ključ | U njoj je bila voda @10
+qs: Šta Alberto traži na kraju? -> Račun | Popust | Novu mašinu @13
+fill: Ispod ___. = Under the machine. -> mašine | mašina
+fill: Sa ___, molim Vas. = With a receipt, please! -> računom | račun
 fill: Pokvarila ___ veš mašina. = The washing machine's broken. -> se | je | sam
 grammar: broken
 match: slavina = tap; cev = pipe; osigurač = fuse; utičnica = socket; sijalica = light bulb
@@ -203,6 +203,8 @@ s listen: Zašto je tuš opet zapušen? = Why's the shower blocked again?
 s pick: To ne može popraviti niko. = Nobody can fix that.
 s listen: Ne treba zameniti celu mašinu. = There's no need to replace the whole machine.
 s tiles: Uspeo sam iz prve! = I did it first time!
+s listen: Pet hiljada, bez računa. = Five thousand, without a receipt.
+s listen: Tuš ne radi. = The shower doesn't work.
 
 ## extra Tools
 alatka = tool [n f] | Koja ti alatka treba? = Which tool do you need?

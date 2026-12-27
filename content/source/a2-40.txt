@@ -30,6 +30,9 @@ ispred restorana = in front of the restaurant
 čekaju = (they) wait, are waiting
 zbog ničega = over nothing, for no reason
 
+## forms
+nađu ~ naći = (they) find
+
 ## english
 you think = misliš
 what do you think = šta misliš
@@ -83,10 +86,10 @@ you: Siguran sam! Stefan kaže da je najbolji u gradu. = I'm sure! Stefan says i
 una: Po mom mišljenju, Stefan ništa ne zna o hrani. = In my opinion, Stefan knows nothing about food.
 you: Možda si u pravu. = Maybe you're right.
 
-qe: What does the forecast say? -> Sunny | Rain | Storms
-qe: Who recommended the restaurant? -> Stefan | Marko | Lidija
-say una: Šta misliš? = What do you think? -> Mislim da je u pravu. | Mislim je u pravu. | Misliš da.
-say una: Jesi li siguran? = Are you sure? -> Siguran sam! | Sigurna sam! | Siguran si.
+qs: Šta kaže prognoza? -> Biće sunčano | Padaće kiša | Biće oluja @2
+qs: Ko kaže da je restoran dobar? -> Stefan | Marko | Una @8
+s listen: Mislim da je u pravu. = I think he's right.
+fill: ___ sam! = I'm sure! (Alberto speaking) -> Siguran | Sigurna
 q: “I'm afraid we'll be late”: -> Bojim se da ćemo zakasniti. | Bojim da ćemo zakasniti. | Bojim se ćemo zakasniti.
 match: siguran = sure (m); sigurna = sure (f); sumnjam = I doubt it; očigledno = obviously; mišljenje = opinion
 
@@ -183,7 +186,7 @@ roleplay: Your turn: plan Saturday with Una
 + Imaš pravo! -> end
 - Možda sam u pravu. :: She's the one who might be right: *Možda si u pravu*.
 
-say ana: Misliš da Marko zna? = Do you think Marko knows? -> Sumnjam. | Sumnjam je. | Mislim je.
+s listen: Misliš da Marko zna? = Do you think Marko knows?
 s type: Mislim da je to dobra ideja. = I think that's a good idea.
 s tiles: Bojim se da ne radi danas. = I'm afraid it's not open today.
 s listen: Siguran si da je danas? = Are you sure it's today?
@@ -230,8 +233,8 @@ you: Eto ga! Bio je desno, blizu nas. = There he is! It was on the right, close 
 una: Posvađali smo se zbog ničega. Izvini, ljubavi. = We fought over nothing. Sorry, darling.
 you: Izvini i ti. Hajde da se pomirimo. Gladan sam! = I'm sorry too. Let's make up. I'm starving!
 
-qe: Why do they argue? -> They can't find the restaurant | Una is late, as always | Alberto forgot to book a table
-qe: Where was the restaurant? -> On the right, close by | On the left, a long way off | In a completely different street
-qe: How does it end? -> They make up | Una goes home | Alberto leaves
-say una: Rekao si da znaš! = You said you knew! -> Znao sam, ali nisam siguran! | Znao si! | Eto ga! Bio je desno, blizu nas.
-say una: Izvini, ljubavi. = Sorry, darling. -> Izvini i ti. Hajde da se pomirimo. | Izvini i ja. Hajde da se pomirimo. | Mislim da je levo. Ili desno… Nisam siguran.
+qs: Šta Una i Alberto ne mogu da nađu? -> Restoran | Auto | Telefon @1
+qs: Gde je bio restoran? -> Desno, blizu | Levo, daleko | Pored parka @10
+qs: Šta Alberto hoće sad? -> Da se pomirimo | Da idemo kući | Da jedemo kod kuće @12
+s tiles: Znao sam, ali nisam siguran! = I knew, but I'm not sure!
+s listen: Izvini i ti. Hajde da se pomirimo. = I'm sorry too. Let's make up.

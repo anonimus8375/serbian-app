@@ -303,55 +303,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Which floor is the flat on?",
-     "optionsLang": "en",
+     "question": "*Gde je stan?*",
+     "optionsLang": "sr",
      "options": [
-      "Fifth",
-      "First",
-      "Third"
+      "Daleko, u Italiji",
+      "U kući, na selu",
+      "Na trećem spratu"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Na trećem spratu. Izvini, nema lifta!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Ana like?",
-     "optionsLang": "en",
+     "question": "*Šta je pored kuhinje?*",
+     "optionsLang": "sr",
      "options": [
-      "The area is noisy but close to work",
-      "The building has a new lift",
-      "The flat is bright and has a balcony"
+      "Lift",
+      "Terasa",
+      "Kupatilo"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Tu, pored kuhinje.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Na kom si spratu?",
-     "translation": "Which floor are you on?",
-     "options": [
-      "U kupatilu.",
-      "Na terasi.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "On the third floor.",
+     "accepted": [
       "Na trećem spratu."
      ],
-     "correct": 2
+     "distractors": [
+      "skupa",
+      "dinar"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Gde je kupatilo?",
-     "translation": "Where's the bathroom?",
-     "options": [
-      "U kupatilo.",
-      "Kupatilo je.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "There, next to the kitchen.",
+     "accepted": [
       "Tu, pored kuhinje."
      ],
-     "correct": 2
+     "distractors": [
+      "slobodan",
+      "svinjetinu"
+     ]
     },
     {
      "id": "e6",
@@ -378,10 +380,6 @@
       [
        "kuhinja",
        "kitchen"
-      ],
-      [
-       "kupatilo",
-       "bathroom"
       ],
       [
        "terasa",
@@ -432,8 +430,8 @@
      "translation": "The bathroom is next to the kitchen.",
      "answer": "pick",
      "options": [
-      "Stan ima kupatilo i terasu.",
-      "Hodnik nije svetao.",
+      "U kraju ima pekara i apoteka.",
+      "Ovde nema lifta.",
       "Kupatilo je pored kuhinje."
      ]
     },
@@ -457,8 +455,8 @@
       "Where's the bedroom?"
      ],
      "distractors": [
-      "we",
-      "is"
+      "third",
+      "one"
      ]
     },
     {
@@ -541,8 +539,8 @@
      "translation": "We live on the first floor.",
      "answer": "pick",
      "options": [
-      "Komšije su fine.",
       "Živimo na prvom spratu.",
+      "Terasa je velika.",
       "Kraj je bučan, ali je u centru."
      ]
     },
@@ -566,8 +564,8 @@
       "There's no lift, sorry."
      ],
      "distractors": [
-      "has",
-      "bedroom"
+      "terrace",
+      "quiet"
      ]
     },
     {
@@ -665,9 +663,9 @@
      "translation": "What is there in the kitchen?",
      "answer": "pick",
      "options": [
-      "Šta ima u kuhinji?",
-      "Komšije su fine.",
-      "Ovaj grad je bučan."
+      "Terasa? Ima!",
+      "Moja kancelarija je na prvom spratu.",
+      "Šta ima u kuhinji?"
      ]
     },
     {
@@ -690,8 +688,8 @@
       "The house has three rooms."
      ],
      "distractors": [
-      "it",
-      "which"
+      "please",
+      "good"
      ]
     },
     {
@@ -774,9 +772,9 @@
      "translation": "The building has no lift.",
      "answer": "pick",
      "options": [
-      "Zgrada nema lifta.",
-      "Spavaća soba je mala?",
-      "Šta ima u kuhinji?"
+      "Stan ima terasu i dve sobe.",
+      "Na kom spratu je stan?",
+      "Zgrada nema lifta."
      ]
     },
     {
@@ -813,8 +811,8 @@
       "There's no lift here."
      ],
      "distractors": [
-      "one",
-      "vesna"
+      "first",
+      "there"
      ]
     },
     {
@@ -896,9 +894,9 @@
      "translation": "The centre is noisy.",
      "answer": "pick",
      "options": [
-      "Moja kancelarija je na prvom spratu.",
-      "Kupatilo je pored kuhinje.",
-      "Centar je bučan."
+      "Centar je bučan.",
+      "Hodnik je mali.",
+      "Spavaća soba je mala?"
      ]
     },
     {
@@ -921,8 +919,8 @@
       "The flat isn't noisy."
      ],
      "distractors": [
-      "has",
-      "rooms"
+      "he's",
+      "third"
      ]
     },
     {
@@ -979,6 +977,14 @@
        "neighbourhood"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Treći sprat, molim.",
+     "translation": "Third floor, please.",
+     "answer": "type"
     }
    ]
   },
@@ -1018,9 +1024,9 @@
      "translation": "In the neighbourhood there's a bakery and a pharmacy.",
      "answer": "pick",
      "options": [
-      "Moj kraj je miran.",
-      "Kraj je miran i lep.",
-      "U kraju ima pekara i apoteka."
+      "Una je u kuhinji.",
+      "U kraju ima pekara i apoteka.",
+      "Stan ima terasu i dve sobe."
      ]
     },
     {
@@ -1043,8 +1049,8 @@
       "I like my neighbourhood."
      ],
      "distractors": [
-      "bathroom",
-      "next"
+      "please",
+      "city"
      ]
     },
     {
@@ -1101,6 +1107,20 @@
        "in the neighbourhood"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koji sprat? Treći?",
+     "accepted": [
+      "Which floor? The third?"
+     ],
+     "distractors": [
+      "where's",
+      "it's"
+     ]
     }
    ]
   },
@@ -1152,8 +1172,8 @@
       "The ceiling is old, but nice."
      ],
      "distractors": [
-      "office",
-      "three"
+      "it's",
+      "and"
      ]
     },
     {
@@ -1179,8 +1199,8 @@
       "The pantry is next to the kitchen."
      ],
      "distractors": [
-      "hall",
-      "neighbourhood"
+      "neighbour",
+      "flat"
      ]
     },
     {
@@ -1206,8 +1226,8 @@
       "The car is in the garage."
      ],
      "distractors": [
-      "what's",
-      "office"
+      "terrace",
+      "neighbour"
      ]
     },
     {
@@ -1385,16 +1405,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde je mačka?",
-     "translation": "Where's the cat?",
-     "options": [
-      "Nije loše.",
-      "Na terasa.",
-      "Na terasi."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Na terasi.",
+     "translation": "On the terrace.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1446,9 +1460,9 @@
      "translation": "The neighbourhood is noisy, but it's in the centre.",
      "answer": "pick",
      "options": [
-      "Kakav je tvoj stan?",
-      "Kraj je bučan, ali je u centru.",
-      "Moj sprat je miran."
+      "Una nije u kuhinji.",
+      "Una je u kuhinji.",
+      "Kraj je bučan, ali je u centru."
      ]
     },
     {
@@ -1469,8 +1483,8 @@
       "What's Marko like? He's nice."
      ],
      "distractors": [
-      "cat",
-      "pharmacy"
+      "this",
+      "balcony"
      ]
     },
     {
@@ -1491,9 +1505,9 @@
      "translation": "The balcony is big.",
      "answer": "pick",
      "options": [
-      "Gde je spavaća soba?",
       "Terasa je velika.",
-      "Koji sprat? Treći."
+      "Šta ima u kuhinji?",
+      "Kuhinja je velika."
      ]
     },
     {
@@ -1536,9 +1550,9 @@
      "translation": "This floor is noisy.",
      "answer": "pick",
      "options": [
-      "Ovaj sprat je bučan.",
-      "Ovaj grad je bučan.",
-      "Koji sprat? Treći."
+      "Centar je bučan.",
+      "Stan je svetao.",
+      "Ovaj sprat je bučan."
      ]
     }
    ]

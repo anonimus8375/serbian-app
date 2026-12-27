@@ -312,68 +312,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who is Maja?",
-     "optionsLang": "en",
+     "question": "*Ko je Maja?*",
+     "optionsLang": "sr",
      "options": [
-      "Una's boss from her old job",
-      "A neighbour from upstairs",
-      "The girl Una works with"
+      "Devojka koja živi iznad njih",
+      "Devojka sa kojom Una radi",
+      "Unina šefica"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Una: *Vidiš onu plavu devojku? To je Maja, devojka sa kojom radim.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's special about the tall man?",
-     "optionsLang": "en",
+     "question": "*Ko je visoki čovek?*",
+     "optionsLang": "sr",
      "options": [
-      "He's the boss Una talked about",
-      "He's from Italy, like Alberto",
-      "He has a very big dog with him"
+      "Šef o kojem je Una pričala",
+      "Kolega koji ima psa",
+      "Unin rođak"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Una: *Ta. A onaj visoki čovek je šef o kojem sam ti pričala.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What's odd about the party?",
-     "optionsLang": "en",
+     "question": "*Šta je čudno na žurci?*",
+     "optionsLang": "sr",
      "options": [
-      "There's no food left",
-      "It's outside, in the rain",
-      "Someone brought a dog"
+      "Šef peva",
+      "Nema hrane",
+      "Neko je doveo psa"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Neko je doveo psa na žurku?*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "To je devojka sa kojom radim.",
-     "translation": "That's the girl I work with.",
-     "options": [
-      "Ona o kojoj stalno pričaš?",
-      "To je čovek koji živi dole.",
-      "Ona o koja stalno pričaš?"
+     "type": "fill",
+     "text": "Ona o ___ stalno pričaš?",
+     "translation": "The one you're always talking about?",
+     "accepted": [
+      "kojoj"
      ],
-     "correct": 0
+     "options": [
+      "kojoj",
+      "koja"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Čiji je onaj pas?",
-     "translation": "Whose is that dog?",
-     "options": [
-      "Ne znam, jednog kolege.",
-      "Ne znam, čija kolege.",
-      "U jednoj firmi u centru."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Ne znam, jednog kolege.",
+     "translation": "I don't know, a colleague's.",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -456,9 +453,9 @@
      "translation": "The colleague I saw yesterday is ill.",
      "answer": "pick",
      "options": [
-      "Zalivam Vesnino cveće kad nije kod kuće.",
+      "Onaj visoki je Jelenin brat.",
       "Kolega kojeg sam video juče je bolestan.",
-      "Sa kojom koleginicom ideš?"
+      "Neko te traži."
      ]
     },
     {
@@ -498,7 +495,7 @@
      ],
      "distractors": [
       "he",
-      "brought"
+      "inside"
      ]
     },
     {
@@ -582,9 +579,9 @@
      "translation": "The people I work with are great.",
      "answer": "pick",
      "options": [
-      "Neko te traži.",
-      "Devojka sa kojom radim.",
-      "Ljudi sa kojima radim su super."
+      "Ljudi sa kojima radim su super.",
+      "Ne znam čijeg je psa doveo.",
+      "Prijatelj kome sam dao ključ."
      ]
     },
     {
@@ -623,8 +620,8 @@
       "Who do you work with? With a colleague."
      ],
      "distractors": [
-      "water",
-      "message"
+      "left",
+      "met"
      ]
     },
     {
@@ -707,8 +704,8 @@
      "translation": "The company I work for is big.",
      "answer": "pick",
      "options": [
-      "Sa kim radiš? Sa koleginicom.",
-      "Una mi je pričala o tebi.",
+      "Ljudi sa kojima radim.",
+      "Nekako ću da stignem.",
       "Firma u kojoj radim je velika."
      ]
     },
@@ -748,8 +745,8 @@
       "The book I'm talking about is excellent."
      ],
      "distractors": [
-      "italian",
-      "somewhere"
+      "remember",
+      "he"
      ]
     },
     {
@@ -834,8 +831,8 @@
      "answer": "pick",
      "options": [
       "Komšinica kojoj zalivam cveće je Vesna.",
-      "Deca kojima je hladno su unutra.",
-      "Na žurci je bilo puno ljudi."
+      "Sedim sa koleginicom iz Novog Sada.",
+      "Kojim autobusom ideš?"
      ]
     },
     {
@@ -858,8 +855,8 @@
       "He's a man nothing bothers."
      ],
      "distractors": [
-      "people",
-      "colleague"
+      "don't",
+      "rarely"
      ]
     },
     {
@@ -957,9 +954,9 @@
      "translation": "Whose is this?",
      "answer": "pick",
      "options": [
-      "Neko te traži.",
-      "Ko je onaj kojeg čekaš?",
-      "Čije je ovo?"
+      "Čiji pas laje?",
+      "Čije je ovo?",
+      "Kolega kojeg sam video juče je bolestan."
      ]
     },
     {
@@ -982,8 +979,8 @@
       "The woman whose daughter is in Novi Sad is Vesna."
      ],
      "distractors": [
-      "go",
-      "on"
+      "neighbours'",
+      "did"
      ]
     },
     {
@@ -1081,8 +1078,8 @@
      "answer": "pick",
      "options": [
       "Neko te traži.",
-      "Žena čija je ćerka u Novom Sadu je Vesna.",
-      "Kome si dao ključ?"
+      "Prijatelji kojima pišem su u Italiji.",
+      "Kuća u kojoj je odrastao Nenad je na selu."
      ]
     },
     {
@@ -1105,8 +1102,8 @@
       "Your phone's somewhere in the flat."
      ],
      "distractors": [
-      "good",
-      "somehow"
+      "girl",
+      "arrived"
      ]
     },
     {
@@ -1181,9 +1178,9 @@
      "translation": "I met an interesting person.",
      "answer": "pick",
      "options": [
-      "Šta traži Una?",
-      "Upoznao sam jednu zanimljivu osobu.",
-      "Ona je dobra osoba."
+      "Komšinica kojoj zalivam cveće je Vesna.",
+      "Čiji pas laje?",
+      "Upoznao sam jednu zanimljivu osobu."
      ]
     },
     {
@@ -1202,9 +1199,9 @@
      "translation": "Ana talked for a whole hour.",
      "answer": "pick",
      "options": [
-      "Plaža na kojoj smo se upoznali je u Italiji.",
       "Ana je pričala ceo sat.",
-      "Sedim sa koleginicom iz Novog Sada."
+      "Na žurci je bilo puno ljudi.",
+      "Šta traži Una?"
      ]
     },
     {
@@ -1223,9 +1220,9 @@
      "translation": "There were lots of people at the party.",
      "answer": "pick",
      "options": [
+      "Tvoj telefon je negde u stanu.",
       "Na žurci je bilo puno ljudi.",
-      "Firma u kojoj radim je velika.",
-      "Tvoj telefon je negde u stanu."
+      "Vidiš onu devojku?"
      ]
     },
     {
@@ -1244,9 +1241,9 @@
      "translation": "Whose dog is barking?",
      "answer": "pick",
      "options": [
-      "Ona je dobra osoba.",
-      "Čiji pas laje?",
-      "To je čovek kojeg znam."
+      "Kolega kojeg sam video juče je bolestan.",
+      "Ovo je film o kojem sam ti pričao.",
+      "Čiji pas laje?"
      ]
     },
     {
@@ -1265,9 +1262,9 @@
      "translation": "I sit with a colleague from Novi Sad.",
      "answer": "pick",
      "options": [
-      "Svi se boje šefa.",
-      "Firma je mala, ali dobra.",
-      "Sedim sa koleginicom iz Novog Sada."
+      "Sedim sa koleginicom iz Novog Sada.",
+      "To je čovek kojeg znam.",
+      "Neko te traži."
      ]
     },
     {
@@ -1294,9 +1291,9 @@
      "translation": "The guy Jelena goes out with is tall.",
      "answer": "pick",
      "options": [
-      "Onaj visoki je Jelenin brat.",
-      "Devojka kojoj sam poslao poruku ne odgovara.",
-      "Momak sa kojim izlazi Jelena je visok."
+      "Momak sa kojim izlazi Jelena je visok.",
+      "Neko te traži.",
+      "Idem u firmu ujutru."
      ]
     },
     {
@@ -1315,9 +1312,9 @@
      "translation": "The kids who are cold are inside.",
      "answer": "pick",
      "options": [
-      "Ne znam čijeg je psa doveo.",
-      "Deca kojima je hladno su unutra.",
-      "Nekako smo stigli na vreme."
+      "Ne ta, ona sa kojom sam pričao.",
+      "Devojka sa kojom radim.",
+      "Deca kojima je hladno su unutra."
      ]
     },
     {
@@ -1336,9 +1333,9 @@
      "translation": "Which colleague are you going with?",
      "answer": "pick",
      "options": [
+      "Ne znam čijeg je psa doveo Marko.",
       "Ne poznajem tu osobu.",
-      "Sa kojom koleginicom ideš?",
-      "Film kojeg se sećam je italijanski."
+      "Sa kojom koleginicom ideš?"
      ]
     },
     {
@@ -1357,9 +1354,9 @@
      "translation": "The company's small, but good.",
      "answer": "pick",
      "options": [
+      "Šta traži Una?",
       "Firma je mala, ali dobra.",
-      "Grad u kojem sam rođen.",
-      "Čija je ovo torba?"
+      "To je čovek kojeg znam."
      ]
     },
     {
@@ -1378,9 +1375,9 @@
      "translation": "Tara goes out every Saturday.",
      "answer": "pick",
      "options": [
-      "Čiji pas laje?",
-      "Tara izlazi svake subote.",
-      "Grad u kojem sam rođen."
+      "Firma u kojoj radim je velika.",
+      "Prijatelji kojima pišem su u Italiji.",
+      "Tara izlazi svake subote."
      ]
     },
     {
@@ -1407,8 +1404,8 @@
      "translation": "I water Vesna's plants when she's not at home.",
      "answer": "pick",
      "options": [
-      "Ana retko izlazi.",
-      "Neko te traži.",
+      "Devojka sa kojom radim.",
+      "Tvoj telefon je negde u stanu.",
       "Zalivam Vesnino cveće kad nije kod kuće."
      ]
     },
@@ -1428,9 +1425,9 @@
      "translation": "I go into the office in the morning.",
      "answer": "pick",
      "options": [
-      "Ana je pričala ceo sat.",
       "Idem u firmu ujutru.",
-      "Čije je ovo?"
+      "Čije je ovo?",
+      "Film kojeg se sećam je italijanski."
      ]
     },
     {
@@ -1449,9 +1446,9 @@
      "translation": "I don't know whose dog Marko brought.",
      "answer": "pick",
      "options": [
+      "Firma u kojoj radim je velika.",
       "Ne znam čijeg je psa doveo Marko.",
-      "Ovo je film o kojem sam ti pričao.",
-      "To je čovek kojeg znam."
+      "Plaža na kojoj smo se upoznali je u Italiji."
      ]
     },
     {
@@ -1470,9 +1467,9 @@
      "translation": "I water the plants every morning.",
      "answer": "pick",
      "options": [
-      "Grad u kojem sam rođen.",
-      "Zalivam cveće svako jutro.",
-      "Firma u kojoj radim je velika."
+      "Onaj visoki je Jelenin brat.",
+      "Neko te traži.",
+      "Zalivam cveće svako jutro."
      ]
     }
    ]
@@ -1512,8 +1509,8 @@
       "That's my former boss."
      ],
      "distractors": [
-      "or",
-      "daughter"
+      "tara",
+      "somehow"
      ]
     },
     {
@@ -1539,8 +1536,8 @@
       "I'm not familiar with that."
      ],
      "distractors": [
-      "have",
-      "goes"
+      "excellent",
+      "friends"
      ]
     },
     {
@@ -1622,8 +1619,8 @@
       "She mentioned your name."
      ],
      "distractors": [
-      "for",
-      "when"
+      "company",
+      "at"
      ]
     },
     {
@@ -1649,8 +1646,8 @@
       "I'm looking for a specific book."
      ],
      "distractors": [
-      "party",
-      "tall"
+      "till",
+      "who's"
      ]
     },
     {
@@ -1676,8 +1673,8 @@
       "I can't connect that."
      ],
      "distractors": [
-      "small",
-      "tall"
+      "i've",
+      "born"
      ]
     },
     {
@@ -1859,16 +1856,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Ko je ta osoba?",
-     "translation": "Who's that person?",
-     "options": [
-      "Neko koju ne poznajem.",
-      "Kupio bih kuću na moru.",
-      "Neko koga ne poznajem."
+     "type": "fill",
+     "text": "Neko ___ ne poznajem.",
+     "translation": "Someone I don't know.",
+     "accepted": [
+      "koga"
      ],
-     "correct": 2
+     "options": [
+      "koju",
+      "koga"
+     ]
     },
     {
      "id": "e3",
@@ -1920,9 +1917,9 @@
      "translation": "Let's go somewhere tonight.",
      "answer": "pick",
      "options": [
+      "Ana je pričala ceo sat.",
       "Hajde da idemo negde večeras.",
-      "Kojim autobusom ideš?",
-      "Deca kojima je hladno su unutra."
+      "Čije je ovo?"
      ]
     },
     {
@@ -1941,9 +1938,9 @@
      "translation": "She's a good person.",
      "answer": "pick",
      "options": [
-      "Grad u kojem sam rođen.",
-      "Ne znam čijeg je psa doveo.",
-      "Ona je dobra osoba."
+      "Ona je dobra osoba.",
+      "Ljudi sa kojima radim.",
+      "Ne znam čijeg je psa doveo."
      ]
     },
     {

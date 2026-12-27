@@ -346,68 +346,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto say about life in Belgrade?",
-     "optionsLang": "en",
+     "question": "*Gde je život skuplji, po Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "It's generally more expensive than in Novi Sad",
-      "It's cheaper than in Novi Sad, but only for students",
-      "It's always cheap if you eat at home"
+      "U Beogradu",
+      "Isto je",
+      "U Novom Sadu"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Zavisi. Generalno, skuplje je nego u Novom Sadu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What are the people like, according to Alberto?",
-     "optionsLang": "en",
+     "question": "*Kakvi su ljudi u Beogradu, po Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "Mostly nice, but always late",
-      "All irritable, but only in summer",
-      "Always on time, but not very nice"
+      "Dobri, ali samo leti",
+      "Uvek nervozni",
+      "Dobri, ali uvek kasne"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Kako ko. Ustvari, većinom su dobri, samo uvek kasne.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What will Alberto's help with the move depend on?",
-     "optionsLang": "en",
+     "question": "*Od čega to zavisi: hoće li Alberto pomoći?*",
+     "optionsLang": "sr",
      "options": [
-      "The day",
-      "The weather",
-      "The floor"
+      "Od vremena",
+      "Od dana",
+      "Od sprata"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Zavisi od sprata!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Je l' život u Beogradu skup?",
-     "translation": "Is life in Belgrade expensive?",
-     "options": [
-      "Zavisi od kraja.",
-      "Zavisi od kraj.",
-      "Odličan, vredi pogledati."
+     "type": "fill",
+     "text": "Zavisi od ___.",
+     "translation": "It depends on the area.",
+     "accepted": [
+      "kraja"
      ],
-     "correct": 0
+     "options": [
+      "kraj",
+      "kraja"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Kažu da su ljudi nervozni.",
-     "translation": "They say people are irritable.",
-     "options": [
-      "Kako ko. Većinom je dobri.",
-      "Kako ko. Većinom su dobri.",
-      "Čini mi se da je jako fina."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Kako ko. Većinom su dobri.",
+     "translation": "It depends on the person. Mostly they're good.",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -491,9 +488,9 @@
      "translation": "It depends on my mood.",
      "answer": "pick",
      "options": [
+      "Možemo da idemo u bioskop, recimo.",
       "Zavisi od raspoloženja.",
-      "Valjda znaš šta radiš.",
-      "Teško je naći dobar posao."
+      "Pomoći ću ti kad se preseliš."
      ]
     },
     {
@@ -516,8 +513,8 @@
       "That depends only on you."
      ],
      "distractors": [
-      "good",
-      "it's"
+      "sometimes",
+      "centre"
      ]
     },
     {
@@ -615,9 +612,9 @@
      "translation": "Maybe we're coming on Friday.",
      "answer": "pick",
      "options": [
+      "Verovatno.",
       "Možda dolazimo u petak.",
-      "Pomoći ću ti kad se preseliš.",
-      "Većinom radim od kuće."
+      "Valjda će sve biti u redu."
      ]
     },
     {
@@ -640,8 +637,8 @@
       "I hope you know what you're doing."
      ],
      "distractors": [
-      "me",
-      "at"
+      "close",
+      "good"
      ]
     },
     {
@@ -738,9 +735,9 @@
      "translation": "The flat's relatively close to the centre.",
      "answer": "pick",
      "options": [
-      "U Novom Sadu je mirno.",
-      "Stan je relativno blizu centra.",
-      "S druge strane, ovde ima posla."
+      "Zavisi od tebe.",
+      "Teško je naći dobar posao.",
+      "Stan je relativno blizu centra."
      ]
     },
     {
@@ -763,8 +760,8 @@
       "Basically I've got no problem with that."
      ],
      "distractors": [
-      "country",
-      "from"
+      "here",
+      "party"
      ]
     },
     {
@@ -862,9 +859,9 @@
      "translation": "On the other hand, there's work here.",
      "answer": "pick",
      "options": [
-      "S druge strane, ovde ima posla.",
       "Zašto opet kasne?",
-      "Zavisi od dana."
+      "S druge strane, ovde ima posla.",
+      "S jedne strane, imaš pravo."
      ]
     },
     {
@@ -887,8 +884,8 @@
       "On the one hand the flat's small, on the other it's in the centre."
      ],
      "distractors": [
-      "expensive",
-      "job"
+      "job",
+      "eat"
      ]
     },
     {
@@ -985,9 +982,9 @@
      "translation": "We mostly eat at home.",
      "answer": "pick",
      "options": [
+      "Valjda će sve biti u redu.",
       "Većinom jedemo kod kuće.",
-      "Čuo sam muziku sa trećeg sprata.",
-      "S jedne strane, imaš pravo."
+      "Kako ko, neko voli grad, neko selo."
      ]
     },
     {
@@ -1010,8 +1007,8 @@
       "I mostly work from home."
      ],
      "distractors": [
-      "when",
-      "it's"
+      "film's",
+      "we"
      ]
     },
     {
@@ -1105,9 +1102,9 @@
      "translation": "Actually, that's not true.",
      "answer": "pick",
      "options": [
-      "Zavisi.",
+      "Zapravo, to nije istina.",
       "Kako kad, nekad da, nekad ne.",
-      "Zapravo, to nije istina."
+      "Ustvari, predomislio sam se."
      ]
     },
     {
@@ -1130,8 +1127,8 @@
       "He's not actually a bad person."
      ],
      "distractors": [
-      "country",
-      "than"
+      "principle",
+      "eat"
      ]
     },
     {
@@ -1206,9 +1203,9 @@
      "translation": "My friends are always late.",
      "answer": "pick",
      "options": [
+      "S jedne strane je stan mali, s druge strane je u centru.",
       "Moji prijatelji uvek kasne.",
-      "Većinom jedemo kod kuće.",
-      "Recimo, sutra u pet?"
+      "Barem je blizu."
      ]
     },
     {
@@ -1227,9 +1224,9 @@
      "translation": "The rent depends on the floor.",
      "answer": "pick",
      "options": [
-      "S druge strane, ovde ima posla.",
-      "Kirija zavisi od sprata.",
-      "Hoću da se preselim u centar."
+      "Film je relativno dobar.",
+      "Hoću da se preselim u centar.",
+      "Kirija zavisi od sprata."
      ]
     },
     {
@@ -1248,9 +1245,9 @@
      "translation": "I want to move to the centre.",
      "answer": "pick",
      "options": [
-      "Film je relativno dobar.",
       "Hoću da se preselim u centar.",
-      "Kakvo ti je raspoloženje danas?"
+      "Generalno, u Novom Sadu su ljudi opušteni.",
+      "Generalno, volim svoj posao."
      ]
     },
     {
@@ -1269,9 +1266,9 @@
      "translation": "It's quiet in Novi Sad.",
      "answer": "pick",
      "options": [
-      "U principu, da.",
-      "U Novom Sadu je mirno.",
-      "Moji prijatelji uvek kasne."
+      "Ovde je skuplje nego tamo.",
+      "S druge strane, kirija je barem mala.",
+      "U Novom Sadu je mirno."
      ]
     },
     {
@@ -1290,9 +1287,9 @@
      "translation": "You're exaggerating, it's not that bad.",
      "answer": "pick",
      "options": [
-      "Generalno, ljudi su ovde dobri.",
-      "Ustvari, ne znam.",
-      "Preteruješ, nije tako strašno."
+      "U principu, slažem se.",
+      "Preteruješ, nije tako strašno.",
+      "Teško je naći dobar posao."
      ]
     },
     {
@@ -1319,9 +1316,9 @@
      "translation": "It's hard to find a good job.",
      "answer": "pick",
      "options": [
-      "Zavisi od kraja.",
       "Teško je naći dobar posao.",
-      "Barem je blizu."
+      "Zavisi od vremena.",
+      "Kirija je relativno mala."
      ]
     },
     {
@@ -1341,8 +1338,8 @@
      "answer": "pick",
      "options": [
       "Živela je u Novom Sadu deset godina.",
-      "Generalno, u Novom Sadu su ljudi opušteni.",
-      "Recimo, sutra u pet?"
+      "Možda dolazimo u petak.",
+      "S jedne strane, imaš pravo."
      ]
     },
     {
@@ -1432,8 +1429,8 @@
       "I'm a little tired."
      ],
      "distractors": [
-      "mood",
-      "say"
+      "for",
+      "instance"
      ]
     },
     {
@@ -1459,8 +1456,8 @@
       "I completely forgot!"
      ],
      "distractors": [
-      "hope",
-      "your"
+      "great",
+      "like"
      ]
     },
     {
@@ -1486,8 +1483,8 @@
       "I know a thing or two about it."
      ],
      "distractors": [
-      "there",
-      "what"
+      "who's",
+      "than"
      ]
     },
     {
@@ -1587,8 +1584,8 @@
       "There's a small nuance."
      ],
      "distractors": [
-      "cinema",
-      "go"
+      "years",
+      "traffic"
      ]
     },
     {
@@ -1614,8 +1611,8 @@
       "It's seemingly easy."
      ],
      "distractors": [
-      "what",
-      "was"
+      "for",
+      "she"
      ]
     },
     {
@@ -1641,8 +1638,8 @@
       "It's not excessively expensive."
      ],
      "distractors": [
-      "when",
-      "me"
+      "always",
+      "why"
      ]
     },
     {
@@ -1734,8 +1731,8 @@
       "Everything is still uncertain."
      ],
      "distractors": [
-      "hard",
-      "be"
+      "only",
+      "understand"
      ]
     },
     {
@@ -1761,8 +1758,8 @@
       "How much do you need? About that much."
      ],
      "distractors": [
-      "rain",
-      "traffic"
+      "it'll",
+      "was"
      ]
     },
     {
@@ -1909,8 +1906,8 @@
      "answer": "pick",
      "options": [
       "Zavisi od toga ko dolazi.",
-      "S jedne strane, imaš pravo.",
-      "Zavisi od vremena."
+      "Ljudi su nervozni kad je gužva.",
+      "Kako ko. Većinom su dobri."
      ]
     },
     {
@@ -1930,8 +1927,8 @@
      "answer": "pick",
      "options": [
       "Možemo da idemo u bioskop, recimo.",
-      "Većinom jedemo kod kuće.",
-      "Verovatno neće naći stan u centru."
+      "Valjda znaš šta radiš.",
+      "Generalno, da."
      ]
     },
     {
@@ -1950,8 +1947,8 @@
      "translation": "I'll help you when you move.",
      "answer": "pick",
      "options": [
-      "Preteruješ, nije tako strašno.",
       "Pomoći ću ti kad se preseliš.",
+      "Zavisi od tebe.",
       "Stan je relativno blizu centra."
      ]
     },
@@ -1971,9 +1968,9 @@
      "translation": "The mood was great.",
      "answer": "pick",
      "options": [
-      "Zavisi od raspoloženja.",
-      "Raspoloženje je bilo odlično.",
-      "Ovde je skuplje nego tamo."
+      "Ovde je skuplje nego tamo.",
+      "Možda dolazimo u petak.",
+      "Raspoloženje je bilo odlično."
      ]
     },
     {

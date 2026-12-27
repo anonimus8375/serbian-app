@@ -6,7 +6,7 @@
 import { glossKey } from '../src/engine/gloss.ts';
 import type { Exercise, GrammarBlock, GrammarCard, Lesson, Unit, VocabEntry } from '../src/content/schema.ts';
 import { written } from '../src/content/names.ts';
-import { tileWords } from '../src/content/texts.ts';
+import { questionParts, tileWords } from '../src/content/texts.ts';
 import { shortMeaning } from '../src/engine/meaning.ts';
 
 export class SourceError extends Error {}
@@ -72,12 +72,14 @@ export interface CompileContext {
   earlierWords: string[];
   /** Speaker ids that exist. */
   speakers: Set<string>;
+  /** Their names, for the line of a conversation that proves an answer. */
+  names?: Record<string, string>;
 }
 
 export interface Compiled {
   unit: Unit;
   vocab: VocabEntry[];
-  /** Keys of the glossary taught in `## extra` lessons. */
+  /** Keys of the glossary taught in `## extra` lessons or listed in `## forms`. */
   extraKeys: Set<string>;
 }
 
@@ -208,10 +210,12 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
   let story: Lesson | null = null;
   let lesson: Lesson | null = null;
   let last: Exercise | null = null;
+  let lastTalk: Extract<Exercise, { type: 'conversation' }> | undefined;
   let block: { kind: 'talk' | 'roleplay'; ex: Exercise; node?: string } | null = null;
   const reviewed = () => meta.reviewed === 'yes';
 
-  const unitWords = () => Object.keys(glossary).filter((k) => !k.includes(' '));
+  const forms = new Set<string>();
+  const unitWords = () => Object.keys(glossary).filter((k) => !k.includes(' ') && !forms.has(k));
   /** `others`: the other right answers, whose words would make a wrong tile right. */
   const pickDistractors = (answerWords: string[], n: number, lang: 'sr' | 'en', others: string[] = []): string[] => {
     const rng = seeded(id + answerWords.join(' ') + lang);
@@ -283,7 +287,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
     if (line.startsWith('## ')) {
       block = null;
       const head = line.slice(3);
-      if (head === 'words' || head === 'english') {
+      if (head === 'words' || head === 'english' || head === 'forms') {
         section = head;
       } else if (head.startsWith('grammar ')) {
         section = 'grammar';
@@ -326,6 +330,16 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
 
     if (section === 'words') {
       addWord(line, n);
+      return;
+    }
+
+    if (section === 'forms') {
+      // Forms of words already known that only a question or an exercise uses. They have a hint like any
+      // other, but are no extra tile anywhere, so that adding one leaves the other exercises as they were.
+      if (!line.includes(' ~ ')) throw new SourceError(`line ${n}: expected "form ~ word = meaning"`);
+      const key = addWord(line, n);
+      extraKeys.add(key);
+      forms.add(key);
       return;
     }
 
@@ -411,6 +425,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
         const ex: Exercise = { ...base(), type: 'conversation', lines: [] };
         if (rest) ex.instruction = rest;
         add(ex);
+        lastTalk = ex;
         block = { kind: 'talk', ex };
         return;
       }
@@ -449,9 +464,24 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
         }
         return;
       }
+      case 'qs': {
+        // A question in Serbian about the conversation; "@3" is the line that answers it, shown afterwards.
+        const m = rest.match(/^(.*\?) -> (.*?)(?: @(\d+))?$/);
+        if (!m || m[1].includes('*')) throw new SourceError(`line ${n}: "qs: Serbian question? -> right | wrong @line"`);
+        const o = options(m[2]);
+        const ex: Exercise = { ...base(), type: 'choice', question: `*${m[1]}*`, optionsLang: 'sr', options: o.options, correct: o.correct };
+        if (m[3]) {
+          const said = lastTalk?.lines[Number(m[3]) - 1];
+          if (!said) throw new SourceError(`line ${n}: the conversation has no line ${m[3]}`);
+          ex.note = `${ctx.names?.[said.speaker] ?? said.speaker}: *${said.text}*`;
+        }
+        add(ex);
+        return;
+      }
       case 'q':
       case 'qe': {
         const [question, answers] = rest.split(' -> ');
+        if (tag === 'qe' && !questionParts(question.trim()).en) throw new SourceError(`line ${n}: a question all in Serbian is a "qs:"`);
         const o = options(answers);
         add({ ...base(), type: 'choice', question: question.trim(), optionsLang: tag === 'q' ? 'sr' : 'en', options: o.options, correct: o.correct });
         return;

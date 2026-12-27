@@ -56,6 +56,9 @@ primila ~ primiti = received; took on (woman)
 verzija = version [n f]
 potpisala ~ potpisati = signed (woman)
 
+## forms
+stanodavcu ~ stanodavac = landlord (to, for)
+
 ## english
 notice period = otkazni rok
 notice = otkazni rok
@@ -122,11 +125,11 @@ you: Možemo li ovu stavku da izbrišemo? Ili bar… do deset? = Can we take thi
 stanodavac: Do deset. Ali samo ako su pesme lepe. = Until ten. But only if the songs are nice.
 una: Potpiši, Alberto, pre nego što se predomisli! = Sign it, Alberto, before he changes his mind!
 
-qe: How long is the notice period? -> One month | One week | Three months
-qe: What does article seven forbid? -> Singing in the shower after eight | Having a dog bigger than a cat | Using a drill on Sundays
-qe: Who complained? -> Vesna | Miloš | The landlord's wife
-say stanodavac: Samo potpišite, sve je isto! = Just sign, it's all the same! -> Moram prvo da pročitam sitna slova. | Moram prvo da pročitam sitna slova su. | Princeza! Zmaj samo hoće da jede.
-say una: Koliki je otkazni rok? = How long is the notice period? -> Mesec dana. | Mesec dan. | Sa "Poštovani".
+qs: Koliki je otkazni rok? -> Mesec dana | Nedelju dana | Tri meseca @4
+qs: Šta je zabranjeno posle osam uveče? -> Pevanje pod tušem | Pušenje na terasi | Pas u stanu @8
+qs: Ko je pisao stanodavcu? -> Vesna | Miloš | Una @9
+s listen: Moram prvo da pročitam sitna slova. = First I have to read the small print.
+fill: Mesec ___. = A month. -> dana | dan
 fill: Šta tačno znači ___ stavka? = What exactly does this clause mean? -> ova | ovaj | ovo
 grammar: asking-meaning
 match: stavka = clause; član = article; zakup = lease; sapun = soap; šampon = shampoo; sunđer = sponge
@@ -292,11 +295,11 @@ direktorka: Polako, Tara. Sastanak je za pet minuta. = Steady on, Tara. The meet
 tara: Alberto… ko piše zapisnik? = Alberto… who takes the minutes?
 you: Onaj ko pita, Tara. = Whoever asks, Tara.
 
-qe: What mistake does Tara make? -> She says *ti* to the manager | She spills coffee on the manager | She comes half an hour late
-qe: Why did the manager take her on? -> She liked the application with the guitar | Alberto had asked her to do him a favour | She was the only one who had applied
-qe: Who takes the minutes? -> Tara | Stefan | Alberto
-say direktorka: Da li se mi znamo? = Have we met? -> Ne još. Ja sam Tara, drago mi je. | Ne još. Ja sam Tara, drago ti je. | Jesam… Poslala sam pogrešnu verziju.
-say tara: Rekla sam direktorki "ćao"! = I said "hi" to the manager! -> Sve je u redu, smejala se. | Sve je u redu, smejao se. | Kako hoćeš, ali ne majica sa medvedom, Tara.
+qs: Kome je Tara rekla "ti"? -> Direktorki | Albertu | Vesni @8
+qs: Zašto je direktorka primila Taru? -> Druga prijava je bila dosadna | Alberto ju je zamolio | Niko drugi se nije prijavio @12
+qs: Ko piše zapisnik? -> Tara | Stefan | Alberto @16
+s tiles: Ne još. Ja sam Tara, drago mi je. = Not yet. I'm Tara, nice to meet you.
+fill: Sve je u redu, ___ se. = It's all right, she laughed. -> smejala | smejao
 s listen: Poslala sam pogrešnu verziju. = I sent the wrong version.
 s pick: Zato sam Vas i primila. = That's why I took you on.
 s listen: Izvinite, omaklo mi se! = Sorry, it slipped out!

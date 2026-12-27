@@ -112,9 +112,9 @@ nenad: Tamo gore. Srušena je u ratu, i sve knjige su nestale u požaru. = Up th
 you: Sve? Zauvek? = All of them? Forever?
 nenad: Zauvek. Ovaj grad je srušen mnogo puta, ali uvek je obnovljen. = Forever. This city has been destroyed many times, but it's always been rebuilt.
 
-qe: Why can't they go into the building? -> It's being renovated | It's been turned into a bank | It's private, no visitors
-qe: What happened to the old library? -> It was destroyed in the war | It moved | It's closed on Mondays
-say una: Zašto ne idemo u muzej? = Why aren't we going to the museum? -> Zatvoren je zbog renoviranja. | Zatvorena je zbog renoviranja. | Kod nas se ljubi dva puta.
+qs: Zašto je zgrada zatvorena? -> Zbog renoviranja | Zbog rata | Zbog gužve @3
+qs: Kad je srušena stara biblioteka? -> U ratu | Pre pet godina | Prošle godine @5
+fill: ___ je zbog renoviranja. = The museum is closed for renovation. -> Zatvoren | Zatvorena
 fill: Crkva je ___ pre sto godina. = The church was built a hundred years ago. -> izgrađena | izgrađen | izgrađeno
 grammar: passive-past
 match: rat = war; biblioteka = library; požar = fire; izgrađena = built (feminine); renoviranja = renovation (genitive)
@@ -128,8 +128,8 @@ nenad: Pa napiši ga ti! Naslov: "Ovde je živeo kralj". = Well, you write it! H
 una: Kralj roštilja! Hajde, gladna sam. = The king of barbecue! Come on, I'm hungry.
 nenad: Za ručak je sve dogovoreno: sto nas čeka. = Lunch is all arranged: our table's waiting.
 
-qe: What's in the house where Nenad lived as a student? -> A bank | A library | A restaurant
-say nenad: Gde si ti rođen? = Where were you born? -> Rođen sam u Italiji. | Rođena sam u Italiji. | Kod nas se ljubi dva puta.
+qs: Šta je sad u kući broj sedam? -> Banka | Biblioteka | Restoran @2
+fill: ___ sam u Italiji. = I was born in Italy. (Alberto speaking) -> Rođen | Rođena
 s tiles-en: Sad je tu banka. = Now there's a bank there.
 s pick: Kralj roštilja! Hajde, gladna sam. = The king of barbecue! Come on, I'm hungry.
 match: kralj = king; naslov = headline; vek = century; članak = article (in a newspaper)

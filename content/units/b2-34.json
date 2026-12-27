@@ -485,33 +485,35 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Alberto forget last week?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto treba da isključi?*",
+     "optionsLang": "sr",
      "options": [
-      "To switch off the cooker",
-      "To lock the door",
-      "To water the flowers"
+      "Televizor",
+      "Svetlo",
+      "Šporet"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Una: *Kad budeš izlazio, isključi šporet. Molim te.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where are the instructions?",
-     "optionsLang": "en",
+     "question": "*Gde je Una sve zapisala?*",
+     "optionsLang": "sr",
      "options": [
-      "On his phone",
-      "On the fridge",
-      "In a notebook"
+      "U svesku",
+      "U knjigu",
+      "U telefon"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Una: *Imaćeš. Sve sam ti zapisala u svesku.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What does \"bejaše\" mean?",
+     "question": "*Bejaše* What does it mean?",
      "optionsLang": "en",
      "options": [
       "Come here",
@@ -523,30 +525,24 @@
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Dolaziš li u subotu?",
-     "translation": "Are you coming on Saturday?",
-     "options": [
-      "Kad je to čula, nasmejala se.",
-      "Ako ću mogao, doći ću.",
-      "Ako budem mogao, doći ću."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Ako budem mogao, doći ću.",
+     "translation": "If I can, I'll come.",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Javi se kad stigneš!",
-     "translation": "Let me know when you arrive!",
-     "options": [
-      "Kad je to čula, nasmejala se.",
-      "Čim ću stigao, zvaću te.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "As soon as I arrive, I'll call you.",
+     "accepted": [
       "Čim budem stigao, zvaću te."
      ],
-     "correct": 2
+     "distractors": [
+      "ručam",
+      "pevač"
+     ]
     },
     {
      "id": "e7",
@@ -634,9 +630,9 @@
      "translation": "As soon as we know, we'll tell you.",
      "answer": "pick",
      "options": [
-      "U sudoperi su tri tanjira.",
       "Čim budemo znali, reći ćemo ti.",
-      "Bili su kupili karte, a ali nisu mogli da dođu."
+      "Zalij baštu večeras.",
+      "Biću kući u osam."
      ]
     },
     {
@@ -783,8 +779,8 @@
      "translation": "If it rains, we're staying at home.",
      "answer": "pick",
      "options": [
-      "Nova sudopera je lepa.",
-      "Vidiš li brod u daljini?",
+      "Ako budeš imao vremena, zalij cveće.",
+      "Čim budem stigao, zvaću te.",
       "Ako bude padala kiša, ostajemo kod kuće."
      ]
     },
@@ -906,9 +902,9 @@
      "translation": "When I arrived, she had already left.",
      "answer": "pick",
      "options": [
-      "Kad budeš izlazio, isključi svetlo.",
       "Kad sam stigao, ona je već bila otišla.",
-      "Pas je mali, a zvaće se Medved!"
+      "Volim ovu pesmu, a pola reči ne razumem.",
+      "\"Beše jesen kad odoh od kuće…\""
      ],
      "grammar": "old-tenses"
     },
@@ -931,7 +927,7 @@
      ],
      "distractors": [
       "were",
-      "arrive"
+      "can"
      ]
     },
     {
@@ -942,9 +938,9 @@
      "translation": "We hadn't met yet.",
      "answer": "pick",
      "options": [
-      "Zapiši broj, brzo!",
-      "Ako budem mogao, doći ću.",
-      "Još se nismo bili upoznali."
+      "Kad budeš stigao, javi se.",
+      "Još se nismo bili upoznali.",
+      "Beše to davno."
      ]
     },
     {
@@ -977,9 +973,9 @@
      "translation": "She had fallen asleep before the end of the film.",
      "answer": "pick",
      "options": [
-      "Ako budeš učio, položićeš.",
-      "Ona je bila zaspala pre kraja filma.",
-      "Šta radi knjiga u sudoperi?"
+      "Olovka je pala pod sto.",
+      "Zapisala sam ti adresu.",
+      "Ona je bila zaspala pre kraja filma."
      ]
     },
     {
@@ -1032,9 +1028,9 @@
      "translation": "Once there was a king.",
      "answer": "pick",
      "options": [
-      "Bejaše jednom jedan kralj.",
-      "Biću dobar, obećavam.",
-      "Kad budeš stigao, javi se."
+      "Imađaše on tri sina.",
+      "Ona je bila zaspala pre kraja filma.",
+      "Bejaše jednom jedan kralj."
      ],
      "grammar": "old-tenses"
     },
@@ -1069,8 +1065,8 @@
      "answer": "pick",
      "options": [
       "Behu to teška vremena.",
-      "Stavi ribu u zamrzivač.",
-      "Treba mi gumica."
+      "\"Beše jesen kad odoh od kuće…\"",
+      "Stavi ribu u zamrzivač."
      ]
     },
     {
@@ -1103,9 +1099,9 @@
      "translation": "They were young and happy.",
      "answer": "pick",
      "options": [
-      "Uključi radio!",
-      "Behu mladi i srećni.",
-      "Naš zamrzivač je mali."
+      "Voz je već bio otišao.",
+      "U daljini se čuje pesma.",
+      "Behu mladi i srećni."
      ]
     },
     {
@@ -1169,8 +1165,8 @@
      "answer": "pick",
      "options": [
       "Nekada su ljudi pisali pisma.",
-      "Kad budeš stigao, javi se.",
-      "Ako bude padala kiša, ostajemo kod kuće."
+      "Naš zamrzivač je mali.",
+      "Zamrzivač je pun ćevapa."
      ]
     },
     {
@@ -1183,7 +1179,7 @@
       "In the distance a song can be heard."
      ],
      "distractors": [
-      "you're",
+      "while",
       "days"
      ]
     },
@@ -1284,9 +1280,9 @@
      "translation": "I'll let you know as soon as I find out.",
      "answer": "pick",
      "options": [
-      "Čija je ova sveska?",
       "Javiću se čim budem saznao.",
-      "Vidiš li brod u daljini?"
+      "Kad budem stigao, zvaću te.",
+      "Ako budem mogao, doći ću."
      ],
      "grammar": "future-two"
     },
@@ -1320,9 +1316,9 @@
      "translation": "When Una arrived, I'd already watered the flowers.",
      "answer": "pick",
      "options": [
-      "Kad je Una stigla, već sam bio zalio cveće.",
-      "Naš zamrzivač je mali.",
-      "Javiću se čim budem saznao."
+      "Imađaše on tri sina.",
+      "Kad budeš izlazio, isključi svetlo.",
+      "Kad je Una stigla, već sam bio zalio cveće."
      ]
     },
     {
@@ -1343,7 +1339,7 @@
       "If you study, you'll pass."
      ],
      "distractors": [
-      "soon",
+      "off",
       "have"
      ]
     },
@@ -1422,9 +1418,9 @@
      "translation": "Write in pencil, please.",
      "answer": "pick",
      "options": [
-      "Imađaše on tri sina.",
-      "U sudoperi su tri tanjira.",
-      "Piši olovkom, molim te."
+      "Piši olovkom, molim te.",
+      "Kad budem znao, reći ću ti.",
+      "Zapisala sam ti adresu."
      ]
     },
     {
@@ -1443,9 +1439,9 @@
      "translation": "The pencil's fallen under the table.",
      "answer": "pick",
      "options": [
+      "Kad budem znao, reći ću ti.",
       "Olovka je pala pod sto.",
-      "Voz je već bio otišao.",
-      "Šta radi knjiga u sudoperi?"
+      "Voz je već bio otišao."
      ]
     },
     {
@@ -1464,9 +1460,9 @@
      "translation": "Lend me an eraser, please.",
      "answer": "pick",
      "options": [
-      "Kad sam stigao, ona je već bila otišla.",
-      "Pozajmi mi gumicu, molim te.",
-      "Kad budemo imali dete, zvaće se Duda!"
+      "Isključi telefon, film počinje.",
+      "Stigneš li na vreme, videćeš ga.",
+      "Pozajmi mi gumicu, molim te."
      ]
     },
     {
@@ -1487,7 +1483,7 @@
      "options": [
       "U svesci su svi moji recepti.",
       "Još se nismo bili upoznali.",
-      "Uključio sam grejanje."
+      "Biću dobar, obećavam."
      ]
     },
     {
@@ -1506,9 +1502,9 @@
      "translation": "The notebook's full, I need a new one.",
      "answer": "pick",
      "options": [
-      "Kad je Una stigla, već sam bio zalio cveće.",
-      "Sveska je puna, treba mi nova.",
-      "Kad budemo imali dete, zvaće se Duda!"
+      "Kad budeš stigao, javi se.",
+      "Kad sam stigao, ona je već bila otišla.",
+      "Sveska je puna, treba mi nova."
      ]
     },
     {
@@ -1535,9 +1531,9 @@
      "translation": "Can you see the ship in the distance?",
      "answer": "pick",
      "options": [
-      "Bejaše dobar čovek.",
       "Vidiš li brod u daljini?",
-      "Sladoled je u zamrzivaču."
+      "U daljini se čuje pesma.",
+      "Uključio sam grejanje."
      ]
     },
     {
@@ -1556,9 +1552,9 @@
      "translation": "Who switched the TV on?",
      "answer": "pick",
      "options": [
+      "Isključi telefon, film počinje.",
       "Ko je uključio televizor?",
-      "Kad sam stigao, voz je već otišao.",
-      "Ako budem mogao, doći ću."
+      "Voz je već bio otišao."
      ]
     },
     {
@@ -1577,9 +1573,9 @@
      "translation": "Switch your phone off, the film's starting.",
      "answer": "pick",
      "options": [
+      "Bilo je davno.",
       "Isključi telefon, film počinje.",
-      "Zvaće se kao njegov deda.",
-      "Davno sam bio tamo."
+      "Piši olovkom, molim te."
      ]
     },
     {
@@ -1606,9 +1602,9 @@
      "translation": "If you arrive on time, you'll see him.",
      "answer": "pick",
      "options": [
-      "Ova olovka je kratka.",
-      "Stigneš li na vreme, videćeš ga.",
-      "Piši olovkom, molim te."
+      "Kad budete došli, kafa će biti gotova.",
+      "Zalij baštu večeras.",
+      "Stigneš li na vreme, videćeš ga."
      ]
     },
     {
@@ -1619,9 +1615,9 @@
      "translation": "I've written the address down for you.",
      "answer": "pick",
      "options": [
-      "Kad budem stigao, zvaću te.",
       "Zapisala sam ti adresu.",
-      "Kad budeš izlazio, isključi svetlo."
+      "Ako budem mogao, doći ću.",
+      "Nova sudopera je lepa."
      ]
     },
     {
@@ -1640,9 +1636,9 @@
      "translation": "If you can, come earlier.",
      "answer": "pick",
      "options": [
-      "Bili su kupili karte, a ali nisu mogli da dođu.",
+      "Kad budete došli, kafa će biti gotova.",
       "Budeš li mogao, dođi ranije.",
-      "Dok budeš spavao, ja ću raditi."
+      "Ona je bila zaspala pre kraja filma."
      ]
     },
     {
@@ -1661,9 +1657,9 @@
      "translation": "I'll be good, I promise.",
      "answer": "pick",
      "options": [
-      "Biću dobar, obećavam.",
-      "Imađaše jednu kravu i dve koze.",
-      "Zapiši broj, brzo!"
+      "Bejaše lepa kao san.",
+      "Bejaše dobar čovek.",
+      "Biću dobar, obećavam."
      ]
     },
     {
@@ -1674,9 +1670,9 @@
      "translation": "The dog's small, and he'll be called Bear!",
      "answer": "pick",
      "options": [
-      "Budeš li mogao, dođi ranije.",
-      "Pas je mali, a zvaće se Medved!",
-      "Bili su kupili karte, a ali nisu mogli da dođu."
+      "Uključio sam grejanje.",
+      "Još se nismo bili upoznali.",
+      "Pas je mali, a zvaće se Medved!"
      ]
     },
     {
@@ -1729,7 +1725,7 @@
      ],
      "distractors": [
       "couldn't",
-      "know"
+      "off"
      ]
     },
     {
@@ -2084,9 +2080,9 @@
      "translation": "There are three plates in the sink.",
      "answer": "pick",
      "options": [
-      "U sudoperi su tri tanjira.",
-      "Pozajmi mi gumicu, molim te.",
-      "Kad budeš stigao, javi se."
+      "Bili su kupili karte, a ali nisu mogli da dođu.",
+      "Ako budeš imao vremena, zalij cveće.",
+      "U sudoperi su tri tanjira."
      ]
     },
     {
@@ -2105,9 +2101,9 @@
      "translation": "The new sink's nice.",
      "answer": "pick",
      "options": [
-      "Ako budeš učio, položićeš.",
       "Nova sudopera je lepa.",
-      "Zalij baštu večeras."
+      "U daljini se čuje pesma.",
+      "Čim budem stigao, zvaću te."
      ]
     },
     {
@@ -2126,9 +2122,9 @@
      "translation": "Our freezer's small.",
      "answer": "pick",
      "options": [
-      "Ona je bila zaspala pre kraja filma.",
-      "Naš zamrzivač je mali.",
-      "Sladoled je u zamrzivaču."
+      "Biću kući u osam.",
+      "Bili su kupili karte, a ali nisu mogli da dođu.",
+      "Naš zamrzivač je mali."
      ]
     },
     {
@@ -2147,9 +2143,9 @@
      "translation": "The ice cream's in the freezer.",
      "answer": "pick",
      "options": [
-      "Imađaše jednu kravu i dve koze.",
       "Sladoled je u zamrzivaču.",
-      "Nekada su ljudi pisali pisma."
+      "Kad je Una stigla, već sam bio zalio cveće.",
+      "To je bilo davno."
      ]
     },
     {

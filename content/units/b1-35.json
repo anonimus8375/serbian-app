@@ -506,68 +506,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why is Nenad on a diet?",
-     "optionsLang": "en",
+     "question": "*Zašto je Nenad na dijeti?*",
+     "optionsLang": "sr",
      "options": [
-      "He wants to buy new clothes",
-      "He has high blood pressure",
-      "Alberto bet he couldn't do it"
+      "Ima visok pritisak",
+      "Ne voli meso",
+      "Hoće novu jaknu"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Nenad: *Od juče. Lekar kaže da imam visok pritisak.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto do after work?",
-     "optionsLang": "en",
+     "question": "*Gde Alberto ide posle posla?*",
+     "optionsLang": "sr",
      "options": [
-      "He goes to the gym",
-      "He goes running with Nenad",
-      "He smokes"
+      "U kafanu",
+      "U teretanu",
+      "Kod lekara"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Pokušavam da jedem zdravije. I idem u teretanu posle posla.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "When did Alberto quit smoking?",
-     "optionsLang": "en",
+     "question": "*Kad je Alberto prestao da puši?*",
+     "optionsLang": "sr",
      "options": [
-      "Five years ago",
-      "Just yesterday",
-      "He never smoked"
+      "Juče",
+      "Pre pet godina",
+      "Nikad nije pušio"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Jesam, ali sam prestao da pušim pre pet godina.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Šta radiš da budeš u kondiciji?",
-     "translation": "What do you do to stay in shape?",
-     "options": [
-      "Zbog posla, izvini.",
-      "Ideš u teretanu posle posla.",
-      "Idem u teretanu posle posla."
+     "type": "fill",
+     "text": "___ u teretanu posle posla.",
+     "translation": "I go to the gym after work.",
+     "accepted": [
+      "Idem"
      ],
-     "correct": 2
+     "options": [
+      "Ideš",
+      "Idem"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Pušiš li, Alberto?",
-     "translation": "Do you smoke, Alberto?",
-     "options": [
-      "Ne, prestao sam pre pet godina.",
-      "Niko! Samo sam te video u kafiću.",
-      "Ne, prestala sam pre pet godina."
+     "type": "fill",
+     "text": "Ne, ___ sam pre pet godina.",
+     "translation": "No, I quit five years ago. (Alberto speaking)",
+     "accepted": [
+      "prestao"
      ],
-     "correct": 0
+     "options": [
+      "prestao",
+      "prestala"
+     ]
     },
     {
      "id": "e7",

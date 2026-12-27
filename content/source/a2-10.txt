@@ -97,10 +97,10 @@ you: Ima! Idemo tamo posle večere. = There is! We'll go there after dinner.
 tara: A Una? = And Una?
 you: Una ide kod mame u subotu. Zbog toga smo samo ti i ja! = Una is going to her mum's on Saturday. That's why it's just you and me!
 
-qe: When is Tara coming? -> On Friday around five | On Saturday morning | On Sunday
-qe: How does Alberto get to work? -> On foot, ten minutes | By car, with Una | By bus, half an hour
-say tara: Kad si slobodan? = When are you free? -> Posle pet. | Posle pet je. | Do slobodan.
-say tara: Je l' stan blizu centra? = Is the flat near the centre? -> Jeste, blizu je. | Blizu centar. | Centra je.
+qs: Kad dolazi Tara? -> U petak, oko pet | U subotu ujutru | U nedelju @3
+qs: Kako Alberto ide na posao? -> Peške | Taksijem | Autobusom @6
+s listen: Posle pet. = After five.
+s tiles: Jeste, blizu je. = Yes, it's near.
 q: “From home to work”: -> od kuće do posla | od kuća do posao | iz kuće od posla
 match: od = from; do = to, until; iz = out of; bez = without; oko = around
 
@@ -196,7 +196,7 @@ roleplay: Your turn: plan Tara's weekend
 + Posle večere idemo u kafanu. -> end
 - Posle ručak idemo u grad. :: Genitive: *posle ručka*.
 
-say marko: Ko je bio na žurci? = Who was at the party? -> Svi osim Stefana. | Svi osim Stefan. | Osim je.
+fill: Svi osim ___. = Everyone except Stefan. -> Stefana | Stefan
 s type: Idem kući posle posla. = I go home after work.
 s tiles: Tara je kod nas preko vikenda. = Tara is staying with us over the weekend.
 s listen: Bez tebe nije isto. = It's not the same without you.

@@ -519,28 +519,23 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "When is Alberto's birthday?",
-     "optionsLang": "en",
+     "question": "*Kad je Albertov rođendan?*",
+     "optionsLang": "sr",
      "options": [
-      "On the twentieth of March",
-      "On the twelfth of October",
-      "In July"
+      "U julu",
+      "Dvadesetog marta",
+      "Dvanaestog oktobra"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Dvadesetog marta. A tebi?*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kad ti je rođendan?",
-     "translation": "When's your birthday?",
-     "options": [
-      "Dvadeseti mart je.",
-      "Dvadesetog marta.",
-      "U martu je dvadeseti."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Dvadesetog marta.",
+     "translation": "On the twentieth of March.",
+     "answer": "type"
     },
     {
      "id": "e4",
@@ -563,9 +558,9 @@
      "translation": "On the twelfth of October. Don't forget!",
      "answer": "pick",
      "options": [
-      "Živim na petom spratu.",
-      "Dvanaestog oktobra. Nemoj da zaboraviš!",
-      "Ko je prvi? Ja!"
+      "Stižem drugog jula.",
+      "Petog jula idemo na more.",
+      "Dvanaestog oktobra. Nemoj da zaboraviš!"
      ]
     },
     {
@@ -640,28 +635,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "When is the family's slava?",
-     "optionsLang": "en",
+     "question": "*Kad je slava?*",
+     "optionsLang": "sr",
      "options": [
-      "In July",
-      "On the nineteenth of December",
-      "On the seventh of January"
+      "Prvog januara",
+      "Devetnaestog decembra",
+      "Sedmog januara"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *Naša slava je Sveti Nikola, devetnaestog decembra. Dolazi cela porodica!*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Koji je danas datum?",
-     "translation": "What's the date today?",
-     "options": [
-      "Peti je.",
-      "Danas je petog jula je.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Today is the fifth of July.",
+     "accepted": [
       "Danas je peti jul."
      ],
-     "correct": 2
+     "distractors": [
+      "most",
+      "ideju"
+     ]
     },
     {
      "id": "e4",
@@ -671,8 +667,8 @@
      "translation": "Right. And when is your family's slava?",
      "answer": "pick",
      "options": [
-      "Devetnaestog decembra je slava.",
-      "Petog jula idemo na more.",
+      "Sveti Nikola je naša slava.",
+      "Decembar i januar su zima.",
       "Tačno. A kada je vaša slava?"
      ]
     },
@@ -756,9 +752,9 @@
      "translation": "In December it snows.",
      "answer": "pick",
      "options": [
+      "Deseti dan bez kafe!",
       "U decembru pada sneg.",
-      "Sastanak je drugog maja.",
-      "Sedmog januara je Božić."
+      "Koji je danas datum?"
      ]
     },
     {
@@ -884,8 +880,8 @@
      "translation": "I live on the fifth floor.",
      "answer": "pick",
      "options": [
-      "Slava je devetnaestog decembra.",
-      "Od petog do desetog avgusta.",
+      "Danas je prvi maj.",
+      "Sedmog januara je Božić.",
       "Živim na petom spratu."
      ]
     },
@@ -909,7 +905,7 @@
       "Who's first? Me!"
      ],
      "distractors": [
-      "love",
+      "cold",
       "una"
      ]
     },
@@ -1012,9 +1008,9 @@
      "translation": "I'm arriving on the first of May.",
      "answer": "pick",
      "options": [
+      "Danas je peti jul.",
       "Stižem prvog maja.",
-      "U decembru pada sneg.",
-      "Idemo na slavu kod babe."
+      "Jun, jul i avgust su leto."
      ]
     },
     {
@@ -1052,8 +1048,8 @@
       "Luka is coming on the tenth of July."
      ],
      "distractors": [
-      "time",
-      "october"
+      "this",
+      "march"
      ]
     },
     {
@@ -1140,9 +1136,9 @@
      "translation": "Our anniversary is in July.",
      "answer": "pick",
      "options": [
-      "Naša godišnjica je u julu.",
-      "Septembar je moj mesec.",
-      "Luka dolazi desetog jula."
+      "Koji je danas datum?",
+      "Drugi put, može?",
+      "Naša godišnjica je u julu."
      ]
     },
     {
@@ -1263,9 +1259,9 @@
      "translation": "Which saint's day is your slava?",
      "answer": "pick",
      "options": [
-      "Koja vam je slava?",
-      "Septembar je lep u Beogradu.",
-      "Kalendar je u kuhinji."
+      "Sedmog januara je Božić.",
+      "Mart je hladan, april je lep.",
+      "Koja vam je slava?"
      ]
     },
     {
@@ -1390,9 +1386,9 @@
      "translation": "Until what date?",
      "answer": "pick",
      "options": [
-      "Za Novu godinu idemo u grad.",
-      "Februar je kratak mesec.",
-      "Do kog datuma?"
+      "Kad ti je rođendan?",
+      "Do kog datuma?",
+      "Novembar je dosadan."
      ]
     },
     {
@@ -1415,8 +1411,8 @@
       "I've booked from the first of July."
      ],
      "distractors": [
-      "arriving",
-      "date"
+      "i'm",
+      "ok"
      ]
     },
     {
@@ -1494,9 +1490,9 @@
      "translation": "April is a lovely month.",
      "answer": "pick",
      "options": [
-      "April je lep mesec.",
-      "Kratak sastanak.",
-      "Srećna godišnjica!"
+      "Ovo je deseti put!",
+      "Novembar je dosadan.",
+      "April je lep mesec."
      ]
     },
     {
@@ -1515,9 +1511,9 @@
      "translation": "December is cold.",
      "answer": "pick",
      "options": [
-      "Ovo je februar?",
-      "Decembar je hladan.",
-      "April je lep mesec."
+      "Do desetog decembra radim.",
+      "Volim oktobar.",
+      "Decembar je hladan."
      ]
     },
     {
@@ -1536,9 +1532,9 @@
      "translation": "January is cold.",
      "answer": "pick",
      "options": [
+      "Nemoj da zaboraviš kalendar!",
       "Januar je hladan.",
-      "Deseti dan bez kafe!",
-      "Živim na petom spratu."
+      "Ovo je februar?"
      ]
     },
     {
@@ -1557,9 +1553,9 @@
      "translation": "Is November a sad month?",
      "answer": "pick",
      "options": [
-      "Stižem drugog jula.",
-      "Novembar je tužan mesec?",
-      "Kalendar je u kuhinji."
+      "Ovo je moj prvi put!",
+      "Una ima rođendan dvanaestog oktobra.",
+      "Novembar je tužan mesec?"
      ]
     },
     {
@@ -1578,9 +1574,9 @@
      "translation": "September is lovely in Belgrade.",
      "answer": "pick",
      "options": [
-      "Volim april.",
-      "Prvi januar je praznik.",
-      "Septembar je lep u Beogradu."
+      "Septembar je lep u Beogradu.",
+      "Od petog do desetog avgusta.",
+      "Februar je kratak mesec."
      ]
     },
     {
@@ -1607,9 +1603,9 @@
      "translation": "The nineteenth? No, the twelfth!",
      "answer": "pick",
      "options": [
-      "Devetnaestog? Ne, dvanaestog!",
-      "Božić je sedmog januara.",
-      "Una ima rođendan dvanaestog oktobra."
+      "Una ima rođendan dvanaestog oktobra.",
+      "Ne mogu desetog, može dvadesetog?",
+      "Devetnaestog? Ne, dvanaestog!"
      ]
     },
     {
@@ -1628,9 +1624,9 @@
      "translation": "The calendar is in the kitchen.",
      "answer": "pick",
      "options": [
-      "Kalendar je u kuhinji.",
-      "Rezervisao sam od prvog jula.",
-      "Za Novu godinu."
+      "Una radi na prvom spratu.",
+      "Januar je hladan.",
+      "Kalendar je u kuhinji."
      ]
     },
     {
@@ -1649,8 +1645,8 @@
      "translation": "We're going to granny's slava.",
      "answer": "pick",
      "options": [
-      "Nemoj da zaboraviš moj rođendan!",
-      "Srećna godišnjica!",
+      "Do desetog decembra radim.",
+      "Danas je dvadeseti mart.",
       "Idemo na slavu kod babe."
      ]
     },
@@ -1670,9 +1666,9 @@
      "translation": "I was on the fifth floor.",
      "answer": "pick",
      "options": [
-      "Koja vam je slava?",
-      "Ovo je februar?",
-      "Bio sam na petom spratu."
+      "Bio sam na petom spratu.",
+      "Lift je na prvom spratu.",
+      "Rođendan mi je dvadesetog marta."
      ]
     },
     {
@@ -1691,9 +1687,9 @@
      "translation": "Saint Nicholas is our slava.",
      "answer": "pick",
      "options": [
-      "Slava je veliki praznik.",
       "Sveti Nikola je naša slava.",
-      "Ko je prvi? Ja!"
+      "Sastanak je drugog maja.",
+      "Una ima rođendan dvanaestog oktobra."
      ]
     },
     {
@@ -1720,9 +1716,9 @@
      "translation": "In March it's still cold.",
      "answer": "pick",
      "options": [
-      "Dolazim sedmog januara.",
-      "Ne mogu desetog, može dvadesetog?",
-      "U martu je još hladno."
+      "A za Novu godinu?",
+      "U martu je još hladno.",
+      "Danas je peti jul."
      ]
     },
     {
@@ -1741,9 +1737,9 @@
      "translation": "In April it's warm.",
      "answer": "pick",
      "options": [
-      "Februar je kratak mesec.",
-      "Septembar je moj mesec.",
-      "U aprilu je toplo."
+      "Ovo je deseti mejl danas!",
+      "U aprilu je toplo.",
+      "Srećna godišnjica!"
      ]
     },
     {
@@ -1762,9 +1758,9 @@
      "translation": "The seventh of January is Christmas.",
      "answer": "pick",
      "options": [
-      "Živim na petom spratu.",
-      "Stižem prvog maja.",
-      "Sedmog januara je Božić."
+      "Sedmog januara je Božić.",
+      "Danas je peti jul.",
+      "Decembar i januar su zima."
      ]
     },
     {
@@ -1783,9 +1779,9 @@
      "translation": "I'm working until the tenth of December.",
      "answer": "pick",
      "options": [
-      "Septembar je moj mesec.",
       "Do desetog decembra radim.",
-      "Rođendan mi je u martu."
+      "U aprilu je toplo.",
+      "Danas je peti jul."
      ]
     },
     {
@@ -1804,9 +1800,9 @@
      "translation": "Granny's birthday is on the fifth of August.",
      "answer": "pick",
      "options": [
+      "Slava je devetnaestog decembra.",
       "Baba ima rođendan petog avgusta.",
-      "Stižem drugog jula.",
-      "Dan je kratak zimi."
+      "Slava je veliki praznik."
      ]
     },
     {
@@ -1833,8 +1829,8 @@
      "translation": "On the first floor there's a café.",
      "answer": "pick",
      "options": [
-      "Sedmog januara je Božić.",
-      "Petog jula idemo na more.",
+      "Mart je hladan, april je lep.",
+      "Jun, jul i avgust su leto.",
       "Na prvom spratu je kafić."
      ]
     },
@@ -1854,9 +1850,9 @@
      "translation": "The lift is on the first floor.",
      "answer": "pick",
      "options": [
+      "Kratak sastanak.",
       "Lift je na prvom spratu.",
-      "Božić je sedmog januara.",
-      "Živim na petom spratu."
+      "Ne mogu desetog, može dvadesetog?"
      ]
     },
     {
@@ -1868,8 +1864,8 @@
      "answer": "pick",
      "options": [
       "Februar je kratak, a hladan.",
-      "Živim na petom spratu.",
-      "Devetnaestog? Ne, dvanaestog!"
+      "Danas je peti jul.",
+      "Srećna godišnjica, ljubavi!"
      ]
     },
     {
@@ -1888,9 +1884,9 @@
      "translation": "The second of May is a public holiday.",
      "answer": "pick",
      "options": [
+      "U avgustu idemo kod babe.",
       "Drugog maja je praznik.",
-      "Volim maj i jun.",
-      "Kratak sastanak."
+      "Baba ima rođendan petog avgusta."
      ]
     },
     {
@@ -1909,9 +1905,9 @@
      "translation": "Saint Nicholas? That's our slava!",
      "answer": "pick",
      "options": [
-      "Volim oktobar.",
+      "Srećna godišnjica!",
       "Sveti Nikola? To je naša slava!",
-      "Dođi na slavu!"
+      "Devetnaestog? Ne, dvanaestog!"
      ]
     },
     {
@@ -1922,9 +1918,9 @@
      "translation": "Is this February?",
      "answer": "pick",
      "options": [
-      "Srećna godišnjica, ljubavi!",
-      "Ovo je februar?",
-      "Kalendar je u kuhinji."
+      "Koja vam je slava?",
+      "Rođendan mi je u martu.",
+      "Ovo je februar?"
      ]
     },
     {
@@ -1943,8 +1939,8 @@
      "translation": "A short meeting.",
      "answer": "pick",
      "options": [
-      "Stižem prvog maja.",
-      "Ovo je deseti mejl danas!",
+      "Jun, jul i avgust su leto.",
+      "Slava je devetnaestog decembra.",
       "Kratak sastanak."
      ]
     },
@@ -1954,6 +1950,14 @@
      "type": "listen",
      "text": "Ovo je deseti mejl danas!",
      "translation": "This is the tenth email today!",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Danas je dvadeseti mart.",
+     "translation": "Today is the twentieth of March.",
      "answer": "type"
     }
    ]
@@ -2006,7 +2010,7 @@
      ],
      "distractors": [
       "works",
-      "in"
+      "when"
      ]
     },
     {
@@ -2059,7 +2063,7 @@
       "Father Christmas comes at midnight!"
      ],
      "distractors": [
-      "second",
+      "my",
       "easter"
      ]
     },
@@ -2191,7 +2195,7 @@
       "We're going to the seaside at the beginning of July."
      ],
      "distractors": [
-      "was",
+      "here",
       "seventh"
      ]
     },
@@ -2428,16 +2432,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kad ideš u Italiju?",
-     "translation": "When are you going to Italy?",
-     "options": [
-      "U decembar, za Božić.",
-      "U decembru, za Božić.",
-      "Decembar je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "In December, for Christmas.",
+     "accepted": [
+      "U decembru, za Božić."
      ],
-     "correct": 1
+     "distractors": [
+      "jaja",
+      "televizor"
+     ]
     },
     {
      "id": "e3",
@@ -2489,9 +2493,9 @@
      "translation": "The first of January is a public holiday.",
      "answer": "pick",
      "options": [
+      "Drugi put, može?",
       "Prvi januar je praznik.",
-      "Nemoj da zaboraviš moj rođendan!",
-      "Do kog datuma?"
+      "Bio sam na petom spratu."
      ]
     },
     {
@@ -2510,9 +2514,9 @@
      "translation": "Easter is in April.",
      "answer": "pick",
      "options": [
-      "Danas je peti jul.",
-      "U aprilu je Uskrs.",
-      "Živimo na petom spratu."
+      "Rođendan mi je u martu.",
+      "Novembar je tužan mesec?",
+      "U aprilu je Uskrs."
      ]
     },
     {

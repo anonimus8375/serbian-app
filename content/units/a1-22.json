@@ -112,6 +112,10 @@
    "en": "snacks, nibbles",
    "vocab": "grickalice"
   },
+  "časti": {
+   "en": "(he, she) treats, pays for everyone",
+   "vocab": "castiti"
+  },
   "pahuljice": {
    "en": "flakes, cereal",
    "vocab": "pahuljice"
@@ -379,55 +383,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How is Una?",
-     "optionsLang": "en",
+     "question": "*Ko je gladan?*",
+     "optionsLang": "sr",
      "options": [
-      "Full",
-      "Starving",
-      "Tired"
+      "Una i Alberto",
+      "Samo Una",
+      "Samo Alberto"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *I ja sam gladan! I žedan.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What do they eat now?",
-     "optionsLang": "en",
+     "question": "*Šta jedu sad?*",
+     "optionsLang": "sr",
      "options": [
-      "Ćevapi",
-      "Sarma",
-      "Pizza"
+      "Sarmu",
+      "Ribu",
+      "Ćevape"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Super! Sad jedemo ćevape, a sutra sarmu.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Umirem od gladi!",
-     "translation": "I'm starving!",
-     "options": [
-      "Sit sam.",
-      "I ja sam gladan!",
-      "I ja sam gladna!"
+     "type": "fill",
+     "text": "I ja sam ___!",
+     "translation": "I'm hungry too! (Alberto speaking)",
+     "accepted": [
+      "gladan"
      ],
-     "correct": 1
+     "options": [
+      "gladna",
+      "gladan"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hajde da jedemo nešto.",
+     "type": "listen",
+     "text": "Hajde da jedemo nešto.",
      "translation": "Let's eat something.",
-     "options": [
-      "Ne jedem.",
-      "Hajde.",
-      "Može!"
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -538,9 +538,9 @@
      "translation": "I'm thirsty.",
      "answer": "pick",
      "options": [
-      "Večeram u osam.",
-      "Žedan sam.",
-      "Za večeru supa."
+      "Pijemo kafu.",
+      "Za užinu jedem voće.",
+      "Žedan sam."
      ]
     },
     {
@@ -563,8 +563,8 @@
       "Aren't you hungry?"
      ],
      "distractors": [
-      "we",
-      "wine"
+      "fruit",
+      "snacks"
      ]
     },
     {
@@ -652,9 +652,9 @@
      "translation": "I'm not full.",
      "answer": "pick",
      "options": [
-      "Nisam sit.",
-      "Piće je za mene.",
-      "Ručam kod kuće."
+      "Šta jedu?",
+      "Pijemo kafu.",
+      "Nisam sit."
      ]
     },
     {
@@ -692,8 +692,8 @@
       "Una isn't full."
      ],
      "distractors": [
-      "aren't",
-      "breakfast"
+      "eight",
+      "wine"
      ]
     },
     {
@@ -809,9 +809,9 @@
      "translation": "They're eating burek.",
      "answer": "pick",
      "options": [
-      "Šta jedemo danas?",
       "Oni jedu burek.",
-      "Nemam grickalice, imam voće."
+      "Hajde da jedemo, gladan sam.",
+      "Hvala, stvarno sam sit."
      ]
     },
     {
@@ -834,8 +834,8 @@
       "Marko is drinking beer."
      ],
      "distractors": [
-      "really",
-      "home"
+      "burek",
+      "small"
      ]
     },
     {
@@ -923,9 +923,9 @@
      "translation": "Soup for dinner.",
      "answer": "pick",
      "options": [
-      "Za večeru supa.",
-      "Grickalice i pivo!",
-      "Imaš li grickalice?"
+      "Šta jedu?",
+      "Oni jedu burek.",
+      "Za večeru supa."
      ]
     },
     {
@@ -948,8 +948,8 @@
       "Breakfast is small, and lunch is big."
      ],
      "distractors": [
-      "woman)",
-      "tasty"
+      "apple",
+      "drinks"
      ]
     },
     {
@@ -964,14 +964,14 @@
      "id": "e7",
      "reviewed": true,
      "type": "choice",
-     "question": "When is ručak, the main meal?",
-     "optionsLang": "en",
+     "question": "It's 2 pm and the whole family is at the table. It's:",
+     "optionsLang": "sr",
      "options": [
-      "At 12 sharp",
-      "In the evening, about 8 pm",
-      "Around 2–4 pm"
+      "doručak",
+      "ručak",
+      "večera"
      ],
-     "correct": 2
+     "correct": 1
     },
     {
      "id": "e8",
@@ -1050,9 +1050,9 @@
      "translation": "Shall we have a coffee?",
      "answer": "pick",
      "options": [
-      "Nisi gladan?",
-      "Nisam sit.",
-      "Pijemo kafu?"
+      "Pijemo kafu?",
+      "Ana je žedna.",
+      "Šta piješ?"
      ]
     },
     {
@@ -1089,8 +1089,8 @@
       "I have lunch at home."
      ],
      "distractors": [
-      "tea",
-      "two"
+      "snack",
+      "snacks"
      ]
     },
     {
@@ -1176,9 +1176,9 @@
      "translation": "Snacks and beer!",
      "answer": "pick",
      "options": [
+      "Žedna sam.",
       "Grickalice i pivo!",
-      "Večeram u osam.",
-      "Šta hoćeš za piće?"
+      "Piješ li vino?"
      ]
     },
     {
@@ -1202,7 +1202,7 @@
      ],
      "distractors": [
       "(a",
-      "apple"
+      "do"
      ]
     },
     {
@@ -1284,9 +1284,9 @@
      "translation": "Ćevapi for lunch!",
      "answer": "pick",
      "options": [
+      "Doručkujem u sedam.",
       "Ćevapi za ručak!",
-      "Ručam kod kuće.",
-      "Užina je u pet."
+      "Večera je u osam?"
      ]
     },
     {
@@ -1299,8 +1299,8 @@
       "What's for dinner?"
      ],
      "distractors": [
-      "marko",
-      "something"
+      "at",
+      "ana"
      ]
     },
     {
@@ -1319,9 +1319,9 @@
      "translation": "The drink is for me.",
      "answer": "pick",
      "options": [
-      "Hajde da jedemo!",
+      "Ćevapi za ručak!",
       "Piće je za mene.",
-      "Šta hoćeš za piće?"
+      "Pijemo kafu."
      ]
     },
     {
@@ -1341,6 +1341,22 @@
      "type": "listen",
      "text": "Ovo piće je ljuto!",
      "translation": "This drink is strong!",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Danas ručam kod kuće.",
+     "translation": "Today I'm having lunch at home.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": true,
+     "type": "listen",
+     "text": "A za piće?",
+     "translation": "And to drink?",
      "answer": "type"
     }
    ]
@@ -1385,8 +1401,8 @@
       "I eat cereal for breakfast."
      ],
      "distractors": [
-      "they",
-      "lunch"
+      "sarma",
+      "burek"
      ]
     },
     {
@@ -1412,8 +1428,8 @@
       "Do you want bread and butter?"
      ],
      "distractors": [
-      "having",
-      "lunch"
+      "tasty",
+      "two"
      ]
     },
     {
@@ -1573,16 +1589,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Šta ima za ručak? Sarma!",
-     "translation": "What's for lunch? Sarma!",
-     "options": [
-      "Sarma je gladna.",
-      "Super, sita sam!",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Great, I'm hungry!",
+     "accepted": [
       "Super, gladan sam!"
      ],
-     "correct": 2
+     "distractors": [
+      "ponovite",
+      "razumem"
+     ]
     },
     {
      "id": "e3",
@@ -1634,9 +1650,9 @@
      "translation": "Breakfast, lunch, snack, dinner.",
      "answer": "pick",
      "options": [
-      "Doručak, ručak, užina, večera.",
+      "Doručak je mali, a ručak je veliki.",
       "Ručamo u dva.",
-      "Pijemo kafu?"
+      "Doručak, ručak, užina, večera."
      ]
     },
     {
@@ -1759,67 +1775,71 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Una order?",
-    "optionsLang": "en",
+    "question": "*Šta jede Una?*",
+    "optionsLang": "sr",
     "options": [
-     "Fish",
-     "Sarma",
-     "Ćevapi"
+     "Ćevape",
+     "Sarmu",
+     "Ribu"
     ],
-    "correct": 1
+    "correct": 1,
+    "note": "Una: *Za mene sarma. A ti, Alberto?*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Alberto order?",
-    "optionsLang": "en",
+    "question": "*Šta hoće Alberto?*",
+    "optionsLang": "sr",
     "options": [
-     "Ćevapi and a beer",
-     "Pljeskavica with kajmak",
-     "Sarma"
+     "Ćevape i pivo",
+     "Sarmu i vodu",
+     "Pljeskavicu i kajmak"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Alberto: *Ja ću ćevape. I jedno pivo.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "How much is the bill?",
-    "optionsLang": "en",
+    "question": "*Koliko košta večera?*",
+    "optionsLang": "sr",
     "options": [
-     "4,000 dinars",
-     "400 dinars",
-     "1,400 dinars"
+     "Hiljadu četiristo dinara",
+     "Četiristo dinara",
+     "Četiri hiljade dinara"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Konobar: *To je četiri hiljade dinara.*"
    },
    {
     "id": "e5",
     "reviewed": true,
     "type": "choice",
-    "question": "Who pays?",
+    "question": "*Ko časti?*",
     "optionsLang": "sr",
     "options": [
      "Alberto",
      "Marko",
      "Ana"
     ],
-    "correct": 1
+    "correct": 1,
+    "note": "Marko: *Ja častim!*"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "konobar",
-    "line": "A za piće?",
-    "translation": "And to drink?",
-    "options": [
-     "Za piće, molim.",
-     "Jedan pivo, molim.",
-     "Jedno pivo, molim."
+    "type": "fill",
+    "text": "___ pivo, molim.",
+    "translation": "One beer, please.",
+    "accepted": [
+     "Jedno"
     ],
-    "correct": 2
+    "options": [
+     "Jedan",
+     "Jedno"
+    ]
    }
   ]
  }

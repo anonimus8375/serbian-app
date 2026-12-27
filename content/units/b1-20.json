@@ -456,30 +456,30 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Izvolite?",
-     "translation": "Can I help you?",
-     "options": [
-      "Treba mi ona stvar koji služi za šrafove.",
-      "Treba mi ona stvar koja služi za šrafove.",
-      "Izgubio sam se, ali Marko me je vodio."
+     "type": "fill",
+     "text": "Treba mi ona stvar ___ služi za šrafove.",
+     "translation": "I need that thing that's used for screws.",
+     "accepted": [
+      "koja"
      ],
-     "correct": 1
+     "options": [
+      "koja",
+      "koji"
+     ]
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Šta još?",
-     "translation": "What else?",
-     "options": [
-      "Ona stvar koja koristiš za eksere.",
-      "Ona stvar koju koristiš za eksere.",
-      "Da bih stigao na posao."
+     "type": "fill",
+     "text": "Ona stvar ___ koristiš za eksere.",
+     "translation": "That thing you use for nails.",
+     "accepted": [
+      "koju"
      ],
-     "correct": 1
+     "options": [
+      "koju",
+      "koja"
+     ]
     },
     {
      "id": "e4",
@@ -581,27 +581,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's Alberto fixing?",
-     "optionsLang": "en",
+     "question": "*Šta se desilo u sobi?*",
+     "optionsLang": "sr",
      "options": [
-      "A shelf that fell off the wall",
-      "A bike with a broken wheel",
-      "A door that doesn't close any more"
+      "Pala je polica",
+      "Pukla je čaša",
+      "Pala je slika"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Treba mi nešto kao lepak, ali jače. Polica je pala sa zida.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does the shop assistant suggest instead of glue?",
-     "optionsLang": "en",
+     "question": "*Lepak nije dobar. Šta treba Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "A roll of strong tape",
-      "A hammer and nails",
-      "A drill and screws"
+      "Bušilica",
+      "Čekić",
+      "Polica"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Prodavačica: *Onda Vam treba bušilica, ne lepak.*"
     },
     {
      "id": "e4",
@@ -2591,16 +2593,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Ko je popravio policu?",
-     "translation": "Who fixed the shelf?",
-     "options": [
-      "Ja! Marko mi je dao bušilica.",
-      "Mislim da su to makaze.",
-      "Ja! Marko mi je dao bušilicu."
+     "type": "fill",
+     "text": "Ja! Marko mi je dao ___.",
+     "translation": "Me! Marko gave me the drill.",
+     "accepted": [
+      "bušilicu"
      ],
-     "correct": 2
+     "options": [
+      "bušilicu",
+      "bušilica"
+     ]
     },
     {
      "id": "e3",

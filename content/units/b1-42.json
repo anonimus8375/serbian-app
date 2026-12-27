@@ -479,68 +479,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How many children are coming with Ana's brothers?",
-     "optionsLang": "en",
+     "question": "*Koliko dece imaju Anina braća?*",
+     "optionsLang": "sr",
      "options": [
-      "Five",
-      "Two",
-      "Three"
+      "Dvoje",
+      "Petoro",
+      "Troje"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *To je već petoro dece.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How much does the wedding cost per person, on average?",
-     "optionsLang": "en",
+     "question": "*Koliko svadba košta po osobi?*",
+     "optionsLang": "sr",
      "options": [
-      "A hundred euros",
-      "Ten euros",
-      "Thirty euros"
+      "Deset evra",
+      "Sto evra",
+      "Trideset evra"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *U proseku, trideset evra. Ukupno više od tri hiljade!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What do ninety per cent of the guests do?",
-     "optionsLang": "en",
+     "question": "*Šta radi devedeset posto gostiju?*",
+     "optionsLang": "sr",
      "options": [
-      "Come from Novi Sad",
-      "Drink rakija",
-      "Eat no meat"
+      "Ne jede meso",
+      "Pije rakiju",
+      "Dolazi iz Novog Sada"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Marko: *A devedeset posto pije rakiju! To nije.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Koliko nas je ukupno?",
-     "translation": "How many of us are there in total?",
-     "options": [
-      "U malim kafićima.",
-      "Sto dvadeset.",
-      "Sto dvadeset posto."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Sto dvadeset.",
+     "translation": "A hundred and twenty.",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Moj drug ima dvoje dece. A tvoj brat?",
-     "translation": "My mate has two children. And your brother?",
-     "options": [
-      "Moj brat nema dece.",
-      "Moj brat nema deca.",
-      "Sa njim, sa starim drugom."
+     "type": "fill",
+     "text": "Moj brat nema ___.",
+     "translation": "My brother has no children.",
+     "accepted": [
+      "dece"
      ],
-     "correct": 0
+     "options": [
+      "deca",
+      "dece"
+     ]
     },
     {
      "id": "e7",
@@ -624,9 +621,9 @@
      "translation": "There were five children in the car.",
      "answer": "pick",
      "options": [
-      "U autu je bilo petoro dece.",
-      "Milijarda je hiljadu miliona.",
-      "Na kraju pisma je bilo srce."
+      "Koliki je vaš novi stan?",
+      "Una i ja oboje volimo more.",
+      "U autu je bilo petoro dece."
      ]
     },
     {
@@ -649,8 +646,8 @@
       "Granny had five brothers and sisters."
      ],
      "distractors": [
-      "nikola",
-      "writes"
+      "heart",
+      "there's"
      ]
     },
     {
@@ -756,9 +753,9 @@
      "translation": "You're both right.",
      "answer": "pick",
      "options": [
-      "Obojica rade u banci.",
-      "Prosek je pet sati dnevno.",
-      "Oboje ste u pravu."
+      "Oboje ste u pravu.",
+      "Spavam u proseku šest sati.",
+      "Imate li porodično stablo?"
      ]
     },
     {
@@ -867,8 +864,8 @@
      "answer": "pick",
      "options": [
       "Nas četvoro idemo na more.",
-      "Naše porodično stablo je veliko.",
-      "Imam mnogo braće, ali nemam sestara."
+      "Imate li porodično stablo?",
+      "Čekao sam dva i po sata!"
      ]
     },
     {
@@ -891,8 +888,8 @@
       "It was just the two of them."
      ],
      "distractors": [
-      "don't",
-      "no"
+      "arrived",
+      "i've"
      ]
     },
     {
@@ -998,8 +995,8 @@
      "translation": "I'm only late ten per cent of the time!",
      "answer": "pick",
      "options": [
-      "Nemam ništa protiv!",
-      "Koliki procenat gostiju ne jede meso?",
+      "Dva i po sata.",
+      "Četvrtina torte je za mene.",
       "Kasnim samo deset posto vremena!"
      ]
     },
@@ -1023,8 +1020,8 @@
       "A quarter of the cake is for me."
      ],
      "distractors": [
-      "writes",
-      "late"
+      "i'm",
+      "two"
      ]
     },
     {
@@ -1126,9 +1123,9 @@
      "translation": "A billion euros! What would you do?",
      "answer": "pick",
      "options": [
-      "Došla su dvojica mojih drugova.",
-      "Naše porodično stablo je veliko.",
-      "Milijarda evra! Šta bi ti uradio?"
+      "Milijarda evra! Šta bi ti uradio?",
+      "Koliki procenat gostiju ne jede meso?",
+      "Trojica mojih drugova igraju košarku."
      ]
     },
     {
@@ -1151,8 +1148,8 @@
       "A billion is a thousand million."
      ],
      "distractors": [
-      "his",
-      "five"
+      "were",
+      "us"
      ]
     },
     {
@@ -1241,9 +1238,9 @@
      "translation": "How much is it per person?",
      "answer": "pick",
      "options": [
-      "To košta dva i po miliona dinara.",
-      "Koliko košta po osobi?",
-      "U autu je bilo petoro dece."
+      "Trećina gostiju dolazi autobusom.",
+      "Oboje smo umorni.",
+      "Koliko košta po osobi?"
      ]
     },
     {
@@ -1266,8 +1263,8 @@
       "I sleep six hours on average."
      ],
      "distractors": [
-      "how",
-      "nobody"
+      "done",
+      "your"
      ]
     },
     {
@@ -1350,9 +1347,9 @@
      "translation": "Our family tree is big.",
      "answer": "pick",
      "options": [
-      "Naše porodično stablo je veliko.",
-      "Dvojica čekaju napolju.",
-      "Koliki je procenat?"
+      "Koliko košta po osobi?",
+      "Luka i Stefan su obojica visoki.",
+      "Naše porodično stablo je veliko."
      ]
     },
     {
@@ -1371,9 +1368,9 @@
      "translation": "Granny has an old family tree.",
      "answer": "pick",
      "options": [
-      "Četvrtina torte je za mene.",
       "Baba ima staro porodično stablo.",
-      "Imaju troje dece."
+      "Uradio sam dve trećine posla.",
+      "Sto posto!"
      ]
     },
     {
@@ -1392,9 +1389,9 @@
      "translation": "I've done two thirds of the work.",
      "answer": "pick",
      "options": [
-      "Koliki je vaš novi stan?",
+      "Oboje ste u pravu.",
       "Uradio sam dve trećine posla.",
-      "Trojica mojih drugova igraju košarku."
+      "Nas dvoje idemo sutra."
      ]
     },
     {
@@ -1421,9 +1418,9 @@
      "translation": "I've got her old letters.",
      "answer": "pick",
      "options": [
-      "Četvrtina torte je za mene.",
-      "Imam mnogo braće, ali nemam sestara.",
-      "Imam njena stara pisma."
+      "Koliko je to ukupno?",
+      "Imam njena stara pisma.",
+      "Koliko braće i sestara je bilo?"
      ]
     },
     {
@@ -1450,8 +1447,8 @@
      "translation": "At the end of the letter there was a heart.",
      "answer": "pick",
      "options": [
-      "Imaju dvoje dece.",
-      "Polovina gostiju je već stigla.",
+      "Umorni smo, idemo kući.",
+      "To je u proseku trideset evra po osobi.",
       "Na kraju pisma je bilo srce."
      ]
     },
@@ -1463,9 +1460,9 @@
      "translation": "We're tired, we're going home.",
      "answer": "pick",
      "options": [
-      "Došli su sa četvoro dece.",
-      "Umorni smo, idemo kući.",
-      "Uradio sam dve trećine posla."
+      "Trojica mojih drugova igraju košarku.",
+      "Polovina gostiju je već stigla.",
+      "Umorni smo, idemo kući."
      ]
     },
     {
@@ -1484,8 +1481,8 @@
      "translation": "I waited two and a half hours!",
      "answer": "pick",
      "options": [
-      "Koliko imaš braće i sestara?",
-      "Trećina para ide na stan.",
+      "Imaju dvoje dece.",
+      "Ukupno sto evra, molim.",
       "Čekao sam dva i po sata!"
      ]
     },
@@ -1519,8 +1516,8 @@
      "translation": "What was Grandpa's name? Nikola.",
      "answer": "pick",
      "options": [
-      "Jedan od mojih drugova je lekar.",
-      "Milijarda je hiljadu miliona.",
+      "Došla su dvojica mojih drugova.",
+      "Umorni smo, idemo kući.",
       "Kako se zvao deda? Nikola."
      ]
     }
@@ -1569,8 +1566,8 @@
       "There are six of us."
      ],
      "distractors": [
-      "time",
-      "goes"
+      "them",
+      "new"
      ]
     },
     {
@@ -1596,8 +1593,8 @@
       "Count the chairs."
      ],
      "distractors": [
-      "day",
-      "you're"
+      "who",
+      "we're"
      ]
     },
     {
@@ -1623,8 +1620,8 @@
       "Seven is an odd number."
      ],
      "distractors": [
-      "euros",
-      "old"
+      "bank",
+      "luka's"
      ]
     },
     {
@@ -1728,8 +1725,8 @@
       "I'm counting on you."
      ],
      "distractors": [
-      "much",
-      "coffees"
+      "percentage",
+      "meat"
      ]
     },
     {
@@ -1755,8 +1752,8 @@
       "Add up all the bills."
      ],
      "distractors": [
-      "five",
-      "days"
+      "already",
+      "about"
      ]
     },
     {
@@ -1782,8 +1779,8 @@
       "I used to hate multiplying."
      ],
      "distractors": [
-      "has",
-      "writes"
+      "brothers",
+      "third"
      ]
     },
     {
@@ -1914,8 +1911,8 @@
       "I have to measure the room."
      ],
      "distractors": [
-      "them",
-      "two"
+      "done",
+      "there's"
      ]
     },
     {
@@ -1941,8 +1938,8 @@
       "What are the measurements of the table?"
      ],
      "distractors": [
-      "i",
-      "grandpa's"
+      "have",
+      "to"
      ]
     },
     {
@@ -1968,8 +1965,8 @@
       "We're ten centimetres short."
      ],
      "distractors": [
-      "these",
-      "was"
+      "bus",
+      "work"
      ]
     },
     {
@@ -2100,8 +2097,8 @@
       "What's the length of the dress?"
      ],
      "distractors": [
-      "waiting",
-      "bank"
+      "sea",
+      "right"
      ]
     },
     {
@@ -2127,8 +2124,8 @@
       "How deep is the sea?"
      ],
      "distractors": [
-      "day",
-      "people"
+      "only",
+      "grandpa"
      ]
     },
     {
@@ -2154,8 +2151,8 @@
       "What's the weight of the suitcase?"
      ],
      "distractors": [
-      "have",
-      "got"
+      "that",
+      "dear"
      ]
     },
     {
@@ -2350,9 +2347,9 @@
      "translation": "Two men are waiting outside.",
      "answer": "pick",
      "options": [
-      "Dvojica čekaju napolju.",
-      "Umorni smo, idemo kući.",
-      "Bila su samo njih dvojica."
+      "Spavam u proseku šest sati.",
+      "Trećina para ide na stan.",
+      "Dvojica čekaju napolju."
      ]
     },
     {
@@ -2379,9 +2376,9 @@
      "translation": "A quarter of people are always late.",
      "answer": "pick",
      "options": [
-      "Polovina gostiju je već stigla.",
+      "Koliko košta po osobi?",
       "Četvrtina ljudi uvek kasni.",
-      "Oboje ste u pravu."
+      "Una ima njegove oči."
      ]
     },
     {
@@ -2392,9 +2389,9 @@
      "translation": "What percentage of the guests don't eat meat?",
      "answer": "pick",
      "options": [
+      "Hoću! Ko Vam ga je poslao?",
       "Koliki procenat gostiju ne jede meso?",
-      "Spavam u proseku šest sati.",
-      "Luka je pojeo dve trećine torte!"
+      "Koliki je procenat?"
      ]
     },
     {
@@ -2405,9 +2402,9 @@
      "translation": "The average is five hours a day.",
      "answer": "pick",
      "options": [
-      "Četvrtina torte je za mene.",
-      "Milijarda je hiljadu miliona.",
-      "Prosek je pet sati dnevno."
+      "Prosek je pet sati dnevno.",
+      "Spavam u proseku šest sati.",
+      "Na kraju pisma je bilo srce."
      ]
     },
     {
@@ -2426,9 +2423,9 @@
      "translation": "One of my friends is a doctor.",
      "answer": "pick",
      "options": [
-      "Jedan od mojih drugova je lekar.",
-      "Ukupno sto evra, molim.",
-      "Baba ima staro porodično stablo."
+      "Koliko je to ukupno?",
+      "Una i ja oboje volimo more.",
+      "Jedan od mojih drugova je lekar."
      ]
     }
    ]
@@ -2514,95 +2511,87 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "How many children were there in Duda's family?",
-    "optionsLang": "en",
+    "question": "*Koliko je braće i sestara bilo kod babe Dude?*",
+    "optionsLang": "sr",
     "options": [
-     "Five",
-     "Two",
-     "Three"
+     "Dvoje",
+     "Petoro",
+     "Troje"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Baba Duda: *To smo mi: petoro braće i sestara. Ova mala sam ja.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Who was Grandpa Nikola?",
-    "optionsLang": "en",
+    "question": "*Ko je bio deda Nikola?*",
+    "optionsLang": "sr",
     "options": [
-     "Duda's husband",
-     "Duda's father",
-     "Duda's brother"
+     "Dudin brat",
+     "Dudin otac",
+     "Dudin muž"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Baba Duda: *Moj muž, deda Nikola. Una ima njegove oči.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What was most of the letter about?",
-    "optionsLang": "en",
+    "question": "*O čemu je deda najviše pisao?*",
+    "optionsLang": "sr",
     "options": [
-     "Food",
-     "Love",
-     "Work"
+     "O hrani",
+     "O poslu",
+     "O ljubavi"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Baba Duda: *Trećina pisma o ljubavi, a dve trećine o hrani!*"
    },
    {
     "id": "e5",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Duda say there's room for?",
-    "optionsLang": "en",
+    "question": "*Porodično stablo: za koga još ima mesta?*",
+    "optionsLang": "sr",
     "options": [
-     "More guests, at the big table",
-     "Alberto, on the family tree",
-     "Another photo, in a new album"
+     "Za Alberta",
+     "Za Luku",
+     "Za Miloša"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Baba Duda: *A ovde, na kraju, ima mesta za tebe, sine.*"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "duda",
-    "line": "Hoćeš da vidiš pismo?",
-    "translation": "Do you want to see the letter?",
-    "options": [
-     "Hoću! Ko ga Vam je poslao?",
-     "Hoću! Ko Vam ga je poslao?",
-     "Petoro! A ko je ovaj visoki čovek pored Vas?"
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "I do! Who sent it to you?",
+    "accepted": [
+     "Hoću! Ko Vam ga je poslao?"
     ],
-    "correct": 1
+    "distractors": [
+     "sprat",
+     "veličina"
+    ]
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "duda",
-    "line": "Ima mesta za tebe, sine.",
+    "type": "listen",
+    "text": "Ima mesta za tebe, sine.",
     "translation": "There's room for you, dear.",
-    "options": [
-     "Nemam ništa protiv!",
-     "Nemam ništa kroz!",
-     "Svake nedelje? Kako lepo!"
-    ],
-    "correct": 0
+    "answer": "type"
    },
    {
     "id": "e8",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Koliko braće i sestara je bilo?",
+    "type": "listen",
+    "text": "Koliko braće i sestara je bilo?",
     "translation": "How many brothers and sisters were there?",
-    "options": [
-     "Moj muž, deda Nikola. Una ima njegove oči.",
-     "Petoro.",
-     "Pet braća."
-    ],
-    "correct": 1
+    "answer": "type"
    },
    {
     "id": "e9",
@@ -2648,9 +2637,9 @@
     "translation": "A third of the letter about love, and two thirds about food!",
     "answer": "pick",
     "options": [
-     "Obojica rade u banci.",
+     "Nas četvoro idemo na more.",
      "Trećina pisma o ljubavi, a dve trećine o hrani!",
-     "Oboje smo umorni."
+     "Četvrtina torte je za mene."
     ]
    },
    {

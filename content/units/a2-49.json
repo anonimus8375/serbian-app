@@ -151,6 +151,14 @@
    "en": "go, leave",
    "vocab": "inf"
   },
+  "vide": {
+   "en": "(that they) see",
+   "vocab": "videti"
+  },
+  "crkvu": {
+   "en": "church (as object)",
+   "vocab": "crkva"
+  },
   "katedrala": {
    "en": "cathedral",
    "vocab": "katedrala"
@@ -406,28 +414,23 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Jelena say they must see?",
-     "optionsLang": "en",
+     "question": "*Šta obavezno treba da vide?*",
+     "optionsLang": "sr",
      "options": [
-      "The museum",
-      "The fortress",
-      "The church"
+      "Crkvu",
+      "Muzej",
+      "Tvrđavu"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Jelena: *Obavezno tvrđava! Petrovaradin, na obali Dunava.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "you",
-     "line": "Šta vredi videti?",
+     "type": "listen",
+     "text": "Šta vredi videti?",
      "translation": "What's worth seeing?",
-     "options": [
-      "U devet.",
-      "Obavezno tvrđavu je!",
-      "Obavezno tvrđava!"
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e4",
@@ -437,9 +440,9 @@
      "translation": "Definitely the fortress! Petrovaradin, on the bank of the Danube.",
      "answer": "pick",
      "options": [
-      "Slikaj nas!",
-      "Moramo otići na tvrđavu.",
-      "Obavezno tvrđava! Petrovaradin, na obali Dunava."
+      "Ulaz je tamo.",
+      "Obavezno tvrđava! Petrovaradin, na obali Dunava.",
+      "Gde je ulaz?"
      ]
     },
     {
@@ -453,7 +456,7 @@
      ],
      "distractors": [
       "next",
-      "going"
+      "boring"
      ]
     },
     {
@@ -538,28 +541,23 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Until when is the museum open?",
-     "optionsLang": "en",
+     "question": "*Do kada radi muzej?*",
+     "optionsLang": "sr",
      "options": [
-      "Until five",
-      "All night",
-      "Until ten"
+      "Do deset",
+      "Do podne",
+      "Do pet"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Jelena: *Do pet. Ulaznica je jeftina.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Možete li da nas slikate?",
+     "type": "listen",
+     "text": "Možete li da nas slikate?",
      "translation": "Could you take a photo of us?",
-     "options": [
-      "Naravno!",
-      "Naravno je!",
-      "Slikate."
-     ],
-     "correct": 0
+     "answer": "type"
     },
     {
      "id": "e4",
@@ -582,9 +580,9 @@
      "translation": "Thanks! The view of the Danube is gorgeous.",
      "answer": "pick",
      "options": [
-      "Novi Sad je predivan.",
       "Hvala! Pogled na Dunav je predivan.",
-      "Šta ste videli?"
+      "Na obali ima puno kafića.",
+      "Vodič je odličan."
      ]
     },
     {
@@ -653,9 +651,9 @@
      "translation": "The museum is worth seeing.",
      "answer": "pick",
      "options": [
-      "Vredi videti muzej.",
-      "Radno vreme je do pet.",
-      "Kakav pogled!"
+      "Ulaz je tamo.",
+      "Čekam te ispred crkve.",
+      "Vredi videti muzej."
      ]
     },
     {
@@ -775,8 +773,8 @@
      "translation": "The Danube is a big river.",
      "answer": "pick",
      "options": [
-      "Ulaznica je jeftina.",
-      "Idemo na tvrđavu.",
+      "Tvrđavu i Dunav.",
+      "Spomenik je u centru.",
       "Dunav je velika reka."
      ]
     },
@@ -800,7 +798,7 @@
       "The monument is in the square."
      ],
      "distractors": [
-      "sitting",
+      "beautiful",
       "our"
      ]
     },
@@ -900,7 +898,7 @@
      "answer": "pick",
      "options": [
       "Spomenik je u centru.",
-      "Vodič kaže da je crkva jako stara.",
+      "Reka je velika i lepa.",
       "Muzej ne radi ponedeljkom."
      ]
     },
@@ -924,7 +922,7 @@
       "Where's the entrance?"
      ],
      "distractors": [
-      "riverbank",
+      "we're",
       "photos"
      ]
     },
@@ -1024,8 +1022,8 @@
      "answer": "pick",
      "options": [
       "Šta ste videli?",
-      "Imam sto slika sa Dunava.",
-      "Još jednom, molim Vas."
+      "Još jednom, molim Vas.",
+      "Vodič kaže da je crkva jako stara."
      ]
     },
     {
@@ -1146,9 +1144,9 @@
      "translation": "The tourists are at the fortress.",
      "answer": "pick",
      "options": [
-      "Ne vredi, dosadno je.",
       "Turisti su na tvrđavi.",
-      "Dunav je velika reka."
+      "Šta vredi videti?",
+      "Jelena nam je bila vodič."
      ]
     },
     {
@@ -1171,7 +1169,7 @@
       "It's not worth it, it's too expensive."
      ],
      "distractors": [
-      "big",
+      "old",
       "there's"
      ]
     },
@@ -1269,9 +1267,9 @@
      "translation": "We sat on the bank of the Danube.",
      "answer": "pick",
      "options": [
-      "Sedeli smo na obali Dunava.",
-      "Čekam te ispred crkve.",
-      "Vodič kaže da je crkva jako stara."
+      "Turisti su na tvrđavi.",
+      "Tvrđavu i Dunav.",
+      "Sedeli smo na obali Dunava."
      ]
     },
     {
@@ -1294,7 +1292,7 @@
       "Jelena was our guide."
      ],
      "distractors": [
-      "we're",
+      "it",
       "excellent"
      ]
     },
@@ -1370,9 +1368,9 @@
      "translation": "I love the riverbank in the evening.",
      "answer": "pick",
      "options": [
-      "Kakvo je radno vreme?",
+      "Slikaj nas, Jelena!",
       "Volim obalu uveče.",
-      "Novi Sad je predivan."
+      "Dunav je velika reka."
      ]
     },
     {
@@ -1391,8 +1389,8 @@
      "translation": "The opening hours are until five.",
      "answer": "pick",
      "options": [
-      "Pogled sa tvrđave na grad je predivan.",
-      "Šta vredi videti u Beogradu?",
+      "Šta vredi videti?",
+      "Spomenik je na trgu.",
       "Radno vreme je do pet."
      ]
     },
@@ -1412,9 +1410,9 @@
      "translation": "Next to the church there's a café.",
      "answer": "pick",
      "options": [
-      "Šta vredi videti?",
+      "Reka je velika i lepa.",
       "Pored crkve je kafić.",
-      "Vredi, ali je daleko."
+      "Turisti su na tvrđavi."
      ]
     },
     {
@@ -1433,8 +1431,8 @@
      "translation": "Kalemegdan is a lovely park.",
      "answer": "pick",
      "options": [
-      "Muzej ne radi ponedeljkom.",
-      "Dunav je velika reka.",
+      "Slikali smo sto slika.",
+      "Vredi otići i na obalu.",
       "Kalemegdan je lep park."
      ]
     },
@@ -1454,9 +1452,9 @@
      "translation": "Shall we go to the riverbank?",
      "answer": "pick",
      "options": [
-      "Šta vredi videti?",
-      "Petrovaradin je na obali Dunava.",
-      "Idemo na obalu?"
+      "Obavezno!",
+      "Idemo na obalu?",
+      "Gde sedimo?"
      ]
     },
     {
@@ -1483,9 +1481,9 @@
      "translation": "Petrovaradin is on the bank of the Danube.",
      "answer": "pick",
      "options": [
-      "Obala je lepa uveče.",
       "Petrovaradin je na obali Dunava.",
-      "Sedimo na obali i pijemo kafu."
+      "Pored crkve je kafić.",
+      "Sedimo na obali."
      ]
     },
     {
@@ -1504,9 +1502,9 @@
      "translation": "We were at the fortress all day.",
      "answer": "pick",
      "options": [
-      "Obavezno idite na obalu uveče.",
+      "Slikaj me ispred crkve.",
       "Bili smo na tvrđavi ceo dan.",
-      "Petrovaradin je na obali Dunava."
+      "Šta vredi videti?"
      ]
     },
     {
@@ -1525,8 +1523,8 @@
      "translation": "From the fortress you can see the whole town.",
      "answer": "pick",
      "options": [
-      "Obala je lepa uveče.",
-      "Da te slikam?",
+      "Radno vreme je do pet.",
+      "Kafić je pored muzeja.",
       "Sa tvrđave se vidi ceo grad."
      ]
     },
@@ -1546,9 +1544,9 @@
      "translation": "What did you see?",
      "answer": "pick",
      "options": [
-      "Jeste li slikali Dunav?",
-      "Bilo je predivno!",
-      "Šta ste videli?"
+      "Šta vredi videti u Beogradu?",
+      "Šta ste videli?",
+      "Pored crkve je kafić."
      ]
     },
     {
@@ -1575,8 +1573,8 @@
      "translation": "The view from the fortress over the town is gorgeous.",
      "answer": "pick",
      "options": [
-      "Vredi videti muzej.",
-      "Da te slikam?",
+      "Hoćeš da slikam?",
+      "Imam sto slika sa Dunava.",
       "Pogled sa tvrđave na grad je predivan."
      ]
     }
@@ -1604,9 +1602,9 @@
      "translation": "We're sitting on the riverbank drinking coffee.",
      "answer": "pick",
      "options": [
-      "Hvala! Pogled na Dunav je predivan.",
-      "Sedimo na obali i pijemo kafu.",
-      "Kalemegdan je u Beogradu."
+      "Volim obalu uveče.",
+      "Na obali ima puno kafića.",
+      "Sedimo na obali i pijemo kafu."
      ]
     },
     {
@@ -1625,9 +1623,9 @@
      "translation": "We took photos of the fortress.",
      "answer": "pick",
      "options": [
-      "Vredi, ali je daleko.",
-      "Slikali smo tvrđavu.",
-      "Do kada radi muzej?"
+      "Kakav pogled!",
+      "Pored crkve je kafić.",
+      "Slikali smo tvrđavu."
      ]
     },
     {
@@ -1646,9 +1644,9 @@
      "translation": "Shall I take your photo?",
      "answer": "pick",
      "options": [
+      "Idemo na tvrđavu.",
       "Da te slikam?",
-      "Ne vredi, previše je skupo.",
-      "Ulaz je pored muzeja."
+      "Imam sto slika sa Dunava."
      ]
     },
     {
@@ -1675,9 +1673,9 @@
      "translation": "It's worth going to the riverbank too.",
      "answer": "pick",
      "options": [
-      "Muzej ne radi ponedeljkom.",
-      "Šta vredi videti?",
-      "Vredi otići i na obalu."
+      "Idemo na obalu?",
+      "Vredi otići i na obalu.",
+      "Na obali."
      ]
     },
     {
@@ -1688,9 +1686,9 @@
      "translation": "The riverbank is lovely in the evening.",
      "answer": "pick",
      "options": [
-      "Moramo otići na tvrđavu.",
-      "Obala je lepa uveče.",
-      "Petrovaradin je na obali Dunava."
+      "Možete li da nas slikate?",
+      "Sedeli smo u kafiću dva sata.",
+      "Obala je lepa uveče."
      ]
     }
    ]
@@ -1742,7 +1740,7 @@
       "The cathedral is in the square."
      ],
      "distractors": [
-      "five",
+      "open",
       "your"
      ]
     },
@@ -1770,7 +1768,7 @@
      ],
      "distractors": [
       "guide",
-      "view"
+      "square"
      ]
     },
     {
@@ -1952,7 +1950,7 @@
      ],
      "distractors": [
       "expensive",
-      "entrance"
+      "mondays"
      ]
     },
     {
@@ -1978,7 +1976,7 @@
       "You can see the whole city from the viewpoint."
      ],
      "distractors": [
-      "going",
+      "church",
       "too"
      ]
     },
@@ -2084,7 +2082,7 @@
      ],
      "distractors": [
       "sad",
-      "photo"
+      "entrance"
      ]
     },
     {
@@ -2111,7 +2109,7 @@
      ],
      "distractors": [
       "was",
-      "boring"
+      "to"
      ]
     },
     {
@@ -2138,7 +2136,7 @@
      ],
      "distractors": [
       "very",
-      "until"
+      "river"
      ]
     },
     {
@@ -2320,16 +2318,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Šta si video u Novom Sadu?",
-     "translation": "What did you see in Novi Sad?",
-     "options": [
-      "Tvrđava i Dunava.",
-      "U devet.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The fortress and the Danube.",
+     "accepted": [
       "Tvrđavu i Dunav."
      ],
-     "correct": 2
+     "distractors": [
+      "ih",
+      "dvesta"
+     ]
     },
     {
      "id": "e3",
@@ -2381,9 +2379,9 @@
      "translation": "The monument is in the centre.",
      "answer": "pick",
      "options": [
-      "Gde sedimo?",
+      "Dunav je velika reka.",
       "Spomenik je u centru.",
-      "Sedeli smo u kafiću dva sata."
+      "Slikaj me ispred crkve."
      ]
     },
     {
@@ -2402,8 +2400,8 @@
      "translation": "The river is big and beautiful.",
      "answer": "pick",
      "options": [
-      "Kalemegdan je u Beogradu.",
-      "Idemo na tvrđavu.",
+      "Na obali.",
+      "Crkva je pored muzeja.",
       "Reka je velika i lepa."
      ]
     },

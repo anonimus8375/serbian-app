@@ -81,8 +81,8 @@ lidija: Dajte mi vode! Uvek plače neko, a to sam ja. = Get me some water! Someb
 ana: Matičar nas čeka. Marko, jesi li siguran? = The registrar's waiting for us. Marko, are you sure?
 marko: Sto posto! = A hundred per cent!
 
-qe: What is Alberto at the wedding? -> The best man | The registrar | A musician
-say marko: Kume, imaš li burme? = Kum, have you got the rings? -> Imam, ne brini! | Imaš, ne brini! | Deci iz zgrade.
+qs: Šta je Alberto na svadbi? -> Kum | Matičar | Mladoženja @1
+fill: ___, ne brini! = I do, don't worry! -> Imam | Imaš
 fill: Sve najbolje u ___! = All the best in your marriage! -> braku | brak
 grammar: wishes
 s pick: Mladoženja sme da ima tremu. = A groom's allowed to be nervous.
@@ -98,9 +98,9 @@ una: Čujete li? Trubači! Hajde, svi u kolo! = Can you hear? The brass band! Co
 you: Ali ja ne znam da igram kolo! = But I can't dance the kolo!
 una: Uhvati se i prati mene! = Take my hand and follow me!
 
-qe: What happens if you catch the *bidermajer*? -> You'll be the next to get married | You have to pay for the brass band | You have to make a speech for the couple
-qe: What does Alberto say about the kolo? -> He can't dance it | He's tired of it | He loves dancing it
-say una: Hajde u kolo! = Come and dance the kolo! -> Ali ne znam da igram! | Ali ne znam da igraš! | Ja! Biće to dobra godina.
+qs: Šta je bidermajer? -> Mladino cveće | Muzika na svadbi | Haljina i cipele @4
+qs: Šta Alberto ne zna? -> Da igra kolo | Da peva | Da svira gitaru @6
+fill: Ali ne znam da ___! = But I can't dance! -> igram | igraš
 s pick: Ana baca bidermajer! = Ana's throwing the bouquet!
 match: mladenci = newlyweds; trubači = brass band; baca = throws; bidermajer = bridal bouquet; mladino = the bride's (neuter)
 

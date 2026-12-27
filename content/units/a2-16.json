@@ -317,55 +317,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "When is Luka coming?",
-     "optionsLang": "en",
+     "question": "*Kad dolazi Luka?*",
+     "optionsLang": "sr",
      "options": [
-      "Tomorrow, on the evening flight",
-      "Probably on a Friday next month",
-      "Next year, in the summer"
+      "Sledećeg meseca",
+      "Sutra",
+      "Ove nedelje"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Luka: *Ćao, Alberto! Dolazim sledećeg meseca!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where will Luka sleep?",
-     "optionsLang": "en",
+     "question": "*Gde će Luka spavati?*",
+     "optionsLang": "sr",
      "options": [
-      "In a hotel in the centre",
-      "In the spare room at Tara's",
-      "On the sofa at their place"
+      "Kod Marka",
+      "Kod Tare",
+      "Na kauču"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Spavaćeš kod nas, na kauču.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Gde ću spavati?",
-     "translation": "Where will I sleep?",
-     "options": [
-      "Spavaću kod nas.",
-      "Spavati ćeš kod nas.",
-      "Spavaćeš kod nas."
+     "type": "fill",
+     "text": "___ kod nas.",
+     "translation": "You'll sleep at our place.",
+     "accepted": [
+      "Spavaćeš"
      ],
-     "correct": 2
+     "options": [
+      "Spavaćeš",
+      "Spavaću"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Zvaću te u petak.",
-     "translation": "I'll call you on Friday.",
-     "options": [
-      "Važi, čujemo se!",
-      "Ne, juče!",
-      "Mog brata, Luke."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "OK! Speak soon!",
+     "accepted": [
+      "Važi, čujemo se!"
      ],
-     "correct": 0
+     "distractors": [
+      "kao",
+      "radili"
+     ]
     },
     {
      "id": "e6",
@@ -446,9 +448,9 @@
      "translation": "I'll watch the match at Marko's.",
      "answer": "pick",
      "options": [
+      "Biće super.",
       "Gledaću utakmicu kod Marka.",
-      "Biće super!",
-      "Kupiću hleb posle posla."
+      "Gledaćemo film večeras."
      ]
     },
     {
@@ -486,8 +488,8 @@
       "I'll buy bread after work."
      ],
      "distractors": [
-      "there",
-      "on"
+      "happens",
+      "present"
      ]
     },
     {
@@ -575,9 +577,9 @@
      "translation": "There'll be lots of people.",
      "answer": "pick",
      "options": [
-      "Ići ćemo zajedno.",
       "Biće puno ljudi.",
-      "Čujemo se sutra!"
+      "Ići ćemo zajedno.",
+      "Biće hladno sutra."
      ]
     },
     {
@@ -600,8 +602,8 @@
       "Everything will be fine."
      ],
      "distractors": [
-      "five",
-      "there"
+      "i'll",
+      "happens"
      ]
     },
     {
@@ -699,9 +701,9 @@
      "translation": "We'll go together.",
      "answer": "pick",
      "options": [
+      "Ići ćemo zajedno.",
       "Kuvaću večeras.",
-      "Kupiću poklon za Luku.",
-      "Ići ćemo zajedno."
+      "Videćemo."
      ]
     },
     {
@@ -739,8 +741,8 @@
       "Luka will come next month."
      ],
      "distractors": [
-      "bye",
-      "get"
+      "kitchen",
+      "what"
      ]
     },
     {
@@ -759,8 +761,8 @@
      "translation": "Do you want to come to the seaside with us?",
      "answer": "pick",
      "options": [
-      "Kupiću hleb posle posla.",
-      "Biće super.",
+      "Ići ćemo zajedno.",
+      "Radićeš u subotu?",
       "Hoćeš sa nama na more?"
      ]
     },
@@ -846,8 +848,8 @@
      "answer": "pick",
      "options": [
       "Zvaću te sutra.",
-      "Treba javiti Marku.",
-      "Gde je kauč? Pored kuhinje."
+      "Doći ćemo verovatno u osam.",
+      "Spavaću do podne!"
      ]
     },
     {
@@ -884,8 +886,8 @@
       "I'll definitely come."
      ],
      "distractors": [
-      "tomorrow",
-      "to"
+      "after",
+      "us"
      ]
     },
     {
@@ -969,9 +971,9 @@
      "translation": "Marko probably won't come.",
      "answer": "pick",
      "options": [
-      "Radićeš sutra?",
       "Marko verovatno neće doći.",
-      "Gledaćemo utakmicu kod Marka."
+      "Zvaću te sutra.",
+      "Radićeš sutra?"
      ]
     },
     {
@@ -994,8 +996,8 @@
       "We'll probably go to the seaside."
      ],
      "distractors": [
-      "it'll",
-      "us"
+      "will",
+      "next"
      ]
     },
     {
@@ -1091,9 +1093,9 @@
      "translation": "I don't know, we'll see.",
      "answer": "pick",
      "options": [
-      "Radićeš do kasno?",
-      "Radićeš u subotu?",
-      "Ne znam, videćemo."
+      "Kuvaću večeras.",
+      "Ne znam, videćemo.",
+      "Luka je sa nama nedelju dana."
      ]
     },
     {
@@ -1130,8 +1132,8 @@
       "I'll let you know when I get there."
      ],
      "distractors": [
-      "of",
-      "for"
+      "cold",
+      "want"
      ]
     },
     {
@@ -1202,9 +1204,9 @@
      "translation": "It'll be a lovely weekend.",
      "answer": "pick",
      "options": [
+      "Valjda će biti dobro.",
       "Biće to lep vikend.",
-      "Videćemo šta će biti.",
-      "Kauč je nov."
+      "Ići ću sutra."
      ]
     },
     {
@@ -1223,9 +1225,9 @@
      "translation": "The sofa is new.",
      "answer": "pick",
      "options": [
-      "Kauč je nov.",
-      "Biće hladno sutra.",
-      "Valjda će biti dobro."
+      "Valjda će biti dobro.",
+      "Javiću ti, obećavam.",
+      "Kauč je nov."
      ]
     },
     {
@@ -1244,9 +1246,9 @@
      "translation": "When will you let me know?",
      "answer": "pick",
      "options": [
-      "Sigurno ću doći.",
+      "Videćemo šta će biti.",
       "Kad ćeš mi javiti?",
-      "Javiću ti."
+      "Verovatno ću doći."
      ]
     },
     {
@@ -1265,8 +1267,8 @@
      "translation": "Bye, speak soon!",
      "answer": "pick",
      "options": [
-      "Obećavam da ću doći.",
-      "Marko verovatno neće doći.",
+      "Gledaću utakmicu kod Marka.",
+      "Videćemo!",
       "Ćao, čujemo se!"
      ]
     },
@@ -1278,9 +1280,9 @@
      "translation": "We'll probably come at eight.",
      "answer": "pick",
      "options": [
-      "Luka će doći sledećeg meseca.",
-      "Biće super.",
-      "Doći ćemo verovatno u osam."
+      "Biće super!",
+      "Doći ćemo verovatno u osam.",
+      "Čujemo se sutra!"
      ]
     },
     {
@@ -1299,9 +1301,9 @@
      "translation": "Will you work on Saturday?",
      "answer": "pick",
      "options": [
-      "Valjda će biti dobro.",
-      "Biće super.",
-      "Radićeš u subotu?"
+      "Biće lepo na moru.",
+      "Radićeš u subotu?",
+      "Ne znam, videćemo."
      ]
     }
    ]
@@ -1345,8 +1347,8 @@
       "We're already preparing the party."
      ],
      "distractors": [
-      "we",
-      "with"
+      "on",
+      "luka"
      ]
     },
     {
@@ -1372,8 +1374,8 @@
       "Good preparation is everything."
      ],
      "distractors": [
-      "sleep",
-      "watch"
+      "match",
+      "five"
      ]
     },
     {
@@ -1470,8 +1472,8 @@
       "Don't worry, I'll manage."
      ],
      "distractors": [
-      "kitchen",
-      "tomorrow"
+      "and",
+      "after"
      ]
     },
     {
@@ -1497,8 +1499,8 @@
       "I want to check in my ticket."
      ],
      "distractors": [
-      "late",
-      "bye"
+      "series",
+      "kitchen"
      ]
     },
     {
@@ -1631,16 +1633,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Hoćeš li doći u subotu?",
-     "translation": "Will you come on Saturday?",
-     "options": [
-      "Doći ćeš.",
-      "Verovatno. Javiću te.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Probably. I'll let you know.",
+     "accepted": [
       "Verovatno. Javiću ti."
      ],
-     "correct": 2
+     "distractors": [
+      "opet",
+      "sve"
+     ]
     },
     {
      "id": "e3",
@@ -1682,9 +1684,9 @@
      "translation": "We'll watch the match at Marko's.",
      "answer": "pick",
      "options": [
-      "Kupiću poklon za Luku.",
       "Gledaćemo utakmicu kod Marka.",
-      "Doći ćemo verovatno u osam."
+      "Biće lepo na moru.",
+      "Gde je kauč? Pored kuhinje."
      ]
     },
     {
@@ -1703,9 +1705,9 @@
      "translation": "Will you work late?",
      "answer": "pick",
      "options": [
-      "Kuvaću ćevape, obećavam.",
-      "Verovatno.",
-      "Radićeš do kasno?"
+      "Radićeš do kasno?",
+      "Gde je kauč? Pored kuhinje.",
+      "Valjda će biti lepo vreme."
      ]
     },
     {
@@ -1724,9 +1726,9 @@
      "translation": "I'll let Una know tomorrow.",
      "answer": "pick",
      "options": [
-      "Doći ću.",
-      "Valjda će biti lepo vreme.",
-      "Javiću Uni sutra."
+      "Javiću Uni sutra.",
+      "Ići ću sutra.",
+      "Gledaćemo utakmicu kod Marka."
      ]
     }
    ]

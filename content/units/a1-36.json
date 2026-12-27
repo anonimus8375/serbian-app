@@ -162,6 +162,10 @@
   "omiljena": {
    "en": "favourite (feminine)"
   },
+  "koju": {
+   "en": "which (object, feminine): koju jaknu",
+   "vocab": "koji"
+  },
   "sandale": {
    "en": "sandals",
    "vocab": "sandale"
@@ -406,23 +410,24 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Which jacket does Alberto take?",
-     "optionsLang": "en",
+     "question": "*Alberto, koju jaknu hoćeš?*",
+     "optionsLang": "sr",
      "options": [
-      "The black one",
-      "The blue one",
-      "None"
+      "Crnu",
+      "Plavu",
+      "Crvenu"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *Probaj plavu! Stoji ti odlično!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's wrong with the black jacket?",
+     "question": "*Malo mi je tesno.* What's wrong with the black jacket?",
      "optionsLang": "en",
      "options": [
-      "It's expensive",
+      "It's too expensive",
       "It's ugly",
       "It's a bit tight"
      ],
@@ -431,30 +436,24 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Koja Vam je veličina?",
-     "translation": "What size are you?",
-     "options": [
-      "Veličina je.",
-      "Ne znam. Mogu li da probam?",
-      "Probam li."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't know. Can I try it on?",
+     "accepted": [
+      "Ne znam. Mogu li da probam?"
      ],
-     "correct": 1
+     "distractors": [
+      "onaj",
+      "jabuku"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Stoji ti odlično!",
-     "translation": "It looks great on you!",
-     "options": [
-      "Stvarno? Hvala!",
-      "Odlično ti.",
-      "Stoji mi."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Stvarno? Hvala!",
+     "translation": "Really? Thanks!",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -534,9 +533,9 @@
      "translation": "This is my new T-shirt.",
      "answer": "pick",
      "options": [
+      "Imate li veći broj?",
       "Ovo je moja nova majica.",
-      "Uzeću i majicu.",
-      "Malo mi je tesno."
+      "Haljina je nova?"
      ]
     },
     {
@@ -559,8 +558,8 @@
       "Do you have trainers?"
      ],
      "distractors": [
-      "dress",
-      "white"
+      "has",
+      "black"
      ]
     },
     {
@@ -589,9 +588,9 @@
      "translation": "The trousers are on the bed.",
      "answer": "pick",
      "options": [
-      "Ne stoji mi dobro.",
       "Pantalone su na krevetu.",
-      "Malo mi je tesno."
+      "Kaput je u ormaru.",
+      "Tražim jaknu."
      ]
     },
     {
@@ -660,9 +659,9 @@
      "translation": "A blue dress.",
      "answer": "pick",
      "options": [
+      "Crveni kaput je lep.",
       "Plava haljina.",
-      "Koja je ovo veličina?",
-      "Kaput ili jakna?"
+      "Imate li veći broj?"
      ]
     },
     {
@@ -715,8 +714,8 @@
       "The red coat is nice."
      ],
      "distractors": [
-      "trainers",
-      "much"
+      "do",
+      "a"
      ]
     },
     {
@@ -803,9 +802,9 @@
      "translation": "Do you have a smaller size?",
      "answer": "pick",
      "options": [
-      "Tražim jaknu.",
-      "Uzeću ovo.",
-      "Imate li manji broj?"
+      "Imate li manji broj?",
+      "Hvala, ljubavi!",
+      "Nosim farmerke danas."
      ]
     },
     {
@@ -828,8 +827,8 @@
       "The size is right."
      ],
      "distractors": [
-      "expensive",
-      "i'll"
+      "i'll",
+      "clothes"
      ]
     },
     {
@@ -927,8 +926,8 @@
      "translation": "Of course, here you are.",
      "answer": "pick",
      "options": [
-      "Ova košulja je crvena.",
-      "Ne stoji mi dobro.",
+      "Ovo je moja nova majica.",
+      "Probaj ovu haljinu!",
       "Naravno, izvolite."
      ]
     },
@@ -966,8 +965,8 @@
       "Try this dress!"
      ],
      "distractors": [
-      "can",
-      "it"
+      "which",
+      "trousers"
      ]
     },
     {
@@ -1051,9 +1050,9 @@
      "translation": "It doesn't look good on me.",
      "answer": "pick",
      "options": [
-      "Ana ima novu jaknu.",
-      "Kaput ili jakna?",
-      "Ne stoji mi dobro."
+      "Ne stoji mi dobro.",
+      "Una nosi novu haljinu.",
+      "Zelena majica ili siva?"
      ]
     },
     {
@@ -1090,8 +1089,8 @@
       "Is it tight?"
      ],
      "distractors": [
-      "looks",
-      "the"
+      "shirt",
+      "size"
      ]
     },
     {
@@ -1175,8 +1174,8 @@
      "translation": "How much is this dress?",
      "answer": "pick",
      "options": [
-      "Uzeću ovo.",
-      "Moja omiljena boja je crvena.",
+      "Probaj ovu haljinu!",
+      "Ne znam. Mogu li da probam?",
       "Koliko košta ova haljina?"
      ]
     },
@@ -1214,8 +1213,8 @@
       "It's expensive, I'm not taking it."
      ],
      "distractors": [
-      "try",
-      "you"
+      "size",
+      "green"
      ]
     },
     {
@@ -1276,9 +1275,9 @@
      "translation": "Try the green shirt.",
      "answer": "pick",
      "options": [
+      "Haljina je nova?",
       "Probaj zelenu košulju.",
-      "Moja nova jakna je plava.",
-      "Bela majica."
+      "Imate li manji broj?"
      ]
     },
     {
@@ -1309,8 +1308,8 @@
       "Clothes are expensive."
      ],
      "distractors": [
-      "taking",
-      "on"
+      "t-shirt",
+      "really"
      ]
     },
     {
@@ -1329,9 +1328,9 @@
      "translation": "The blue coat or the white coat?",
      "answer": "pick",
      "options": [
-      "Uzeću i majicu.",
-      "Pantalone su na krevetu.",
-      "Plavi kaput ili beli kaput?"
+      "Mogu li da probam crnu majicu?",
+      "Plavi kaput ili beli kaput?",
+      "Una ima novu haljinu."
      ]
     },
     {
@@ -1374,9 +1373,9 @@
      "translation": "Do you have a smaller size?",
      "answer": "pick",
      "options": [
-      "Tražim jaknu.",
-      "Uzeću ovo.",
-      "Imate li manji broj?"
+      "Imate li manji broj?",
+      "Hvala, ljubavi!",
+      "Nosim farmerke danas."
      ]
     }
    ]
@@ -1413,9 +1412,9 @@
      "translation": "The white dress or the white shirt?",
      "answer": "pick",
      "options": [
-      "Una nosi novu haljinu.",
-      "Crvena boja ti stoji.",
-      "Bela haljina ili bela košulja?"
+      "Bela haljina ili bela košulja?",
+      "Moja jakna je siva.",
+      "Crveni kaput je lep."
      ]
     },
     {
@@ -1466,9 +1465,9 @@
      "translation": "Ana has a new jacket.",
      "answer": "pick",
      "options": [
-      "Ana ima novu jaknu.",
-      "Haljina je nova?",
-      "Moja omiljena boja je plava."
+      "Može karticom?",
+      "Imate li bele cipele?",
+      "Ana ima novu jaknu."
      ]
     },
     {
@@ -1489,8 +1488,8 @@
       "I'm wearing a black jacket."
      ],
      "distractors": [
-      "doesn't",
-      "the"
+      "i'll",
+      "here"
      ]
     },
     {
@@ -1533,9 +1532,9 @@
      "translation": "The green T-shirt or the grey one?",
      "answer": "pick",
      "options": [
+      "Beli ili crni?",
       "Zelena majica ili siva?",
-      "Imate li patike?",
-      "Uzeću crvenu haljinu."
+      "Imate li manji broj?"
      ]
     }
    ]
@@ -1579,8 +1578,8 @@
       "Where are my sandals?"
      ],
      "distractors": [
-      "the",
-      "jeans"
+      "thanks",
+      "clothes"
      ]
     },
     {
@@ -1607,8 +1606,8 @@
       "The white blouse looks great on you."
      ],
      "distractors": [
-      "have",
-      "blue"
+      "really",
+      "course"
      ]
     },
     {
@@ -1705,8 +1704,8 @@
       "I'm looking for a light blue shirt."
      ],
      "distractors": [
-      "bigger",
-      "nice"
+      "suits",
+      "not"
      ]
     },
     {
@@ -1732,8 +1731,8 @@
       "Una is wearing a colourful dress."
      ],
      "distractors": [
-      "size",
-      "bigger"
+      "know",
+      "coat"
      ]
     },
     {
@@ -1862,16 +1861,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Koja boja ti se sviđa?",
+     "type": "listen",
+     "text": "Koja boja ti se sviđa?",
      "translation": "Which colour do you like?",
-     "options": [
-      "Crna.",
-      "Crni.",
-      "Crnu je boja."
-     ],
-     "correct": 0
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1923,9 +1916,9 @@
      "translation": "A coat or a jacket?",
      "answer": "pick",
      "options": [
-      "Kaput ili jakna?",
-      "Imate li manji broj?",
-      "Ovaj broj je mali."
+      "Može karticom?",
+      "Sviđa mi se ova košulja.",
+      "Kaput ili jakna?"
      ]
     },
     {
@@ -2043,27 +2036,29 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Where is Una?",
-    "optionsLang": "en",
+    "question": "*Gde je Una?*",
+    "optionsLang": "sr",
     "options": [
-     "At the restaurant",
-     "At the bakery next door",
-     "In the park with Tara"
+     "U restoranu",
+     "U pekari",
+     "U parku"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Una: *Gde si? Ja sam u restoranu.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Where is the restaurant?",
-    "optionsLang": "en",
+    "question": "*Gde je restoran?*",
+    "optionsLang": "sr",
     "options": [
-     "On the corner",
-     "Next to the bank",
-     "Opposite the park"
+     "Pored banke",
+     "Na uglu",
+     "Preko puta parka"
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Una: *Na semaforu skreni levo. Restoran je preko puta parka.*"
    },
    {
     "id": "e4",
@@ -2082,28 +2077,23 @@
     "id": "e5",
     "reviewed": true,
     "type": "choice",
-    "question": "How does Alberto get there?",
-    "optionsLang": "en",
+    "question": "*Kako Alberto ide do restorana?*",
+    "optionsLang": "sr",
     "options": [
-     "By taxi",
-     "On foot",
-     "By tram"
+     "Peške",
+     "Taksijem",
+     "Autobusom"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Una: *Nije daleko, pet minuta peške.*"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Sviđa mi se tvoja nova jakna!",
-    "translation": "I like your new jacket!",
-    "options": [
-     "Sviđa ti se.",
-     "Hvala, ljubavi!",
-     "Nova je jakna."
-    ],
-    "correct": 1
+    "type": "listen",
+    "text": "Hvala, ljubavi!",
+    "translation": "Thanks, love!",
+    "answer": "type"
    }
   ]
  }

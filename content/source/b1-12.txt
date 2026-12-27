@@ -92,11 +92,11 @@ luka: Sleteli ste? Čekam vas ispred izlaza! = Have you landed? I'm waiting for 
 you: Sleteli smo, ali naš kofer nije stigao. Mislim da su nam ga izgubili! = We've landed, but our suitcase hasn't arrived. I think they've lost it!
 luka: Ne brini, biće sve u redu. Mama vas čeka sa ručkom! = Don't worry, it'll be fine. Mum's waiting for you with lunch!
 
-qe: How many suitcases do they check in? -> One | Two | None
-qe: How late is the flight? -> About an hour | Two hours | It's cancelled
-qe: Who's waiting at arrivals? -> Luka | Alberto's mum | Jelena
-say sluzbenica: Prozor ili prolaz? = Window or aisle? -> Prozor, molim Vas. | Prozor, molim te. | Pola kile, molim.
-say luka: Gde ste? = Where are you? -> Sleteli smo, čekamo kofer. | Sleteo sam kofer, čekamo. | U subotu, i treba mi pomoć!
+qs: Koliko kofera imaju? -> Jedan | Dva | Tri @2
+qs: Koliko kasni let? -> Oko sat vremena | Dva sata | Pet minuta @5
+qs: Ko ih čeka ispred izlaza? -> Luka | Mama | Jelena @7
+s tiles: Prozor, molim Vas. = Window, please!
+s listen: Sleteli smo, čekamo kofer. = We've landed, we're waiting for the suitcase.
 match: let = flight; avion = plane; izlaz = gate; prolaz = aisle; ukrcavanje = boarding
 
 ## lesson Check-in [parts]
@@ -189,7 +189,7 @@ roleplay: Your turn: check in and land
 + Sleteli smo, izlazimo za pet minuta. -> end
 - Poleće za pet minuta. :: You've landed: *Sleteli smo*.
 
-say luka: Kako je bio let? = How was the flight? -> Dobro, samo je malo kasnio. | Dobro, samo je malo otkazan. | U gužvi smo, kasnimo malo.
+s tiles: Dobro, samo je malo kasnio. = Good, it was just a bit late.
 s type: Naš let je otkazan. = Our flight's been cancelled.
 s tiles: Ukrcavanje počinje za deset minuta. = Boarding starts in ten minutes.
 s listen: Imamo kašnjenje zbog kiše. = We've got a delay because of the rain.

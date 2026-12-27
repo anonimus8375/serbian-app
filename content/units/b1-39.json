@@ -298,68 +298,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who did Una lend the drill to?",
-     "optionsLang": "en",
+     "question": "*Kome je Una pozajmila bušilicu?*",
+     "optionsLang": "sr",
      "options": [
-      "Ana",
-      "Marko",
-      "Miloš"
+      "Marku",
+      "Milošu",
+      "Ani"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Una: *Ja sam je dala Ani. Pozajmila sam joj je u nedelju.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why did Miloš give the drill to Vesna?",
-     "optionsLang": "en",
+     "question": "*Zašto je Miloš dao bušilicu Vesni?*",
+     "optionsLang": "sr",
      "options": [
-      "He was moving to a new flat",
-      "She said she needed it",
-      "Marko told him to do it"
+      "Marko mu je tako rekao",
+      "Bila mu je teška",
+      "Rekla je da joj treba"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Miloš: *Nije, dao sam je Vesni. Rekla je da joj treba!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Where's the drill now?",
-     "optionsLang": "en",
+     "question": "*Gde je bušilica sad?*",
+     "optionsLang": "sr",
      "options": [
-      "Nobody knows, it's lost",
-      "In a box at Una's",
-      "On the shelf at Vesna's"
+      "Kod Vesne",
+      "U kutiji kod Une",
+      "Kod Miloša"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *A Vesna mi ju je dala jutros. Tu je, u kutiji!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Gde je moja bušilica?",
-     "translation": "Where's my drill?",
-     "options": [
-      "Vratio sam ti je u subotu.",
-      "Vratio sam je ti u subotu.",
-      "Divna, ali malo tvrdoglava."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I gave it back to you on Saturday.",
+     "accepted": [
+      "Vratio sam ti je u subotu."
      ],
-     "correct": 0
+     "distractors": [
+      "mog",
+      "utakmicu"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Je l' ti Una dala kutiju?",
-     "translation": "Did Una give you the box?",
-     "options": [
-      "Da, dala je mi ju.",
-      "Samo Anu i Marka.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Yes, she gave it to me.",
+     "accepted": [
       "Da, dala mi ju je."
      ],
-     "correct": 2
+     "distractors": [
+      "što",
+      "peškira"
+     ]
     },
     {
      "id": "e7",
@@ -444,8 +447,8 @@
      "answer": "pick",
      "options": [
       "Danas mi se spava.",
-      "Dao sam mu ga.",
-      "Muzika mi se svidela."
+      "Muzika mi se svidela.",
+      "Pokazala mi ga je."
      ]
     },
     {
@@ -468,8 +471,8 @@
       "Word order is hard."
      ],
      "distractors": [
-      "got",
-      "he"
+      "me",
+      "film"
      ]
     },
     {
@@ -569,9 +572,9 @@
      "translation": "I sent it to you yesterday.",
      "answer": "pick",
      "options": [
-      "Ko mi je uzeo ključeve?",
+      "Una mi je objasnila redosled.",
       "Poslao sam vam ga juče.",
-      "Film mi se svideo."
+      "Ko mi je uzeo ključeve?"
      ]
     },
     {
@@ -594,8 +597,8 @@
       "I want to buy it for you."
      ],
      "distractors": [
-      "like",
-      "music"
+      "anything",
+      "can't"
      ]
     },
     {
@@ -693,9 +696,9 @@
      "translation": "Ana gave it to me as a present.",
      "answer": "pick",
      "options": [
+      "Juče sam ga video.",
       "Ana mi ga je poklonila.",
-      "Pismo je na stolu, poslala ga je Duda.",
-      "Una mi je objasnila redosled."
+      "Čini mi se da spava."
      ]
     },
     {
@@ -718,8 +721,8 @@
       "Nenad explained it to us."
      ],
      "distractors": [
-      "music",
-      "flat"
+      "ana",
+      "what's"
      ]
     },
     {
@@ -825,9 +828,9 @@
      "translation": "I liked the music.",
      "answer": "pick",
      "options": [
+      "Ne znam te reči.",
       "Muzika mi se svidela.",
-      "Dao sam mu ga.",
-      "Vratiću ti ga."
+      "Pas je nestao, svi ga traže."
      ]
     },
     {
@@ -850,8 +853,8 @@
       "I really liked the beach."
      ],
      "distractors": [
-      "nenad",
-      "come"
+      "asleep",
+      "my"
      ]
     },
     {
@@ -948,9 +951,9 @@
      "translation": "Did you give it back to him?",
      "answer": "pick",
      "options": [
-      "Da li si mi ga poslao?",
       "Jesi li mu ga vratio?",
-      "Ko mi je uzeo ključeve?"
+      "Una mi ju je dala.",
+      "Da li si mi ga poslao?"
      ]
     },
     {
@@ -973,8 +976,8 @@
       "Will you give it to me?"
      ],
      "distractors": [
-      "phone's",
-      "present"
+      "in",
+      "showed"
      ]
     },
     {
@@ -1072,9 +1075,9 @@
      "translation": "I'd tell you.",
      "answer": "pick",
      "options": [
-      "Pošalji mi ga.",
+      "Redosled reči je težak.",
       "Rekao bih ti.",
-      "Zaboravio sam sve reči!"
+      "Pozajmio mi je auto."
      ]
     },
     {
@@ -1097,8 +1100,8 @@
       "She gave it back to me yesterday."
      ],
      "distractors": [
-      "vesna",
-      "liked"
+      "us",
+      "drill"
      ]
     },
     {
@@ -1173,9 +1176,9 @@
      "translation": "Without a drill I can't do anything.",
      "answer": "pick",
      "options": [
-      "Svidelo mi se.",
-      "Pismo je na stolu, poslala ga je Duda.",
-      "Bez bušilice ne mogu ništa."
+      "Bez bušilice ne mogu ništa.",
+      "Da li ti se sviđa?",
+      "Marko mi ju je pozajmio."
      ]
     },
     {
@@ -1194,9 +1197,9 @@
      "translation": "Who's taken my keys?",
      "answer": "pick",
      "options": [
-      "Pokazala mi ga je.",
-      "Dao sam mu ga.",
-      "Ko mi je uzeo ključeve?"
+      "Telefon mi je nestao!",
+      "Ko mi je uzeo ključeve?",
+      "Sutra ću ti ga dati."
      ]
     },
     {
@@ -1215,9 +1218,9 @@
      "translation": "Ana lent me an umbrella.",
      "answer": "pick",
      "options": [
-      "Hoću da ti ga kupim.",
-      "Ana mi je pozajmila kišobran.",
-      "Vratila mi ga je juče."
+      "Ana mi ga je poklonila.",
+      "Pas je nestao, svi ga traže.",
+      "Ana mi je pozajmila kišobran."
      ]
     },
     {
@@ -1236,9 +1239,9 @@
      "translation": "I've forgotten all the words!",
      "answer": "pick",
      "options": [
-      "Video sam ga juče.",
+      "Dala mi ga je.",
       "Zaboravio sam sve reči!",
-      "Poslao sam vam ga juče."
+      "Svidelo mi se."
      ]
     },
     {
@@ -1257,9 +1260,9 @@
      "translation": "Una explained the order to me.",
      "answer": "pick",
      "options": [
-      "Zaboravio sam sve reči!",
+      "Ko mi je uzeo ključeve?",
       "Una mi je objasnila redosled.",
-      "Zamolio sam ga da dođe ranije."
+      "Nenad nam ga je objasnio."
      ]
     },
     {
@@ -1278,9 +1281,9 @@
      "translation": "I asked him to come earlier.",
      "answer": "pick",
      "options": [
-      "Bez bušilice ne mogu ništa.",
-      "Zamolio sam ga da dođe ranije.",
-      "Dao sam mu ga."
+      "Sve je u kutiji.",
+      "Pokazala mi ga je.",
+      "Zamolio sam ga da dođe ranije."
      ]
     },
     {
@@ -1299,9 +1302,9 @@
      "translation": "Una gave it to me.",
      "answer": "pick",
      "options": [
-      "Dala mi ga je.",
       "Una mi ju je dala.",
-      "Video sam ga juče."
+      "Poslao sam vam ga juče.",
+      "Danas mi se spava."
      ]
     },
     {
@@ -1355,8 +1358,8 @@
       "She held out her hand to me."
      ],
      "distractors": [
-      "don't",
-      "letter's"
+      "disappeared",
+      "today"
      ]
     },
     {
@@ -1382,8 +1385,8 @@
       "Everybody jumped in to help."
      ],
      "distractors": [
-      "showed",
-      "got"
+      "nenad",
+      "lent"
      ]
     },
     {
@@ -1529,9 +1532,9 @@
      "translation": "Who are you writing to?",
      "answer": "pick",
      "options": [
-      "Ko mi je uzeo ključeve?",
-      "Kome pišeš?",
-      "Bez bušilice ne mogu ništa."
+      "Ana mi ga je poklonila.",
+      "Pokazala mi ga je.",
+      "Kome pišeš?"
      ]
     },
     {
@@ -1550,8 +1553,8 @@
      "translation": "The dog's disappeared, everyone's looking for him.",
      "answer": "pick",
      "options": [
-      "Una mi je objasnila redosled.",
-      "Redosled reči je težak.",
+      "Ana mi je pozajmila kišobran.",
+      "Doneo sam ti ga.",
       "Pas je nestao, svi ga traže."
      ]
     },
@@ -1571,9 +1574,9 @@
      "translation": "What's in the box?",
      "answer": "pick",
      "options": [
-      "Dao sam mu ga.",
-      "Hoćeš li mi ga dati?",
-      "Šta je u kutiji?"
+      "Šta je u kutiji?",
+      "Kome si ga poklonio?",
+      "Video sam ga juče."
      ]
     },
     {
@@ -1592,9 +1595,9 @@
      "translation": "The letter's on the table, Duda sent it.",
      "answer": "pick",
      "options": [
-      "Pismo je na stolu, poslala ga je Duda.",
       "On mi ga je dao.",
-      "Una mi ju je dala."
+      "Svidelo mi se.",
+      "Pismo je na stolu, poslala ga je Duda."
      ]
     },
     {

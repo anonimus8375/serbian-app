@@ -97,6 +97,10 @@
   "biber": {
    "en": "pepper (spice)",
    "vocab": "biber"
+  },
+  "rakiju": {
+   "en": "rakija (as object)",
+   "vocab": "rakija"
   }
  },
  "glossaryEn": {
@@ -292,55 +296,56 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What do they drink first?",
-     "optionsLang": "en",
+     "question": "*Šta piju prvo?*",
+     "optionsLang": "sr",
      "options": [
-      "Wine",
-      "Rakija",
-      "Juice"
+      "Rakiju",
+      "Sok",
+      "Vino"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Teča Zoran: *Prvo rakija! Živeli!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto say about Mira?",
+     "question": "*Odlično kuvate!* What does Alberto tell Mira?",
      "optionsLang": "en",
      "options": [
-      "She's very funny",
+      "She must sit down",
       "She's a great cook",
-      "She's a bit tired"
+      "She has a nice home"
      ],
      "correct": 1
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "mira",
-     "line": "Uzmite još!",
-     "translation": "Have some more!",
-     "options": [
-      "Samo malo, hvala.",
-      "Još je.",
-      "Uzmite još."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Just a little, thanks.",
+     "accepted": [
+      "Samo malo, hvala."
      ],
-     "correct": 0
+     "distractors": [
+      "film",
+      "nedelja"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "mira",
-     "line": "Ma, samo malo!",
-     "translation": "Oh, just a little!",
-     "options": [
-      "Malo je.",
-      "Stvarno više ne možeš.",
-      "Stvarno više ne mogu!"
+     "type": "fill",
+     "text": "Stvarno više ne ___!",
+     "translation": "I really can't eat any more!",
+     "accepted": [
+      "mogu"
      ],
-     "correct": 2
+     "options": [
+      "mogu",
+      "možeš"
+     ]
     },
     {
      "id": "e6",
@@ -421,9 +426,9 @@
      "translation": "Try the sarma!",
      "answer": "pick",
      "options": [
-      "Hvala, stvarno sam sit.",
+      "Daj mi čašu, molim te.",
       "Probajte sarmu!",
-      "Probajte, ukusno je!"
+      "Pečenje je jako ukusno."
      ]
     },
     {
@@ -461,8 +466,8 @@
       "Have some roast too."
      ],
      "distractors": [
-      "and",
-      "thanks"
+      "plate",
+      "bread"
      ]
     },
     {
@@ -545,9 +550,9 @@
      "translation": "Yes, please, it's tasty!",
      "answer": "pick",
      "options": [
-      "Može, ukusno je!",
-      "Nemam viljušku.",
-      "Kašika je za supu."
+      "Dosta mi je, hvala.",
+      "Izvolite, salveta i kašika.",
+      "Može, ukusno je!"
      ]
     },
     {
@@ -584,8 +589,8 @@
       "Roast? Just a little, thanks."
      ],
      "distractors": [
-      "cheers",
-      "uncle"
+      "thank",
+      "it's"
      ]
     },
     {
@@ -670,7 +675,7 @@
      "options": [
       "Dosta mi je, hvala.",
       "Sarma je odlična!",
-      "Odlično kuvate."
+      "Salveta je na stolu."
      ]
     },
     {
@@ -707,8 +712,8 @@
       "That's enough, please!"
      ],
      "distractors": [
-      "great",
-      "afterwards"
+      "sarma",
+      "glass"
      ]
     },
     {
@@ -792,8 +797,8 @@
      "answer": "pick",
      "options": [
       "Baš je ukusno!",
-      "Dosta mi je, hvala.",
-      "Imate li čašu za vodu?"
+      "Na zdravlje!",
+      "Probajte, ukusno je!"
      ]
     },
     {
@@ -816,8 +821,8 @@
       "The roast is really tasty."
      ],
      "distractors": [
-      "knife",
-      "give"
+      "and",
+      "lunch"
      ]
     },
     {
@@ -916,9 +921,9 @@
      "translation": "First rakija, then lunch!",
      "answer": "pick",
      "options": [
-      "Kolač je za posle.",
-      "Može, ukusno je!",
-      "Prvo rakija, pa ručak!"
+      "Prvo rakija, pa ručak!",
+      "Uzmite i pečenje.",
+      "Može još malo?"
      ]
     },
     {
@@ -941,8 +946,8 @@
       "Is rakija strong? It is!"
      ],
      "distractors": [
-      "the",
-      "that's"
+      "una",
+      "you"
      ]
     },
     {
@@ -1040,9 +1045,9 @@
      "translation": "Where's the pepper?",
      "answer": "pick",
      "options": [
-      "Viljuška je na stolu.",
-      "Gde je biber?",
-      "Rakija? Samo malo, jaka je."
+      "Živeli!",
+      "Može još malo?",
+      "Gde je biber?"
      ]
     },
     {
@@ -1080,8 +1085,8 @@
       "I don't have a fork."
      ],
      "distractors": [
-      "great",
-      "cook"
+      "do",
+      "roast"
      ]
     },
     {
@@ -1154,9 +1159,9 @@
      "translation": "The pepper, please.",
      "answer": "pick",
      "options": [
-      "Biber, molim te.",
-      "Pečenje je jako ukusno.",
-      "Dosta, molim Vas!"
+      "Prvo rakija, pa ručak!",
+      "Hvala, sit sam.",
+      "Biber, molim te."
      ]
     },
     {
@@ -1175,9 +1180,9 @@
      "translation": "This is my glass.",
      "answer": "pick",
      "options": [
-      "Ovo je moja čaša.",
       "Probajte, ukusno je!",
-      "Na zdravlje!"
+      "Ovo je moja čaša.",
+      "Una je sita, a ja sam sit."
      ]
     },
     {
@@ -1196,9 +1201,9 @@
      "translation": "Do you have a spoon?",
      "answer": "pick",
      "options": [
-      "Nož je za meso.",
-      "Na zdravlje!",
-      "Imate li kašiku?"
+      "Imate li kašiku?",
+      "Viljuška je na stolu.",
+      "Dodajte mi hleb, molim Vas."
      ]
     },
     {
@@ -1217,9 +1222,9 @@
      "translation": "The knife is for the meat.",
      "answer": "pick",
      "options": [
-      "Dosta, molim Vas!",
       "Nož je za meso.",
-      "Na zdravlje, teča!"
+      "Ne, hvala, dosta mi je.",
+      "Imate li čašu za vodu?"
      ]
     },
     {
@@ -1238,9 +1243,9 @@
      "translation": "Do you have a glass for water?",
      "answer": "pick",
      "options": [
-      "Dodajte mi hleb, molim Vas.",
-      "Hvala, odlično kuvate!",
-      "Imate li čašu za vodu?"
+      "Ne, hvala, dosta mi je.",
+      "Imate li čašu za vodu?",
+      "Uzmite još malo."
      ]
     }
    ]
@@ -1267,9 +1272,9 @@
      "translation": "Where's the napkin?",
      "answer": "pick",
      "options": [
-      "Kolač je za posle.",
+      "Baš je ukusno!",
       "Gde je salveta?",
-      "Nemam viljušku."
+      "Domaća kafa je jaka."
      ]
     },
     {
@@ -1288,9 +1293,9 @@
      "translation": "Give me a spoon, please.",
      "answer": "pick",
      "options": [
-      "Dodaj mi tanjir, molim te.",
-      "Daj mi kašiku, molim te.",
-      "Na zdravlje, teča!"
+      "Dosta, molim Vas!",
+      "Prvo rakija, pa ručak!",
+      "Daj mi kašiku, molim te."
      ]
     },
     {
@@ -1310,8 +1315,8 @@
      "answer": "pick",
      "options": [
       "Kašika ili viljuška?",
-      "Ovo je moja čaša.",
-      "Una je sita, a ja sam sit."
+      "Imate li viljušku?",
+      "Živeli!"
      ]
     }
    ]
@@ -1434,16 +1439,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hoćeš još?",
-     "translation": "Do you want more?",
-     "options": [
-      "Supa je.",
-      "Ne, hvala, dosta mi je.",
-      "Ne, hvala, dosta ti je."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Ne, hvala, dosta mi je.",
+     "translation": "No, thanks, I've had enough.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1496,9 +1495,9 @@
      "translation": "The spoon is for the soup.",
      "answer": "pick",
      "options": [
-      "Kašika je za supu.",
-      "Dodaj mi čašu.",
-      "Dodajte mi hleb, molim Vas."
+      "Gde je so?",
+      "Može, ukusno je!",
+      "Kašika je za supu."
      ]
     },
     {
@@ -1517,9 +1516,9 @@
      "translation": "A glass? Here you are.",
      "answer": "pick",
      "options": [
-      "Čaša? Izvolite.",
-      "Izvolite, salveta i kašika.",
-      "Domaća kafa je jaka."
+      "Dodaj mi so, molim te.",
+      "Probajte pečenje.",
+      "Čaša? Izvolite."
      ]
     },
     {
@@ -1532,8 +1531,8 @@
       "The napkin is on the table."
      ],
      "distractors": [
-      "fine",
-      "can't"
+      "try",
+      "lunch"
      ]
     }
    ]

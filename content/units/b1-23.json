@@ -114,6 +114,10 @@
    "en": "thin (feminine)",
    "vocab": "mrsav"
   },
+  "kakve": {
+   "en": "what kind of, what … like (plural)",
+   "vocab": "kakav"
+  },
   "stas": {
    "en": "build, figure",
    "vocab": "stas"
@@ -427,68 +431,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the girl's hair like?",
-     "optionsLang": "en",
+     "question": "*Kakva joj je kosa?*",
+     "optionsLang": "sr",
      "options": [
-      "Long, curly and dark",
-      "She's bald",
-      "Short and blonde"
+      "Kratka i crna",
+      "Kratka i plava",
+      "Duga i kovrdžava"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Visoka je, vitka, ima dugu kovrdžavu kosu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What colour are her eyes?",
-     "optionsLang": "en",
+     "question": "*Kakve su joj oči?*",
+     "optionsLang": "sr",
      "options": [
-      "Green, he thinks",
-      "Brown, like Tara's",
-      "Blue, he's sure"
+      "Zelene",
+      "Plave",
+      "Velike i lepe"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Crnu. I ima zelene oči, mislim.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Una do at the end?",
-     "optionsLang": "en",
+     "question": "*Kome će Una odmah sve reći?*",
+     "optionsLang": "sr",
      "options": [
-      "She goes to the café",
-      "She calls her mum",
-      "She calls Tara"
+      "Mami",
+      "Jeleni",
+      "Tari"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Una: *Odmah zovem mamu!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kako izgleda?",
-     "translation": "What does she look like?",
-     "options": [
-      "Visoka je i ima dugu kosu.",
-      "Visoka je i ima duga kosa.",
-      "Sleteli smo, čekamo kofer."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She's tall and has long hair.",
+     "accepted": [
+      "Visoka je i ima dugu kosu."
      ],
-     "correct": 0
+     "distractors": [
+      "crvena",
+      "oko"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Na koga liči?",
-     "translation": "Who does she look like?",
-     "options": [
-      "Kod Nenada, naravno!",
-      "Liči na neka glumica.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She looks like some actress.",
+     "accepted": [
       "Liči na neku glumicu."
      ],
-     "correct": 2
+     "distractors": [
+      "nego",
+      "smešno"
+     ]
     },
     {
      "id": "e7",
@@ -571,8 +578,8 @@
      "translation": "Nenad's got a moustache.",
      "answer": "pick",
      "options": [
-      "Ima oko dvadeset godina.",
-      "Ima tetovažu.",
+      "Izgleda umorno.",
+      "Liči na jednog glumca iz Italije.",
       "Nenad ima brkove."
      ]
     },
@@ -612,8 +619,8 @@
       "Marko's got a beard."
      ],
      "distractors": [
-      "that",
-      "doesn't"
+      "doesn't",
+      "what"
      ]
     },
     {
@@ -697,9 +704,9 @@
      "translation": "Tara is tall and thin.",
      "answer": "pick",
      "options": [
-      "Izgleda umorno.",
       "Tara je visoka i mršava.",
-      "Liči na neku glumicu."
+      "Liči na jednog glumca iz Italije.",
+      "Visoka je i vitka."
      ]
     },
     {
@@ -738,8 +745,8 @@
       "Her hair's curly."
      ],
      "distractors": [
-      "she",
-      "very"
+      "casually",
+      "woman"
      ]
     },
     {
@@ -824,7 +831,7 @@
      "answer": "pick",
      "options": [
       "Liči na neku glumicu.",
-      "Ona je poznata glumica.",
+      "Brada mu stoji dobro.",
       "Uvek je elegantna."
      ]
     },
@@ -848,8 +855,8 @@
       "He's dressed casually."
      ],
      "distractors": [
-      "alike",
-      "well"
+      "elegant",
+      "jacket"
      ]
     },
     {
@@ -948,7 +955,7 @@
      "answer": "pick",
      "options": [
       "Visok je i mršav.",
-      "Na koga ličiš, na mamu ili na tatu?",
+      "Izgleda umorno.",
       "Izgleda mlađe nego što jeste."
      ]
     },
@@ -972,8 +979,8 @@
       "How old is he?"
      ],
      "distractors": [
-      "got",
-      "see"
+      "think",
+      "you"
      ]
     },
     {
@@ -1071,8 +1078,8 @@
      "translation": "Who do you look like, your mum or your dad?",
      "answer": "pick",
      "options": [
-      "Ne vidim mu lice.",
-      "Lice joj je lepo.",
+      "Marko i Stefan liče kao braća.",
+      "Kosa joj je kovrdžava.",
       "Na koga ličiš, na mamu ili na tatu?"
      ]
     },
@@ -1096,8 +1103,8 @@
       "Everyone says I look like my dad."
      ],
      "distractors": [
-      "jacket",
-      "tara"
+      "nobody",
+      "long"
      ]
     },
     {
@@ -1196,8 +1203,8 @@
      "answer": "pick",
      "options": [
       "Ima tetovažu na ruci.",
-      "Obučen je sportski.",
-      "Lepo je obučena."
+      "Tara liči na Nenada.",
+      "Brada mu stoji dobro."
      ]
     },
     {
@@ -1220,8 +1227,8 @@
       "He was wearing a black jacket and a hat."
      ],
      "distractors": [
-      "marko's",
-      "nicely"
+      "i've",
+      "familiar"
      ]
     },
     {
@@ -1296,9 +1303,9 @@
      "translation": "Marko's got a beard now.",
      "answer": "pick",
      "options": [
+      "Ima plave oči.",
       "Marko sad ima bradu.",
-      "Uzmi kapu, hladno je.",
-      "Kosa joj je kovrdžava."
+      "Lidija je uvek elegantna."
      ]
     },
     {
@@ -1317,9 +1324,9 @@
      "translation": "He's had a moustache for twenty years.",
      "answer": "pick",
      "options": [
-      "Lidija je uvek elegantna.",
-      "Lepo je obučena.",
-      "Brkove ima već dvadeset godina."
+      "Brkove ima već dvadeset godina.",
+      "Kako je izgledao taj čovek?",
+      "Nenad ima brkove."
      ]
     },
     {
@@ -1338,9 +1345,9 @@
      "translation": "Jelena's tall and slim.",
      "answer": "pick",
      "options": [
-      "Jelena je visoka i vitka.",
-      "Moja mama ima zelene oči.",
-      "Lice mi je poznato."
+      "Ima dugu kovrdžavu kosu.",
+      "Zelene oči su lepe.",
+      "Jelena je visoka i vitka."
      ]
     },
     {
@@ -1359,9 +1366,9 @@
      "translation": "Lidija's always elegant.",
      "answer": "pick",
      "options": [
-      "Visok čovek sa bradom.",
-      "Lidija je uvek elegantna.",
-      "Tara liči na Nenada."
+      "Liči na mamu.",
+      "Ne volim tetovaže.",
+      "Lidija je uvek elegantna."
      ]
     },
     {
@@ -1380,9 +1387,9 @@
      "translation": "I like dressing casually.",
      "answer": "pick",
      "options": [
-      "Izgleda mlađe nego što jeste.",
-      "Volim da se oblačim sportski.",
-      "Kako je izgledao taj čovek?"
+      "Ima bradu i brkove.",
+      "Nenad je uvek lepo obučen.",
+      "Volim da se oblačim sportski."
      ]
     },
     {
@@ -1410,8 +1417,8 @@
      "answer": "pick",
      "options": [
       "Ona je poznata glumica.",
-      "Nosio je kapu i naočare.",
-      "Na koga ličiš, na mamu ili na tatu?"
+      "Visok je i mršav.",
+      "Deca liče na mamu."
      ]
     },
     {
@@ -1430,9 +1437,9 @@
      "translation": "The actress is tall and pretty.",
      "answer": "pick",
      "options": [
-      "Moj tata je ćelav, a ja nisam!",
+      "Glumica je visoka i lepa.",
       "Izgleda mlađe nego što jeste.",
-      "Glumica je visoka i lepa."
+      "Moja mama ima zelene oči."
      ]
     },
     {
@@ -1451,9 +1458,9 @@
      "translation": "Who's the one with the beard?",
      "answer": "pick",
      "options": [
-      "Una liči na mamu.",
       "Ko je onaj sa bradom?",
-      "Ima dugu kosu."
+      "Una liči na mamu.",
+      "Brada mu ne stoji."
      ]
     },
     {
@@ -1472,9 +1479,9 @@
      "translation": "He was wearing a hat and glasses.",
      "answer": "pick",
      "options": [
-      "Izgleda mlađe nego što jeste.",
-      "Una liči na mamu.",
-      "Nosio je kapu i naočare."
+      "Lidija je uvek elegantna.",
+      "Nosio je kapu i naočare.",
+      "Ima oko četrdeset, mislim."
      ]
     },
     {
@@ -1493,9 +1500,9 @@
      "translation": "That face looks familiar.",
      "answer": "pick",
      "options": [
-      "Nosi farmerke i patike.",
+      "Ima plave oči.",
       "Lice mi je poznato.",
-      "Brada mu stoji dobro."
+      "Niko! Samo sam te video u kafiću."
      ]
     },
     {
@@ -1522,9 +1529,9 @@
      "translation": "He's got two tattoos on his arm.",
      "answer": "pick",
      "options": [
-      "Bila je niska žena, imala je kratku kosu.",
       "Ima dve tetovaže na ruci.",
-      "Nosio je kapu i naočare."
+      "Ima oko dvadeset godina.",
+      "Nosio je crnu jaknu i kapu."
      ]
     },
     {
@@ -1543,9 +1550,9 @@
      "translation": "She's very famous.",
      "answer": "pick",
      "options": [
-      "Obučen je sportski.",
-      "Svi kažu da ličim na tatu.",
-      "Ona je jako poznata."
+      "Nosi farmerke i patike.",
+      "Ona je jako poznata.",
+      "Ima oko trideset godina."
      ]
     },
     {
@@ -1564,9 +1571,9 @@
      "translation": "The kids look like their mum.",
      "answer": "pick",
      "options": [
-      "Na koga ličiš, na mamu ili na tatu?",
-      "Obučen je sportski.",
-      "Deca liče na mamu."
+      "Lepo je obučena.",
+      "Deca liče na mamu.",
+      "Liči na neku glumicu."
      ]
     },
     {
@@ -1586,8 +1593,8 @@
      "answer": "pick",
      "options": [
       "Imam smeđe oči kao tata.",
-      "Ima bradu i brkove.",
-      "Ima tetovažu."
+      "Ana ima plavu kosu i plave oči.",
+      "Marko i Stefan liče kao braća."
      ]
     },
     {
@@ -1596,6 +1603,30 @@
      "type": "listen",
      "text": "Moja mama ima zelene oči.",
      "translation": "My mum has green eyes.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Šta je nosio?",
+     "translation": "What was he wearing?",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Kako je izgledao?",
+     "translation": "What did he look like?",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Ima poznato lice.",
+     "translation": "He's got a familiar face.",
      "answer": "type"
     }
    ]
@@ -1647,8 +1678,8 @@
       "She has a nice figure."
      ],
      "distractors": [
-      "for",
-      "tired"
+      "tattoos",
+      "kids"
      ]
     },
     {
@@ -1674,8 +1705,8 @@
       "My grandma is very tiny."
      ],
      "distractors": [
-      "kids",
-      "casually"
+      "street",
+      "you"
      ]
     },
     {
@@ -1701,8 +1732,8 @@
       "The neighbour is tall and muscular."
      ],
      "distractors": [
-      "tara",
-      "can't"
+      "think",
+      "marko"
      ]
     },
     {
@@ -1833,8 +1864,8 @@
       "I've got my first wrinkles!"
      ],
      "distractors": [
-      "who's",
-      "younger"
+      "you",
+      "arm"
      ]
     },
     {
@@ -1860,8 +1891,8 @@
       "I have a mole on my back."
      ],
      "distractors": [
-      "i'll",
-      "street"
+      "who's",
+      "wears"
      ]
     },
     {
@@ -1887,8 +1918,8 @@
       "I like your fringe."
      ],
      "distractors": [
-      "it's",
-      "dad"
+      "in",
+      "the"
      ]
     },
     {
@@ -2019,8 +2050,8 @@
       "I'm not wearing make-up today."
      ],
      "distractors": [
-      "uncle",
-      "dressing"
+      "for",
+      "slim"
      ]
     },
     {
@@ -2046,8 +2077,8 @@
       "Red lipstick looks great on you."
      ],
      "distractors": [
-      "face",
-      "brothers"
+      "tattoos",
+      "actor"
      ]
     },
     {
@@ -2073,8 +2104,8 @@
       "I lost an earring."
      ],
      "distractors": [
-      "thirty",
-      "jeans"
+      "the",
+      "arm"
      ]
     },
     {
@@ -2201,8 +2232,8 @@
       "Tonight I'll dress up."
      ],
      "distractors": [
-      "dressing",
-      "on"
+      "afraid",
+      "i've"
      ]
     },
     {
@@ -2228,8 +2259,8 @@
       "I like your style."
      ],
      "distractors": [
-      "can't",
-      "italian"
+      "who's",
+      "arm"
      ]
     },
     {
@@ -2255,8 +2286,8 @@
       "Your grandpa is charming."
      ],
      "distractors": [
-      "eyes",
-      "that"
+      "trainers",
+      "nenad"
      ]
     },
     {
@@ -2411,16 +2442,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Ko vam je rekao?!",
-     "translation": "Who told you?!",
-     "options": [
-      "Niko! Samo sam te video u kafiću.",
-      "Niko! Samo si me video u kafiću.",
-      "Pravo, pa u prvu ulicu levo."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Niko! Samo sam te video u kafiću.",
+     "translation": "Nobody! I just saw you in the café.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -2473,9 +2498,9 @@
      "translation": "I don't like tattoos.",
      "answer": "pick",
      "options": [
-      "Lepo je obučena.",
       "Ne volim tetovaže.",
-      "Ima lepo lice i zelene oči."
+      "Imam smeđe oči kao tata.",
+      "Ima dugu kosu."
      ]
     },
     {
@@ -2494,9 +2519,9 @@
      "translation": "Her face is pretty.",
      "answer": "pick",
      "options": [
-      "Lice joj je lepo.",
-      "Brada mu stoji dobro.",
-      "Ima tetovažu na ruci."
+      "Ima plave oči.",
+      "Izgleda mlađe nego što jeste.",
+      "Lice joj je lepo."
      ]
     },
     {

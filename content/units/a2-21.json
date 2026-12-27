@@ -111,6 +111,14 @@
   "pomoći": {
    "en": "to help"
   },
+  "dolaze": {
+   "en": "(they) come",
+   "vocab": "dolaziti"
+  },
+  "kasne": {
+   "en": "(they) are late",
+   "vocab": "kasniti"
+  },
   "rođendanski": {
    "en": "birthday (adj)",
    "vocab": "rodjendanski"
@@ -346,55 +354,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did they buy Tara?",
-     "optionsLang": "en",
+     "question": "*Šta su kupili Tari?*",
+     "optionsLang": "sr",
      "options": [
-      "A ticket for the match",
-      "A scarf of her favourite team",
-      "A book about football"
+      "Knjigu",
+      "Kartu za utakmicu",
+      "Šal"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Već smo kupili kartu za utakmicu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Una ask Tara to tell their mum?",
-     "optionsLang": "en",
+     "question": "*Šta će Tara reći mami?*",
+     "optionsLang": "sr",
      "options": [
-      "That they'll be a little late",
-      "That they're coming at eight",
-      "That they aren't coming at all"
+      "Da kasne",
+      "Da dolaze u osam",
+      "Da ne dolaze"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *Reci mami da dolazimo u osam.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Hvala!",
-     "translation": "Thanks!",
-     "options": [
-      "Biće sunčano.",
-      "Sve najbolji!",
-      "Sve najbolje!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Sve najbolje!",
+     "translation": "All the best!",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Reci mami da dolazimo.",
-     "translation": "Tell Mum we're coming.",
-     "options": [
-      "Važi, reći ću mami.",
-      "Važi, reći ću mama.",
-      "Sparno je, biće oluja."
+     "type": "fill",
+     "text": "Važi, reći ću ___.",
+     "translation": "OK, I'll tell Mum.",
+     "accepted": [
+      "mami"
      ],
-     "correct": 0
+     "options": [
+      "mama",
+      "mami"
+     ]
     },
     {
      "id": "e6",
@@ -475,9 +479,9 @@
      "translation": "I gave the book to Dad.",
      "answer": "pick",
      "options": [
-      "Halo, mama?",
-      "Daj komšiji ključeve.",
-      "Dao sam knjigu tati."
+      "Poslaću ti mejl sutra.",
+      "Dao sam knjigu tati.",
+      "Kome pišeš?"
      ]
     },
     {
@@ -530,8 +534,8 @@
       "Show your sister the flat."
      ],
      "distractors": [
-      "best",
-      "told"
+      "birthday",
+      "i'll"
      ]
     },
     {
@@ -619,9 +623,9 @@
      "translation": "Give me the phone, please.",
      "answer": "pick",
      "options": [
-      "Nemoj da kažeš, iznenađenje je!",
       "Daj mi telefon, molim te.",
-      "Šta si poklonio tati?"
+      "Šta si poklonio tati?",
+      "Pošalji mi poruku."
      ]
     },
     {
@@ -644,8 +648,8 @@
       "What did you give Dad?"
      ],
      "distractors": [
-      "flat",
-      "friend"
+      "flowers",
+      "in"
      ]
     },
     {
@@ -743,9 +747,9 @@
      "translation": "I told Una everything.",
      "answer": "pick",
      "options": [
+      "Sve najbolje, Tara!",
       "Rekao sam Uni sve.",
-      "Možeš li da mi pomogneš?",
-      "Treba dati poklon prijatelju."
+      "Poslao sam bratu poruku."
      ]
     },
     {
@@ -768,8 +772,8 @@
       "What did you tell Marko?"
      ],
      "distractors": [
-      "flat",
-      "and"
+      "luka",
+      "brother"
      ]
     },
     {
@@ -802,9 +806,9 @@
      "translation": "Don't tell Mum!",
      "answer": "pick",
      "options": [
-      "Hoćeš li poslati poruku tati?",
       "Nemoj da kažeš mami!",
-      "Reći ću mami."
+      "Dao sam ključeve komšiji.",
+      "Imamo iznenađenje za tebe!"
      ]
     },
     {
@@ -887,9 +891,9 @@
      "translation": "Send me a message.",
      "answer": "pick",
      "options": [
-      "Halo? Ko je?",
-      "Pošalji mi poruku.",
-      "Pomozi mami u kuhinji."
+      "Pomozi mami!",
+      "Kupili smo hleb i mleko.",
+      "Pošalji mi poruku."
      ]
     },
     {
@@ -920,8 +924,8 @@
       "I sent Ana a present."
      ],
      "distractors": [
-      "tara",
-      "mum"
+      "match",
+      "marko"
      ]
     },
     {
@@ -1019,9 +1023,9 @@
      "translation": "Help Granny, please.",
      "answer": "pick",
      "options": [
-      "Mogu li da ti pomognem?",
-      "Imamo iznenađenje za tebe!",
-      "Pomozi babi, molim te."
+      "Pomozi babi, molim te.",
+      "Hoćeš da mi pomogneš u kuhinji?",
+      "Una je dala Tari poklon."
      ]
     },
     {
@@ -1044,8 +1048,8 @@
       "I helped Una in the kitchen."
      ],
      "distractors": [
-      "glass",
-      "come"
+      "my",
+      "lidija"
      ]
     },
     {
@@ -1056,9 +1060,9 @@
      "translation": "Who helped you?",
      "answer": "pick",
      "options": [
-      "Poslaću poruku.",
+      "Treba pomoći babi.",
       "Ko ti je pomogao?",
-      "Kome si rekao?"
+      "Rekao sam Uni sve."
      ]
     },
     {
@@ -1163,8 +1167,8 @@
      "translation": "Congratulations!",
      "answer": "pick",
      "options": [
-      "Reci tati da kasnimo.",
-      "Poslaću Uni poruku.",
+      "Dao sam knjigu tati.",
+      "Dao sam Uni cveće.",
       "Čestitam!"
      ]
     },
@@ -1188,8 +1192,8 @@
       "What's your wish?"
      ],
      "distractors": [
-      "don't",
-      "flowers"
+      "who",
+      "surprise"
      ]
     },
     {
@@ -1268,9 +1272,9 @@
      "translation": "I told Dad not to drink.",
      "answer": "pick",
      "options": [
+      "Treba poslati poklon Luki.",
       "Rekla sam tati da ne pije.",
-      "Čestitam!",
-      "Šta si poklonio tati?"
+      "Poslaću mami poruku."
      ]
     },
     {
@@ -1289,9 +1293,9 @@
      "translation": "Hello? Who is it?",
      "answer": "pick",
      "options": [
-      "Poslao sam Ani poklon.",
-      "Halo? Ko je?",
-      "Treba poslati poklon Luki."
+      "Kupili smo hleb i mleko.",
+      "Treba pomoći babi.",
+      "Halo? Ko je?"
      ]
     },
     {
@@ -1310,9 +1314,9 @@
      "translation": "Do you want me to help you?",
      "answer": "pick",
      "options": [
-      "Kupili smo Tari kartu za utakmicu.",
-      "Ne mogu da pomognem danas.",
-      "Hoćeš da ti pomognem?"
+      "Rekla sam tati da ne pije.",
+      "Hoćeš da ti pomognem?",
+      "Pokaži mi kako."
      ]
     },
     {
@@ -1331,9 +1335,9 @@
      "translation": "Will you help me in the kitchen?",
      "answer": "pick",
      "options": [
+      "Mogu da ti pomognem sutra.",
       "Hoćeš da mi pomogneš u kuhinji?",
-      "Una je dala Tari poklon.",
-      "Halo? Ko je?"
+      "Šta da kupim mami za rođendan?"
      ]
     },
     {
@@ -1352,9 +1356,9 @@
      "translation": "We need to help Granny.",
      "answer": "pick",
      "options": [
-      "Imamo iznenađenje za tebe!",
       "Treba pomoći babi.",
-      "Poslaću mami poruku."
+      "Pomozi mami.",
+      "Poslao sam Luki poruku."
      ]
     },
     {
@@ -1381,9 +1385,9 @@
      "translation": "Will you send Dad a message?",
      "answer": "pick",
      "options": [
-      "Imamo iznenađenje za tebe!",
-      "Dao sam ključeve komšiji.",
-      "Hoćeš li poslati poruku tati?"
+      "Poklonio sam Lidiji šal.",
+      "Hoćeš li poslati poruku tati?",
+      "Ko ti je pomogao?"
      ]
     },
     {
@@ -1410,9 +1414,9 @@
      "translation": "We need to give our friend a present.",
      "answer": "pick",
      "options": [
-      "Reci tati da kasnimo.",
-      "Ko ti je pomogao?",
-      "Treba dati poklon prijatelju."
+      "Treba dati poklon prijatelju.",
+      "Pomozi mami u kuhinji.",
+      "Poslaću poruku."
      ]
     },
     {
@@ -1431,9 +1435,31 @@
      "translation": "We bought bread and milk.",
      "answer": "pick",
      "options": [
+      "Imamo iznenađenje za tebe!",
       "Kupili smo hleb i mleko.",
-      "Hoćeš da ti pomognem?",
-      "Imamo iznenađenje za tebe!"
+      "Poslaću mami poruku."
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Kome pišeš?",
+     "translation": "Who are you writing to?",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dao sam komšiji ključ.",
+     "accepted": [
+      "I gave the neighbour the key."
+     ],
+     "distractors": [
+      "drink",
+      "me"
      ]
     }
    ]
@@ -1477,8 +1503,8 @@
       "This is your birthday cake."
      ],
      "distractors": [
-      "we",
-      "i"
+      "lidija",
+      "it's"
      ]
     },
     {
@@ -1504,8 +1530,8 @@
       "Thanks for the card."
      ],
      "distractors": [
-      "all",
-      "doesn't"
+      "need",
+      "helped"
      ]
     },
     {
@@ -1606,8 +1632,8 @@
       "Let's celebrate!"
      ],
      "distractors": [
-      "granny",
-      "water"
+      "ticket",
+      "it"
      ]
     },
     {
@@ -1633,8 +1659,8 @@
       "Una is the birthday girl today."
      ],
      "distractors": [
-      "know",
-      "lidija"
+      "her",
+      "i"
      ]
     },
     {
@@ -1794,16 +1820,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kome je poklon?",
-     "translation": "Who's the present for?",
-     "options": [
-      "Tari, za rođendan.",
-      "Kome je.",
-      "Tara, za rođendan."
+     "type": "fill",
+     "text": "___, za rođendan.",
+     "translation": "For Tara, for her birthday.",
+     "accepted": [
+      "Tari"
      ],
-     "correct": 0
+     "options": [
+      "Tari",
+      "Tara"
+     ]
     },
     {
      "id": "e3",
@@ -1856,9 +1882,9 @@
      "translation": "What should I buy Mum for her birthday?",
      "answer": "pick",
      "options": [
-      "Šta da kupim mami za rođendan?",
-      "Srećan rođendan!",
-      "Pomozi mami."
+      "Nemoj da kažeš mami!",
+      "Halo, mama?",
+      "Šta da kupim mami za rođendan?"
      ]
     },
     {
@@ -1877,8 +1903,8 @@
      "translation": "I gave the keys to the neighbour.",
      "answer": "pick",
      "options": [
-      "Treba poslati poklon Luki.",
-      "Reci tati da kasnimo.",
+      "Poslao sam bratu poruku.",
+      "Ko ti je pomogao?",
       "Dao sam ključeve komšiji."
      ]
     },

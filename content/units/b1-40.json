@@ -81,6 +81,14 @@
    "en": "give back, return",
    "vocab": "vratiti"
   },
+  "duguje": {
+   "en": "(he, she) owes",
+   "vocab": "dugovati"
+  },
+  "plate": {
+   "en": "salary, payday (genitive)",
+   "vocab": "plata"
+  },
   "dužnik": {
    "en": "debtor",
    "vocab": "duznik"
@@ -319,68 +327,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How much does Miloš already owe Alberto?",
-     "optionsLang": "en",
+     "question": "*Koliko Miloš već duguje Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "Twenty euros",
-      "Ten euros",
-      "Nothing"
+      "Ništa",
+      "Dvadeset evra",
+      "Deset evra"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Alberto: *Imam, ali već mi duguješ deset.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "When will Miloš give the chairs back?",
-     "optionsLang": "en",
+     "question": "*Kad će Miloš vratiti stolice?*",
+     "optionsLang": "sr",
      "options": [
-      "Tomorrow",
-      "At the weekend",
-      "On payday"
+      "Sutra",
+      "Za vikend",
+      "Posle plate"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Miloš: *Možeš li da mi pozajmiš četiri stolice? Vratiću ti ih sutra, obećavam!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Alberto refuse to lend the car?",
-     "optionsLang": "en",
+     "question": "*Zašto Alberto ne može da pozajmi auto?*",
+     "optionsLang": "sr",
      "options": [
-      "Miloš can't drive",
-      "It's broken",
-      "It's Una's"
+      "Miloš ne zna da vozi",
+      "Auto je pokvaren",
+      "Auto je Unin"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Izvini, stvarno ne mogu. To je Unin auto.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "milos",
-     "line": "Možeš li da mi pozajmiš stolice?",
-     "translation": "Can you lend me some chairs?",
-     "options": [
-      "Naravno, nema frke.",
-      "O svojim komšijama.",
-      "Naravno, duguješ mi."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Naravno, nema frke.",
+     "translation": "Of course, no worries.",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "milos",
-     "line": "Da li bi mi pozajmio auto?",
-     "translation": "Would you lend me the car?",
-     "options": [
-      "Rado bih, ali stvarno ne mogu.",
-      "Rado bi, ali stvarno ne može.",
-      "Sa prijateljima i kolegama."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'd gladly do it, but I really can't.",
+     "accepted": [
+      "Rado bih, ali stvarno ne mogu."
      ],
-     "correct": 0
+     "distractors": [
+      "stignemo",
+      "crveni"
+     ]
     },
     {
      "id": "e7",
@@ -464,9 +469,9 @@
      "translation": "Lend me your charger for five minutes.",
      "answer": "pick",
      "options": [
-      "Možeš li da mi pozajmiš knjigu?",
-      "Nemam para do plate.",
-      "Pozajmi mi punjač na pet minuta."
+      "Pozajmi mi punjač na pet minuta.",
+      "Imam jednu molbu.",
+      "Mogu li da pozajmim auto za subotu?"
      ]
     },
     {
@@ -489,8 +494,8 @@
       "Marko lent me his drill."
      ],
      "distractors": [
-      "coffee",
-      "when"
+      "may",
+      "hard"
      ]
     },
     {
@@ -588,9 +593,9 @@
      "translation": "May I ask you a favour?",
      "answer": "pick",
      "options": [
-      "Veruj mi, znam šta radim.",
-      "Smem li da te zamolim nešto?",
-      "Izvini, stvarno ne mogu."
+      "Marko mi je pozajmio bušilicu.",
+      "Kad ćeš mi vratiti knjigu?",
+      "Smem li da te zamolim nešto?"
      ]
     },
     {
@@ -613,8 +618,8 @@
       "I want to ask you for a favour."
      ],
      "distractors": [
-      "owe",
-      "friday"
+      "debt",
+      "i'll"
      ]
     },
     {
@@ -713,8 +718,8 @@
      "answer": "pick",
      "options": [
       "Kad ćeš mi vratiti knjigu?",
-      "Neprijatno mi je.",
-      "Pozajmi mi kišobran."
+      "Dugujem ti pivo.",
+      "Vratio sam ceo dug."
      ]
     },
     {
@@ -737,8 +742,8 @@
       "I promise I'll give you everything back."
      ],
      "distractors": [
-      "parking",
-      "doing"
+      "friday",
+      "paid"
      ]
     },
     {
@@ -837,7 +842,7 @@
      "translation": "You owe me twenty euros.",
      "answer": "pick",
      "options": [
-      "Pozajmi mi punjač na pet minuta.",
+      "Pozajmi mi pedeset evra do plate.",
       "Duguješ mi dvadeset evra.",
       "Neprijatno mi je da pitam."
      ]
@@ -862,8 +867,8 @@
       "I owe you a coffee."
      ],
      "distractors": [
-      "it's",
-      "beer"
+      "paid",
+      "drill"
      ]
     },
     {
@@ -1070,8 +1075,8 @@
       "It's hard to refuse a friend."
      ],
      "distractors": [
-      "it",
-      "him"
+      "do",
+      "sarma"
      ]
     },
     {
@@ -1153,9 +1158,9 @@
      "translation": "I don't owe you anything any more.",
      "answer": "pick",
      "options": [
+      "Vratiću ti pare do petka, obećavam.",
       "Nisam ti više ništa dužan.",
-      "Mogu li da pozajmim auto za subotu?",
-      "Kad ćeš mi vratiti knjigu?"
+      "Odbio je taj posao."
      ]
     },
     {
@@ -1167,8 +1172,8 @@
      "answer": "pick",
      "options": [
       "Nezgodno mi je da pričam sad.",
-      "Dužan si mi jedno pivo.",
-      "Vratiću ti sutra."
+      "Pozajmio sam pare od Marka.",
+      "Veruj mi, znam šta radim."
      ]
     },
     {
@@ -1187,9 +1192,9 @@
      "translation": "How do I ask him?",
      "answer": "pick",
      "options": [
+      "Izvini, stvarno ne mogu.",
       "Dužan sam ti kafu.",
-      "Kako da ga zamolim?",
-      "Vratiću ti sutra."
+      "Kako da ga zamolim?"
      ]
     },
     {
@@ -1208,9 +1213,9 @@
      "translation": "Believe me, I know what I'm doing.",
      "answer": "pick",
      "options": [
+      "Neprijatno mi je.",
       "Veruj mi, znam šta radim.",
-      "Vratiću ti sutra.",
-      "Neprijatno mi je da pitam."
+      "Nemam para do plate."
      ]
     },
     {
@@ -1276,8 +1281,8 @@
       "Now I owe you one."
      ],
      "distractors": [
-      "that",
-      "no"
+      "how",
+      "me"
      ]
     },
     {
@@ -1303,8 +1308,8 @@
       "Why do you refuse help?"
      ],
      "distractors": [
-      "paid",
-      "until"
+      "may",
+      "everything"
      ]
     },
     {
@@ -1330,8 +1335,8 @@
       "Don't abuse my trust."
      ],
      "distractors": [
-      "book",
-      "euros"
+      "everything's",
+      "hard"
      ]
     },
     {
@@ -1526,9 +1531,9 @@
      "translation": "No worries, we can do it tomorrow.",
      "answer": "pick",
      "options": [
-      "Teško je odbiti prijatelja.",
+      "Ne volim da dugujem pare.",
       "Nema frke, možemo i sutra.",
-      "Pozajmi mi kišobran."
+      "Rado ću ti pomoći."
      ]
     },
     {
@@ -1555,9 +1560,9 @@
      "translation": "Lend me fifty euros until payday.",
      "answer": "pick",
      "options": [
+      "Mogu li da pozajmim ovu knjigu?",
       "Dug je dug!",
-      "Pozajmi mi pedeset evra do plate.",
-      "Marko mi je pozajmio bušilicu."
+      "Pozajmi mi pedeset evra do plate."
      ]
     },
     {
@@ -1576,9 +1581,9 @@
      "translation": "Have you got anything smaller?",
      "answer": "pick",
      "options": [
-      "Imam jednu molbu.",
       "Imate li sitno?",
-      "Nemam sitno, samo sto evra."
+      "Vratiću ti sutra.",
+      "Pozajmi mi pedeset evra do plate."
      ]
     },
     {
@@ -1598,8 +1603,8 @@
      "answer": "pick",
      "options": [
       "Vratio sam ceo dug.",
-      "Dugujem ti kafu.",
-      "Dužan sam ti kafu."
+      "Izvini, stvarno ne mogu.",
+      "Dužan si mi jedno pivo."
      ]
     }
    ]

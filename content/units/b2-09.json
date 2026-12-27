@@ -513,41 +513,43 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What was the first clue?",
-     "optionsLang": "en",
+     "question": "*Šta je detektiv prvo našao?*",
+     "optionsLang": "sr",
      "options": [
-      "Crumbs",
-      "A shoe",
-      "A knife"
+      "Nož",
+      "Mrvice",
+      "Brkove"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Polako. Detektiv Alberto je ovde. Vidim mrvice.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What is Tara's alibi?",
-     "optionsLang": "en",
+     "question": "*Koji je Tarin alibi?*",
+     "optionsLang": "sr",
      "options": [
-      "She was asleep",
-      "She was at university",
-      "She was in the garden"
+      "Spavala je",
+      "Bila je na fakultetu",
+      "Bila je u bašti"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Tara: *Doručak! Nevina sam! Imam alibi, spavala sam.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Kolač je nestao!",
-     "translation": "The cake has disappeared!",
-     "options": [
-      "Nije valjda!",
-      "Nisam valjda!",
-      "Nije loša!"
+     "type": "fill",
+     "text": "___ valjda!",
+     "translation": "Don't tell me!",
+     "accepted": [
+      "Nije"
      ],
-     "correct": 0
+     "options": [
+      "Nije",
+      "Nisam"
+     ]
     },
     {
      "id": "e5",
@@ -557,9 +559,9 @@
      "translation": "That thief must have been hungry.",
      "answer": "pick",
      "options": [
-      "Čaša je na podu.",
+      "Moj alibi je Una.",
       "Mora da je bio gladan, taj lopov.",
-      "Lopov je ukrao samo kolač."
+      "Neko mi je ukrao bicikl."
      ]
     },
     {
@@ -634,28 +636,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who was the thief?",
-     "optionsLang": "en",
+     "question": "*Ko je lopov?*",
+     "optionsLang": "sr",
      "options": [
       "Tara",
-      "The cat",
-      "Nenad"
+      "Nenad",
+      "Mačka"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Tara: *Vidi je, spava ispod stola! A brkovi puni šećera!*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Zašto Marko ne odgovara?",
-     "translation": "Why isn't Marko answering?",
-     "options": [
-      "Mora da spava.",
-      "Mora spavati je.",
-      "Mali i miran, blizu mora."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He must be asleep.",
+     "accepted": [
+      "Mora da spava."
      ],
-     "correct": 0
+     "distractors": [
+      "otišao",
+      "naporna"
+     ]
     },
     {
      "id": "e4",
@@ -681,9 +684,9 @@
      "translation": "I suppose nobody saw the thief.",
      "answer": "pick",
      "options": [
-      "Sigurno je zaboravio telefon.",
-      "Onaj čovek je sumnjiv, gleda nas ceo dan.",
-      "Pretpostavljam da niko nije video lopova."
+      "To je dobar trag.",
+      "Pretpostavljam da niko nije video lopova.",
+      "Mora da si umoran posle puta."
      ]
     },
     {
@@ -753,8 +756,8 @@
      "answer": "pick",
      "options": [
       "Mora da si umoran posle puta.",
-      "Pas je mokar, i rep mu je pun blata.",
-      "Ja sam nevin!"
+      "Pretpostavljam da niko nije video lopova.",
+      "Ne sviđaju mi se tvoji brkovi!"
      ]
     },
     {
@@ -880,9 +883,9 @@
      "translation": "I assume you're coming alone.",
      "answer": "pick",
      "options": [
-      "Mora da se šališ!",
-      "Pretpostavljam da dolaziš sam.",
-      "Verovatno spava."
+      "Biće da je tako.",
+      "To je dobar trag.",
+      "Pretpostavljam da dolaziš sam."
      ]
     },
     {
@@ -1010,7 +1013,7 @@
      "translation": "You obviously haven't slept.",
      "answer": "pick",
      "options": [
-      "Ne može biti, opet kasnimo!",
+      "Ona je nevina, to je jasno.",
       "Biće da je tako.",
       "Očito nisi spavao."
      ]
@@ -1139,9 +1142,9 @@
      "translation": "It can't be, the keys were here!",
      "answer": "pick",
      "options": [
-      "Lopov je ukrao samo kolač.",
-      "Svedok je video sve.",
-      "Ne može biti, ključevi su bili ovde!"
+      "Dlake su svuda po kauču.",
+      "Ne može biti, ključevi su bili ovde!",
+      "Lopov je ukrao samo kolač."
      ]
     },
     {
@@ -1165,7 +1168,7 @@
      ],
      "distractors": [
       "everything",
-      "probably"
+      "that's"
      ]
     },
     {
@@ -1269,8 +1272,8 @@
      "translation": "There are only crumbs on the table.",
      "answer": "pick",
      "options": [
-      "Mora da je zaboravio.",
-      "Ne može biti da je već ponoć!",
+      "Nisi valjda ti pojela ceo kolač?",
+      "Pretpostavljam da niko nije video lopova.",
       "Na stolu su samo mrvice."
      ]
     },
@@ -1398,9 +1401,9 @@
      "translation": "This is a suspicious story.",
      "answer": "pick",
      "options": [
-      "Moj alibi je Una.",
-      "Mora da se šališ!",
-      "Ovo je sumnjiva priča."
+      "Ovo je sumnjiva priča.",
+      "Spavali smo na podu.",
+      "Moj alibi je Una."
      ]
     },
     {
@@ -1424,7 +1427,7 @@
      ],
      "distractors": [
       "white",
-      "you"
+      "home"
      ]
     },
     {
@@ -1511,9 +1514,9 @@
      "translation": "We slept on the floor.",
      "answer": "pick",
      "options": [
-      "Moj alibi je Una.",
-      "Ovo je prava misterija.",
-      "Spavali smo na podu."
+      "Ne može biti, ključevi su bili ovde!",
+      "Spavali smo na podu.",
+      "Ovo je prava misterija."
      ]
     },
     {
@@ -1548,9 +1551,9 @@
      "translation": "Somebody's stolen my bike.",
      "answer": "pick",
      "options": [
-      "Izgleda da pada kiša.",
+      "Mora da si umoran posle puta.",
       "Neko mi je ukrao bicikl.",
-      "Deda je imao velike brkove."
+      "Ovo je prava misterija."
      ]
     },
     {
@@ -1569,8 +1572,8 @@
      "translation": "Speak quietly, the baby's asleep.",
      "answer": "pick",
      "options": [
-      "Biće da je tako.",
-      "Izgleda da pada kiša.",
+      "Mora da si umoran posle puta.",
+      "Sigurno je zaboravio telefon.",
       "Govori tiho, beba spava."
      ]
     },
@@ -1590,8 +1593,8 @@
      "translation": "The witness saw everything.",
      "answer": "pick",
      "options": [
+      "Ja sam nevin!",
       "Nisi valjda zaboravio?",
-      "Spavali smo na podu.",
       "Svedok je video sve."
      ]
     },
@@ -1611,9 +1614,9 @@
      "translation": "Una is my alibi.",
      "answer": "pick",
      "options": [
+      "Sigurno je u gužvi.",
       "Moj alibi je Una.",
-      "Tragovi su mali, to nije čovek.",
-      "Gde ste bili sinoć u osam?"
+      "Mora da si umoran posle puta."
      ]
     },
     {
@@ -1639,8 +1642,8 @@
      "answer": "pick",
      "options": [
       "Sigurno je zaboravio telefon.",
-      "Pas je mokar, i rep mu je pun blata.",
-      "Pretpostavljam da dolaziš sam."
+      "Svedok je video sve.",
+      "Čujem muziku, mora da je Miloš kod kuće."
      ]
     }
    ]
@@ -1693,7 +1696,7 @@
      ],
      "distractors": [
       "had",
-      "be"
+      "music"
      ]
     },
     {
@@ -1720,7 +1723,7 @@
      ],
      "distractors": [
       "where",
-      "how"
+      "probably"
      ]
     },
     {
@@ -1874,7 +1877,7 @@
       "The investigation is still going on."
      ],
      "distractors": [
-      "music",
+      "can",
       "story"
      ]
     },
@@ -2056,7 +2059,7 @@
       "The murder happened at night."
      ],
      "distractors": [
-      "that's",
+      "joking",
       "aren't"
      ]
     },
@@ -2252,9 +2255,9 @@
      "translation": "What a mystery!",
      "answer": "pick",
      "options": [
+      "Neko mi je ukrao bicikl.",
       "Kakva misterija!",
-      "Sigurno je zaboravio telefon.",
-      "Moj alibi je Una."
+      "Nisi valjda zaboravio?"
      ]
     },
     {
@@ -2266,8 +2269,8 @@
      "answer": "pick",
      "options": [
       "Imate li alibi?",
-      "Ko je krivac?",
-      "Detektivu, imamo novi slučaj!"
+      "Govori tiho, beba spava.",
+      "Ko je krivac?"
      ]
     },
     {
@@ -2286,9 +2289,9 @@
      "translation": "The dog's wet, and his tail's full of mud.",
      "answer": "pick",
      "options": [
-      "Mora da je neko ušao tiho.",
+      "Mora da je zaboravio.",
       "Pas je mokar, i rep mu je pun blata.",
-      "Izgleda da pada kiša."
+      "Govori tiho, beba spava."
      ]
     },
     {
@@ -2307,9 +2310,9 @@
      "translation": "Grandad had a big moustache.",
      "answer": "pick",
      "options": [
+      "Pratimo tragove do kuhinje.",
       "Deda je imao velike brkove.",
-      "Ne može biti da je već ponoć!",
-      "Ne sviđaju mi se tvoji brkovi!"
+      "Mačka ima bele šape."
      ]
     },
     {
@@ -2328,9 +2331,9 @@
      "translation": "I don't like your moustache!",
      "answer": "pick",
      "options": [
-      "Svedok je video sve.",
-      "Ne sviđaju mi se tvoji brkovi!",
-      "Očito nisi spavao."
+      "Nisi valjda ti pojela ceo kolač?",
+      "Nema ni mrvica!",
+      "Ne sviđaju mi se tvoji brkovi!"
      ]
     }
    ]

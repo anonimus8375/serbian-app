@@ -95,6 +95,10 @@
   "čekali": {
    "en": "waited (we, you, they)"
   },
+  "popravi": {
+   "en": "(that he, she) repairs; fix! (to a friend)",
+   "vocab": "popraviti"
+  },
   "neispravan": {
    "en": "faulty",
    "vocab": "neispravan"
@@ -353,68 +357,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's wrong with the trainers?",
-     "optionsLang": "en",
+     "question": "*Zašto Alberto ima reklamaciju?*",
+     "optionsLang": "sr",
      "options": [
-      "They're the wrong colour",
-      "They're too small",
-      "They fell apart"
+      "Patike su se raspale",
+      "Patike nisu lepe",
+      "Patike su male"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Kupio sam ove patike pre dve nedelje, a već su se raspale.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does the shop assistant offer first?",
-     "optionsLang": "en",
+     "question": "*Šta prodavac može?*",
+     "optionsLang": "sr",
      "options": [
-      "New trainers in another colour",
-      "A repair in a month",
-      "All the money back today"
+      "Da popravi patike",
+      "Da nađe šefa",
+      "Da vrati novac"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Prodavačica: *Mogu da ih popravim, za mesec dana.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What will Alberto do about the manager?",
-     "optionsLang": "en",
+     "question": "*Zašto će Alberto opet doći sutra?*",
+     "optionsLang": "sr",
      "options": [
-      "Give up",
-      "Come back tomorrow",
-      "Write a complaint"
+      "Zaboravio je račun",
+      "Šef danas ne radi",
+      "Prodavnica je zatvorena"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Prodavačica: *Šef danas ne radi.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "O čemu se radi?",
-     "translation": "What's it about?",
-     "options": [
-      "Pet hiljada. A čarapa je bila moja.",
-      "Imam reklamacija. Patike su se raspale.",
-      "Imam reklamaciju. Patike su se raspale."
+     "type": "fill",
+     "text": "Imam ___. Patike su se raspale.",
+     "translation": "I have a complaint. The trainers fell apart.",
+     "accepted": [
+      "reklamaciju"
      ],
-     "correct": 2
+     "options": [
+      "reklamacija",
+      "reklamaciju"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Nažalost, ne mogu da vratim novac.",
-     "translation": "Unfortunately, I can't give you your money back.",
-     "options": [
-      "Onda bih hteo da razgovaram sa šef.",
-      "Odlično! Direktorka je bila fina.",
-      "Onda bih hteo da razgovaram sa šefom."
+     "type": "fill",
+     "text": "Onda bih hteo da razgovaram sa ___.",
+     "translation": "Then I'd like to speak to the manager.",
+     "accepted": [
+      "šefom"
      ],
-     "correct": 2
+     "options": [
+      "šefom",
+      "šef"
+     ]
     },
     {
      "id": "e7",
@@ -498,9 +505,9 @@
      "translation": "The T-shirt's damaged.",
      "answer": "pick",
      "options": [
-      "Čekali smo vas do osam.",
-      "Ove popravke plaća firma.",
-      "Majica je oštećena."
+      "Čekali su me ispred zgrade.",
+      "Majica je oštećena.",
+      "Supa je hladna."
      ]
     },
     {
@@ -523,8 +530,8 @@
       "The phone's damaged, the screen doesn't work."
      ],
      "distractors": [
-      "what",
-      "apart"
+      "misunderstood",
+      "guarantee"
      ]
     },
     {
@@ -622,9 +629,9 @@
      "translation": "The soup's cold.",
      "answer": "pick",
      "options": [
+      "Čekali smo vas do osam.",
       "Supa je hladna.",
-      "Želim da mi vratite novac.",
-      "Ove popravke plaća firma."
+      "Cipele su mi se raspale."
      ]
     },
     {
@@ -647,8 +654,8 @@
       "You misunderstood, I wanted tea."
      ],
      "distractors": [
-      "to",
-      "say"
+      "missing",
+      "played"
      ]
     },
     {
@@ -746,9 +753,9 @@
      "translation": "The service wasn't good.",
      "answer": "pick",
      "options": [
-      "Kafa je hladna, čekao sam te.",
-      "Nešto je pokvareno u frižideru.",
-      "Usluga nije bila dobra."
+      "Nezadovoljan sam.",
+      "Usluga nije bila dobra.",
+      "Ne žalim se, samo kažem."
      ]
     },
     {
@@ -771,8 +778,8 @@
       "I don't like complaining, but the soup's cold."
      ],
      "distractors": [
-      "ordered",
-      "parcel's"
+      "coffee's",
+      "kind"
      ]
     },
     {
@@ -871,8 +878,8 @@
      "answer": "pick",
      "options": [
       "Znam da to nije Vaš problem, ali ovo nije u redu.",
-      "Zamenite mi patike, molim Vas.",
-      "Gde se piše žalba?"
+      "Možete li da pozovete šefa?",
+      "Čekali su me ispred zgrade."
      ]
     },
     {
@@ -895,8 +902,8 @@
       "The meat's gone off, I can't eat this."
      ],
      "distractors": [
-      "know",
-      "order"
+      "isn't",
+      "you"
      ]
     },
     {
@@ -995,9 +1002,9 @@
      "translation": "Can you call the manager?",
      "answer": "pick",
      "options": [
-      "Imam garanciju na godinu dana.",
-      "Možete li da pozovete šefa?",
-      "Razumem Vas, ali ovo je pokvareno."
+      "Ovo nije žalba, samo pitanje.",
+      "Mačka je ispod kreveta.",
+      "Možete li da pozovete šefa?"
      ]
     },
     {
@@ -1106,9 +1113,9 @@
      "translation": "Please replace my trainers.",
      "answer": "pick",
      "options": [
-      "Možete li da pozovete šefa?",
-      "Zamenite mi patike, molim Vas.",
-      "Ove popravke plaća firma."
+      "Supa je hladna.",
+      "Znam da to nije Vaš problem, ali ovo nije u redu.",
+      "Zamenite mi patike, molim Vas."
      ]
     },
     {
@@ -1193,9 +1200,9 @@
      "translation": "Please replace it, it doesn't work.",
      "answer": "pick",
      "options": [
-      "Hajde da uradimo to danas.",
-      "Posle popravke opet ne radi.",
-      "Zamenite ga, molim Vas, ne radi."
+      "Zamenite ga, molim Vas, ne radi.",
+      "Srećno useljenje!",
+      "Izvinite, ali ovo nije u redu."
      ]
     },
     {
@@ -1214,9 +1221,9 @@
      "translation": "This isn't a complaint, just a question.",
      "answer": "pick",
      "options": [
+      "Ovo nije žalba, samo pitanje.",
       "Hvala, to je baš ljubazno.",
-      "Slavina curi od prošle godine.",
-      "Ovo nije žalba, samo pitanje."
+      "Ovo nije u redu."
      ]
     },
     {
@@ -1249,8 +1256,8 @@
      "translation": "How much do the repairs cost?",
      "answer": "pick",
      "options": [
-      "Zamenite ga, molim Vas, ne radi.",
-      "Majica je oštećena.",
+      "Ne žalim se, zadovoljan sam.",
+      "Stanodavac je rekao da je sve novo.",
       "Koliko koštaju popravke?"
      ]
     },
@@ -1270,9 +1277,9 @@
      "translation": "After the repair it's not working again.",
      "answer": "pick",
      "options": [
-      "Imam garanciju na godinu dana.",
-      "Želim da mi vratite novac.",
-      "Posle popravke opet ne radi."
+      "Ova supa je odlična!",
+      "Posle popravke opet ne radi.",
+      "Imam reklamaciju."
      ]
     },
     {
@@ -1299,9 +1306,9 @@
      "translation": "It's all in the contract.",
      "answer": "pick",
      "options": [
-      "Hteo bih da razgovaram sa šefom.",
-      "Majica je oštećena.",
-      "Sve je u ugovoru."
+      "Imam reklamaciju.",
+      "Sve je u ugovoru.",
+      "Naručili smo ribu, a ovo je meso."
      ]
     },
     {
@@ -1320,9 +1327,9 @@
      "translation": "We didn't understand each other.",
      "answer": "pick",
      "options": [
-      "Telefon je oštećen, ne radi ekran.",
-      "Sve je u ugovoru.",
-      "Nismo se razumeli."
+      "Nismo se razumeli.",
+      "Ova supa je odlična!",
+      "U ugovoru fali datum."
      ]
     },
     {
@@ -1341,9 +1348,9 @@
      "translation": "We waited for you till eight.",
      "answer": "pick",
      "options": [
+      "Srećno useljenje!",
       "Čekali smo vas do osam.",
-      "Slavina curi od prošle godine.",
-      "Gde se piše žalba?"
+      "Ovo nije u redu."
      ]
     },
     {
@@ -1395,8 +1402,8 @@
       "The charger is faulty."
      ],
      "distractors": [
-      "replace",
-      "fish"
+      "doesn't",
+      "missing"
      ]
     },
     {
@@ -1422,8 +1429,8 @@
       "The damage is small."
      ],
      "distractors": [
-      "i'd",
-      "speak"
+      "was",
+      "hour"
      ]
     },
     {
@@ -1524,8 +1531,8 @@
       "I want a refund."
      ],
      "distractors": [
-      "order",
-      "excellent"
+      "meat",
+      "customer's"
      ]
     },
     {
@@ -1551,8 +1558,8 @@
       "How will you make up for that?"
      ],
      "distractors": [
-      "very",
-      "trainers"
+      "bed",
+      "customer's"
      ]
     },
     {
@@ -1649,8 +1656,8 @@
       "Every consumer knows that."
      ],
      "distractors": [
-      "contract",
-      "kind"
+      "shoes",
+      "not"
      ]
     },
     {
@@ -1676,8 +1683,8 @@
       "The inspector is coming tomorrow."
      ],
      "distractors": [
-      "back",
-      "soup's"
+      "apart",
+      "we've"
      ]
     },
     {
@@ -1815,9 +1822,9 @@
      "translation": "Something's gone off in the fridge.",
      "answer": "pick",
      "options": [
-      "Nismo se razumeli.",
-      "Nešto je pokvareno u frižideru.",
-      "Želim da mi vratite novac."
+      "Hvala, to je baš ljubazno.",
+      "Koliko koštaju popravke?",
+      "Nešto je pokvareno u frižideru."
      ]
     },
     {
@@ -1837,8 +1844,8 @@
      "answer": "pick",
      "options": [
       "Slika je oštećena, hoću zamenu.",
-      "Čekali smo vas do osam.",
-      "Stanodavac je rekao da je sve novo."
+      "Želim da mi vratite novac.",
+      "Čekamo već sat vremena!"
      ]
     },
     {
@@ -1858,8 +1865,8 @@
      "answer": "pick",
      "options": [
       "Cipele su mi se raspale.",
-      "Vratite mi pare!",
-      "Koliko koštaju popravke?"
+      "Paket je oštećen.",
+      "Čekali smo vas do osam."
      ]
     },
     {
@@ -1878,9 +1885,9 @@
      "translation": "I wrote the address wrong.",
      "answer": "pick",
      "options": [
-      "Pogrešno ste me razumeli.",
-      "Pogrešno sam napisao adresu.",
-      "Koliko koštaju popravke?"
+      "Ovo nije žalba, samo pitanje.",
+      "Da li ste me razumeli?",
+      "Pogrešno sam napisao adresu."
      ]
     },
     {
@@ -1899,9 +1906,9 @@
      "translation": "This soup's excellent!",
      "answer": "pick",
      "options": [
-      "Znam da to nije Vaš problem, ali ovo nije u redu.",
-      "Ova supa je odlična!",
-      "Izvinite, nismo ovo naručili."
+      "Pogrešno ste me razumeli.",
+      "Izvinite, nismo ovo naručili.",
+      "Ova supa je odlična!"
      ]
     }
    ]
@@ -1982,95 +1989,99 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Who lived in the flat before Jelena?",
-    "optionsLang": "en",
+    "question": "*Ko je ranije živeo u stanu?*",
+    "optionsLang": "sr",
     "options": [
-     "Miloš",
      "Marko",
-     "Vesna's daughter"
+     "Vesna",
+     "Miloš"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Miloš: *Ja znam ovaj stan! Svirao sam ovde do ponoći.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What's wrong in the bathroom?",
-    "optionsLang": "en",
+    "question": "*Šta curi u kupatilu?*",
+    "optionsLang": "sr",
     "options": [
-     "There's no light",
-     "The tap's leaking",
-     "The washing machine's broken"
+     "Slavina",
+     "Veš mašina",
+     "Prozor"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Miloš: *Slavina u kupatilu curi od prošle godine!*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "Who pays for repairs?",
-    "optionsLang": "en",
+    "question": "*Ko plaća popravke?*",
+    "optionsLang": "sr",
     "options": [
-     "Alberto, always",
-     "The landlord",
-     "Jelena and Alberto"
+     "Alberto",
+     "Stanodavac",
+     "Jelena"
     ],
-    "correct": 1
+    "correct": 1,
+    "note": "Una: *A u ugovoru piše da popravke plaća stanodavac.*"
    },
    {
     "id": "e5",
     "reviewed": true,
     "type": "choice",
-    "question": "Where's the cat?",
-    "optionsLang": "en",
+    "question": "*Gde je mačka?*",
+    "optionsLang": "sr",
     "options": [
-     "In the bathroom",
-     "In Novi Sad",
-     "Under the bed"
+     "Ispod kreveta",
+     "Na krevetu",
+     "U kupatilu"
     ],
-    "correct": 2
+    "correct": 0,
+    "note": "Jelena: *Ispod kreveta. Ne sviđa joj se.*"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "jelena",
-    "line": "Slavina curi! Šta da radim?",
-    "translation": "The tap's leaking! What should I do?",
-    "options": [
-     "Polako, zvaću majstor.",
-     "Polako, zvaću majstora.",
-     "Baš je lep! A gde je mačka?"
+    "type": "fill",
+    "text": "Polako, zvaću ___.",
+    "translation": "Take it easy, I'll call a repairman.",
+    "accepted": [
+     "majstora"
     ],
-    "correct": 1
+    "options": [
+     "majstora",
+     "majstor"
+    ]
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "jelena",
-    "line": "Ko plaća popravke?",
-    "translation": "Who pays for repairs?",
-    "options": [
-     "Ispod kreveta. Ne sviđa joj se.",
-     "Stanodavac, tako piše u ugovor.",
-     "Stanodavac, tako piše u ugovoru."
+    "type": "fill",
+    "text": "Stanodavac, tako piše u ___.",
+    "translation": "The landlord, it says so in the contract.",
+    "accepted": [
+     "ugovoru"
     ],
-    "correct": 2
+    "options": [
+     "ugovor",
+     "ugovoru"
+    ]
    },
    {
     "id": "e8",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "milos",
-    "line": "Znam ovaj stan!",
-    "translation": "I know this flat!",
-    "options": [
-     "Polako. Zvaću majstora, imam njegov broj.",
-     "Znamo, svirao si do ponoći.",
-     "Znamo, svirao sam do ponoći."
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "We know, you played until midnight.",
+    "accepted": [
+     "Znamo, svirao si do ponoći."
     ],
-    "correct": 1
+    "distractors": [
+     "onda",
+     "iznajmili"
+    ]
    },
    {
     "id": "e9",
@@ -2088,9 +2099,9 @@
     "translation": "The cat's under the bed.",
     "answer": "pick",
     "options": [
+     "Srećno useljenje!",
      "Mačka je ispod kreveta.",
-     "Imam reklamaciju.",
-     "Želim da mi vratite novac."
+     "Čekali su me ispred zgrade."
     ]
    },
    {

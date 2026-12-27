@@ -106,10 +106,10 @@ you: Biće lepo. Kupaćemo se ceo dan. = It'll be lovely. We'll swim all day.
 una: I ne zaboravi kremu za sunčanje! = And don't forget the sun cream!
 you: Obećavam! = I promise!
 
-qe: Where are they going? -> To Greece | To Montenegro | To Zlatibor
-qe: How long will they stay? -> A week | Two weeks | A weekend
-say una: Gde ćemo na more? = Where shall we go to the seaside? -> U Grčku! | U Grčkoj! | Na more je.
-say una: Koliko ćemo ostati? = How long will we stay? -> Nedelju dana. | Nedelja dana. | Ostaćemo je.
+qs: Gde idu na more? -> U Grčku | U Italiju @2
+qs: Koliko će ostati? -> Nedelju dana | Mesec dana | Samo vikend @4
+fill: U ___! = To Greece! -> Grčku | Grčkoj
+s listen: Nedelju dana. = A week.
 q: “We're going to the beach”: -> Idemo na plažu. | Idemo na plaži. | Idemo plaža.
 match: plaža = beach; smeštaj = accommodation; apartman = apartment; kofer = suitcase; peškir = towel
 
@@ -206,7 +206,7 @@ roleplay: Your turn: plan the summer with Una
 + Neću, obećavam! -> end
 - Ne zaboravi. :: She's telling you. Answer *Obećavam!*
 
-say marko: Gde ideš na letovanje? = Where are you going on holiday? -> U Grčku, na more. | U Grčkoj, na moru. | Letovanje je.
+s type: U Grčku, na more. = To Greece, to the seaside.
 s type: Idemo autom u Grčku. = We're going to Greece by car.
 s tiles: Bili smo na plaži ceo dan. = We were on the beach all day.
 s listen: Apartman ima pogled na more. = The apartment has a view of the sea.

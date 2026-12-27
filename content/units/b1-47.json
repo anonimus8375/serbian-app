@@ -448,68 +448,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What must Alberto do before the repairman comes?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto prvo treba da uradi?*",
+     "optionsLang": "sr",
      "options": [
-      "Call Una and ask her where the bill is",
-      "Turn off the water and the machine",
-      "Clean the kitchen and move the table"
+      "Da zove Unu",
+      "Da otvori prozor",
+      "Da zatvori vodu"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Majstor: *Prvo zatvorite vodu i isključite mašinu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What was blocking the pipe?",
-     "optionsLang": "en",
+     "question": "*Zašto je cev bila zapušena?*",
+     "optionsLang": "sr",
      "options": [
-      "Ice",
-      "A sock",
-      "A key"
+      "U njoj je bila čarapa",
+      "U njoj je bila voda",
+      "U njoj je bio ključ"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Majstor: *Evo, gotovo! Cev je bila zapušena. Vidite: čarapa!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto want at the end?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto traži na kraju?*",
+     "optionsLang": "sr",
      "options": [
-      "A receipt",
-      "A discount",
-      "A new machine"
+      "Popust",
+      "Račun",
+      "Novu mašinu"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Sa računom, molim Vas!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "majstor",
-     "line": "Odakle curi?",
-     "translation": "Where's it leaking from?",
-     "options": [
-      "Ispod mašina.",
-      "Do kraja dana.",
-      "Ispod mašine."
+     "type": "fill",
+     "text": "Ispod ___.",
+     "translation": "Under the machine.",
+     "accepted": [
+      "mašine"
      ],
-     "correct": 2
+     "options": [
+      "mašine",
+      "mašina"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "majstor",
-     "line": "Pet hiljada, bez računa.",
-     "translation": "Five thousand, without a receipt.",
-     "options": [
-      "Sa račun, molim Vas.",
-      "Sa računom, molim Vas.",
-      "Odličan! Svetao i namešten."
+     "type": "fill",
+     "text": "Sa ___, molim Vas.",
+     "translation": "With a receipt, please!",
+     "accepted": [
+      "računom"
      ],
-     "correct": 1
+     "options": [
+      "račun",
+      "računom"
+     ]
     },
     {
      "id": "e7",
@@ -593,9 +596,9 @@
      "translation": "The bathroom tap's leaking.",
      "answer": "pick",
      "options": [
+      "Uspeo sam iz prve!",
       "Slavina u kupatilu curi.",
-      "Zamenio je cev ispod mašine.",
-      "Gotovo! Sad sve radi."
+      "Treba mi nova sijalica."
      ]
     },
     {
@@ -722,8 +725,8 @@
      "answer": "pick",
      "options": [
       "Imate li broj dobrog majstora?",
-      "Bolje je zameniti mašinu nego je popraviti.",
-      "Slavina je curila, a sad je dobro."
+      "Zašto je tuš opet zapušen?",
+      "Kad možete da dođete?"
      ]
     },
     {
@@ -845,9 +848,9 @@
      "translation": "The socket in the room doesn't work.",
      "answer": "pick",
      "options": [
-      "Utičnica u sobi ne radi.",
-      "Zašto je tuš opet zapušen?",
-      "Tuš je zapušen."
+      "Tražim drugu čarapu.",
+      "Tuš ne radi.",
+      "Utičnica u sobi ne radi."
      ]
     },
     {
@@ -970,9 +973,9 @@
      "translation": "Can you come today?",
      "answer": "pick",
      "options": [
-      "Možete li da dođete danas?",
-      "Pokvario se bojler, nema tople vode.",
-      "Utičnica u sobi ne radi."
+      "Voda je curila celu noć.",
+      "Pet hiljada, bez računa.",
+      "Možete li da dođete danas?"
      ]
     },
     {
@@ -1097,9 +1100,9 @@
      "translation": "Roughly how much does it cost?",
      "answer": "pick",
      "options": [
+      "Koliko sam dužan?",
       "Pokvarila se veš mašina.",
-      "Koliko to otprilike košta?",
-      "Kad možete da dođete?"
+      "Koliko to otprilike košta?"
      ]
     },
     {
@@ -1221,9 +1224,9 @@
      "translation": "He fixed the machine first time.",
      "answer": "pick",
      "options": [
-      "Više ne curi.",
       "Popravio je mašinu iz prve.",
-      "Kad možete da dođete?"
+      "Čekam majstora od osam ujutru.",
+      "Tražim drugu čarapu."
      ]
     },
     {
@@ -1338,8 +1341,8 @@
      "translation": "I've met a good repairman.",
      "answer": "pick",
      "options": [
-      "Koliko sam dužan?",
-      "Kad možete da dođete?",
+      "Imate li broj dobrog majstora?",
+      "Slavina je curila, a sad je dobro.",
       "Upoznao sam jednog dobrog majstora."
      ]
     },
@@ -1359,9 +1362,9 @@
      "translation": "The tap was leaking, but it's fine now.",
      "answer": "pick",
      "options": [
-      "Gotovo! Sad sve radi.",
-      "Pokvario se bojler, nema tople vode.",
-      "Slavina je curila, a sad je dobro."
+      "Majstor kasni dva sata.",
+      "Slavina je curila, a sad je dobro.",
+      "Pokvario se bojler, nema tople vode."
      ]
     },
     {
@@ -1389,8 +1392,8 @@
      "answer": "pick",
      "options": [
       "To ne može popraviti niko.",
-      "Položio je ispit iz prve.",
-      "Majstore, hitno je!"
+      "Upoznao sam jednog dobrog majstora.",
+      "Pokvarila se veš mašina."
      ]
     },
     {
@@ -1414,6 +1417,22 @@
       "strpljiva",
       "evra"
      ]
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Pet hiljada, bez računa.",
+     "translation": "Five thousand, without a receipt.",
+     "answer": "type"
+    },
+    {
+     "id": "e12",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Tuš ne radi.",
+     "translation": "The shower doesn't work.",
+     "answer": "type"
     }
    ]
   },
@@ -2176,9 +2195,9 @@
      "translation": "A flood in the bathroom!",
      "answer": "pick",
      "options": [
-      "Lift se kvari svake nedelje.",
       "Poplava u kupatilu!",
-      "Majstor kasni dva sata."
+      "Koliko sam dužan?",
+      "Zatvorite prozor, hladno je."
      ]
     },
     {
@@ -2198,8 +2217,8 @@
      "answer": "pick",
      "options": [
       "Utičnica je iza kreveta.",
-      "Koliko to otprilike košta?",
-      "Koliko sam dužan?"
+      "Uspeo sam iz prve!",
+      "To ne može popraviti niko."
      ]
     },
     {
@@ -2218,9 +2237,9 @@
      "translation": "Turn off the TV, please.",
      "answer": "pick",
      "options": [
+      "Pokvarila se veš mašina.",
       "Isključite televizor, molim Vas.",
-      "Kad možete da dođete?",
-      "Treba mi majstor."
+      "Utičnica je iza kreveta."
      ]
     },
     {
@@ -2240,8 +2259,8 @@
      "answer": "pick",
      "options": [
       "Zatvorite prozor, hladno je.",
-      "Kad možete da dođete?",
-      "Poplava u kupatilu!"
+      "Utičnica je iza kreveta.",
+      "Zamenio je cev ispod mašine."
      ]
     },
     {
@@ -2260,9 +2279,9 @@
      "translation": "I've found the sock!",
      "answer": "pick",
      "options": [
-      "Pokvario se bojler, nema tople vode.",
-      "Majstore, hitno je!",
-      "Našao sam čarapu!"
+      "Slavina u kupatilu curi.",
+      "Našao sam čarapu!",
+      "Koliko sam dužan?"
      ]
     }
    ]

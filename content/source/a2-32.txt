@@ -41,6 +41,9 @@ na šporetu = on the cooker
 pored šporeta = next to the cooker
 u rerni = in the oven
 
+## forms
+iseče ~ iseći = (that he, she) cuts
+
 ## english
 recipe = recept
 ingredients = sastojci
@@ -92,8 +95,8 @@ you: Super! Šta su sastojci? = Great! What are the ingredients?
 lidija: Kiseli kupus, meso, pirinač, luk, so i biber. Prvo iseci luk. = Sauerkraut, meat, rice, onion, salt and pepper. First chop the onion.
 you: Sitno? = Finely?
 
-qe: What does Alberto chop first? -> The onion | The cabbage | The meat
-say lidija: Iseci luk. = Chop the onion. -> Sitno? | Polako je. | Iseci.
+qs: Šta Alberto prvo treba da iseče? -> Luk | Kupus | Meso @3
+s tiles-en: Iseci luk. = Chop the onion.
 s pick: Danas ćeš naučiti da praviš sarmu, Alberto! = Today you'll learn to make sarma, Alberto!
 s tiles-en: Super! Šta su sastojci? = Great! What are the ingredients?
 match: sastojci = ingredients; kupus = cabbage; praviš = you make; kiseli kupus = sauerkraut, pickled cabbage; iseci luk = chop the onion
@@ -108,8 +111,8 @@ lidija: Onda stavi meso u listove kupusa, pa sve u šerpu. Neka se kuva tri sata
 you: Tri sata?! = Three hours?!
 lidija: Sarma voli vreme! = Sarma needs time!
 
-qe: How long does the sarma cook? -> Three hours | Half an hour | One hour
-say una: Ko te je naučio da kuvaš? = Who taught you to cook? -> Lidija! | Lidiju! | Kuvaš.
+qs: Koliko se kuva sarma? -> Tri sata | Pola sata | Jedan sat @5
+s listen: Ko te je naučio da kuvaš? = Who taught you to cook?
 q: “Add a little salt”: -> Dodaj malo soli. | Dodaj malo so. | Dodaj malo sira.
 s pick: Mama, polako, on piše recept! = Mum, slowly, he's writing down the recipe!
 match: recept = recipe; ulje = oil; tiganj = frying pan; prži = fry (to a friend); promešaj = stir, mix (to a friend)
@@ -204,7 +207,7 @@ roleplay: Your turn: cook sarma with Lidija
 + Važi, imamo vremena! -> end
 - Kuva tri sat. :: *Tri sata*.
 
-say una: Šta kuvaš? = What are you cooking? -> Sarmu, mamin recept! | Sarma, mamin recept je. | Došao sam u dva.
+s tiles: Sarmu, mamin recept! = Sarma, Mum's recipe!
 s type: Stavi meso u listove kupusa. = Put the meat into the cabbage leaves.
 s tiles: Prži luk, pa dodaj meso. = Fry the onion, then add the meat.
 s listen: Gde je šerpa? = Where's the pot?

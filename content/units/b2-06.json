@@ -235,6 +235,22 @@
    "en": "whichever (feminine object)",
    "vocab": "koji"
   },
+  "obuče": {
+   "en": "(that he, she) puts on, wears",
+   "vocab": "obuci"
+  },
+  "kockastu": {
+   "en": "checked (feminine, as object)",
+   "vocab": "kockasta"
+  },
+  "pidžamu": {
+   "en": "pyjamas (as object)",
+   "vocab": "pidzama"
+  },
+  "proda": {
+   "en": "(that he, she) sells",
+   "vocab": "prodati"
+  },
   "ravnodušan": {
    "en": "indifferent",
    "vocab": "ravnodusan"
@@ -456,41 +472,37 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Alberto want to wear?",
-     "optionsLang": "en",
+     "question": "*Šta je Alberto hteo da obuče?*",
+     "optionsLang": "sr",
      "options": [
-      "A checked shirt and trainers",
-      "A black suit and a tie",
-      "Pyjamas and slippers, as a joke"
+      "Odelo i kravatu",
+      "Kockastu košulju i patike",
+      "Pidžamu i papuče"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Super! Onda kockasta košulja i patike.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's missing from the jacket?",
-     "optionsLang": "en",
+     "question": "*Sako je dobar, ali šta fali?*",
+     "optionsLang": "sr",
      "options": [
-      "A pocket",
-      "A sleeve",
-      "A button"
+      "Džep",
+      "Dugme",
+      "Rukav"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *U ormaru. Sako je dobar, ali fali jedno dugme.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta hoćeš da jedeš?",
-     "translation": "What do you want to eat?",
-     "options": [
-      "Bilo ko, gladan sam.",
-      "Kad god hoćeš.",
-      "Bilo šta, gladan sam."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Bilo šta, gladan sam.",
+     "translation": "Anything, I'm hungry.",
+     "answer": "type"
     },
     {
      "id": "e5",
@@ -500,9 +512,9 @@
      "translation": "Great! Then the checked shirt and trainers.",
      "answer": "pick",
      "options": [
-      "Dođi bilo kad posle šest.",
-      "Super! Onda kockasta košulja i patike.",
-      "Ceo dan je u pidžami."
+      "Možemo da jedemo bilo gde.",
+      "Ukus je ukus, obuci se kako god voliš.",
+      "Super! Onda kockasta košulja i patike."
      ]
     },
     {
@@ -587,28 +599,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is the belt?",
-     "optionsLang": "en",
+     "question": "*Gde je kaiš?*",
+     "optionsLang": "sr",
      "options": [
-      "Under the bed",
-      "Behind the mirror",
-      "In the wardrobe"
+      "Ispod kreveta",
+      "Iza ogledala",
+      "U ormaru"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *\"Iko\"? Ovde smo samo ti i ja. Pogledaj iza ogledala.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kad da dođem?",
-     "translation": "When should I come?",
-     "options": [
-      "Gde god hoćeš.",
-      "Kad god hoćeš.",
-      "Kad god hoću."
+     "type": "fill",
+     "text": "Kad god ___.",
+     "translation": "Whenever you want.",
+     "accepted": [
+      "hoćeš"
      ],
-     "correct": 1
+     "options": [
+      "hoću",
+      "hoćeš"
+     ]
     },
     {
      "id": "e4",
@@ -634,9 +647,9 @@
      "translation": "And the sleeves are short on you. Are you still growing?",
      "answer": "pick",
      "options": [
-      "Eto, rekla sam ti!",
+      "Pertle! Pazi da ne padneš.",
       "A rukavi su ti kratki. Zar rasteš?",
-      "Opeglao sam ti košulju."
+      "Daj mi bilo šta, žedan sam."
      ]
     },
     {
@@ -705,9 +718,9 @@
      "translation": "We can eat anywhere.",
      "answer": "pick",
      "options": [
-      "Izgubio sam kaiš u hotelu.",
+      "Eto vidiš, nije teško.",
       "Možemo da jedemo bilo gde.",
-      "Je l' prugasta majica čista?"
+      "Dođi bilo kad posle šest."
      ]
     },
     {
@@ -730,8 +743,8 @@
       "Take any T-shirt."
      ],
      "distractors": [
-      "then",
-      "name"
+      "she",
+      "wait"
      ]
     },
     {
@@ -834,9 +847,9 @@
      "translation": "Whatever Granny cooks, it's tasty.",
      "answer": "pick",
      "options": [
-      "Bilo ko može to da nauči.",
       "Šta god kuva baba, ukusno je.",
-      "Izgubio sam kaiš u hotelu."
+      "Ne mogu stajati ceo dan.",
+      "A rukavi su ti kratki. Zar rasteš?"
      ]
     },
     {
@@ -859,8 +872,8 @@
       "Buy whatever you need."
      ],
      "distractors": [
-      "sleeves",
-      "day"
+      "we've",
+      "wore"
      ]
     },
     {
@@ -963,9 +976,9 @@
      "translation": "Whenever she has a meeting, Una wears a blazer.",
      "answer": "pick",
      "options": [
-      "Kad god ima sastanak, Una nosi sako.",
-      "Kako god hoćeš.",
-      "Čim zatvorim oči, vidim avion."
+      "Možemo da jedemo bilo gde.",
+      "Direktor vas čeka.",
+      "Kad god ima sastanak, Una nosi sako."
      ]
     },
     {
@@ -988,8 +1001,8 @@
       "Sit wherever there's room."
      ],
      "distractors": [
-      "do",
-      "come"
+      "care",
+      "bed"
      ]
     },
     {
@@ -1092,9 +1105,9 @@
      "translation": "Whichever way you look at it, we're late.",
      "answer": "pick",
      "options": [
-      "Da li je iko zvao?",
-      "Kako god okreneš, kasnimo.",
-      "Hladno je, gde su ti rukavice?"
+      "Bilo ko može to da nauči.",
+      "Pidžama je na krevetu.",
+      "Kako god okreneš, kasnimo."
      ]
     },
     {
@@ -1117,8 +1130,8 @@
       "Taste is taste, dress however you like."
      ],
      "distractors": [
-      "wore",
-      "you've"
+      "young",
+      "on"
      ]
     },
     {
@@ -1222,9 +1235,9 @@
      "translation": "Have you eaten anything today?",
      "answer": "pick",
      "options": [
-      "Dođi bilo kad posle šest.",
-      "Da li si išta jeo danas?",
-      "Taj sako ti savršeno stoji."
+      "Ključ je uvek u džepu, gde god da idem.",
+      "Nije kraj sveta.",
+      "Da li si išta jeo danas?"
      ]
     },
     {
@@ -1247,8 +1260,8 @@
       "Does he ever say anything?"
      ],
      "distractors": [
-      "all",
-      "live"
+      "bought",
+      "any"
      ]
     },
     {
@@ -1351,9 +1364,9 @@
      "translation": "Whoever wants to can come.",
      "answer": "pick",
      "options": [
-      "Ko god hoće, neka dođe.",
       "Čim zatvorim oči, vidim avion.",
-      "Šta god da radim, mislim na tebe."
+      "Zovi me bilo kad.",
+      "Ko god hoće, neka dođe."
      ]
     },
     {
@@ -1376,8 +1389,8 @@
       "Whoever ironed this shirt, well done."
      ],
      "distractors": [
-      "pocket",
-      "then"
+      "laces",
+      "perfectly"
      ]
     },
     {
@@ -1455,8 +1468,8 @@
      "translation": "Your pyjamas are on the bed.",
      "answer": "pick",
      "options": [
-      "Šta god da radim, mislim na tebe.",
-      "Kupili smo veliko ogledalo.",
+      "Nije kraj sveta.",
+      "Ključ je uvek u džepu, gde god da idem.",
       "Pidžama je na krevetu."
      ]
     },
@@ -1492,9 +1505,9 @@
      "translation": "You've got excellent taste.",
      "answer": "pick",
      "options": [
-      "Kupili smo veliko ogledalo.",
-      "Moram stajati u redu.",
-      "Imaš odličan ukus."
+      "Imaš odličan ukus.",
+      "On je uvek u odelu.",
+      "Kupili smo veliko ogledalo."
      ]
     },
     {
@@ -1513,9 +1526,9 @@
      "translation": "I can't stand all day.",
      "answer": "pick",
      "options": [
-      "Gde god hoćeš.",
-      "Ne mogu stajati ceo dan.",
-      "Bilo ko može to da nauči."
+      "Džep mi je prazan.",
+      "Čim zatvorim oči, vidim avion.",
+      "Ne mogu stajati ceo dan."
      ]
     },
     {
@@ -1534,9 +1547,9 @@
      "translation": "Is the striped T-shirt clean?",
      "answer": "pick",
      "options": [
-      "Bilo ko može to da nauči.",
-      "Je l' prugasta majica čista?",
-      "Imaš odličan ukus."
+      "Naš direktor je mlad.",
+      "Hladno je, gde su ti rukavice?",
+      "Je l' prugasta majica čista?"
      ]
     },
     {
@@ -1565,7 +1578,7 @@
      "options": [
       "Košulja nije opeglana!",
       "Gde god živiš, zovi nas za slavu.",
-      "U pidžami? Kako god, samo dođi!"
+      "Naš direktor je mlad."
      ]
     },
     {
@@ -1590,9 +1603,9 @@
      "translation": "Have I ever forgotten anything?",
      "answer": "pick",
      "options": [
-      "Da li si išta jeo danas?",
       "Da li sam ikad išta zaboravio?",
-      "Bilo šta!"
+      "Gde god živiš, zovi nas za slavu.",
+      "Ima li igde mesta za parking?"
      ]
     },
     {
@@ -1611,9 +1624,9 @@
      "translation": "You can park anywhere.",
      "answer": "pick",
      "options": [
+      "Da li si išta jeo danas?",
       "Možeš da parkiraš bilo gde.",
-      "Kad god ima sastanak, Una nosi sako.",
-      "To nije tvoja briga."
+      "Zovi me bilo kad."
      ]
     },
     {
@@ -1632,9 +1645,9 @@
      "translation": "Our director's young.",
      "answer": "pick",
      "options": [
-      "Ko god hoće, neka dođe.",
-      "Uradi to kako god umeš.",
-      "Naš direktor je mlad."
+      "Naš direktor je mlad.",
+      "Izgubio sam kaiš u hotelu.",
+      "Da li je iko video moje rukavice?"
      ]
     },
     {
@@ -1653,9 +1666,9 @@
      "translation": "I don't care what they say.",
      "answer": "pick",
      "options": [
-      "Da li je iko zvao?",
+      "Bilo ko može to da nauči.",
       "Nije me briga šta kažu.",
-      "Sedi gde god ima mesta."
+      "Kako god se zove, taj momak je simpatičan."
      ]
     },
     {
@@ -1674,9 +1687,9 @@
      "translation": "There, I told you!",
      "answer": "pick",
      "options": [
-      "Da li je iko zvao?",
-      "Eto, rekla sam ti!",
-      "Ima li igde lepše nego ovde?"
+      "Imaš odličan ukus.",
+      "Da li je iko video moje rukavice?",
+      "Eto, rekla sam ti!"
      ]
     },
     {
@@ -1732,8 +1745,8 @@
       "He does care, he's only pretending to be indifferent."
      ],
      "distractors": [
-      "fall",
-      "whichever"
+      "back",
+      "any"
      ]
     },
     {
@@ -1759,8 +1772,8 @@
       "Pick at random."
      ],
      "distractors": [
-      "has",
-      "nice"
+      "whichever",
+      "trainers"
      ]
     },
     {
@@ -1786,8 +1799,8 @@
       "He's not what you think he is."
      ],
      "distractors": [
-      "told",
-      "ironed"
+      "excellent",
+      "end"
      ]
     },
     {
@@ -1955,9 +1968,9 @@
      "translation": "He's always in a suit.",
      "answer": "pick",
      "options": [
-      "On je uvek u odelu.",
-      "Pidžama je na krevetu.",
-      "Imaš gde da se vratiš."
+      "Eto, rekla sam ti!",
+      "Šta god da kažeš, ja idem.",
+      "On je uvek u odelu."
      ]
     },
     {
@@ -1976,9 +1989,9 @@
      "translation": "What have you got in your pocket?",
      "answer": "pick",
      "options": [
-      "Dođi bilo kad posle šest.",
-      "Čekaj me na aerodromu.",
-      "Šta imaš u džepu?"
+      "Da li je iko video moje rukavice?",
+      "Šta imaš u džepu?",
+      "Sedi gde god ima mesta."
      ]
     },
     {
@@ -1997,9 +2010,9 @@
      "translation": "Your laces! Mind you don't fall.",
      "answer": "pick",
      "options": [
+      "Bilo šta, gladan sam.",
       "Pertle! Pazi da ne padneš.",
-      "Super! Onda kockasta košulja i patike.",
-      "Kako god se zove, taj momak je simpatičan."
+      "Super! Onda kockasta košulja i patike."
      ]
     },
     {
@@ -2018,9 +2031,9 @@
      "translation": "Grandad always wore a hat.",
      "answer": "pick",
      "options": [
+      "Kupi šta god ti treba.",
       "Deda je uvek nosio šešir.",
-      "Uradi šta god hoćeš.",
-      "Uradi to kako god umeš."
+      "Možemo da jedemo bilo gde."
      ]
     },
     {
@@ -2124,82 +2137,85 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Why can't Alberto sleep?",
-    "optionsLang": "en",
+    "question": "*Zašto Alberto ne spava?*",
+    "optionsLang": "sr",
     "options": [
-     "It's too hot in the bedroom",
-     "Miloš is playing the guitar again",
-     "He's worried about his decision"
+     "Ima sumnje",
+     "Bučno je",
+     "Vruće je"
     ],
-    "correct": 2
+    "correct": 0,
+    "note": "Una: *Pristao si, a ipak imaš sumnje.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Why does Una say he can go?",
-    "optionsLang": "en",
+    "question": "*Zašto Alberto može da ide, po Uni?*",
+    "optionsLang": "sr",
     "options": [
-     "She's coming with him in any case",
-     "The salary's better and Milan is close",
-     "He has somewhere to come back to"
+     "Plata je bolja",
+     "Ima gde da se vrati",
+     "Ona ide sa njim"
     ],
-    "correct": 2
+    "correct": 1,
+    "note": "Una: *Pa baš zato možeš da ideš. Pošto imaš gde da se vratiš.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What is Alberto's condition?",
-    "optionsLang": "en",
+    "question": "*Koji je Albertov uslov?*",
+    "optionsLang": "sr",
     "options": [
-     "That she phones him every single evening",
-     "That she sells the car before he leaves",
-     "That she waits for him at the airport"
+     "Da Una proda auto",
+     "Da ga Una zove svako veče",
+     "Da ga Una čeka na aerodromu"
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Alberto: *Da me čekaš na aerodromu. Svaki put.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Ne spavaš?",
-    "translation": "You're not asleep?",
-    "options": [
-     "Ne, razmišljaš o poslu.",
-     "Da me čekaš na aerodromu. Svaki put.",
-     "Ne, razmišljam o poslu."
+    "type": "fill",
+    "text": "Ne, ___ o poslu.",
+    "translation": "No, I'm thinking about work.",
+    "accepted": [
+     "razmišljam"
     ],
-    "correct": 2
+    "options": [
+     "razmišljaš",
+     "razmišljam"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Šta te muči?",
-    "translation": "What's worrying you?",
-    "options": [
-     "Šta ako pogrešim ti?",
-     "Šta ako pogrešim?",
-     "Spavaću na celom krevetu!"
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "What if I make a mistake?",
+    "accepted": [
+     "Šta ako pogrešim?"
     ],
-    "correct": 1
+    "distractors": [
+     "titlova",
+     "uplatim"
+    ]
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Koji je tvoj uslov?",
-    "translation": "What's your condition?",
-    "options": [
-     "Da te čekaš na aerodromu.",
-     "Ne. Čim zatvorim oči, vidim avion.",
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "That you wait for me at the airport.",
+    "accepted": [
      "Da me čekaš na aerodromu."
     ],
-    "correct": 2
+    "distractors": [
+     "italijanski",
+     "slano"
+    ]
    },
    {
     "id": "e8",
@@ -2217,9 +2233,9 @@
     "translation": "You have somewhere to come back to.",
     "answer": "pick",
     "options": [
-     "Imaš gde da se vratiš.",
-     "Ko god hoće, neka dođe.",
-     "Kako god okreneš, kasnimo."
+     "Eto, rekla sam ti!",
+     "Gde god hoćeš.",
+     "Imaš gde da se vratiš."
     ]
    },
    {

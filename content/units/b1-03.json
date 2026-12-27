@@ -268,55 +268,47 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How did Nenad go to work in the old days?",
-     "optionsLang": "en",
+     "question": "*Kako je Nenad nekada išao na posao?*",
+     "optionsLang": "sr",
      "options": [
-      "On foot, with Lidija",
-      "By car, with a friend",
-      "By bike, every day"
+      "Peške",
+      "Autom",
+      "Biciklom"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Nenad: *Nekada sam svaki dan išao na posao biciklom.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What happened in Italy?",
-     "optionsLang": "en",
+     "question": "*Šta je Nenad izgubio u Italiji?*",
+     "optionsLang": "sr",
      "options": [
-      "He fell and broke his arm",
-      "He lost his passport",
-      "He met Lidija there"
+      "Novčanik",
+      "Telefon",
+      "Pasoš"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Nenad: *Svuda. A jednom sam izgubio pasoš u Italiji!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Šta radiš svako jutro?",
-     "translation": "What do you do every morning?",
-     "options": [
-      "Popijem kafu je.",
-      "Pijem kafu.",
-      "U devet."
-     ],
-     "correct": 1
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "I drink coffee.",
+     "accepted": [
+      "Pijem kafu."
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Jesi li ikad izgubio pasoš?",
-     "translation": "Have you ever lost your passport?",
-     "options": [
-      "Nikad, srećom.",
-      "Svaki put, srećom.",
-      "Pasoš je."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Nikad, srećom.",
+     "translation": "Never, luckily.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -397,8 +389,8 @@
      "translation": "We go to the cinema from time to time.",
      "answer": "pick",
      "options": [
-      "Ranije je ovde bila pekara.",
-      "Ovaj put.",
+      "Ključ od bicikla je kod mene.",
+      "Odjednom sam se setio gde je ključ.",
       "Povremeno idemo u bioskop."
      ]
     },
@@ -422,8 +414,8 @@
       "I learn new words daily."
      ],
      "distractors": [
-      "got",
-      "everything"
+      "it's",
+      "fell"
      ]
     },
     {
@@ -521,9 +513,9 @@
      "translation": "When I was little, I played football every day.",
      "answer": "pick",
      "options": [
-      "Jednom sam pao sa bicikla.",
-      "Jutros sam popio dve kafe.",
-      "Kad sam bio mali, svaki dan sam igrao fudbal."
+      "Odjednom.",
+      "Kad sam bio mali, svaki dan sam igrao fudbal.",
+      "Povremeno, kad ima vremena."
      ]
     },
     {
@@ -560,8 +552,8 @@
       "Nenad was always going to Italy."
      ],
      "distractors": [
-      "he",
-      "by"
+      "being",
+      "sometimes"
      ]
     },
     {
@@ -644,8 +636,8 @@
      "translation": "We've been to granny's in the village twice.",
      "answer": "pick",
      "options": [
+      "Uvek kupujem hleb ujutru.",
       "Dvaput smo bili kod babe na selu.",
-      "Svaki put kad dođem, baba kuva sarmu.",
       "Jednom sam pao sa bicikla."
      ]
     },
@@ -683,8 +675,8 @@
       "I called him twice."
      ],
      "distractors": [
-      "going",
-      "being"
+      "keep",
+      "come"
      ]
     },
     {
@@ -768,9 +760,9 @@
      "translation": "Suddenly I remembered!",
      "answer": "pick",
      "options": [
-      "Nekada sam pio mnogo kafe.",
-      "Bio sam svuda u Srbiji.",
-      "Odjednom sam se setio!"
+      "Odjednom sam se setio!",
+      "Ranije sam često putovao.",
+      "Obično idem peške na posao."
      ]
     },
     {
@@ -793,8 +785,8 @@
       "We were walking when suddenly it started snowing."
      ],
      "distractors": [
-      "she",
-      "passport"
+      "my",
+      "all"
      ]
     },
     {
@@ -892,9 +884,9 @@
      "translation": "Every time it rains, I'm late.",
      "answer": "pick",
      "options": [
-      "Nenad je stalno odlazio u Italiju.",
-      "Jednom sam zaboravio pasoš.",
-      "Svaki put kad pada kiša, kasnim."
+      "Svaki put kad pada kiša, kasnim.",
+      "Odjednom je došao Marko.",
+      "Povremeno idem u bioskop."
      ]
     },
     {
@@ -917,8 +909,8 @@
       "Sometimes we walk, sometimes we take the bus."
      ],
      "distractors": [
-      "up",
-      "this"
+      "day",
+      "rang"
      ]
     },
     {
@@ -1015,8 +1007,8 @@
      "translation": "This time I arrived on time!",
      "answer": "pick",
      "options": [
+      "Jednom sam pao sa bicikla.",
       "Stalno zaboravljam reči.",
-      "Stalno pada kiša ove nedelje!",
       "Ovaj put sam stigao na vreme!"
      ]
     },
@@ -1054,8 +1046,8 @@
       "I don't usually work on Saturdays, but this time I have to."
      ],
      "distractors": [
-      "words",
-      "granny"
+      "serbian",
+      "cinema"
      ]
     },
     {
@@ -1115,8 +1107,8 @@
      "translation": "I've been everywhere in Serbia.",
      "answer": "pick",
      "options": [
-      "Putovao sam mnogo kad sam bio student.",
-      "Svuda sam bio, sve sam video.",
+      "Svakodnevno učim nove reči.",
+      "Povremeno idemo u bioskop.",
       "Bio sam svuda u Srbiji."
      ]
     },
@@ -1136,9 +1128,9 @@
      "translation": "I've been everywhere, I've seen everything.",
      "answer": "pick",
      "options": [
-      "Odjednom je zazvonio telefon.",
-      "Odjednom sam se setio gde je ključ.",
-      "Svuda sam bio, sve sam video."
+      "Svuda sam bio, sve sam video.",
+      "Stalno kasni.",
+      "Nekad volim da budem sam."
      ]
     },
     {
@@ -1157,9 +1149,9 @@
      "translation": "In the old days I went everywhere by bike.",
      "answer": "pick",
      "options": [
-      "Jednom sam zaboravio pasoš.",
+      "Ključ od bicikla je kod mene.",
       "Nekada sam svuda išao biciklom.",
-      "Odjednom je zazvonio telefon."
+      "Pao je sa bicikla."
      ]
     },
     {
@@ -1178,9 +1170,9 @@
      "translation": "I've got the bike key.",
      "answer": "pick",
      "options": [
+      "Jednom sam zaboravio pasoš.",
       "Ključ od bicikla je kod mene.",
-      "Nekad idemo peške, nekad autobusom.",
-      "Nekad volim da budem sam."
+      "Bio sam svuda u Srbiji."
      ]
     },
     {
@@ -1199,9 +1191,9 @@
      "translation": "I keep forgetting words.",
      "answer": "pick",
      "options": [
-      "Obično pijem čaj, ali danas sam popio kafu.",
-      "Idem na posao biciklom.",
-      "Stalno zaboravljam reči."
+      "Stalno kasni.",
+      "Stalno zaboravljam reči.",
+      "Svuda ima ljudi."
      ]
     },
     {
@@ -1220,9 +1212,9 @@
      "translation": "Don't forget! I won't.",
      "answer": "pick",
      "options": [
-      "Povremeno idemo u bioskop.",
-      "Nemoj da zaboraviš! Neću.",
-      "Putovao sam mnogo kad sam bio student."
+      "Stalno zaboravljam ključeve.",
+      "Odjednom je došao Marko.",
+      "Nemoj da zaboraviš! Neću."
      ]
     },
     {
@@ -1241,9 +1233,9 @@
      "translation": "Suddenly I remembered where the key is.",
      "answer": "pick",
      "options": [
-      "Dvaput smo bili kod babe na selu.",
-      "Svaki put kad vidim Vesnu, priča mi sve.",
-      "Odjednom sam se setio gde je ključ."
+      "Odjednom sam se setio gde je ključ.",
+      "Odjednom je zazvonio telefon.",
+      "Pao je sa bicikla."
      ]
     },
     {
@@ -1296,8 +1288,8 @@
       "This is my routine."
      ],
      "distractors": [
-      "seaside",
-      "old"
+      "we've",
+      "seaside"
      ]
     },
     {
@@ -1323,8 +1315,8 @@
       "This is our daily life."
      ],
      "distractors": [
-      "work",
-      "take"
+      "everyone",
+      "tells"
      ]
     },
     {
@@ -1394,8 +1386,8 @@
       "That's the usual price."
      ],
      "distractors": [
-      "forget",
-      "alone"
+      "but",
+      "two"
      ]
     },
     {
@@ -1421,8 +1413,8 @@
       "Today I'm making an exception."
      ],
      "distractors": [
-      "i",
-      "took"
+      "arrived",
+      "this"
      ]
     },
     {
@@ -1555,16 +1547,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Koliko često vidiš Marka?",
-     "translation": "How often do you see Marko?",
-     "options": [
-      "Marko, naravno.",
-      "Povremeno, kad ima vremena.",
-      "Odjednom, kad ima vremena."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "From time to time, when he has time.",
+     "accepted": [
+      "Povremeno, kad ima vremena."
      ],
-     "correct": 1
+     "distractors": [
+      "reci",
+      "piva"
+     ]
     },
     {
      "id": "e3",
@@ -1616,9 +1608,9 @@
      "translation": "I speak Serbian with Una daily.",
      "answer": "pick",
      "options": [
+      "Putovao sam mnogo kad sam bio student.",
       "Svakodnevno pričam srpski sa Unom.",
-      "Jutros sam popio dve kafe.",
-      "Svaki put kad vidim Vesnu, priča mi sve."
+      "Svuda ima ljudi."
      ]
     },
     {
@@ -1638,8 +1630,8 @@
      "answer": "pick",
      "options": [
       "Putovao sam mnogo kad sam bio student.",
-      "Odjednom je došao Marko.",
-      "Jednom sam pao sa bicikla."
+      "Šetali smo kad je odjednom počeo sneg.",
+      "Kad sam bio mali, svaki dan sam igrao fudbal."
      ]
     },
     {

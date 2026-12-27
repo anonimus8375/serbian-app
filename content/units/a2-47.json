@@ -110,6 +110,10 @@
   "za niš": {
    "en": "to Niš"
   },
+  "putuju": {
+   "en": "(they) travel",
+   "vocab": "putovati"
+  },
   "kupe": {
    "en": "compartment",
    "vocab": "kupe"
@@ -334,55 +338,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where are they going?",
-     "optionsLang": "en",
+     "question": "*Kuda putuju?*",
+     "optionsLang": "sr",
      "options": [
-      "Novi Sad",
-      "Niš",
-      "Zlatibor"
+      "U Beograd",
+      "Na more",
+      "U Novi Sad"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Dobar dan. Dve karte za Novi Sad, molim.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Which platform?",
-     "optionsLang": "en",
+     "question": "*Sa kog perona polazi autobus?*",
+     "optionsLang": "sr",
      "options": [
-      "Three",
-      "Ten",
-      "One"
+      "Sa prvog",
+      "Sa desetog",
+      "Sa trećeg"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Prodavačica: *U deset i petnaest, sa trećeg perona.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "U jednom pravcu ili povratne?",
-     "translation": "One way or return?",
-     "options": [
-      "Povratne je.",
-      "Povratne, molim.",
-      "Povratna, molim."
+     "type": "fill",
+     "text": "___, molim.",
+     "translation": "Return tickets, please.",
+     "accepted": [
+      "Povratne"
      ],
-     "correct": 1
+     "options": [
+      "Povratne",
+      "Povratna"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Sa kog perona?",
-     "translation": "From which platform?",
-     "options": [
-      "Peron je.",
-      "Sa treći.",
-      "Sa trećeg."
+     "type": "fill",
+     "text": "Sa ___.",
+     "translation": "From the third one.",
+     "accepted": [
+      "trećeg"
      ],
-     "correct": 2
+     "options": [
+      "treći",
+      "trećeg"
+     ]
     },
     {
      "id": "e6",
@@ -417,10 +423,6 @@
       [
        "sedište",
        "seat"
-      ],
-      [
-       "prtljag",
-       "luggage"
       ]
      ]
     }
@@ -1794,16 +1796,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kako ste putovali?",
-     "translation": "How did you travel?",
-     "options": [
-      "Autobus, direktno.",
-      "Autobusom, direktno.",
-      "Stigli smo na stanicu!"
+     "type": "fill",
+     "text": "___, direktno.",
+     "translation": "By bus, direct.",
+     "accepted": [
+      "Autobusom"
      ],
-     "correct": 1
+     "options": [
+      "Autobus",
+      "Autobusom"
+     ]
     },
     {
      "id": "e3",

@@ -392,55 +392,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why is Marko down?",
-     "optionsLang": "en",
+     "question": "*Šta muči Marka?*",
+     "optionsLang": "sr",
      "options": [
-      "Ana has left him",
-      "He's ill and tired",
-      "Problems at work and money"
+      "Posao i pare",
+      "Tara",
+      "Ana"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Marko: *Zbog posla, opet. I zabrinut sam zbog para.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How does Marko feel at the end?",
-     "optionsLang": "en",
+     "question": "*Kakav je Marko sad?*",
+     "optionsLang": "sr",
      "options": [
-      "Relaxed",
-      "Furious",
-      "Scared"
+      "Uplašen je",
+      "Besan je",
+      "Opušten je"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Marko: *Sad sam opušten!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Šef je bio besan.",
-     "translation": "The boss was furious.",
-     "options": [
-      "Besan je.",
-      "Zbog šta?",
-      "Zbog čega?"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Zbog čega?",
+     "translation": "Why?",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Zabrinut sam.",
-     "translation": "I'm worried.",
-     "options": [
-      "Tu si ako ti nešto treba.",
-      "Zabrinut si.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm here if you need anything.",
+     "accepted": [
       "Tu sam ako ti nešto treba."
      ],
-     "correct": 2
+     "distractors": [
+      "kuva",
+      "sprema"
+     ]
     },
     {
      "id": "e6",
@@ -521,9 +517,9 @@
      "translation": "I'm relaxed at the seaside.",
      "answer": "pick",
      "options": [
-      "Razočaran sam.",
       "Opušten sam na moru.",
-      "Una je u lošem raspoloženju."
+      "Nisam uplašena, samo sam umorna.",
+      "Zagrli mamu!"
      ]
     },
     {
@@ -561,8 +557,8 @@
       "Mum is proud of Tara."
      ],
      "distractors": [
-      "will",
-      "i'm"
+      "you're",
+      "why"
      ]
     },
     {
@@ -645,9 +641,9 @@
      "translation": "I'm angry because of work.",
      "answer": "pick",
      "options": [
-      "Una je besna zbog mene.",
-      "Ljut sam zbog posla.",
-      "Muči me što ne znam srpski bolje."
+      "Opušten sam posle mora.",
+      "Imam dobar osećaj za sutra.",
+      "Ljut sam zbog posla."
      ]
     },
     {
@@ -670,8 +666,8 @@
       "I'm in a bad mood."
      ],
      "distractors": [
-      "ćevapi",
-      "at"
+      "it's",
+      "it'll"
      ]
     },
     {
@@ -768,8 +764,8 @@
      "translation": "I'm scared.",
      "answer": "pick",
      "options": [
-      "Pre utakmice smo jeli ćevape.",
-      "Bila sam razočarana, ali sad je dobro.",
+      "Danas nisam u lošem raspoloženju.",
+      "Opušten sam posle mora.",
       "Uplašen sam."
      ]
     },
@@ -808,8 +804,8 @@
       "Don't be worried."
      ],
      "distractors": [
-      "ate",
-      "know"
+      "excellent",
+      "sad"
      ]
     },
     {
@@ -895,9 +891,9 @@
      "translation": "Don't be disappointed.",
      "answer": "pick",
      "options": [
-      "Imam loš osećaj.",
-      "Ponosan sam na tebe.",
-      "Nemoj da budeš razočaran."
+      "Una je ponosna na mene.",
+      "Nemoj da budeš razočaran.",
+      "Hajde, zagrli me!"
      ]
     },
     {
@@ -920,8 +916,8 @@
       "I was disappointed, but now it's fine."
      ],
      "distractors": [
-      "in",
-      "we're"
+      "here",
+      "she's"
      ]
     },
     {
@@ -1018,9 +1014,9 @@
      "translation": "I'm angry because the boss shouts.",
      "answer": "pick",
      "options": [
-      "Ljut sam zato što šef viče.",
-      "Nisam uplašena, samo sam umorna.",
-      "Razočaran sam zbog utakmice."
+      "Una je izgubila ključeve.",
+      "Mama je ponosna na Taru.",
+      "Ljut sam zato što šef viče."
      ]
     },
     {
@@ -1043,8 +1039,8 @@
       "Because of work I have no time."
      ],
      "distractors": [
-      "on",
-      "everything"
+      "a",
+      "relaxed"
      ]
     },
     {
@@ -1141,9 +1137,9 @@
      "translation": "Everything will be fine.",
      "answer": "pick",
      "options": [
-      "U lošem sam raspoloženju.",
       "Sve će biti u redu.",
-      "Zašto viče šef?"
+      "Izvini, u lošem sam raspoloženju.",
+      "Ne budi razočaran, ima vremena."
      ]
     },
     {
@@ -1166,8 +1162,8 @@
       "Don't worry, it'll get better."
      ],
      "distractors": [
-      "going",
-      "anything"
+      "lost",
+      "ate"
      ]
     },
     {
@@ -1242,8 +1238,8 @@
      "translation": "She's scared, it's her first time going by plane.",
      "answer": "pick",
      "options": [
-      "Zbog čega si tužan?",
-      "Zagrli me.",
+      "Danas nisam u lošem raspoloženju.",
+      "Ne brini, biće bolje.",
       "Uplašena je, prvi put ide avionom."
      ]
     },
@@ -1264,8 +1260,8 @@
      "answer": "pick",
      "options": [
       "Posle utakmice idemo na pivo.",
-      "Zbog tebe!",
-      "Nemoj da budeš zabrinut."
+      "Zbog čega?",
+      "Imam loš osećaj."
      ]
     },
     {
@@ -1284,9 +1280,9 @@
      "translation": "Because it's late.",
      "answer": "pick",
      "options": [
-      "Zato što je kasno.",
-      "Nervozan sam, imam sastanak.",
-      "Zbog čega si tužan?"
+      "Tu sam ako ti nešto treba.",
+      "Sve će biti u redu.",
+      "Zato što je kasno."
      ]
     },
     {
@@ -1305,9 +1301,9 @@
      "translation": "Who's shouting? The neighbour upstairs!",
      "answer": "pick",
      "options": [
-      "Ko viče? Komšija odozgo!",
-      "Ponosna sam na tebe, ljubavi.",
-      "Muči me što ne znam srpski bolje."
+      "Zbog čega?",
+      "Zabrinut sam zbog para.",
+      "Ko viče? Komšija odozgo!"
      ]
     },
     {
@@ -1328,7 +1324,7 @@
      "options": [
       "Zbog posla nemam vremena.",
       "Ana je izgubila telefon.",
-      "Nemoj da budeš zabrinut."
+      "Zabrinuta sam za mamu."
      ]
     },
     {
@@ -1347,9 +1343,9 @@
      "translation": "I'm not scared, just tired.",
      "answer": "pick",
      "options": [
-      "Nisam uplašena, samo sam umorna.",
-      "Nemoj da budeš zabrinut.",
-      "U lošem sam raspoloženju."
+      "Ljut sam zbog posla.",
+      "Zato što je kasno.",
+      "Nisam uplašena, samo sam umorna."
      ]
     },
     {
@@ -1360,8 +1356,8 @@
      "translation": "Give Mum a hug!",
      "answer": "pick",
      "options": [
-      "Zabrinut sam.",
-      "Zabrinut sam zbog para.",
+      "Razočaran sam.",
+      "U lošem sam raspoloženju.",
       "Zagrli mamu!"
      ]
     },
@@ -1371,6 +1367,14 @@
      "type": "listen",
      "text": "Danas nisam u lošem raspoloženju.",
      "translation": "Today I'm not in a bad mood.",
+     "answer": "type"
+    },
+    {
+     "id": "e14",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Izvini, u lošem sam raspoloženju.",
+     "translation": "Sorry, I'm in a bad mood.",
      "answer": "type"
     }
    ]
@@ -1422,8 +1426,8 @@
       "Una is thrilled with the present."
      ],
      "distractors": [
-      "star",
-      "of"
+      "now",
+      "here"
      ]
     },
     {
@@ -1449,7 +1453,7 @@
       "What excitement!"
      ],
      "distractors": [
-      "worried",
+      "keys",
       "una"
      ]
     },
@@ -1476,8 +1480,8 @@
       "Don't be impatient!"
      ],
      "distractors": [
-      "seaside",
-      "i'm"
+      "why",
+      "mood"
      ]
     },
     {
@@ -1608,8 +1612,8 @@
       "I'm not jealous!"
      ],
      "distractors": [
-      "need",
-      "because"
+      "ate",
+      "star"
      ]
     },
     {
@@ -1635,8 +1639,8 @@
       "My colleague is a bit envious."
      ],
      "distractors": [
-      "good",
-      "for"
+      "beer",
+      "bothers"
      ]
     },
     {
@@ -1662,8 +1666,8 @@
       "Don't be shy."
      ],
      "distractors": [
-      "feeling",
-      "after"
+      "keys",
+      "late"
      ]
     },
     {
@@ -1790,8 +1794,8 @@
       "The little one is restless today."
      ],
      "distractors": [
-      "seaside",
-      "star"
+      "tara",
+      "relaxed"
      ]
     },
     {
@@ -1817,8 +1821,8 @@
       "I can feel tension in the office."
      ],
      "distractors": [
-      "why",
-      "what's"
+      "have",
+      "was"
      ]
     },
     {
@@ -1844,8 +1848,8 @@
       "Una is comforting her friend."
      ],
      "distractors": [
-      "my",
-      "proud"
+      "nervous",
+      "know"
      ]
     },
     {
@@ -2000,16 +2004,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Kako je Una?",
-     "translation": "How's Una?",
-     "options": [
-      "Dobro, ali je malo zabrinut.",
-      "Dobro, ali je malo zabrinuta.",
-      "Una je."
+     "type": "fill",
+     "text": "Dobro, ali je malo ___.",
+     "translation": "Fine, but she's a bit worried.",
+     "accepted": [
+      "zabrinuta"
      ],
-     "correct": 1
+     "options": [
+      "zabrinuta",
+      "zabrinut"
+     ]
     },
     {
      "id": "e3",
@@ -2061,9 +2065,9 @@
      "translation": "My mood is excellent.",
      "answer": "pick",
      "options": [
+      "Nisam uplašena, samo sam umorna.",
       "Raspoloženje mi je odlično.",
-      "Uplašen sam.",
-      "Ko viče? Komšija odozgo!"
+      "Una je besna!"
      ]
     },
     {
@@ -2082,9 +2086,9 @@
      "translation": "It bothers me that I don't know Serbian better.",
      "answer": "pick",
      "options": [
+      "Danas nisam u lošem raspoloženju.",
       "Muči me što ne znam srpski bolje.",
-      "Una je besna!",
-      "Zagrli mamu!"
+      "Uplašen sam."
      ]
     },
     {

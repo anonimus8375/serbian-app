@@ -107,8 +107,8 @@ tara: Kuliraj, to se tako kaže. Samo… nemam love. = Chill, it's just what peo
 you: Opet? A lova od keve? = Again? What about the money from your mum?
 tara: Vidi ti njega! Naučio si! Ne, dala mi je dva soma, i to je to. = Look at you! You've learned! No, she gave me two thousand, and that's it.
 
-qe: Why can't Tara pay for lunch? -> She's broke | She forgot her wallet | She's paying next time
-say tara: Idemo na klopu? = Shall we go for some food? -> Može, ali nemam love! | Može, ali nemam lova! | Baš je dobar lik.
+qs: Zašto Tara ne može da plati? -> Nema love | Zaboravila je novčanik | Kartica joj ne radi @3
+fill: Može, ali nemam ___! = Sure, but I've got no cash! -> love | lova
 fill: Nemam ___, plati ti! = I'm broke, you pay! -> love | lova | lovu
 grammar: slang-map
 s pick: E, brate, idemo na klopu? = Hey, bro, shall we go for some food?
@@ -125,9 +125,9 @@ tara: Ma kakvi! Provalila sam ga: gleda serije. = Not at all! I've caught him ou
 you: Dobar lik, u stvari. = A good guy, actually.
 tara: Znaš šta? Imaš pravo. Zovi ga na cugu! = You know what? You're right. Invite him for a drink!
 
-qe: What does Tara think of Miloš? -> She likes him | He's boring | He's too old
-qe: What's the new flatmate really doing? -> Watching series | Studying for exams | Sleeping all day
-say sara: Kakav je Stefan? = What's Stefan like? -> Baš je dobar lik. | Baš je dobra lik. | Tobože u biblioteci!
+qs: Kakav je Miloš, po Tari? -> Kul | Smor | Dosadan @2
+qs: Šta cimer stvarno radi? -> Gleda serije | Uči | Svira @6
+fill: Baš je ___ lik. = He's a really good guy. -> dobar | dobra
 s pick: Dobro, ja častim. A Miloš? = All right, it's on me. And Miloš?
 match: cuga = drink (slang); cimer = flatmate; kul = cool (slang); gotivim = I like, I'm fond of (slang); smor = a bore, a drag (slang)
 

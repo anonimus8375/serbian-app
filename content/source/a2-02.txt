@@ -89,10 +89,10 @@ you: Ko je bio tamo? = Who was there?
 marko: Svi! Ana, Stefan, Vesna… = Everyone! Ana, Stefan, Vesna…
 you: Sledeći put idem i ja! = Next time I'm coming too!
 
-qe: Where was Alberto on Saturday? -> In the village, at granny's | At work, in the office | At Marko's birthday party
-qe: How was the weather in the village? -> Cold | Hot | Rainy
-say marko: Gde si bio u subotu? = Where were you on Saturday? -> Bio sam kod babe. | Bila sam kod babe. | Sam bio kod babe.
-say marko: Kako je bilo? = How was it? -> Bilo je lepo! | Bio je lepo! | Bila je lepo!
+qs: Gde je Alberto bio u subotu? -> Na selu | Na žurci | Na poslu @2
+qs: Kakvo je bilo vreme na selu? -> Hladno | Toplo | Sunčano @4
+fill: ___ sam kod babe. = I was at Grandma's. (Alberto speaking) -> Bio | Bila
+fill: ___ je lepo! = It was lovely! -> Bilo | Bio | Bila
 q: “The party was great”: -> Žurka je bila super. | Žurka je bio super. | Žurka su bili super.
 match: bio = was (m); bila = was (f); bili = were (pl); svi = everyone; ljudi = people
 
@@ -189,7 +189,7 @@ roleplay: Your turn: Marko asks about Saturday
 + Važi, sledeći put! -> end
 - Svi su bio. :: Plural: *bili*. But just say: *Sledeći put idem i ja!*
 
-say stefan: Kako si proveo vikend? = How was your weekend? -> Bio sam kod babe. Bilo je lepo. | Bila sam kod babe. | Proveo je lepo.
+s listen: Bio sam kod babe. Bilo je lepo. = I was at Grandma's. It was nice.
 s type: Imali smo odličan vikend. = We had an excellent weekend.
 s tiles: Svi su bili na žurci. = Everyone was at the party.
 s listen: Bili smo kod Ane. Bilo je super. = We were at Ana's. It was great.

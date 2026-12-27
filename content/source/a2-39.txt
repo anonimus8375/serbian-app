@@ -87,10 +87,10 @@ una: Svi se smejemo, ljubavi. = We're all laughing, darling.
 jelena: Nadam se da ćemo ići zajedno na more sledećeg leta. = I hope we'll go to the seaside together next summer.
 you: I ja se nadam! = I hope so too!
 
-qe: What's in the photo? -> The beach where they met | The view from Una's flat | The mountains, Zlatibor
-qe: What is Alberto afraid of? -> Dogs | The sea | Una's dad
-say una: Sećaš li se? = Do you remember? -> Sećam se! | Sećaš se! | Sećam li.
-say jelena: Alberto se bojao psa! = Alberto was scared of the dog! -> Ne smej se! | Ne smeješ se! | Alberto, komšija.
+qs: Koga su upoznali na plaži? -> Alberta | Jelenu | Marka @2
+qs: Alberto, čega se bojiš? -> Bojim se pasa. | Bojim se mora. | Ne bojim se. @7
+fill: ___ se! = I remember! -> Sećam | Sećaš
+fill: Ne ___ se! = Don't laugh! -> smej | smeješ
 q: “I hope you'll come”: -> Nadam se da ćeš doći. | Nadam da ćeš doći. | Se nadam da ćeš doći.
 match: sećam = (I) remember; šalim = (I) joke; smejem = (I) laugh; bojim = (I) fear; nadam = (I) hope
 
@@ -176,7 +176,7 @@ roleplay: Your turn: old photos with Jelena
 + Nadam se da hoćemo! -> end
 - Nadam da hoćemo. :: *Nadam se*.
 
-say tara: Šta je smešno? = What's funny? -> Ništa, šalim se. | Ništa, šališ se. | Smešno je.
+fill: Ništa, ___ se. = Nothing, I'm joking. -> šalim | šališ
 s type: Ne sećam se. = I don't remember.
 s tiles: Nadam se da je bolje. = I hope it's better.
 s listen: Bojiš li se pasa? Ne bojim se. = Are you afraid of dogs? I'm not.

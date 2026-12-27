@@ -88,8 +88,8 @@ you: Radim u jednoj firmi, u kancelariji. = I work in a company, in an office.
 ana: Gde je firma? U centru? = Where's the company? In the centre?
 you: Da, ali danas radim od kuće. = Yes, but today I'm working from home.
 
-qe: Where is Alberto working today? -> From home | In the office | At university
-say ana: Čime se baviš? = What do you do? -> Radim u jednoj firmi. | Dobro sam, hvala. | Iz Italije sam.
+qs: Gde Alberto radi danas? -> Od kuće | U kancelariji | Na fakultetu @4
+s tiles-en: Gde je firma? U centru? = Where's the company? In the centre?
 s pick: Alberto, čime se baviš? = Alberto, what do you do?
 s tiles-en: Radim u jednoj firmi, u kancelariji. = I work in a company, in an office.
 match: firma = company; kancelarija = office; šef = boss; kolega = colleague; u jednoj firmi = in a company
@@ -103,8 +103,8 @@ marko: Tara je studentkinja. Studira na fakultetu. = Tara is a student. She stud
 ana: Sviđa ti se posao, Alberto? = Do you like your job, Alberto?
 you: Sviđa mi se! = I like it!
 
-qe: What does Ana do? -> She's a doctor | She's a programmer | She's a student
-say ana: Sviđa ti se posao? = Do you like your job? -> Sviđa mi se! | Sviđa ti se! | Ne razumem.
+qs: Šta je Ana? -> Lekarka | Programerka | Studentkinja @1
+s type: Sviđa mi se! = I like it!
 q: Tara studies at university. She is: -> studentkinja | student | lekar
 s pick: Tara je studentkinja. Studira na fakultetu. = Tara is a student. She studies at university.
 match: posao = job; lekarka = doctor (woman); programer = programmer, developer (man); studentkinja = student (woman); studira = (he, she) studies
@@ -199,7 +199,7 @@ roleplay: Your turn: Ana asks about your work
 + Da, sviđa mi se posao. -> end
 - Sviđa ti se! :: About yourself: *Sviđa mi se*.
 
-say stefan: Gde je šef? = Where's the boss? -> Na poslu. | Zovem se Alberto. | Sviđa mi se.
+s type: Na poslu. = At work.
 s type: Ja sam student, a Ana je lekarka. = I'm a student, and Ana is a doctor.
 s tiles: Konobar i prodavačica rade u centru. = The waiter and the shop assistant work in the centre.
 s listen: Inženjer je moj kolega. = The engineer is my colleague.

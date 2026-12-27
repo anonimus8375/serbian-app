@@ -32,6 +32,9 @@ zdrav = healthy (masculine)
 ćuti = hush! be quiet! [v impf ćutati]
 pričate ~ pričati = you talk (Vi, plural)
 
+## forms
+štede ~ štedeti = (they) save (money)
+
 ## english
 goal = cilj
 reason = razlog / razloga
@@ -75,11 +78,11 @@ duda: Bravo, deco. A ja ću vam dati malo para za put. = Well done, kids. And I'
 una: Ne, baba, nema potrebe! = No, granny, there's no need!
 duda: Ćuti i jedi. = Hush and eat.
 
-qe: Why does Alberto study Serbian? -> To talk to Una's parents and understand Duda | To get a better job at a big Serbian company | To pass an exam at the university in Belgrade
-qe: How long does he practise every day? -> Fifteen minutes | About an hour | Never, only on Sundays
-qe: Why are Alberto and Una saving? -> For a trip to Greece | For a flat in the centre | For a new car
-say duda: Zašto toliko učiš? = Why do you study so much? -> Da bih razgovarao sa Uninim roditeljima. | Da sam razgovarao sa Uninim roditeljima. | Svaki dan vežbam malo.
-say duda: Kako učiš? = How do you study? -> Svaki dan vežbam malo. | Svaki dan vežbaš malo. | Kupio bih kuću na moru.
+qs: Zašto Alberto uči srpski? -> Da bi razgovarao sa Uninim roditeljima | Da bi našao bolji posao | Da bi radio sa Unom @2
+qs: Koliko Alberto vežba svaki dan? -> Petnaest minuta | Oko sat vremena | Pet minuta @6
+qs: Za šta Alberto i Una štede? -> Za put u Grčku | Za stan u centru | Za nov auto @7
+s listen: Da bih razgovarao sa Uninim roditeljima. = To talk to Una's parents.
+fill: Svaki dan ___ malo. = I practise a little every day. -> vežbam | vežbaš
 fill: Učim srpski ___ razgovaram sa Unom. = I'm learning Serbian to talk with Una. -> da | jer | ako
 match: cilj = goal; razlog = reason; štedim = I'm saving; napredujem = I'm making progress; vežbam = I practise
 
@@ -176,7 +179,7 @@ roleplay: Your turn: tell Duda why you study
 + Hvala, baba, sami ćemo. -> end
 - Daj više! :: Not very polite with granny! *Hvala, baba, ali nema potrebe.*
 
-say nenad: Zašto si ustao tako rano? = Why did you get up so early? -> Da bih stigao na posao. | Da bi stigao na posao. | Kolege s posla.
+fill: Da ___ stigao na posao. = To get to work on time. -> bih | bi
 s type: Učim da bih razumeo. = I study so that I understand.
 s tiles: Zvala sam da ti kažem nešto lepo. = I called to tell you something nice.
 s listen: Idem u teretanu da bih bio zdrav. = I go to the gym to stay healthy.
@@ -219,6 +222,7 @@ s pick: To je jednostavan recept. = It's a simple recipe.
 s listen: Život na selu je jednostavan. = Life in the village is simple.
 s pick: Mnogo trošim kad putujem. = I spend a lot when I travel.
 s listen: Jeste li razgovarali sa Tarom? = Have you talked to Tara?
+s listen: Zašto si ustao tako rano? = Why did you get up so early? (to a man)
 
 ## extra Reach your goal
 postići = to achieve [v pf] | Hoću nešto da postignem. = I want to achieve something. | postignem = I achieve

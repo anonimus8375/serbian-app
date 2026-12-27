@@ -346,55 +346,53 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who made the sarma?",
-     "optionsLang": "en",
+     "question": "*Kad je Lidija napravila sarmu?*",
+     "optionsLang": "sr",
      "options": [
-      "Nenad, last night",
-      "Lidija, this morning",
-      "Una and her granny"
+      "Juče",
+      "Jutros",
+      "Sinoć"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Lidija: *Uzmi sarmu, napravila sam je jutros.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Nenad offer?",
-     "optionsLang": "en",
+     "question": "*Šta hoće Nenad?*",
+     "optionsLang": "sr",
      "options": [
-      "More sarma",
-      "One rakija",
-      "A coffee"
+      "Da jede sarmu",
+      "Da popije kafu",
+      "Da popije rakiju sa Albertom"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Nenad: *Onda popij bar jednu rakiju!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Uzimaj, ima još!",
-     "translation": "Go on, there's more!",
-     "options": [
-      "Hvala, uzimaj više.",
-      "Predivno je, mirno!",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Thanks, I can't eat any more.",
+     "accepted": [
       "Hvala, ne mogu više."
      ],
-     "correct": 2
+     "distractors": [
+      "rakija",
+      "zgodna"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Popij bar jednu!",
-     "translation": "At least have one!",
-     "options": [
-      "Puno posla, ali dobro.",
-      "Dobro, samo jednu.",
-      "Dobro, pij jednu."
-     ],
-     "correct": 1
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "OK, just one.",
+     "accepted": [
+      "Dobro, samo jednu."
+     ]
     },
     {
      "id": "e6",
@@ -475,9 +473,9 @@
      "translation": "Eat it all up!",
      "answer": "pick",
      "options": [
-      "Sačuvaj račun.",
-      "Pojedi sve!",
-      "Nemoj da padneš sa bicikla!"
+      "Popij!",
+      "Javljaj nam kako je.",
+      "Pojedi sve!"
      ]
     },
     {
@@ -514,8 +512,8 @@
       "Wait for me in front of the house."
      ],
      "distractors": [
-      "fine",
-      "phone"
+      "take",
+      "your"
      ]
     },
     {
@@ -600,8 +598,8 @@
      "answer": "pick",
      "options": [
       "Dolazite kad god hoćete.",
-      "Hvala na svemu, bilo je divno.",
-      "Uzimajte, sve je domaće."
+      "Pij, pij, ima još!",
+      "Pozovi me sutra."
      ]
     },
     {
@@ -638,8 +636,8 @@
       "Keep us posted on how it is."
      ],
      "distractors": [
-      "we're",
-      "lovely"
+      "ok",
+      "got"
      ]
     },
     {
@@ -722,9 +720,9 @@
      "translation": "Don't worry.",
      "answer": "pick",
      "options": [
-      "Ne diraj mi telefon!",
-      "Uzmi kišobran, pada kiša.",
-      "Nemojte da brinete."
+      "Poslužite se, ima svega.",
+      "Nemojte da brinete.",
+      "Dolazite kod nas i leti!"
      ]
     },
     {
@@ -761,8 +759,8 @@
       "Don't fall!"
      ],
      "distractors": [
-      "care",
-      "mind"
+      "bike",
+      "this"
      ]
     },
     {
@@ -846,9 +844,9 @@
      "translation": "Go on, kids, take some!",
      "answer": "pick",
      "options": [
-      "Uzimajte, deco!",
-      "Dolazite kad god hoćete.",
-      "Uzmi još jedno parče."
+      "Sačuvaj ovu poruku.",
+      "Javljajte se kad stignete.",
+      "Uzimajte, deco!"
      ]
     },
     {
@@ -871,8 +869,8 @@
       "Go on, take some, there's more!"
      ],
      "distractors": [
-      "watch",
-      "posted"
+      "it",
+      "right"
      ]
     },
     {
@@ -969,9 +967,9 @@
      "translation": "Look after the key, we haven't got another one.",
      "answer": "pick",
      "options": [
-      "Kad dođeš, ne zaboravi kolače. Nemoj da zaboraviš!",
-      "Divno je ovde!",
-      "Čuvaj ključ, nemamo drugi."
+      "Posluži se sam, sve je na stolu.",
+      "Čuvaj ključ, nemamo drugi.",
+      "Nemoj da voziš brzo."
      ]
     },
     {
@@ -994,8 +992,8 @@
       "Save me a seat, I'm coming right away."
      ],
      "distractors": [
-      "invite",
-      "everything's"
+      "i",
+      "table"
      ]
     },
     {
@@ -1092,8 +1090,8 @@
      "translation": "Drive slowly and let me know when you arrive.",
      "answer": "pick",
      "options": [
-      "Popij čaj i idi na posao.",
-      "Čuvaj mi torbu, molim te.",
+      "Posluži se!",
+      "Uzmi kišobran, pada kiša.",
       "Vozi polako i javi kad stigneš."
      ]
     },
@@ -1131,8 +1129,8 @@
       "Take care and keep in touch!"
      ],
      "distractors": [
-      "car",
-      "everything"
+      "both",
+      "bag"
      ]
     },
     {
@@ -1193,9 +1191,9 @@
      "translation": "Come to us in summer too!",
      "answer": "pick",
      "options": [
-      "Ulazi, slobodno!",
-      "Dolazite kod nas i leti!",
-      "Pazi, auto!"
+      "Ulazi!",
+      "Poslužite se!",
+      "Dolazite kod nas i leti!"
      ]
     },
     {
@@ -1214,9 +1212,9 @@
      "translation": "Invite both Ana and Marko.",
      "answer": "pick",
      "options": [
-      "Sedi, sedi!",
       "Pozovi i Anu i Marka.",
-      "Uzmi još jedno parče."
+      "Pazi da ne padneš!",
+      "Nemoj da zaboraviš pasoš!"
      ]
     },
     {
@@ -1235,9 +1233,9 @@
      "translation": "Save this message.",
      "answer": "pick",
      "options": [
-      "Uzimajte, sve je domaće.",
       "Sačuvaj ovu poruku.",
-      "Nemojte da kasnite."
+      "Uzimajte, sve je domaće.",
+      "Čuvaj mi torbu, molim te."
      ]
     },
     {
@@ -1256,7 +1254,7 @@
      "translation": "Don't be late (Vi).",
      "answer": "pick",
      "options": [
-      "Ulazi, Vesna, sedi!",
+      "Ulazi, slobodno!",
       "Ne brinite za mene.",
       "Nemojte da kasnite."
      ]
@@ -1277,9 +1275,9 @@
      "translation": "Go on, take some, it's all homemade.",
      "answer": "pick",
      "options": [
+      "Dobro, samo jednu.",
       "Uzimajte, sve je domaće.",
-      "Javljaj se!",
-      "Čuvaj se i javljaj se!"
+      "Sačekaj malo."
      ]
     },
     {
@@ -1306,8 +1304,8 @@
      "translation": "Don't touch my phone!",
      "answer": "pick",
      "options": [
-      "Stanite, molim Vas!",
-      "Uzimajte, deco!",
+      "Javljajte se, deco!",
+      "Nemoj da zaboraviš pasoš!",
       "Ne diraj mi telefon!"
      ]
     },
@@ -1328,8 +1326,8 @@
      "answer": "pick",
      "options": [
       "Bar jednom nedeljno, zovi mamu.",
-      "Ulazi, Vesna, sedi!",
-      "Ne brinite, sve je u redu. Nemojte da brinete!"
+      "Nemojte da brinete za nas.",
+      "Popij čaj i idi na posao."
      ]
     },
     {
@@ -1348,9 +1346,9 @@
      "translation": "It's lovely here!",
      "answer": "pick",
      "options": [
-      "Divno je ovde!",
-      "Sedi, sedi!",
-      "Stani ovde, molim te."
+      "Nemoj da padneš sa bicikla!",
+      "Nemoj da padneš!",
+      "Divno je ovde!"
      ]
     },
     {
@@ -1369,9 +1367,9 @@
      "translation": "Call me whenever you need.",
      "answer": "pick",
      "options": [
-      "Sedi, sedi!",
-      "Čuvaj se i javljaj se!",
-      "Zovi me kad god treba."
+      "Pojedi ovo, dobro je za tebe.",
+      "Zovi me kad god treba.",
+      "Bar jednom nedeljno, zovi mamu."
      ]
     },
     {
@@ -1390,8 +1388,8 @@
      "translation": "Let us know when you arrive.",
      "answer": "pick",
      "options": [
-      "Nemojte da kasnite.",
-      "Pozovi i Anu i Marka.",
+      "Vozi polako i javi kad stigneš.",
+      "Nemoj da padneš!",
       "Javljajte se kad stignete."
      ]
     },
@@ -1419,9 +1417,9 @@
      "translation": "Don't worry about us.",
      "answer": "pick",
      "options": [
-      "Ne diraj!",
-      "Ulazi!",
-      "Nemojte da brinete za nas."
+      "Pozovi me sutra.",
+      "Nemojte da brinete za nas.",
+      "Sačuvaj mi mesto, odmah dolazim."
      ]
     },
     {
@@ -1440,9 +1438,9 @@
      "translation": "Help yourselves, there's plenty of everything.",
      "answer": "pick",
      "options": [
-      "Zovi me kad god treba.",
-      "Poslužite se, ima svega.",
-      "Nemojte da brinete za nas."
+      "Nemoj da kasniš!",
+      "Javljajte se, deco!",
+      "Poslužite se, ima svega."
      ]
     },
     {
@@ -1453,9 +1451,9 @@
      "translation": "Don't worry, it's all fine.",
      "answer": "pick",
      "options": [
-      "Sačuvaj račun.",
+      "Nemoj da padneš sa bicikla!",
       "Ne brinite, sve je u redu.",
-      "Vozi polako i javi kad stigneš."
+      "Nemoj da zaboraviš!"
      ]
     },
     {
@@ -1523,8 +1521,8 @@
       "Remember this number."
      ],
      "distractors": [
-      "little",
-      "there's"
+      "here",
+      "umbrella"
      ]
     },
     {
@@ -1550,8 +1548,8 @@
       "You have an excellent memory."
      ],
      "distractors": [
-      "know",
-      "take"
+      "great",
+      "coming"
      ]
     },
     {
@@ -1577,8 +1575,8 @@
       "You remind me of my sister."
      ],
      "distractors": [
-      "passport",
-      "drink"
+      "in",
+      "be"
      ]
     },
     {
@@ -1701,8 +1699,8 @@
       "Be careful on the road."
      ],
      "distractors": [
-      "slice",
-      "you're"
+      "key",
+      "slice"
      ]
     },
     {
@@ -1728,8 +1726,8 @@
       "Beware of the dog!"
      ],
      "distractors": [
-      "least",
-      "worry"
+      "come",
+      "a"
      ]
     },
     {
@@ -1889,16 +1887,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Sutra putujem za Grčku!",
-     "translation": "I'm off to Greece tomorrow!",
-     "options": [
-      "Super! Čuvaj se i javljaj se!",
-      "Stari prijatelji sa fakulteta.",
-      "Super! Čuvaj se i nemoj!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Great! Take care and keep in touch!",
+     "accepted": [
+      "Super! Čuvaj se i javljaj se!"
      ],
-     "correct": 0
+     "distractors": [
+      "popio",
+      "brini"
+     ]
     },
     {
      "id": "e3",
@@ -1951,9 +1949,9 @@
      "translation": "Take an umbrella, it's raining.",
      "answer": "pick",
      "options": [
-      "Pozovi Marka i reci mu da kasnimo.",
-      "Pojedi sve!",
-      "Uzmi kišobran, pada kiša."
+      "Stanite, molim Vas!",
+      "Uzmi kišobran, pada kiša.",
+      "Uzimajte, deco!"
      ]
     },
     {
@@ -1972,9 +1970,9 @@
      "translation": "Take your medicine and go to bed.",
      "answer": "pick",
      "options": [
-      "Javljaj se!",
+      "Posluži se sam, sve je na stolu.",
       "Popij lek i idi u krevet.",
-      "Nemoj da padneš!"
+      "Javljaj nam kako je."
      ]
     },
     {

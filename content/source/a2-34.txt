@@ -98,10 +98,10 @@ ana: Alberto, zakaži pregled. Kašlješ već pet dana! = Alberto, book a check-
 you: Važi, Ana. Zakazaću termin za sutra. = OK, Ana. I'll book an appointment for tomorrow.
 ana: I nemoj da piješ lek bez lekara! = And don't take medicine without a doctor!
 
-qe: Since when has Alberto had a sore throat? -> Since yesterday | Since Saturday | For a week
-qe: How often should he take the medicine? -> Three times a day, after meals | Once a day, before breakfast | Twice a day, before bed
-say prodavacica: Izvolite? = Can I help you? -> Treba mi nešto za grlo. | Treba mi grlo. | Grlo je.
-say prodavacica: Od kada Vas boli? = Since when has it been hurting? -> Od juče. | Do juče. | Juče od.
+qs: Od kada Alberta boli grlo? -> Od juče | Od subote | Od ponedeljka @2
+qs: Kad Alberto treba da pije lek? -> Tri puta dnevno, posle jela | Jednom dnevno, pre doručka | Dva puta dnevno, pre spavanja @5
+s tiles: Treba mi nešto za grlo. = I need something for my throat.
+s type: Od juče. = Since yesterday.
 q: “Take three times a day”: -> Pijte tri puta dnevno. | Pijte tri put dnevno. | Pijte tri puta dan.
 match: lek = medicine; tableta = tablet; sirup = syrup; pregled = check-up; termin = appointment
 
@@ -195,7 +195,7 @@ roleplay: Your turn: buy medicine for your cold
 + Hvala, doviđenja! -> end
 - Idite kod lekara. :: That's her advice. Say *Važi, hvala!*
 
-say lekar: Šta Vas boli? = What hurts? -> Grlo, od juče. | Grlo, do juče. | Dvadesetog marta.
+s type: Grlo, od juče. = My throat, since yesterday.
 s type: Treba mi lek za glavu. = I need medicine for my head.
 s tiles: Zakazaću pregled za petak. = I'll book a check-up for Friday.
 s listen: Imate li alergiju? = Do you have any allergies?
@@ -230,6 +230,7 @@ s listen: Bolestan sam od ponedeljka. = I've been ill since Monday.
 s pick: Pijem tabletu pre jela. = I take a tablet before meals.
 s pick: Zakaži termin za mene. = Book an appointment for me.
 s listen: Bio sam bolestan cele nedelje. = I was ill all week.
+s listen: Malo rakije? = A bit of rakija?
 
 ## extra At the surgery
 ordinacija = surgery, practice [n f] | Gde je Vaša ordinacija? = Where is your surgery?
@@ -272,8 +273,8 @@ lidija: Nenade! Alberto, jesi li naučio da praviš sarmu? = Nenad! Alberto, hav
 you: Jesam! Una kaže da je kao Vaša. = I have! Una says it's like yours.
 lidija: Kao moja? Videćemo! = Like mine? We'll see!
 
-qe: What does Lidija say is the best medicine? -> Soup | Rakija | Tea
-qe: Why can't Alberto drink rakija? -> He's taking tablets | He doesn't like it | He's driving
-qe: How good is Alberto's sarma, says Una? -> Like Lidija's | Better than Lidija's | Terrible
-say nenad: Malo rakije? = A bit of rakija? -> Hvala, ali ne smem. | Hvala, ali ne moram. | Sedi, sedi. Jedi supu, to je najbolji lek!
-say lidija: Kako si? = How are you? -> Bolje sam, hvala. | Dobar sam, hvala. | Jesam! Una kaže da je kao Vaša.
+qs: Šta je najbolji lek, po Lidiji? -> Supa | Rakija | Čaj @3
+qs: Zašto Alberto ne sme da pije rakiju? -> Pije tablete | Vozi auto | Ne voli je @5
+qs: Kakva je Albertova sarma? -> Kao Lidijina | Dobra, ali mala | Nije dobra @9
+s tiles: Hvala, ali ne smem. = Thanks, but I'm not allowed.
+s listen: Bolje sam, hvala. = I'm better, thanks.

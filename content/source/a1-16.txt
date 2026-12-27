@@ -50,6 +50,9 @@ još nešto = anything else
 konobarica = waitress [n f]
 zašto ne = why not
 
+## forms
+pije ~ piti = (he, she) drinks
+
 ## english
 coffee = kafa
 tea = čaj
@@ -107,8 +110,8 @@ ana: Može jedna kafa sa mlekom? = Can I have a coffee with milk?
 una: Za mene čaj, molim. = A tea for me, please.
 konobar: A Vi? = And you?
 
-qe: What does Una order? -> Tea | Coffee with milk | A beer
-say konobar: Izvolite. = What can I get you? -> Ja ću kapućino. | Hvala lepo. | Doviđenja.
+qs: Šta hoće Una? -> Čaj | Kafu sa mlekom | Pivo @3
+s tiles: Ja ću kapućino. = I'll have a cappuccino.
 q: “Can I have a coffee?”: -> Može jedna kafa? | Može jedan kafa? | Može jedno kafa?
 s pick: Može jedna kafa sa mlekom? = Can I have a coffee with milk?
 match: kafa = coffee; čaj = tea; sok = juice; može jedna kafa = can I have a coffee?; sa mlekom = with milk
@@ -124,8 +127,8 @@ you: Hoću jedno pivo! = I want a beer!
 una: Pivo? Sad? = A beer? Now?
 you: Zašto ne? = Why not?
 
-qe: How does Alberto take his cappuccino? -> Without sugar | With sugar | With milk
-say konobar: Sa šećerom? = With sugar? -> Bez šećera, hvala. | Sa šećer, hvala. | Za mene čaj.
+qs: Kako Alberto pije kapućino? -> Bez šećera | Sa šećerom | Bez mleka @3
+s tiles: Bez šećera, hvala. = Without sugar, thanks.
 s pick: Alberto, hoćeš još nešto? = Alberto, do you want anything else?
 s tiles-en: Hoću jedno pivo! = I want a beer!
 match: voda = water; pivo = beer; kiselu vodu = sparkling water (as object); sa šećerom = with sugar; bez šećera = without sugar
@@ -164,7 +167,7 @@ s listen: Kafa sa mlekom. = Coffee with milk.
 s pick: Espreso bez šećera. = An espresso without sugar.
 s type: Kapućino, molim. = A cappuccino, please.
 s tiles-en: Može domaća kafa? = Can I have a Turkish coffee?
-qe: “Domaća kafa” is: -> Turkish-style coffee | instant coffee with milk | a double espresso
+qe: *Domaća kafa* What is it? -> Turkish-style coffee | instant coffee with milk | a double espresso
 s listen: Volim domaću kafu. = I love Turkish coffee.
 s type-en: Pijem kafu sa mlekom. = I drink coffee with milk / I have coffee with milk
 match: domaća kafa = Turkish coffee; mleko = milk; šećer = sugar; sa ledom = with ice; kafu = coffee (object)
@@ -201,7 +204,7 @@ say una: Šta ćeš? = What will you have? -> Ja ću čaj. | Ja sam čaj. | Za t
 s tiles: Još jedno pivo, molim. = Another beer, please.
 s listen: Još jedna kafa? = Another coffee?
 s pick: Za mene vino. = Wine for me.
-say konobarica: Još nešto? = Anything else? -> Ne, hvala. To je sve. | Hvala, doviđenja. | Može jedno.
+s listen: Ne, hvala. To je sve. = No, thanks. That's all.
 s type: Još jednu kafu, molim. = Another coffee, please.
 s tiles-en: Hoćeš pivo? Zašto ne! = Do you want a beer? Why not!
 s listen: Kisela voda sa ledom. = Sparkling water with ice.
@@ -226,7 +229,7 @@ roleplay: Your turn: order at the café
 + Ne, hvala. To je sve. -> end
 - Još jedan pivo. :: *Pivo* is neuter: *još jedno pivo*.
 
-say ana: Hoćeš kafu? = Do you want a coffee? -> Neću, hvala. Hoću čaj. | Hoćeš, hvala. | Hoće čaj.
+s tiles: Neću, hvala. Hoću čaj. = I don't, thanks. I want tea.
 s type: Ja ću domaću kafu, a Una čaj. = I'll have a Turkish coffee, and Una a tea.
 s tiles: Može kisela voda bez leda? = Can I have sparkling water without ice?
 s listen: Hoće li Ana sok? = Does Ana want juice?
@@ -243,7 +246,7 @@ s tiles: Mleko, molim. = Milk, please.
 s type: Voda bez leda. = Water without ice.
 s listen: Sok bez leda, molim. = Juice without ice, please.
 s type-en: Pijem pivo. = I drink beer / I'm drinking beer
-say konobar: Šta ćete? = What will you have? -> Za mene domaća kafa. | Za tebe domaća kafa. | Šta ćete?
+s tiles: Za mene domaća kafa. = A homemade coffee for me.
 s pick: Šta ćete vi? = What will you all have?
 s type-en: Još jedno pivo! = Another beer! / One more beer!
 s tiles: Konobarica je mlada. = The waitress is young.
@@ -251,6 +254,8 @@ s listen: Konobarica nije ovde. = The waitress isn't here.
 s pick: Konobarica je ovde. = The waitress is here.
 s tiles-en: Ovo je za tebe. = This is for you.
 s listen: Kafa je za nju. = The coffee is for her.
+s listen: Kafa, mleko i šećer. = Coffee, milk and sugar.
+s listen: Šta ćete? = What will you have?
 
 ## extra At the bar
 makijato = macchiato [n m] | Ja ću jedan makijato. = I'll have a macchiato.

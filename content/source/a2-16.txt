@@ -79,10 +79,10 @@ luka: Valjda je kauč dobar… = I hope the sofa's OK…
 you: Videćemo! Ja ću da kuvam ćevape, obećavam. = We'll see! I'll make ćevapi, I promise.
 luka: Odlično. Zvaću te u petak! = Great. I'll call you on Friday!
 
-qe: When is Luka coming? -> Probably on a Friday next month | Tomorrow, on the evening flight | Next year, in the summer
-qe: Where will Luka sleep? -> On the sofa at their place | In the spare room at Tara's | In a hotel in the centre
-say luka: Gde ću spavati? = Where will I sleep? -> Spavaćeš kod nas. | Spavaću kod nas. | Spavati ćeš kod nas.
-say luka: Zvaću te u petak. = I'll call you on Friday. -> Važi, čujemo se! | Ne, juče! | Mog brata, Luke.
+qs: Kad dolazi Luka? -> Sledećeg meseca | Sutra | Ove nedelje @1
+qs: Gde će Luka spavati? -> Na kauču | Kod Marka | Kod Tare @6
+fill: ___ kod nas. = You'll sleep at our place. -> Spavaćeš | Spavaću
+s tiles: Važi, čujemo se! = OK! Speak soon!
 q: “I'll let you know”: -> Javiću ti. | Javiti ću ti. | Ti javiću.
 match: videćemo = we'll see; biće = it will be; javiću ti = I'll let you know; zvaću te = I'll call you; obećavam = I promise
 
@@ -180,7 +180,7 @@ roleplay: Your turn: talk to Luka about his visit
 + Zvaću te u petak. -> end
 - Javiti ću ti. :: Verb first, joined: *Javiću ti*.
 
-say marko: Hoćeš li doći u subotu? = Will you come on Saturday? -> Verovatno. Javiću ti. | Verovatno. Javiću te. | Doći ćeš.
+s tiles: Verovatno. Javiću ti. = Probably. I'll let you know.
 s type: Biće hladno sutra. = It'll be cold tomorrow.
 s tiles: Kupiću poklon za Luku. = I'll buy a present for Luka.
 s listen: Gledaćemo film večeras. = We'll watch a film tonight.

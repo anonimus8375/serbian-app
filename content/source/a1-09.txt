@@ -78,10 +78,10 @@ you: A ja govorim italijanski, engleski i španski. = And I speak Italian, Engli
 tara: Bravo! Tečno? = Bravo! Fluently?
 you: Da, tečno. A srpski malo. = Yes, fluently. And Serbian a little.
 
-qe: What does Alberto ask Tara? -> To talk to him in Serbian | To speak a little more slowly | To speak English
-qe: Which languages does Ana speak? -> German and Serbian | Italian and English | Spanish
-say tara: Govoriš li engleski? = Do you speak English? -> Da, ali pričaj sa mnom na srpskom. | Ne razumem. | Zovem se Alberto.
-say tara: Tvoj srpski je odličan! = Your Serbian is excellent! -> Ma, ne baš. | Odličan sam. | Nema na čemu.
+qe: *Pričaj sa mnom na srpskom.* What does Alberto ask Tara? -> To talk to him in Serbian | To speak more slowly | To speak English
+qs: Ko govori nemački? -> Ana | Tara | Alberto @7
+s tiles: Da, ali pričaj sa mnom na srpskom. = Yes, but speak Serbian to me.
+s listen: Ma, ne baš. = Oh, not really.
 q: “I speak a little Serbian”: -> Govorim malo srpski. | Govoriš malo srpski. | Učim malo srpski.
 match: tečno = fluently; stvarno = really; ne baš = not really; govorim = I speak; govoriš li = do you speak…? (informal)
 
@@ -116,7 +116,7 @@ s tiles: Tečno govorim španski. = I speak Spanish fluently.
 s listen: Dobro govorim engleski. = I speak English well.
 s pick: Ona govori malo italijanski. = She speaks a little Italian.
 q: Which is best? -> tečno | dobro | malo
-qe: “Tečno” means: -> fluently | slowly | a little
+qe: *Tečno* What does it mean? -> fluently | slowly | a little
 s type: Tvoj srpski je odličan! = Your Serbian is excellent!
 s tiles-en: Stvarno dobro govoriš! = You really speak well!
 s type-en: Ne govorim tečno. = I don't speak fluently
@@ -176,7 +176,7 @@ roleplay: Your turn: keep the party in Serbian
 + Govorim italijanski, engleski i malo srpski. -> end
 - Italija i Srbija. :: Those are countries. Languages: *italijanski, engleski, španski*.
 
-say ana: Govorite li vi nemački? = Do you all speak German? -> Ne baš. | To je Marko. | Zove se Marko.
+s type: Ne baš. = Not really.
 s type: Govorim italijanski i malo srpski. = I speak Italian and a little Serbian.
 s tiles: Da li Una govori italijanski? = Does Una speak Italian?
 s listen: Stvarno pričaš srpski! = You really speak Serbian!

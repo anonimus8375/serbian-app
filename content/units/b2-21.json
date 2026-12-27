@@ -436,68 +436,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Marko ignore the instructions?",
-     "optionsLang": "en",
+     "question": "*Kako Marko radi?*",
+     "optionsLang": "sr",
      "options": [
-      "He thinks he can do it from memory",
-      "They're only in Swedish and he can't read it",
-      "He lost them on the way home from the shop"
+      "Uz pomoć majstora",
+      "Polako, sa uputstvom",
+      "Iz glave, bez uputstva"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Marko: *Ma pusti uputstvo, bre! To se radi iz glave.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's left over at the end?",
-     "optionsLang": "en",
+     "question": "*Šta je višak na kraju?*",
+     "optionsLang": "sr",
      "options": [
-      "A drawer",
-      "Four screws",
-      "The pliers"
+      "Jedna fioka",
+      "Četiri šrafa",
+      "Jedna daska"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *E, a šta su ova četiri šrafa?*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What's wrong with the finished wardrobe?",
-     "optionsLang": "en",
+     "question": "*Šta ormar nema?*",
+     "optionsLang": "sr",
      "options": [
-      "It's the wrong colour",
-      "It has no door",
-      "It's too big"
+      "Noge",
+      "Fioku",
+      "Vrata"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Una: *Momci! Zašto ormar nema vrata?*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Sve sam to sam uradio!",
-     "translation": "I did it all by myself!",
-     "options": [
-      "Ma nemojte! A ja?",
-      "Ma nemoj! A ja?",
-      "Loše, kašljem."
+     "type": "fill",
+     "text": "Ma ___! A ja?",
+     "translation": "Oh really! And what about me? (to a friend)",
+     "accepted": [
+      "nemoj"
      ],
-     "correct": 1
+     "options": [
+      "nemoj",
+      "nemojte"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Alberto, gde si?",
-     "translation": "Alberto, where are you?",
-     "options": [
-      "Isto, verujte mi!",
-      "Eto me ti!",
-      "Evo me!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Evo me!",
+     "translation": "Here I am!",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -581,9 +578,9 @@
      "translation": "All right, all right, don't shout!",
      "answer": "pick",
      "options": [
-      "Imaš li još eksera?",
-      "Dobro, bre, ne viči!",
-      "Ej, hajde da sklopimo i onaj sto."
+      "E, slušaj, bre, imam ideju!",
+      "Pa dobro, bre, je l' to moguće?!",
+      "Dobro, bre, ne viči!"
      ]
     },
     {
@@ -710,9 +707,9 @@
      "translation": "Not at all, I'm not tired!",
      "answer": "pick",
      "options": [
-      "Ovaj sto ne stoji ravno.",
-      "Ma kakvi, nisam umoran!",
-      "Ma daj!"
+      "Eto, sklopili smo ga za tri sata.",
+      "Ma nema veze, kupićemo novi.",
+      "Ma kakvi, nisam umoran!"
      ]
     },
     {
@@ -840,9 +837,9 @@
      "translation": "Here are the pliers.",
      "answer": "pick",
      "options": [
-      "Polica stoji ravno.",
-      "Ma daj, to nije istina!",
-      "Evo ti klešta."
+      "Evo ti klešta.",
+      "Evo me!",
+      "Ajde, bre, kasnimo!"
      ]
     },
     {
@@ -866,7 +863,7 @@
      ],
      "distractors": [
       "was",
-      "calling"
+      "have"
      ]
     },
     {
@@ -984,9 +981,9 @@
      "translation": "Oh, how lovely!",
      "answer": "pick",
      "options": [
-      "Eto vidiš!",
-      "Jao, što je lepo!",
-      "Ma nema veze."
+      "E, slušaj!",
+      "Gde si, bre, ceo dan te zovem!",
+      "Jao, što je lepo!"
      ]
     },
     {
@@ -1113,9 +1110,9 @@
      "translation": "Sit down for at least five minutes.",
      "answer": "pick",
      "options": [
-      "Jao, udario sam prst!",
-      "Daska je teška.",
-      "Sedi bar pet minuta."
+      "Sedi bar pet minuta.",
+      "Levak si, daj meni!",
+      "Drži dasku, molim te."
      ]
     },
     {
@@ -1243,8 +1240,8 @@
      "answer": "pick",
      "options": [
       "Pa dobro, bre, je l' to moguće?!",
-      "Baš me briga!",
-      "Eto vidiš, nije bilo teško."
+      "Daska je teška.",
+      "Joj, zaboravila sam na supu!"
      ]
     },
     {
@@ -1356,9 +1353,9 @@
      "translation": "Hold the board, please.",
      "answer": "pick",
      "options": [
-      "Baš me briga!",
-      "Slika stoji krivo.",
-      "Drži dasku, molim te."
+      "Joj, zaboravila sam na supu!",
+      "Drži dasku, molim te.",
+      "Polica stoji ravno."
      ]
     },
     {
@@ -1377,9 +1374,9 @@
      "translation": "The picture's hanging crooked.",
      "answer": "pick",
      "options": [
-      "Baš me briga!",
-      "Gde si, bre, ceo dan te zovem!",
-      "Slika stoji krivo."
+      "Slika stoji krivo.",
+      "Ajde, bre, kasnimo!",
+      "Ej, stani, zaboravio si kapu!"
      ]
     },
     {
@@ -1399,7 +1396,7 @@
      "answer": "pick",
      "options": [
       "Jao, što je lepo!",
-      "Evo me, stižem!",
+      "Marko je pravi levak.",
       "Majica ti je naopako!"
      ]
     },
@@ -1419,8 +1416,8 @@
      "translation": "Marko's a real bungler.",
      "answer": "pick",
      "options": [
-      "Baš me briga!",
-      "Eto, uvek ja nosim merdevine.",
+      "Ajde, bre!",
+      "E, da, zvala je mama.",
       "Marko je pravi levak."
      ]
     },
@@ -1440,9 +1437,9 @@
      "translation": "This chair's one too many.",
      "answer": "pick",
      "options": [
-      "Šrafciger je u drugoj fioci.",
       "Ova stolica je višak.",
-      "Jao, udario sam prst!"
+      "Eto, sklopili smo ga za tri sata.",
+      "Joj, zaboravila sam na supu!"
      ]
     }
    ]
@@ -1469,9 +1466,9 @@
      "translation": "The car hit a tree.",
      "answer": "pick",
      "options": [
+      "Drži dasku, molim te.",
       "Auto je udario u drvo.",
-      "Sedi bar pet minuta.",
-      "Drži dasku, molim te."
+      "Je l' se ljutiš? Ma kakvi!"
      ]
     },
     {
@@ -1504,9 +1501,9 @@
      "translation": "You don't say, you too?",
      "answer": "pick",
      "options": [
+      "Evo me, stižem!",
       "Ma nemoj, zar i ti?",
-      "Imamo previše šrafova.",
-      "Joj, nemoj na te merdevine!"
+      "Gde si, bre, ceo dan te zovem!"
      ]
     },
     {
@@ -1517,9 +1514,9 @@
      "translation": "The shelf's level.",
      "answer": "pick",
      "options": [
+      "Ma eto, baš sam hteo da te zovem!",
       "Polica stoji ravno.",
-      "Zatvori fioku, molim te.",
-      "Baš me briga šta kaže Vesna!"
+      "Nije baš ravno, ali stoji."
      ]
     },
     {
@@ -1538,9 +1535,9 @@
      "translation": "Everything at their place is modern.",
      "answer": "pick",
      "options": [
-      "Nenad majstorski pravi roštilj.",
-      "Kod njih je sve moderno.",
-      "Jao, udario sam prst!"
+      "Gde si, bre, ceo dan te zovem!",
+      "Eto vidiš!",
+      "Kod njih je sve moderno."
      ]
     },
     {
@@ -1620,7 +1617,7 @@
      ],
      "distractors": [
       "screws",
-      "man"
+      "what"
      ]
     },
     {
@@ -1793,9 +1790,9 @@
      "translation": "Hey, stop, you've forgotten your cap!",
      "answer": "pick",
      "options": [
+      "Šrafciger je u drugoj fioci.",
       "Ej, stani, zaboravio si kapu!",
-      "Baš me briga!",
-      "Gde su klešta?"
+      "Ova stolica je višak."
      ]
     },
     {
@@ -1814,8 +1811,8 @@
      "translation": "The nail's in the wall.",
      "answer": "pick",
      "options": [
+      "Majica ti je naopako!",
       "Ekser je u zidu.",
-      "Gde si, bre, ceo dan te zovem!",
       "Joj, boli!"
      ]
     },
@@ -1837,7 +1834,7 @@
      "options": [
       "Eto vidiš!",
       "Šrafciger je u drugoj fioci.",
-      "Baš me briga!"
+      "Ma nemoj, zar i ti?"
      ]
     },
     {
@@ -1856,9 +1853,9 @@
      "translation": "The first drawer's full of papers.",
      "answer": "pick",
      "options": [
-      "Ajde, bre, kasnimo!",
-      "Prva fioka je puna papira.",
-      "Ej, hajde da sklopimo i onaj sto."
+      "Evo me!",
+      "Merdevine su u podrumu.",
+      "Prva fioka je puna papira."
      ]
     },
     {

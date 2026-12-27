@@ -166,6 +166,14 @@
    "en": "I'm staying",
    "vocab": "ostajati"
   },
+  "uzela": {
+   "en": "took (woman)",
+   "vocab": "uzeti"
+  },
+  "plakao": {
+   "en": "cried (man); would cry",
+   "vocab": "plakati"
+  },
   "dilema": {
    "en": "dilemma",
    "vocab": "dilema"
@@ -424,68 +432,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's Tara's problem?",
-     "optionsLang": "en",
+     "question": "*Šta se desilo Tari?*",
+     "optionsLang": "sr",
      "options": [
-      "She lost her car",
-      "She failed an exam again",
-      "She broke up with someone"
+      "Pala je na ispitu",
+      "Izgubila je auto",
+      "Dobila je otkaz"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Tara: *Alberto, treba mi savet. Pala sam na ispitu, opet.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto advise first?",
-     "optionsLang": "en",
+     "question": "*Sa kim bi Alberto razgovarao?*",
+     "optionsLang": "sr",
      "options": [
-      "Give up the exam for now",
-      "Say nothing to anyone",
-      "Talk to the professor"
+      "Sa Vesnom",
+      "Sa babom",
+      "Sa profesorom"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Na tvom mestu, ja bih razgovarao sa profesorom.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Why is Tara worried about Nenad?",
-     "optionsLang": "en",
+     "question": "*Zašto će tata biti ljut?*",
+     "optionsLang": "sr",
      "options": [
-      "Nenad is a professor",
-      "Nenad needs the car",
-      "Nenad studied history"
+      "Alberto mu je sve rekao",
+      "Tara mu je uzela auto",
+      "I on je studirao istoriju"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Tara: *U pravu si. Ali tata je studirao istoriju… biće ljut.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Šta da radim?",
-     "translation": "What shall I do?",
-     "options": [
-      "Na tvom mestu, ja bih razgovarao sa profesorom.",
-      "Na tvom mestu, ja sam razgovarao sa profesorom.",
-      "Da bih razgovarao sa Uninim roditeljima."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "If I were you, I'd talk to the professor.",
+     "accepted": [
+      "Na tvom mestu, ja bih razgovarao sa profesorom."
      ],
-     "correct": 0
+     "distractors": [
+      "spavao",
+      "udala"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Hoću da odustanem.",
-     "translation": "I want to give up.",
-     "options": [
-      "Stari prijatelji sa fakulteta.",
-      "Nemoj da odustaneš, pokušaj ponovo!",
-      "Nemoj, odustani!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Don't give up, try again!",
+     "accepted": [
+      "Nemoj da odustaneš, pokušaj ponovo!"
      ],
-     "correct": 1
+     "distractors": [
+      "desne",
+      "sestre"
+     ]
     },
     {
      "id": "e7",
@@ -568,9 +579,9 @@
      "translation": "Have you got any advice for me?",
      "answer": "pick",
      "options": [
-      "Učila je ceo dan.",
       "Imaš li neki savet za mene?",
-      "Upozorio sam te."
+      "Nema saveta za to.",
+      "Upozorio sam te, ali nisi me slušao."
      ]
     },
     {
@@ -593,8 +604,8 @@
       "I don't know what to do."
      ],
      "distractors": [
-      "warning",
-      "want"
+      "we've",
+      "need"
      ]
     },
     {
@@ -692,9 +703,9 @@
      "translation": "You shouldn't be late.",
      "answer": "pick",
      "options": [
-      "Ne bi trebalo da kasniš.",
-      "Una je učila nemački u školi.",
-      "Imamo dve opcije."
+      "Bolje da sačekaš Unu.",
+      "Treba mi malo saveta.",
+      "Ne bi trebalo da kasniš."
      ]
     },
     {
@@ -733,8 +744,8 @@
       "You should tell him."
      ],
      "distractors": [
-      "fine",
-      "he's"
+      "he's",
+      "lot"
      ]
     },
     {
@@ -818,9 +829,9 @@
      "translation": "Try again.",
      "answer": "pick",
      "options": [
+      "Ja na tvom mestu ne bih odustao.",
       "Pokušaj ponovo.",
-      "Nemoj da odustaneš!",
-      "Hoćeš da pokušaš ponovo?"
+      "Niko me nije upozorio."
      ]
     },
     {
@@ -843,8 +854,8 @@
       "If I were you, I wouldn't give up."
      ],
      "distractors": [
-      "beer",
-      "about"
+      "the",
+      "nenad"
      ]
     },
     {
@@ -942,8 +953,8 @@
      "translation": "You'd better wait until tomorrow.",
      "answer": "pick",
      "options": [
-      "Učila je ceo dan.",
-      "Moraš da razgovaraš sa njim.",
+      "Hoćeš da razgovaraš sa mnom?",
+      "Trebalo bi da odemo kod lekara.",
       "Bolje da sačekaš do sutra."
      ]
     },
@@ -967,8 +978,8 @@
       "It's not sensible to drive after rakija."
      ],
      "distractors": [
-      "una",
-      "were"
+      "should",
+      "tell"
      ]
     },
     {
@@ -1066,8 +1077,8 @@
      "translation": "Careful, I'm warning you: she gets cross quickly.",
      "answer": "pick",
      "options": [
-      "Bolje da ne kažeš ništa.",
-      "Daj mi jedan savet.",
+      "Bolje da ne ideš sam.",
+      "Pokušaj da spavaš malo.",
       "Pazi, upozoravam te: ona se ljuti brzo."
      ]
     },
@@ -1091,8 +1102,8 @@
       "Nobody warned me."
      ],
      "distractors": [
-      "music",
-      "until"
+      "school",
+      "rakija"
      ]
     },
     {
@@ -1189,9 +1200,9 @@
      "translation": "That's a good solution.",
      "answer": "pick",
      "options": [
-      "Hvala na savetu.",
+      "Niko me nije upozorio.",
       "To je dobro rešenje.",
-      "Roditelji još ne znaju."
+      "Ne znam šta da radim."
      ]
     },
     {
@@ -1214,8 +1225,8 @@
       "We've got two options."
      ],
      "distractors": [
-      "cross",
-      "lidija"
+      "or",
+      "in"
      ]
     },
     {
@@ -1289,9 +1300,9 @@
      "translation": "We've got no other option.",
      "answer": "pick",
      "options": [
-      "Za ručak je pasta.",
+      "Bolje da sačekaš Unu.",
       "Nemamo drugu opciju.",
-      "Pokušao je tri puta."
+      "Moraš da pokušaš."
      ]
     },
     {
@@ -1310,9 +1321,9 @@
      "translation": "I passed the exam!",
      "answer": "pick",
      "options": [
-      "Trebalo bi da učiš više.",
-      "Položio sam ispit!",
-      "Slažem se sa tobom."
+      "Nemamo drugu opciju.",
+      "Mama pravi pastu svake nedelje.",
+      "Položio sam ispit!"
      ]
     },
     {
@@ -1331,9 +1342,9 @@
      "translation": "I was nervous in the exam.",
      "answer": "pick",
      "options": [
-      "Na ispitu sam bio nervozan.",
-      "Upozorio sam te.",
-      "Pokušaj da spavaš malo."
+      "Bolje da sačekaš Unu.",
+      "Bolje da ne kažeš ništa.",
+      "Na ispitu sam bio nervozan."
      ]
     },
     {
@@ -1352,9 +1363,9 @@
      "translation": "Do you want to talk to me?",
      "answer": "pick",
      "options": [
-      "Za ručak je pasta.",
-      "Jesi li razmislio?",
-      "Hoćeš da razgovaraš sa mnom?"
+      "Hoćeš da razgovaraš sa mnom?",
+      "Imaš li neki savet za mene?",
+      "Imaš samo jednu opciju."
      ]
     },
     {
@@ -1373,9 +1384,9 @@
      "translation": "Try to sleep a bit.",
      "answer": "pick",
      "options": [
-      "Bolje da ne kažeš ništa.",
+      "Poslušaj me, nemoj da ideš.",
       "Pokušaj da spavaš malo.",
-      "Nedostajala bi mi baba Duda."
+      "Trebalo bi da odemo."
      ]
     },
     {
@@ -1402,9 +1413,9 @@
      "translation": "Give up, there's no chance.",
      "answer": "pick",
      "options": [
-      "Možeš da ostaneš kod nas.",
+      "Nema saveta za to.",
       "Odustani, nema šanse.",
-      "Poslušaj me, nemoj da ideš."
+      "Pokušao sam, ali nisam uspeo."
      ]
     },
     {
@@ -1423,9 +1434,9 @@
      "translation": "It's not wise to talk like that.",
      "answer": "pick",
      "options": [
+      "Daj mi jedan savet.",
       "Nije pametno da pričaš tako.",
-      "Mama bi plakala svaki dan.",
-      "Nedostajala bi mi baba Duda."
+      "Ima ispite sledeće nedelje."
      ]
     },
     {
@@ -1444,8 +1455,8 @@
      "translation": "I'm warning you, kids!",
      "answer": "pick",
      "options": [
-      "Nije pametno da voziš posle rakije.",
-      "Daj mi jedan savet.",
+      "Slažem se sa tobom.",
+      "Možeš da ostaneš kod nas.",
       "Upozoravam vas, deco!"
      ]
     },
@@ -1465,9 +1476,9 @@
      "translation": "I'd miss granny Duda.",
      "answer": "pick",
      "options": [
-      "Imaš dve opcije: da ostaneš ili da odeš.",
-      "Nemoj da odustaneš!",
-      "Nedostajala bi mi baba Duda."
+      "Nedostajala bi mi baba Duda.",
+      "Upozorio sam te.",
+      "Bolje da sačekaš do sutra."
      ]
     },
     {
@@ -1486,9 +1497,9 @@
      "translation": "Thanks for all the advice, you've helped me a lot.",
      "answer": "pick",
      "options": [
+      "Poslušao sam tvoj savet.",
       "Hvala na savetima, mnogo ste mi pomogli.",
-      "Razgovarao sam sa profesorom.",
-      "Imaš samo jednu opciju."
+      "Bolje da ostaneš kod kuće."
      ]
     },
     {
@@ -1515,9 +1526,9 @@
      "translation": "There's no solution.",
      "answer": "pick",
      "options": [
-      "Nema rešenja.",
-      "Šta da radim?",
-      "Nisi me slušao!"
+      "Odustani, nema šanse.",
+      "Imamo dve opcije.",
+      "Nema rešenja."
      ]
     },
     {
@@ -1536,9 +1547,9 @@
      "translation": "He gave up after the first exam.",
      "answer": "pick",
      "options": [
-      "Una me je pozvala na ručak.",
+      "Daj mi jedan savet.",
       "Odustao je posle prvog ispita.",
-      "Šta da radim?"
+      "Razmislio sam i ostajem."
      ]
     },
     {
@@ -1557,9 +1568,9 @@
      "translation": "Don't give up, you're nearly there!",
      "answer": "pick",
      "options": [
-      "Imaš dve opcije: da ostaneš ili da odeš.",
-      "Ne odustaj, skoro si stigao!",
-      "Una me je pozvala na ručak."
+      "Trebalo bi da razgovaraš sa njom.",
+      "Treba mi savet.",
+      "Ne odustaj, skoro si stigao!"
      ]
     },
     {
@@ -1578,9 +1589,9 @@
      "translation": "Do you want to try again?",
      "answer": "pick",
      "options": [
-      "Hvala na savetima!",
-      "Hoćeš da pokušaš ponovo?",
-      "Poslušaj me, nemoj da ideš."
+      "Daj mi jedan savet.",
+      "Pokušaj ponovo.",
+      "Hoćeš da pokušaš ponovo?"
      ]
     },
     {
@@ -1600,8 +1611,8 @@
      "answer": "pick",
      "options": [
       "Bolje da sačekaš Unu.",
-      "Poslušao sam tvoj savet.",
-      "Položio sam ispit!"
+      "Niko me nije upozorio.",
+      "Pasta je na stolu!"
      ]
     },
     {
@@ -1629,8 +1640,8 @@
      "answer": "pick",
      "options": [
       "Koje su opcije?",
-      "Razgovarao sam sa profesorom.",
-      "Hvala na savetima, mnogo ste mi pomogli."
+      "Tvoj savet mi je pomogao.",
+      "Niko me nije upozorio."
      ]
     },
     {
@@ -1650,8 +1661,8 @@
      "answer": "pick",
      "options": [
       "Položio je sve ispite.",
-      "To nije pametno.",
-      "Šta bi ti nedostajalo?"
+      "Hoćeš da pokušaš ponovo?",
+      "Upozorio sam te, ali nisi me slušao."
      ]
     },
     {
@@ -1670,9 +1681,9 @@
      "translation": "Everything's fine for now.",
      "answer": "pick",
      "options": [
-      "Možeš da ostaneš kod nas.",
-      "Bolje da sačekaš Unu.",
-      "Za sada je sve u redu."
+      "Za sada je sve u redu.",
+      "Trebalo bi da odemo.",
+      "Hvala na savetima, mnogo ste mi pomogli."
      ]
     },
     {
@@ -1691,8 +1702,8 @@
      "translation": "She studied all day.",
      "answer": "pick",
      "options": [
-      "Odustani, nema šanse.",
-      "Trebalo bi da učiš više.",
+      "Nedostajao bi mi Beograd.",
+      "Upozorio sam te.",
       "Učila je ceo dan."
      ]
     },
@@ -1712,9 +1723,9 @@
      "translation": "I'll talk to him tomorrow.",
      "answer": "pick",
      "options": [
-      "Nedostajala bi mi baba Duda.",
       "Sutra ću da razgovaram sa njim.",
-      "Na tvom mestu, ja bih pokušao ponovo."
+      "Koja opcija je bolja?",
+      "Upozoravam vas, deco!"
      ]
     },
     {
@@ -1741,9 +1752,9 @@
      "translation": "You can stay at ours.",
      "answer": "pick",
      "options": [
-      "Na tvom mestu, ja bih razgovarao sa profesorom.",
-      "Tvoj savet mi je pomogao.",
-      "Možeš da ostaneš kod nas."
+      "Možeš da ostaneš kod nas.",
+      "Trebalo bi da razgovaraš sa njom.",
+      "Trebalo bi da mu kažeš."
      ]
     },
     {
@@ -1762,9 +1773,9 @@
      "translation": "Mum makes pasta every Sunday.",
      "answer": "pick",
      "options": [
-      "Šta bi ti nedostajalo?",
       "Mama pravi pastu svake nedelje.",
-      "Upozoravam vas, deco!"
+      "Pasta je na stolu!",
+      "Bolje da ostaneš kod kuće."
      ]
     },
     {
@@ -1783,9 +1794,9 @@
      "translation": "Ana invited me for a coffee.",
      "answer": "pick",
      "options": [
+      "Poslušao sam tvoj savet.",
       "Ana me je pozvala na kafu.",
-      "Kada je ispit?",
-      "Koje su opcije?"
+      "Sarmu, naravno!"
      ]
     },
     {
@@ -1804,9 +1815,9 @@
      "translation": "I've thought it over and I'm staying.",
      "answer": "pick",
      "options": [
+      "Nisi me slušao!",
       "Razmislio sam i ostajem.",
-      "Na tvom mestu, ja bih pokušao ponovo.",
-      "Koja opcija je bolja?"
+      "Položio sam sve ispite!"
      ]
     },
     {
@@ -1825,9 +1836,9 @@
      "translation": "You didn't listen to me!",
      "answer": "pick",
      "options": [
-      "Nema rešenja.",
-      "Imam rešenje!",
-      "Nisi me slušao!"
+      "Nisi me slušao!",
+      "Položio sam sve ispite!",
+      "Koje su opcije?"
      ]
     },
     {
@@ -1854,9 +1865,9 @@
      "translation": "They know everything.",
      "answer": "pick",
      "options": [
-      "Nema rešenja.",
-      "Trebalo bi da učiš više.",
-      "Oni znaju sve."
+      "Treba mi malo saveta.",
+      "Oni znaju sve.",
+      "Za ručak je pasta."
      ]
     },
     {
@@ -1875,9 +1886,9 @@
      "translation": "I took the advice.",
      "answer": "pick",
      "options": [
-      "Poslušao sam savet.",
-      "Pokušao je tri puta.",
-      "Volim pastu."
+      "Nema saveta za to.",
+      "Ne znam šta da radim.",
+      "Poslušao sam savet."
      ]
     },
     {
@@ -1897,8 +1908,8 @@
      "answer": "pick",
      "options": [
       "Hvala na savetima!",
-      "Imaš samo jednu opciju.",
-      "Nikad nisam odustao."
+      "Bolje da sačekaš.",
+      "Treba mi savet."
      ]
     },
     {
@@ -1918,8 +1929,8 @@
      "answer": "pick",
      "options": [
       "Imam još dva ispita.",
-      "Tvoj savet mi je pomogao.",
-      "Niko me nije upozorio."
+      "Na tvom mestu, ja bih pokušao ponovo.",
+      "Ne idem, ostajem."
      ]
     },
     {
@@ -1938,9 +1949,9 @@
      "translation": "I'm not going, I'm staying.",
      "answer": "pick",
      "options": [
-      "Mama pravi pastu svake nedelje.",
+      "Na tvom mestu, ja bih pokušao ponovo.",
       "Ne idem, ostajem.",
-      "Koja opcija je bolja?"
+      "Dao mi je dobar savet."
      ]
     },
     {
@@ -1967,9 +1978,9 @@
      "translation": "Don't give up, Tara!",
      "answer": "pick",
      "options": [
-      "Una me je pozvala na ručak.",
-      "Ne odustaj, Tara!",
-      "Odustani, nema šanse."
+      "Imam rešenje!",
+      "Na tvom mestu, ja bih razgovarao sa profesorom.",
+      "Ne odustaj, Tara!"
      ]
     },
     {
@@ -1988,8 +1999,8 @@
      "translation": "It's pasta for lunch.",
      "answer": "pick",
      "options": [
-      "Poslušaj mamu.",
-      "Bar za sada.",
+      "Možeš da ostaneš kod nas.",
+      "Učila je ceo dan.",
       "Za ručak je pasta."
      ]
     },
@@ -2009,9 +2020,9 @@
      "translation": "I've passed all my exams!",
      "answer": "pick",
      "options": [
-      "Nedostajala bi mi baba Duda.",
+      "Lidija se ljuti kad kasnimo.",
       "Položio sam sve ispite!",
-      "Nemamo drugu opciju."
+      "Mama bi plakala svaki dan."
      ]
     },
     {
@@ -2030,10 +2041,18 @@
      "translation": "You've only got one option.",
      "answer": "pick",
      "options": [
-      "Kako je prošlo?",
+      "Slušao sam muziku ceo dan.",
       "Imaš samo jednu opciju.",
-      "Nikad ne odustaj!"
+      "Bolje da sačekaš Unu."
      ]
+    },
+    {
+     "id": "e8",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Hoću da odustanem.",
+     "translation": "I want to give up.",
+     "answer": "type"
     }
    ]
   },
@@ -2080,8 +2099,8 @@
       "I have a big dilemma."
      ],
      "distractors": [
-      "ours",
-      "tara's"
+      "but",
+      "she"
      ]
     },
     {
@@ -2107,8 +2126,8 @@
       "Don't hesitate."
      ],
      "distractors": [
-      "now",
-      "alone"
+      "warned",
+      "(to"
      ]
     },
     {
@@ -2134,8 +2153,8 @@
       "Such wisdom!"
      ],
      "distractors": [
-      "option",
-      "home"
+      "sarma",
+      "he's"
      ]
     },
     {
@@ -2239,8 +2258,8 @@
       "I don't like conflicts."
      ],
      "distractors": [
-      "two",
-      "be"
+      "give",
+      "lived"
      ]
     },
     {
@@ -2266,8 +2285,8 @@
       "You'll cope with it."
      ],
      "distractors": [
-      "now",
-      "love"
+      "staying",
+      "try"
      ]
     },
     {
@@ -2293,8 +2312,8 @@
       "I talked to a psychologist."
      ],
      "distractors": [
-      "should",
-      "parents"
+      "did",
+      "know"
      ]
     },
     {
@@ -2476,16 +2495,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Šta da kuvam za ćerku?",
-     "translation": "What shall I cook for my daughter?",
-     "options": [
-      "Sarmu, juče!",
-      "Sarmu, naravno!",
-      "Ustajem u sedam."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Sarmu, naravno!",
+     "translation": "Sarma, of course!",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -2538,9 +2551,9 @@
      "translation": "I don't need advice, I need help.",
      "answer": "pick",
      "options": [
+      "Na ispitu sam bio nervozan.",
       "Ne treba mi savet, treba mi pomoć.",
-      "Odustani, nema šanse.",
-      "Na ispitu sam bio nervozan."
+      "Trebalo bi da odemo."
      ]
     },
     {
@@ -2559,8 +2572,8 @@
      "translation": "Your advice helped me.",
      "answer": "pick",
      "options": [
-      "Ne znam šta da radim.",
-      "Sutra ću da razgovaram sa njim.",
+      "To je dobro rešenje.",
+      "Nema saveta za to.",
       "Tvoj savet mi je pomogao."
      ]
     },
@@ -2650,82 +2663,85 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Who would cry every day?",
-    "optionsLang": "en",
+    "question": "*Ko bi plakao svaki dan?*",
+    "optionsLang": "sr",
     "options": [
-     "Duda, in the village",
-     "Una's mum",
-     "Vesna, the neighbour"
+     "Vesna",
+     "Unina mama",
+     "Baba Duda"
     ],
-    "correct": 1
+    "correct": 1,
+    "note": "Una: *A moja mama bi plakala svaki dan.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What would Alberto miss?",
-    "optionsLang": "en",
+    "question": "*Šta bi Albertu nedostajalo?*",
+    "optionsLang": "sr",
     "options": [
-     "Granny Duda and her rakija, and Vesna",
-     "Nothing at all, except the football",
-     "The traffic, the noise and his boss"
+     "Samo fudbal",
+     "Baba Duda i njena rakija",
+     "Gužva"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Alberto: *Nedostajala bi mi baba Duda, i njena rakija. I Vesna, malo.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What do they decide?",
-    "optionsLang": "en",
+    "question": "*Pa gde je bolje?*",
+    "optionsLang": "sr",
     "options": [
-     "They're happy in Belgrade, for now",
-     "They'll move to Italy in the autumn",
-     "They'll ask Lidija what she thinks"
+     "Bolje je u Italiji",
+     "Svejedno im je",
+     "Dobro im je u Beogradu"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Una: *Meni bi nedostajalo sve. Znaš šta? Dobro nam je ovde.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Šta bi bilo kad bismo živeli u Italiji?",
-    "translation": "What would happen if we lived in Italy?",
-    "options": [
-     "Ti bi učila italijanski!",
-     "Slažem se. Bar za sada.",
-     "Ti si učila italijanski!"
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "You'd be learning Italian! (to a woman)",
+    "accepted": [
+     "Ti bi učila italijanski!"
     ],
-    "correct": 0
+    "distractors": [
+     "pij",
+     "poklonio"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Šta bi ti nedostajalo?",
-    "translation": "What would you miss?",
-    "options": [
-     "Nedostajala bi mi baba Duda.",
-     "Svaki dan bi zvala.",
-     "Nedostajao bi mi baba Duda."
+    "type": "fill",
+    "text": "___ bi mi baba Duda.",
+    "translation": "I'd miss granny Duda.",
+    "accepted": [
+     "Nedostajala"
     ],
-    "correct": 0
+    "options": [
+     "Nedostajao",
+     "Nedostajala"
+    ]
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Dobro nam je ovde.",
-    "translation": "We're fine here.",
-    "options": [
-     "Dobro nam je juče.",
-     "Slažem se. Bar za sada.",
-     "Nedostajala bi mi baba Duda, i njena rakija. I Vesna, malo."
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "I agree. For now, at least.",
+    "accepted": [
+     "Slažem se. Bar za sada."
     ],
-    "correct": 1
+    "distractors": [
+     "razmisli",
+     "spakovala"
+    ]
    },
    {
     "id": "e8",
@@ -2756,9 +2772,9 @@
     "translation": "Mum would cry every day.",
     "answer": "pick",
     "options": [
-     "To nije pametno.",
-     "Ne odustaj, skoro si stigao!",
-     "Mama bi plakala svaki dan."
+     "Mama bi plakala svaki dan.",
+     "Hoćeš da pokušaš ponovo?",
+     "Pokušaj ponovo."
     ]
    },
    {

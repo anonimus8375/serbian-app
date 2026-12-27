@@ -100,6 +100,10 @@
    "en": "(that) I send",
    "vocab": "poslati"
   },
+  "gotovo": {
+   "en": "ready, finished (neuter)",
+   "vocab": "gotov"
+  },
   "sekretar": {
    "en": "secretary",
    "vocab": "sekretar"
@@ -348,68 +352,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "When is the report due?",
-     "optionsLang": "en",
+     "question": "*Kad je rok za izveštaj?*",
+     "optionsLang": "sr",
      "options": [
-      "On Friday morning",
-      "By the end of the day",
-      "By the end of the week"
+      "Sutra ujutru",
+      "U petak",
+      "Danas"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Stefan: *Do kraja dana.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's already finished?",
-     "optionsLang": "en",
+     "question": "*Šta je već gotovo?*",
+     "optionsLang": "sr",
      "options": [
-      "The meeting with the boss",
-      "The presentation",
-      "The whole report"
+      "Izveštaj",
+      "Prezentacija",
+      "Sastanak"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Prezentacija je gotova, ali izveštaj još nije gotov. Mogu li da ga pošaljem sutra ujutru?*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "When's the meeting now?",
-     "optionsLang": "en",
+     "question": "*Kad je sastanak?*",
+     "optionsLang": "sr",
      "options": [
-      "On Friday",
-      "Tomorrow",
-      "Today"
+      "U petak",
+      "Danas",
+      "Sutra"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Direktorka: *Može, sastanak je pomeren za petak.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Ko je zadužen za izveštaj?",
-     "translation": "Who's in charge of the report?",
-     "options": [
-      "Skoro je gotov.",
-      "Ja sam zadužen za njega.",
-      "Ja sam zadužena za njega."
+     "type": "fill",
+     "text": "Ja sam ___ za njega.",
+     "translation": "I'm in charge of it. (Alberto speaking)",
+     "accepted": [
+      "zadužen"
      ],
-     "correct": 1
+     "options": [
+      "zadužen",
+      "zadužena"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "direktorka",
-     "line": "Kako ide izveštaj?",
-     "translation": "How's the report coming along?",
-     "options": [
-      "Dva i po sata.",
-      "Skoro je gotov.",
-      "Skoro je gotova."
+     "type": "fill",
+     "text": "Skoro je ___.",
+     "translation": "The report is almost finished.",
+     "accepted": [
+      "gotov"
      ],
-     "correct": 1
+     "options": [
+      "gotova",
+      "gotov"
+     ]
     },
     {
      "id": "e7",

@@ -59,6 +59,10 @@
   },
   "srećan put": {
    "en": "have a good trip (lit. happy road)"
+  },
+  "koga": {
+   "en": "whom, who (as object)",
+   "vocab": "ko"
   }
  },
  "glossaryEn": {
@@ -245,55 +249,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why do Una and Alberto leave?",
-     "optionsLang": "en",
+     "question": "*Zašto Una i Alberto idu kući?*",
+     "optionsLang": "sr",
      "options": [
-      "They're bored",
-      "It's late",
-      "They're ill"
+      "Una je umorna",
+      "Kasno je",
+      "Hladno je"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *Tetka, moramo da idemo. Kasno je.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who should Una say hello to?",
-     "optionsLang": "en",
+     "question": "*Koga Una treba da pozdravi?*",
+     "optionsLang": "sr",
      "options": [
-      "Ana",
-      "Her mum",
-      "Her brother"
+      "Mamu",
+      "Tetku",
+      "Anu"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Tetka Mira: *Una, pozdravi mamu!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "mira",
-     "line": "Već idete?",
-     "translation": "Leaving already?",
-     "options": [
-      "Da, moramo da idemo. Kasno je.",
-      "Već je.",
-      "Da, kasno si."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Yes, we have to go. It's late.",
+     "accepted": [
+      "Da, moramo da idemo. Kasno je."
      ],
-     "correct": 0
+     "distractors": [
+      "tušira",
+      "odmah"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "zoran",
-     "line": "Bilo mi je drago, Alberto.",
-     "translation": "It was a pleasure, Alberto.",
-     "options": [
-      "I meni! Hvala na svemu.",
-      "Drago je.",
-      "Drago mi je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Me too! Thanks for everything.",
+     "accepted": [
+      "I meni! Hvala na svemu."
      ],
-     "correct": 0
+     "distractors": [
+      "studiraš",
+      "veliko"
+     ]
     },
     {
      "id": "e6",
@@ -374,9 +380,9 @@
      "translation": "The lunch? It was excellent!",
      "answer": "pick",
      "options": [
-      "Uskoro je leto!",
-      "Ručak? Bilo je odlično!",
-      "Hvala na svemu."
+      "Bilo je odlično, hvala na svemu.",
+      "Bilo mi je drago.",
+      "Ručak? Bilo je odlično!"
      ]
     },
     {
@@ -414,8 +420,8 @@
       "It was delicious!"
      ],
      "distractors": [
-      "rain",
-      "saturday"
+      "day",
+      "you're"
      ]
     },
     {
@@ -499,9 +505,9 @@
      "translation": "It was a pleasure.",
      "answer": "pick",
      "options": [
-      "Bilo mi je drago.",
-      "Vidimo se uskoro.",
-      "I meni je bilo drago!"
+      "Dobro došli! Uđite!",
+      "Dođi kod nas, Tara!",
+      "Bilo mi je drago."
      ]
     },
     {
@@ -538,8 +544,8 @@
       "It was a pleasure, Zoran."
      ],
      "distractors": [
-      "take",
-      "an"
+      "i",
+      "off"
      ]
     },
     {
@@ -623,9 +629,9 @@
      "translation": "Come on Saturday!",
      "answer": "pick",
      "options": [
+      "Dođite kod nas uskoro.",
       "Dođite u subotu!",
-      "Bilo je lepo!",
-      "Bilo je lepo, hvala."
+      "Hvala, stvarno više ne mogu."
      ]
     },
     {
@@ -648,8 +654,8 @@
       "Come to our place, Tara!"
      ],
      "distractors": [
-      "like",
-      "salt"
+      "get",
+      "lidija"
      ]
     },
     {
@@ -748,7 +754,7 @@
      "options": [
       "Vidimo se uskoro.",
       "Pozdravi mamu!",
-      "Dođite kod nas sledeće nedelje."
+      "I meni! Hvala na svemu."
      ]
     },
     {
@@ -785,8 +791,8 @@
       "Have a good trip!"
      ],
      "distractors": [
-      "my",
-      "great"
+      "eat",
+      "is"
      ]
     },
     {
@@ -872,9 +878,9 @@
      "translation": "Shall I take my shoes off?",
      "answer": "pick",
      "options": [
-      "Vidimo se uskoro!",
+      "Moramo da idemo, kasno je.",
       "Da se izujem?",
-      "Uskoro je leto!"
+      "Dođi kod nas, Tara!"
      ]
     },
     {
@@ -897,8 +903,8 @@
       "You're a great cook!"
      ],
      "distractors": [
-      "interesting",
-      "week"
+      "belgrade",
+      "trip"
      ]
     },
     {
@@ -1011,9 +1017,9 @@
      "translation": "I'm learning Serbian. It's hard, but it's interesting.",
      "answer": "pick",
      "options": [
-      "Zovem se Alberto i živim u Beogradu.",
-      "Srećan put!",
-      "Učim srpski. Teško je, ali je zanimljivo."
+      "Ovo je za Vas. Hvala, nije trebalo!",
+      "Učim srpski. Teško je, ali je zanimljivo.",
+      "Dođi kod nas, Tara!"
      ]
     },
     {
@@ -1036,8 +1042,8 @@
       "I love Serbian coffee and sarma."
      ],
      "distractors": [
-      "hi",
-      "summer"
+      "more",
+      "the"
      ]
     },
     {
@@ -1195,16 +1201,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kako ti je bilo kod tetke?",
-     "translation": "How was it at my aunt's?",
-     "options": [
-      "Bilo je odličan.",
-      "Kod tetke.",
-      "Bilo je odlično!"
+     "type": "fill",
+     "text": "Bilo je ___!",
+     "translation": "It was excellent!",
+     "accepted": [
+      "odlično"
      ],
-     "correct": 2
+     "options": [
+      "odličan",
+      "odlično"
+     ]
     },
     {
      "id": "e3",
@@ -1257,9 +1263,9 @@
      "translation": "It was lovely, but it's late.",
      "answer": "pick",
      "options": [
-      "Dodajte mi so, molim Vas.",
-      "Uzmite još! Hvala, sit sam.",
-      "Bilo je lepo, ali je kasno."
+      "Bilo je lepo, ali je kasno.",
+      "Dođite kod nas uskoro.",
+      "Pozdravite tetku Miru!"
      ]
     },
     {
@@ -1278,9 +1284,9 @@
      "translation": "Thanks, see you again!",
      "answer": "pick",
      "options": [
-      "Hvala, vidimo se ponovo!",
-      "Dobro došli! Uđite!",
-      "Hvala na svemu, bilo je lepo."
+      "Hvala na svemu, tetka!",
+      "Bilo mi je drago, Zorane.",
+      "Hvala, vidimo se ponovo!"
      ]
     },
     {
@@ -1374,68 +1380,65 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Alberto bring Lidija?",
-    "optionsLang": "en",
+    "question": "*Šta je za Lidiju?*",
+    "optionsLang": "sr",
     "options": [
-     "Rakija",
-     "Flowers",
-     "Chocolate"
+     "Cveće",
+     "Čokolada",
+     "Rakija"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Lidija: *Cveće! Hvala, nije trebalo!*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What's the weather like in Belgrade?",
-    "optionsLang": "en",
+    "question": "*Kakvo je vreme u Beogradu?*",
+    "optionsLang": "sr",
     "options": [
-     "It's snowing",
-     "It's sunny",
-     "It's hot"
+     "Pada kiša",
+     "Toplo je",
+     "Pada sneg"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Alberto: *Toplo je! A ovde pada sneg.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What comes at the end?",
-    "optionsLang": "en",
+    "question": "*Šta još jedu?*",
+    "optionsLang": "sr",
     "options": [
-     "Cake",
-     "Soup",
-     "Rakija"
+     "Supu",
+     "Kolač",
+     "Sarmu"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Una: *A sad, kolač!*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "duda",
-    "line": "Uzmi još!",
-    "translation": "Have some more!",
-    "options": [
-     "Hvala, stvarno više ne mogu.",
-     "Toplo je! A ovde pada sneg.",
-     "Hvala! Učim svaki dan."
-    ],
-    "correct": 0
+    "type": "listen",
+    "text": "Hvala, stvarno više ne mogu.",
+    "translation": "Thanks, I really can't eat any more.",
+    "answer": "type"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "lidija",
-    "line": "Tvoj srpski je odličan!",
-    "translation": "Your Serbian is excellent!",
-    "options": [
-     "Odličan je srpski.",
-     "Hvala! Učim svaki dan.",
-     "Hvala, sit sam."
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "Thanks! I study every day.",
+    "accepted": [
+     "Hvala! Učim svaki dan."
     ],
-    "correct": 1
+    "distractors": [
+     "pljeskavicu",
+     "sedamsto"
+    ]
    }
   ]
  }

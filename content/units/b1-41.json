@@ -97,6 +97,10 @@
   "kućama": {
    "en": "houses (dative, instrumental, location)"
   },
+  "šetaju": {
+   "en": "(they) walk, stroll",
+   "vocab": "setati"
+  },
   "umetnički": {
    "en": "artistic",
    "vocab": "umetnicki"
@@ -390,68 +394,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's in the old building among the houses?",
-     "optionsLang": "en",
+     "question": "*Gde je Nenad radio kad je bio student?*",
+     "optionsLang": "sr",
      "options": [
-      "The school Una went to",
-      "A museum of old photographs",
-      "The kafana where Nenad worked"
+      "U parku",
+      "Na tvrđavi",
+      "U staroj kafani"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *U toj staroj kafani je Nenad radio kad je bio student.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where do they go after the kafana?",
-     "optionsLang": "en",
+     "question": "*A sad, kuda idu?*",
+     "optionsLang": "sr",
      "options": [
-      "Down the street, towards the river",
-      "Straight home, by the first bus",
-      "Up the hill, towards the fortress"
+      "Niz ulicu, prema reci",
+      "Uz brdo, prema tvrđavi",
+      "Pravo kući"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Tačno. A sad idemo niz ulicu, prema reci.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What do Alberto and Una do every Sunday?",
-     "optionsLang": "en",
+     "question": "*Gde Alberto i Una šetaju svake nedelje?*",
+     "optionsLang": "sr",
      "options": [
-      "They go to the kafana",
-      "They visit Duda",
-      "They walk along the river"
+      "Uz brdo",
+      "Kroz park",
+      "Uz reku"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Svake nedelje. Uz reku, sve do mosta.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Gde idemo?",
-     "translation": "Where are we going?",
-     "options": [
-      "Kroz park, pa prema reci.",
-      "Kroz parka, pa prema reka.",
-      "Kaže da će ih vratiti sutra."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Through the park, then towards the river.",
+     "accepted": [
+      "Kroz park, pa prema reci."
      ],
-     "correct": 0
+     "distractors": [
+      "doručak",
+      "iznajmljujete"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Uz brdo? Peške?",
-     "translation": "Up the hill? On foot?",
-     "options": [
-      "Nemaš valjda ništa protiv!",
-      "Nemaš valjda ništa među!",
-      "Sa drugovima."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Nemaš valjda ništa protiv!",
+     "translation": "You don't mind, I hope!",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -535,9 +536,9 @@
      "translation": "I met an old friend.",
      "answer": "pick",
      "options": [
-      "Ulicom je išla cela porodica.",
       "Sreo sam starog druga.",
-      "U našoj ulici nema mesta."
+      "Idem sa njom u grad.",
+      "Trčim uz brdo svako jutro."
      ]
     },
     {
@@ -560,8 +561,8 @@
       "We ate in an old kafana."
      ],
      "distractors": [
-      "good",
-      "bus"
+      "street",
+      "walked"
      ]
     },
     {
@@ -661,8 +662,8 @@
      "translation": "I dream of a big house.",
      "answer": "pick",
      "options": [
-      "Idi niz ulicu, pa levo.",
-      "Vidimo se u kafani!",
+      "Sve sam to uradio zbog nje.",
+      "Šetamo uz reku.",
       "Sanjam o velikoj kući."
      ]
     },
@@ -686,8 +687,8 @@
       "There's no room in our street."
      ],
      "distractors": [
-      "at",
-      "from"
+      "yesterday",
+      "against"
      ]
     },
     {
@@ -785,9 +786,9 @@
      "translation": "I can't do without you.",
      "answer": "pick",
      "options": [
-      "Upoznali su se u lepom gradu na moru.",
-      "Ne mogu bez tebe.",
-      "Gledam ga kroz prozor."
+      "Idem ka centru.",
+      "Preko mosta, pa uz reku.",
+      "Ne mogu bez tebe."
      ]
     },
     {
@@ -810,8 +811,8 @@
       "I did all that because of her."
      ],
      "distractors": [
-      "window",
-      "it's"
+      "don't",
+      "flat"
      ]
     },
     {
@@ -909,8 +910,8 @@
      "translation": "I run up the hill every morning.",
      "answer": "pick",
      "options": [
-      "Gledam ga kroz prozor.",
-      "U našoj ulici svi pričaju o svadbi.",
+      "Danas igramo protiv vas!",
+      "Idemo ka reci.",
       "Trčim uz brdo svako jutro."
      ]
     },
@@ -934,8 +935,8 @@
       "We're heading towards the sea."
      ],
      "distractors": [
-      "are",
-      "sunday"
+      "for",
+      "waiting"
      ]
     },
     {
@@ -1254,8 +1255,8 @@
      "translation": "I lived in a nice little town.",
      "answer": "pick",
      "options": [
+      "Bez nje je dosadno.",
       "Živeo sam u jednom lepom, malom gradu.",
-      "U našoj ulici svi pričaju o svadbi.",
       "Imam sastanak sa njim u tri."
      ]
     },
@@ -1275,9 +1276,9 @@
      "translation": "Over the bridge, then along the river.",
      "answer": "pick",
      "options": [
-      "Ovom stazom je brže.",
-      "Živeo sam u jednom lepom, malom gradu.",
-      "Preko mosta, pa uz reku."
+      "Šetamo uz reku.",
+      "Preko mosta, pa uz reku.",
+      "Među našim prijateljima ima i lekara."
      ]
     },
     {
@@ -1296,9 +1297,9 @@
      "translation": "We're going to the river on Sunday.",
      "answer": "pick",
      "options": [
-      "Među našim prijateljima ima i lekara.",
       "Sanjam o velikoj kući.",
-      "Idemo na reku u nedelju."
+      "Idemo na reku u nedelju.",
+      "Živeo sam u jednom lepom, malom gradu."
      ]
     },
     {
@@ -1318,8 +1319,8 @@
      "answer": "pick",
      "options": [
       "Bez nje je dosadno.",
-      "Sanjam o velikoj kući.",
-      "Sedimo u staroj kafani."
+      "Idemo na reku u nedelju.",
+      "Preko mosta, pa uz reku."
      ]
     },
     {
@@ -1397,8 +1398,8 @@
       "This is an artistic quarter."
      ],
      "distractors": [
-      "company",
-      "live"
+      "him",
+      "river"
      ]
     },
     {
@@ -1424,8 +1425,8 @@
       "The food here is varied."
      ],
      "distractors": [
-      "city",
-      "no"
+      "dream",
+      "waiting"
      ]
     },
     {
@@ -1451,8 +1452,8 @@
       "The nightclub is open until morning."
      ],
      "distractors": [
-      "three",
-      "about"
+      "because",
+      "with"
      ]
     },
     {
@@ -1612,9 +1613,9 @@
      "translation": "We're heading for the river.",
      "answer": "pick",
      "options": [
-      "Živeo sam u jednom lepom, malom gradu.",
-      "Vidimo se u kafani!",
-      "Idemo ka reci."
+      "Živim u novom stanu.",
+      "Idemo ka reci.",
+      "Gledam kroz prozor."
      ]
     },
     {
@@ -1625,9 +1626,9 @@
      "translation": "I'm looking through the window.",
      "answer": "pick",
      "options": [
-      "Jeli smo u staroj kafani.",
-      "Idem ka centru.",
-      "Gledam kroz prozor."
+      "Sedimo u staroj kafani.",
+      "Gledam kroz prozor.",
+      "Sa tvrđave se vidi cela reka."
      ]
     },
     {
@@ -1646,9 +1647,9 @@
      "translation": "I'm waiting for you in the big kafana.",
      "answer": "pick",
      "options": [
-      "Idi niz ulicu, pa levo.",
-      "Čekam te u velikoj kafani.",
-      "Sreo sam starog druga."
+      "U našoj ulici svi pričaju o svadbi.",
+      "Idem sa njim.",
+      "Čekam te u velikoj kafani."
      ]
     },
     {
@@ -1667,9 +1668,9 @@
      "translation": "The whole family was walking along the street.",
      "answer": "pick",
      "options": [
-      "Radim u velikoj firmi.",
-      "Ne mogu bez tebe.",
-      "Ulicom je išla cela porodica."
+      "Idi niz ulicu, pa levo.",
+      "Ulicom je išla cela porodica.",
+      "Jeli smo u staroj kafani."
      ]
     },
     {
@@ -1688,9 +1689,9 @@
      "translation": "Our children like the park.",
      "answer": "pick",
      "options": [
-      "Idemo na reku u nedelju.",
       "Našoj deci se sviđa park.",
-      "Živim u novom stanu."
+      "Živeo sam u jednom lepom, malom gradu.",
+      "U našoj ulici svi pričaju o svadbi."
      ]
     },
     {

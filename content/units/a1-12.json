@@ -357,55 +357,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Alberto live in Belgrade?",
-     "optionsLang": "en",
+     "question": "*Zašto Alberto živi u Beogradu?*",
+     "optionsLang": "sr",
      "options": [
-      "Because his parents are Serbian",
-      "Because he has a job here",
-      "Because his girlfriend is from here"
+      "Zato što govori engleski",
+      "Zato što je Vesna komšinica",
+      "Zato što je Una odavde"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Zato što je moja devojka odavde.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How does Vesna know so much?",
-     "optionsLang": "en",
+     "question": "*Šta zna Vesna?*",
+     "optionsLang": "sr",
      "options": [
-      "She reads it in the newspaper",
-      "She knows everything in the building",
-      "Una told her everything"
+      "Sve u zgradi",
+      "Ništa",
+      "Srpski i engleski"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Vesna: *Ja znam sve u zgradi!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Vi ste novi komšija?",
-     "translation": "Are you the new neighbour?",
-     "options": [
-      "Zato što.",
-      "Ne, ja sam Vesna.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Yes, I'm Alberto.",
+     "accepted": [
       "Da, ja sam Alberto."
      ],
-     "correct": 2
+     "distractors": [
+      "ste",
+      "spavam"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Zašto živite u Beogradu?",
-     "translation": "Why do you live in Belgrade?",
-     "options": [
-      "U liftu.",
-      "Zašto je moja devojka odavde.",
-      "Zato što je moja devojka odavde."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Zato što je moja devojka odavde.",
+     "translation": "Because my girlfriend is from here.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -486,9 +482,9 @@
      "translation": "Who lives in the building?",
      "answer": "pick",
      "options": [
+      "Gde je lift?",
       "Ko živi u zgradi?",
-      "Kako znate?",
-      "Zato što učim srpski."
+      "Koji jezik učiš?"
      ]
     },
     {
@@ -525,8 +521,8 @@
       "What's this in the lift?"
      ],
      "distractors": [
-      "working",
-      "i"
+      "belgrade",
+      "vesna"
      ]
     },
     {
@@ -609,9 +605,9 @@
      "translation": "Where is the lift?",
      "answer": "pick",
      "options": [
-      "Je l' Una kod kuće?",
-      "Gde je lift?",
-      "Ko zna?"
+      "Zato što sam umoran.",
+      "Koliko jezika govori Vesna?",
+      "Gde je lift?"
      ]
     },
     {
@@ -664,8 +660,8 @@
       "When is Una at home?"
      ],
      "distractors": [
-      "italian",
-      "lift"
+      "in",
+      "tired"
      ]
     },
     {
@@ -755,9 +751,9 @@
      "translation": "Why do you live in Belgrade?",
      "answer": "pick",
      "options": [
-      "Koji je tvoj stan?",
-      "Kad je Una kod kuće?",
-      "Zašto živiš u Beogradu?"
+      "Koji lift?",
+      "Zašto živiš u Beogradu?",
+      "Koje dete?"
      ]
     },
     {
@@ -795,8 +791,8 @@
       "Why is it like that?"
      ],
      "distractors": [
-      "tomorrow",
-      "speak"
+      "what",
+      "at"
      ]
     },
     {
@@ -886,9 +882,9 @@
      "translation": "Because I work from home.",
      "answer": "pick",
      "options": [
-      "Šta je ovo u liftu?",
+      "Da, ja sam Alberto.",
       "Zato što radim od kuće.",
-      "Koji jezik učiš?"
+      "Je l' tako?"
      ]
     },
     {
@@ -925,8 +921,8 @@
       "Una is Serbian. That's why I'm learning Serbian."
      ],
      "distractors": [
-      "far",
-      "how"
+      "seriously",
+      "because"
      ]
     },
     {
@@ -1056,8 +1052,8 @@
      "translation": "Which child?",
      "answer": "pick",
      "options": [
-      "Je l' daleko?",
       "Zato što je moja devojka odavde.",
+      "Šta radite?",
       "Koje dete?"
      ]
     },
@@ -1081,8 +1077,8 @@
       "Which one is your photo?"
      ],
      "distractors": [
-      "belgrade",
-      "does"
+      "(polite)",
+      "because"
      ]
     },
     {
@@ -1180,9 +1176,9 @@
      "translation": "Is it far?",
      "answer": "pick",
      "options": [
-      "Je l' tako?",
-      "Šta radite?",
-      "Je l' daleko?"
+      "Ali pričam srpski!",
+      "Je l' daleko?",
+      "Koja je tvoja zgrada?"
      ]
     },
     {
@@ -1219,8 +1215,8 @@
       "Is Una at home?"
      ],
      "distractors": [
-      "vesna",
-      "photo"
+      "why",
+      "but"
      ]
     },
     {
@@ -1361,16 +1357,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Zašto ne pričaš srpski?",
-     "translation": "Why aren't you speaking Serbian?",
-     "options": [
-      "Kada pričam.",
-      "Ali pričam srpski!",
-      "Zato što pričam."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "But I am speaking Serbian!",
+     "accepted": [
+      "Ali pričam srpski!"
      ],
-     "correct": 1
+     "distractors": [
+      "priča",
+      "izvinite"
+     ]
     },
     {
      "id": "e3",
@@ -1423,9 +1419,9 @@
      "translation": "The neighbour knows everything.",
      "answer": "pick",
      "options": [
-      "Una je kod kuće.",
-      "Komšinica zna sve.",
-      "Kada si kod kuće?"
+      "Zašto učiš srpski?",
+      "Koliko jezika govori Vesna?",
+      "Komšinica zna sve."
      ]
     },
     {
@@ -1458,6 +1454,20 @@
      "prompt": "Vesna zna sve.",
      "accepted": [
       "Vesna knows everything"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Vesna je u liftu.",
+     "accepted": [
+      "Vesna is in the lift."
+     ],
+     "distractors": [
+      "what",
+      "because"
      ]
     }
    ]

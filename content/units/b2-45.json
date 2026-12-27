@@ -643,68 +643,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's Tara's talk about?",
-     "optionsLang": "en",
+     "question": "*O čemu Tara govori?*",
+     "optionsLang": "sr",
      "options": [
-      "Red Star",
-      "Cooking",
-      "The future"
+      "O hrani",
+      "O fudbalu",
+      "O budućnosti"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Tara: *\"Danas ću govoriti o budućnosti.\" Je l' dobro?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Una laugh at him?",
-     "optionsLang": "en",
+     "question": "*Kako Tara ide do prodavnice?*",
+     "optionsLang": "sr",
      "options": [
-      "He forgot his notes",
-      "He drives to the shop",
-      "He doesn't recycle"
+      "Kolima",
+      "Peške",
+      "Biciklom"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Una: *Ti ideš kolima do prodavnice, Tara!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What impresses Duda?",
-     "optionsLang": "en",
+     "question": "*Koliko soli ide u sarmu?*",
+     "optionsLang": "sr",
      "options": [
-      "The robot's sarma tastes like hers",
-      "The AI cooks by feel, like her",
-      "Tara's Serbian is better than hers"
+      "Prstohvat",
+      "Koliko voliš",
+      "Cela kašika"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Tara: *Pitaću je… Kaže: \"Koliko voliš.\"*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Hvala na pažnji! Ima li pitanja?",
-     "translation": "Thank you for your attention! Any questions?",
-     "options": [
-      "Operisali su ga, sad je bolje.",
-      "Imam jedno: ko će da pere sudove?",
-      "Imam jedan: ko će da pere sudove?"
+     "type": "fill",
+     "text": "Imam ___: ko će da pere sudove?",
+     "translation": "I have one question: who's going to do the dishes?",
+     "accepted": [
+      "jedno"
      ],
-     "correct": 1
+     "options": [
+      "jedno",
+      "jedan"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Jesi li ti optimista ili pesimista?",
-     "translation": "Are you an optimist or a pessimist?",
-     "options": [
-      "Optimista! A ti se brineš?",
-      "Optimista! A ti se brinem?",
-      "Boli me kičma, treba mi uput."
+     "type": "fill",
+     "text": "Optimista! A ti se ___?",
+     "translation": "An optimist! And you're worrying?",
+     "accepted": [
+      "brineš"
      ],
-     "correct": 0
+     "options": [
+      "brinem",
+      "brineš"
+     ]
     },
     {
      "id": "e7",
@@ -792,9 +795,9 @@
      "translation": "Scientists have been talking about it for years.",
      "answer": "pick",
      "options": [
-      "Ovaj robot pere pod.",
-      "Zimi je smog kao magla.",
-      "Naučnici pričaju o tome već godinama."
+      "Imamo samo jednu planetu.",
+      "Naučnici pričaju o tome već godinama.",
+      "Derbi je završen nerešeno, jedan-jedan."
      ]
     },
     {
@@ -817,8 +820,8 @@
       "If we go on like this, there won't be any snow."
      ],
      "distractors": [
-      "its",
-      "electric"
+      "cold",
+      "fast"
      ]
     },
     {
@@ -924,9 +927,9 @@
      "translation": "We recycle paper and glass.",
      "answer": "pick",
      "options": [
-      "Naučnici traže rešenje.",
-      "Recikliramo papir i staklo.",
-      "Klimatske promene su problem."
+      "Prema rečima ministra, cene neće rasti.",
+      "Hvala na pažnji, to je sve.",
+      "Recikliramo papir i staklo."
      ]
     },
     {
@@ -949,8 +952,8 @@
       "Our building only recycles when Vesna's watching."
      ],
      "distractors": [
-      "problem",
-      "big"
+      "can't",
+      "winter"
      ]
     },
     {
@@ -1057,8 +1060,8 @@
      "answer": "pick",
      "options": [
       "Bez tehnologije ne bih mogao da radim.",
-      "Recikliramo papir i staklo.",
-      "Pesimista nosi kišobran i kad je sunce."
+      "Zašto se brineš? Biće bolje.",
+      "Duda voli tehnologiju: svaki dan šalje slike."
      ]
     },
     {
@@ -1081,8 +1084,8 @@
       "He's bought an electric bike, and he goes by car."
      ],
      "distractors": [
-      "snow",
-      "cold"
+      "be",
+      "patient"
      ]
     },
     {
@@ -1184,9 +1187,9 @@
      "translation": "The robot's broken, call a human!",
      "answer": "pick",
      "options": [
-      "Cene će rasti i dalje.",
-      "Robot je pokvaren, zovi čoveka!",
-      "Nadam se da će naši unuci videti sneg."
+      "Tara voli veštačku inteligenciju, piše joj sve!",
+      "Danas je vazduh loš, zatvori prozor.",
+      "Robot je pokvaren, zovi čoveka!"
      ]
     },
     {
@@ -1209,8 +1212,8 @@
       "I asked artificial intelligence for advice."
      ],
      "distractors": [
-      "home",
-      "photos"
+      "if",
+      "at"
      ]
     },
     {
@@ -1316,9 +1319,9 @@
      "translation": "Why are you worrying? It'll be better.",
      "answer": "pick",
      "options": [
-      "Ovaj lek zameniće stari.",
-      "Bez tehnologije ne bih mogao da radim.",
-      "Zašto se brineš? Biće bolje."
+      "Kako da sprečimo štrajk?",
+      "Zašto se brineš? Biće bolje.",
+      "Dudina unuka se zove Una."
      ]
     },
     {
@@ -1341,8 +1344,8 @@
       "I hope our grandchildren will see snow."
      ],
      "distractors": [
-      "going",
-      "granddaughter's"
+      "only",
+      "brother's"
      ]
     },
     {
@@ -1449,8 +1452,8 @@
      "answer": "pick",
      "options": [
       "Hvala na pažnji! Ima li pitanja?",
-      "Cene će rasti i dalje.",
-      "Robota ne boli glava."
+      "Bez tehnologije ne bih mogao da radim.",
+      "Tehnologija menja sve."
      ]
     },
     {
@@ -1473,8 +1476,8 @@
       "Your talk was excellent."
      ],
      "distractors": [
-      "technology",
-      "work"
+      "one-all",
+      "planet"
      ]
     },
     {
@@ -1550,8 +1553,8 @@
      "answer": "pick",
      "options": [
       "Unuci su došli kod Dude.",
-      "Moja generacija je volela kasete.",
-      "Hoće li nas zameniti roboti?"
+      "Možemo li to da sprečimo?",
+      "Tehnologija menja sve."
      ]
     },
     {
@@ -1571,8 +1574,8 @@
      "answer": "pick",
      "options": [
       "Dudina unuka se zove Una.",
-      "Vozači, samo strpljenje!",
-      "Unuci su došli kod Dude."
+      "Moj deda ima devet unuka.",
+      "Nadam se da će naši unuci videti sneg."
      ]
     },
     {
@@ -1591,9 +1594,9 @@
      "translation": "Scientists are looking for a solution.",
      "answer": "pick",
      "options": [
-      "Brineš se kao moja mama!",
-      "Tvoj posao je završen, idi kući.",
-      "Naučnici traže rešenje."
+      "Recikliramo plastiku.",
+      "Naučnici traže rešenje.",
+      "Šta ima na radiju?"
      ]
     },
     {
@@ -1612,9 +1615,9 @@
      "translation": "A pessimist carries an umbrella even when it's sunny.",
      "answer": "pick",
      "options": [
-      "Naučnici pričaju o tome već godinama.",
-      "Pesimista nosi kišobran i kad je sunce.",
-      "Veštačka inteligencija mi pomaže na poslu."
+      "Robot je pokvaren, zovi čoveka!",
+      "Smog je loš za decu.",
+      "Pesimista nosi kišobran i kad je sunce."
      ]
     },
     {
@@ -1633,9 +1636,9 @@
      "translation": "Can we prevent that?",
      "answer": "pick",
      "options": [
-      "Robot je pokvaren, zovi čoveka!",
-      "S jedne strane je brzo, s druge strane je skupo.",
-      "Možemo li to da sprečimo?"
+      "Možemo li to da sprečimo?",
+      "Hvala na pažnji! Ima li pitanja?",
+      "Izlaganje traje deset minuta."
      ]
     },
     {
@@ -1662,9 +1665,9 @@
      "translation": "The new printer will replace the old one.",
      "answer": "pick",
      "options": [
-      "Klimatske promene su problem.",
-      "Ovaj robot pere pod.",
-      "Novi štampač zameniće stari."
+      "Novi štampač zameniće stari.",
+      "Brineš se kao moja mama!",
+      "Dudina unuka se zove Una."
      ]
     },
     {
@@ -1683,9 +1686,9 @@
      "translation": "The talk lasts ten minutes.",
      "answer": "pick",
      "options": [
+      "Naučnici traže rešenje.",
       "Izlaganje traje deset minuta.",
-      "Svaka generacija ima svoje probleme.",
-      "Prema rečima ministra, cene neće rasti."
+      "Ja sam optimista."
      ]
     },
     {
@@ -1704,8 +1707,8 @@
      "translation": "What's on the radio?",
      "answer": "pick",
      "options": [
-      "S jedne strane je brzo, s druge strane je skupo.",
       "Tehnologija menja sve.",
+      "Čista planeta za nove generacije!",
       "Šta ima na radiju?"
      ]
     },
@@ -1725,8 +1728,8 @@
      "translation": "Your work's finished, go home.",
      "answer": "pick",
      "options": [
-      "Cene će rasti i dalje.",
-      "Nadam se da će naši unuci videti sneg.",
+      "Robot je pokvaren, zovi čoveka!",
+      "Klimatske promene su sve gore.",
       "Tvoj posao je završen, idi kući."
      ]
     },
@@ -1762,9 +1765,9 @@
      "translation": "Tara loves artificial intelligence, it writes everything for her!",
      "answer": "pick",
      "options": [
-      "Kako da sprečimo štrajk?",
-      "Tara voli veštačku inteligenciju, piše joj sve!",
-      "Pesimista kaže: gore ne može. Optimista: može, može!"
+      "Robot je pokvaren, zovi čoveka!",
+      "Zašto se brineš? Biće bolje.",
+      "Tara voli veštačku inteligenciju, piše joj sve!"
      ]
     }
    ]
@@ -1816,8 +1819,8 @@
       "Let's look after the environment."
      ],
      "distractors": [
-      "by",
-      "bad"
+      "be",
+      "washes"
      ]
     },
     {
@@ -1843,8 +1846,8 @@
       "The factory is polluting the river."
      ],
      "distractors": [
-      "don't",
-      "with"
+      "better",
+      "granddaughter's"
      ]
     },
     {
@@ -1870,8 +1873,8 @@
       "Recycling is only just starting here."
      ],
      "distractors": [
-      "prevent",
-      "tara"
+      "even",
+      "are"
      ]
     },
     {
@@ -2002,8 +2005,8 @@
       "Warming is a serious problem."
      ],
      "distractors": [
-      "call",
-      "its"
+      "can't",
+      "every"
      ]
     },
     {
@@ -2029,8 +2032,8 @@
       "There are wind turbines on the hill."
      ],
      "distractors": [
-      "how",
-      "recycle"
+      "window",
+      "not"
      ]
     },
     {
@@ -2056,7 +2059,7 @@
       "There's a power station by the river."
      ],
      "distractors": [
-      "to",
+      "are",
       "climate"
      ]
     },
@@ -2184,8 +2187,8 @@
       "The universe is endless."
      ],
      "distractors": [
-      "smog's",
-      "with"
+      "in",
+      "looking"
      ]
     },
     {
@@ -2211,8 +2214,8 @@
       "The rocket is flying to the Moon."
      ],
      "distractors": [
-      "winter",
-      "your"
+      "but",
+      "on"
      ]
     },
     {
@@ -2238,8 +2241,8 @@
       "It looks like a spaceship."
      ],
      "distractors": [
-      "our",
-      "film's"
+      "cassettes",
+      "sun"
      ]
     },
     {
@@ -2343,8 +2346,8 @@
       "The wheel is the best invention."
      ],
      "distractors": [
-      "getting",
-      "countries"
+      "get",
+      "prices"
      ]
     },
     {
@@ -2370,8 +2373,8 @@
       "My computer is slow."
      ],
      "distractors": [
-      "old",
-      "cold"
+      "home",
+      "duda"
      ]
     },
     {
@@ -2397,8 +2400,8 @@
       "The algorithm knows what I like."
      ],
      "distractors": [
-      "intelligence",
-      "it's"
+      "replace",
+      "tara"
      ]
     },
     {
@@ -2525,8 +2528,8 @@
       "The door opens automatically."
      ],
      "distractors": [
-      "holiday",
-      "countries"
+      "he's",
+      "won't"
      ]
     },
     {
@@ -2552,8 +2555,8 @@
       "What do you predict?"
      ],
      "distractors": [
-      "by",
-      "with"
+      "draw",
+      "air's"
      ]
     },
     {
@@ -2579,8 +2582,8 @@
       "They've developed a new app."
      ],
      "distractors": [
-      "no",
-      "like"
+      "small",
+      "future"
      ]
     },
     {
@@ -2676,8 +2679,8 @@
       "Civilisation begins beside rivers."
      ],
      "distractors": [
-      "has",
-      "worrying"
+      "own",
+      "no"
      ]
     },
     {
@@ -2703,8 +2706,8 @@
       "The population is getting older."
      ],
      "distractors": [
-      "be",
-      "recycle"
+      "flood",
+      "talking"
      ]
     },
     {
@@ -2877,9 +2880,9 @@
      "translation": "We've only got one planet.",
      "answer": "pick",
      "options": [
-      "Robota ne boli glava.",
-      "Imamo samo jednu planetu.",
-      "Klimatske promene su problem."
+      "Hvala na pažnji!",
+      "Danas ću govoriti o budućnosti.",
+      "Imamo samo jednu planetu."
      ]
     },
     {
@@ -2899,8 +2902,8 @@
      "answer": "pick",
      "options": [
       "Zbog suše nema šljiva.",
-      "Unuci su došli kod Dude.",
-      "Vozači, samo strpljenje!"
+      "Danas ću govoriti o budućnosti.",
+      "Moja generacija je volela kasete."
      ]
     },
     {
@@ -2919,9 +2922,9 @@
      "translation": "Smog's bad for children.",
      "answer": "pick",
      "options": [
-      "Dudina unuka se zove Una.",
-      "Smog je loš za decu.",
-      "Roboti ne idu na odmor."
+      "Pesimista kaže: gore ne može. Optimista: može, može!",
+      "Tara voli veštačku inteligenciju, piše joj sve!",
+      "Smog je loš za decu."
      ]
     },
     {
@@ -2940,9 +2943,9 @@
      "translation": "This robot washes the floor.",
      "answer": "pick",
      "options": [
-      "Ovaj robot pere pod.",
       "Hvala na pažnji!",
-      "Klimatske promene su problem."
+      "Ovaj robot pere pod.",
+      "Idemo! Ako put bude otvoren."
      ]
     },
     {
@@ -3041,81 +3044,85 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Why are the schools closed?",
-    "optionsLang": "en",
+    "question": "*Zašto škole ne rade?*",
+    "optionsLang": "sr",
     "options": [
-     "Because of a strike",
-     "It's Sunday",
-     "Because of the snow"
+     "Zbog posla",
+     "Zbog gužve",
+     "Zbog snega"
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Novinarka: *Prema poslednjim podacima, sneg pada u celoj zemlji. Škole danas ne rade.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What does the minister promise?",
-    "optionsLang": "en",
+    "question": "*Šta kaže ministar?*",
+    "optionsLang": "sr",
     "options": [
-     "The road will open",
-     "Prices won't go up",
-     "Taxes will fall"
+     "Cene neće rasti",
+     "Put će biti otvoren",
+     "Plate su bolje"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Novinarka: *Vlada danas glasa o novom porezu. Prema rečima ministra, cene neće rasti.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What's Miloš's best picture called?",
-    "optionsLang": "en",
+    "question": "*Kako se zove najbolja slika?*",
+    "optionsLang": "sr",
     "options": [
-     "\"The Old Tree\"",
-     "\"First Snow\"",
-     "\"The Neighbour\""
+     "\"Prvi sneg\"",
+     "\"Staro drvo\"",
+     "\"Komšinica\""
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Novinarka: *Kultura: u petak počinje izložba Miloša iz Beograda. Najbolja slika: \"Komšinica\".*"
    },
    {
     "id": "e5",
     "reviewed": true,
     "type": "choice",
-    "question": "What's the weather going to be like at the weekend?",
-    "optionsLang": "en",
+    "question": "*Kakvo će vreme biti za vikend?*",
+    "optionsLang": "sr",
     "options": [
-     "Sunny",
-     "Foggy",
-     "Snowy"
+     "Magla",
+     "Sunčano",
+     "Kiša"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Novinarka: *I na kraju, prognoza: hladno, sneg, a za vikend sunce. Lep dan želim!*"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Šta kažu na vestima?",
-    "translation": "What do they say on the news?",
-    "options": [
-     "Sneg, porez i derbi. Ništa novo!",
-     "Nenad se ne bi složio!",
-     "Sneg, porez i derbi. Ništa nova!"
+    "type": "fill",
+    "text": "Sneg, porez i derbi. Ništa ___!",
+    "translation": "Snow, tax and the derby. Nothing new!",
+    "accepted": [
+     "novo"
     ],
-    "correct": 0
+    "options": [
+     "nova",
+     "novo"
+    ]
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "marko",
-    "line": "Čuo si? Sunce za vikend! Idemo na planinu!",
-    "translation": "Did you hear? Sun at the weekend! We're going to the mountains!",
-    "options": [
-     "Idemo! Ako put će otvoren.",
-     "Una, mi nemamo decu.",
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "Let's go! If the road is open.",
+    "accepted": [
      "Idemo! Ako put bude otvoren."
     ],
-    "correct": 2
+    "distractors": [
+     "pravi",
+     "zabrinut"
+    ]
    },
    {
     "id": "e8",
@@ -3134,8 +3141,8 @@
     "answer": "pick",
     "options": [
      "Ako ovako nastavimo, neće biti snega.",
-     "Danas je vazduh loš, zatvori prozor.",
-     "Prema rečima ministra, cene neće rasti."
+     "Prema rečima ministra, cene neće rasti.",
+     "Moramo da sprečimo nove poplave."
     ]
    },
    {

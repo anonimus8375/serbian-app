@@ -116,11 +116,11 @@ marko: Višak. Uvek ima višak. = Left over. There's always something left over.
 una: Momci! Zašto ormar nema vrata? = Boys! Why doesn't the wardrobe have a door?
 marko: Pa… to je moderno! = Well… it's modern!
 
-qe: Why does Marko ignore the instructions? -> He thinks he can do it from memory | They're only in Swedish and he can't read it | He lost them on the way home from the shop
-qe: What's left over at the end? -> Four screws | A drawer | The pliers
-qe: What's wrong with the finished wardrobe? -> It has no door | It's too big | It's the wrong colour
-say marko: Sve sam to sam uradio! = I did it all by myself! -> Ma nemoj! A ja? | Ma nemojte! A ja? | Loše, kašljem.
-say una: Alberto, gde si? = Alberto, where are you? -> Evo me! | Eto me ti! | Isto, verujte mi!
+qs: Kako Marko radi? -> Iz glave, bez uputstva | Polako, sa uputstvom | Uz pomoć majstora @3
+qs: Šta je višak na kraju? -> Četiri šrafa | Jedna fioka | Jedna daska @10
+qs: Šta ormar nema? -> Vrata | Fioku | Noge @12
+fill: Ma ___! A ja? = Oh really! And what about me? (to a friend) -> nemoj | nemojte
+s listen: Evo me! = Here I am!
 fill: ___ daj, to nije istina! = Come on, that isn't true! -> Ma | Pa | Eto
 grammar: particles
 match: šraf = screw; šrafciger = screwdriver; daska = board; fioka = drawer; krivo = crooked

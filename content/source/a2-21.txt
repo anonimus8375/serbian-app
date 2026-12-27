@@ -36,6 +36,10 @@ nemoj da kažeš = don't tell
 komšiji = (to) the neighbour (dative)
 pomoći = to help
 
+## forms
+dolaze ~ dolaziti = (they) come
+kasne ~ kasniti = (they) are late
+
 ## english
 happy birthday = srećan rođendan
 all the best = sve najbolje
@@ -85,10 +89,10 @@ you: Iznenađenje! Uveče ćemo ti dati. = It's a surprise! We'll give it to you
 una: Reci mami da dolazimo u osam. = Tell Mum we're coming at eight.
 tara: Važi, reći ću mami. = OK, I'll tell Mum.
 
-qe: What did they buy Tara? -> A ticket for the match | A scarf of her favourite team | A book about football
-qe: What does Una ask Tara to tell their mum? -> That they're coming at eight | That they'll be a little late | That they aren't coming at all
-say tara: Hvala! = Thanks! -> Sve najbolje! | Sve najbolji! | Biće sunčano.
-say una: Reci mami da dolazimo. = Tell Mum we're coming. -> Važi, reći ću mami. | Važi, reći ću mama. | Sparno je, biće oluja.
+qs: Šta su kupili Tari? -> Kartu za utakmicu | Šal | Knjigu @2
+qs: Šta će Tara reći mami? -> Da dolaze u osam | Da ne dolaze | Da kasne @9
+s listen: Sve najbolje! = All the best!
+fill: Važi, reći ću ___. = OK, I'll tell Mum. -> mami | mama
 q: “I bought Tara a present”: -> Kupio sam poklon Tari. | Kupio sam poklon Tara. | Kupio sam Taru poklon.
 match: srećan rođendan = happy birthday!; sve najbolje = all the best!; čestitam = congratulations; želja = wish; iznenađenje = surprise
 
@@ -190,7 +194,7 @@ roleplay: Your turn: call Tara on her birthday
 + Reci mami: dolazimo u osam! -> end
 - Reci mama. :: Dative: *reci mami*.
 
-say marko: Kome je poklon? = Who's the present for? -> Tari, za rođendan. | Tara, za rođendan. | Kome je.
+fill: ___, za rođendan. = For Tara, for her birthday. -> Tari | Tara
 s type: Kupiću tati knjigu. = I'll buy Dad a book.
 s tiles: Poslao sam Luki poruku. = I sent Luka a message.
 s listen: Pomozi bratu, on ne zna. = Help your brother, he doesn't know.
@@ -215,6 +219,8 @@ s listen: Daj komšiji ključeve. = Give the neighbour the keys.
 s pick: Treba dati poklon prijatelju. = We need to give our friend a present.
 s listen: Kome si rekao? = Who did you tell?
 s pick: Kupili smo hleb i mleko. = We bought bread and milk.
+s listen: Kome pišeš? = Who are you writing to?
+s tiles-en: Dao sam komšiji ključ. = I gave the neighbour the key.
 
 ## extra Birthday party
 rođendanski = birthday (adj) [adj] | Ovo je tvoja rođendanska torta. = This is your birthday cake. | rođendanska = birthday (feminine)

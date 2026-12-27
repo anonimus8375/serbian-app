@@ -165,6 +165,14 @@
   "krave": {
    "en": "cow (after bojati se, od…)"
   },
+  "kasnio": {
+   "en": "was late (man)",
+   "vocab": "kasniti"
+  },
+  "ostanu": {
+   "en": "(that they) stay",
+   "vocab": "ostati"
+  },
   "kapija": {
    "en": "gate",
    "vocab": "kapija"
@@ -509,55 +517,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why are they late?",
-     "optionsLang": "en",
+     "question": "*Zašto kasne?*",
+     "optionsLang": "sr",
      "options": [
-      "A flat tyre",
-      "They got lost",
-      "The bus was late"
+      "Izgubili su se",
+      "Autobus je kasnio",
+      "Pukla im je guma"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Izvinite što kasnimo, baba. Pukla nam je guma.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What is the rakija made from?",
-     "optionsLang": "en",
+     "question": "*Kako se zove babina rakija?*",
+     "optionsLang": "sr",
      "options": [
-      "Granny's apples",
-      "Granny's plums",
-      "Grapes from Italy"
+      "Sarma",
+      "Ajvar",
+      "Šljivovica"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Baba Duda: *Prvo rakija. Šljivovica, od naših šljiva. Samo jednu čašicu!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Dobro došao, sine!",
-     "translation": "Welcome, son!",
-     "options": [
-      "Hvala, baba! Izvinite što kasnimo.",
-      "Hvala, sine!",
-      "Došao sam."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Hvala, baba! Izvinite što kasnimo.",
+     "translation": "Thank you, Grandma! Sorry we're late.",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Samo jednu čašicu!",
-     "translation": "Just one small glass!",
-     "options": [
-      "Samo jednu, baba je.",
-      "Samo jednu, baba. Živeli!",
-      "Samo jednom."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Just one, granny. Cheers!",
+     "accepted": [
+      "Samo jednu, baba. Živeli!"
      ],
-     "correct": 1
+     "distractors": [
+      "otići",
+      "litar"
+     ]
     },
     {
      "id": "e6",
@@ -638,9 +642,9 @@
      "translation": "Everything's from the garden.",
      "answer": "pick",
      "options": [
-      "Pored peći je toplo.",
+      "Rakija je u podrumu.",
       "Sve je iz bašte.",
-      "Glavno da ste stigli."
+      "Ručak je gotov? Jeste, sve je spremno."
      ]
     },
     {
@@ -663,8 +667,8 @@
       "The yard is full of flowers."
      ],
      "distractors": [
-      "we",
-      "you"
+      "are",
+      "peppers"
      ]
     },
     {
@@ -764,9 +768,9 @@
      "translation": "The cow gives milk.",
      "answer": "pick",
      "options": [
-      "Kad sam ja bila mlada, nije bilo struje.",
-      "Ne boj se psa!",
-      "Krava daje mleko."
+      "Baba je spremila ručak.",
+      "Krava daje mleko.",
+      "Una je spremila kafu."
      ]
     },
     {
@@ -789,8 +793,8 @@
       "Don't be scared, the cow is calm!"
      ],
      "distractors": [
-      "slowly",
-      "what's"
+      "and",
+      "made"
      ]
     },
     {
@@ -887,9 +891,9 @@
      "translation": "The ajvar is homemade, preserves from last year.",
      "answer": "pick",
      "options": [
-      "Sve je domaće.",
       "Ajvar je domaći, zimnica od prošle godine.",
-      "Pas komšije je veliki."
+      "Šljive su u dvorištu.",
+      "Šteta što idete!"
      ]
     },
     {
@@ -912,8 +916,8 @@
       "Homemade is better."
      ],
      "distractors": [
-      "it's",
-      "house"
+      "these",
+      "bit"
      ]
     },
     {
@@ -1010,8 +1014,8 @@
      "translation": "The rakija is strong, slowly!",
      "answer": "pick",
      "options": [
-      "Ručak je gotov? Jeste, sve je spremno.",
-      "Šteta što idete!",
+      "Ova jaja su od naših kokošaka.",
+      "Radim u bašti sa babom.",
       "Rakija je jaka, polako!"
      ]
     },
@@ -1035,8 +1039,8 @@
       "Do you want another small glass?"
      ],
      "distractors": [
-      "her",
-      "here"
+      "when",
+      "thing"
      ]
     },
     {
@@ -1134,9 +1138,9 @@
      "translation": "Granny tells stories from her youth.",
      "answer": "pick",
      "options": [
-      "Baba priča priče iz mladosti.",
-      "Baba ima veliku peć.",
-      "Krava daje mleko."
+      "Volim baštu.",
+      "Ovo je babina kuća.",
+      "Baba priča priče iz mladosti."
      ]
     },
     {
@@ -1159,8 +1163,8 @@
       "It's warm by the stove."
      ],
      "distractors": [
-      "quiet",
-      "best"
+      "saturday",
+      "lunch"
      ]
     },
     {
@@ -1247,8 +1251,8 @@
      "translation": "The main thing is you've arrived.",
      "answer": "pick",
      "options": [
-      "Kokoške su u dvorištu.",
-      "Rakija je jaka, polako!",
+      "Krava daje mleko.",
+      "Samo jednu čašicu!",
       "Glavno da ste stigli."
      ]
     },
@@ -1268,9 +1272,9 @@
      "translation": "The tomatoes are from the garden.",
      "answer": "pick",
      "options": [
-      "Mleko od krave je najbolje.",
       "Paradajz je iz bašte.",
-      "Zimnica je u podrumu."
+      "Sedim sa babom pored peći.",
+      "Ručak je gotov? Jeste, sve je spremno."
      ]
     },
     {
@@ -1289,9 +1293,9 @@
      "translation": "The cow gives milk, the hens eggs.",
      "answer": "pick",
      "options": [
-      "Glavno da ste stigli.",
-      "Dvorište je puno cveća.",
-      "Krava daje mleko, kokoške jaja."
+      "Krava daje mleko, kokoške jaja.",
+      "Sedim sa babom pored peći.",
+      "Glavno da ste stigli, sve ostalo je lako."
      ]
     },
     {
@@ -1310,9 +1314,9 @@
      "translation": "Try the pie!",
      "answer": "pick",
      "options": [
-      "Glavno da ste stigli, sve ostalo je lako.",
-      "Sedim sa babom pored peći.",
-      "Probaj pitu!"
+      "Rakija je u podrumu.",
+      "Probaj pitu!",
+      "Ova jaja su od naših kokošaka."
      ]
     },
     {
@@ -1331,9 +1335,9 @@
      "translation": "The village is quiet.",
      "answer": "pick",
      "options": [
-      "Obećavamo da ćemo doći.",
-      "Sve je domaće.",
-      "Selo je mirno."
+      "Selo je mirno.",
+      "Glavno da ste stigli.",
+      "Rakija od naših šljiva je najbolja."
      ]
     },
     {
@@ -1360,9 +1364,9 @@
      "translation": "Don't be afraid of the dog!",
      "answer": "pick",
      "options": [
-      "Ne boj se psa!",
-      "Ovo je babina kuća.",
-      "Pravila sam ajvar ceo dan."
+      "Pričam sa babom ceo dan.",
+      "Paprike su iz bašte.",
+      "Ne boj se psa!"
      ]
     },
     {
@@ -1381,9 +1385,9 @@
      "translation": "Tell us, granny!",
      "answer": "pick",
      "options": [
-      "Krava daje mleko.",
       "Pričajte, baba!",
-      "Baba je spremila ručak."
+      "Pričajte, molim Vas!",
+      "Sedimo pored peći i pričamo."
      ]
     },
     {
@@ -1403,8 +1407,8 @@
      "answer": "pick",
      "options": [
       "Ostanite još malo!",
-      "U bašti ima paradajza i paprike.",
-      "Paradajz je iz bašte."
+      "Baba priča priče iz mladosti.",
+      "Samo jednu, baba. Živeli!"
      ]
     },
     {
@@ -1423,8 +1427,8 @@
      "translation": "Shame you're leaving!",
      "answer": "pick",
      "options": [
-      "Pravila sam ajvar ceo dan.",
-      "Rakija je jaka, polako!",
+      "Pored peći je toplo.",
+      "Ostanite još malo!",
       "Šteta što idete!"
      ]
     },
@@ -1444,9 +1448,9 @@
      "translation": "I'm sitting with granny by the stove.",
      "answer": "pick",
      "options": [
-      "Samo jednu čašicu!",
-      "U bašti.",
-      "Sedim sa babom pored peći."
+      "Sedim sa babom pored peći.",
+      "Ne boj se psa!",
+      "Baba ima veliku peć."
      ]
     },
     {
@@ -1473,9 +1477,9 @@
      "translation": "Does granny have a big garden? She does!",
      "answer": "pick",
      "options": [
-      "Kad sam ja bila mlada…",
       "Baba ima veliku baštu? Ima!",
-      "Ne boj se, krava je mirna!"
+      "Sve je domaće.",
+      "Ovo je babina kuća."
      ]
     },
     {
@@ -1494,8 +1498,8 @@
      "translation": "Saturday at last!",
      "answer": "pick",
      "options": [
-      "Mleko od krave je najbolje.",
-      "Navratite opet!",
+      "Baba ima kokoške i jednu kravu.",
+      "Volim kad baba priča priče.",
       "Konačno subota!"
      ]
     },
@@ -1515,9 +1519,9 @@
      "translation": "The main thing is you've arrived, the rest is easy.",
      "answer": "pick",
      "options": [
-      "Ovo je babina pita.",
+      "Sve je iz bašte.",
       "Glavno da ste stigli, sve ostalo je lako.",
-      "Sve sam ja pravila."
+      "Hvala na svemu, baba. Navratićemo opet."
      ]
     },
     {
@@ -1536,9 +1540,9 @@
      "translation": "Granny tells stories from her youth.",
      "answer": "pick",
      "options": [
-      "Baba priča priče iz mladosti.",
-      "Baba ima veliku peć.",
-      "Krava daje mleko."
+      "Volim baštu.",
+      "Ovo je babina kuća.",
+      "Baba priča priče iz mladosti."
      ]
     },
     {
@@ -1557,9 +1561,9 @@
      "translation": "Don't be afraid, the cow is calm.",
      "answer": "pick",
      "options": [
-      "Imamo kravu i kokoške.",
-      "Sedim sa babom pored peći.",
-      "Ne boj se, krava je mirna."
+      "Ne boj se, krava je mirna.",
+      "Krava daje mleko.",
+      "Baba priča priče iz mladosti."
      ]
     },
     {
@@ -1586,8 +1590,8 @@
      "translation": "Are the eggs from our hens? They are!",
      "answer": "pick",
      "options": [
-      "Navratite opet!",
-      "Glavno da ste stigli.",
+      "Šljive su u dvorištu.",
+      "Navratićemo za Božić.",
       "Jaja su od naših kokošaka? Jesu!"
      ]
     },
@@ -1607,9 +1611,9 @@
      "translation": "Rakija from our plums is the best.",
      "answer": "pick",
      "options": [
-      "Volim baštu.",
-      "Paprike su iz bašte.",
-      "Rakija od naših šljiva je najbolja."
+      "Rakija od naših šljiva je najbolja.",
+      "Imamo kravu, mleko je domaće.",
+      "Kad sam ja bila mlada…"
      ]
     },
     {
@@ -1629,8 +1633,8 @@
      "answer": "pick",
      "options": [
       "U dvorištu su kokoške.",
-      "Hoćeš još jednu čašicu?",
-      "Pored peći je toplo."
+      "Samo jednu, baba. Živeli!",
+      "Pita je u rerni."
      ]
     },
     {
@@ -1649,9 +1653,9 @@
      "translation": "Una has made coffee.",
      "answer": "pick",
      "options": [
-      "Sve je iz bašte.",
-      "Una je spremila kafu.",
-      "Kokoške su u bašti!"
+      "Hvala, baba! Izvinite što kasnimo.",
+      "Paprike su iz bašte.",
+      "Una je spremila kafu."
      ]
     },
     {
@@ -1670,9 +1674,9 @@
      "translation": "I talk with granny all day.",
      "answer": "pick",
      "options": [
+      "Baba ima veliku peć.",
       "Pričam sa babom ceo dan.",
-      "Ovo je stara peć.",
-      "Ručak je gotov? Jeste, sve je spremno."
+      "Paprike su iz bašte."
      ]
     },
     {
@@ -1699,9 +1703,9 @@
      "translation": "Milk from the cow is the best.",
      "answer": "pick",
      "options": [
+      "Baba priča priče iz mladosti.",
       "Mleko od krave je najbolje.",
-      "U bašti ima paradajza i paprike.",
-      "Selo je mirno."
+      "Ovo je stara peć."
      ]
     },
     {
@@ -1720,8 +1724,8 @@
      "translation": "This is granny's house.",
      "answer": "pick",
      "options": [
-      "Selo je puno cveća.",
-      "Baba priča priče iz mladosti.",
+      "Bojim se krave? Malo!",
+      "Zimnica je u podrumu.",
       "Ovo je babina kuća."
      ]
     },
@@ -1741,8 +1745,8 @@
      "translation": "Shame, it's raining.",
      "answer": "pick",
      "options": [
-      "Kad sam ja bila mlada…",
-      "Ne boj se, krava je mirna!",
+      "Baba ima veliku peć.",
+      "Rakija je jaka, polako!",
       "Šteta, kiša pada."
      ]
     },
@@ -1754,9 +1758,9 @@
      "translation": "Is everything ready?",
      "answer": "pick",
      "options": [
-      "Ovo je babina pita.",
+      "Ceo komšiluk je došao da vidi Alberta.",
       "Je l' sve spremno?",
-      "Navratićemo za Božić."
+      "Dvorište je puno cveća."
      ]
     },
     {
@@ -1775,9 +1779,9 @@
      "translation": "Granny has a big stove.",
      "answer": "pick",
      "options": [
-      "Ajvar je domaći, zimnica od prošle godine.",
+      "Šljivovica je od naših šljiva.",
       "Baba ima veliku peć.",
-      "Jaja su od naših kokošaka? Jesu!"
+      "Samo jednu, baba. Živeli!"
      ]
     },
     {
@@ -1849,8 +1853,8 @@
       "The gate is open."
      ],
      "distractors": [
-      "flowers",
-      "lovely"
+      "stove",
+      "you"
      ]
     },
     {
@@ -1876,8 +1880,8 @@
       "The water from the well is cold."
      ],
      "distractors": [
-      "neighbour's",
-      "makes"
+      "custom",
+      "again"
      ]
     },
     {
@@ -1903,8 +1907,8 @@
       "The cows are in the barn."
      ],
      "distractors": [
-      "calm",
-      "myself"
+      "main",
+      "welcome"
      ]
     },
     {
@@ -2000,8 +2004,8 @@
       "Watch out, a bull!"
      ],
      "distractors": [
-      "last",
-      "came"
+      "are",
+      "youth"
      ]
     },
     {
@@ -2027,8 +2031,8 @@
       "Look, a little lamb!"
      ],
      "distractors": [
-      "electricity",
-      "every"
+      "grandma",
+      "we"
      ]
     },
     {
@@ -2137,8 +2141,8 @@
       "Grandpa is in the field."
      ],
      "distractors": [
-      "full",
-      "lovely"
+      "us",
+      "everything's"
      ]
     },
     {
@@ -2164,8 +2168,8 @@
       "That's our wheat."
      ],
      "distractors": [
-      "best",
-      "rest"
+      "love",
+      "i'm"
      ]
     },
     {
@@ -2191,8 +2195,8 @@
       "My uncle is mowing behind the house."
      ],
      "distractors": [
-      "thanks",
-      "plums"
+      "stay",
+      "neighbour's"
      ]
     },
     {
@@ -2323,8 +2327,8 @@
       "Behind the house there's an orchard."
      ],
      "distractors": [
-      "a",
-      "don't"
+      "grandma",
+      "be"
      ]
     },
     {
@@ -2350,8 +2354,8 @@
       "The harvest is in September."
      ],
      "distractors": [
-      "alberto",
-      "to"
+      "can't",
+      "lunch"
      ]
     },
     {
@@ -2377,8 +2381,8 @@
       "In April we plant tomatoes."
      ],
      "distractors": [
-      "stay",
-      "talk"
+      "everything's",
+      "stove"
      ]
     },
     {
@@ -2501,8 +2505,8 @@
       "The cucumbers are in the greenhouse."
      ],
      "distractors": [
-      "i'm",
-      "makes"
+      "cheers",
+      "bit"
      ]
     },
     {
@@ -2528,8 +2532,8 @@
       "The house has a big chimney."
      ],
      "distractors": [
-      "flowers",
-      "drop"
+      "electricity",
+      "sitting"
      ]
     },
     {
@@ -2689,16 +2693,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kako ti se sviđa selo?",
-     "translation": "How do you like the village?",
-     "options": [
-      "Predivan je, mirno!",
-      "Predivno je, mirno!",
-      "Tamo, levo."
+     "type": "fill",
+     "text": "___ je, mirno!",
+     "translation": "It's wonderful, peaceful!",
+     "accepted": [
+      "Predivno"
      ],
-     "correct": 1
+     "options": [
+      "Predivno",
+      "Predivan"
+     ]
     },
     {
      "id": "e3",
@@ -2751,9 +2755,9 @@
      "translation": "The preserves are in the cellar.",
      "answer": "pick",
      "options": [
-      "Ovo je stara peć.",
+      "Baba priča priče iz mladosti.",
       "Zimnica je u podrumu.",
-      "Baba priča priče iz mladosti."
+      "Pored peći."
      ]
     },
     {
@@ -2772,9 +2776,9 @@
      "translation": "Welcome to the village!",
      "answer": "pick",
      "options": [
-      "Baba ima kokoške i jednu kravu.",
-      "Rakija je jaka, polako!",
-      "Dobro došao u selo!"
+      "Pored peći je toplo.",
+      "Dobro došao u selo!",
+      "Hvala na svemu, baba. Navratićemo opet."
      ]
     },
     {
@@ -2858,68 +2862,71 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Why can't they stay another night?",
-    "optionsLang": "en",
+    "question": "*Zašto ne mogu da ostanu još jednu noć?*",
+    "optionsLang": "sr",
     "options": [
-     "They work tomorrow",
-     "It's raining",
-     "The car is broken"
+     "Pada kiša",
+     "Sutra rade",
+     "Auto ne radi"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Una: *Ne možemo, baba. Sutra radimo.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What does granny give them?",
-    "optionsLang": "en",
+    "question": "*Šta je za Nenada?*",
+    "optionsLang": "sr",
     "options": [
-     "Money for the trip and a cake",
-     "A cake for Lidija and wine for Tara",
-     "Preserves and rakija for Nenad"
+     "Torta",
+     "Flaša rakije",
+     "Pare"
     ],
-    "correct": 2
+    "correct": 1,
+    "note": "Baba Duda: *Evo vam zimnica: ajvar, paprike, i flaša rakije za Nenada.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What does granny ask them to do?",
-    "optionsLang": "en",
+    "question": "*Šta treba da urade kad stignu?*",
+    "optionsLang": "sr",
     "options": [
-     "Come again next week",
-     "Bring Lidija next time",
-     "Call when they arrive"
+     "Da jedu",
+     "Da se jave",
+     "Da spavaju"
     ],
-    "correct": 2
+    "correct": 1,
+    "note": "Baba Duda: *Sine… Navratite opet, i javite se kad stignete!*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "duda",
-    "line": "Ostanite još jednu noć!",
-    "translation": "Stay one more night!",
-    "options": [
-     "Ne možete, baba.",
-     "Ne možemo, baba, sutra radimo.",
-     "I ja vas, deco. Srećan put!"
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "We can't, granny. We work tomorrow.",
+    "accepted": [
+     "Ne možemo, baba, sutra radimo."
     ],
-    "correct": 1
+    "distractors": [
+     "njeni",
+     "tokom"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "duda",
-    "line": "Navratite opet!",
-    "translation": "Come again!",
-    "options": [
-     "Treba, treba! U gradu ništa nije domaće.",
-     "Hoćete, obećavamo!",
-     "Hoćemo, obećavamo!"
+    "type": "fill",
+    "text": "___, obećavamo!",
+    "translation": "We will, we promise!",
+    "accepted": [
+     "Hoćemo"
     ],
-    "correct": 2
+    "options": [
+     "Hoćemo",
+     "Hoćete"
+    ]
    }
   ]
  }

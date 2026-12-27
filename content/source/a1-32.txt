@@ -76,10 +76,10 @@ una: Ćao! Javi se! = Bye! Let me know!
 marko: Alberto, gde si? Idemo u centar! = Alberto, where are you? We're going to the centre!
 you: Stižem! = I'm on my way!
 
-qe: Where is Alberto going first? -> To Marko's, in town | To Ana's, by bus | Home, to change
-qe: Where is Una going? -> To Ana's | To the centre | To work
-say una: Gde ideš? = Where are you going? -> Idem u grad. | Idem u gradu. | Ja sam u gradu.
-say una: Dolaziš li posle? = Are you coming afterwards? -> Dolazim! | Dolaziš! | Idem kući!
+qs: Gde ide Alberto? -> Kod Marka | Kod Ane | Na posao @2
+qs: Gde ide Una? -> Kod Ane | U centar | Kod Marka @3
+s tiles: Idem u grad. = I'm going into town.
+s tiles-en: Dolaziš li posle? = Are you coming afterwards?
 q: “I'm going home”: -> Idem kući. | Idem kod kuće. | Ja sam kući.
 match: dolazim = I'm coming; odlazim = I'm leaving; vraćam se = I'm coming back; u grad = into town; kući = home
 
@@ -182,7 +182,7 @@ roleplay: Your turn: tell Una where you're going
 + Važi! -> end
 - Javi se! :: That's what she said. Answer: *Važi, ćao!*
 
-say ana: Dolaziš kod mene? = Are you coming to my place? -> Dolazim, stižem! | Idem kod mene. | Kod tebe sam.
+s listen: Dolazim, stižem! = I'm coming, I'm on my way!
 s type: Idem u grad, vraćam se u osam. = I'm going into town, I'll be back at eight.
 s tiles: Moram da idem na posao. = I have to go to work.
 s listen: Idu u bioskop, a mi idemo kući. = They're going to the cinema, and we're going home.

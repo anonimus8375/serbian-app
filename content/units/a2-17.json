@@ -477,55 +477,50 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where are they going?",
-     "optionsLang": "en",
+     "question": "*Gde idu na more?*",
+     "optionsLang": "sr",
      "options": [
-      "To Zlatibor",
-      "To Greece",
-      "To Montenegro"
+      "U Italiju",
+      "U Grčku"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Hajde u Grčku! Luka hoće da ide sa nama.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How long will they stay?",
-     "optionsLang": "en",
+     "question": "*Koliko će ostati?*",
+     "optionsLang": "sr",
      "options": [
-      "A weekend",
-      "A week",
-      "Two weeks"
+      "Mesec dana",
+      "Nedelju dana",
+      "Samo vikend"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Nedelju dana, u julu.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde ćemo na more?",
-     "translation": "Where shall we go to the seaside?",
-     "options": [
-      "U Grčku!",
-      "Na more je.",
-      "U Grčkoj!"
+     "type": "fill",
+     "text": "U ___!",
+     "translation": "To Greece!",
+     "accepted": [
+      "Grčku"
      ],
-     "correct": 0
+     "options": [
+      "Grčkoj",
+      "Grčku"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Koliko ćemo ostati?",
-     "translation": "How long will we stay?",
-     "options": [
-      "Nedelja dana.",
-      "Nedelju dana.",
-      "Ostaćemo je."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Nedelju dana.",
+     "translation": "A week.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -606,9 +601,9 @@
      "translation": "We were in Greece last year.",
      "answer": "pick",
      "options": [
-      "Gde su naočare za sunce?",
-      "Bili smo u Grčkoj prošle godine.",
-      "Rezervisala sam apartman."
+      "Letovanje je super ove godine.",
+      "Gde je moj kupaći?",
+      "Bili smo u Grčkoj prošle godine."
      ]
     },
     {
@@ -662,7 +657,7 @@
      ],
      "distractors": [
       "luka",
-      "stay"
+      "holiday"
      ]
     },
     {
@@ -751,8 +746,8 @@
      "answer": "pick",
      "options": [
       "Apartman je mali? Nije, lep je.",
-      "Ostaćemo deset dana.",
-      "Imamo pogled na more!"
+      "Ostaćemo na moru sedam dana.",
+      "Ostaćemo deset dana."
      ]
     },
     {
@@ -776,7 +771,7 @@
      ],
      "distractors": [
       "me",
-      "a"
+      "on"
      ]
     },
     {
@@ -874,9 +869,9 @@
      "translation": "I've booked a room for three people.",
      "answer": "pick",
      "options": [
-      "Luka se sunča ceo dan.",
       "Rezervisao sam sobu za tri osobe.",
-      "Gde je moj kofer?"
+      "Ne zaboravi kremu za sunčanje!",
+      "Una ima kofer i torbu."
      ]
     },
     {
@@ -899,7 +894,7 @@
       "Accommodation is expensive in July."
      ],
      "distractors": [
-      "going",
+      "week",
       "thirty-five"
      ]
     },
@@ -997,9 +992,9 @@
      "translation": "Don't forget a towel!",
      "answer": "pick",
      "options": [
-      "Gde je moj kofer?",
-      "More je toplo!",
-      "Ne zaboravi peškir!"
+      "Moram da idem!",
+      "Ne zaboravi peškir!",
+      "Una se spakovala juče."
      ]
     },
     {
@@ -1023,7 +1018,7 @@
      ],
      "distractors": [
       "sea",
-      "on"
+      "are"
      ]
     },
     {
@@ -1120,9 +1115,9 @@
      "translation": "I swim in the morning, when there's nobody.",
      "answer": "pick",
      "options": [
-      "Moram da radim sutra.",
-      "Kupam se u moru dva sata.",
-      "Kupam se ujutru, kad nema ljudi."
+      "Kupam se ujutru, kad nema ljudi.",
+      "Kupaćemo se ujutru.",
+      "Apartman ima pogled na more."
      ]
     },
     {
@@ -1146,7 +1141,7 @@
      ],
      "distractors": [
       "don't",
-      "holiday"
+      "you"
      ]
     },
     {
@@ -1243,9 +1238,9 @@
      "translation": "Take a towel and your swimming costume.",
      "answer": "pick",
      "options": [
-      "Spakovala sam sve.",
       "Uzmi peškir i kupaći.",
-      "Gde je moj kofer?"
+      "Kupaćemo se u moru svaki dan!",
+      "Kupam se u moru dva sata."
      ]
     },
     {
@@ -1264,9 +1259,9 @@
      "translation": "I forgot my swimming costume!",
      "answer": "pick",
      "options": [
-      "Kofer je pun!",
-      "Ne sunčam se, kupam se.",
-      "Zaboravio sam kupaći!"
+      "Zaboravio sam kupaći!",
+      "Gde je moj kupaći?",
+      "Spakovao sam se za pet minuta."
      ]
     },
     {
@@ -1365,9 +1360,9 @@
      "translation": "The beach is full of people.",
      "answer": "pick",
      "options": [
-      "Plaža je puna ljudi.",
-      "Luka je u moru ceo dan.",
-      "Rezervisao sam smeštaj."
+      "Spakovala si kupaći?",
+      "Luka se sunča, a ja čitam.",
+      "Plaža je puna ljudi."
      ]
     },
     {
@@ -1386,9 +1381,9 @@
      "translation": "We'll swim in the sea every day!",
      "answer": "pick",
      "options": [
-      "Kupaćemo se u moru svaki dan!",
-      "Kofer je pun!",
-      "Uzmi peškir i kupaći."
+      "Soba ima pogled na more.",
+      "Rezervisao sam smeštaj.",
+      "Kupaćemo se u moru svaki dan!"
      ]
     },
     {
@@ -1407,9 +1402,9 @@
      "translation": "I have to go!",
      "answer": "pick",
      "options": [
-      "Smeštaj je blizu plaže.",
       "Moram da idem!",
-      "Gde je moja krema? Daj mi kremu!"
+      "More je toplo, idemo u more!",
+      "Idemo na more!"
      ]
     },
     {
@@ -1428,9 +1423,9 @@
      "translation": "The fridge is full.",
      "answer": "pick",
      "options": [
-      "Frižider je pun.",
-      "More je toplo, idemo u more!",
-      "Spakovao sam se za pet minuta."
+      "More je toplo!",
+      "Apartman je mali, ali lep.",
+      "Frižider je pun."
      ]
     },
     {
@@ -1449,9 +1444,9 @@
      "translation": "The glass is full.",
      "answer": "pick",
      "options": [
-      "Čaša je puna.",
-      "Treba mi krema za sunčanje.",
-      "Ostaćemo na moru sedam dana."
+      "Kupaćemo se u moru svaki dan!",
+      "Apartman je mali, ali lep.",
+      "Čaša je puna."
      ]
     },
     {
@@ -1478,9 +1473,9 @@
      "translation": "I haven't packed!",
      "answer": "pick",
      "options": [
-      "Nisam se spakovao!",
       "Ostaćemo nedelju dana.",
-      "Gde su moje naočare za sunce?"
+      "Nisam se spakovao!",
+      "Letovanje je super ove godine."
      ]
     },
     {
@@ -1499,9 +1494,9 @@
      "translation": "Did you pack your swimming costume?",
      "answer": "pick",
      "options": [
-      "Rezervisao sam sobu za tri osobe.",
       "Spakovala si kupaći?",
-      "Gde ideš na letovanje?"
+      "Danas je jako vruće, trideset pet stepeni.",
+      "More je toplo!"
      ]
     },
     {
@@ -1520,9 +1515,9 @@
      "translation": "I have to pack tonight.",
      "answer": "pick",
      "options": [
-      "Apartman ima pogled na more.",
-      "Smeštaj je blizu plaže.",
-      "Moram da se spakujem večeras."
+      "Kupamo se ceo dan.",
+      "Moram da se spakujem večeras.",
+      "Ostaćemo kod babe."
      ]
     },
     {
@@ -1541,9 +1536,9 @@
      "translation": "We need to pack the cream too.",
      "answer": "pick",
      "options": [
-      "Treba spakovati i kremu.",
-      "Spakovao sam se za pet minuta.",
-      "Kupam se."
+      "More je toplo!",
+      "Kofer je pun!",
+      "Treba spakovati i kremu."
      ]
     },
     {
@@ -1562,9 +1557,9 @@
      "translation": "Who's sunbathing on the beach?",
      "answer": "pick",
      "options": [
+      "Gde su naočare za sunce?",
       "Ko se sunča na plaži?",
-      "Luka je u moru ceo dan.",
-      "Idemo na more."
+      "Luka se sunča, a ja čitam."
      ]
     },
     {
@@ -1583,9 +1578,9 @@
      "translation": "The room has a sea view.",
      "answer": "pick",
      "options": [
-      "Nisam se spakovao!",
+      "Teško je spakovati se za more!",
       "Soba ima pogled na more.",
-      "Teško je spakovati se za more!"
+      "Uzmi peškir i kupaći."
      ]
     },
     {
@@ -1604,9 +1599,9 @@
      "translation": "The sea is warm, let's get in!",
      "answer": "pick",
      "options": [
-      "Rezervisala sam smeštaj za leto.",
-      "Kupaćemo se u moru svaki dan!",
-      "More je toplo, idemo u more!"
+      "Smeštaj je skup u julu.",
+      "More je toplo, idemo u more!",
+      "Ne zaboravi peškir!"
      ]
     },
     {
@@ -1626,8 +1621,8 @@
      "answer": "pick",
      "options": [
       "Luka je u moru ceo dan.",
-      "Luka se sunča, a ja čitam.",
-      "Spakovala sam sve."
+      "Gde su moje naočare za sunce?",
+      "Čaša je puna."
      ]
     }
    ]
@@ -1706,7 +1701,7 @@
       "Where's our parasol?"
      ],
      "distractors": [
-      "seaside",
+      "to",
       "guests"
      ]
     },
@@ -1734,7 +1729,7 @@
      ],
      "distractors": [
       "sun",
-      "is"
+      "beach"
      ]
     },
     {
@@ -1865,7 +1860,7 @@
       "The waves are big."
      ],
      "distractors": [
-      "you",
+      "hot",
       "no"
      ]
     },
@@ -2226,7 +2221,7 @@
      ],
      "distractors": [
       "at",
-      "are"
+      "where"
      ]
     },
     {
@@ -2386,16 +2381,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Gde ideš na letovanje?",
-     "translation": "Where are you going on holiday?",
-     "options": [
-      "Letovanje je.",
-      "U Grčkoj, na moru.",
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "To Greece, to the seaside.",
+     "accepted": [
       "U Grčku, na more."
-     ],
-     "correct": 2
+     ]
     },
     {
      "id": "e3",
@@ -2448,9 +2439,9 @@
      "translation": "The holiday is great this year.",
      "answer": "pick",
      "options": [
-      "Letovanje je super ove godine.",
-      "Treba spakovati i kremu.",
-      "Luka se sunča ceo dan."
+      "Ne zaboravi peškir!",
+      "Ne zaboravi kremu za sunčanje!",
+      "Letovanje je super ove godine."
      ]
     },
     {
@@ -2469,7 +2460,7 @@
      "translation": "I've booked accommodation for the summer.",
      "answer": "pick",
      "options": [
-      "Kuća je puna gostiju.",
+      "Kupam se ujutru, kad nema ljudi.",
       "Rezervisala sam smeštaj za leto.",
       "Frižider je pun."
      ]

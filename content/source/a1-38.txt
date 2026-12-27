@@ -32,6 +32,9 @@ pereš = you wash
 u neredu = in a mess
 iznosi = (he, she) takes out
 
+## forms
+usisava ~ usisavati = (he, she) vacuums, is vacuuming
+
 ## english
 housework = kućni poslovi
 chores = kućni poslovi
@@ -78,9 +81,9 @@ you: Tačno. Ko će da usisa? = True. Who's going to vacuum?
 una: Ti! A ja perem sudove. = You! And I'll do the dishes.
 you: Važi. Ja ću da usisam. I iznosim smeće. = OK. I'll vacuum. And I'll take out the rubbish.
 
-qe: What does Alberto do first? -> Vacuums | Does the dishes | Irons
-say una: Ko će da usisa? = Who's going to vacuum? -> Ja ću! | Ja će. | Ko će.
-say una: Iznesi smeće, molim te. = Take out the rubbish, please. -> Važi! | Smeće je. | Kuvam.
+qs: Šta radi Una? -> Pere sudove | Usisava | Iznosi smeće @3
+s listen: Ja ću! = I'll do it!
+s listen: Iznesi smeće, molim te. = Take out the rubbish, please.
 s pick: Tačno. Ko će da usisa? = True. Who's going to vacuum?
 match: smeće = rubbish; nered = mess; ko će da = who's going to…?; usisa = (that he, she) vacuums; iznosim = I take out
 
@@ -93,7 +96,7 @@ you: Spisak za kupovinu je u kuhinji. Hleb, mleko, jaja… = The shopping list i
 una: Ti kuvaš večeras, je l' tako? = You're cooking tonight, right?
 you: Može. Pošteno je! = OK. It's fair!
 
-qe: Why can't they do the laundry? -> The washing machine doesn't work | There's no water in the building | Una doesn't want to do it
+qs: Šta ne radi? -> Veš mašina | Televizor | Lift @2
 q: “The flat is a mess”: -> Stan je u neredu. | Stan je nered. | Stan je čist.
 s pick: I treba da operemo veš. = And we need to do the laundry.
 s tiles-en: Veš mašina ne radi! = The washing machine isn't working!
@@ -187,7 +190,7 @@ roleplay: Your turn: share the housework
 + Dogovoreno! -> end
 - Nije pošteno. :: She's cooking: it's fair! Say *Pošteno je!*
 
-say ana: Ko kuva kod vas? = Who cooks at your place? -> Una i ja, zajedno. | Ko će. | Stoji ti odlično!
+s type: Una i ja, zajedno. = Una and I, together.
 s type: Treba da operemo i sudove. = We need to wash the dishes too.
 s tiles: Spisak za kupovinu je u kuhinji. = The shopping list is in the kitchen.
 s listen: Usisavam, a Una kuva. = I vacuum, and Una cooks.

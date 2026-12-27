@@ -81,10 +81,10 @@ you: Znam. I ti meni, srce. = I know. And you to me, sweetheart.
 una: Laku noć, ljubavi. Ljubim te! = Good night, darling. Kisses!
 you: Laku noć. Sanjaj lepo! = Good night. Sweet dreams!
 
-qe: Where is Una? -> In Niš, for work | At Lidija's, for lunch | In Italy, on holiday
-qe: When is Una coming back? -> On Friday evening | Tomorrow morning | Not before next week
-say una: Nedostaješ mi! = I miss you! -> I ti meni! | I ja tebi! | Nedostaje mi.
-say una: Ljubim te! = Kisses! -> Ljubim te i ja! | Volim ga! | Loše, kašljem.
+qs: Kakav je stan bez Une? -> Prazan | Miran | Čist @2
+qs: Kad Una dolazi kući? -> U petak uveče | Sutra ujutru | Sledeće nedelje @5
+s listen: I ti meni! = I miss you too!
+s tiles: Ljubim te i ja! = Kisses from me too!
 q: “I miss Una”: -> Nedostaje mi Una. | Nedostajem Uni. | Una mi nedostajem.
 match: dušo = darling; srce = sweetheart; poljubac = kiss; prazan = empty (masculine); vraćaš = (you) come back
 
@@ -165,7 +165,7 @@ roleplay: Your turn: call Una in Niš
 + Ljubim te i ja! Laku noć. -> end
 - Lepo je. :: Wish her sweet dreams: *Sanjaj lepo!*
 
-say tara: Nedostaje ti Una? = Do you miss Una? -> Mnogo mi nedostaje. | Mnogo mi nedostaješ. | Una je.
+fill: Mnogo mi ___. = I miss her a lot. -> nedostaje | nedostaješ
 s type: Nedostaje mi tvoja sarma. = I miss your sarma.
 s tiles: Grlim te i ljubim. = Hugs and kisses.
 s listen: Zaljubljen sam kao prvi dan. = I'm in love like the first day.

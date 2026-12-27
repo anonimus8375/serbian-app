@@ -116,6 +116,14 @@
   "s": {
    "en": "with (short form of sa: s posla, s fakulteta)"
   },
+  "poklonili": {
+   "en": "gave as a present (they)",
+   "vocab": "pokloniti"
+  },
+  "kumom": {
+   "en": "best man, godfather (after sa)",
+   "vocab": "kum"
+  },
   "poznanstvo": {
    "en": "acquaintance",
    "vocab": "poznanstvo"
@@ -334,55 +342,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who is Bora?",
-     "optionsLang": "en",
+     "question": "*Ko je čika Bora?*",
+     "optionsLang": "sr",
      "options": [
-      "Tara's friend",
-      "Nenad's kum",
-      "A neighbour"
+      "Tarin drug",
+      "Nenadov kum",
+      "Komšija odozdo"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *To je čika Bora, tatin kum. Kum mu je bio na venčanju.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who are the guys in the kitchen?",
-     "optionsLang": "en",
+     "question": "*Ko su momci u kuhinji?*",
+     "optionsLang": "sr",
      "options": [
-      "Colleagues from work",
-      "Tara's mates from uni",
-      "Neighbours"
+      "Tarini ortaci",
+      "Nove komšije",
+      "Kolege sa posla"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Una: *Tarini ortaci s fakulteta. Ceo dan sviraju gitaru.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Ko je to?",
-     "translation": "Who's that?",
-     "options": [
-      "Kum je to tata.",
-      "To je tatin kum.",
-      "To je tatin kuma."
+     "type": "fill",
+     "text": "To je tatin ___.",
+     "translation": "That's Dad's best man.",
+     "accepted": [
+      "kum"
      ],
-     "correct": 1
+     "options": [
+      "kuma",
+      "kum"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Ovo je moje društvo!",
-     "translation": "This is my group of friends!",
-     "options": [
-      "Ćao, momci!",
-      "Ćao, momak!",
-      "Društvo je."
+     "type": "fill",
+     "text": "Ćao, ___!",
+     "translation": "Hi, guys!",
+     "accepted": [
+      "momci"
      ],
-     "correct": 0
+     "options": [
+      "momci",
+      "momak"
+     ]
     },
     {
      "id": "e6",
@@ -463,8 +473,8 @@
      "translation": "Will Ana be Una's maid of honour?",
      "answer": "pick",
      "options": [
-      "Moje kolege su fine.",
-      "Ko živi odozdo?",
+      "Nove komšije su iz Novog Sada.",
+      "Na venčanju je bilo sto ljudi.",
       "Ana će biti Unina kuma?"
      ]
     },
@@ -488,8 +498,8 @@
       "A kum is like a brother."
      ],
      "distractors": [
-      "i've",
-      "colleague"
+      "that's",
+      "an"
      ]
     },
     {
@@ -587,9 +597,9 @@
      "translation": "The neighbours downstairs are nice.",
      "answer": "pick",
      "options": [
-      "Moji ortaci su u kafani.",
-      "To je jedan poznanik iz grada.",
-      "Komšije odozdo su fine."
+      "Komšije odozdo su fine.",
+      "Una ima novu koleginicu.",
+      "Momci, idemo!"
      ]
     },
     {
@@ -627,8 +637,8 @@
       "Who lives downstairs?"
      ],
      "distractors": [
-      "tara",
-      "sweet"
+      "lunch",
+      "going"
      ]
     },
     {
@@ -713,8 +723,8 @@
      "answer": "pick",
      "options": [
       "Mamina koleginica je jako draga.",
-      "Ručam sa kolegama.",
-      "Ja sam njihov budući zet."
+      "Moji ortaci su u kafani.",
+      "Od nas oboje!"
      ]
     },
     {
@@ -737,8 +747,8 @@
       "My colleagues are nice."
      ],
      "distractors": [
-      "lives",
-      "play"
+      "great",
+      "sad"
      ]
     },
     {
@@ -836,7 +846,7 @@
      "answer": "pick",
      "options": [
       "Ja sam njihov budući zet.",
-      "Zet i svastika gledaju utakmicu.",
+      "Imamo nove komšije.",
       "Imam dva kolege i jednu koleginicu."
      ]
     },
@@ -860,8 +870,8 @@
       "The kum is part of the family."
      ],
      "distractors": [
-      "sister-in-law",
-      "was"
+      "play",
+      "honour"
      ]
     },
     {
@@ -957,9 +967,9 @@
      "translation": "My mates are in the kafana.",
      "answer": "pick",
      "options": [
-      "Moji ortaci su u kafani.",
-      "Volimo vas oboje!",
-      "Moja svastika svira gitaru."
+      "Pričam srpski sa kolegama.",
+      "Tara je moja buduća svastika.",
+      "Moji ortaci su u kafani."
      ]
     },
     {
@@ -982,8 +992,8 @@
       "He's not a friend, just an acquaintance."
      ],
      "distractors": [
-      "guitar",
-      "brother"
+      "into",
+      "me"
      ]
     },
     {
@@ -1058,8 +1068,8 @@
      "translation": "He was his best man at the wedding.",
      "answer": "pick",
      "options": [
-      "Kum mu je bio na venčanju.",
       "On mi je ortak.",
+      "Kum mu je bio na venčanju.",
       "Ko živi odozdo?"
      ]
     },
@@ -1079,9 +1089,9 @@
      "translation": "Uncle Bora is an old friend.",
      "answer": "pick",
      "options": [
-      "Moje društvo ide na more.",
-      "Tarini ortaci su super.",
-      "Čika Bora je stari prijatelj."
+      "Momci, idemo!",
+      "Čika Bora je stari prijatelj.",
+      "Stefan je moj kolega."
      ]
     },
     {
@@ -1100,9 +1110,9 @@
      "translation": "Guys, let's go!",
      "answer": "pick",
      "options": [
-      "Komšije odozdo imaju psa.",
+      "Nenad i Lidija su moji budući tast i tašta.",
       "Momci, idemo!",
-      "Kolege s posla."
+      "Ovo su moje kolege s posla."
      ]
     },
     {
@@ -1122,8 +1132,8 @@
      "answer": "pick",
      "options": [
       "Tarini ortaci su super.",
-      "Tara je moja buduća svastika.",
-      "Komšije odozdo su fine."
+      "Imam dobro društvo u Beogradu.",
+      "Od nas oboje!"
      ]
     },
     {
@@ -1142,9 +1152,9 @@
      "translation": "The guys play the guitar.",
      "answer": "pick",
      "options": [
-      "Svi su deo porodice.",
+      "Ovo je moj kum.",
       "Momci sviraju gitaru.",
-      "Oni su nam kumovi."
+      "Moje društvo ide na more."
      ]
     },
     {
@@ -1171,9 +1181,9 @@
      "translation": "From both of us!",
      "answer": "pick",
      "options": [
-      "Od nas oboje!",
-      "Sviramo zajedno.",
-      "Kum je kao brat."
+      "Sviramo gitaru u subotu.",
+      "Prijatelji s fakulteta su najbolji.",
+      "Od nas oboje!"
      ]
     },
     {
@@ -1192,9 +1202,9 @@
      "translation": "I have lunch with colleagues.",
      "answer": "pick",
      "options": [
-      "Sviramo zajedno.",
-      "Ručam sa kolegama.",
-      "Idem na pivo sa kolegama."
+      "To je jedan poznanik iz grada.",
+      "Kum je kao brat.",
+      "Ručam sa kolegama."
      ]
     },
     {
@@ -1213,9 +1223,9 @@
      "translation": "They're our kumovi.",
      "answer": "pick",
      "options": [
+      "Gledaju utakmicu sa kumom.",
       "Oni su nam kumovi.",
-      "Poznanik iz teretane.",
-      "Idem na pivo sa kolegama."
+      "Moje društvo ide na more."
      ]
     },
     {
@@ -1234,9 +1244,9 @@
      "translation": "We love you both!",
      "answer": "pick",
      "options": [
-      "Volimo vas oboje!",
-      "Ćao, čika Bora!",
-      "Ortaci, idemo!"
+      "Momci, idemo!",
+      "Nenad i Lidija su moji budući tast i tašta.",
+      "Volimo vas oboje!"
      ]
     },
     {
@@ -1255,9 +1265,9 @@
      "translation": "We play together.",
      "answer": "pick",
      "options": [
-      "Imam dva kolege i jednu koleginicu.",
-      "Upravo sam došao iz teretane.",
-      "Sviramo zajedno."
+      "Sviramo zajedno.",
+      "Ja sam njihov budući zet.",
+      "Nove komšije su iz Novog Sada."
      ]
     },
     {
@@ -1276,9 +1286,9 @@
      "translation": "That's an acquaintance from the gym.",
      "answer": "pick",
      "options": [
-      "Mamina koleginica je jako draga.",
+      "To je poznanik iz teretane.",
       "Kuma dolazi na slavu.",
-      "To je poznanik iz teretane."
+      "Moje kolege su fine."
      ]
     },
     {
@@ -1297,9 +1307,9 @@
      "translation": "Friends from uni are the best.",
      "answer": "pick",
      "options": [
-      "Mamina koleginica je jako draga.",
-      "Prijatelji s fakulteta su najbolji.",
-      "Bora je tatin kum."
+      "Ko živi odozdo?",
+      "On mi je ortak.",
+      "Prijatelji s fakulteta su najbolji."
      ]
     },
     {
@@ -1318,9 +1328,9 @@
      "translation": "Tara is in the kafana with her mates.",
      "answer": "pick",
      "options": [
-      "Tara je u kafani sa ortacima.",
-      "To je jedan poznanik iz grada.",
-      "Komšije odozdo su fine."
+      "Vesna je komšinica odozgo.",
+      "Ovo je moje društvo.",
+      "Tara je u kafani sa ortacima."
      ]
     }
    ]
@@ -1372,8 +1382,8 @@
       "That's an old acquaintance."
      ],
      "distractors": [
-      "great",
-      "uni"
+      "love",
+      "kitchen"
      ]
     },
     {
@@ -1399,8 +1409,8 @@
       "Thank you for your cooperation."
      ],
      "distractors": [
-      "everyone's",
-      "of"
+      "to",
+      "future"
      ]
     },
     {
@@ -1426,8 +1436,8 @@
       "Our neighbour is very kind."
      ],
      "distractors": [
-      "go",
-      "coming"
+      "mum's",
+      "all"
      ]
     },
     {
@@ -1609,16 +1619,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Ko su momci u kuhinji?",
+     "type": "listen",
+     "text": "Ko su momci u kuhinji?",
      "translation": "Who are the guys in the kitchen?",
-     "options": [
-      "Tarin ortak su.",
-      "Tarini ortaci.",
-      "Ortaci je."
-     ],
-     "correct": 1
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1671,9 +1675,9 @@
      "translation": "Who's your kum?",
      "answer": "pick",
      "options": [
-      "Kum je kao brat.",
       "Ko je tvoj kum?",
-      "Tarini ortaci su super."
+      "Stefan je moj kolega.",
+      "Oni su nam kumovi."
      ]
     },
     {
@@ -1692,9 +1696,9 @@
      "translation": "An acquaintance from the gym.",
      "answer": "pick",
      "options": [
+      "Komšija odozgo je bučan.",
       "Poznanik iz teretane.",
-      "Gledaju utakmicu sa kumom.",
-      "Komšije odozdo su fine."
+      "Zet i svastika gledaju utakmicu."
      ]
     },
     {
@@ -1778,68 +1782,65 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What did they give Tara?",
-    "optionsLang": "en",
+    "question": "*Šta su poklonili Tari?*",
+    "optionsLang": "sr",
     "options": [
-     "A new guitar for her band",
-     "A charger for her phone",
-     "A ticket for a Partizan match"
+     "Kartu za utakmicu",
+     "Novu gitaru",
+     "Punjač"
     ],
-    "correct": 2
+    "correct": 0,
+    "note": "Tara: *Karta za utakmicu! Partizan! Hvala vam!*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Who does Nenad support?",
-    "optionsLang": "en",
+    "question": "*Ko voli Partizan?*",
+    "optionsLang": "sr",
     "options": [
-     "Nobody",
-     "Partizan",
-     "Red Star"
+     "Nenad",
+     "Kum",
+     "Tara"
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Alberto: *Izvinite, Nenade! Tara ga voli…*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "Where does Alberto sit?",
-    "optionsLang": "en",
+    "question": "*Sa kim Alberto sedi za stolom?*",
+    "optionsLang": "sr",
     "options": [
-     "In the kitchen, with Lidija",
-     "With Tara and her mates",
-     "With Nenad and his kum"
+     "Sa Nenadom i kumom",
+     "Sa Lukom i Anom",
+     "Sa Unom i Anom"
     ],
-    "correct": 2
+    "correct": 0,
+    "note": "Nenad: *Nema veze. Sedi sa mnom za stolom, sa kumom.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "tara",
-    "line": "Hvala vam!",
-    "translation": "Thank you!",
-    "options": [
-     "Hvala vam!",
-     "Nema na čemu, srećna rođendan!",
-     "Nema na čemu, srećan rođendan!"
+    "type": "fill",
+    "text": "Nema na čemu, ___ rođendan!",
+    "translation": "You're welcome, happy birthday!",
+    "accepted": [
+     "srećan"
     ],
-    "correct": 2
+    "options": [
+     "srećna",
+     "srećan"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "nenad",
-    "line": "Sedi sa mnom!",
+    "type": "listen",
+    "text": "Sedi sa mnom!",
     "translation": "Sit with me!",
-    "options": [
-     "Srećan rođendan, Tara! Sve najbolje!",
-     "Rado sam!",
-     "Rado!"
-    ],
-    "correct": 2
+    "answer": "type"
    }
   ]
  }

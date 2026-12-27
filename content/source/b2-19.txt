@@ -107,9 +107,9 @@ marko: A džemper ide? = And the jumper does?
 una: Ni džemper. = Neither does the jumper.
 ana: Rekla sam mu, a on kaže: "To je kritika bez razloga!" = I told him, and he says, "That's criticism for no reason!"
 
-qe: What does Marko need advice about? -> His clothes for a job interview | A birthday party for thirty people | A present for Ana's parents
-qe: What colour is the tie? -> Purple | Yellow | Brown
-say marko: Kako ti se čini moja kapa? = What do you think of my cap? -> Nemoj da se uvrediš, ali malo je previše. | Nemoj da si uvrediš, ali malo je previše. | Vratio sam ti je u subotu.
+qs: Zašto Marko pita kako izgleda? -> Ima razgovor za posao | Ide na svadbu | Ide na večeru sa Anom @1
+qs: Kakva je Markova kravata? -> Ljubičasta | Žuta | Braon @4
+s tiles: Nemoj da se uvrediš, ali malo je previše. = Don't be offended, but it's a bit too much.
 fill: Nemoj da se ___, ali kapa je smešna. = Don't be offended, but the cap's funny. -> uvrediš | uvredio | uvređena
 grammar: tactful
 match: žuta = yellow; ljubičasta = purple; kravata = tie; džemper = jumper; kapa = cap, hat
@@ -123,8 +123,8 @@ una: I novu frizuru. Ne zameri! = And a new haircut. No offence!
 marko: Kakvi prijatelji! A je l' bar brada u redu? = What friends! And is the beard OK, at least?
 ana: Brada je savršena. = The beard's perfect.
 
-qe: What gets a real compliment? -> His beard | His cap | His jumper
-say lidija: Je l' ti se sviđa moja nova suknja? = Do you like my new skirt? -> Lepa je, i odlično Vam stoji! | Lepa je, i odlično Vas stoji! | Danas je peti jul.
+qs: Šta je savršeno, po Ani? -> Brada | Kapa | Džemper @6
+fill: Lepa je, i odlično ___ stoji! = It's nice, and it looks great on you! (polite) -> Vam | Vas
 s pick: Dobro, šta mi savetuješ? = All right, what do you advise me?
 s tiles-en: I novu frizuru. Ne zameri! = And a new haircut. No offence!
 match: braon = brown; roze = pink; savetuješ = you advise; frizuru = hairstyle (object); zameri = hold it against

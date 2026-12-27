@@ -74,12 +74,12 @@ konobar: Može. = Sure.
 you: Izvolite. I zadržite kusur. = Here you are. And keep the change.
 una: Sledeći put ja častim! = Next time it's my treat!
 
-qe: Who pays? -> Alberto | Una and Ana | Nobody
-qe: How does Alberto pay? -> By card | In cash | Una pays
-say konobar: Zajedno ili odvojeno? = Together or separately? -> Zajedno, ja častim. | Može kartica. | Račun, molim.
-say ana: Hvala, Alberto! = Thanks, Alberto! -> Nema na čemu! | Ja častim. | Ja sam Alberto, novi komšija.
+qs: Koliko je račun? -> Hiljadu dvesta dinara | Dve hiljade dinara | Dvesta dinara @6
+qs: Kako Alberto plaća? -> Karticom | Ne plaća | Odvojeno @7
+s tiles: Zajedno, ja častim. = Together, it's on me.
+s listen: Nema na čemu! = You're welcome.
 q: “The bill, please”: -> Račun, molim. | Račun, hvala. | Kusur, molim.
-match: račun = bill; kartica = card; kusur = change; odvojeno = separately; gotovina = cash
+match: račun = bill; kartica = card; sledeći put = next time
 
 ## lesson The bill, please [parts]
 s tiles: Račun, molim. = The bill, please.
@@ -124,7 +124,7 @@ s listen: Ne, ne, ja častim! = No, no, my treat!
 s pick: Danas ti častiš. = Today it's your treat.
 say marko: Ko plaća? = Who's paying? -> Ja častim! | Ti častiš! | Odvojeno je.
 s type: Hvala, sledeći put ja častim. = Thanks, next time it's my treat.
-qe: In Serbia, who usually pays? -> Whoever invited | Everyone separately | The youngest
+q: You want to pay for everyone. You say: -> Ja častim! | Račun, molim. | Odvojeno, molim.
 s tiles-en: Ti častiš? Hvala! = It's your treat? Thanks!
 s listen: Častim pivo! = The beers are on me!
 s type-en: Ja častim kafu. = I'm buying the coffee / The coffee is on me / My treat for the coffee
@@ -136,7 +136,7 @@ grammar: paying
 s listen: Izvolite kusur. = Here's your change.
 s pick: Ovo je bakšiš. = This is the tip.
 s type: Zadržite kusur, hvala. = Keep the change, thanks.
-qe: How much do people usually tip in a café? -> They round up, about 10% | Exactly a quarter of the bill | Nothing, it's rude
+q: You want to leave a tip. You say: -> Zadržite kusur. | Može kartica? | Zajedno ili odvojeno?
 s tiles-en: Napojnica je za nju. = The tip is for her.
 s listen: Gde je moj kusur? = Where's my change?
 s type-en: Ovo je za Vas. = This is for you
@@ -171,10 +171,13 @@ roleplay: Your turn: pay the bill
 + Hvala, doviđenja! -> end
 - Ja častim kusur. :: Leaving the change? *Zadržite kusur*.
 
-say una: Ko plaća danas? = Who's paying today? -> Ja častim! | Ti plaćaš. | Napojnica je za nju.
+s type: Ja častim! = My treat!
 s type: Račun, molim. Možemo li da platimo karticom? = The bill, please. Can we pay by card?
 s tiles: Imate li kusur? = Do you have change?
 s listen: Plaćaš ti ili ja? = Are you paying or am I?
 s type-en: Ana plaća odvojeno. = Ana pays separately / Ana is paying separately
 s pick: Gotovina ili kartica? = Cash or card?
 s listen: Bakšiš? Sto dinara. = The tip? A hundred dinars.
+s listen: Napojnica je za Anu. = The tip is for Ana.
+s tiles-en: Danas ti plaćaš. = Today you're paying.
+s listen: Kako plaćamo? = How are we paying?

@@ -93,9 +93,9 @@ you: Ja sam iz Italije. = I'm from Italy.
 marko: Super! Ti si Italijan! = Great! You're Italian!
 you: Da, a Una je Srpkinja. = Yes, and Una is Serbian.
 
-qe: Where is Alberto from? -> Italy | Serbia | Germany
-say marko: Odakle si? = Where are you from? -> Iz Italije sam. | Zovem se Alberto. | Dobro sam.
-say marko: Ti si Italijan? = You're Italian? -> Jeste. | Nisam odavde. | Ona je Srpkinja.
+qs: Odakle je Alberto? -> Iz Italije | Iz Srbije | Iz Nemačke @2
+s tiles: Iz Italije sam. = I'm from Italy.
+s tiles-en: Ti si Italijan? = You're Italian?
 s pick: Alberto, odakle si? = Alberto, where are you from?
 match: odakle = where from; iz = from; zemlja = country; iz Italije = from Italy; Italijan = Italian (man)
 
@@ -107,7 +107,7 @@ marko: Ana je iz Nemačke, ali je Srpkinja. = Ana is from Germany, but she's Ser
 you: Razumem. A Tara i Una? = I see. And Tara and Una?
 una: Mi smo iz Srbije. = We're from Serbia.
 
-qe: Where is Ana from? -> Germany | Italy | Spain
+qs: Odakle je Ana? -> Iz Nemačke | Iz Italije | Iz Španije @2
 q: Una is from Serbia. She is: -> Srpkinja | Srbin | Italijanka
 s pick: Znam! Mi smo odavde. = I know! We're from here.
 s tiles-en: Ja nisam odavde. Ja sam iz Nemačke. = I'm not from here. I'm from Germany.
@@ -134,7 +134,7 @@ s listen: Odakle ste? = Where are you from? (polite)
 q: Ask Una's father where he's from: -> Odakle ste? | Odakle si?
 grammar: ti-vi
 say ana: Odakle si? = Where are you from? -> Iz Italije. | Umoran sam. | Nema problema.
-say vesna: Odakle ste? = Where are you from? -> Ja sam iz Italije. | Ja sam Vesna. | Dobro jutro.
+s listen: Ja sam iz Italije. = I'm from Italy.
 s pick: Odakle je Marko? = Where is Marko from?
 s type: Odakle je Ana? = Where is Ana from?
 s tiles-en: Marko je odavde. = Marko is from here.
@@ -181,7 +181,7 @@ grammar: iz
 s type: Ja nisam iz Španije. = I'm not from Spain.
 s tiles-en: Odakle si? Iz Srbije? = Where are you from? From Serbia?
 s type-en: Ana nije iz Italije. = Ana is not from Italy / Ana isn't from Italy
-qe: “Zemlja” means: -> country | city | language
+qe: *Zemlja* What does it mean? -> country | city | language
 match: iz španije = from Spain; iz nemačke = from Germany; zemlja = country; italija = Italy
 
 ## lesson Nationalities [parts]
@@ -215,7 +215,7 @@ roleplay: Your turn: tell people where you're from
 + I ja nisam odavde! -> end
 - Ja sam odavde. :: You're not from here: *Nisam odavde*.
 
-say una: Odakle je Ana? = Where is Ana from? -> Iz Nemačke. | Iz Italije. | Odavde.
+s type: Iz Nemačke. = From Germany.
 s type: Ja sam iz Italije, a Una je iz Srbije. = I'm from Italy, and Una is from Serbia.
 s tiles: Mi nismo odavde. = We're not from here.
 s listen: Odakle ste vi? = Where are you all from?

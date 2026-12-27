@@ -302,55 +302,45 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where do you turn?",
-     "optionsLang": "en",
+     "question": "*Gde treba levo?*",
+     "optionsLang": "sr",
      "options": [
-      "Nowhere, straight on",
-      "Right at the next corner",
-      "Left at the traffic lights"
+      "Na trgu",
+      "Na semaforu",
+      "Na uglu"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Vesna: *Da. Na semaforu skrenite levo.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is the pharmacy?",
-     "optionsLang": "en",
+     "question": "*Gde je apoteka?*",
+     "optionsLang": "sr",
      "options": [
-      "Next to the bank",
-      "Opposite the park",
-      "Behind the bakery"
+      "Pored banke",
+      "Iza zgrade",
+      "Preko puta parka"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Vesna: *Nije, pet minuta peške. Apoteka je pored banke.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Idite pravo.",
-     "translation": "Go straight on.",
-     "options": [
-      "Pravo. Hvala!",
-      "Levo je.",
-      "Ja častim!"
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Pravo. Hvala!",
+     "translation": "Straight on. Thanks!",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Skrenite levo.",
-     "translation": "Turn left.",
-     "options": [
-      "Desno, hvala.",
-      "Levo. Da li je daleko?",
-      "Pravo, hvala."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Levo. Da li je daleko?",
+     "translation": "Left. Is it far?",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -431,9 +421,9 @@
      "translation": "Turn right.",
      "answer": "pick",
      "options": [
-      "Pored banke, na uglu.",
-      "Izvinite, gde je toalet?",
-      "Skrenite desno."
+      "Izvinite, gde je stanica?",
+      "Skrenite desno.",
+      "Skrenite levo na semaforu."
      ]
     },
     {
@@ -471,8 +461,8 @@
       "The pharmacy is on the left."
      ],
      "distractors": [
-      "i'm",
-      "go"
+      "straight",
+      "a"
      ]
     },
     {
@@ -554,9 +544,9 @@
      "translation": "Five minutes on foot.",
      "answer": "pick",
      "options": [
+      "Izvinite, gde je centar?",
       "Pet minuta peške.",
-      "Čekam ispred pekare.",
-      "Semafor je na uglu."
+      "Apoteka je pored banke."
      ]
     },
     {
@@ -593,8 +583,8 @@
       "The stop is close."
      ],
      "distractors": [
-      "on",
-      "restaurant"
+      "not",
+      "front"
      ]
     },
     {
@@ -678,9 +668,9 @@
      "translation": "Is the flat behind the building? No, in front.",
      "answer": "pick",
      "options": [
-      "Pored banke, na uglu.",
-      "Semafor je na uglu.",
-      "Stan je iza zgrade? Ne, ispred."
+      "Stan je iza zgrade? Ne, ispred.",
+      "Idite pravo.",
+      "Preko puta je banka."
      ]
     },
     {
@@ -703,8 +693,8 @@
       "Is the flat behind the building?"
      ],
      "distractors": [
-      "right",
-      "bridge"
+      "where",
+      "next"
      ]
     },
     {
@@ -805,9 +795,9 @@
      "translation": "The bakery is on the corner.",
      "answer": "pick",
      "options": [
+      "Skrenite levo na semaforu.",
       "Pekara je na uglu.",
-      "Pekara je pored banke.",
-      "Skrenite desno."
+      "Izvinite, gde je stanica?"
      ]
     },
     {
@@ -831,7 +821,7 @@
      ],
      "distractors": [
       "turn",
-      "pharmacy"
+      "where's"
      ]
     },
     {
@@ -913,9 +903,9 @@
      "translation": "Excuse me, where's the bridge?",
      "answer": "pick",
      "options": [
-      "Izvinite, gde je stanica?",
-      "Gde je semafor?",
-      "Izvinite, gde je most?"
+      "Izvinite, gde je most?",
+      "Pekara je na uglu.",
+      "Most je daleko."
      ]
     },
     {
@@ -953,8 +943,8 @@
       "Excuse me, where's the centre?"
      ],
      "distractors": [
-      "we",
-      "walk"
+      "walk",
+      "bridge"
      ]
     },
     {
@@ -1014,8 +1004,8 @@
      "translation": "Go straight on to the traffic lights.",
      "answer": "pick",
      "options": [
+      "Da li je daleko?",
       "Idite pravo do semafora.",
-      "Banka je desno.",
       "Nije daleko, blizu je."
      ]
     },
@@ -1035,9 +1025,9 @@
      "translation": "Turn left, then go straight on.",
      "answer": "pick",
      "options": [
-      "Pekara je na uglu.",
-      "Skrenite levo, pa idite pravo.",
-      "Čekam ispred pekare."
+      "Stan je iza zgrade? Ne, ispred.",
+      "Stanica je blizu.",
+      "Skrenite levo, pa idite pravo."
      ]
     },
     {
@@ -1052,7 +1042,7 @@
      "id": "e5",
      "reviewed": true,
      "type": "choice",
-     "question": "“Na uglu” means:",
+     "question": "*Na uglu* What does it mean?",
      "optionsLang": "en",
      "options": [
       "on the corner",
@@ -1149,8 +1139,8 @@
       "Turn left at the crossroads."
      ],
      "distractors": [
-      "it",
-      "are"
+      "café",
+      "to"
      ]
     },
     {
@@ -1176,8 +1166,8 @@
       "I know a short cut!"
      ],
      "distractors": [
-      "for",
-      "restaurant"
+      "stop",
+      "behind"
      ]
     },
     {
@@ -1204,8 +1194,8 @@
       "Go straight on, west."
      ],
      "distractors": [
-      "pharmacy",
-      "bridge"
+      "and",
+      "walking"
      ]
     },
     {
@@ -1352,16 +1342,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde si?",
-     "translation": "Where are you?",
-     "options": [
-      "Pekara je.",
-      "Ispred pekare, na uglu.",
-      "Ispred pekara."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "In front of the bakery, on the corner.",
+     "accepted": [
+      "Ispred pekare, na uglu."
      ],
-     "correct": 1
+     "distractors": [
+      "programerka",
+      "li"
+     ]
     },
     {
      "id": "e3",
@@ -1405,8 +1395,8 @@
       "The traffic lights are on the corner."
      ],
      "distractors": [
-      "foot",
-      "in"
+      "restaurant",
+      "where"
      ]
     },
     {
@@ -1417,9 +1407,9 @@
      "translation": "Where are the traffic lights?",
      "answer": "pick",
      "options": [
-      "Apoteka je pored banke.",
-      "Preko puta parka.",
-      "Gde je semafor?"
+      "Gde je semafor?",
+      "Pored banke, na uglu.",
+      "Skrenite levo na semaforu."
      ]
     },
     {
@@ -1448,9 +1438,9 @@
      "translation": "The bridge is on the left.",
      "answer": "pick",
      "options": [
-      "Preko puta parka.",
-      "Pored banke, na uglu.",
-      "Most je levo."
+      "Izvinite, gde je centar?",
+      "Most je levo.",
+      "Pekara je na uglu."
      ]
     }
    ]

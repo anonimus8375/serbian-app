@@ -479,68 +479,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How often will Alberto go to Milan?",
-     "optionsLang": "en",
+     "question": "*Koliko često će Alberto ići u Milano?*",
+     "optionsLang": "sr",
      "options": [
-      "Two weeks a month at least",
-      "One week a month at most",
-      "Every day, by plane"
+      "Svaki dan",
+      "Najviše jednu nedelju mesečno",
+      "Najmanje dve nedelje mesečno"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Idem samo ako je to najviše jedna nedelja mesečno.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does he ask for?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto traži?*",
+     "optionsLang": "sr",
      "options": [
-      "A flat in the centre of Milan",
-      "A company car and a phone",
-      "Travel expenses and a raise"
+      "Auto i telefon",
+      "Stan u Milanu",
+      "Putne troškove i povišicu"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Putne troškove i malu povišicu. I fleksibilno radno vreme.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does he want it in writing?",
-     "optionsLang": "en",
+     "question": "*Zašto Alberto hoće to i pismeno?*",
+     "optionsLang": "sr",
      "options": [
-      "For Una",
-      "Just in case",
-      "The manager asked him to"
+      "Zbog banke",
+      "Za svaki slučaj",
+      "Zbog Une"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Dogovoreno. Možemo li to i pismeno? Za svaki slučaj.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "direktorka",
-     "line": "Pristajete li?",
-     "translation": "Do you accept?",
-     "options": [
-      "Brzo učim i dobro radim u timu.",
-      "Pristajem, pod uslovom da radim od kuće.",
-      "Pristajem, pod uslov da radim od kuće."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I accept, provided that I work from home.",
+     "accepted": [
+      "Pristajem, pod uslovom da radim od kuće."
      ],
-     "correct": 1
+     "distractors": [
+      "park",
+      "žališ"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Idemo li sutra na jezero?",
-     "translation": "Are we going to the lake tomorrow?",
-     "options": [
-      "Idemo, iako pada kiša ne.",
-      "Idemo, osim ako pada kiša.",
-      "Ukratko: skupo, ali lepo."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We're going, unless it rains.",
+     "accepted": [
+      "Idemo, osim ako pada kiša."
      ],
-     "correct": 1
+     "distractors": [
+      "odluka",
+      "bojiš"
+     ]
     },
     {
      "id": "e7",
@@ -624,9 +627,9 @@
      "translation": "On one condition: you do the dishes.",
      "answer": "pick",
      "options": [
-      "U slučaju da zakasnim, počnite bez mene.",
       "Pod jednim uslovom: ti pereš sudove.",
-      "Neću da popustim!"
+      "Tražim povišicu.",
+      "Letim samo ako imam padobran!"
      ]
     },
     {
@@ -752,9 +755,9 @@
      "translation": "Don't call me unless it's urgent.",
      "answer": "pick",
      "options": [
-      "Idemo, osim ako pada kiša.",
+      "Ne zovi me, osim ako je hitno.",
       "Kakav slučaj! I ti si ovde?",
-      "Ne zovi me, osim ako je hitno."
+      "Idemo, osim ako pada kiša."
      ]
     },
     {
@@ -876,9 +879,9 @@
      "translation": "I've got a backup plan.",
      "answer": "pick",
      "options": [
+      "Ukoliko imate pitanja, pišite nam.",
       "Imam rezervni plan.",
-      "Dolazim, osim ako radim.",
-      "U slučaju da zakasnim, počnite bez mene."
+      "Zar moram pregovarati i sa tobom?"
      ]
     },
     {
@@ -1003,9 +1006,9 @@
      "translation": "I'll only fly if I have a parachute!",
      "answer": "pick",
      "options": [
-      "Ovde ima najmanje sto ljudi.",
-      "Možeš da uzmeš auto, pod uslovom da voziš polako.",
-      "Letim samo ako imam padobran!"
+      "Idemo, osim ako pada kiša.",
+      "Letim samo ako imam padobran!",
+      "Troškovi su veći nego prihod."
      ]
     },
     {
@@ -1133,9 +1136,9 @@
      "translation": "I've been asking for a raise for a year.",
      "answer": "pick",
      "options": [
-      "Tražim povišicu.",
-      "Letim samo ako imam padobran!",
-      "Tražim povišicu već godinu dana."
+      "Tražim povišicu već godinu dana.",
+      "Idemo, osim ako pada kiša.",
+      "Ne pitaj me usmeno, pošalji mejl."
      ]
     },
     {
@@ -1263,8 +1266,8 @@
      "translation": "Both sides are happy.",
      "answer": "pick",
      "options": [
+      "Moj uslov je jednostavan.",
       "Obe strane su zadovoljne.",
-      "Neću da popustim!",
       "Moj zamenik radi dok sam na odmoru."
      ]
     },
@@ -1288,7 +1291,7 @@
       "We agreed verbally, and now I want it in writing."
      ],
      "distractors": [
-      "raise",
+      "are",
       "expenses"
      ]
     },
@@ -1368,9 +1371,9 @@
      "translation": "Don't ask me in person, send an email.",
      "answer": "pick",
      "options": [
-      "Obe strane su zadovoljne.",
+      "Letim samo ako imam padobran!",
       "Ne pitaj me usmeno, pošalji mejl.",
-      "To je jako rizično."
+      "Neću pregovarati o tome."
      ]
     },
     {
@@ -1390,8 +1393,8 @@
      "answer": "pick",
      "options": [
       "Ovde ima najmanje sto ljudi.",
-      "Popustio sam samo jednom, i to je bila greška.",
-      "Dolazim, osim ako radim."
+      "Za svaki slučaj.",
+      "Zar moram pregovarati i sa tobom?"
      ]
     },
     {
@@ -1410,9 +1413,9 @@
      "translation": "What's our backup plan?",
      "answer": "pick",
      "options": [
-      "Moj uslov je jednostavan.",
       "Koji je naš rezervni plan?",
-      "Tražim povišicu."
+      "Za svaki slučaj.",
+      "Pristao sam zbog tebe."
      ]
     },
     {
@@ -1423,9 +1426,9 @@
      "translation": "I won't give in!",
      "answer": "pick",
      "options": [
-      "Voziti noću je rizično.",
-      "Stižem u osam, osim ako kasni voz.",
-      "Neću da popustim!"
+      "Neću da popustim!",
+      "Moj šef je fleksibilan.",
+      "Volim da pregovaram na pijaci."
      ]
     },
     {
@@ -1444,9 +1447,9 @@
      "translation": "Do I really have to negotiate with you too?",
      "answer": "pick",
      "options": [
-      "Zar moram pregovarati i sa tobom?",
-      "Pristao sam zbog tebe.",
-      "Najmanje dva sata, osim ako je gužva."
+      "Pregovori su trajali tri sata.",
+      "Pristajem, pod uslovom da radim od kuće.",
+      "Zar moram pregovarati i sa tobom?"
      ]
     },
     {
@@ -1470,6 +1473,20 @@
      "text": "Ako mogu da predložim, idemo ranije.",
      "translation": "If I may suggest, let's go earlier.",
      "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Obe strane su zadovoljne.",
+     "accepted": [
+      "Both sides are happy."
+     ],
+     "distractors": [
+      "i'll",
+      "slowly"
+     ]
     }
    ]
   },
@@ -1520,7 +1537,7 @@
       "A deal is a deal."
      ],
      "distractors": [
-      "the",
+      "it",
       "don't"
      ]
     },
@@ -1547,7 +1564,7 @@
       "We've agreed the price."
      ],
      "distractors": [
-      "one",
+      "take",
       "we'll"
      ]
     },
@@ -1770,9 +1787,9 @@
      "translation": "What's your condition?",
      "answer": "pick",
      "options": [
-      "Obe strane su zadovoljne.",
       "Koji je tvoj uslov?",
-      "Ponesi kišobran, za svaki slučaj."
+      "Pristajem pod jednim uslovom.",
+      "Za svaki slučaj."
      ]
     },
     {
@@ -1791,9 +1808,9 @@
      "translation": "Marko agreed to drive.",
      "answer": "pick",
      "options": [
-      "Koji je naš rezervni plan?",
-      "Pristajem, pod uslovom da radim od kuće.",
-      "Marko je pristao da vozi."
+      "Ukoliko zakasnite, javite se.",
+      "Marko je pristao da vozi.",
+      "Možeš da uzmeš auto, pod uslovom da voziš polako."
      ]
     },
     {
@@ -1812,9 +1829,9 @@
      "translation": "That's very risky.",
      "answer": "pick",
      "options": [
+      "Samo ako i ti dođeš.",
       "To je jako rizično.",
-      "Kafa košta najviše dva evra.",
-      "Koji su uslovi?"
+      "Obe strane su zadovoljne."
      ]
     },
     {
@@ -1834,8 +1851,8 @@
      "answer": "pick",
      "options": [
       "Imaš li padobran? Šalim se!",
-      "Koji su uslovi?",
-      "Neću da popustim!"
+      "Tražim povišicu već godinu dana.",
+      "Pristao sam zbog tebe."
      ]
     },
     {

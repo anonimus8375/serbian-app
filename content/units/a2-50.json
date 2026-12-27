@@ -429,55 +429,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the first problem?",
-     "optionsLang": "en",
+     "question": "*Šta su propustili?*",
+     "optionsLang": "sr",
      "options": [
-      "They lost the wallet",
-      "They ran out of petrol",
-      "They missed the turning"
+      "Autobus",
+      "Ručak",
+      "Skretanje"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Una: *Alberto, mislim da smo propustili skretanje.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How far is the petrol station?",
-     "optionsLang": "en",
+     "question": "*Koliko je daleko benzinska pumpa?*",
+     "optionsLang": "sr",
      "options": [
-      "Fifty kilometres",
-      "Five kilometres",
-      "Next to them"
+      "Pet minuta",
+      "Pedeset kilometara",
+      "Pet kilometara"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Turista: *Pet kilometara pravo. Tamo ima i mehaničar.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta sad da radimo?",
-     "translation": "What do we do now?",
-     "options": [
-      "Ne brini, rešićemo.",
-      "Ne brini, rešeno je je.",
-      "Ustajem u sedam."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Ne brini, rešićemo.",
+     "translation": "Don't worry, we'll sort it out.",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "turista",
-     "line": "Mogu li da Vam pomognem?",
-     "translation": "Can I help you?",
-     "options": [
-      "Pukla mi je guma.",
-      "Pukla sam guma.",
-      "Guma je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I've got a flat tyre.",
+     "accepted": [
+      "Pukla mi je guma."
      ],
-     "correct": 0
+     "distractors": [
+      "oktobra",
+      "bratu"
+     ]
     },
     {
      "id": "e6",
@@ -508,10 +504,6 @@
       [
        "problem",
        "problem"
-      ],
-      [
-       "kvar",
-       "breakdown"
       ],
       [
        "propustili",
@@ -558,9 +550,9 @@
      "translation": "We have a problem.",
      "answer": "pick",
      "options": [
-      "Idemo do sela.",
-      "Imamo problem sa autom.",
-      "Imamo problem."
+      "Imamo problem.",
+      "Na benzinskoj pumpi ima i kafa.",
+      "Pozovite mehaničara!"
      ]
     },
     {
@@ -583,8 +575,8 @@
       "This isn't the right way."
      ],
      "distractors": [
-      "were",
-      "fixed"
+      "phone's",
+      "help"
      ]
     },
     {
@@ -682,9 +674,9 @@
      "translation": "I missed the train.",
      "answer": "pick",
      "options": [
-      "Zakasnili smo na autobus.",
-      "Sve je rešeno!",
-      "Zakasnio sam na voz."
+      "Zakasnio sam na voz.",
+      "Ko je rešio problem? Mehaničar.",
+      "Ukrali su mi novčanik."
      ]
     },
     {
@@ -707,8 +699,8 @@
       "Don't be late!"
      ],
      "distractors": [
-      "let",
-      "call"
+      "problem",
+      "bus"
      ]
     },
     {
@@ -806,9 +798,9 @@
      "translation": "I've lost my wallet.",
      "answer": "pick",
      "options": [
-      "Hitno je.",
-      "Propustili smo skretanje.",
-      "Izgubio sam novčanik."
+      "Izgubio sam novčanik.",
+      "Gde je najbliža benzinska pumpa?",
+      "Najbliži hotel je u centru."
      ]
     },
     {
@@ -831,8 +823,8 @@
       "Her phone's been stolen."
      ],
      "distractors": [
-      "bought",
-      "hotel"
+      "an",
+      "i've"
      ]
     },
     {
@@ -930,9 +922,9 @@
      "translation": "Where can I find a mechanic?",
      "answer": "pick",
      "options": [
+      "Sve je rešeno!",
       "Gde mogu da nađem mehaničara?",
-      "Policija je na putu.",
-      "Najbliži hotel je u centru."
+      "Zakasnili smo na ručak kod babe."
      ]
     },
     {
@@ -955,8 +947,8 @@
       "Thank you very much!"
      ],
      "distractors": [
-      "quickly",
-      "have"
+      "to",
+      "where's"
      ]
     },
     {
@@ -1053,9 +1045,9 @@
      "translation": "Where's the nearest petrol station?",
      "answer": "pick",
      "options": [
-      "Nemoj da zakasniš!",
-      "Gde je najbliža benzinska pumpa?",
-      "Kvar je rešen."
+      "Gde je najbliži kafić?",
+      "Zovem policiju.",
+      "Gde je najbliža benzinska pumpa?"
      ]
     },
     {
@@ -1078,8 +1070,8 @@
       "The mechanic says the fault is small."
      ],
      "distractors": [
-      "let's",
-      "can"
+      "hurry",
+      "train"
      ]
     },
     {
@@ -1176,9 +1168,9 @@
      "translation": "The mechanic fixed the problem in an hour.",
      "answer": "pick",
      "options": [
-      "Zakasnio sam na posao.",
+      "Super, sve je rešeno!",
       "Mehaničar je rešio problem za sat vremena.",
-      "Kupili smo kafu na benzinskoj pumpi."
+      "Zakasnili smo."
      ]
     },
     {
@@ -1201,8 +1193,8 @@
       "It's hard to sort everything out alone."
      ],
      "distractors": [
-      "there's",
-      "worry"
+      "great",
+      "too"
      ]
     },
     {
@@ -1277,9 +1269,9 @@
      "translation": "I'm calling the police.",
      "answer": "pick",
      "options": [
-      "Javite se ako treba.",
-      "Sledeći polazi za sat vremena.",
-      "Zovem policiju."
+      "Pozovite policiju!",
+      "Zovem policiju.",
+      "Zakasnili smo."
      ]
     },
     {
@@ -1298,9 +1290,9 @@
      "translation": "The nearest hotel is in the centre.",
      "answer": "pick",
      "options": [
-      "Najbliži hotel je u centru.",
-      "Možete li da mi pomognete, molim Vas?",
-      "Mehaničar je rešio problem za sat vremena."
+      "Hitno je!",
+      "Opet si zakasnio!",
+      "Najbliži hotel je u centru."
      ]
     },
     {
@@ -1319,9 +1311,9 @@
      "translation": "It's fifty kilometres to the village.",
      "answer": "pick",
      "options": [
-      "Do sela ima pedeset kilometara.",
-      "Požuri, da ne zakasniš!",
-      "Opet si zakasnio!"
+      "Kupili smo kafu na benzinskoj pumpi.",
+      "Gde je najbliža benzinska pumpa?",
+      "Do sela ima pedeset kilometara."
      ]
     },
     {
@@ -1340,9 +1332,9 @@
      "translation": "Is the problem solved? Yes.",
      "answer": "pick",
      "options": [
-      "Mehaničar je rešio sve.",
-      "Gde je najbliža benzinska pumpa?",
-      "Problem je rešen? Jeste."
+      "Izgubio sam novčanik.",
+      "Problem je rešen? Jeste.",
+      "Mehaničar je rešio problem za sat vremena."
      ]
     },
     {
@@ -1361,9 +1353,9 @@
      "translation": "The turning is on the left.",
      "answer": "pick",
      "options": [
-      "Ukrali su mi novčanik!",
-      "Skretanje je levo.",
-      "Sve je rešeno!"
+      "Zakasnili smo.",
+      "Pukla mi je guma.",
+      "Skretanje je levo."
      ]
     },
     {
@@ -1390,9 +1382,9 @@
      "translation": "The mechanic sorted everything out.",
      "answer": "pick",
      "options": [
-      "Najbliža pumpa radi? Radi.",
-      "Hvala, mnogo ste nam pomogli!",
-      "Mehaničar je rešio sve."
+      "Mehaničar je rešio sve.",
+      "Super, sve je rešeno!",
+      "Kupili smo kafu na benzinskoj pumpi."
      ]
     },
     {
@@ -1411,9 +1403,9 @@
      "translation": "Don't miss the train.",
      "answer": "pick",
      "options": [
-      "Zakasnili smo.",
-      "Ko je rešio problem? Mehaničar.",
-      "Nemoj da zakasniš na voz."
+      "Nemoj da zakasniš na voz.",
+      "Super, sve je rešeno!",
+      "Zakasnili smo!"
      ]
     },
     {
@@ -1438,6 +1430,22 @@
      "type": "listen",
      "text": "Čekamo te na benzinskoj pumpi.",
      "translation": "We're waiting for you at the petrol station.",
+     "answer": "type"
+    },
+    {
+     "id": "e7",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Hvala što ste nam pomogli.",
+     "translation": "Thank you for helping us.",
+     "answer": "type"
+    },
+    {
+     "id": "e8",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Super, sve je rešeno!",
+     "translation": "Great, everything's sorted!",
      "answer": "type"
     }
    ]
@@ -1489,8 +1497,8 @@
       "The battery is flat."
      ],
      "distractors": [
-      "it",
-      "leaves"
+      "hotel",
+      "petrol"
      ]
     },
     {
@@ -1516,8 +1524,8 @@
       "The car has a new gearbox."
      ],
      "distractors": [
-      "what",
-      "i'm"
+      "i",
+      "miss"
      ]
     },
     {
@@ -1543,8 +1551,8 @@
       "One headlight isn't working."
      ],
      "distractors": [
-      "lunch",
-      "the"
+      "hurry",
+      "fault"
      ]
     },
     {
@@ -1671,8 +1679,8 @@
       "Do we have a spare tyre?"
      ],
      "distractors": [
-      "me",
-      "lunch"
+      "it",
+      "helped"
      ]
     },
     {
@@ -1698,8 +1706,8 @@
       "Call the breakdown service!"
      ],
      "distractors": [
-      "her",
-      "help"
+      "police",
+      "where"
      ]
     },
     {
@@ -1725,8 +1733,8 @@
       "A lorry driver helped us."
      ],
      "distractors": [
-      "quickly",
-      "be"
+      "urgent",
+      "who"
      ]
     },
     {
@@ -1822,8 +1830,8 @@
       "There was a crash on the bridge."
      ],
      "distractors": [
-      "let",
-      "worry"
+      "hurry",
+      "came"
      ]
     },
     {
@@ -1849,8 +1857,8 @@
       "Brake slowly!"
      ],
      "distractors": [
-      "flat",
-      "hotel"
+      "out",
+      "fixed"
      ]
     },
     {
@@ -1947,8 +1955,8 @@
       "The car's been stolen!"
      ],
      "distractors": [
-      "lost",
-      "have"
+      "café",
+      "is"
      ]
     },
     {
@@ -1974,8 +1982,8 @@
       "She'll testify, she saw everything."
      ],
      "distractors": [
-      "that",
-      "urgent"
+      "anything",
+      "afraid"
      ]
     },
     {
@@ -2108,16 +2116,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Zašto kasnite, deco?",
-     "translation": "Why are you late, kids?",
-     "options": [
-      "Svi naši prijatelji, oko petnaest.",
-      "Pukla nam je guma, izvinite, baba je.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "We had a flat tyre, sorry, Grandma.",
+     "accepted": [
       "Pukla nam je guma, izvinite, baba."
      ],
-     "correct": 2
+     "distractors": [
+      "sviđa",
+      "pijte"
+     ]
     },
     {
      "id": "e3",
@@ -2169,9 +2177,9 @@
      "translation": "We were late for lunch at granny's.",
      "answer": "pick",
      "options": [
-      "Zakasnili smo na ručak kod babe.",
-      "Mehaničar je rešio sve.",
-      "Rešićemo."
+      "Propustili smo skretanje.",
+      "Pozovite policiju!",
+      "Zakasnili smo na ručak kod babe."
      ]
     },
     {
@@ -2190,9 +2198,9 @@
      "translation": "The fault is fixed.",
      "answer": "pick",
      "options": [
+      "Gde je najbliži kafić?",
       "Kvar je rešen.",
-      "Imamo problem sa autom.",
-      "Najbliži hotel je u centru."
+      "Šta sad da radimo?"
      ]
     },
     {

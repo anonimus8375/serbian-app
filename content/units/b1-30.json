@@ -401,68 +401,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the news?",
-     "optionsLang": "en",
+     "question": "*Šta je novo?*",
+     "optionsLang": "sr",
      "options": [
-      "Ana is having a baby",
-      "Marko and Ana are engaged",
-      "Ana and Marko broke up"
+      "Marko i Ana su vereni",
+      "Ana čeka bebu",
+      "Marko i Ana su raskinuli"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Una: *Ma kakvi! Marko ju je zaprosio! Vereni su!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where did Marko propose?",
-     "optionsLang": "en",
+     "question": "*Gde je Marko zaprosio Anu?*",
+     "optionsLang": "sr",
      "options": [
-      "At home",
-      "At Kalemegdan",
-      "In a restaurant"
+      "U restoranu",
+      "Na Kalemegdanu",
+      "Kod kuće"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *Juče, na Kalemegdanu. Ana mi je pokazala prsten.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Who already knows?",
-     "optionsLang": "en",
+     "question": "*Ko već zna tajnu?*",
+     "optionsLang": "sr",
      "options": [
-      "Lidija, of course",
-      "Nobody yet",
-      "Vesna, somehow"
+      "Niko",
+      "Vesna",
+      "Lidija"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Vesna: *Alberto! Jeste li čuli? Navodno su se Marko i Ana verili!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Jesi li čuo za Marka?",
-     "translation": "Have you heard about Marko?",
-     "options": [
-      "Ne, šta sam bio?",
-      "Ne, šta je bilo?",
-      "Ja! Marko mi je dao bušilicu."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "No, what happened?",
+     "accepted": [
+      "Ne, šta je bilo?"
      ],
-     "correct": 1
+     "distractors": [
+      "isključim",
+      "pre"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Nemoj nikom da kažeš!",
-     "translation": "Don't tell anyone!",
-     "options": [
-      "Ostaje među nama, obećavam.",
-      "Neki muzičar, novi komšija.",
-      "Reći ću Vesni!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It stays between us, I promise.",
+     "accepted": [
+      "Ostaje među nama, obećavam."
      ],
-     "correct": 0
+     "distractors": [
+      "kako",
+      "dešava"
+     ]
     },
     {
      "id": "e7",
@@ -545,9 +548,9 @@
      "translation": "Who told you that?",
      "answer": "pick",
      "options": [
+      "Jesi li čula za Jelenu?",
       "Ko ti je to rekao?",
-      "Ana se seli kod Marka? Ne, Marko i Ana već žive zajedno.",
-      "Kažu da se zabavljaju."
+      "Ovde svi sve znaju."
      ]
     },
     {
@@ -570,8 +573,8 @@
       "We've heard about your new flat."
      ],
      "distractors": [
-      "expecting",
-      "him"
+      "why",
+      "by"
      ]
     },
     {
@@ -668,8 +671,8 @@
      "translation": "Tara and Sara have been going out for ages.",
      "answer": "pick",
      "options": [
-      "Jesi li čuo za Marka?",
       "Ko ti je to rekao?",
+      "Tara se zabavlja sa Sarom.",
       "Tara i Sara se zabavljaju već dugo."
      ]
     },
@@ -693,8 +696,8 @@
       "How long have they been going out?"
      ],
      "distractors": [
-      "him",
-      "won't"
+      "went",
+      "stefan's"
      ]
     },
     {
@@ -792,9 +795,9 @@
      "translation": "Maja and her boyfriend have broken up.",
      "answer": "pick",
      "options": [
-      "Jesi li čuo za Marka?",
-      "Navodno se zabavljaju.",
-      "Maja i njen dečko su raskinuli."
+      "Ana nije trudna, samo su vereni.",
+      "Maja i njen dečko su raskinuli.",
+      "Nemoj nikom da kažeš."
      ]
     },
     {
@@ -817,8 +820,8 @@
       "She showed me the ring."
      ],
      "distractors": [
-      "out",
-      "she's"
+      "due",
+      "everything"
      ]
     },
     {
@@ -915,9 +918,9 @@
      "translation": "The baby's due soon.",
      "answer": "pick",
      "options": [
-      "Svi pričaju samo o tome.",
-      "Svi već znaju!",
-      "Beba stiže uskoro."
+      "Beba stiže uskoro.",
+      "Nemoj nikom da kažeš.",
+      "Sve što ti kažem ostaje među nama."
      ]
     },
     {
@@ -940,8 +943,8 @@
       "We're going to a wedding in July."
      ],
      "distractors": [
-      "who's",
-      "boyfriend"
+      "week",
+      "talking"
      ]
     },
     {
@@ -1038,9 +1041,9 @@
      "translation": "Not a word to anyone!",
      "answer": "pick",
      "options": [
+      "Svi pričaju samo o tome.",
       "Nikom ni reči!",
-      "Jesi li čuo za Marka?",
-      "Ne slušam tračeve."
+      "Čestitam, brate! Svaka čast!"
      ]
     },
     {
@@ -1063,8 +1066,8 @@
       "I promise, I won't tell anyone."
      ],
      "distractors": [
-      "soon",
-      "say"
+      "vesna",
+      "does"
      ]
     },
     {
@@ -1162,9 +1165,9 @@
      "translation": "Apparently she heard at the market.",
      "answer": "pick",
      "options": [
-      "Obećavam, nikom neću reći.",
+      "Ona je trudna!",
       "Navodno je čula na pijaci.",
-      "Ostaje među nama."
+      "Zašto je raskinula sa njim?"
      ]
     },
     {
@@ -1187,8 +1190,8 @@
       "Everyone knows everything here."
      ],
      "distractors": [
-      "nothing",
-      "out"
+      "maja",
+      "years"
      ]
     },
     {
@@ -1262,8 +1265,8 @@
      "translation": "They got divorced after twenty years.",
      "answer": "pick",
      "options": [
-      "Čuli smo za vaš novi stan.",
-      "Svi već znaju!",
+      "Ne slušam tračeve.",
+      "Ko ti je to rekao?",
       "Razveli su se posle dvadeset godina."
      ]
     },
@@ -1283,9 +1286,9 @@
      "translation": "Apparently he's rich.",
      "answer": "pick",
      "options": [
-      "Ćutim kao grob, obećavam.",
       "Navodno je bogat.",
-      "Ana nije trudna, samo su vereni."
+      "Pokazala mi je slike.",
+      "Ostaje među nama, obećavam."
      ]
     },
     {
@@ -1304,9 +1307,9 @@
      "translation": "The baby's small and pretty.",
      "answer": "pick",
      "options": [
-      "Beba je mala i lepa.",
-      "Ko Vam je to rekao?",
-      "Zajedno smo već tri godine."
+      "Ostaje među nama.",
+      "Kada je svadba?",
+      "Beba je mala i lepa."
      ]
     },
     {
@@ -1326,8 +1329,8 @@
      "answer": "pick",
      "options": [
       "Nemoj nikom, ali Jelena se seli u Beograd.",
-      "Maja i njen dečko su raskinuli.",
-      "Zajedno smo već tri godine."
+      "Nemoj nikom da kažeš.",
+      "Navodno se zabavljaju."
      ]
     },
     {
@@ -1346,8 +1349,8 @@
      "translation": "I don't listen to gossip.",
      "answer": "pick",
      "options": [
-      "Navodno je čula na pijaci.",
-      "Vereni su!",
+      "Zašto su raskinuli?",
+      "Zašto je raskinula sa njim?",
       "Ne slušam tračeve."
      ]
     },
@@ -1375,9 +1378,9 @@
      "translation": "She showed me the photos.",
      "answer": "pick",
      "options": [
-      "Pokazala mi je slike.",
-      "Kažu da se zabavljaju.",
-      "Tara i Sara se zabavljaju već dugo."
+      "Ko ti je to rekao?",
+      "Ne slušam tračeve.",
+      "Pokazala mi je slike."
      ]
     },
     {
@@ -1396,9 +1399,9 @@
      "translation": "My lips are sealed, I promise.",
      "answer": "pick",
      "options": [
-      "Navodno je bogat.",
       "Ćutim kao grob, obećavam.",
-      "Jesi li čula za Jelenu?"
+      "Marko je zaprosio Anu.",
+      "Zašto su raskinuli?"
      ]
     },
     {
@@ -1417,9 +1420,9 @@
      "translation": "Who's Maja going out with?",
      "answer": "pick",
      "options": [
-      "Pokazala mi je slike.",
-      "Vereni su!",
-      "Sa kim se zabavlja Maja?"
+      "Sa kim se zabavlja Maja?",
+      "Ćutim kao grob, obećavam.",
+      "Tara se zabavlja sa Sarom."
      ]
     },
     {
@@ -1438,8 +1441,8 @@
      "translation": "Is Ana moving in with Marko? No, Marko and Ana already live together.",
      "answer": "pick",
      "options": [
-      "Raskinula je sa njim preko poruke.",
-      "Pokazala mi je prsten.",
+      "Čestitam, brate! Svaka čast!",
+      "Zabavljaju se.",
       "Ana se seli kod Marka? Ne, Marko i Ana već žive zajedno."
      ]
     },
@@ -1459,10 +1462,32 @@
      "translation": "Tara's going out with Sara.",
      "answer": "pick",
      "options": [
-      "Razveli su se posle dvadeset godina.",
       "Navodno je ona fina i pametna.",
-      "Tara se zabavlja sa Sarom."
+      "Tara se zabavlja sa Sarom.",
+      "Ko ti je to rekao?"
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zašto je raskinula sa njim?",
+     "accepted": [
+      "Why did she break up with him?"
+     ],
+     "distractors": [
+      "here",
+      "already"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Vesna voli tračeve.",
+     "translation": "Vesna likes gossip.",
+     "answer": "type"
     }
    ]
   },
@@ -1513,8 +1538,8 @@
       "Don't gossip about the neighbours."
      ],
      "distractors": [
-      "engaged",
-      "too"
+      "are",
+      "have"
      ]
     },
     {
@@ -1540,8 +1565,8 @@
       "She's the biggest gossip in the building."
      ],
      "distractors": [
-      "luka's",
-      "not"
+      "market",
+      "years"
      ]
     },
     {
@@ -1567,8 +1592,8 @@
       "It was a scandal!"
      ],
      "distractors": [
-      "flat",
-      "else"
+      "no",
+      "sara"
      ]
     },
     {
@@ -1699,8 +1724,8 @@
       "Can I confide in you?"
      ],
      "distractors": [
-      "how",
-      "promise"
+      "but",
+      "belgrade"
      ]
     },
     {
@@ -1726,8 +1751,8 @@
       "My best friend betrayed me."
      ],
      "distractors": [
-      "wedding",
-      "luka's"
+      "sara",
+      "already"
      ]
     },
     {
@@ -1753,8 +1778,8 @@
       "Does she have a lover?"
      ],
      "distractors": [
-      "break",
-      "who's"
+      "luka's",
+      "told"
      ]
     },
     {
@@ -1877,8 +1902,8 @@
       "The break-up was hard."
      ],
      "distractors": [
-      "go",
-      "everyone's"
+      "walk",
+      "together"
      ]
     },
     {
@@ -1904,8 +1929,8 @@
       "The divorce took a year."
      ],
      "distractors": [
-      "by",
-      "soon"
+      "three",
+      "don't"
      ]
     },
     {
@@ -2006,8 +2031,8 @@
       "He's married and has a son."
      ],
      "distractors": [
-      "you",
-      "photos"
+      "kalemegdan",
+      "already"
      ]
     },
     {
@@ -2033,7 +2058,7 @@
       "My uncle is still single."
      ],
      "distractors": [
-      "no",
+      "tara",
       "tara's"
      ]
     },
@@ -2194,16 +2219,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Jesi li čuo? Verili smo se!",
-     "translation": "Have you heard? We've got engaged!",
-     "options": [
-      "Čestitam, brate! Svaka čast!",
-      "Divna, ali malo tvrdoglava.",
-      "Čestitam, brate! Kakav baksuz!"
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Čestitam, brate! Svaka čast!",
+     "translation": "Congratulations, mate! Well done!",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -2256,9 +2275,9 @@
      "translation": "The ring's lovely!",
      "answer": "pick",
      "options": [
-      "Marko i Ana su vereni već nedelju dana.",
       "Prsten je lep!",
-      "Ona je trudna!"
+      "Sve što ti kažem ostaje među nama.",
+      "Vesna voli tračeve."
      ]
     },
     {
@@ -2277,9 +2296,9 @@
      "translation": "She broke up with him by text.",
      "answer": "pick",
      "options": [
-      "Navodno je ona fina i pametna.",
       "Raskinula je sa njim preko poruke.",
-      "Koliko košta prsten?"
+      "Ćutim kao grob.",
+      "Tara i Sara se zabavljaju već dugo."
      ]
     },
     {

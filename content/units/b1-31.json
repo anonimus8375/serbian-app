@@ -146,6 +146,14 @@
   "seriji": {
    "en": "series (location): u seriji = in the series"
   },
+  "dramu": {
+   "en": "drama (as object)",
+   "vocab": "drama"
+  },
+  "vikao": {
+   "en": "shouted (man)",
+   "vocab": "vikati"
+  },
   "emisija": {
    "en": "programme",
    "vocab": "emisija"
@@ -472,68 +480,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's Alberto's series about?",
-     "optionsLang": "en",
+     "question": "*Ko je glavni lik u seriji?*",
+     "optionsLang": "sr",
      "options": [
-      "A doctor in Italy, forty years ago",
-      "A football team from Niš that wins everything",
-      "A taxi driver in Belgrade, thirty years ago"
+      "Lekar",
+      "Taksista",
+      "Konobar"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Radnja se dešava u Beogradu, pre trideset godina. Glavni lik je jedan taksista.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Alberto stop Tara?",
-     "optionsLang": "en",
+     "question": "*Šta Tara ne sme da kaže?*",
+     "optionsLang": "sr",
      "options": [
-      "The film has already started",
-      "He doesn't want to know the ending",
-      "He's tired and wants to go to bed"
+      "Kakav je kraj",
+      "Ko je glavni lik",
+      "Kako se zove serija"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Nemoj da mi otkriješ kraj! Nisam još gledao poslednju epizodu.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What do they watch in the end?",
-     "optionsLang": "en",
+     "question": "*Šta gledaju na kraju?*",
+     "optionsLang": "sr",
      "options": [
-      "An old comedy",
-      "A drama",
-      "A documentary"
+      "Staru komediju",
+      "Srpsku seriju",
+      "Dramu"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Sara: *Hajde onda neku staru komediju. Ko to tamo peva?*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "sara",
-     "line": "O čemu se radi?",
-     "translation": "What's it about?",
-     "options": [
-      "Radnja se dešava juče.",
-      "Mislim da su to makaze.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's set in Belgrade.",
+     "accepted": [
       "Radnja se dešava u Beogradu."
      ],
-     "correct": 2
+     "distractors": [
+      "pomognete",
+      "premalo"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Na kraju taksista…",
-     "translation": "At the end the taxi driver…",
-     "options": [
-      "Mislim da su to makaze.",
-      "Nemoj da mi otkriješ kraj!",
-      "Nemoj da mi otkrijem kraj!"
+     "type": "fill",
+     "text": "Nemoj da mi ___ kraj!",
+     "translation": "Don't give away the ending!",
+     "accepted": [
+      "otkriješ"
      ],
-     "correct": 1
+     "options": [
+      "otkriješ",
+      "otkrijem"
+     ]
     },
     {
      "id": "e7",
@@ -617,8 +628,8 @@
      "answer": "pick",
      "options": [
       "Film je o jednoj porodici na selu.",
-      "Dokle si stigao? Gledao sam pet epizoda.",
-      "Glumac koji ga igra je odličan."
+      "Film je bio dosadan, zaspao sam.",
+      "Režiser je iz Novog Sada."
      ]
     },
     {
@@ -641,8 +652,8 @@
       "The plot's lovely."
      ],
      "distractors": [
-      "understand",
-      "five"
+      "book",
+      "let's"
      ]
     },
     {
@@ -740,9 +751,9 @@
      "translation": "The director's from Novi Sad.",
      "answer": "pick",
      "options": [
-      "Vredi pogledati.",
-      "Ne volim drame, volim komedije.",
-      "Režiser je iz Novog Sada."
+      "Režiser je iz Novog Sada.",
+      "Gledam samo komedije.",
+      "Jesi li gledao Ko to tamo peva?"
      ]
     },
     {
@@ -765,8 +776,8 @@
       "She's the best actress in the film."
      ],
      "distractors": [
-      "airport",
-      "i've"
+      "director",
+      "serbian"
      ]
     },
     {
@@ -864,9 +875,9 @@
      "translation": "How far have you got?",
      "answer": "pick",
      "options": [
-      "Ta scena je bila smešna.",
-      "Dokle si stigao?",
-      "Šta da pogledamo?"
+      "Ko je glavni lik u seriji?",
+      "U seriji je taksista.",
+      "Dokle si stigao?"
      ]
     },
     {
@@ -889,8 +900,8 @@
       "I can't tell you anything."
      ],
      "distractors": [
-      "best",
-      "whole"
+      "plot's",
+      "a"
      ]
     },
     {
@@ -988,9 +999,9 @@
      "translation": "It's not up to much.",
      "answer": "pick",
      "options": [
-      "Nije nešto.",
-      "Ta scena je bila smešna.",
-      "Hajde da gledamo neku staru seriju."
+      "Moraš da pogledaš ovu seriju!",
+      "O čemu se radi?",
+      "Nije nešto."
      ]
     },
     {
@@ -1013,8 +1024,8 @@
       "The first season is the best."
      ],
      "distractors": [
-      "he's",
-      "lovely"
+      "shall",
+      "what's"
      ]
     },
     {
@@ -1112,9 +1123,9 @@
      "translation": "What shall we watch tonight?",
      "answer": "pick",
      "options": [
-      "Nemoj da mi otkriješ kraj!",
-      "Ona je najbolja glumica u filmu.",
-      "Šta da pogledamo večeras?"
+      "Šta da pogledamo večeras?",
+      "Radnja se dešava u Beogradu.",
+      "Nemoj da mi otkriješ kraj!"
      ]
     },
     {
@@ -1137,8 +1148,8 @@
       "If you like dramas, this is for you."
      ],
      "distractors": [
-      "serbian",
-      "only"
+      "films",
+      "and"
      ]
     },
     {
@@ -1236,8 +1247,8 @@
      "translation": "Without subtitles I don't understand everything.",
      "answer": "pick",
      "options": [
-      "Šta da pogledamo?",
-      "Jesi li gledao Ko to tamo peva?",
+      "Ko je režiser?",
+      "Ne volim drame, volim komedije.",
       "Bez titlova ne razumem sve."
      ]
     },
@@ -1261,8 +1272,8 @@
       "Nenad's watched that film a hundred times."
      ],
      "distractors": [
-      "there",
-      "travels"
+      "tamo",
+      "long"
      ]
     },
     {
@@ -1320,6 +1331,20 @@
        "season"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li je taj glumac poznat?",
+     "accepted": [
+      "Is that actor famous?"
+     ],
+     "distractors": [
+      "wedding",
+      "english"
+     ]
     }
    ]
   },
@@ -1337,9 +1362,9 @@
      "translation": "The character he plays is crazy.",
      "answer": "pick",
      "options": [
-      "Radnja je lepa.",
       "Lik koji igra je lud.",
-      "Ne sećam se radnje filma."
+      "Prva sezona je najbolja.",
+      "Gledam samo komedije."
      ]
     },
     {
@@ -1359,8 +1384,8 @@
      "answer": "pick",
      "options": [
       "Pogledali smo ceo film.",
-      "Volim filmove o porodici.",
-      "Čekam novu sezonu."
+      "Nemoj da mi otkriješ kraj.",
+      "Gledao sam jednu epizodu sinoć."
      ]
     },
     {
@@ -1379,9 +1404,9 @@
      "translation": "The taxi driver talked the whole way.",
      "answer": "pick",
      "options": [
-      "Ko je glavni lik u seriji?",
-      "Bio je poznat glumac.",
-      "Taksista je pričao ceo put."
+      "Taksista je pričao ceo put.",
+      "Radnja se dešava u Beogradu.",
+      "Pogledali smo film do kraja."
      ]
     },
     {
@@ -1401,8 +1426,8 @@
      "answer": "pick",
      "options": [
       "Volim drame i komedije.",
-      "Radnja je lepa.",
-      "To je najbolja komedija koju sam gledao."
+      "Uključi titlove, molim te.",
+      "Pitala je da li znam da popravim lift."
      ]
     },
     {
@@ -1422,8 +1447,8 @@
      "answer": "pick",
      "options": [
       "Pozvao sam majstora.",
-      "Nisam još gledao poslednju epizodu.",
-      "Dokle si stigao?"
+      "O čemu se radi?",
+      "Lik koji igra je lud."
      ]
     },
     {
@@ -1450,8 +1475,8 @@
      "translation": "We watched the film to the end.",
      "answer": "pick",
      "options": [
-      "Radnja se dešava u Beogradu.",
-      "Zaglavili su se u liftu.",
+      "U filmu je i Ana!",
+      "Ne volim drame, volim komedije.",
       "Pogledali smo film do kraja."
      ]
     },
@@ -1471,9 +1496,9 @@
      "translation": "He was a famous actor.",
      "answer": "pick",
      "options": [
-      "Bio je poznat glumac.",
-      "Pogledali smo film do kraja.",
-      "Radnja je lepa."
+      "Slažem se, stvarno jeste!",
+      "Šta da pogledamo?",
+      "Bio je poznat glumac."
      ]
     },
     {
@@ -1492,9 +1517,9 @@
      "translation": "The book's about a man who travels.",
      "answer": "pick",
      "options": [
-      "Nisam još gledao poslednju epizodu.",
-      "Knjiga je o čoveku koji putuje.",
-      "Ne sećam se radnje."
+      "Serija je o jednoj porodici.",
+      "Ta scena je bila odlična.",
+      "Knjiga je o čoveku koji putuje."
      ]
     },
     {
@@ -1513,9 +1538,9 @@
      "translation": "Before the wedding we've got a lot to do.",
      "answer": "pick",
      "options": [
+      "Ne volim drame, volim komedije.",
       "Pre svadbe imamo mnogo posla.",
-      "O čemu se radi?",
-      "Serija je o jednoj porodici."
+      "Gledao sam jednu epizodu sinoć."
      ]
     },
     {
@@ -1534,8 +1559,8 @@
      "translation": "How far have you got, which episode?",
      "answer": "pick",
      "options": [
-      "Ma nemoj!",
-      "Ima li titlova na engleskom?",
+      "Ova knjiga je bolja od filma.",
+      "Ta scena je bila odlična.",
       "Dokle si stigao, koja epizoda?"
      ]
     },
@@ -1564,8 +1589,8 @@
      "answer": "pick",
      "options": [
       "Ne sećam se radnje filma.",
-      "Nisam još gledao poslednju epizodu.",
-      "Glavni lik je jedan taksista."
+      "Hajde da gledamo neku staru seriju.",
+      "Glavni lik."
      ]
     },
     {
@@ -1584,9 +1609,9 @@
      "translation": "The main character travels to Italy.",
      "answer": "pick",
      "options": [
-      "Film je o jednoj porodici na selu.",
-      "Ne sećam se radnje.",
-      "Glavni lik putuje u Italiju."
+      "Glavni lik putuje u Italiju.",
+      "Ako voliš drame, ovo je za tebe.",
+      "Šta da pogledamo?"
      ]
     },
     {
@@ -1605,9 +1630,9 @@
      "translation": "The music in the film is lovely.",
      "answer": "pick",
      "options": [
-      "Gledam sa titlovima na srpskom.",
-      "Dokle si stigao, koja epizoda?",
-      "Muzika u filmu je divna."
+      "Slažem se, stvarno jeste!",
+      "Muzika u filmu je divna.",
+      "Knjiga je o čoveku koji putuje."
      ]
     },
     {
@@ -1626,9 +1651,9 @@
      "translation": "Tell me about the man from the film.",
      "answer": "pick",
      "options": [
-      "Nemoj da mi otkriješ kraj!",
       "Pričaj mi o čoveku iz filma.",
-      "Knjiga je o čoveku koji putuje."
+      "Ovo je bio najčudniji dan.",
+      "Režiser je iz Novog Sada."
      ]
     },
     {
@@ -1647,9 +1672,9 @@
      "translation": "Are there English subtitles?",
      "answer": "pick",
      "options": [
-      "Ko glumi u filmu?",
       "Ima li titlova na engleskom?",
-      "U seriji je taksista."
+      "Ovo je bio najčudniji dan.",
+      "Ta epizoda je bila najbolja."
      ]
     },
     {
@@ -1668,9 +1693,9 @@
      "translation": "In the series he's a taxi driver.",
      "answer": "pick",
      "options": [
-      "Režiser je iz Novog Sada.",
-      "U seriji je taksista.",
-      "Prva sezona je najbolja."
+      "Čekam novu sezonu.",
+      "Moraš da pogledaš ovu seriju!",
+      "U seriji je taksista."
      ]
     },
     {
@@ -1689,9 +1714,9 @@
      "translation": "Have you watched the series?",
      "answer": "pick",
      "options": [
+      "U filmu je i Ana!",
       "Jeste li pogledali seriju?",
-      "Glavni lik je jedan taksista.",
-      "Serija je o jednoj porodici."
+      "Gledam sa titlovima."
      ]
     },
     {
@@ -1710,9 +1735,9 @@
      "translation": "Who's the main character in the series?",
      "answer": "pick",
      "options": [
+      "Glavni lik je policajac.",
       "Ko je glavni lik u seriji?",
-      "Ova knjiga je bolja od filma.",
-      "Uključi titlove, molim te."
+      "O čemu se radi?"
      ]
     }
    ]
@@ -1764,8 +1789,8 @@
       "What's your favourite programme?"
      ],
      "distractors": [
-      "series",
-      "asked"
+      "last",
+      "shall"
      ]
     },
     {
@@ -1791,8 +1816,8 @@
       "I like the new presenter."
      ],
      "distractors": [
-      "do",
-      "too"
+      "director's",
+      "before"
      ]
     },
     {
@@ -1818,8 +1843,8 @@
       "I don't watch reality shows."
      ],
      "distractors": [
-      "anything",
-      "recommend"
+      "film's",
+      "love"
      ]
     },
     {
@@ -1950,8 +1975,8 @@
       "What genre do you like?"
      ],
      "distractors": [
-      "who's",
-      "episodes"
+      "documentary",
+      "hundred"
      ]
     },
     {
@@ -1977,8 +2002,8 @@
       "I don't dare watch a horror film."
      ],
      "distractors": [
-      "lot",
-      "subtitles"
+      "in",
+      "not"
      ]
     },
     {
@@ -2004,8 +2029,8 @@
       "I love science fiction."
      ],
      "distractors": [
-      "recommend",
-      "sad"
+      "something",
+      "in"
      ]
     },
     {
@@ -2136,8 +2161,8 @@
       "Careful, they're filming us!"
      ],
      "distractors": [
-      "hundred",
-      "plot's"
+      "worth",
+      "excellent"
      ]
     },
     {
@@ -2163,8 +2188,8 @@
       "The screenplay is excellent."
      ],
      "distractors": [
-      "like",
-      "one"
+      "i'm",
+      "about"
      ]
     },
     {
@@ -2190,8 +2215,8 @@
       "The premiere is tomorrow evening."
      ],
      "distractors": [
-      "than",
-      "repairman"
+      "end",
+      "very"
      ]
     },
     {
@@ -2322,8 +2347,8 @@
       "Reading relaxes me."
      ],
      "distractors": [
-      "i'm",
-      "taxi"
+      "much",
+      "better"
      ]
     },
     {
@@ -2349,8 +2374,8 @@
       "What page are you on?"
      ],
      "distractors": [
-      "asked",
-      "not"
+      "day",
+      "book"
      ]
     },
     {
@@ -2376,8 +2401,8 @@
       "This book is a bestseller."
      ],
      "distractors": [
-      "out",
-      "comedies"
+      "fell",
+      "from"
      ]
     },
     {
@@ -2500,8 +2525,8 @@
       "The heroine is from Belgrade."
      ],
      "distractors": [
-      "i",
-      "no"
+      "scene",
+      "main"
      ]
     },
     {
@@ -2527,8 +2552,8 @@
       "Who's the narrator?"
      ],
      "distractors": [
-      "family",
-      "that's"
+      "asleep",
+      "out"
      ]
     },
     {
@@ -2688,16 +2713,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Da li ti se sviđa serija?",
-     "translation": "Do you like the series?",
-     "options": [
-      "Odlična si, vredi pogledati.",
-      "Odličan, vredi pogledati.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's excellent, it's worth watching.",
+     "accepted": [
       "Odlična je, vredi pogledati."
      ],
-     "correct": 2
+     "distractors": [
+      "sedim",
+      "vikali"
+     ]
     },
     {
      "id": "e3",
@@ -2750,9 +2775,9 @@
      "translation": "This actor is very famous.",
      "answer": "pick",
      "options": [
-      "Vredi pogledati.",
+      "Una je vikala na mene.",
       "Ovaj glumac je jako poznat.",
-      "Volim drame i komedije."
+      "Film je o jednoj porodici na selu."
      ]
     },
     {
@@ -2772,8 +2797,8 @@
      "answer": "pick",
      "options": [
       "Ne volim drame, volim komedije.",
-      "Una je vikala na mene.",
-      "Ona glumi u jednoj seriji."
+      "U seriji je taksista.",
+      "O čemu se radi?"
      ]
     },
     {
@@ -2872,95 +2897,93 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Who got stuck in the lift?",
-    "optionsLang": "en",
+    "question": "*Ko se zaglavio u liftu?*",
+    "optionsLang": "sr",
     "options": [
-     "Vesna and Miloš",
-     "Una",
-     "Alberto and Luka"
+     "Vesna i Miloš",
+     "Alberto i Luka",
+     "Una i Tara"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Alberto: *Da. Ona i Miloš su se zaglavili u liftu! Vesna je vikala, a Miloš je pevao.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What was Miloš doing in the lift?",
-    "optionsLang": "en",
+    "question": "*Šta je Miloš radio u liftu?*",
+    "optionsLang": "sr",
     "options": [
-     "Sleeping",
-     "Singing",
-     "Shouting"
+     "Spavao je",
+     "Vikao je",
+     "Pevao je"
     ],
-    "correct": 1
+    "correct": 2,
+    "note": "Alberto: *Da. Ona i Miloš su se zaglavili u liftu! Vesna je vikala, a Miloš je pevao.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "Why did Luka come?",
-    "optionsLang": "en",
+    "question": "*Zašto je Luka došao?*",
+    "optionsLang": "sr",
     "options": [
-     "To see Vesna and eat her famous sarma",
-     "To see Marko and Ana before the wedding",
-     "To look for work before the summer"
+     "Da vidi Marka i Anu",
+     "Da traži posao",
+     "Da kupi stan"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Alberto: *Iznenađenje! Kaže da je hteo da vidi Marka i Anu pre svadbe.*"
    },
    {
     "id": "e5",
     "reviewed": true,
     "type": "choice",
-    "question": "Where's Luka now?",
-    "optionsLang": "en",
+    "question": "*Gde je Luka sad?*",
+    "optionsLang": "sr",
     "options": [
-     "At Vesna's, eating sarma",
-     "At the airport, waiting",
-     "In the lift, it's stuck"
+     "Na aerodromu",
+     "Kod Vesne",
+     "U liftu"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Alberto: *Kod Vesne. Jede sarmu i priča joj sve o meni.*"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Šta se desilo?",
-    "translation": "What happened?",
-    "options": [
-     "Kod Vesne. Jede sarmu i priča joj sve o meni.",
-     "Vesna i Miloš si se zaglavili u liftu!",
-     "Vesna i Miloš su se zaglavili u liftu!"
-    ],
-    "correct": 2
+    "type": "listen",
+    "text": "Vesna i Miloš su se zaglavili u liftu!",
+    "translation": "Vesna and Miloš got stuck in the lift!",
+    "answer": "type"
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Gde je Luka sad?",
-    "translation": "Where's Luka now?",
-    "options": [
-     "Kod Vesna, jede sarmu.",
-     "Da. Ona i Miloš su se zaglavili u liftu! Vesna je vikala, a Miloš je pevao.",
-     "Kod Vesne, jede sarmu."
+    "type": "fill",
+    "text": "Kod ___, jede sarmu.",
+    "translation": "At Vesna's, he's eating sarma.",
+    "accepted": [
+     "Vesne"
     ],
-    "correct": 2
+    "options": [
+     "Vesne",
+     "Vesna"
+    ]
    },
    {
     "id": "e8",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Ovo je najčudniji dan!",
-    "translation": "This is the strangest day!",
-    "options": [
-     "Kod Vesne, jede sarmu.",
-     "Najčudniji si!",
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "I agree, it really is!",
+    "accepted": [
      "Slažem se, stvarno jeste!"
     ],
-    "correct": 2
+    "distractors": [
+     "kolača",
+     "evra"
+    ]
    },
    {
     "id": "e9",
@@ -3004,9 +3027,9 @@
     "translation": "He says he's at the airport.",
     "answer": "pick",
     "options": [
-     "O čemu se radi?",
-     "Ko glumi u filmu?",
-     "Kaže da je na aerodromu."
+     "Kaže da je na aerodromu.",
+     "Ako voliš drame, ovo je za tebe.",
+     "Gledam samo komedije."
     ]
    },
    {

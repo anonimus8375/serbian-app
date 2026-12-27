@@ -99,10 +99,10 @@ you: Tačno. I od tada smo zajedno. = Right. And we've been together since then.
 nenad: A stan? = And the flat?
 una: Preselili smo se nedavno, pre mesec dana. = We moved recently, a month ago.
 
-qe: When did Alberto come to Belgrade? -> Two years ago | Three years ago | A month ago
-qe: When did they move into the flat? -> A month ago | Two years ago | A week ago
-say nenad: Gde si rođen? = Where were you born? -> Rođen sam u Italiji. | Rođena sam u Italiji. | Rođen si u Italiji.
-say nenad: Kad si došao u Beograd? = When did you come to Belgrade? -> Pre dve godine. | Dve godine pre. | Pre dve godina.
+qs: Kad je Alberto došao u Beograd? -> Pre dve godine | Pre tri godine | Pre mesec dana @6
+qs: Kad su se Una i Alberto preselili? -> Pre mesec dana | Pre dve godine | Pre tri godine @11
+fill: ___ sam u Italiji. = I was born in Italy. (Alberto speaking) -> Rođen | Rođena
+fill: Pre dve ___. = Two years ago. -> godine | godina
 q: “Two days ago”: -> pre dva dana | dva dana pre | pre dve dana
 match: pre dve godine = two years ago; davno = a long time ago; nedavno = recently; od tada = since then; rođen = born (m)
 
@@ -186,7 +186,7 @@ roleplay: Your turn: tell Nenad your story
 + Da, počeo sam pre godinu dana. -> end
 - Da, učiš. :: About yourself: *učim*.
 
-say lidija: Kad ste se preselili? = When did you move? -> Nedavno, pre mesec dana. | Davno, pre mesec dana. | Preselio je.
+s listen: Nedavno, pre mesec dana. = Recently, a month ago.
 s type: Završio sam fakultet u Italiji. = I finished university in Italy.
 s tiles: Odrastao sam na moru. = I grew up by the sea.
 s listen: Pre tri godine nisam znao srpski. = Three years ago I didn't know Serbian.

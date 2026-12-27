@@ -260,55 +260,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto need?",
-     "optionsLang": "en",
+     "question": "*Šta treba Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "Bread",
-      "Help",
-      "A rest"
+      "Hleb",
+      "Odmor",
+      "Pomoć"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Hoću da spavam! Treba mi odmor.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What do they need to buy?",
-     "optionsLang": "en",
+     "question": "*Šta još treba Uni i Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "Beer and wine",
-      "Nothing at all",
-      "Bread and milk"
+      "Pivo i vino",
+      "Hleb i mleko",
+      "Ništa"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Una: *Ali prvo treba da kupimo hleb i mleko.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta hoćeš da radimo večeras?",
-     "translation": "What do you want to do tonight?",
-     "options": [
-      "Hoću spavam.",
-      "Hoćeš da spavaš.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I want to sleep.",
+     "accepted": [
       "Hoću da spavam."
      ],
-     "correct": 2
+     "distractors": [
+      "govorim",
+      "knjigu"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hoćeš da gledamo film?",
-     "translation": "Do you want to watch a film?",
-     "options": [
-      "Danas je četvrtak.",
-      "Svejedno mi.",
-      "Može. Svejedno mi je koji."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Može. Svejedno mi je koji.",
+     "translation": "Sure. I don't mind which.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -390,8 +386,8 @@
      "answer": "pick",
      "options": [
       "Hoću da jedem nešto.",
-      "Treba mi novi telefon.",
-      "Ne treba da kasniš."
+      "Treba mi kafa!",
+      "Kako hoćeš, ljubavi."
      ]
     },
     {
@@ -429,8 +425,8 @@
       "Una wants to watch a film."
      ],
      "distractors": [
-      "i'm",
-      "happy"
+      "happy",
+      "would"
      ]
     },
     {
@@ -513,9 +509,9 @@
      "translation": "Ana wants to go to Italy.",
      "answer": "pick",
      "options": [
-      "Ana želi da ide u Italiju.",
-      "Neću kafu, hvala.",
-      "Treba da kupimo mleko."
+      "Svejedno mi je.",
+      "Prvo kafa, posle posao.",
+      "Ana želi da ide u Italiju."
      ]
     },
     {
@@ -538,8 +534,8 @@
       "I want to try sarma."
      ],
      "distractors": [
-      "buy",
-      "we"
+      "coffee",
+      "rest"
      ]
     },
     {
@@ -628,8 +624,8 @@
      "answer": "pick",
      "options": [
       "Danas neću da radim ništa.",
-      "Treba ti nešto?",
-      "Želim da naučim srpski."
+      "Svejedno mi je, stvarno.",
+      "Treba ti nešto?"
      ]
     },
     {
@@ -666,7 +662,7 @@
       "I need a coffee!"
      ],
      "distractors": [
-      "kajmak",
+      "italy",
       "for"
      ]
     },
@@ -765,9 +761,9 @@
      "translation": "I need to work.",
      "answer": "pick",
      "options": [
-      "Treba mi tvoja pomoć.",
-      "Danas neću da radim ništa.",
-      "Treba da radim."
+      "Treba mi pomoć.",
+      "Treba da radim.",
+      "Ne treba da kasniš."
      ]
     },
     {
@@ -790,8 +786,8 @@
       "We need to go, it's late."
      ],
      "distractors": [
-      "be",
-      "ana"
+      "fast",
+      "the"
      ]
     },
     {
@@ -875,8 +871,8 @@
      "translation": "Tea, rather.",
      "answer": "pick",
      "options": [
+      "Nije mi svejedno!",
       "Radije čaj.",
-      "Želim ti srećan rođendan!",
       "Treba da idemo, kasno je."
      ]
     },
@@ -914,8 +910,8 @@
       "Una doesn't want to cook today."
      ],
      "distractors": [
-      "go",
-      "learn"
+      "sarma",
+      "serbian"
      ]
     },
     {
@@ -1012,9 +1008,9 @@
      "translation": "I really don't mind.",
      "answer": "pick",
      "options": [
-      "Treba ti nešto?",
-      "Bioskop ili kafić? Svejedno mi je.",
-      "Svejedno mi je, stvarno."
+      "Svejedno mi je, stvarno.",
+      "Ništa mi ne treba.",
+      "Hoću da spavam."
      ]
     },
     {
@@ -1037,8 +1033,8 @@
       "Cinema or café? I don't mind."
      ],
      "distractors": [
-      "go",
-      "try"
+      "you",
+      "tara"
      ]
     },
     {
@@ -1183,16 +1179,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Šta želiš za rođendan?",
-     "translation": "What do you want for your birthday?",
-     "options": [
-      "Sad je šest i petnaest.",
-      "Ništa mi ne treba!",
-      "Ništa ti ne treba!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't need anything!",
+     "accepted": [
+      "Ništa mi ne treba!"
      ],
-     "correct": 1
+     "distractors": [
+      "ima",
+      "stvarno"
+     ]
     },
     {
      "id": "e3",
@@ -1244,9 +1240,9 @@
      "translation": "Do you want to try burek?",
      "answer": "pick",
      "options": [
-      "Treba da kupimo mleko.",
       "Hoćeš da probaš burek?",
-      "Svejedno mi je, kako hoćeš."
+      "Treba da radim.",
+      "Treba ti odmor."
      ]
     },
     {
@@ -1299,8 +1295,8 @@
       "Do you want to try?"
      ],
      "distractors": [
-      "birthday",
-      "darling"
+      "buy",
+      "need"
      ]
     },
     {
@@ -1311,9 +1307,9 @@
      "translation": "She doesn't want coffee.",
      "answer": "pick",
      "options": [
-      "Neće kafu.",
       "Hoćeš da probaš?",
-      "Danas neću da radim ništa."
+      "Neće kafu.",
+      "Treba da kupimo kafu."
      ]
     }
    ]

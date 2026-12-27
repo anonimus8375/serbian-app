@@ -53,6 +53,10 @@ ispite = exams (as object): sve ispite
 savetima = advice (plural, locative): hvala na savetima
 ostajem = I'm staying [v impf ostajati]
 
+## forms
+uzela ~ uzeti = took (woman)
+plakao ~ plakati = cried (man); would cry
+
 ## english
 advice = savet / saveta / savetu
 you should = trebalo bi da / ne bi trebalo da
@@ -99,11 +103,11 @@ tara: U pravu si. Ali tata je studirao istoriju… biće ljut. = You're right. B
 you: Poslušaj me: pokušaj ponovo. Nemoj da odustaneš. = Take my advice: try again. Don't give up.
 tara: Hvala na savetu, brate. = Thanks for the advice, bro.
 
-qe: What's Tara's problem? -> She failed an exam again | She lost her car | She broke up with someone
-qe: What does Alberto advise first? -> Talk to the professor | Give up the exam for now | Say nothing to anyone
-qe: Why is Tara worried about Nenad? -> Nenad studied history | Nenad is a professor | Nenad needs the car
-say tara: Šta da radim? = What shall I do? -> Na tvom mestu, ja bih razgovarao sa profesorom. | Na tvom mestu, ja sam razgovarao sa profesorom. | Da bih razgovarao sa Uninim roditeljima.
-say tara: Hoću da odustanem. = I want to give up. -> Nemoj da odustaneš, pokušaj ponovo! | Nemoj, odustani! | Stari prijatelji sa fakulteta.
+qs: Šta se desilo Tari? -> Pala je na ispitu | Izgubila je auto | Dobila je otkaz @1
+qs: Sa kim bi Alberto razgovarao? -> Sa profesorom | Sa Vesnom | Sa babom @6
+qs: Zašto će tata biti ljut? -> I on je studirao istoriju | Tara mu je uzela auto | Alberto mu je sve rekao @9
+s tiles: Na tvom mestu, ja bih razgovarao sa profesorom. = If I were you, I'd talk to the professor.
+s tiles: Nemoj da odustaneš, pokušaj ponovo! = Don't give up, try again!
 fill: ___ bi da razgovaraš sa njim. = You should talk to him. -> Trebalo | Treba | Sam
 match: savet = advice; ispit = exam; rešenje = solution; odustani = give up; pokušaj = try
 
@@ -199,7 +203,7 @@ roleplay: Your turn: give Tara advice
 + Nema na čemu. Biće sve u redu. -> end
 - Hvala na savetu. :: She's thanking you: *Nema na čemu!*
 
-say vesna: Šta da kuvam za ćerku? = What shall I cook for my daughter? -> Sarmu, naravno! | Sarmu, juče! | Ustajem u sedam.
+s listen: Sarmu, naravno! = Sarma, of course!
 s type: Trebalo bi da odemo. = We ought to go.
 s tiles: Bolje da sačekaš. = You'd better wait.
 s listen: Imaš dve opcije: da ostaneš ili da odeš. = You've got two options: stay or go.
@@ -275,6 +279,7 @@ s listen: Pasta je na stolu! = The pasta's on the table!
 s pick: Položio sam sve ispite! = I've passed all my exams!
 s listen: Ima ispite sledeće nedelje. = He's got exams next week.
 s pick: Imaš samo jednu opciju. = You've only got one option.
+s listen: Hoću da odustanem. = I want to give up.
 
 ## extra Hard to decide
 dilema = dilemma [n f] | Imam veliku dilemu. = I have a big dilemma. | dilemu = dilemma (as object)
@@ -306,12 +311,12 @@ you: Dobro, mnogo. A tebi? = OK, a lot. And you?
 una: Meni bi nedostajalo sve. Znaš šta? Dobro nam je ovde. = I'd miss everything. You know what? We're fine here.
 you: Slažem se. Bar za sada. = I agree. For now, at least.
 
-qe: Who would cry every day? -> Una's mum | Vesna, the neighbour | Duda, in the village
-qe: What would Alberto miss? -> Granny Duda and her rakija, and Vesna | The traffic, the noise and his boss | Nothing at all, except the football
-qe: What do they decide? -> They're happy in Belgrade, for now | They'll move to Italy in the autumn | They'll ask Lidija what she thinks
-say una: Šta bi bilo kad bismo živeli u Italiji? = What would happen if we lived in Italy? -> Ti bi učila italijanski! | Ti si učila italijanski! | Slažem se. Bar za sada.
-say una: Šta bi ti nedostajalo? = What would you miss? -> Nedostajala bi mi baba Duda. | Nedostajao bi mi baba Duda. | Svaki dan bi zvala.
-say una: Dobro nam je ovde. = We're fine here. -> Slažem se. Bar za sada. | Dobro nam je juče. | Nedostajala bi mi baba Duda, i njena rakija. I Vesna, malo.
+qs: Ko bi plakao svaki dan? -> Unina mama | Vesna | Baba Duda @3
+qs: Šta bi Albertu nedostajalo? -> Baba Duda i njena rakija | Gužva | Samo fudbal @8
+qs: Pa gde je bolje? -> Dobro im je u Beogradu | Bolje je u Italiji | Svejedno im je @11
+s tiles: Ti bi učila italijanski! = You'd be learning Italian! (to a woman)
+fill: ___ bi mi baba Duda. = I'd miss granny Duda. -> Nedostajala | Nedostajao
+s tiles: Slažem se. Bar za sada. = I agree. For now, at least.
 aspect: Svaki dan bi ___. = She'd ring every day. -> *zvala | pozvala :: Every day, repeated: *zvala*.
 s listen: Kad bismo živeli u Italiji, jeli bismo picu. = If we lived in Italy, we'd eat pizza.
 s pick: Mama bi plakala svaki dan. = Mum would cry every day.

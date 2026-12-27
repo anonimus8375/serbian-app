@@ -85,12 +85,18 @@ describe('sessions', () => {
   it('mixes exercises from finished lessons into a new lesson, due words first', () => {
     let p = finishLesson(emptyProgress(D), { lessonId: 'a1-01-l1', xp: 10, accuracy: 50, items: [{ id: wordItem('zdravo'), how: 'missed' }] }, D);
     p = finishLesson(p, { lessonId: 'a1-01-l2', xp: 10, accuracy: 100, items: [{ id: wordItem('laku noć'), how: 'recognised' }] }, D);
-    const s = lessonSession(course, unit2, unit2.lessons[0], p, D, seeded(5));
+    // Only sentences and gaps come back, so the lesson done needs one with the word due.
+    const heard = { id: 'e3', type: 'listen', reviewed: false, text: 'Zdravo! Ćao!', translation: 'Hi! Bye!', answer: 'type' } as Exercise;
+    const [first, last] = unit1.lessons;
+    const longer = buildCourse([unit2, { ...unit1, lessons: [{ ...first, exercises: [...first.exercises, heard] }, last] }], [{ id: 'ana', name: 'Ana', gender: 'f', color: 'purple' }]);
+    const s = lessonSession(longer, unit2, unit2.lessons[0], p, D, seeded(5));
     const recycled = s.steps.filter((x) => x.recycled);
     expect(recycled.length).toBeGreaterThan(0);
     expect(recycled.flatMap((r) => r.targets)).toContain('w:zdravo'); // the due one is among them
     expect(recycled.every((r) => r.lessonId !== 'a1-02-l1')).toBe(true);
     expect(s.steps.filter((x) => !x.recycled).map((x) => x.ex.id)).toEqual(['e1', 'e2']);
+    // Never another dialogue: a session has its own at most.
+    expect(recycled.map((r) => r.ex.type)).not.toContain('dialogue');
     expect(new Set(s.steps.map((x) => x.key)).size).toBe(s.steps.length);
   });
 

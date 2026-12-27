@@ -90,11 +90,11 @@ direktorka: Neto, naravno. Prva tri meseca su probni rad. = Net, of course. The 
 you: U redu. Kada mogu da počnem? = All right. When can I start?
 direktorka: Polako! Javićemo Vam se do petka. = Steady on! We'll be in touch by Friday.
 
-qe: Why is Alberto a good candidate? -> He speaks four languages | He lives close to the office | He doesn't ask for much money
-qe: What does he say his weakness is? -> Serbian cases | Being late | Teamwork
-qe: How long is the trial period? -> Three months | Nine months | A week
-say direktorka: Zašto želite da radite kod nas? = Why do you want to work here? -> Zato što radite i u Italiji. | Zato što radim i u Italija. | Dvadeset evra po osobi.
-say direktorka: Imate li iskustva? = Have you got any experience? -> Imam devet godina iskustva. | Imam devet godine iskustvo. | Dva i po sata.
+qs: Koliko jezika govori Alberto? -> Četiri | Tri | Dva @4
+qs: Koja je Albertova slabost? -> Padeži | Rad u timu | Uvek kasni @8
+qs: Koliko traje probni rad? -> Tri meseca | Godinu dana | Nedelju dana @11
+s tiles: Zato što radite i u Italiji. = Because you work in Italy too.
+s type: Imam devet godina iskustva. = I have nine years of experience.
 fill: Najjača strana mi ___ rad u timu. = My strongest point is teamwork. -> je | su | sam
 grammar: interview
 match: veštine = skills; slabost = weakness; radno mesto = position; probni rad = trial period; odgovornost = responsibility
@@ -208,6 +208,8 @@ s listen: Padeži mi nisu jaka strana, ali radim na tome. = Cases aren't my stro
 s pick: Nije još spremno, radim na tome. = It's not ready yet, I'm working on it.
 s listen: Radim ovde samo tri meseca. = I've only been working here for three months.
 s tiles: Imate li pitanja za nas? = Do you have any questions for us?
+s tiles-en: Gde je Vaša biografija? = Where is your CV?
+s tiles-en: Ana piše svoju biografiju. = Ana is writing her CV.
 
 ## extra The job interview
 konkurs = job opening, competition [n m] | Konkurs je otvoren do petka. = The job opening is open until Friday. | otvoren ~ otvoriti = open (masculine); petka ~ petak = Friday (genitive)

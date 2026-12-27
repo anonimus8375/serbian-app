@@ -127,6 +127,14 @@
    "en": "chance, opportunity",
    "vocab": "prilika"
   },
+  "kakvu": {
+   "en": "what kind of (object, feminine)",
+   "vocab": "kakav"
+  },
+  "kuću": {
+   "en": "house (as object)",
+   "vocab": "kuca"
+  },
   "poreklo": {
    "en": "origin, background",
    "vocab": "poreklo"
@@ -418,55 +426,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Alberto study?",
-     "optionsLang": "en",
+     "question": "*Šta je Alberto studirao?*",
+     "optionsLang": "sr",
      "options": [
-      "Economics",
-      "History",
-      "Medicine"
+      "Ekonomiju",
+      "Istoriju",
+      "Srpski"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Studirao sam ekonomiju. Diplomirao sam sa dvadeset tri godine.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What did he do a year after meeting Una?",
-     "optionsLang": "en",
+     "question": "*Kakvu je odluku Alberto doneo?*",
+     "optionsLang": "sr",
      "options": [
-      "He quit and moved to Belgrade",
-      "He finished university in Italy",
-      "He got married in Belgrade"
+      "Dao je otkaz i preselio se",
+      "Kupio je kuću na moru",
+      "Vratio se na fakultet"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Upoznao sam Unu i posle godinu dana sam doneo odluku: dao sam otkaz i preselio sam se ovde.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Šta si studirao?",
-     "translation": "What did you study?",
-     "options": [
-      "Studiram ekonomiju sutra.",
-      "Studirao sam ekonomiju.",
-      "Sutra ujutru, ako može."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I studied economics.",
+     "accepted": [
+      "Studirao sam ekonomiju."
      ],
-     "correct": 1
+     "distractors": [
+      "doneti",
+      "ostale"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Nije ti žao?",
-     "translation": "Don't you regret it?",
-     "options": [
-      "Nije, to je bila najbolja odluka!",
-      "Mali i miran, blizu mora.",
-      "Nije, to je bio najbolji odluka!"
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Nije, to je bila najbolja odluka!",
+     "translation": "No, that was the best decision!",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -497,9 +501,9 @@
      "translation": "He always used to bring me flowers.",
      "answer": "pick",
      "options": [
-      "Bilo je to dobro iskustvo.",
       "Uvek mi je donosio cveće.",
-      "Nemam iskustva, ali učim brzo."
+      "Tara je sad na fakultetu.",
+      "Radio sam sedam godina u Italiji."
      ]
     },
     {
@@ -568,9 +572,9 @@
      "translation": "I was born and grew up by the sea.",
      "answer": "pick",
      "options": [
-      "Zaposlio sam se posle fakulteta.",
-      "Pričaj mi o sebi.",
-      "Rođen sam i odrastao na moru."
+      "Radim u jednoj firmi u centru.",
+      "Rođen sam i odrastao na moru.",
+      "Kad se udala, Lidija je imala dvadeset pet godina."
      ]
     },
     {
@@ -593,8 +597,8 @@
       "I was born in a small town."
      ],
      "distractors": [
-      "dad",
-      "later"
+      "hard",
+      "opportunity"
      ]
     },
     {
@@ -692,8 +696,8 @@
      "answer": "pick",
      "options": [
       "Koji smer si studirao?",
-      "Studirao sam ekonomiju.",
-      "Nenad je studirao istoriju."
+      "Dao sam otkaz u petak.",
+      "Vesnina ćerka se udala."
      ]
     },
     {
@@ -730,8 +734,8 @@
       "At university I had lots of friends."
      ],
      "distractors": [
-      "don't",
-      "yourself"
+      "did",
+      "two"
      ]
     },
     {
@@ -814,9 +818,9 @@
      "translation": "It was good experience.",
      "answer": "pick",
      "options": [
-      "Sutradan sam je pozvao na kafu.",
-      "Preselio sam se u Beograd pre dve godine.",
-      "Bilo je to dobro iskustvo."
+      "Bilo je to dobro iskustvo.",
+      "Prilika je prilika!",
+      "Doneo sam odluku."
      ]
     },
     {
@@ -839,8 +843,8 @@
       "When I was young, I worked as a waiter in a kafana."
      ],
      "distractors": [
-      "brave",
-      "and"
+      "sleep",
+      "nenad"
      ]
     },
     {
@@ -938,9 +942,9 @@
      "translation": "A year later I moved.",
      "answer": "pick",
      "options": [
-      "Baba je popila čaj i otišla da spava.",
       "Posle godinu dana sam se preselio.",
-      "Nisam se još oženio."
+      "Dao sam otkaz u petak.",
+      "Prilika je prilika!"
      ]
     },
     {
@@ -963,8 +967,8 @@
       "The next day I started looking for a flat."
      ],
      "distractors": [
-      "changed",
-      "years"
+      "july",
+      "town"
      ]
     },
     {
@@ -1062,9 +1066,9 @@
      "translation": "It was a big decision.",
      "answer": "pick",
      "options": [
-      "Baba je popila čaj i otišla da spava.",
+      "Ko je popio moj sok? Una ga je popila!",
       "To je bila velika odluka.",
-      "Bilo je to dobro iskustvo."
+      "Doneo sam odluku."
      ]
     },
     {
@@ -1101,8 +1105,8 @@
       "It's brave to quit your job."
      ],
      "distractors": [
-      "years",
-      "tara"
+      "sea",
+      "i've"
      ]
     },
     {
@@ -1186,9 +1190,9 @@
      "translation": "It was the best decision of my life.",
      "answer": "pick",
      "options": [
-      "Tara je rođena u Beogradu i tu je odrasla.",
+      "Dao sam otkaz i preselio sam se.",
       "To je bila najbolja odluka u životu.",
-      "Dao sam otkaz."
+      "Bilo mi je teško, ali na kraju sam uspeo."
      ]
     },
     {
@@ -1211,8 +1215,8 @@
       "I've never regretted it."
      ],
      "distractors": [
-      "story",
-      "met"
+      "have",
+      "last"
      ]
     },
     {
@@ -1287,9 +1291,9 @@
      "translation": "Vesna's daughter got married.",
      "answer": "pick",
      "options": [
-      "Tata je svako jutro donosio hleb.",
       "Vesnina ćerka se udala.",
-      "Diplomirao sam ekonomiju."
+      "Studirao sam ekonomiju.",
+      "Tara je rođena u Beogradu i tu je odrasla."
      ]
     },
     {
@@ -1308,9 +1312,9 @@
      "translation": "The next day she came again.",
      "answer": "pick",
      "options": [
-      "Bilo je hrabro, ali nije mi žao.",
-      "Doneo sam vino za večeru.",
-      "Sutradan je opet došla."
+      "Sutradan je opet došla.",
+      "Kad sam bio mlad, radio sam kao konobar u kafani.",
+      "Stefan je dobio priliku u novoj firmi."
      ]
     },
     {
@@ -1329,9 +1333,9 @@
      "translation": "This is my first experience in Serbia.",
      "answer": "pick",
      "options": [
+      "Ništa se nije promenilo.",
       "Ovo mi je prvo iskustvo u Srbiji.",
-      "Sve se promenilo.",
-      "Kad je diplomirao, Marko se zaposlio u jednoj firmi."
+      "Pričaj mi o sebi."
      ]
     },
     {
@@ -1351,8 +1355,8 @@
      "answer": "pick",
      "options": [
       "Doneo sam vino za večeru.",
-      "Divna priča!",
-      "Sad radim u jednoj firmi u centru."
+      "Dao sam otkaz i preselio sam se.",
+      "Vesnina ćerka se udala."
      ]
     },
     {
@@ -1371,9 +1375,9 @@
      "translation": "What course is Tara studying?",
      "answer": "pick",
      "options": [
-      "Koji smer studira Tara?",
-      "Studirao sam ekonomiju.",
-      "Rođen sam u Italiji."
+      "Rođen sam i odrastao na moru.",
+      "Zaposlio sam se.",
+      "Koji smer studira Tara?"
      ]
     },
     {
@@ -1400,9 +1404,9 @@
      "translation": "Tell me about yourself.",
      "answer": "pick",
      "options": [
-      "Pričaj mi o sebi.",
-      "Studirao sam ekonomiju.",
-      "Dobio sam priliku da radim u Beogradu."
+      "Sutradan sam počeo da tražim stan.",
+      "To je dobra prilika.",
+      "Pričaj mi o sebi."
      ]
     },
     {
@@ -1421,9 +1425,9 @@
      "translation": "Tell me everything!",
      "answer": "pick",
      "options": [
+      "Hoću, pričajte!",
       "Pričajte mi sve!",
-      "Dao sam otkaz u petak.",
-      "Ovo je velika prilika za tebe."
+      "Ko je popio moj sok? Una ga je popila!"
      ]
     },
     {
@@ -1442,8 +1446,8 @@
      "translation": "Una is a lovely girl.",
      "answer": "pick",
      "options": [
-      "Tata je svako jutro donosio hleb.",
-      "Prilika je prilika!",
+      "Ovo mi je prvo iskustvo u Srbiji.",
+      "Studirao sam ekonomiju.",
       "Una je divna devojka."
      ]
     },
@@ -1463,9 +1467,9 @@
      "translation": "I work at a company in the centre.",
      "answer": "pick",
      "options": [
-      "Koji smer studira Tara?",
-      "Lidija i Nenad su se venčali pre trideset godina.",
-      "Radim u jednoj firmi u centru."
+      "Radim u jednoj firmi u centru.",
+      "Nisam se još oženio.",
+      "Na kraju sam se preselio."
      ]
     },
     {
@@ -1484,9 +1488,9 @@
      "translation": "Who drank my juice? Una drank it!",
      "answer": "pick",
      "options": [
-      "Ko je popio moj sok? Una ga je popila!",
-      "Tata je svako jutro donosio hleb.",
-      "Koji smer studira Tara?"
+      "Ovo je velika prilika za tebe.",
+      "Dao sam otkaz u petak.",
+      "Ko je popio moj sok? Una ga je popila!"
      ]
     },
     {
@@ -1513,9 +1517,9 @@
      "translation": "Everything changed.",
      "answer": "pick",
      "options": [
+      "Una je popila dve kafe.",
       "Sve se promenilo.",
-      "Divna priča!",
-      "Doneo sam odluku."
+      "Pričajte mi sve!"
      ]
     },
     {
@@ -1534,9 +1538,9 @@
      "translation": "Yesterday we went for a walk around town.",
      "answer": "pick",
      "options": [
-      "Vesnina ćerka se udala.",
-      "Sve se promenilo.",
-      "Juče smo prošetali po gradu."
+      "Ovo mi je prvo iskustvo u Srbiji.",
+      "Juče smo prošetali po gradu.",
+      "Moj drug se oženio prošle godine."
      ]
     },
     {
@@ -1555,9 +1559,9 @@
      "translation": "After lunch we went for a little walk.",
      "answer": "pick",
      "options": [
+      "Diplomirao sam sa dvadeset tri godine.",
       "Posle ručka smo malo prošetali.",
-      "Lidija i Nenad su se venčali pre trideset godina.",
-      "Na fakultetu sam imao mnogo prijatelja."
+      "Kad se oženio, Nenad je imao dvadeset sedam godina."
      ]
     },
     {
@@ -1576,8 +1580,8 @@
      "translation": "When he got married, Nenad was twenty-seven.",
      "answer": "pick",
      "options": [
-      "Doneo sam odluku.",
-      "Studirao sam ekonomiju.",
+      "Nenad je studirao istoriju.",
+      "Prošetali smo do centra.",
       "Kad se oženio, Nenad je imao dvadeset sedam godina."
      ]
     },
@@ -1597,8 +1601,8 @@
      "translation": "When she got married, Lidija was twenty-five.",
      "answer": "pick",
      "options": [
-      "Bilo je to dobro iskustvo.",
-      "Sad živim u Beogradu i učim srpski.",
+      "Dve godine kasnije smo se venčali.",
+      "Dobio sam diplomu u julu.",
       "Kad se udala, Lidija je imala dvadeset pet godina."
      ]
     },
@@ -1618,9 +1622,9 @@
      "translation": "This is a big chance for you.",
      "answer": "pick",
      "options": [
-      "Koji smer studira Tara?",
-      "Studirao sam ekonomiju.",
-      "Ovo je velika prilika za tebe."
+      "Ovo je velika prilika za tebe.",
+      "Bilo je to dobro iskustvo.",
+      "Dobio sam priliku da radim u Beogradu."
      ]
     },
     {
@@ -1639,9 +1643,9 @@
      "translation": "A chance is a chance!",
      "answer": "pick",
      "options": [
-      "Zaposlio sam se.",
+      "Tara je sad na fakultetu.",
       "Prilika je prilika!",
-      "Prvo sam studirao, onda sam se zaposlio."
+      "Sutradan sam počeo da tražim stan."
      ]
     },
     {
@@ -1697,8 +1701,8 @@
       "My family is of Italian origin."
      ],
      "distractors": [
-      "after",
-      "the"
+      "company",
+      "studied"
      ]
     },
     {
@@ -1724,8 +1728,8 @@
       "Growing up in the country was lovely."
      ],
      "distractors": [
-      "friday",
-      "work"
+      "flat",
+      "this"
      ]
     },
     {
@@ -1751,8 +1755,8 @@
       "That trip was a turning point."
      ],
      "distractors": [
-      "after",
-      "evenings"
+      "never",
+      "hasn't"
      ]
     },
     {
@@ -1852,8 +1856,8 @@
       "She got a scholarship."
      ],
      "distractors": [
-      "met",
-      "university"
+      "went",
+      "girl"
      ]
     },
     {
@@ -1879,8 +1883,8 @@
       "In summer I volunteer."
      ],
      "distractors": [
-      "wine",
-      "italy"
+      "the",
+      "here"
      ]
     },
     {
@@ -1906,8 +1910,8 @@
       "I play the guitar, but I'm self-taught."
      ],
      "distractors": [
-      "story",
-      "tea"
+      "marko",
+      "brave"
      ]
     },
     {
@@ -2007,8 +2011,8 @@
       "I don't have big ambitions."
      ],
      "distractors": [
-      "a",
-      "serbian"
+      "but",
+      "wine"
      ]
     },
     {
@@ -2034,8 +2038,8 @@
       "I was determined to succeed."
      ],
      "distractors": [
-      "juice",
-      "after"
+      "graduated",
+      "got"
      ]
     },
     {
@@ -2061,8 +2065,8 @@
       "What an adventure!"
      ],
      "distractors": [
-      "your",
-      "about"
+      "for",
+      "got"
      ]
     },
     {
@@ -2217,16 +2221,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Gde si se zaposlio?",
+     "type": "listen",
+     "text": "Gde si se zaposlio?",
      "translation": "Where did you get a job?",
-     "options": [
-      "U jednoj firmi u centru.",
-      "Sećam se, bio sam jako nervozan!",
-      "U jednom firmi u centru."
-     ],
-     "correct": 0
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -2281,8 +2279,8 @@
      "answer": "pick",
      "options": [
       "Lidija i Nenad su se venčali pre trideset godina.",
-      "Ana se još nije udala.",
-      "Sutradan sam je pozvao na kafu."
+      "Nemam iskustva, ali učim brzo.",
+      "Bilo mi je teško, ali na kraju sam uspeo."
      ]
     },
     {
@@ -2301,8 +2299,8 @@
      "translation": "Marko and Ana haven't got married yet.",
      "answer": "pick",
      "options": [
-      "Kad sam bio mlad, radio sam kao konobar u kafani.",
-      "Rođen sam i odrastao na moru.",
+      "Preselio sam se u Beograd pre dve godine.",
+      "Koji smer si studirao?",
       "Marko i Ana se još nisu venčali."
      ]
     },
@@ -2397,95 +2395,87 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Why did Nenad come to Belgrade?",
-    "optionsLang": "en",
+    "question": "*Zašto je Nenad došao u Beograd?*",
+    "optionsLang": "sr",
     "options": [
-     "To study history",
-     "To work in a kafana",
-     "To meet Lidija"
+     "Da vidi Lidiju",
+     "Da studira istoriju",
+     "Da radi u kafani"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Nenad: *Došao sam u Beograd da studiram istoriju. Uveče sam radio kao konobar u jednoj kafani.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What did Lidija order?",
-    "optionsLang": "en",
+    "question": "*Šta je Lidija naručila?*",
+    "optionsLang": "sr",
     "options": [
-     "A coffee",
-     "A juice",
-     "A beer"
+     "Pivo",
+     "Sok",
+     "Kafu"
     ],
-    "correct": 1
+    "correct": 1,
+    "note": "Nenad: *Jedno veče je došla jedna devojka sa dve drugarice. Naručila je sok, a ja sam joj doneo pivo!*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What happened the next day?",
-    "optionsLang": "en",
+    "question": "*Šta je Nenad uradio sutradan?*",
+    "optionsLang": "sr",
     "options": [
-     "She came again and he invited her for a coffee",
-     "She didn't come back and he never saw her again",
-     "They got married and went to the seaside"
+     "Pozvao je Lidiju na kafu",
+     "Otišao je na selo",
+     "Doneo joj je pivo"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Nenad: *Ona! Sutradan je opet došla, i ja sam je pozvao na kafu.*"
    },
    {
     "id": "e5",
     "reviewed": true,
     "type": "choice",
-    "question": "When did they get married?",
-    "optionsLang": "en",
+    "question": "*Kad su se venčali?*",
+    "optionsLang": "sr",
     "options": [
-     "Two years later",
-     "The next day",
-     "A year later"
+     "Sutradan",
+     "Posle dve godine",
+     "Posle godinu dana"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Nenad: *Posle toga smo svako veče šetali po gradu. Dve godine kasnije smo se venčali.*"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "nenad",
-    "line": "Hoćeš da ti pričam?",
-    "translation": "Do you want me to tell you?",
-    "options": [
-     "Hoću, pričaj je!",
-     "I šta je rekla?",
-     "Hoću, pričajte!"
-    ],
-    "correct": 2
+    "type": "listen",
+    "text": "Hoću, pričajte!",
+    "translation": "Yes, go on, tell me!",
+    "answer": "type"
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "nenad",
-    "line": "Naručila je sok, a ja sam joj doneo pivo!",
-    "translation": "She ordered a juice, and I brought her a beer!",
-    "options": [
-     "Stvarno? I šta je rekla?",
-     "Hoću, pričajte!",
-     "Stvarno? I šta je rekao?"
+    "type": "fill",
+    "text": "Stvarno? I šta je ___?",
+    "translation": "Really? And what did she say?",
+    "accepted": [
+     "rekla"
     ],
-    "correct": 0
+    "options": [
+     "rekla",
+     "rekao"
+    ]
    },
    {
     "id": "e8",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "nenad",
-    "line": "Dve godine kasnije smo se venčali.",
-    "translation": "Two years later we got married.",
-    "options": [
-     "Divna priča!",
-     "Venčali smo se!",
-     "Ništa. Samo se smejala. I popila je pivo!"
-    ],
-    "correct": 0
+    "type": "listen",
+    "text": "Alberto, pričaj mi o sebi! Odakle si tačno?",
+    "translation": "Alberto, tell me about yourself! Where exactly are you from?",
+    "answer": "type"
    },
    {
     "id": "e9",
@@ -2529,9 +2519,9 @@
     "translation": "She just laughed.",
     "answer": "pick",
     "options": [
-     "Gde si rođen?",
-     "Koji smer si studirao?",
-     "Samo se smejala."
+     "Samo se smejala.",
+     "Una je rođena u Beogradu.",
+     "Ovo je velika prilika za tebe."
     ]
    },
    {

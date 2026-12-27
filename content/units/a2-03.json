@@ -378,55 +378,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where did Una and her friends go?",
-     "optionsLang": "en",
+     "question": "*Gde je Una išla sinoć?*",
+     "optionsLang": "sr",
      "options": [
-      "To Ana's",
-      "Into town",
-      "To the cinema"
+      "U grad",
+      "Na selo",
+      "U bioskop"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Una: *Išli smo u grad, Ana, Marko i ja. Jeli smo pljeskavicu i pili pivo.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who found the wallet?",
-     "optionsLang": "en",
+     "question": "*Ko je video novčanik?*",
+     "optionsLang": "sr",
      "options": [
       "Vesna",
-      "Una",
-      "Alberto"
+      "Marko",
+      "Una"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Ona je videla novčanik u liftu!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kad si došao kući?",
-     "translation": "When did you get home?",
-     "options": [
-      "Došla sam u dva.",
-      "Došao sam u dva.",
-      "Došao kući je."
+     "type": "fill",
+     "text": "___ sam u dva.",
+     "translation": "I came at two. (Alberto speaking)",
+     "accepted": [
+      "Došao"
      ],
-     "correct": 1
+     "options": [
+      "Došao",
+      "Došla"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta si jeo?",
-     "translation": "What did you eat?",
-     "options": [
-      "Jeo sam pljeskavicu.",
-      "Jeo pljeskavicu sam.",
-      "Jela sam pljeskavicu."
+     "type": "fill",
+     "text": "___ sam pljeskavicu.",
+     "translation": "I ate a pljeskavica. (Alberto speaking)",
+     "accepted": [
+      "Jeo"
      ],
-     "correct": 0
+     "options": [
+      "Jeo",
+      "Jela"
+     ]
     },
     {
      "id": "e6",
@@ -507,9 +509,9 @@
      "translation": "Una went to her mum's.",
      "answer": "pick",
      "options": [
-      "Nisam mogao da dođem.",
-      "Hteo sam da dođem.",
-      "Una je išla kod mame."
+      "Una je išla kod mame.",
+      "Una je otišla rano.",
+      "Hteo sam da kuvam, ali nisam mogao."
      ]
     },
     {
@@ -555,8 +557,8 @@
       "Ana came at eight."
      ],
      "distractors": [
-      "wanted",
-      "is"
+      "early",
+      "you"
      ]
     },
     {
@@ -643,9 +645,9 @@
      "translation": "I ran into Stefan by chance.",
      "answer": "pick",
      "options": [
-      "Šta si video?",
       "Slučajno sam sreo Stefana.",
-      "Otišao je, a novčanik? Na stolu!"
+      "Pili smo pivo u kafani.",
+      "Našao sam novčanik."
      ]
     },
     {
@@ -683,8 +685,8 @@
       "I met Vesna in the lift."
      ],
      "distractors": [
-      "early",
-      "did"
+      "thank",
+      "come"
      ]
     },
     {
@@ -768,9 +770,9 @@
      "translation": "I drank a coffee.",
      "answer": "pick",
      "options": [
-      "Išli smo u grad.",
-      "Otišao je, a novčanik? Na stolu!",
-      "Pio sam kafu."
+      "Sreo sam Vesnu u liftu.",
+      "Pio sam kafu.",
+      "Opet sam izgubio novčanik!"
      ]
     },
     {
@@ -808,8 +810,8 @@
       "We drank beer in the kafana."
      ],
      "distractors": [
-      "for",
-      "tomorrow"
+      "sleep",
+      "went"
      ]
     },
     {
@@ -892,9 +894,9 @@
      "translation": "Una said she's tired.",
      "answer": "pick",
      "options": [
+      "Slučajno sam video Anu u kafiću.",
       "Una je rekla da je umorna.",
-      "Šta si video?",
-      "Gosti su došli u osam."
+      "Šta si video?"
      ]
     },
     {
@@ -931,8 +933,8 @@
       "What did you say?"
      ],
      "distractors": [
-      "marko",
-      "to"
+      "fine",
+      "where"
      ]
     },
     {
@@ -1015,9 +1017,9 @@
      "translation": "Una wanted to go into town.",
      "answer": "pick",
      "options": [
-      "Gosti su došli u osam.",
-      "Una je htela da ide u grad.",
-      "Nisam mogao da dođem."
+      "Ana je došla u osam.",
+      "Una je videla film.",
+      "Una je htela da ide u grad."
      ]
     },
     {
@@ -1055,8 +1057,8 @@
       "I couldn't come."
      ],
      "distractors": [
-      "lost",
-      "came"
+      "late",
+      "and"
      ]
     },
     {
@@ -1075,9 +1077,9 @@
      "translation": "I can come tomorrow.",
      "answer": "pick",
      "options": [
-      "Hteo sam da spavam.",
       "Mogu da dođem sutra.",
-      "Pio sam previše."
+      "Našao sam ključeve!",
+      "Rekao sam: hvala!"
      ]
     },
     {
@@ -1152,8 +1154,8 @@
      "answer": "pick",
      "options": [
       "Zaboravio sam telefon kod kuće.",
-      "Una je htela da ide u grad.",
-      "Išli smo u bioskop."
+      "Gosti su došli u osam.",
+      "Una je jela salatu."
      ]
     },
     {
@@ -1190,8 +1192,8 @@
       "Vesna saw the wallet."
      ],
      "distractors": [
-      "all",
-      "on"
+      "we",
+      "see"
      ]
     },
     {
@@ -1256,9 +1258,9 @@
      "translation": "He left, and the wallet? On the table!",
      "answer": "pick",
      "options": [
-      "Kada ste došli?",
       "Otišao je, a novčanik? Na stolu!",
-      "Išli smo u bioskop."
+      "Video sam Marka u gradu.",
+      "Kada ste došli?"
      ]
     },
     {
@@ -1277,9 +1279,9 @@
      "translation": "We came late.",
      "answer": "pick",
      "options": [
-      "Došli smo kasno.",
       "Zaboravio sam! Izvini!",
-      "Šta je rekla?"
+      "Došli smo kasno.",
+      "Jeli smo i pili do jedan."
      ]
     },
     {
@@ -1300,8 +1302,8 @@
       "The guests came at eight."
      ],
      "distractors": [
-      "salad",
-      "all"
+      "message",
+      "see"
      ]
     },
     {
@@ -1320,9 +1322,9 @@
      "translation": "Ana went home.",
      "answer": "pick",
      "options": [
-      "Kada ste došli?",
-      "Ana je došla, a Marko je otišao.",
-      "Ana je otišla kući."
+      "Ana je otišla kući.",
+      "Una je pila kafu i otišla.",
+      "Otišao je, a novčanik? Na stolu!"
      ]
     },
     {
@@ -1370,8 +1372,8 @@
       "She always orders the same."
      ],
      "distractors": [
-      "cook",
-      "lost"
+      "forgot",
+      "where"
      ]
     },
     {
@@ -1397,8 +1399,8 @@
       "I can't stay long."
      ],
      "distractors": [
-      "found",
-      "to"
+      "cinema",
+      "see"
      ]
     },
     {
@@ -1531,16 +1533,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Video si utakmicu?",
-     "translation": "Did you see the match?",
-     "options": [
-      "Da! Videla sam.",
-      "Video je.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Yes! It was great.",
+     "accepted": [
       "Da! Bila je super."
      ],
-     "correct": 2
+     "distractors": [
+      "ozbiljan",
+      "trčiš"
+     ]
     },
     {
      "id": "e3",
@@ -1593,9 +1595,9 @@
      "translation": "Where did you go yesterday?",
      "answer": "pick",
      "options": [
+      "Una je išla kod mame.",
       "Gde si išao juče?",
-      "Rekla je da je umorna.",
-      "Una je išla kod mame."
+      "Došao sam kasno."
      ]
     },
     {
@@ -1615,8 +1617,8 @@
      "answer": "pick",
      "options": [
       "Zaboravio sam! Izvini!",
-      "Slučajno sam video Anu u kafiću.",
-      "Šta si jeo za ručak?"
+      "Jela je sarmu kod babe.",
+      "Slučajno sam video Anu u kafiću."
      ]
     },
     {

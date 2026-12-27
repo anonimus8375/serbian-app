@@ -126,7 +126,7 @@ function again(unit: Unit, card: string, used: ReadonlySet<string>): { id: strin
   return all.find((x) => !used.has(x.id) && !(x.sentence && used.has(x.sentence))) ?? all[0];
 }
 
-const REPEATABLE = new Set(['fill', 'choice', 'tiles', 'type', 'aspect', 'listen', 'match', 'dialogue']);
+const REPEATABLE = new Set(['fill', 'choice', 'tiles', 'type', 'aspect', 'listen', 'match']);
 
 /** Set words and adverbs that only look like a form of something else. */
 const FIXED = new Set('zdravo leti zimi noću danju rado nemoj nemojte nemojmo pravo drago može važi molim hajde brzo kasno malo mnogo sigurno pošto jednom sunčano obično prvo drugo budući'.split(' '));

@@ -426,68 +426,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who is the flat for?",
-     "optionsLang": "en",
+     "question": "*Za koga je stan?*",
+     "optionsLang": "sr",
      "options": [
-      "Alberto and Una",
-      "Jelena",
-      "Miloš"
+      "Za Alberta i Unu",
+      "Za Miloša",
+      "Za drugaricu"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Alberto: *Nije za mene, nego za drugaricu. Može li sa ljubimcem? Ima mačku.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What isn't included in the rent?",
-     "optionsLang": "en",
+     "question": "*Šta se plaća posebno?*",
+     "optionsLang": "sr",
      "options": [
-      "The furniture",
-      "The bills",
-      "The washing machine"
+      "Grejanje",
+      "Nameštaj",
+      "Veš mašina"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Stanodavac: *Nisu. Zimi je grejanje oko sto evra.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Why was the landlord unhappy with the last tenant?",
-     "optionsLang": "en",
+     "question": "*Kakav je bio prošli stanar?*",
+     "optionsLang": "sr",
      "options": [
-      "He kept three cats in the flat",
-      "He played the guitar",
-      "He never paid the rent on time"
+      "Nije plaćao",
+      "Imao je mačku",
+      "Svirao je gitaru"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Stanodavac: *Mačka može. Samo da ne svira gitaru, kao prošli stanar!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stanodavac",
-     "line": "Kirija je četiristo evra.",
-     "translation": "The rent's four hundred euros.",
-     "options": [
-      "Dvadeset evra po osobi.",
-      "Da li su režije uključene?",
-      "Da li su režije uključena?"
+     "type": "fill",
+     "text": "Da li su režije ___?",
+     "translation": "Are the bills included?",
+     "accepted": [
+      "uključene"
      ],
-     "correct": 1
+     "options": [
+      "uključena",
+      "uključene"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stanodavac",
-     "line": "Imate li još pitanja?",
-     "translation": "Any more questions?",
-     "options": [
-      "Sa njim, sa starim drugom.",
-      "Da. Može li sa ljubimac?",
-      "Da. Može li sa ljubimcem?"
+     "type": "fill",
+     "text": "Da. Može li sa ___?",
+     "translation": "Yes. Is it OK with a pet?",
+     "accepted": [
+      "ljubimcem"
      ],
-     "correct": 2
+     "options": [
+      "ljubimcem",
+      "ljubimac"
+     ]
     },
     {
      "id": "e7",

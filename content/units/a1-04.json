@@ -332,13 +332,13 @@
      "reviewed": true,
      "type": "choice",
      "question": "What does the waiter say when he brings something?",
-     "optionsLang": "en",
+     "optionsLang": "sr",
      "options": [
       "Molim?",
-      "Izvolite",
-      "Izvinite"
+      "Izvinite.",
+      "Izvolite."
      ],
-     "correct": 1
+     "correct": 2
     },
     {
      "id": "e3",
@@ -356,37 +356,31 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "konobar",
-     "line": "Izvolite.",
-     "translation": "Here you are.",
-     "options": [
-      "Izvinite!",
-      "Može!",
-      "Hvala lepo!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Hvala lepo!",
+     "translation": "Thank you very much!",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Vidimo se sutra?",
-     "translation": "See you tomorrow?",
-     "options": [
-      "Može!",
-      "Nema na čemu.",
-      "Molim."
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Vidimo se sutra?",
+     "accepted": [
+      "See you tomorrow?"
      ],
-     "correct": 0
+     "distractors": [
+      "please",
+      "lot"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
      "type": "choice",
      "question": "Vesna bumps into you on the bus. What does she say?",
-     "optionsLang": "en",
+     "optionsLang": "sr",
      "options": [
       "Važi!",
       "Izvinite!",
@@ -459,9 +453,9 @@
      "translation": "You're welcome.",
      "answer": "pick",
      "options": [
-      "Oprosti, Una.",
-      "Nema na čemu.",
-      "Važi, vidimo se!"
+      "Nema problema, Marko.",
+      "Izvini, Una.",
+      "Nema na čemu."
      ]
     },
     {
@@ -498,8 +492,8 @@
       "Thanks a lot, Marko!"
      ],
      "distractors": [
-      "una",
-      "me"
+      "tomorrow",
+      "you're"
      ]
     },
     {
@@ -562,7 +556,7 @@
      "id": "e1",
      "reviewed": true,
      "type": "choice",
-     "question": "“Molim?” with a questioning voice means:",
+     "question": "*Molim?* What does it mean, said like a question?",
      "optionsLang": "en",
      "options": [
       "Pardon?",
@@ -616,24 +610,18 @@
      "translation": "Here you are.",
      "answer": "pick",
      "options": [
-      "Može, naravno.",
-      "Ne, hvala.",
-      "Izvolite."
+      "Izvini, Una.",
+      "Izvolite.",
+      "Sigurno!"
      ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "konobar",
-     "line": "Izvolite?",
-     "translation": "What can I get you?",
-     "options": [
-      "Molim.",
-      "Pica, molim.",
-      "Nema na čemu."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Hvala puno, Alberto!",
+     "translation": "Thanks a lot, Alberto!",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -655,8 +643,8 @@
       "Here you are, Una."
      ],
      "distractors": [
-      "and",
-      "see"
+      "marko",
+      "course"
      ]
     },
     {
@@ -761,8 +749,8 @@
      "translation": "Sorry. (forgive me)",
      "answer": "pick",
      "options": [
-      "Sigurno!",
-      "Nema problema.",
+      "Hvala lepo, Ana.",
+      "Hvala lepo, doviđenja.",
       "Oprosti."
      ]
     },
@@ -874,7 +862,7 @@
      "answer": "pick",
      "options": [
       "Nema na čemu.",
-      "Može!",
+      "Hvala puno!",
       "Naravno!"
      ]
     },
@@ -912,8 +900,8 @@
       "Maybe tomorrow."
      ],
      "distractors": [
-      "sorry",
-      "much"
+      "problem",
+      "me"
      ]
     },
     {
@@ -927,16 +915,10 @@
     {
      "id": "e8",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Pica?",
-     "translation": "Pizza?",
-     "options": [
-      "Izvini.",
-      "Nema na čemu.",
-      "Može!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Nema na čemu.",
+     "translation": "You're welcome.",
+     "answer": "type"
     },
     {
      "id": "e9",
@@ -1029,9 +1011,9 @@
      "translation": "No problem, Marko.",
      "answer": "pick",
      "options": [
-      "Može, naravno.",
-      "Nema na čemu.",
-      "Nema problema, Marko."
+      "Hvala, sigurno!",
+      "Nema problema, Marko.",
+      "Hvala puno!"
      ]
     },
     {
@@ -1048,7 +1030,7 @@
      "id": "e6",
      "reviewed": true,
      "type": "choice",
-     "question": "“Nema” means:",
+     "question": "*Nema* What does it mean?",
      "optionsLang": "en",
      "options": [
       "yes",
@@ -1067,8 +1049,8 @@
       "Thanks! – You're welcome."
      ],
      "distractors": [
-      "excuse",
-      "lot"
+      "of",
+      "(forgive"
      ]
     },
     {
@@ -1085,16 +1067,16 @@
     {
      "id": "e9",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Izvini, zauzeta sam.",
-     "translation": "Sorry, I'm busy.",
-     "options": [
-      "Nema problema. Možda sutra?",
-      "Nema na čemu.",
-      "Hvala lepo."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "No problem. Maybe tomorrow?",
+     "accepted": [
+      "Nema problema. Možda sutra?"
      ],
-     "correct": 0
+     "distractors": [
+      "dobro",
+      "kasnije"
+     ]
     }
    ]
   },
@@ -1145,9 +1127,9 @@
      "translation": "Thank you very much, goodbye.",
      "answer": "pick",
      "options": [
-      "Izvinite!",
-      "Hvala lepo, doviđenja.",
-      "Oprosti."
+      "Važi, vidimo se!",
+      "Izvoli, Una.",
+      "Hvala lepo, doviđenja."
      ]
     },
     {
@@ -1355,16 +1337,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Izvini, Alberto!",
-     "translation": "Sorry, Alberto!",
-     "options": [
-      "Nema problema.",
-      "Nema na čemu.",
-      "Izvolite."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "No problem.",
+     "accepted": [
+      "Nema problema."
+     ]
     },
     {
      "id": "e3",
@@ -1408,6 +1386,14 @@
       "Deal, see you",
       "OK, see you"
      ]
+    },
+    {
+     "id": "e7",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Hvala, sigurno!",
+     "translation": "Thanks, for sure!",
+     "answer": "type"
     }
    ]
   }

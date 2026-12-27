@@ -406,42 +406,43 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is Alberto from?",
-     "optionsLang": "en",
+     "question": "*Odakle je Alberto?*",
+     "optionsLang": "sr",
      "options": [
-      "Italy",
-      "Germany",
-      "Serbia"
+      "Iz Srbije",
+      "Iz Italije",
+      "Iz Nemačke"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Ja sam iz Italije.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Odakle si?",
-     "translation": "Where are you from?",
-     "options": [
-      "Dobro sam.",
-      "Iz Italije sam.",
-      "Zovem se Alberto."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm from Italy.",
+     "accepted": [
+      "Iz Italije sam."
      ],
-     "correct": 1
+     "distractors": [
+      "možda",
+      "ko"
+     ]
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Ti si Italijan?",
-     "translation": "You're Italian?",
-     "options": [
-      "Jeste.",
-      "Nisam odavde.",
-      "Ona je Srpkinja."
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ti si Italijan?",
+     "accepted": [
+      "You're Italian?"
      ],
-     "correct": 0
+     "distractors": [
+      "serbia",
+      "(polite)"
+     ]
     },
     {
      "id": "e5",
@@ -451,8 +452,8 @@
      "translation": "Alberto, where are you from?",
      "answer": "pick",
      "options": [
-      "Oni su iz Srbije, a mi smo iz Italije.",
-      "Marko je Srbin.",
+      "Marko je Srbin, a Una je Srpkinja.",
+      "Ti nisi odavde?",
       "Alberto, odakle si?"
      ]
     },
@@ -528,14 +529,15 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is Ana from?",
-     "optionsLang": "en",
+     "question": "*Odakle je Ana?*",
+     "optionsLang": "sr",
      "options": [
-      "Germany",
-      "Spain",
-      "Italy"
+      "Iz Španije",
+      "Iz Nemačke",
+      "Iz Italije"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Ana: *Ja nisam odavde. Ja sam iz Nemačke.*"
     },
     {
      "id": "e3",
@@ -558,9 +560,9 @@
      "translation": "I know! We're from here.",
      "answer": "pick",
      "options": [
-      "Una i Tara su iz Srbije.",
+      "Ti si Italijan?",
       "Znam! Mi smo odavde.",
-      "Marko je odavde."
+      "Nisi umoran?"
      ]
     },
     {
@@ -573,7 +575,7 @@
       "I'm not from here. I'm from Germany."
      ],
      "distractors": [
-      "alberto",
+      "italy",
       "tired"
      ]
     },
@@ -659,8 +661,8 @@
      "answer": "pick",
      "options": [
       "Una je iz Srbije.",
-      "Ti nisi odavde?",
-      "Una i Tara su iz Srbije."
+      "Ja sam Italijan.",
+      "Ti si Italijan?"
      ]
     },
     {
@@ -685,7 +687,7 @@
      ],
      "distractors": [
       "great",
-      "i"
+      "alberto"
      ]
     },
     {
@@ -797,16 +799,10 @@
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Odakle ste?",
-     "translation": "Where are you from?",
-     "options": [
-      "Dobro jutro.",
-      "Ja sam Vesna.",
-      "Ja sam iz Italije."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Ja sam iz Italije.",
+     "translation": "I'm from Italy.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -816,9 +812,9 @@
      "translation": "Where is Marko from?",
      "answer": "pick",
      "options": [
-      "Ja nisam odavde. Ja sam iz Nemačke.",
-      "Ti nisi Srbin?",
-      "Odakle je Marko?"
+      "Ti nisi odavde?",
+      "Odakle je Marko?",
+      "Niste odavde?"
      ]
     },
     {
@@ -841,8 +837,8 @@
       "Marko is from here."
      ],
      "distractors": [
-      "we're",
-      "foreigner"
+      "are",
+      "a"
      ]
     },
     {
@@ -949,9 +945,9 @@
      "translation": "Are you from Italy?",
      "answer": "pick",
      "options": [
-      "Nisi umoran?",
-      "Ja sam Italijan.",
-      "Vi ste iz Italije?"
+      "Ana nije iz Italije.",
+      "Vi ste iz Italije?",
+      "Odakle si? Iz Srbije?"
      ]
     },
     {
@@ -974,8 +970,8 @@
       "Are we foreigners? No, we're from here."
      ],
      "distractors": [
-      "is",
-      "germany"
+      "germany",
+      "i"
      ]
     },
     {
@@ -1067,9 +1063,9 @@
      "translation": "We're not foreigners.",
      "answer": "pick",
      "options": [
-      "Odakle si?",
-      "Odakle si? Iz Srbije?",
-      "Mi nismo stranci."
+      "Marko je Srbin, a Una je Srpkinja.",
+      "Mi nismo stranci.",
+      "Ja sam iz Italije."
      ]
     },
     {
@@ -1107,7 +1103,7 @@
      ],
      "distractors": [
       "they're",
-      "are"
+      "italian"
      ]
     },
     {
@@ -1186,8 +1182,8 @@
      "translation": "This is Serbia.",
      "answer": "pick",
      "options": [
-      "Ona nije Srpkinja.",
-      "Una je Srpkinja.",
+      "Marko je odavde.",
+      "Ti nisi odavde?",
       "Ovo je Srbija."
      ]
     },
@@ -1235,9 +1231,9 @@
      "translation": "Ana is from Germany.",
      "answer": "pick",
      "options": [
-      "Ja sam Italijan.",
-      "Vi ste iz Italije?",
-      "Ana je iz Nemačke."
+      "Ti nisi Srbin?",
+      "Ana je iz Nemačke.",
+      "Ja sam iz Italije, a Una je iz Srbije."
      ]
     },
     {
@@ -1274,8 +1270,8 @@
       "Where are you from? From Serbia?"
      ],
      "distractors": [
-      "foreigners",
-      "foreigner"
+      "we",
+      "a"
      ]
     },
     {
@@ -1293,7 +1289,7 @@
      "id": "e12",
      "reviewed": true,
      "type": "choice",
-     "question": "“Zemlja” means:",
+     "question": "*Zemlja* What does it mean?",
      "optionsLang": "en",
      "options": [
       "city",
@@ -1390,8 +1386,8 @@
      "translation": "I'm Italian, and she's Serbian.",
      "answer": "pick",
      "options": [
-      "Niste odavde?",
-      "Ja sam stranac.",
+      "Odakle ste vi?",
+      "Una je Srpkinja.",
       "Ja sam Italijan, a ona je Srpkinja."
      ]
     },
@@ -1415,8 +1411,8 @@
       "Marko is Serbian, and Una is Serbian."
      ],
      "distractors": [
-      "italian",
-      "know"
+      "germany",
+      "where"
      ]
     },
     {
@@ -1494,8 +1490,8 @@
       "They're from Croatia."
      ],
      "distractors": [
-      "i'm",
-      "tara"
+      "i",
+      "and"
      ]
     },
     {
@@ -1522,8 +1518,8 @@
       "She isn't from Montenegro."
      ],
      "distractors": [
-      "know",
-      "i'm"
+      "where",
+      "i"
      ]
     },
     {
@@ -1624,8 +1620,8 @@
       "We're from Europe."
      ],
      "distractors": [
-      "italy",
-      "we"
+      "here",
+      "tara"
      ]
     },
     {
@@ -1652,7 +1648,7 @@
      ],
      "distractors": [
       "woman)",
-      "ana"
+      "serbia"
      ]
     },
     {
@@ -1809,16 +1805,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Odakle je Ana?",
-     "translation": "Where is Ana from?",
-     "options": [
-      "Iz Nemačke.",
-      "Odavde.",
-      "Iz Italije."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "From Germany.",
+     "accepted": [
+      "Iz Nemačke."
+     ]
     },
     {
      "id": "e3",
@@ -1871,9 +1863,9 @@
      "translation": "You're not Serbian?",
      "answer": "pick",
      "options": [
+      "Ja sam Italijan.",
       "Ti nisi Srbin?",
-      "Alberto, odakle si?",
-      "Iz Italije sam."
+      "Ti si Italijanka?"
      ]
     },
     {

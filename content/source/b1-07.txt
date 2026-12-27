@@ -39,6 +39,10 @@ promenilo = changed (it): sve se promenilo = everything changed
 prošetali = went for a walk (plural, once) [v pf prošetati]
 prilika = chance, opportunity [n f]
 
+## forms
+kakvu ~ kakav = what kind of (object, feminine)
+kuću ~ kuća = house (as object)
+
 ## english
 studied = studirao
 economics = ekonomiju
@@ -93,10 +97,10 @@ you: Upoznao sam Unu i posle godinu dana sam doneo odluku: dao sam otkaz i prese
 jelena: Hrabro! Nije ti žao? = Brave! Don't you regret it?
 you: Nije! To je bila najbolja odluka u životu. = No! It was the best decision of my life.
 
-qe: What did Alberto study? -> Economics | History | Medicine
-qe: What did he do a year after meeting Una? -> He quit and moved to Belgrade | He finished university in Italy | He got married in Belgrade
-say jelena: Šta si studirao? = What did you study? -> Studirao sam ekonomiju. | Studiram ekonomiju sutra. | Sutra ujutru, ako može.
-say jelena: Nije ti žao? = Don't you regret it? -> Nije, to je bila najbolja odluka! | Nije, to je bio najbolji odluka! | Mali i miran, blizu mora.
+qs: Šta je Alberto studirao? -> Ekonomiju | Istoriju | Srpski @4
+qs: Kakvu je odluku Alberto doneo? -> Dao je otkaz i preselio se | Vratio se na fakultet | Kupio je kuću na moru @8
+s tiles: Studirao sam ekonomiju. = I studied economics.
+s listen: Nije, to je bila najbolja odluka! = No, that was the best decision!
 aspect: Posle godinu dana sam ___ odluku. = A year later I made a decision. -> donosio | *doneo :: One decision, made: *doneo*.
 s listen: Tata je svako jutro donosio hleb. = Dad used to bring bread every morning.
 s pick: Uvek mi je donosio cveće. = He always used to bring me flowers.
@@ -195,7 +199,7 @@ roleplay: Your turn: tell Jelena your story
 + Hvala! Nije mi žao. -> end
 - Hrabro sam! :: Mixed up. Just thank her: *Hvala!*
 
-say ana: Gde si se zaposlio? = Where did you get a job? -> U jednoj firmi u centru. | U jednom firmi u centru. | Sećam se, bio sam jako nervozan!
+s listen: Gde si se zaposlio? = Where did you get a job?
 s type: Rođen sam u Italiji. = I was born in Italy.
 s tiles: Upoznao sam Unu i sve se promenilo. = I met Una and everything changed.
 s listen: Nenad je studirao istoriju. = Nenad studied history.
@@ -276,13 +280,13 @@ nenad: Posle toga smo svako veče šetali po gradu. Dve godine kasnije smo se ve
 you: Divna priča! = What a lovely story!
 nenad: Jeste. Ali nemoj da kažeš Lidiji da sam ti pričao. Ona kaže da sam joj doneo sok! = It is. But don't tell Lidija I told you. She says I brought her a juice!
 
-qe: Why did Nenad come to Belgrade? -> To study history | To work in a kafana | To meet Lidija
-qe: What did Lidija order? -> A juice | A beer | A coffee
-qe: What happened the next day? -> She came again and he invited her for a coffee | She didn't come back and he never saw her again | They got married and went to the seaside
-qe: When did they get married? -> Two years later | The next day | A year later
-say nenad: Hoćeš da ti pričam? = Do you want me to tell you? -> Hoću, pričajte! | Hoću, pričaj je! | I šta je rekla?
-say nenad: Naručila je sok, a ja sam joj doneo pivo! = She ordered a juice, and I brought her a beer! -> Stvarno? I šta je rekla? | Stvarno? I šta je rekao? | Hoću, pričajte!
-say nenad: Dve godine kasnije smo se venčali. = Two years later we got married. -> Divna priča! | Venčali smo se! | Ništa. Samo se smejala. I popila je pivo!
+qs: Zašto je Nenad došao u Beograd? -> Da studira istoriju | Da radi u kafani | Da vidi Lidiju @3
+qs: Šta je Lidija naručila? -> Sok | Pivo | Kafu @5
+qs: Šta je Nenad uradio sutradan? -> Pozvao je Lidiju na kafu | Doneo joj je pivo | Otišao je na selo @9
+qs: Kad su se venčali? -> Posle dve godine | Sutradan | Posle godinu dana @11
+s listen: Hoću, pričajte! = Yes, go on, tell me!
+fill: Stvarno? I šta je ___? = Really? And what did she say? -> rekla | rekao
+s listen: Alberto, pričaj mi o sebi! Odakle si tačno? = Alberto, tell me about yourself! Where exactly are you from?
 aspect: Posle toga smo svako veče ___ po gradu. = After that we went for a walk around town every evening. -> *šetali | prošetali :: Every evening, a habit: *šetali*.
 aspect: Sutradan je opet ___. = The next day she came again. -> dolazila | *došla :: One visit, the next day: *došla*.
 s listen: Uveče sam radio kao konobar. = In the evenings I worked as a waiter.

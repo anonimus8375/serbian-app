@@ -79,10 +79,10 @@ zoran: A prvi sastanak? = And the first date?
 you: Prvi put smo izašli na picu. Bilo je romantično. = The first time we went out for a pizza. It was romantic.
 mira: Sudbina! = Fate!
 
-qe: Where did they meet? -> At the seaside in Italy | At a party in Belgrade | At work, in the lift
-qe: Who introduced them? -> Ana | Marko | Zoran
-say mira: Kako ste se upoznali? = How did you meet? -> Preko prijatelja, na moru. | Upoznao sam se. | Kako smo.
-say zoran: Kako ti se svidela Una? = How did you like Una? -> Odmah mi se svidela! | Odmah mi se svideo! | Odmah se sviđa.
+qs: Gde su se upoznali? -> Na moru | Na poslu | U Beogradu @2
+qs: Ko je upoznao Unu i Alberta? -> Ana | Marko | Zoran @5
+s tiles: Preko prijatelja, na moru. = Through friends, at the seaside.
+fill: Odmah mi se ___! = I liked her straight away. -> svidela | svideo
 q: “We met at the seaside”: -> Upoznali smo se na moru. | Upoznali se smo na moru. | Smo se upoznali na moru.
 match: preko prijatelja = through a friend; prvi put = the first time; odmah = straight away; sudbina = fate; sastanak = date
 
@@ -176,7 +176,7 @@ roleplay: Your turn: tell Mira and Zoran
 + Izašli smo na picu. Bilo je romantično. -> end
 - Prvi put smo izašli na pica. :: Object: *na picu*.
 
-say ana: Znaš? Ja sam vas upoznala! = You know what? I introduced you! -> Tačno! Hvala ti, Ana! | Upoznali smo se. | Ti si upoznala.
+s tiles: Tačno! Hvala ti, Ana! = That's right! Thank you, Ana!
 s type: Zaljubila sam se u Italiju. = I fell in love with Italy.
 s tiles: Izašli smo prvi put u subotu. = We went out for the first time on a Saturday.
 s listen: Una se odmah zaljubila? Ne, posle nedelju dana! = Did Una fall in love straight away? No, a week later!

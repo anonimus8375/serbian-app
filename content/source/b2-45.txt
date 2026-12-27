@@ -124,11 +124,11 @@ duda: Zna li koliko soli ide? = Does it know how much salt goes in?
 tara: Pitaću je… Kaže: "Koliko voliš." = I'll ask it… It says: "As much as you like."
 duda: Eto! Pametna je. I ja tako kažem. = There! It's clever. That's what I say too.
 
-qe: What's Tara's talk about? -> The future | Red Star | Cooking
-qe: Why does Una laugh at him? -> He drives to the shop | He doesn't recycle | He forgot his notes
-qe: What impresses Duda? -> The AI cooks by feel, like her | Tara's Serbian is better than hers | The robot's sarma tastes like hers
-say tara: Hvala na pažnji! Ima li pitanja? = Thank you for your attention! Any questions? -> Imam jedno: ko će da pere sudove? | Imam jedan: ko će da pere sudove? | Operisali su ga, sad je bolje.
-say una: Jesi li ti optimista ili pesimista? = Are you an optimist or a pessimist? -> Optimista! A ti se brineš? | Optimista! A ti se brinem? | Boli me kičma, treba mi uput.
+qs: O čemu Tara govori? -> O budućnosti | O fudbalu | O hrani @1
+qs: Kako Tara ide do prodavnice? -> Kolima | Peške | Biciklom @6
+qs: Koliko soli ide u sarmu? -> Koliko voliš | Prstohvat | Cela kašika @11
+fill: Imam ___: ko će da pere sudove? = I have one question: who's going to do the dishes? -> jedno | jedan
+fill: Optimista! A ti se ___? = An optimist! And you're worrying? -> brineš | brinem
 fill: ___ pedeset godina sve će biti drugačije. = In fifty years everything will be different. -> Za | Od | Do
 grammar: predicting
 match: suša = drought; planeta = planet; otpad = waste; robot = robot; optimista = optimist; izlaganje = talk
@@ -316,12 +316,12 @@ novinarka: I na kraju, prognoza: hladno, sneg, a za vikend sunce. Lep dan želim
 you: Sneg i sunce… Zoveš li ti Marka, ili ću ja? = Snow and sun… Will you call Marko, or shall I?
 una: Već zove! = He's already calling!
 
-qe: Why are the schools closed? -> Because of the snow | Because of a strike | It's Sunday
-qe: What does the minister promise? -> Prices won't go up | Taxes will fall | The road will open
-qe: What's Miloš's best picture called? -> "The Neighbour" | "The Old Tree" | "First Snow"
-qe: What's the weather going to be like at the weekend? -> Sunny | Snowy | Foggy
-say una: Šta kažu na vestima? = What do they say on the news? -> Sneg, porez i derbi. Ništa novo! | Sneg, porez i derbi. Ništa nova! | Nenad se ne bi složio!
-say marko: Čuo si? Sunce za vikend! Idemo na planinu! = Did you hear? Sun at the weekend! We're going to the mountains! -> Idemo! Ako put bude otvoren. | Idemo! Ako put će otvoren. | Una, mi nemamo decu.
+qs: Zašto škole ne rade? -> Zbog snega | Zbog posla | Zbog gužve @2
+qs: Šta kaže ministar? -> Cene neće rasti | Plate su bolje | Put će biti otvoren @6
+qs: Kako se zove najbolja slika? -> "Komšinica" | "Staro drvo" | "Prvi sneg" @10
+qs: Kakvo će vreme biti za vikend? -> Sunčano | Magla | Kiša @12
+fill: Sneg, porez i derbi. Ništa ___! = Snow, tax and the derby. Nothing new! -> novo | nova
+s tiles: Idemo! Ako put bude otvoren. = Let's go! If the road is open.
 s listen: Vozači, samo strpljenje! = Drivers, be patient!
 s pick: Prema rečima ministra, cene neće rasti. = According to the minister, prices won't go up.
 s listen: Derbi je završen nerešeno, jedan-jedan. = The derby ended in a draw, one-all.

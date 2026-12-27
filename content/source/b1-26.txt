@@ -73,11 +73,11 @@ you: Hvala, i ja njega! = Thanks, same to him!
 una: Šta je rekla? = What did she say?
 you: Rekla je da sve prenesem. Evo, sad sam ti preneo! = She said to pass it all on. There, I just did!
 
-qe: Why can't Una come to the phone? -> She's in the shower | She's asleep already | She's out with Tara
-qe: What does Lidija want? -> Lunch on Sunday, and Una to buy wine | A lift to the village, and some money | Money for wine, and Tara's new number
-qe: Who's coming with Tara? -> Sara | Miloš | Jelena
-say lidija: Je l' Una tu? = Is Una there? -> Jeste, ali je u kupatilu. | Jesam, ali je u kupatilu. | Pošten, ali malo tvrdoglav.
-say una: Šta je rekla mama? = What did Mum say? -> Rekla je da dođemo u nedelju. | Rekla je da dolazili smo u nedelju. | Kupio bih kuću na moru.
+qs: Gde je Una kad mama zove? -> U kupatilu | U krevetu | U prodavnici @2
+qs: Šta Una treba da kupi? -> Vino | Hleb | Cveće @5
+qs: Sa kim dolazi Tara? -> Sa Sarom | Sa Milošem | Sa Jelenom @9
+fill: ___, ali je u kupatilu. = Yes, she is, but she's in the bathroom. -> Jeste | Jesam
+s tiles: Rekla je da dođemo u nedelju. = She said we should come on Sunday.
 fill: Rekla je da ___. = She said she's late. -> kasni | kasnim | kasniš
 match: pozdravlja = sends regards; prenesi = pass on; tvrdi = claims; priznao = admitted; šapnula = whispered
 
@@ -176,7 +176,7 @@ roleplay: Your turn: relay between Lidija and Una
 + Rekla je da sve prenesem. -> end
 - Rekla je da je kupila vino. :: She asked *you* to buy it: *da kupiš vino*.
 
-say tara: Šta kaže mama? = What does Mum say? -> Kaže da dođeš sa Sarom u nedelju. | Kaže da dođi sa Sarom u nedelju. | Da bih razgovarao sa vama.
+fill: Kaže da ___ sa Sarom u nedelju. = She says you should come with Sara on Sunday. -> dođeš | dođi
 s type: Rekli su da će kasniti. = They said they'd be late.
 s tiles: Ispričao mi je celu priču. = He told me the whole story.
 s listen: Rekla je da te voli. = She said she loves you.
@@ -208,6 +208,7 @@ s listen: Neću ga zvati. = I won't call him.
 s pick: Preneću joj sve. = I'll pass it all on to her.
 s pick: Prenesite mu moju poruku, molim Vas. = Please pass on my message to him.
 s listen: Prenesite Uni moj pozdrav! = Give Una my regards!
+s tiles-en: Znam tu priču. = I know that story.
 
 ## extra He said, she said
 izjaviti = to state [v pf] | Izjavio je da ne zna ništa. = He stated that he knew nothing. | izjavio = stated (man)

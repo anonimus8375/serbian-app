@@ -98,10 +98,10 @@ you: Recite. = Go on.
 vesna: Da li biste mogli da dođete kod mene u subotu? Treba zaliti cveće. = Could you come round on Saturday? The plants need watering.
 you: Nema problema! = No problem!
 
-qe: Who does Alberto meet on the train? -> Vesna, the neighbour | Jelena, from work | A stranger with a dog
-qe: What favour does Vesna ask? -> To water her plants | To feed her dog | To call her daughter
-say vesna: Smeta li Vam? = Do you mind? -> Ne smeta, slobodno. | Smeta, slobodno. | Smeta li.
-say vesna: Da li biste mogli da mi pozajmite punjač? = Could you lend me a charger? -> Svakako, izvolite. | Svakako, pozajmite. | Mogli ste.
+qs: Koga je Alberto sreo u vozu? -> Vesnu | Jelenu | Stefana @5
+qs: Zašto Vesna zove Alberta u subotu? -> Treba zaliti cveće | Treba joj punjač | Dolazi joj ćerka @10
+s tiles: Ne smeta, slobodno. = I don't mind, go ahead.
+s listen: Svakako, izvolite. = Of course, here you are.
 q: “Is this seat free?”: -> Je l' slobodno? | Je l' zauzeto slobodno? | Slobodan li je?
 match: slobodno = free (seat); svakako = of course; zauzeto = taken; otvorim = (that) I open; ne smeta = it's fine, I don't mind
 
@@ -195,7 +195,7 @@ roleplay: Your turn: on the train to Novi Sad
 + Molim, nema problema. -> end
 - Dužan sam ti. :: She's thanking you. Just *Nema na čemu!*
 
-say ana: Smeta li ti ako dođe i Marko? = Do you mind if Marko comes too? -> Ne smeta, naravno! | Smeta, naravno! | Smeta li.
+s listen: Ne smeta, naravno! = I don't mind, of course!
 s type: Mogu li da zatvorim vrata? = May I close the door?
 s tiles: Svakako, slobodno. = Of course, go ahead.
 s listen: Ovo mesto je slobodno? = Is this seat free?

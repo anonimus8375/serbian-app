@@ -276,68 +276,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto love most about Belgrade?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto najviše voli u Beogradu?*",
+     "optionsLang": "sr",
      "options": [
-      "The food",
-      "The people",
-      "The weather"
+      "Ljude",
+      "Hranu",
+      "Vreme"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Ono što najviše volim su ljudi. Uvek imaju vremena za kafu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the only thing he doesn't like?",
-     "optionsLang": "en",
+     "question": "*Kad Alberto ne voli Beograd?*",
+     "optionsLang": "sr",
      "options": [
-      "The traffic",
-      "The coffee",
-      "The noise"
+      "Kad ljudi kasne",
+      "Kad je gužva",
+      "Kad je hladno"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Jedino što ne volim je gužva. I sve što je na šalteru!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What happened on the day he arrived?",
-     "optionsLang": "en",
+     "question": "*Šta je Alberto probao kad je stigao?*",
+     "optionsLang": "sr",
      "options": [
-      "He tried burek for the first time",
-      "He met Jelena at the airport",
-      "He got lost in the centre"
+      "Burek",
+      "Rakiju",
+      "Sarmu"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Kako da ne! To je bio dan kad sam prvi put probao burek.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Šta ti se najviše sviđa?",
-     "translation": "What do you like most?",
-     "options": [
-      "Da bih stigao na posao.",
-      "Ono što najviše volim su ljudi.",
-      "Ono koji najviše volim su ljudi."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "What I like most is the people.",
+     "accepted": [
+      "Ono što najviše volim su ljudi."
      ],
-     "correct": 1
+     "distractors": [
+      "napojnica",
+      "mene"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Šta ti se ne sviđa?",
-     "translation": "What don't you like?",
-     "options": [
-      "Da bih razgovarao sa Uninim roditeljima.",
-      "Jedino što ne volim je gužva.",
-      "Jedino koja ne volim je gužva."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The only thing I don't like is the traffic.",
+     "accepted": [
+      "Jedino što ne volim je gužva."
      ],
-     "correct": 1
+     "distractors": [
+      "svega",
+      "njih"
+     ]
     },
     {
      "id": "e7",
@@ -420,9 +423,9 @@
      "translation": "That's not what I wanted.",
      "answer": "pick",
      "options": [
+      "Mesto gde smo se upoznali.",
       "Nije to ono što sam hteo.",
-      "Ovaj grad ima mnogo energije.",
-      "Ono što mi treba je kafa."
+      "Ovo nema smisla."
      ]
     },
     {
@@ -461,8 +464,8 @@
       "I don't understand what you're saying."
      ],
      "distractors": [
-      "ate",
-      "lidija"
+      "can",
+      "road"
      ]
     },
     {
@@ -546,9 +549,9 @@
      "translation": "The town where I was born is small.",
      "answer": "pick",
      "options": [
-      "Grad gde sam rođen je mali.",
-      "Ko god dođe.",
-      "Jedino rešenje je da sačekamo."
+      "Isto mi je.",
+      "Nisam razumeo poentu.",
+      "Grad gde sam rođen je mali."
      ]
     },
     {
@@ -571,8 +574,8 @@
       "Wherever I go, I take my phone."
      ],
      "distractors": [
-      "where",
-      "story"
+      "coffee",
+      "wait"
      ]
     },
     {
@@ -671,8 +674,8 @@
      "answer": "pick",
      "options": [
       "To je bio dan kad je padala kiša.",
-      "Ko god da zove, nisam kod kuće.",
-      "Grad gde sam rođen je mali."
+      "To je isto što i juče.",
+      "Jedino što ne volim je gužva."
      ]
     },
     {
@@ -695,8 +698,8 @@
       "I love the morning when everything's quiet."
      ],
      "distractors": [
-      "should",
-      "my"
+      "born",
+      "healthy"
      ]
     },
     {
@@ -795,8 +798,8 @@
      "answer": "pick",
      "options": [
       "Pojeo je sve što je bilo na stolu.",
-      "Nisam razumeo poentu.",
-      "Hvala za sve što si uradio."
+      "Ne vidim poentu.",
+      "Gde god da idem, nosim telefon."
      ]
     },
     {
@@ -819,8 +822,8 @@
       "There's nothing I wouldn't do for you."
      ],
      "distractors": [
-      "learnt",
-      "today"
+      "see",
+      "morning"
      ]
     },
     {
@@ -918,9 +921,9 @@
      "translation": "Only those who work make mistakes.",
      "answer": "pick",
      "options": [
+      "Sve što ti treba.",
       "Onaj ko radi, taj i greši.",
-      "Nema smisla da se svađamo.",
-      "Nema smisla."
+      "Nekad ništa ne ide."
      ]
     },
     {
@@ -943,8 +946,8 @@
       "Whoever doesn't know should ask."
      ],
      "distractors": [
-      "holiday",
-      "you"
+      "me",
+      "small"
      ]
     },
     {
@@ -1041,9 +1044,9 @@
      "translation": "The only thing I don't like is the traffic.",
      "answer": "pick",
      "options": [
-      "Jedino što ne volim je gužva.",
-      "Onaj ko nađe ključ dobija pivo.",
-      "Glavno je da smo zdravi."
+      "Pojeo je sve što je bilo na stolu.",
+      "Glavno je da smo zdravi.",
+      "Jedino što ne volim je gužva."
      ]
     },
     {
@@ -1066,8 +1069,8 @@
       "There's no point in arguing."
      ],
      "distractors": [
-      "come",
-      "to"
+      "only",
+      "town"
      ]
     },
     {
@@ -1142,9 +1145,9 @@
      "translation": "The main thing is you've come.",
      "answer": "pick",
      "options": [
-      "Ono što si rekao nije lepo.",
-      "Gde god da si, javi se.",
-      "Glavno da si došao."
+      "Glavno da si došao.",
+      "Ko god hoće kafu, neka kaže.",
+      "Mislim da Marko greši."
      ]
     },
     {
@@ -1164,8 +1167,8 @@
      "answer": "pick",
      "options": [
       "Jedino rešenje je da sačekamo.",
-      "Dan kad sam stigao.",
-      "Kafić gde pijem kafu je preko puta."
+      "Glavno je da smo zajedno.",
+      "Jedino što ne volim je gužva."
      ]
     },
     {
@@ -1184,9 +1187,9 @@
      "translation": "I didn't get the point.",
      "answer": "pick",
      "options": [
-      "To je ono što sam hteo.",
-      "Imam nešto što voliš.",
-      "Nisam razumeo poentu."
+      "To je isto što i juče.",
+      "Nisam razumeo poentu.",
+      "Gde god hoćeš."
      ]
     },
     {
@@ -1205,9 +1208,9 @@
      "translation": "Kids have lots of energy.",
      "answer": "pick",
      "options": [
-      "Deca imaju mnogo energije.",
-      "Dan kad sam stigao.",
-      "Glavno je da smo zdravi."
+      "To je ono što sam hteo.",
+      "Retko se svađamo.",
+      "Deca imaju mnogo energije."
      ]
     },
     {
@@ -1226,9 +1229,9 @@
      "translation": "Whoever wants a coffee, say so.",
      "answer": "pick",
      "options": [
-      "Mesto gde smo se upoznali.",
       "Ko god hoće kafu, neka kaže.",
-      "Sećam se dana kad smo se upoznali."
+      "Ovaj grad ima mnogo energije.",
+      "Glavno je da smo zajedno."
      ]
     },
     {
@@ -1256,8 +1259,8 @@
      "answer": "pick",
      "options": [
       "Onaj ko nađe ključ dobija pivo.",
-      "Glavno je da smo zajedno.",
-      "Ne razumem ono što kažeš."
+      "Svako greši.",
+      "Ono što mi treba je kafa."
      ]
     },
     {
@@ -1276,8 +1279,8 @@
      "translation": "It's all the same to me.",
      "answer": "pick",
      "options": [
-      "Nema smisla da se svađamo.",
-      "Sve što je lepo brzo prođe.",
+      "Mesto gde smo se upoznali.",
+      "Juče je padala kiša ceo dan.",
       "Isto mi je."
      ]
     },
@@ -1297,9 +1300,9 @@
      "translation": "What Mum says goes.",
      "answer": "pick",
      "options": [
-      "To je ono što sam hteo da kažem.",
-      "Šta mama kaže, to je zakon.",
-      "Kafić gde pijem kafu je preko puta."
+      "Grad gde sam rođen je mali.",
+      "Gde god da si, javi se.",
+      "Šta mama kaže, to je zakon."
      ]
     },
     {
@@ -1318,9 +1321,9 @@
      "translation": "There's no point arguing.",
      "answer": "pick",
      "options": [
-      "Onaj ko nađe ključ dobija pivo.",
-      "Mesto gde smo se upoznali.",
-      "Nema smisla da se svađamo."
+      "Nema smisla da se svađamo.",
+      "Mislim da Marko greši.",
+      "Onaj ko radi, taj i greši."
      ]
     },
     {
@@ -1339,9 +1342,9 @@
      "translation": "I think Marko's wrong.",
      "answer": "pick",
      "options": [
-      "Šta mama kaže, to je zakon.",
+      "Nekad ništa ne ide.",
       "Mislim da Marko greši.",
-      "Jedino rešenje je da sačekamo."
+      "Sve što ti treba."
      ]
     },
     {
@@ -1360,8 +1363,8 @@
      "translation": "I don't see the point.",
      "answer": "pick",
      "options": [
-      "Glavno je da smo zajedno.",
-      "Volim jutro kad je sve mirno.",
+      "To je ono što sam hteo.",
+      "Sve što ti treba.",
       "Ne vidim poentu."
      ]
     },
@@ -1381,9 +1384,9 @@
      "translation": "We rarely argue.",
      "answer": "pick",
      "options": [
-      "To je zakon kod nas.",
       "Retko se svađamo.",
-      "Glavno je da smo zajedno."
+      "Jedino što ne volim je gužva.",
+      "Nemam energije danas."
      ]
     }
    ]
@@ -1435,8 +1438,8 @@
       "That's the point."
      ],
      "distractors": [
-      "holiday",
-      "gets"
+      "whoever's",
+      "from"
      ]
     },
     {
@@ -1462,8 +1465,8 @@
       "The price is irrelevant now."
      ],
      "distractors": [
-      "café",
-      "doesn't"
+      "only",
+      "mum"
      ]
     },
     {
@@ -1489,8 +1492,8 @@
       "I assumed you knew."
      ],
      "distractors": [
-      "coffee",
-      "so"
+      "born",
+      "gets"
      ]
     },
     {
@@ -1672,16 +1675,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta hoćeš za rođendan?",
-     "translation": "What do you want for your birthday?",
-     "options": [
-      "Da bih stigao na posao.",
-      "Bilo šta što si ti izabrala.",
-      "Bilo šta koji si ti izabrala."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Bilo šta što si ti izabrala.",
+     "translation": "Anything that you've chosen. (to a woman)",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1734,8 +1731,8 @@
      "answer": "pick",
      "options": [
       "Ono što kaže Lidija je zakon.",
-      "Glavno da si došao.",
-      "Sve što ti treba."
+      "Sve što znam naučio sam od Une.",
+      "Glavno je da smo zajedno."
      ]
     },
     {
@@ -1754,9 +1751,9 @@
      "translation": "It makes no sense.",
      "answer": "pick",
      "options": [
-      "Dan kad sam stigao.",
-      "Nema smisla.",
-      "Ono što kaže Lidija je zakon."
+      "Ono što kaže Lidija je zakon.",
+      "Svako greši.",
+      "Nema smisla."
      ]
     },
     {

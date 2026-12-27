@@ -109,6 +109,10 @@
   "peškire": {
    "en": "towels (as object)"
   },
+  "ostaju": {
+   "en": "(they) stay",
+   "vocab": "ostajati"
+  },
   "prenoćište": {
    "en": "place to stay the night",
    "vocab": "prenociste"
@@ -353,55 +357,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How many nights do they stay?",
-     "optionsLang": "en",
+     "question": "*Koliko noći ostaju?*",
+     "optionsLang": "sr",
      "options": [
-      "One",
-      "Two",
-      "Three"
+      "Dve",
+      "Tri",
+      "Jednu"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Recepcija: *Da, za dve noći, dvokrevetna soba. Pasoš ili ličnu kartu, molim.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the problem in the room?",
-     "optionsLang": "en",
+     "question": "*Šta ne radi u sobi?*",
+     "optionsLang": "sr",
      "options": [
-      "It's noisy because of the street",
-      "The air conditioning doesn't work",
-      "There are no towels in the bathroom"
+      "Klima",
+      "Televizor",
+      "Lift"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Una: *Alberto… klima ne radi, a vruće je!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "recepcija",
-     "line": "Izvolite?",
-     "translation": "Can I help you?",
-     "options": [
-      "Imam rezervaciju na ime Alberto.",
-      "Imam rezervacija na ime Alberto.",
-      "Sve naše prijatelje!"
+     "type": "fill",
+     "text": "Imam ___ na ime Alberto.",
+     "translation": "I have a booking in the name of Alberto.",
+     "accepted": [
+      "rezervaciju"
      ],
-     "correct": 0
+     "options": [
+      "rezervacija",
+      "rezervaciju"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Da li je doručak uključen?",
-     "translation": "Is breakfast included?",
-     "options": [
-      "Jesam, od sedam.",
-      "Jeste, od sedam.",
-      "Drugačija, brza!"
+     "type": "fill",
+     "text": "___, od sedam.",
+     "translation": "Yes, it is, from seven.",
+     "accepted": [
+      "Jeste"
      ],
-     "correct": 1
+     "options": [
+      "Jeste",
+      "Jesam"
+     ]
     },
     {
      "id": "e6",
@@ -482,9 +488,9 @@
      "translation": "A double room, please.",
      "answer": "pick",
      "options": [
-      "Dvokrevetna soba, molim.",
       "Možemo li da ostavimo ključ?",
-      "Nema tople vode u kupatilu."
+      "Dvokrevetna soba, molim.",
+      "Nema peškira!"
      ]
     },
     {
@@ -507,8 +513,8 @@
       "I've booked for two nights."
      ],
      "distractors": [
-      "clean",
-      "shall"
+      "id",
+      "name"
      ]
     },
     {
@@ -605,8 +611,8 @@
      "translation": "Here's my passport.",
      "answer": "pick",
      "options": [
-      "Nema peškira!",
-      "Izvolite ključ.",
+      "Za dve osobe, dve noći.",
+      "Gde je recepcija?",
       "Izvolite pasoš."
      ]
     },
@@ -631,7 +637,7 @@
      ],
      "distractors": [
       "free",
-      "someone"
+      "forgot"
      ]
     },
     {
@@ -728,9 +734,9 @@
      "translation": "The room is small, but clean.",
      "answer": "pick",
      "options": [
-      "Peškiri su u kupatilu.",
-      "Kafa je uključena.",
-      "Soba je mala, ali čista."
+      "Soba je mala, ali čista.",
+      "Imam rezervaciju.",
+      "Imate li ličnu kartu?"
      ]
     },
     {
@@ -753,8 +759,8 @@
       "The room is nice."
      ],
      "distractors": [
-      "more",
-      "to"
+      "excellent",
+      "what"
      ]
     },
     {
@@ -852,9 +858,9 @@
      "translation": "Breakfast isn't included.",
      "answer": "pick",
      "options": [
-      "Do kada treba da napustimo sobu?",
+      "Da li biste mogli da pošaljete peškire?",
       "Doručak nije uključen.",
-      "Rezervacija je za petak."
+      "Treba mi još peškira."
      ]
     },
     {
@@ -877,8 +883,8 @@
       "Is coffee included?"
      ],
      "distractors": [
-      "what",
-      "check"
+      "cold",
+      "booked"
      ]
     },
     {
@@ -976,8 +982,8 @@
      "answer": "pick",
      "options": [
       "Nema peškira u sobi.",
-      "Možemo li da ostavimo prtljag ovde?",
-      "Soba je na drugom spratu."
+      "Do jedanaest.",
+      "Hoćemo li da ostavimo prtljag?"
      ]
     },
     {
@@ -1000,8 +1006,8 @@
       "Could you send someone?"
      ],
      "distractors": [
-      "sorry",
-      "floor"
+      "i'm",
+      "when"
      ]
     },
     {
@@ -1099,8 +1105,8 @@
      "answer": "pick",
      "options": [
       "Možemo li da ostavimo prtljag ovde?",
-      "Lift ne radi, idemo peške.",
-      "Imamo sobu za dve noći."
+      "Izvolite ključ.",
+      "Opet nema tople vode!"
      ]
     },
     {
@@ -1123,8 +1129,8 @@
       "Thank you, everything was excellent."
      ],
      "distractors": [
-      "of",
-      "hot"
+      "forgot",
+      "eleven"
      ]
     },
     {
@@ -1199,9 +1205,9 @@
      "translation": "Could you send some towels?",
      "answer": "pick",
      "options": [
+      "Izvolite ključ.",
       "Dvokrevetna soba, molim.",
-      "Da li biste mogli da pošaljete peškire?",
-      "Nema peškira u sobi."
+      "Da li biste mogli da pošaljete peškire?"
      ]
     },
     {
@@ -1220,9 +1226,9 @@
      "translation": "I'm waiting for someone.",
      "answer": "pick",
      "options": [
+      "Hotel je mali, ali lep.",
       "Čekam nekoga.",
-      "Ključ je na recepciji.",
-      "Da li biste mogli da pošaljete peškire?"
+      "Hvala, sve je bilo odlično."
      ]
     },
     {
@@ -1241,8 +1247,8 @@
      "translation": "It's cold in the room.",
      "answer": "pick",
      "options": [
-      "Soba je na drugom spratu.",
-      "Imam rezervaciju na ime Alberto.",
+      "Da li biste mogli da pošaljete nekoga?",
+      "Treba mi još peškira.",
       "Hladno je u sobi."
      ]
     },
@@ -1263,8 +1269,8 @@
      "answer": "pick",
      "options": [
       "Doručak nije uključen.",
-      "Imate li ličnu kartu?",
-      "Idem na recepciju po ključ."
+      "Da li biste mogli da pošaljete peškire?",
+      "Imate li ličnu kartu?"
      ]
     },
     {
@@ -1283,9 +1289,9 @@
      "translation": "There's no hot water in the bathroom.",
      "answer": "pick",
      "options": [
+      "Imam rezervaciju na ime Alberto.",
       "Nema tople vode u kupatilu.",
-      "Recepcija je otvorena ceo dan.",
-      "Soba je mala, ali čista."
+      "Hvala, sve je bilo odlično."
      ]
     },
     {
@@ -1304,9 +1310,9 @@
      "translation": "Shall we leave the luggage?",
      "answer": "pick",
      "options": [
-      "Ključ je na recepciji.",
-      "Hoćemo li da ostavimo prtljag?",
-      "Izvolite ključ."
+      "Do kada?",
+      "Čekam nekoga.",
+      "Hoćemo li da ostavimo prtljag?"
      ]
     },
     {
@@ -1325,9 +1331,9 @@
      "translation": "I need more towels.",
      "answer": "pick",
      "options": [
-      "Hladno je u sobi.",
-      "Pasoš ili ličnu kartu, molim.",
-      "Treba mi još peškira."
+      "Treba mi još peškira.",
+      "Gde su peškiri?",
+      "Lift ne radi, idemo peške."
      ]
     },
     {
@@ -1346,9 +1352,9 @@
      "translation": "Where are the towels? Put the towels in the bathroom.",
      "answer": "pick",
      "options": [
+      "Recepcija je otvorena ceo dan.",
       "Gde su peškiri? Stavi peškire u kupatilo.",
-      "Imam rezervaciju.",
-      "Treba mi još peškira."
+      "Doručak je od sedam do deset."
      ]
     }
    ]
@@ -1400,7 +1406,7 @@
       "We need somewhere to stay for two nights."
      ],
      "distractors": [
-      "room",
+      "second",
       "people"
      ]
     },
@@ -1427,8 +1433,8 @@
       "How much is one night?"
      ],
      "distractors": [
-      "away",
-      "pay"
+      "or",
+      "need"
      ]
     },
     {
@@ -1454,8 +1460,8 @@
       "The guest house has only five rooms."
      ],
      "distractors": [
-      "by",
-      "let's"
+      "excellent",
+      "was"
      ]
     },
     {
@@ -1582,8 +1588,8 @@
       "I need a single room."
      ],
      "distractors": [
-      "on",
-      "are"
+      "booking",
+      "send"
      ]
     },
     {
@@ -1609,8 +1615,8 @@
       "There's a fan in the room."
      ],
      "distractors": [
-      "card",
-      "work"
+      "our",
+      "centre"
      ]
     },
     {
@@ -1636,8 +1642,8 @@
       "The maid comes at ten."
      ],
      "distractors": [
-      "are",
-      "name"
+      "i've",
+      "floor"
      ]
     },
     {
@@ -1729,8 +1735,8 @@
       "We want to check out."
      ],
      "distractors": [
-      "on",
-      "a"
+      "eleven",
+      "no"
      ]
     },
     {
@@ -1756,8 +1762,8 @@
       "Is breakfast at an extra charge?"
      ],
      "distractors": [
-      "when",
-      "stairs"
+      "all",
+      "cold"
      ]
     },
     {
@@ -1890,16 +1896,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Kakav je hotel?",
-     "translation": "What's the hotel like?",
-     "options": [
-      "Na godišnjem.",
-      "Mala, ali lepa.",
-      "Mali, ali lep."
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kakav je hotel?",
+     "accepted": [
+      "What's the hotel like?"
      ],
-     "correct": 2
+     "distractors": [
+      "card",
+      "an"
+     ]
     },
     {
      "id": "e3",
@@ -1952,9 +1958,9 @@
      "translation": "The towels are in the bathroom.",
      "answer": "pick",
      "options": [
+      "Klima ne radi.",
       "Peškiri su u kupatilu.",
-      "Za dve noći.",
-      "Izvinite, odmah dolazimo."
+      "Kafa je uključena."
      ]
     },
     {
@@ -1974,8 +1980,8 @@
      "answer": "pick",
      "options": [
       "Hotel je u centru Novog Sada.",
-      "Imam rezervaciju.",
-      "Imate li slobodnu sobu za večeras?"
+      "Da li je doručak uključen?",
+      "Lična karta, molim."
      ]
     },
     {

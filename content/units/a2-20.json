@@ -99,6 +99,18 @@
   "prognozi": {
    "en": "forecast (after prema, verujem)"
   },
+  "stignu": {
+   "en": "(they) arrive",
+   "vocab": "stici"
+  },
+  "urade": {
+   "en": "(that they) do",
+   "vocab": "uraditi"
+  },
+  "jave": {
+   "en": "(that they) let know: da se jave = that they get in touch",
+   "vocab": "javiti"
+  },
   "pljusak": {
    "en": "downpour",
    "vocab": "pljusak"
@@ -352,55 +364,53 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How hot will it be in Belgrade?",
-     "optionsLang": "en",
+     "question": "*Koliko će stepeni biti u Beogradu?*",
+     "optionsLang": "sr",
      "options": [
-      "Twenty-eight degrees",
-      "Thirty-eight degrees",
-      "Thirty degrees exactly"
+      "Dvadeset osam",
+      "Trideset osam",
+      "Trideset"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *U Beogradu će biti trideset osam stepeni!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What will the afternoon be like in Belgrade?",
-     "optionsLang": "en",
+     "question": "*Kakvo će vreme biti popodne?*",
+     "optionsLang": "sr",
      "options": [
-      "A storm and rain",
-      "Sunny and dry",
-      "Fog and cold"
+      "Oluja i kiša",
+      "Sunčano",
+      "Magla"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Popodne će biti oluja, padaće kiša.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kakva je prognoza?",
-     "translation": "What's the forecast?",
-     "options": [
-      "Biće sunčano.",
-      "Bilo je sunčano.",
-      "Biti sunčano."
+     "type": "fill",
+     "text": "___ sunčano.",
+     "translation": "It'll be sunny.",
+     "accepted": [
+      "Biće"
      ],
-     "correct": 0
+     "options": [
+      "Biće",
+      "Biti"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hoće li padati kiša?",
-     "translation": "Will it rain?",
-     "options": [
-      "Kiša će.",
-      "Pada popodne je.",
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "It'll rain in the afternoon.",
+     "accepted": [
       "Padaće popodne."
-     ],
-     "correct": 2
+     ]
     },
     {
      "id": "e6",
@@ -481,9 +491,9 @@
      "translation": "It'll rain.",
      "answer": "pick",
      "options": [
-      "Padaće kiša.",
-      "Magla je na putu.",
-      "Sutra će biti sparno."
+      "Noću će biti deset stepeni.",
+      "Prema prognozi, biće sunčano.",
+      "Padaće kiša."
      ]
     },
     {
@@ -521,8 +531,8 @@
       "It'll snow on Zlatibor."
      ],
      "distractors": [
-      "at",
-      "six"
+      "italy",
+      "and"
      ]
     },
     {
@@ -607,8 +617,8 @@
      "answer": "pick",
      "options": [
       "Noću minus pet.",
-      "Prema prognozi, padaće sneg.",
-      "Sparno je danas."
+      "Biće oko trideset stepeni.",
+      "Prema prognozi, biće sunčano."
      ]
     },
     {
@@ -631,8 +641,8 @@
       "In winter it's minus ten."
      ],
      "distractors": [
-      "to",
-      "just"
+      "believe",
+      "says"
      ]
     },
     {
@@ -730,8 +740,8 @@
      "translation": "It's muggy today.",
      "answer": "pick",
      "options": [
-      "U ponedeljak trideset dva, u utorak trideset pet.",
-      "Sutra ujutru magla, popodne sunčano.",
+      "Kakva je prognoza za vikend?",
+      "Uzmi kišobran.",
       "Sparno je danas."
      ]
     },
@@ -755,8 +765,8 @@
       "Tomorrow it'll be fresh."
      ],
      "distractors": [
-      "we'll",
-      "water"
+      "if",
+      "thirty"
      ]
     },
     {
@@ -857,8 +867,8 @@
      "translation": "At night storms and rain.",
      "answer": "pick",
      "options": [
-      "Sutra će biti sunčano.",
-      "Koliko će biti stepeni?",
+      "Verujem prognozi.",
+      "Kakva vrućina!",
       "Noću oluja i kiša."
      ]
     },
@@ -882,8 +892,8 @@
       "According to the forecast, it'll snow."
      ],
      "distractors": [
-      "how",
-      "sunny"
+      "change",
+      "already"
      ]
     },
     {
@@ -979,9 +989,9 @@
      "translation": "Take an umbrella, it'll rain.",
      "answer": "pick",
      "options": [
-      "Zavisi od prognoze.",
-      "Uzmi kišobran, padaće kiša.",
-      "Popodne će biti sunčano, idemo na plažu."
+      "Ne verujem prognozi.",
+      "Noću minus pet.",
+      "Uzmi kišobran, padaće kiša."
      ]
     },
     {
@@ -1004,8 +1014,8 @@
       "In the afternoon it'll be sunny, let's go to the beach."
      ],
      "distractors": [
-      "umbrella",
-      "road"
+      "degrees",
+      "ten"
      ]
     },
     {
@@ -1102,9 +1112,9 @@
      "translation": "Yesterday it was cold, and today it's muggy!",
      "answer": "pick",
      "options": [
-      "U Italiji je sad isto vruće.",
-      "Juče je bilo hladno, a danas sparno!",
-      "Biće oluja."
+      "Koliko će biti stepeni?",
+      "Prema prognozi, biće sunčano.",
+      "Juče je bilo hladno, a danas sparno!"
      ]
     },
     {
@@ -1141,8 +1151,8 @@
       "I believe tomorrow will be nice."
      ],
      "distractors": [
-      "there's",
-      "the"
+      "beach",
+      "snow"
      ]
     },
     {
@@ -1203,8 +1213,8 @@
      "translation": "We'll set off after breakfast.",
      "answer": "pick",
      "options": [
-      "Juče je bilo hladno, a danas sparno!",
-      "Sutra će biti sparno.",
+      "Hoće li padati kiša?",
+      "Krenućemo rano, u šest.",
       "Krenućemo posle doručka."
      ]
     },
@@ -1224,9 +1234,9 @@
      "translation": "It depends on the forecast.",
      "answer": "pick",
      "options": [
-      "Zavisi od prognoze.",
-      "Sutra će biti sunčano.",
-      "Noću minus pet."
+      "Noću minus pet.",
+      "Padaće popodne.",
+      "Zavisi od prognoze."
      ]
     },
     {
@@ -1256,9 +1266,9 @@
      "translation": "In the afternoon I'm going to the beach.",
      "answer": "pick",
      "options": [
-      "Ne verujem prognozi.",
-      "Popodne idem na plažu.",
-      "Noću će biti deset stepeni."
+      "Koliko će biti stepeni?",
+      "Magla je na putu.",
+      "Popodne idem na plažu."
      ]
     },
     {
@@ -1277,8 +1287,8 @@
      "translation": "At night it was minus two.",
      "answer": "pick",
      "options": [
-      "Noću minus pet.",
-      "Uzmi kišobran.",
+      "Zavisi od prognoze.",
+      "Verujem prognozi.",
       "Noću je bilo minus dva."
      ]
     },
@@ -1288,6 +1298,14 @@
      "type": "listen",
      "text": "Sutra će biti sparno.",
      "translation": "Tomorrow it'll be muggy.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Hoće li padati kiša?",
+     "translation": "Will it rain?",
      "answer": "type"
     }
    ]
@@ -1335,8 +1353,8 @@
       "What a downpour!"
      ],
      "distractors": [
-      "what's",
-      "is"
+      "for",
+      "weekend"
      ]
     },
     {
@@ -1362,8 +1380,8 @@
       "It's thundering and raining."
      ],
      "distractors": [
-      "early",
-      "after"
+      "just",
+      "going"
      ]
     },
     {
@@ -1389,8 +1407,8 @@
       "I don't believe the weather forecaster!"
      ],
      "distractors": [
-      "will",
-      "mountains"
+      "and",
+      "hot"
      ]
     },
     {
@@ -1494,8 +1512,8 @@
       "The day will be warm."
      ],
      "distractors": [
-      "tomorrow",
-      "minus"
+      "we'll",
+      "it'll"
      ]
     },
     {
@@ -1521,8 +1539,8 @@
       "A cold spell is coming tomorrow."
      ],
      "distractors": [
-      "on",
-      "rain"
+      "how",
+      "umbrella"
      ]
     },
     {
@@ -1548,8 +1566,8 @@
       "In winter there's black ice on the road."
      ],
      "distractors": [
-      "for",
-      "a"
+      "you",
+      "it's"
      ]
     },
     {
@@ -1668,8 +1686,8 @@
       "The humidity is high today."
      ],
      "distractors": [
-      "umbrella",
-      "warm"
+      "please",
+      "zlatibor"
      ]
     },
     {
@@ -1695,8 +1713,8 @@
       "The wind is blowing outside."
      ],
      "distractors": [
-      "depends",
-      "get"
+      "now",
+      "night"
      ]
     },
     {
@@ -1829,16 +1847,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Kakvo će biti vreme na moru?",
-     "translation": "What will the weather be like at the seaside?",
-     "options": [
-      "Bilo sunčano.",
-      "Biće sunčano.",
-      "Biće sunce je."
+     "type": "fill",
+     "text": "___ sunčano.",
+     "translation": "It'll be sunny.",
+     "accepted": [
+      "Biće"
      ],
-     "correct": 1
+     "options": [
+      "Biće",
+      "Bilo"
+     ]
     },
     {
      "id": "e3",
@@ -1881,8 +1899,8 @@
      "answer": "pick",
      "options": [
       "Javite se kad stignete!",
-      "Padaće kiša.",
-      "Uzmi kišobran, padaće kiša."
+      "Popodne idem na plažu.",
+      "Prekosutra će biti oblačno."
      ]
     },
     {
@@ -1901,8 +1919,8 @@
      "translation": "Please get in touch tomorrow.",
      "answer": "pick",
      "options": [
-      "Prema prognozi, biće sunčano.",
-      "Padaće kiša.",
+      "Biće sunčano.",
+      "Ujutru je magla.",
       "Javite se sutra, molim Vas."
      ]
     },
@@ -1923,8 +1941,8 @@
      "answer": "pick",
      "options": [
       "Sve zavisi od prognoze.",
-      "Krenućemo rano, u šest.",
-      "Ako bude oluja, ostajemo kod kuće."
+      "Noću je bilo minus dva.",
+      "Biće oko trideset stepeni."
      ]
     }
    ]
@@ -2000,68 +2018,65 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "How are they going to Greece?",
-    "optionsLang": "en",
+    "question": "*Kako idu u Grčku?*",
+    "optionsLang": "sr",
     "options": [
-     "By bus",
-     "By plane",
-     "By car"
+     "Autobusom",
+     "Autom",
+     "Vozom"
     ],
-    "correct": 2
+    "correct": 1,
+    "note": "Alberto: *Sutra ujutru! Idemo autom u Grčku.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Who's coming with them?",
-    "optionsLang": "en",
+    "question": "*Ko ide na more sa Unom i Albertom?*",
+    "optionsLang": "sr",
     "options": [
      "Tara",
      "Luka",
      "Marko"
     ],
-    "correct": 1
+    "correct": 1,
+    "note": "Una: *Nedelju dana. Luka dolazi sa nama.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Lidija ask them to do?",
-    "optionsLang": "en",
+    "question": "*Šta treba da urade kad stignu?*",
+    "optionsLang": "sr",
     "options": [
-     "Let her know when they arrive",
-     "Call her every single evening",
-     "Bring her a present from the trip"
+     "Da idu na plažu",
+     "Da jedu ribu",
+     "Da se jave Lidiji"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Lidija: *Uzmite kremu za sunčanje! I javite se kad stignete.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "lidija",
-    "line": "Koliko ćete ostati?",
-    "translation": "How long will you stay?",
-    "options": [
-     "Nedelja dana.",
-     "Sutra ujutru! Idemo autom u Grčku.",
-     "Nedelju dana."
-    ],
-    "correct": 2
+    "type": "listen",
+    "text": "Nedelju dana.",
+    "translation": "A week.",
+    "answer": "type"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "lidija",
-    "line": "Javite se kad stignete!",
-    "translation": "Let me know when you arrive!",
-    "options": [
-     "Hoćemo, obećavam!",
-     "Kad stignete.",
-     "Hoćete, obećavam!"
+    "type": "fill",
+    "text": "___, obećavam!",
+    "translation": "We will, I promise!",
+    "accepted": [
+     "Hoćemo"
     ],
-    "correct": 0
+    "options": [
+     "Hoćete",
+     "Hoćemo"
+    ]
    }
   ]
  }

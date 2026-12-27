@@ -361,55 +361,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the flat like?",
-     "optionsLang": "en",
+     "question": "*Kakav je stan?*",
+     "optionsLang": "sr",
      "options": [
-      "Ugly",
-      "Big and old",
-      "Small but new"
+      "Mali, ali nov",
+      "Ružan",
+      "Veliki i star"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Jako je lep! Mali je, ali je nov.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the kitchen like?",
-     "optionsLang": "en",
+     "question": "*Kakva je kuhinja?*",
+     "optionsLang": "sr",
      "options": [
-      "Big",
-      "Old and ugly",
-      "New and nice"
+      "Stara i ružna",
+      "Nova i lepa",
+      "Velika"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Kuhinja je stara i ružna.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kakav je novi stan?",
-     "translation": "What's the new flat like?",
-     "options": [
-      "Kakav je.",
-      "Jako je lepa!",
-      "Jako je lep!"
+     "type": "fill",
+     "text": "Jako je ___!",
+     "translation": "The flat is very nice!",
+     "accepted": [
+      "lep"
      ],
-     "correct": 2
+     "options": [
+      "lep",
+      "lepa"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kakva je serija?",
-     "translation": "What's the series like?",
-     "options": [
-      "Nije loša!",
-      "Kakva je.",
-      "Nije loš!"
+     "type": "fill",
+     "text": "Nije ___!",
+     "translation": "The series isn't bad!",
+     "accepted": [
+      "loša"
      ],
-     "correct": 0
+     "options": [
+      "loš",
+      "loša"
+     ]
     },
     {
      "id": "e6",
@@ -490,9 +492,9 @@
      "translation": "The coffee is bad here.",
      "answer": "pick",
      "options": [
-      "Kompjuter je nov i dobar.",
-      "Kafa je loša ovde.",
-      "Dosadno je ovde."
+      "Ova haljina je ružna? Nije, lepa je!",
+      "Zanimljivo!",
+      "Kafa je loša ovde."
      ]
     },
     {
@@ -618,9 +620,9 @@
      "translation": "The old town is beautiful.",
      "answer": "pick",
      "options": [
-      "Moj kompjuter je star.",
-      "Imam ideju!",
-      "Stari grad je lep."
+      "Stari grad je lep.",
+      "Čitam zanimljivu knjigu.",
+      "Kakav je film?"
      ]
     },
     {
@@ -746,9 +748,9 @@
      "translation": "I'm reading an interesting book.",
      "answer": "pick",
      "options": [
-      "Imam ideju!",
-      "Zanimljivo!",
-      "Čitam zanimljivu knjigu."
+      "Moj kompjuter je star.",
+      "Čitam zanimljivu knjigu.",
+      "Knjiga je zanimljiva."
      ]
     },
     {
@@ -875,9 +877,9 @@
      "translation": "What's the beer like?",
      "answer": "pick",
      "options": [
-      "Imam zanimljivu ideju!",
-      "Dosadno je ovde.",
-      "Kakvo je pivo?"
+      "Kakvo je pivo?",
+      "Film je grozan!",
+      "Kafa je loša ovde."
      ]
     },
     {
@@ -1015,8 +1017,8 @@
      "answer": "pick",
      "options": [
       "Baš je dobar film!",
-      "Ružan je, ali je jeftin.",
-      "Gledam lepu sobu."
+      "Kafa je loša ovde.",
+      "Ružan je, ali je jeftin."
      ]
     },
     {
@@ -1142,9 +1144,9 @@
      "translation": "Una has a nice jacket.",
      "answer": "pick",
      "options": [
-      "Kakav je stan?",
-      "Una ima lepu jaknu.",
-      "Nije loš!"
+      "Nije loš!",
+      "Imam dobru ideju.",
+      "Una ima lepu jaknu."
      ]
     },
     {
@@ -1270,8 +1272,8 @@
      "answer": "pick",
      "options": [
       "Ovaj auto je ružan.",
-      "Film je dosadan.",
-      "Jako je teško."
+      "Kakva je knjiga? Zanimljiva.",
+      "Imam ideju!"
      ]
     },
     {
@@ -1336,9 +1338,9 @@
      "translation": "This place is boring.",
      "answer": "pick",
      "options": [
-      "Telefon je star, a kompjuter je nov.",
-      "Ovo mesto je dosadno.",
-      "Kakva je knjiga? Zanimljiva."
+      "Kakvo je selo? Malo i staro.",
+      "Ova haljina je ružna? Nije, lepa je!",
+      "Ovo mesto je dosadno."
      ]
     },
     {
@@ -1381,7 +1383,7 @@
      "translation": "I have an interesting idea!",
      "answer": "pick",
      "options": [
-      "Selo je veliko.",
+      "Ovo je novo mesto.",
       "Film je dobar, a serija je loša.",
       "Imam zanimljivu ideju!"
      ]
@@ -1486,16 +1488,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kakva je kafa?",
-     "translation": "What's the coffee like?",
-     "options": [
-      "Kakva.",
-      "Loša!",
-      "Loš!"
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kakva je kafa?",
+     "accepted": [
+      "What's the coffee like?"
      ],
-     "correct": 1
+     "distractors": [
+      "serbian",
+      "your"
+     ]
     },
     {
      "id": "e3",
@@ -1547,8 +1549,8 @@
      "translation": "The film is very boring.",
      "answer": "pick",
      "options": [
-      "U kraju ima puno kafića.",
-      "Kakva je serija?",
+      "Čitam zanimljivu knjigu.",
+      "Imam ideju!",
       "Film je vrlo dosadan."
      ]
     },
@@ -1582,9 +1584,9 @@
      "translation": "It's easy!",
      "answer": "pick",
      "options": [
-      "Auto je nov.",
-      "Jako je teško.",
-      "Lako je!"
+      "Lako je!",
+      "Pivo je novo?",
+      "U kraju ima puno kafića."
      ]
     }
    ]

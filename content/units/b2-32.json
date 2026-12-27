@@ -174,6 +174,10 @@
    "en": "umbrella (genitive)",
    "vocab": "kisobran"
   },
+  "oluje": {
+   "en": "storm (genitive)",
+   "vocab": "oluja"
+  },
   "planinar": {
    "en": "hiker, mountaineer",
    "vocab": "planinar"
@@ -518,68 +522,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What happened to Alberto's sandwich?",
-     "optionsLang": "en",
+     "question": "*Šta je vetar uzeo Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "He ate it",
-      "The wind took it",
-      "Nenad sat on it"
+      "Jabuku",
+      "Sendvič",
+      "Kišobran"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *I ode moj sendvič. Uze ga vetar!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where did they shelter?",
-     "optionsLang": "en",
+     "question": "*Gde su se sakrili od oluje?*",
+     "optionsLang": "sr",
      "options": [
-      "In a hut",
-      "In a cave",
-      "Under a tree"
+      "U pećini",
+      "Pod drvetom",
+      "U kući"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Nenad: *U pećini! Alberto reče: \"Evo, tu je suvo.\"*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Who was already there?",
-     "optionsLang": "en",
+     "question": "*Ko je već bio u pećini?*",
+     "optionsLang": "sr",
      "options": [
-      "A bear",
-      "Two hikers",
-      "A goat"
+      "Medved",
+      "Koza",
+      "Lisica"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Koza. Uze moju jabuku i pobeže!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Ode autobus!",
-     "translation": "There goes the bus!",
-     "options": [
-      "Reče ti da požurimo!",
-      "Od mog ćaleta.",
-      "Rekoh ti da požurimo!"
+     "type": "fill",
+     "text": "___ ti da požurimo!",
+     "translation": "I told you we should hurry!",
+     "accepted": [
+      "Rekoh"
      ],
-     "correct": 2
+     "options": [
+      "Reče",
+      "Rekoh"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kasno je. Odoh ja!",
-     "translation": "It's late. I'm off!",
-     "options": [
-      "Kad si otišao?",
-      "Važi, ćao! Čujemo se.",
-      "Kao bubreg u loju! Mama kuva."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "OK, bye! Talk soon.",
+     "accepted": [
+      "Važi, ćao! Čujemo se."
      ],
-     "correct": 1
+     "distractors": [
+      "manja",
+      "sakrijem"
+     ]
     },
     {
      "id": "e7",
@@ -667,9 +674,9 @@
      "translation": "I'm off to get bread, I'll be right back.",
      "answer": "pick",
      "options": [
-      "Kad videh cenu, pala mi je sekira.",
-      "Pao je sneg. Pade sneg!",
-      "Odoh po hleb, vraćam se odmah."
+      "Rekoh ja: biće kiše!",
+      "Odoh po hleb, vraćam se odmah.",
+      "Odosmo mi na planinu!"
      ]
     },
     {
@@ -692,8 +699,8 @@
       "I'm starving, when do we eat?"
      ],
      "distractors": [
-      "clear",
-      "power's"
+      "vanished",
+      "slept"
      ]
     },
     {
@@ -796,9 +803,9 @@
      "translation": "Marko said he was coming, and vanished.",
      "answer": "pick",
      "options": [
-      "Odoh ja!",
       "Marko reče da dolazi, i nestade.",
-      "U jesen lišće pada."
+      "U jesen lišće pada.",
+      "Od gladi ne mogu da mislim."
      ]
     },
     {
@@ -821,8 +828,8 @@
       "They said on television it's going to snow."
      ],
      "distractors": [
-      "starving",
-      "eat"
+      "in",
+      "old"
      ]
     },
     {
@@ -925,9 +932,9 @@
      "translation": "We're late, hurry up!",
      "answer": "pick",
      "options": [
-      "Videh vodopad, prelep je!",
-      "U pećini je mrak.",
-      "Zakasnismo, požuri!"
+      "Zakasnismo, požuri!",
+      "Rekoše nam da je most zatvoren.",
+      "Došli su gosti! Dođoše gosti!"
      ]
     },
     {
@@ -950,8 +957,8 @@
       "Rain on the wedding day: that's that ruined!"
      ],
      "distractors": [
-      "right",
-      "gorgeous"
+      "snapped",
+      "hen"
      ]
     },
     {
@@ -1033,8 +1040,8 @@
       "The fox came, took the hen and ran away."
      ],
      "distractors": [
-      "branch",
-      "whose"
+      "i'll",
+      "up"
      ],
      "grammar": "aorist-forms"
     },
@@ -1046,9 +1053,9 @@
      "translation": "Winter came, snow fell, the food ran out.",
      "answer": "pick",
      "options": [
-      "Odoh ja!",
-      "Dođe zima, pade sneg, nestade hrane.",
-      "Odosmo mi na planinu!"
+      "Kiša na dan svadbe: ode mast u propast!",
+      "Dođoše gosti, a ja u pidžami!",
+      "Dođe zima, pade sneg, nestade hrane."
      ]
     },
     {
@@ -1069,8 +1076,8 @@
       "The guests arrived, and me in my pyjamas!"
      ],
      "distractors": [
-      "died",
-      "hungry"
+      "say",
+      "thanks"
      ]
     },
     {
@@ -1081,9 +1088,9 @@
      "translation": "I fell off my bike, but it's nothing serious.",
      "answer": "pick",
      "options": [
-      "Šta reče? Ne čujem te!",
-      "Padoh sa bicikla, ali ništa strašno.",
-      "Nestade struje. Gde je baterijska lampa?"
+      "Odoh po hleb, vraćam se odmah.",
+      "Nestade struje. Gde je baterijska lampa?",
+      "Padoh sa bicikla, ali ništa strašno."
      ]
     },
     {
@@ -1162,9 +1169,9 @@
      "translation": "Everybody came except Miloš.",
      "answer": "pick",
      "options": [
-      "Umreh od gladi, kad jedemo?",
-      "Dođoše svi osim Miloša.",
-      "Stigosmo! Evo hotela!"
+      "Došli su gosti! Dođoše gosti!",
+      "Rekoše na televiziji da će sneg.",
+      "Dođoše svi osim Miloša."
      ],
      "grammar": "aorist-forms"
     },
@@ -1186,8 +1193,8 @@
       "We got there in two hours, the path's easy."
      ],
      "distractors": [
-      "million",
-      "going"
+      "get",
+      "bed"
      ]
     },
     {
@@ -1198,9 +1205,9 @@
      "translation": "They told us the bridge was closed.",
      "answer": "pick",
      "options": [
+      "Grana je pukla.",
       "Rekoše nam da je most zatvoren.",
-      "Šator je pored potoka.",
-      "Umreh od smeha!"
+      "Rekoh ti!"
      ]
     },
     {
@@ -1237,8 +1244,8 @@
       "The power's gone. Where's the torch?"
      ],
      "distractors": [
-      "yellow",
-      "hurry"
+      "fox",
+      "hear"
      ]
     },
     {
@@ -1319,9 +1326,9 @@
      "translation": "It has snowed. It's snowed!",
      "answer": "pick",
      "options": [
-      "Ode autobus!",
-      "Grane su pune snega.",
-      "Pao je sneg. Pade sneg!"
+      "Pao je sneg. Pade sneg!",
+      "Joj, padoh!",
+      "Šator je pored potoka."
      ]
     },
     {
@@ -1344,8 +1351,8 @@
       "I told you! I told you so!"
      ],
      "distractors": [
-      "bed",
-      "take"
+      "cold",
+      "want"
      ]
     },
     {
@@ -1429,8 +1436,8 @@
      "answer": "pick",
      "options": [
       "Stena je visoka kao kuća.",
-      "Joj, padoh!",
-      "Zakasnismo na voz!"
+      "Kakav prelep dan!",
+      "Dođoše gosti, a ja u pidžami!"
      ]
     },
     {
@@ -1450,8 +1457,8 @@
      "answer": "pick",
      "options": [
       "Umreh od smeha!",
-      "Spavali smo u pećini.",
-      "Kiša na dan svadbe: ode mast u propast!"
+      "Hoćeš li sendvič sa sirom?",
+      "Spavali smo u pećini."
      ]
     },
     {
@@ -1470,8 +1477,8 @@
      "translation": "The cave's a million years old.",
      "answer": "pick",
      "options": [
-      "Kiša na dan svadbe: ode mast u propast!",
-      "Idemo na vodopad!",
+      "Rekoh ti!",
+      "U jesen lišće pada.",
       "Pećina je stara milion godina."
      ]
     },
@@ -1491,9 +1498,9 @@
      "translation": "Whose torch is this?",
      "answer": "pick",
      "options": [
-      "Pratimo stazu do reke.",
-      "Grane su pune snega.",
-      "Čija je ovo baterijska lampa?"
+      "Čija je ovo baterijska lampa?",
+      "I onda on reče: \"Idemo!\"",
+      "Staza je puna blata."
      ]
     },
     {
@@ -1512,9 +1519,9 @@
      "translation": "Miloš came, ate everything and left.",
      "answer": "pick",
      "options": [
-      "Pećina je stara milion godina.",
-      "Miloš dođe, pojede sve i ode.",
-      "Stigosmo za dva sata, staza je laka."
+      "Staza je puna blata.",
+      "Pade mi telefon u potok!",
+      "Miloš dođe, pojede sve i ode."
      ]
     },
     {
@@ -1542,8 +1549,8 @@
      "answer": "pick",
      "options": [
       "Rekoše nam da je most zatvoren.",
-      "Uze ključeve i ode.",
-      "Mačka pobeže kroz prozor."
+      "Mačka pobeže kroz prozor.",
+      "Lisica dođe, uze kokošku i pobeže."
      ]
     },
     {
@@ -1592,9 +1599,9 @@
      "translation": "Do you want a cheese sandwich?",
      "answer": "pick",
      "options": [
-      "Odosmo mi, hvala na večeri!",
       "Hoćeš li sendvič sa sirom?",
-      "Marko reče da dolazi, i nestade."
+      "Odoh ja, vidimo se sutra!",
+      "Rekoh ja: biće kiše!"
      ]
     },
     {
@@ -1613,9 +1620,9 @@
      "translation": "What a gorgeous day!",
      "answer": "pick",
      "options": [
-      "Kad videh cenu, pala mi je sekira.",
+      "Kakav prelep dan!",
       "U pećini je mrak.",
-      "Kakav prelep dan!"
+      "Od gladi ne mogu da mislim."
      ]
     }
    ]
@@ -1667,8 +1674,8 @@
       "Nenad is an experienced hiker."
      ],
      "distractors": [
-      "that",
-      "for"
+      "we've",
+      "follow"
      ]
     },
     {
@@ -1694,8 +1701,8 @@
       "The climb takes three hours."
      ],
      "distractors": [
-      "starving",
-      "going"
+      "food",
+      "go"
      ]
     },
     {
@@ -1721,8 +1728,8 @@
       "Don't go near the cliff!"
      ],
      "distractors": [
-      "mine",
-      "be"
+      "still",
+      "day"
      ]
     },
     {
@@ -1849,8 +1856,8 @@
       "Bring a compass and a map."
      ],
      "distractors": [
-      "hungry",
-      "no"
+      "top",
+      "sandwich"
      ]
     },
     {
@@ -1876,8 +1883,8 @@
       "Hold on to the rope."
      ],
      "distractors": [
-      "want",
-      "snow"
+      "winter",
+      "yellow"
      ]
     },
     {
@@ -1903,8 +1910,8 @@
       "We had a rest in the meadow."
      ],
      "distractors": [
-      "view",
-      "laughing"
+      "rocks",
+      "see"
      ]
     },
     {
@@ -2008,8 +2015,8 @@
       "There's a storm coming!"
      ],
      "distractors": [
-      "yellow",
-      "slept"
+      "be",
+      "except"
      ]
     },
     {
@@ -2035,8 +2042,8 @@
       "We took shelter under a tree."
      ],
      "distractors": [
-      "stream",
-      "died"
+      "price",
+      "we're"
      ]
     },
     {
@@ -2062,8 +2069,8 @@
       "The rescuers arrived quickly."
      ],
      "distractors": [
-      "thanks",
-      "we're"
+      "my",
+      "from"
      ]
     },
     {
@@ -2258,9 +2265,9 @@
      "translation": "We follow the path to the river.",
      "answer": "pick",
      "options": [
+      "Dođe zima, pade sneg, nestade hrane.",
       "Pratimo stazu do reke.",
-      "Pili smo vodu iz potoka.",
-      "Padoh sa bicikla, ali ništa strašno."
+      "Pili smo vodu iz potoka."
      ]
     },
     {
@@ -2280,8 +2287,8 @@
      "answer": "pick",
      "options": [
       "Grane su pune snega.",
-      "Zakasnismo na voz!",
-      "Lišće je žuto i crveno."
+      "Došli su gosti! Dođoše gosti!",
+      "Umreh od smeha!"
      ]
     },
     {
@@ -2300,9 +2307,9 @@
      "translation": "The leaves fall in autumn.",
      "answer": "pick",
      "options": [
-      "Idemo na vodopad!",
-      "Uze ključeve i ode.",
-      "U jesen lišće pada."
+      "Padoh sa bicikla, ali ništa strašno.",
+      "U jesen lišće pada.",
+      "Rekoh ti!"
      ]
     },
     {
@@ -2321,8 +2328,8 @@
      "translation": "We drank water from the stream.",
      "answer": "pick",
      "options": [
-      "Autobus je otišao.",
-      "Pećina je stara milion godina.",
+      "I onda on reče: \"Idemo!\"",
+      "Čija je ovo baterijska lampa?",
       "Pili smo vodu iz potoka."
      ]
     },

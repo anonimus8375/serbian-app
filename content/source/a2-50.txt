@@ -94,12 +94,12 @@ you: Hvala Vam mnogo! = Thank you very much!
 una: Zvaću babu. Reći ću joj da ćemo zakasniti. = I'll call granny. I'll tell her we'll be late.
 you: I Taru… Ona ne zna da joj je pukla guma! = And Tara… She doesn't know she's got a flat tyre!
 
-qe: What's the first problem? -> They missed the turning | They lost the wallet | They ran out of petrol
-qe: How far is the petrol station? -> Five kilometres | Fifty kilometres | Next to them
-say una: Šta sad da radimo? = What do we do now? -> Ne brini, rešićemo. | Ne brini, rešeno je je. | Ustajem u sedam.
-say turista: Mogu li da Vam pomognem? = Can I help you? -> Pukla mi je guma. | Pukla sam guma. | Guma je.
+qs: Šta su propustili? -> Skretanje | Ručak | Autobus @1
+qs: Koliko je daleko benzinska pumpa? -> Pet kilometara | Pedeset kilometara | Pet minuta @7
+s listen: Ne brini, rešićemo. = Don't worry, we'll sort it out.
+s tiles: Pukla mi je guma. = I've got a flat tyre.
 q: “Where's the nearest petrol station?”: -> Gde je najbliža benzinska pumpa? | Gde je najbliži benzinska pumpa? | Gde najbliža pumpa je?
-match: guma = tyre; mehaničar = mechanic; problem = problem; kvar = breakdown; propustili = missed (plural)
+match: guma = tyre; mehaničar = mechanic; problem = problem; propustili = missed (plural)
 
 ## lesson Lost [parts]
 s tiles: Propustili smo skretanje. = We missed the turning.
@@ -191,7 +191,7 @@ roleplay: Your turn: sort out the flat tyre
 + Hvala, mnogo ste nam pomogli! -> end
 - Hvala ti mnogo. :: To a stranger: *Hvala Vam*.
 
-say duda: Zašto kasnite, deco? = Why are you late, kids? -> Pukla nam je guma, izvinite, baba. | Pukla nam je guma, izvinite, baba je. | Svi naši prijatelji, oko petnaest.
+s tiles: Pukla nam je guma, izvinite, baba. = We had a flat tyre, sorry, Grandma.
 s type: Imamo problem sa autom. = We have a problem with the car.
 s tiles: Policija je na putu. = The police are on their way.
 s listen: Najbliža pumpa radi? Radi. = Is the nearest petrol station open? It is.
@@ -216,6 +216,8 @@ s pick: Nemoj da zakasniš na voz. = Don't miss the train.
 s listen: Požuri, da ne zakasniš! = Hurry, so you're not late!
 s listen: Taj problem je rešen. = That problem is solved.
 s listen: Čekamo te na benzinskoj pumpi. = We're waiting for you at the petrol station.
+s listen: Hvala što ste nam pomogli. = Thank you for helping us.
+s listen: Super, sve je rešeno! = Great, everything's sorted!
 
 ## extra Under the bonnet
 akumulator = car battery [n m] | Akumulator je prazan. = The battery is flat.

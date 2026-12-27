@@ -83,10 +83,10 @@ you: Dobro, samo jednu. = OK, just one.
 lidija: Dolazite opet! I javljajte se! = Come again! And keep in touch!
 you: Hoćemo. Hvala na svemu! = We will. Thanks for everything!
 
-qe: Who made the sarma? -> Lidija, this morning | Nenad, last night | Una and her granny
-qe: What does Nenad offer? -> One rakija | A coffee | More sarma
-say lidija: Uzimaj, ima još! = Go on, there's more! -> Hvala, ne mogu više. | Hvala, uzimaj više. | Predivno je, mirno!
-say nenad: Popij bar jednu! = At least have one! -> Dobro, samo jednu. | Dobro, pij jednu. | Puno posla, ali dobro.
+qs: Kad je Lidija napravila sarmu? -> Jutros | Sinoć | Juče @3
+qs: Šta hoće Nenad? -> Da popije rakiju sa Albertom | Da popije kafu | Da jede sarmu @7
+s tiles: Hvala, ne mogu više. = Thanks, I can't eat any more.
+s type: Dobro, samo jednu. = OK, just one.
 aspect: Lidija: ___, ___, ima još! = Go on, take more, there's plenty! -> *Uzimaj | Uzmi :: An insistent, warm invitation: *uzimaj*.
 match: uzimaj = go on, take more; ulazi = come in; popij = drink up; bar = at least; hvala na svemu = thanks for everything
 
@@ -185,7 +185,7 @@ roleplay: Your turn: lunch at Lidija's
 + Hvala na svemu, bilo je divno! -> end
 - Dolazi opet! :: You're the guest: thank them, *Hvala na svemu!*
 
-say tara: Sutra putujem za Grčku! = I'm off to Greece tomorrow! -> Super! Čuvaj se i javljaj se! | Super! Čuvaj se i nemoj! | Stari prijatelji sa fakulteta.
+s tiles: Super! Čuvaj se i javljaj se! = Great! Take care and keep in touch!
 s type: Uzmi još jedno parče. = Take another slice.
 s tiles: Nemoj da zaboraviš pasoš! = Don't forget your passport!
 s listen: Ne pričaj dok jedeš! = Don't talk while you're eating!

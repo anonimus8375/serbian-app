@@ -135,6 +135,14 @@
    "en": "cats",
    "vocab": "macke"
   },
+  "mejlove": {
+   "en": "emails (as object)",
+   "vocab": "mejl"
+  },
+  "pogleda": {
+   "en": "(he, she) takes a look",
+   "vocab": "pogledati"
+  },
   "korisnik": {
    "en": "user",
    "vocab": "korisnik"
@@ -515,68 +523,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Una think Alberto looks at on his phone?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto gleda na telefonu, po Uni?*",
+     "optionsLang": "sr",
      "options": [
-      "Emails",
-      "Cats",
-      "The news"
+      "Vesti",
+      "Mačke",
+      "Mejlove"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *Vesti? Gledaš mačke!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How do they know the message is a scam?",
-     "optionsLang": "en",
+     "question": "*Kako znaju da je poruka prevara?*",
+     "optionsLang": "sr",
      "options": [
-      "Tara has sent it to everyone as a joke",
-      "Duda never orders anything online",
-      "The link doesn't open on Duda's phone"
+      "Baba ništa ne naručuje preko interneta",
+      "Poruka je na engleskom",
+      "Link ne radi"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Tara: *Baba? Preko interneta? Nikad u životu!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Why didn't Duda give her card number?",
-     "optionsLang": "en",
+     "question": "*Zašto baba nije dala broj kartice?*",
+     "optionsLang": "sr",
      "options": [
-      "She hasn't got a card",
-      "She lost it",
-      "She doesn't trust Tara"
+      "Nema karticu",
+      "Izgubila je karticu",
+      "Zaboravila je broj"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Tara: *Nije. Traže broj kartice, a ona nema karticu!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta radiš na telefonu ceo dan?",
-     "translation": "What do you do on your phone all day?",
-     "options": [
-      "Samo provodiš vesti!",
-      "Zato što spavam premalo.",
-      "Samo pratim vesti!"
+     "type": "fill",
+     "text": "Samo ___ vesti!",
+     "translation": "I'm just following the news!",
+     "accepted": [
+      "pratim"
      ],
-     "correct": 2
+     "options": [
+      "pratim",
+      "provodiš"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Baba je dobila poruku i link.",
-     "translation": "Granny got a message and a link.",
-     "options": [
-      "To je prevara! Obriši poruku.",
-      "Neko koga ne poznajem.",
-      "To je dostava! Okači poruku."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's a scam! Delete the message.",
+     "accepted": [
+      "To je prevara! Obriši poruku."
      ],
-     "correct": 0
+     "distractors": [
+      "osamdeset",
+      "petsto"
+     ]
     },
     {
      "id": "e7",
@@ -660,9 +671,9 @@
      "translation": "Which app is best for Serbian?",
      "answer": "pick",
      "options": [
-      "Koja aplikacija je najbolja za srpski?",
       "Naručio sam večeru, stiže za pola sata.",
-      "Vesna voli mačke."
+      "Vikend provodiš na telefonu!",
+      "Koja aplikacija je najbolja za srpski?"
      ]
     },
     {
@@ -685,8 +696,8 @@
       "This app helps me a lot."
      ],
      "distractors": [
-      "hasn't",
-      "find"
+      "should",
+      "una"
      ]
     },
     {
@@ -784,9 +795,9 @@
      "translation": "I posted a photo from the wedding.",
      "answer": "pick",
      "options": [
-      "Okačio sam sliku sa svadbe.",
-      "Ne radi mi internet.",
-      "Moja lozinka više ne radi."
+      "Izgubio sam karticu!",
+      "Potpuno se slažem.",
+      "Okačio sam sliku sa svadbe."
      ]
     },
     {
@@ -809,8 +820,8 @@
       "Her post is funny."
      ],
      "distractors": [
-      "are",
-      "give"
+      "working",
+      "send"
      ]
     },
     {
@@ -912,9 +923,9 @@
      "translation": "The parcel's arriving on Friday.",
      "answer": "pick",
      "options": [
+      "Stalno si na telefonu!",
       "Paket stiže u petak.",
-      "Okači sliku!",
-      "Ne daj im svoje podatke."
+      "Ne radi mi internet."
      ]
     },
     {
@@ -937,8 +948,8 @@
       "I've ordered dinner, it'll be here in half an hour."
      ],
      "distractors": [
-      "order",
-      "somebody's"
+      "eyes",
+      "i"
      ]
     },
     {
@@ -1040,9 +1051,9 @@
      "translation": "I spend the weekend without my phone.",
      "answer": "pick",
      "options": [
-      "Pošalji mi link.",
-      "Okačio sam sliku sa svadbe.",
-      "Vikend provodim bez telefona."
+      "Vikend provodim bez telefona.",
+      "Lako je naći vesti preko interneta.",
+      "Klikni ovde i sačekaj."
      ]
     },
     {
@@ -1065,8 +1076,8 @@
       "When I look at the screen, my eyes hurt."
      ],
      "distractors": [
-      "better",
-      "they're"
+      "whole",
+      "everything"
      ]
     },
     {
@@ -1164,8 +1175,8 @@
      "answer": "pick",
      "options": [
       "Nikom ne daj lozinku.",
-      "Ova aplikacija mi mnogo pomaže.",
-      "Lepa slika! Hoćeš li je okačiti?"
+      "Ne radi mi internet.",
+      "Ne treba sve okačiti na internet."
      ]
     },
     {
@@ -1188,8 +1199,8 @@
       "I've forgotten my password."
      ],
      "distractors": [
-      "media",
-      "link"
+      "cook",
+      "too"
      ]
     },
     {
@@ -1291,9 +1302,9 @@
      "translation": "Without the internet I couldn't work.",
      "answer": "pick",
      "options": [
+      "Koja aplikacija je najbolja za srpski?",
       "Bez interneta ne bih mogao da radim.",
-      "Neko me zove, moram da se javim.",
-      "Vikend provodiš na telefonu!"
+      "Nisam na mrežama već godinu dana."
      ]
     },
     {
@@ -1316,8 +1327,8 @@
       "The advantage is that I can see Mum and Dad."
      ],
      "distractors": [
-      "we",
-      "give"
+      "i've",
+      "order"
      ]
     },
     {
@@ -1396,9 +1407,9 @@
      "translation": "You shouldn't post everything online.",
      "answer": "pick",
      "options": [
-      "Naručio sam večeru, stiže za pola sata.",
-      "Ne treba sve okačiti na internet.",
-      "Dostava je besplatna."
+      "Njena objava je smešna.",
+      "Ne daj im svoje podatke.",
+      "Ne treba sve okačiti na internet."
      ]
     },
     {
@@ -1417,9 +1428,9 @@
      "translation": "Why did you click on that?",
      "answer": "pick",
      "options": [
-      "Moj nalog ne radi.",
-      "Po meni, to je dobra ideja.",
-      "Zašto si kliknula na to?"
+      "Zašto si kliknula na to?",
+      "Nikom ne daj lozinku.",
+      "Stalno si na telefonu!"
      ]
     },
     {
@@ -1438,8 +1449,8 @@
      "translation": "Delete that photo, please!",
      "answer": "pick",
      "options": [
-      "U moje vreme smo razgovarali.",
-      "Ne radi mi internet.",
+      "Moj nalog ne radi.",
+      "Okačio sam sliku sa svadbe.",
       "Obriši tu sliku, molim te!"
      ]
     },
@@ -1459,9 +1470,9 @@
      "translation": "You spend the weekend on your phone!",
      "answer": "pick",
      "options": [
-      "To je prevara!",
       "Vikend provodiš na telefonu!",
-      "Zašto si kliknula na to?"
+      "Naručio sam poklon za Unu.",
+      "Ekran mi ne radi."
      ]
     },
     {
@@ -1480,9 +1491,9 @@
      "translation": "On social media everyone has a lovely life.",
      "answer": "pick",
      "options": [
-      "Vesna je kliknula na čudan link.",
-      "Njena objava je smešna.",
-      "Na mrežama svi imaju lep život."
+      "Moja lozinka više ne radi.",
+      "Na mrežama svi imaju lep život.",
+      "Koliko sati dnevno provodiš na telefonu?"
      ]
     },
     {
@@ -1523,8 +1534,8 @@
      "translation": "Never give out your card number.",
      "answer": "pick",
      "options": [
-      "Pošalji mi link.",
-      "Po meni, to je dobra ideja.",
+      "Moram da promenim lozinku.",
+      "Ekran mi ne radi.",
       "Nikad ne daj broj kartice."
      ]
     },
@@ -1544,9 +1555,9 @@
      "translation": "Where does it say the card number?",
      "answer": "pick",
      "options": [
-      "Gde piše broj kartice?",
-      "Ne volim društvene mreže.",
-      "Lako je naći vesti preko interneta."
+      "Naručio sam poklon za Unu.",
+      "Lako je naći vesti preko interneta.",
+      "Gde piše broj kartice?"
      ]
     },
     {
@@ -1573,9 +1584,9 @@
      "translation": "The whole internet is cats and news.",
      "answer": "pick",
      "options": [
-      "To je prevara!",
-      "Svaki moj pratilac je iz Beograda.",
-      "Ceo internet su mačke i vesti."
+      "Ceo internet su mačke i vesti.",
+      "Pošalji mi link.",
+      "Na poslu traže novu lozinku."
      ]
     },
     {
@@ -1586,9 +1597,9 @@
      "translation": "I've lost my card!",
      "answer": "pick",
      "options": [
-      "Lako je naći vesti preko interneta.",
+      "Zašto si kliknula na to?",
       "Izgubio sam karticu!",
-      "Nikom ne daj lozinku."
+      "Naručio sam preko interneta."
      ]
     },
     {
@@ -1648,8 +1659,8 @@
       "Welcome, new user!"
      ],
      "distractors": [
-      "dad",
-      "better"
+      "be",
+      "delete"
      ]
     },
     {
@@ -1675,8 +1686,8 @@
       "You have a nice picture on your profile."
      ],
      "distractors": [
-      "my",
-      "has"
+      "send",
+      "it's"
      ]
     },
     {
@@ -1702,8 +1713,8 @@
       "I rarely post photos."
      ],
      "distractors": [
-      "ordered",
-      "need"
+      "cook",
+      "going"
      ]
     },
     {
@@ -1834,8 +1845,8 @@
       "Read the comments!"
      ],
      "distractors": [
-      "from",
-      "link"
+      "completely",
+      "to"
      ]
     },
     {
@@ -1861,8 +1872,8 @@
       "I unfollowed him."
      ],
      "distractors": [
-      "you",
-      "we"
+      "have",
+      "doesn't"
      ]
     },
     {
@@ -1888,7 +1899,7 @@
       "Let's take a selfie."
      ],
      "distractors": [
-      "mine",
+      "it'll",
       "always"
      ]
     },
@@ -2020,8 +2031,8 @@
       "My keyboard isn't working."
      ],
      "distractors": [
-      "agree",
-      "mum"
+      "which",
+      "post"
      ]
     },
     {
@@ -2047,8 +2058,8 @@
       "The children are on the tablet."
      ],
      "distractors": [
-      "funny",
-      "looks"
+      "helps",
+      "in"
      ]
     },
     {
@@ -2074,8 +2085,8 @@
       "Where's the internet socket?"
      ],
      "distractors": [
-      "did",
-      "you"
+      "more",
+      "how"
      ]
     },
     {
@@ -2206,8 +2217,8 @@
       "The search found nothing."
      ],
      "distractors": [
-      "doesn't",
-      "photo"
+      "phones",
+      "follower"
      ]
     },
     {
@@ -2233,8 +2244,8 @@
       "Which browser do you use?"
      ],
      "distractors": [
-      "say",
-      "have"
+      "year",
+      "think"
      ]
     },
     {
@@ -2260,8 +2271,8 @@
       "Update your phone."
      ],
      "distractors": [
-      "nice",
-      "follower"
+      "eyes",
+      "talk"
      ]
     },
     {
@@ -2380,8 +2391,8 @@
       "Send me the video of the concert."
      ],
      "distractors": [
-      "free",
-      "you're"
+      "all",
+      "haven't"
      ]
     },
     {
@@ -2407,8 +2418,8 @@
       "Change the settings."
      ],
      "distractors": [
-      "everything",
-      "definitely"
+      "news",
+      "nice"
      ]
     },
     {
@@ -2554,9 +2565,9 @@
      "translation": "My password doesn't work any more.",
      "answer": "pick",
      "options": [
-      "Moja lozinka više ne radi.",
-      "Bez interneta ne bih mogao da radim.",
-      "Lako je naći vesti preko interneta."
+      "Ceo internet su mačke i vesti.",
+      "Vesna voli mačke.",
+      "Moja lozinka više ne radi."
      ]
     },
     {
@@ -2575,9 +2586,9 @@
      "translation": "My account isn't working.",
      "answer": "pick",
      "options": [
-      "Izgubio sam karticu!",
+      "Stalno si na telefonu!",
       "Moj nalog ne radi.",
-      "To je prevara!"
+      "Nisam na mrežama već godinu dana."
      ]
     },
     {
@@ -2596,9 +2607,9 @@
      "translation": "I've ordered a present for Una.",
      "answer": "pick",
      "options": [
-      "Neko koristi moj nalog!",
-      "Zašto si kliknula na to?",
-      "Naručio sam poklon za Unu."
+      "Ceo internet su mačke i vesti.",
+      "Naručio sam poklon za Unu.",
+      "Treba mi novi nalog."
      ]
     },
     {
@@ -2617,9 +2628,9 @@
      "translation": "Every follower of mine is from Belgrade.",
      "answer": "pick",
      "options": [
-      "U moje vreme smo razgovarali.",
-      "Svaki moj pratilac je iz Beograda.",
-      "Treba mi novi nalog."
+      "Vikend provodiš na telefonu!",
+      "Obriši tu sliku, molim te!",
+      "Svaki moj pratilac je iz Beograda."
      ]
     },
     {
@@ -2713,95 +2724,99 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Una suggest?",
-    "optionsLang": "en",
+    "question": "*Šta Una predlaže?*",
+    "optionsLang": "sr",
     "options": [
-     "A dinner in a restaurant",
-     "A diet",
-     "A dinner without phones"
+     "Večeru bez kolača",
+     "Večeru u restoranu",
+     "Večeru bez telefona"
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Una: *Predlažem nešto: jedna večera bez telefona.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What happens to the first person who looks at their phone?",
-    "optionsLang": "en",
+    "question": "*Šta radi onaj ko prvi pogleda u telefon?*",
+    "optionsLang": "sr",
     "options": [
-     "They cook",
-     "They pay for dinner",
-     "They wash the dishes"
+     "Plaća večeru",
+     "Pere sudove",
+     "Kuva"
     ],
-    "correct": 2
+    "correct": 1,
+    "note": "Una: *Ko prvi gleda u telefon, pere sudove!*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Lidija ask Nenad?",
-    "optionsLang": "en",
+    "question": "*Šta Lidija pita Nenada?*",
+    "optionsLang": "sr",
     "options": [
-     "Who ate the cakes",
-     "Whether he smokes",
-     "Who called"
+     "Ko zove",
+     "Da li puši",
+     "Ko je pojeo kolače"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Lidija: *Dobro pitanje! Nenade, ko je pojeo kolače?*"
    },
    {
     "id": "e5",
     "reviewed": true,
     "type": "choice",
-    "question": "Who does the dishes in the end?",
-    "optionsLang": "en",
+    "question": "*Ko na kraju pere sudove?*",
+    "optionsLang": "sr",
     "options": [
      "Nenad",
      "Alberto",
      "Tara"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Una: *Tata! Ti pereš sudove!*"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Večera bez telefona. Šta misliš?",
-    "translation": "A dinner without phones. What do you think?",
-    "options": [
-     "Po tebi, to je dobra ideja.",
-     "Po meni, to je dobra ideja.",
-     "Dobro pitanje! Nenade, ko je pojeo kolače?"
+    "type": "tiles",
+    "direction": "to-en",
+    "prompt": "Večera bez telefona. Šta misliš?",
+    "accepted": [
+     "A dinner without phones. What do you think?"
     ],
-    "correct": 1
+    "distractors": [
+     "yet",
+     "look"
+    ]
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "tara",
-    "line": "To nije pošteno!",
-    "translation": "That's not fair!",
-    "options": [
-     "Niko ne zove u nedelju, sine.",
-     "Ne slažeš se, Tara.",
-     "Ne slažem se, Tara."
+    "type": "fill",
+    "text": "Ne ___ se, Tara.",
+    "translation": "I don't agree, Tara.",
+    "accepted": [
+     "slažem"
     ],
-    "correct": 2
+    "options": [
+     "slažem",
+     "slažeš"
+    ]
    },
    {
     "id": "e8",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "nenad",
-    "line": "Ko je u pravu: selo ili grad?",
-    "translation": "Who's right: country or city?",
-    "options": [
-     "Zavisi. Kako idem dijeta?",
-     "Zavisi. Kako ide dijeta?",
-     "Zavisi. Šta ako neko zove?"
+    "type": "fill",
+    "text": "Zavisi. Kako ___ dijeta?",
+    "translation": "It depends. How's the diet going?",
+    "accepted": [
+     "ide"
     ],
-    "correct": 1
+    "options": [
+     "ide",
+     "idem"
+    ]
    },
    {
     "id": "e9",
@@ -2833,8 +2848,8 @@
     "answer": "pick",
     "options": [
      "U moje vreme smo razgovarali.",
-     "Po meni, to je dobra ideja.",
-     "Kad gledam u ekran, bole me oči."
+     "Kad gledam u ekran, bole me oči.",
+     "Pošalji mi link."
     ]
    },
    {

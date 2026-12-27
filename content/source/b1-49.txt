@@ -30,6 +30,9 @@ razumeli = understood (we, you, they)
 uradimo = (that) we do
 čekali = waited (we, you, they)
 
+## forms
+popravi ~ popraviti = (that he, she) repairs; fix! (to a friend)
+
 ## english
 complaint = reklamacija / reklamaciju / žalba
 i complain = žalim se
@@ -80,11 +83,11 @@ you: Onda bih hteo da razgovaram sa šefom. = Then I'd like to speak to the mana
 prodavacica: Šef danas ne radi. = The manager isn't in today.
 you: Onda dolazim sutra. Bio sam u opštini, imam strpljenja! = Then I'll come tomorrow. I've been to the town hall, I've got patience!
 
-qe: What's wrong with the trainers? -> They fell apart | They're too small | They're the wrong colour
-qe: What does the shop assistant offer first? -> A repair in a month | All the money back today | New trainers in another colour
-qe: What will Alberto do about the manager? -> Come back tomorrow | Write a complaint | Give up
-say prodavacica: O čemu se radi? = What's it about? -> Imam reklamaciju. Patike su se raspale. | Imam reklamacija. Patike su se raspale. | Pet hiljada. A čarapa je bila moja.
-say prodavacica: Nažalost, ne mogu da vratim novac. = Unfortunately, I can't give you your money back. -> Onda bih hteo da razgovaram sa šefom. | Onda bih hteo da razgovaram sa šef. | Odlično! Direktorka je bila fina.
+qs: Zašto Alberto ima reklamaciju? -> Patike su se raspale | Patike su male | Patike nisu lepe @3
+qs: Šta prodavac može? -> Da popravi patike | Da vrati novac | Da nađe šefa @8
+qs: Zašto će Alberto opet doći sutra? -> Šef danas ne radi | Zaboravio je račun | Prodavnica je zatvorena @12
+fill: Imam ___. Patike su se raspale. = I have a complaint. The trainers fell apart. -> reklamaciju | reklamacija
+fill: Onda bih hteo da razgovaram sa ___. = Then I'd like to speak to the manager. -> šefom | šef
 fill: Želim da mi ___ novac. = I want you to give me my money back. -> vratite | vratim | vratiti
 grammar: want-you-to
 match: reklamacija = complaint; garancija = guarantee; oštećen = damaged (m); nezadovoljan = dissatisfied (m); kupac = customer
@@ -235,13 +238,13 @@ jelena: Alberto, ti si pravi majstor za sve! = Alberto, you can really fix anyth
 you: Bio sam u opštini, u banci i u MUP-u. Sad mogu sve! = I've been to the town hall, the bank and the police office. I can do anything now!
 jelena: Srećno useljenje meni! Ko je za picu? = Happy new home to me! Who's for pizza?
 
-qe: Who lived in the flat before Jelena? -> Miloš | Marko | Vesna's daughter
-qe: What's wrong in the bathroom? -> The tap's leaking | There's no light | The washing machine's broken
-qe: Who pays for repairs? -> The landlord | Alberto, always | Jelena and Alberto
-qe: Where's the cat? -> Under the bed | In the bathroom | In Novi Sad
-say jelena: Slavina curi! Šta da radim? = The tap's leaking! What should I do? -> Polako, zvaću majstora. | Polako, zvaću majstor. | Baš je lep! A gde je mačka?
-say jelena: Ko plaća popravke? = Who pays for repairs? -> Stanodavac, tako piše u ugovoru. | Stanodavac, tako piše u ugovor. | Ispod kreveta. Ne sviđa joj se.
-say milos: Znam ovaj stan! = I know this flat! -> Znamo, svirao si do ponoći. | Znamo, svirao sam do ponoći. | Polako. Zvaću majstora, imam njegov broj.
+qs: Ko je ranije živeo u stanu? -> Miloš | Marko | Vesna @4
+qs: Šta curi u kupatilu? -> Slavina | Veš mašina | Prozor @6
+qs: Ko plaća popravke? -> Stanodavac | Jelena | Alberto @9
+qs: Gde je mačka? -> Ispod kreveta | U kupatilu | Na krevetu @3
+fill: Polako, zvaću ___. = Take it easy, I'll call a repairman. -> majstora | majstor
+fill: Stanodavac, tako piše u ___. = The landlord, it says so in the contract. -> ugovoru | ugovor
+s tiles: Znamo, svirao si do ponoći. = We know, you played until midnight.
 s listen: Ovo je moj prvi stan u Beogradu! = This is my first flat in Belgrade!
 s pick: Mačka je ispod kreveta. = The cat's under the bed.
 s listen: Slavina curi od prošle godine. = The tap's been leaking since last year.

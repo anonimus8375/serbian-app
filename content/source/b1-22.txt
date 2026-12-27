@@ -64,11 +64,11 @@ jelena: A da li ti nedostaje Italija? = And do you miss Italy?
 you: Ponekad. Ali poenta je da sam ovde srećan. Glavno je da smo Una i ja zajedno. = Sometimes. But the point is that I'm happy here. The main thing is that Una and I are together.
 jelena: To je ono što sam htela da čujem! = That's what I wanted to hear!
 
-qe: What does Alberto love most about Belgrade? -> The people | The food | The weather
-qe: What's the only thing he doesn't like? -> The traffic | The coffee | The noise
-qe: What happened on the day he arrived? -> He tried burek for the first time | He met Jelena at the airport | He got lost in the centre
-say jelena: Šta ti se najviše sviđa? = What do you like most? -> Ono što najviše volim su ljudi. | Ono koji najviše volim su ljudi. | Da bih stigao na posao.
-say jelena: Šta ti se ne sviđa? = What don't you like? -> Jedino što ne volim je gužva. | Jedino koja ne volim je gužva. | Da bih razgovarao sa Uninim roditeljima.
+qs: Šta Alberto najviše voli u Beogradu? -> Ljude | Hranu | Vreme @2
+qs: Kad Alberto ne voli Beograd? -> Kad je gužva | Kad je hladno | Kad ljudi kasne @4
+qs: Šta je Alberto probao kad je stigao? -> Burek | Sarmu | Rakiju @6
+s tiles: Ono što najviše volim su ljudi. = What I like most is the people.
+s tiles: Jedino što ne volim je gužva. = The only thing I don't like is the traffic.
 fill: To je ono ___ sam hteo da kažem. = That's what I wanted to say. -> što | koji | koje
 match: ono što = what (the thing that); sve što = everything that; poenta = the point; glavno = the main thing; jedino = the only thing
 
@@ -164,7 +164,7 @@ roleplay: Your turn: tell Jelena what you think of Belgrade
 + Malo. Ali glavno je da smo Una i ja zajedno. -> end
 - Poenta je koji sam srećan. :: *Poenta je da…*
 
-say una: Šta hoćeš za rođendan? = What do you want for your birthday? -> Bilo šta što si ti izabrala. | Bilo šta koji si ti izabrala. | Da bih stigao na posao.
+s listen: Bilo šta što si ti izabrala. = Anything that you've chosen. (to a woman)
 s type: Ono što mi treba je kafa. = What I need is a coffee.
 s tiles: Mesto gde smo se upoznali. = The place where we met.
 s listen: Sve što znam naučio sam od Une. = Everything I know I learnt from Una.

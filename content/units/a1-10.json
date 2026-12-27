@@ -124,6 +124,10 @@
   "nešto": {
    "en": "something",
    "vocab": "nesto"
+  },
+  "čeka": {
+   "en": "(he, she) waits, is waiting for",
+   "vocab": "cekati"
   }
  },
  "glossaryEn": {
@@ -302,28 +306,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What is Alberto doing the first time Una asks?",
-     "optionsLang": "en",
+     "question": "*Šta radi Una?*",
+     "optionsLang": "sr",
      "options": [
-      "Working",
-      "Sleeping",
-      "Cooking"
+      "Piše nešto",
+      "Gleda seriju",
+      "Čeka Anu"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Una: *Ja čekam Anu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta radiš?",
-     "translation": "What are you doing?",
-     "options": [
-      "Zovem se Alberto.",
-      "Dobro sam.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm working. And you?",
+     "accepted": [
       "Radim. A ti?"
      ],
-     "correct": 2
+     "distractors": [
+      "Beogradu",
+      "ma"
+     ]
     },
     {
      "id": "e4",
@@ -346,9 +351,9 @@
      "translation": "I'm writing something now. I'll write to you later!",
      "answer": "pick",
      "options": [
-      "Slušaš muziku?",
-      "Ja sad pišem nešto. Pišem ti kasnije!",
-      "Marko piše brzo."
+      "Gledaš seriju ili čitaš?",
+      "Una piše nešto.",
+      "Ja sad pišem nešto. Pišem ti kasnije!"
      ]
     },
     {
@@ -418,28 +423,23 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What is Una doing at the end?",
-     "optionsLang": "en",
+     "question": "*Ko sad kuva?*",
+     "optionsLang": "sr",
      "options": [
-      "Reading",
-      "Cooking",
-      "Watching a series"
+      "Ana",
+      "Alberto",
+      "Una"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Una: *A ja kuvam!*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta radiš sad?",
+     "type": "listen",
+     "text": "Šta radiš sad?",
      "translation": "What are you doing now?",
-     "options": [
-      "Iz Italije.",
-      "Ne razumem.",
-      "Ništa, odmaram."
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e4",
@@ -449,9 +449,9 @@
      "translation": "Nothing, I'm resting. I'm watching a series.",
      "answer": "pick",
      "options": [
-      "Sad gledam seriju.",
+      "Marko radi sad.",
       "Ništa, odmaram. Gledam seriju.",
-      "Ja sad pišem nešto. Pišem ti kasnije!"
+      "Šta radiš upravo sad?"
      ]
     },
     {
@@ -464,8 +464,8 @@
       "And I'm cooking!"
      ],
      "distractors": [
-      "music",
-      "in"
+      "watching",
+      "i"
      ]
     },
     {
@@ -530,9 +530,9 @@
      "translation": "I'm reading a book.",
      "answer": "pick",
      "options": [
-      "Marko radi sad.",
       "Čitam knjigu.",
-      "Kuvam i slušam muziku."
+      "Upravo kuvam.",
+      "Šta slušaš?"
      ],
      "grammar": "object-a-u"
     },
@@ -571,7 +571,7 @@
       "Una is watching a series."
      ],
      "distractors": [
-      "are",
+      "book",
       "town"
      ]
     },
@@ -655,9 +655,9 @@
      "translation": "Marko is working now.",
      "answer": "pick",
      "options": [
-      "Serija je super!",
-      "Ko gleda seriju?",
-      "Marko radi sad."
+      "Tara spava.",
+      "Marko radi sad.",
+      "Ovo je moja serija."
      ]
     },
     {
@@ -781,9 +781,9 @@
      "translation": "Una is writing something.",
      "answer": "pick",
      "options": [
-      "Spavam.",
-      "Ja čekam, a ti spavaš!",
-      "Una piše nešto."
+      "Una piše nešto.",
+      "Kuvaš? Super!",
+      "Upravo kuvam."
      ]
     },
     {
@@ -822,7 +822,7 @@
       "Marko writes fast."
      ],
      "distractors": [
-      "watching",
+      "what",
       "works"
      ]
     },
@@ -906,9 +906,9 @@
      "translation": "What are you doing right now?",
      "answer": "pick",
      "options": [
-      "Ana gleda seriju, a Marko kuva.",
-      "Ja čitam, a Una spava.",
-      "Šta radiš upravo sad?"
+      "Šta radiš upravo sad?",
+      "Ko gleda seriju?",
+      "Čitam knjigu."
      ]
     },
     {
@@ -945,8 +945,8 @@
       "Tara is sleeping."
      ],
      "distractors": [
-      "to",
-      "work"
+      "now",
+      "for"
      ]
     },
     {
@@ -1029,9 +1029,9 @@
      "translation": "I'm not doing anything.",
      "answer": "pick",
      "options": [
-      "Ja sad pišem nešto. Pišem ti kasnije!",
+      "A ti, šta radiš?",
       "Ne radim ništa.",
-      "Šta slušaš?"
+      "Radim. A ti?"
      ]
     },
     {
@@ -1068,7 +1068,7 @@
      ],
      "distractors": [
       "writes",
-      "work"
+      "i"
      ]
     },
     {
@@ -1173,9 +1173,9 @@
      "translation": "Are you listening to music?",
      "answer": "pick",
      "options": [
-      "Slušaš muziku?",
-      "Odmaram i slušam muziku.",
-      "A ja kuvam!"
+      "Spavaš?",
+      "Ovo je moja serija.",
+      "Slušaš muziku?"
      ]
     },
     {
@@ -1198,7 +1198,7 @@
       "I'm waiting, and you're sleeping!"
      ],
      "distractors": [
-      "for",
+      "reading",
       "fast"
      ]
     },
@@ -1267,9 +1267,9 @@
      "translation": "You're cooking? Great!",
      "answer": "pick",
      "options": [
+      "Čekam Unu.",
       "Kuvaš? Super!",
-      "Ne radim ništa.",
-      "Šta gledaš sad?"
+      "Ja čekam, a ti spavaš!"
      ]
     },
     {
@@ -1312,9 +1312,9 @@
      "translation": "This is my music.",
      "answer": "pick",
      "options": [
-      "Slušam muziku.",
+      "Sad ne radim ništa.",
       "Ovo je moja muzika.",
-      "Gledam seriju."
+      "Ništa, odmaram. Gledam seriju."
      ]
     },
     {
@@ -1445,16 +1445,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Šta radi Una?",
+     "type": "listen",
+     "text": "Šta radi Una?",
      "translation": "What is Una doing?",
-     "options": [
-      "Kuvaš.",
-      "Kuvam.",
-      "Kuva."
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1507,9 +1501,9 @@
      "translation": "Today I'm cooking!",
      "answer": "pick",
      "options": [
-      "Serija je super!",
-      "Tara spava.",
-      "Danas kuvam ja!"
+      "Danas kuvam ja!",
+      "Ništa posebno, odmaram.",
+      "Šta slušaš?"
      ]
     },
     {

@@ -367,55 +367,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Has Alberto eaten?",
-     "optionsLang": "en",
+     "question": "*Da li je Alberto već jeo?*",
+     "optionsLang": "sr",
      "options": [
-      "Not yet",
-      "Yes, at work",
-      "Yes, already"
+      "Još nije",
+      "Jeste, kod kuće",
+      "Jeste, na poslu"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Još nisam. Čekao sam tebe.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Did Alberto send the email?",
-     "optionsLang": "en",
+     "question": "*Da li je Alberto poslao mejl?*",
+     "optionsLang": "sr",
      "options": [
-      "Yes, he sent it this morning",
-      "Una sent it for him",
-      "No, he didn't get round to it"
+      "Jeste, sinoć",
+      "Jeste, upravo sad",
+      "Nije stigao"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Nisam stigao. Sutra, sigurno!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Jesi li jeo?",
-     "translation": "Have you eaten?",
-     "options": [
-      "Još nije.",
-      "Četrdeset dva.",
-      "Još nisam."
+     "type": "fill",
+     "text": "Još ___.",
+     "translation": "Not yet, I haven't.",
+     "accepted": [
+      "nisam"
      ],
-     "correct": 2
+     "options": [
+      "nije",
+      "nisam"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Jesi li video poruku?",
-     "translation": "Did you see the message?",
-     "options": [
-      "Jesam.",
-      "Jesi.",
-      "Jeste li."
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Jesi li video poruku?",
+     "accepted": [
+      "Did you see the message?"
      ],
-     "correct": 0
+     "distractors": [
+      "serbian",
+      "email"
+     ]
     },
     {
      "id": "e6",
@@ -496,8 +498,8 @@
      "translation": "Did you hear, Una?",
      "answer": "pick",
      "options": [
-      "Jesi li ikad bio na moru zimi?",
-      "Nisam spavao celu noć.",
+      "Još nisam poslao mejl.",
+      "Nisam jeo.",
       "Jesi li čula, Una?"
      ]
     },
@@ -624,9 +626,9 @@
      "translation": "Una didn't come.",
      "answer": "pick",
      "options": [
+      "Odgovorio sam na mejl.",
       "Una nije došla.",
-      "Jesi li poslao mejl?",
-      "Jesi li video poruku?"
+      "Jesi li jeo?"
      ]
     },
     {
@@ -750,7 +752,7 @@
      "answer": "pick",
      "options": [
       "Nikad nisam bio u Nišu.",
-      "Čekao sam tebe ceo dan!",
+      "Još nismo jeli.",
       "Već sam poslao mejl."
      ]
     },
@@ -875,7 +877,7 @@
      "options": [
       "Una još nije stigla.",
       "Jesi li video Marka?",
-      "Već sam jeo."
+      "Jesi li ručao? Jesam."
      ]
     },
     {
@@ -912,7 +914,7 @@
       "I haven't sent the email yet."
      ],
      "distractors": [
-      "message",
+      "eaten",
       "to"
      ]
     },
@@ -997,9 +999,9 @@
      "translation": "I've never had sarma for breakfast.",
      "answer": "pick",
      "options": [
+      "Una je upravo stigla.",
       "Nikad nisam jeo sarmu za doručak.",
-      "Već sam pročitao knjigu.",
-      "Jesi li čuo šta je rekla?"
+      "Una nikad nije bila u Italiji? Bila je!"
      ]
     },
     {
@@ -1019,8 +1021,8 @@
      "answer": "pick",
      "options": [
       "Čekao sam tebe ceo dan!",
-      "Rakiju? Samo malo.",
-      "Jesi li ikad bio u Nišu?"
+      "Još nisam probao sarmu.",
+      "Rakiju? Samo malo."
      ]
     },
     {
@@ -1143,9 +1145,9 @@
      "translation": "I've just finished work.",
      "answer": "pick",
      "options": [
-      "Upravo sam stigao.",
-      "Una nije došla.",
-      "Upravo sam završio posao."
+      "Upravo sam završio posao.",
+      "Još nisam završio.",
+      "Utakmica je već počela."
      ]
     },
     {
@@ -1245,8 +1247,8 @@
      "answer": "pick",
      "options": [
       "Odgovorio sam na mejl.",
-      "Una je upravo stigla.",
-      "Još nisam pročitao poruku."
+      "Još nisam pročitao poruku.",
+      "Već sam pročitao knjigu."
      ]
     },
     {
@@ -1265,8 +1267,8 @@
      "translation": "I started learning Serbian last year.",
      "answer": "pick",
      "options": [
-      "Odgovorio sam na mejl.",
-      "Još nisam probao sarmu.",
+      "Već sam poslao mejl.",
+      "Nisam stigao.",
       "Počeo sam da učim srpski prošle godine."
      ]
     },
@@ -1286,8 +1288,8 @@
      "translation": "Have you seen my jacket?",
      "answer": "pick",
      "options": [
+      "Jesi li probao rakiju kod babe?",
       "Jesi li video moju jaknu?",
-      "Upravo sam stigao.",
       "Jesi li video poruku?"
      ]
     },
@@ -1307,9 +1309,9 @@
      "translation": "The rain has started.",
      "answer": "pick",
      "options": [
+      "Una je upravo stigla.",
       "Kiša je počela.",
-      "Utakmica je već počela.",
-      "Jesi li video Marka?"
+      "Nismo bili tamo."
      ]
     },
     {
@@ -1328,9 +1330,9 @@
      "translation": "I waited for you all day!",
      "answer": "pick",
      "options": [
-      "Una je upravo stigla.",
       "Čekao sam tebe ceo dan!",
-      "Jesi li završio?"
+      "Upravo sam stigao.",
+      "Utakmica je već počela."
      ]
     },
     {
@@ -1503,7 +1505,7 @@
       "I wash the dishes by hand."
      ],
      "distractors": [
-      "have",
+      "did",
       "want"
      ]
     },
@@ -1637,16 +1639,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Jesi li čuo za Marka?",
-     "translation": "Have you heard about Marko?",
-     "options": [
-      "Nisi. Šta je bilo?",
-      "Nisam. Šta je bilo?",
-      "Čula sam."
+     "type": "fill",
+     "text": "___. Šta je bilo?",
+     "translation": "I haven't. What happened?",
+     "accepted": [
+      "Nisam"
      ],
-     "correct": 1
+     "options": [
+      "Nisi",
+      "Nisam"
+     ]
     },
     {
      "id": "e3",
@@ -1699,9 +1701,9 @@
      "translation": "Tara has just finished work.",
      "answer": "pick",
      "options": [
-      "Kiša je počela.",
-      "Tara je upravo završila posao.",
-      "Već sam jeo."
+      "Još nisam probao sarmu.",
+      "Već sam jeo.",
+      "Tara je upravo završila posao."
      ]
     },
     {
@@ -1720,8 +1722,8 @@
      "translation": "I tried, but I couldn't.",
      "answer": "pick",
      "options": [
-      "Već sam jeo.",
-      "Nismo bili tamo.",
+      "Čekao sam pola sata.",
+      "Još nisam poslao mejl.",
       "Probao sam, ali nisam mogao."
      ]
     },

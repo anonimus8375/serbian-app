@@ -101,6 +101,10 @@
   "iznosi": {
    "en": "(he, she) takes out"
   },
+  "usisava": {
+   "en": "(he, she) vacuums, is vacuuming",
+   "vocab": "usisavati"
+  },
   "krpa": {
    "en": "cloth",
    "vocab": "krpa"
@@ -309,42 +313,31 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto do first?",
-     "optionsLang": "en",
+     "question": "*Šta radi Una?*",
+     "optionsLang": "sr",
      "options": [
-      "Does the dishes",
-      "Vacuums",
-      "Irons"
+      "Pere sudove",
+      "Iznosi smeće",
+      "Usisava"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Una: *Ti! A ja perem sudove.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Ko će da usisa?",
-     "translation": "Who's going to vacuum?",
-     "options": [
-      "Ko će.",
-      "Ja ću!",
-      "Ja će."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Ja ću!",
+     "translation": "I'll do it!",
+     "answer": "type"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Iznesi smeće, molim te.",
+     "type": "listen",
+     "text": "Iznesi smeće, molim te.",
      "translation": "Take out the rubbish, please.",
-     "options": [
-      "Smeće je.",
-      "Kuvam.",
-      "Važi!"
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e5",
@@ -354,9 +347,9 @@
      "translation": "True. Who's going to vacuum?",
      "answer": "pick",
      "options": [
-      "Nije pošteno!",
-      "Veš mašina ne radi!",
-      "Tačno. Ko će da usisa?"
+      "Tačno. Ko će da usisa?",
+      "Večeras kuvam ja.",
+      "Sudovi su prljavi."
      ]
     },
     {
@@ -436,14 +429,15 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why can't they do the laundry?",
-     "optionsLang": "en",
+     "question": "*Šta ne radi?*",
+     "optionsLang": "sr",
      "options": [
-      "There's no water in the building",
-      "Una doesn't want to do it",
-      "The washing machine doesn't work"
+      "Televizor",
+      "Veš mašina",
+      "Lift"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Veš mašina ne radi!*"
     },
     {
      "id": "e3",
@@ -467,8 +461,8 @@
      "answer": "pick",
      "options": [
       "I treba da operemo veš.",
-      "Ko pere sudove?",
-      "Nema mleka! Na spisak!"
+      "Hleb, mleko, jaja i sir.",
+      "Ti kuvaš, ja perem sudove."
      ]
     },
     {
@@ -481,8 +475,8 @@
       "The washing machine isn't working!"
      ],
      "distractors": [
-      "don't",
-      "never"
+      "mess",
+      "you"
      ]
     },
     {
@@ -551,9 +545,9 @@
      "translation": "I'm dusting.",
      "answer": "pick",
      "options": [
-      "Brišem prašinu.",
-      "Ti pereš, ja usisavam.",
-      "Kakav nered!"
+      "Dogovoreno, pošteno je.",
+      "Brišem prašinu subotom.",
+      "Brišem prašinu."
      ]
     },
     {
@@ -576,8 +570,8 @@
       "The kitchen is clean."
      ],
      "distractors": [
-      "iron",
-      "don't"
+      "we",
+      "bread"
      ]
     },
     {
@@ -678,8 +672,8 @@
      "translation": "You cook, I do the dishes.",
      "answer": "pick",
      "options": [
+      "Ne peglam nikad.",
       "Ti kuvaš, ja perem sudove.",
-      "Gde je spisak za kupovinu?",
       "Kuhinja je čista."
      ]
     },
@@ -717,8 +711,8 @@
       "The dishes are dirty."
      ],
      "distractors": [
-      "out",
-      "sundays"
+      "a",
+      "what"
      ]
     },
     {
@@ -801,9 +795,9 @@
      "translation": "Bread, milk, eggs and cheese.",
      "answer": "pick",
      "options": [
-      "Hleb, mleko, jaja i sir.",
-      "Veš mašina ne radi!",
-      "Nema mleka! Na spisak!"
+      "Ne peglam nikad.",
+      "Kuhinja je čista.",
+      "Hleb, mleko, jaja i sir."
      ]
     },
     {
@@ -826,8 +820,8 @@
       "The shopping is on Saturday."
      ],
      "distractors": [
-      "tonight",
-      "and"
+      "will",
+      "who's"
      ]
     },
     {
@@ -910,9 +904,9 @@
      "translation": "The washing machine isn't working.",
      "answer": "pick",
      "options": [
-      "Veš mašina ne radi.",
-      "Perem veš subotom.",
-      "Hleb, mleko, jaja i sir."
+      "Nije pošteno!",
+      "Gde je spisak za kupovinu?",
+      "Veš mašina ne radi."
      ]
     },
     {
@@ -935,8 +929,8 @@
       "I hate ironing."
      ],
      "distractors": [
-      "milk",
-      "fair"
+      "i'm",
+      "shop"
      ]
     },
     {
@@ -1033,9 +1027,9 @@
      "translation": "I take out the rubbish.",
      "answer": "pick",
      "options": [
-      "Kuhinja je čista.",
       "Ja iznosim smeće.",
-      "Stan je čist!"
+      "Ti kuvaš, ja usisavam. Pošteno?",
+      "Mrzim da peglam."
      ]
     },
     {
@@ -1072,8 +1066,8 @@
       "Housework? I don't like it."
      ],
      "distractors": [
-      "shopping",
-      "you"
+      "saturday",
+      "cook"
      ]
     },
     {
@@ -1155,9 +1149,9 @@
      "translation": "You cook, I vacuum. Fair?",
      "answer": "pick",
      "options": [
-      "Ja iznosim smeće.",
-      "Prljavi sudovi su u kuhinji.",
-      "Ti kuvaš, ja usisavam. Pošteno?"
+      "Ti kuvaš, ja usisavam. Pošteno?",
+      "Kućni poslovi? Ne volim.",
+      "Ja iznosim smeće."
      ]
     },
     {
@@ -1194,8 +1188,8 @@
       "What a mess!"
      ],
      "distractors": [
-      "iron",
-      "dishes"
+      "cook",
+      "no"
      ]
     },
     {
@@ -1280,8 +1274,8 @@
       "The cloth is in the kitchen."
      ],
      "distractors": [
-      "deal",
-      "true"
+      "cheese",
+      "una"
      ]
     },
     {
@@ -1307,8 +1301,8 @@
       "Our vacuum cleaner is noisy."
      ],
      "distractors": [
-      "housework",
-      "will"
+      "washing",
+      "it's"
      ]
     },
     {
@@ -1406,8 +1400,8 @@
       "We're drying the laundry on the terrace."
      ],
      "distractors": [
-      "bread",
-      "cooks"
+      "will",
+      "deal"
      ]
     },
     {
@@ -1434,8 +1428,8 @@
       "Let's tidy the room!"
      ],
      "distractors": [
-      "dusting",
-      "always"
+      "we",
+      "take"
      ]
     },
     {
@@ -1568,16 +1562,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Ko kuva kod vas?",
-     "translation": "Who cooks at your place?",
-     "options": [
-      "Una i ja, zajedno.",
-      "Ko će.",
-      "Stoji ti odlično!"
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Una and I, together.",
+     "accepted": [
+      "Una i ja, zajedno."
+     ]
     },
     {
      "id": "e3",
@@ -1619,9 +1609,9 @@
      "translation": "I dust on Saturdays.",
      "answer": "pick",
      "options": [
-      "Smeće je u kuhinji.",
-      "Brišem prašinu subotom.",
-      "Sto je prljav."
+      "Ko ide u prodavnicu?",
+      "Kakav nered!",
+      "Brišem prašinu subotom."
      ]
     },
     {
@@ -1634,8 +1624,8 @@
       "Who takes out the rubbish? I do."
      ],
      "distractors": [
-      "in",
-      "i'm"
+      "shopping",
+      "where's"
      ]
     },
     {
@@ -1654,9 +1644,9 @@
      "translation": "The dirty dishes are in the kitchen.",
      "answer": "pick",
      "options": [
-      "Peglam nedeljom.",
-      "Ti kuvaš, ja usisavam. Pošteno?",
-      "Prljavi sudovi su u kuhinji."
+      "Ja ću da usisam.",
+      "Prljavi sudovi su u kuhinji.",
+      "Hleb, mleko, jaja i sir."
      ]
     },
     {
@@ -1689,9 +1679,9 @@
      "translation": "The kitchen is clean, the flat is clean.",
      "answer": "pick",
      "options": [
+      "Usisavam stan.",
       "Kuhinja je čista, stan je čist.",
-      "Prljavi sudovi su u kuhinji.",
-      "Ko ide u prodavnicu?"
+      "Usisavam, a Una kuva."
      ]
     }
    ]

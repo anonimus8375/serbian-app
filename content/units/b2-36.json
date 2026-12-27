@@ -225,6 +225,10 @@
    "en": "email (genitive)",
    "vocab": "mejl"
   },
+  "pošalje": {
+   "en": "(that he, she) sends",
+   "vocab": "poslati"
+  },
   "motivaciono pismo": {
    "en": "cover letter",
    "vocab": "motivaciono-pismo"
@@ -535,68 +539,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's Tara applying for?",
-     "optionsLang": "en",
+     "question": "*Šta Tara traži?*",
+     "optionsLang": "sr",
      "options": [
-      "A room in a flat",
-      "An internship",
-      "A language course"
+      "Praksu",
+      "Stan",
+      "Kurs jezika"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Tara: *Alberto, pogledaj moju prijavu za praksu!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What did he want to attach?",
-     "optionsLang": "en",
+     "question": "*Šta je Tara htela da pošalje?*",
+     "optionsLang": "sr",
      "options": [
-      "A picture with a guitar",
-      "A letter from his dad",
-      "His CV"
+      "Sliku sa gitarom",
+      "Račun",
+      "Biografiju"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Tara: *Dobro. \"U prilogu Vam šaljem sliku sa gitarom.\"*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What goes wrong at the end?",
-     "optionsLang": "en",
+     "question": "*Koju je verziju Tara poslala?*",
+     "optionsLang": "sr",
      "options": [
-      "He forgot the address",
-      "The internet went down",
-      "He sent the first version"
+      "Prvu",
+      "Drugu",
+      "Poslednju"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Tara: *Poslala sam. Čekaj… poslala sam prvu verziju.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Kako da počnem mejl?",
+     "type": "listen",
+     "text": "Kako da počnem mejl?",
      "translation": "How do I start the email?",
-     "options": [
-      "Sa \"Srdačan pozdrav\".",
-      "Sa \"Poštovani\".",
-      "Vraćajući se sa posla."
-     ],
-     "correct": 1
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "A kako da završim pismo?",
-     "translation": "And how do I end the letter?",
-     "options": [
-      "\"Poštovana\", i ime.",
-      "Kad budem znao, reći ću ti.",
-      "\"Srdačan pozdrav\", i ime."
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "A kako da završim pismo?",
+     "accepted": [
+      "And how do I end the letter?"
      ],
-     "correct": 2
+     "distractors": [
+      "fell",
+      "bank"
+     ]
     },
     {
      "id": "e7",
@@ -684,9 +685,9 @@
      "translation": "Dear Mr Petrović, I've read your advert.",
      "answer": "pick",
      "options": [
-      "Poštovani gospodine Petroviću, čitao sam Vaš oglas.",
-      "Vaša prijava je stigla kasno.",
-      "U prilogu Vam šaljem ugovor."
+      "Ispala mi je kašika.",
+      "Poštovani gospodine, primili smo Vašu prijavu.",
+      "Poštovani gospodine Petroviću, čitao sam Vaš oglas."
      ]
     },
     {
@@ -709,8 +710,8 @@
       "I'm applying for the job in the advert."
      ],
      "distractors": [
-      "coffee",
-      "very"
+      "from",
+      "printer"
      ]
     },
     {
@@ -817,9 +818,9 @@
      "translation": "Please send me the bill.",
      "answer": "pick",
      "options": [
-      "Hemijska je u torbi.",
-      "Hvala Vam na brzom odgovoru.",
-      "Molim Vas da mi pošaljete račun."
+      "Pozivamo vas na svadbu!",
+      "Molim Vas da mi pošaljete račun.",
+      "Kupio sam kod Vas štampač, ali ne radi."
      ]
     },
     {
@@ -842,8 +843,8 @@
       "Please reply to me as soon as possible."
      ],
      "distractors": [
-      "bag",
-      "how"
+      "an",
+      "time"
      ]
     },
     {
@@ -946,9 +947,9 @@
      "translation": "Please submit your application by Friday at the latest.",
      "answer": "pick",
      "options": [
-      "Molim Vas da prijavu dostavite najkasnije do petka.",
-      "Hvala na brzom odgovoru!",
-      "Molim Vas da mi pošaljete račun."
+      "Žao nam je zbog kašnjenja. Kakva neprijatnost!",
+      "Molim Vas da mi odgovorite do petka.",
+      "Molim Vas da prijavu dostavite najkasnije do petka."
      ]
     },
     {
@@ -971,8 +972,8 @@
       "Which documents do I need to submit?"
      ],
      "distractors": [
-      "are",
-      "cv"
+      "mrs",
+      "an"
      ]
     },
     {
@@ -1079,9 +1080,9 @@
      "translation": "We're sorry about the delay. How unpleasant!",
      "answer": "pick",
      "options": [
-      "Jesi li odštampao ugovor?",
-      "Zaboravili ste prilog!",
-      "Žao nam je zbog kašnjenja. Kakva neprijatnost!"
+      "Žao nam je zbog kašnjenja. Kakva neprijatnost!",
+      "Prijavljujem se za posao iz oglasa.",
+      "Na telefonu zvučim mlađe."
      ]
     },
     {
@@ -1104,8 +1105,8 @@
       "I've been waiting for a reply for a month."
      ],
      "distractors": [
-      "fell",
-      "as"
+      "again",
+      "kind"
      ]
     },
     {
@@ -1208,9 +1209,9 @@
      "translation": "Thank you in advance for your help.",
      "answer": "pick",
      "options": [
-      "Da li biste mogli da mi pošaljete adresu?",
-      "Unapred hvala na pomoći.",
-      "Ako imate pitanja, slobodno me pozovite."
+      "U prilogu Vam šaljem biografiju.",
+      "Čekam odgovor već mesec dana.",
+      "Unapred hvala na pomoći."
      ]
     },
     {
@@ -1233,8 +1234,8 @@
       "If you have any questions, feel free to call me."
      ],
      "distractors": [
-      "fell",
-      "about"
+      "work",
+      "who's"
      ]
     },
     {
@@ -1336,7 +1337,7 @@
      "translation": "We invite you for an interview on Thursday.",
      "answer": "pick",
      "options": [
-      "Ne idi na posao sa gitarom!",
+      "Odštampao sam karte.",
       "Pozivamo Vas na razgovor u četvrtak.",
       "Poštovani gospodine, primili smo Vašu prijavu."
      ]
@@ -1361,8 +1362,8 @@
       "The time suits me. See you on Thursday."
      ],
      "distractors": [
-      "bank",
-      "petrović"
+      "pictures",
+      "quick"
      ]
     },
     {
@@ -1442,9 +1443,9 @@
      "translation": "The internship lasts three months.",
      "answer": "pick",
      "options": [
+      "Molim Vas da mi pošaljete račun.",
       "Praksa traje tri meseca.",
-      "Nisam zadovoljan uslugom.",
-      "Čekam odgovor već mesec dana."
+      "Nisam zadovoljan uslugom."
      ]
     },
     {
@@ -1463,9 +1464,9 @@
      "translation": "My CV is two pages long.",
      "answer": "pick",
      "options": [
-      "Moja biografija ima dve strane.",
-      "Nisam zadovoljan uslugom.",
-      "Pozivamo sve komšije."
+      "Termin mi odgovara. Vidimo se u četvrtak.",
+      "Hvala Vam. Bez Vas bi bila velika neprijatnost.",
+      "Moja biografija ima dve strane."
      ]
     },
     {
@@ -1477,8 +1478,8 @@
      "answer": "pick",
      "options": [
       "Vaša prijava je stigla kasno.",
-      "Molim Vas da mi pošaljete račun.",
-      "Obraćam Vam se u vezi sa praksom."
+      "Ko je ta gospođa?",
+      "Poštovana gospođo Petrović, hvala na pismu."
      ]
     },
     {
@@ -1497,9 +1498,9 @@
      "translation": "When are you sending the parcel?",
      "answer": "pick",
      "options": [
-      "Poštovani gospodine Petroviću, čitao sam Vaš oglas.",
+      "U prilogu Vam šaljem ugovor.",
       "Kad šaljete paket?",
-      "U prilogu Vam šaljem biografiju."
+      "Unapred hvala."
      ]
     },
     {
@@ -1518,8 +1519,8 @@
      "translation": "Submit the documents to us as soon as possible.",
      "answer": "pick",
      "options": [
-      "Srdačan pozdrav",
-      "Hvala Vam. Bez Vas bi bila velika neprijatnost.",
+      "Ne idi na posao sa gitarom!",
+      "Poštovani gospodine Petroviću, čitao sam Vaš oglas.",
       "Dostavite nam papire u najkraćem roku."
      ]
     },
@@ -1539,9 +1540,9 @@
      "translation": "Mr Petrović isn't here.",
      "answer": "pick",
      "options": [
-      "Molim Vas da mi odgovorite u najkraćem roku.",
-      "U prilogu Vam šaljem biografiju.",
-      "Gospodin Petrović nije tu."
+      "Kad šaljete paket?",
+      "Gospodin Petrović nije tu.",
+      "Da li biste mogli da mi pošaljete adresu?"
      ]
     }
    ]
@@ -1568,9 +1569,9 @@
      "translation": "On the phone I sound younger.",
      "answer": "pick",
      "options": [
-      "Na telefonu zvučim mlađe.",
-      "Hvala Vam na brzom odgovoru.",
-      "Molim Vas da mi odgovorite do petka."
+      "Molim Vas da mi pošaljete račun.",
+      "Unapred hvala na pomoći.",
+      "Na telefonu zvučim mlađe."
      ]
     },
     {
@@ -1589,9 +1590,9 @@
      "translation": "Don't go to work with a guitar!",
      "answer": "pick",
      "options": [
-      "Ne idi na posao sa gitarom!",
-      "Hvala na brzom odgovoru!",
-      "Moja biografija ima dve strane."
+      "Ako imate pitanja, slobodno me pozovite.",
+      "Nisam zadovoljan i molim Vas da mi vratite novac.",
+      "Ne idi na posao sa gitarom!"
      ]
     },
     {
@@ -1618,9 +1619,9 @@
      "translation": "I haven't read this version.",
      "answer": "pick",
      "options": [
-      "Nisam zadovoljan i molim Vas da mi vratite novac.",
-      "Ovu verziju nisam čitala.",
-      "Hemijska ne piše!"
+      "Kako da počnem mejl?",
+      "Pozivamo sve komšije.",
+      "Ovu verziju nisam čitala."
      ]
     },
     {
@@ -1639,8 +1640,8 @@
      "translation": "The glass fell out of my hand.",
      "answer": "pick",
      "options": [
-      "Ta gospođa je naša direktorka.",
-      "U prilogu Vam šaljem biografiju.",
+      "Kupio sam kod Vas štampač, ali ne radi.",
+      "Hvala Vam na brzom odgovoru.",
       "Ispala mi je čaša iz ruke."
      ]
     },
@@ -1660,9 +1661,9 @@
      "translation": "We're inviting all the neighbours.",
      "answer": "pick",
      "options": [
+      "Pozivamo sve komšije.",
       "Izvinite, gospođo, je l' slobodno?",
-      "Dobio je praksu u banci.",
-      "Pozivamo sve komšije."
+      "Prijavljujem se za posao iz oglasa."
      ]
     },
     {
@@ -1681,9 +1682,9 @@
      "translation": "They've taken him on for the internship!",
      "answer": "pick",
      "options": [
-      "Ako imate pitanja, slobodno me pozovite.",
-      "Primili su ga na praksu!",
-      "Molim Vas da mi pošaljete račun."
+      "Prijavljujem se za praksu.",
+      "Molim Vas da mi odgovorite do petka.",
+      "Primili su ga na praksu!"
      ]
     }
    ]
@@ -1731,8 +1732,8 @@
       "I'm writing a cover letter."
      ],
      "distractors": [
-      "sir",
-      "my"
+      "got",
+      "we're"
      ]
     },
     {
@@ -1758,8 +1759,8 @@
       "I'm interested in the job."
      ],
      "distractors": [
-      "email",
-      "months"
+      "printer",
+      "could"
      ]
     },
     {
@@ -1785,8 +1786,8 @@
       "He started as an intern."
      ],
      "distractors": [
-      "inviting",
-      "got"
+      "delay",
+      "have"
      ]
     },
     {
@@ -1886,8 +1887,8 @@
       "My CV is attached. There's a photo enclosed too."
      ],
      "distractors": [
-      "give",
-      "that"
+      "again",
+      "taken"
      ]
     },
     {
@@ -1913,8 +1914,8 @@
       "Please confirm the appointment."
      ],
      "distractors": [
-      "delay",
-      "parcel"
+      "pictures",
+      "address"
      ]
     },
     {
@@ -1940,8 +1941,8 @@
       "We'll consider your proposal."
      ],
      "distractors": [
-      "have",
-      "kind"
+      "petrović",
+      "got"
      ]
     },
     {
@@ -2109,9 +2110,9 @@
      "translation": "The pen's in the bag.",
      "answer": "pick",
      "options": [
-      "Hvala na brzom odgovoru!",
-      "Gospodine, ispala Vam je hemijska!",
-      "Hemijska je u torbi."
+      "Hemijska je u torbi.",
+      "Gospodin Petrović nije tu.",
+      "Nisam zadovoljan i molim Vas da mi vratite novac."
      ]
     },
     {
@@ -2130,9 +2131,9 @@
      "translation": "I've printed the tickets.",
      "answer": "pick",
      "options": [
-      "Ovu verziju nisam čitala.",
-      "Odštampao sam karte.",
-      "Unapred hvala."
+      "Praksa traje tri meseca.",
+      "Gospodine, ispala Vam je hemijska!",
+      "Odštampao sam karte."
      ]
     },
     {
@@ -2151,9 +2152,9 @@
      "translation": "The gentleman's waiting for his coffee.",
      "answer": "pick",
      "options": [
-      "Ta gospođa je naša direktorka.",
-      "Gospodin čeka kafu.",
-      "Prijavljujem se za posao iz oglasa."
+      "Koje papire treba da dostavim?",
+      "Prijavljujem se za posao iz oglasa.",
+      "Gospodin čeka kafu."
      ]
     },
     {
@@ -2173,8 +2174,8 @@
      "answer": "pick",
      "options": [
       "Ta gospođa je naša direktorka.",
-      "Hemijska je u torbi.",
-      "Obraćam Vam se u vezi sa praksom."
+      "Poštovani gospodine Petroviću, čitao sam Vaš oglas.",
+      "Hvala Vam na brzom odgovoru."
      ]
     },
     {

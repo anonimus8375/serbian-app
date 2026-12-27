@@ -80,10 +80,10 @@ marko: Hvala, brate. Već se osećam bolje. = Thanks, bro. I already feel better
 you: Ajde, još jedno pivo. Ja častim! = Come on, one more beer. My treat!
 marko: Sad sam opušten! = Now I'm relaxed!
 
-qe: Why is Marko down? -> Problems at work and money | Ana has left him | He's ill and tired
-qe: How does Marko feel at the end? -> Relaxed | Furious | Scared
-say marko: Šef je bio besan. = The boss was furious. -> Zbog čega? | Zbog šta? | Besan je.
-say marko: Zabrinut sam. = I'm worried. -> Tu sam ako ti nešto treba. | Tu si ako ti nešto treba. | Zabrinut si.
+qs: Šta muči Marka? -> Posao i pare | Ana | Tara @4
+qs: Kakav je Marko sad? -> Opušten je | Besan je | Uplašen je @10
+s listen: Zbog čega? = Why?
+s tiles: Tu sam ako ti nešto treba. = I'm here if you need anything.
 q: Una: “I'm proud of you”: -> Ponosna sam na tebe. | Ponosan sam na tebe. | Ponosna sam za tebe.
 match: besan = furious; zabrinut = worried; uplašen = scared; razočaran = disappointed; opušten = relaxed
 
@@ -178,7 +178,7 @@ roleplay: Your turn: Marko is down
 + Super! Ajde, idemo. -> end
 - Osećam se bolje. :: That was Marko. Say *Super!*
 
-say lidija: Kako je Una? = How's Una? -> Dobro, ali je malo zabrinuta. | Dobro, ali je malo zabrinut. | Una je.
+fill: Dobro, ali je malo ___. = Fine, but she's a bit worried. -> zabrinuta | zabrinut
 s type: Opušten sam posle mora. = I'm relaxed after the seaside.
 s tiles: Ponosna sam na tebe, ljubavi. = I'm proud of you, darling.
 s listen: Uplašena sam, ne znam zašto. = I'm scared, I don't know why.
@@ -200,6 +200,7 @@ s listen: Pre utakmice smo jeli ćevape. = Before the match we ate ćevapi.
 s pick: Nisam uplašena, samo sam umorna. = I'm not scared, just tired.
 s pick: Zagrli mamu! = Give Mum a hug!
 s listen: Danas nisam u lošem raspoloženju. = Today I'm not in a bad mood.
+s listen: Izvini, u lošem sam raspoloženju. = Sorry, I'm in a bad mood.
 
 ## extra Up and down
 oduševljen = thrilled [adj] | Una je oduševljena poklonom. = Una is thrilled with the present. | oduševljena = thrilled (feminine); poklonom ~ poklon = with the present

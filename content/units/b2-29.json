@@ -562,68 +562,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What didn't Zoran check?",
-     "optionsLang": "en",
+     "question": "*Šta Zoran nije gledao?*",
+     "optionsLang": "sr",
      "options": [
-      "The engine",
-      "The price",
-      "The colour"
+      "Vrata",
+      "Cenu",
+      "Motor"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Lep je. Jeste li gledali motor?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Mira say he bought?",
-     "optionsLang": "en",
+     "question": "*Šta je Zoran kupio, po Miri?*",
+     "optionsLang": "sr",
      "options": [
-      "An old tractor",
-      "A pig in a poke",
-      "A real bargain"
+      "Mačku u džaku",
+      "Dobar auto",
+      "Stari traktor"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Tetka Mira: *Kupio je mačku u džaku, eto šta je.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "How much will the repair cost?",
-     "optionsLang": "en",
+     "question": "*Koliko će platiti majstora?*",
+     "optionsLang": "sr",
      "options": [
-      "Two hundred euros",
-      "Nothing",
-      "A thousand euros"
+      "Hiljadu evra",
+      "Dvesta evra",
+      "Ništa"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Teča Zoran: *Može. Kaže: hiljadu evra.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Ovaj sat je zlatan, samo deset evra!",
-     "translation": "This watch is gold, only ten euros!",
-     "options": [
-      "Nisam ja pao iz kruške!",
-      "Pitaj Taru, pravi se lud.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I wasn't born yesterday!",
+     "accepted": [
       "Nisam ja pao s kruške!"
      ],
-     "correct": 2
+     "distractors": [
+      "jednostavan",
+      "izbegnemo"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hoću veliki stan i malu kiriju.",
-     "translation": "I want a big flat and a small rent.",
-     "options": [
-      "Ne može i jare ni pare!",
-      "Ne može i jare i pare!",
-      "Dosadan. Direktor lupa gluposti."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Ne može i jare i pare!",
+     "translation": "You can't have your cake and eat it!",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -711,9 +708,9 @@
      "translation": "Health is the real wealth.",
      "answer": "pick",
      "options": [
-      "Duda nema svinje, ima koze.",
-      "Hotel na moru je skup kao suvo zlato.",
-      "Zdravlje je pravo bogatstvo."
+      "Živi kao bubreg u loju.",
+      "Zdravlje je pravo bogatstvo.",
+      "Nisam pao s kruške!"
      ]
     },
     {
@@ -736,7 +733,7 @@
       "His brother has a fortune, and wears the same coat."
      ],
      "distractors": [
-      "just",
+      "but",
       "doesn't"
      ]
     },
@@ -841,9 +838,9 @@
      "translation": "He just wastes money.",
      "answer": "pick",
      "options": [
+      "Duda nema svinje, ima koze.",
       "On samo baca pare.",
-      "Naš princ spava do podne.",
-      "Ova ovca je crna."
+      "Koliko zarađuje programer?"
      ]
     },
     {
@@ -866,8 +863,8 @@
       "This coat costs a fortune!"
      ],
      "distractors": [
-      "cake",
-      "buy"
+      "neck",
+      "luck's"
      ]
     },
     {
@@ -974,9 +971,9 @@
      "translation": "The work in Milan is going like clockwork.",
      "answer": "pick",
      "options": [
-      "Živi kao bubreg u loju.",
+      "Koliko zarađuje programer?",
       "Posao u Milanu ide kao po loju.",
-      "Koliko zarađuje programer?"
+      "Zdravlje je pravo bogatstvo."
      ]
     },
     {
@@ -1104,8 +1101,8 @@
      "answer": "pick",
      "options": [
       "Prevarili su ga, jer je naivan.",
-      "Zdravlje je pravo bogatstvo.",
-      "Ona ne baca pare, ona štedi."
+      "Izaberi jedno: more ili planina.",
+      "Sreća ga prati: opet je dobio nagradu."
      ]
     },
     {
@@ -1128,7 +1125,7 @@
       "I'm not naive, I've read everything."
      ],
      "distractors": [
-      "neck",
+      "with",
       "overdraft's"
      ]
     },
@@ -1235,9 +1232,9 @@
      "translation": "You can't have your cake and eat it, choose.",
      "answer": "pick",
      "options": [
-      "Hotel na moru je skup kao suvo zlato.",
-      "Ne može i jare i pare, izaberi.",
-      "Jedan bubreg je dosta za život."
+      "Štednja ide polako, ali ide.",
+      "Dve svinje i jedna krava.",
+      "Ne može i jare i pare, izaberi."
      ]
     },
     {
@@ -1261,7 +1258,7 @@
      ],
      "distractors": [
       "salary",
-      "cheated"
+      "pig"
      ]
     },
     {
@@ -1366,7 +1363,7 @@
      "options": [
       "Polovna knjiga ima svoju priču.",
       "Izaberi jedno: more ili planina.",
-      "Imao je sreće, a ja nisam."
+      "Zlatan si, hvala ti!"
      ]
     },
     {
@@ -1389,8 +1386,8 @@
       "Luck follows him: he's won a prize again."
      ],
      "distractors": [
-      "has",
-      "ends"
+      "he",
+      "money"
      ]
     },
     {
@@ -1470,8 +1467,8 @@
      "translation": "Your kidneys don't like beer.",
      "answer": "pick",
      "options": [
-      "Imam dvesta dinara u kasici.",
       "Bubrezi ne vole pivo.",
+      "Hotel na moru je skup kao suvo zlato.",
       "On je u dugovima, a kupuje brod!"
      ]
     },
@@ -1492,8 +1489,8 @@
      "answer": "pick",
      "options": [
       "Kupio sam džak krompira.",
-      "Za Dudu je Alberto princ.",
-      "Prevarili su ga, jer je naivan."
+      "Ko te je prevario?",
+      "Opet sam u minusu."
      ]
     },
     {
@@ -1512,9 +1509,9 @@
      "translation": "Check the brakes before the journey.",
      "answer": "pick",
      "options": [
-      "Nisam pao s kruške.",
+      "Svinja nije glupa životinja.",
       "Proveri kočnice pre puta.",
-      "Mačka živi kao bubreg u loju."
+      "Ne može i jare i pare!"
      ]
     },
     {
@@ -1533,9 +1530,9 @@
      "translation": "Can you hear the sound of the engine?",
      "answer": "pick",
      "options": [
-      "Koza je pojela ružu!",
-      "Čuješ li zvuk motora?",
-      "Motor je hladan."
+      "Imam dvesta dinara u kasici.",
+      "Obuci kaput, pada sneg.",
+      "Čuješ li zvuk motora?"
      ]
     },
     {
@@ -1554,9 +1551,9 @@
      "translation": "He cheated me out of a hundred euros.",
      "answer": "pick",
      "options": [
-      "Ona ne baca pare, ona štedi.",
       "Prevario me je za sto evra.",
-      "Imam dvesta dinara u kasici."
+      "On je u dugovima, a kupuje brod!",
+      "Izaberi jedno: more ili planina."
      ]
     },
     {
@@ -1583,9 +1580,9 @@
      "translation": "My piggy bank's empty.",
      "answer": "pick",
      "options": [
-      "Moja kasica je prazna.",
-      "Ne kupuj polovan telefon, to je mačka u džaku.",
-      "Sve ide kao po loju."
+      "Sve ide kao po loju.",
+      "Ovaj telefon nema zvuk.",
+      "Moja kasica je prazna."
      ]
     },
     {
@@ -1604,9 +1601,9 @@
      "translation": "Put your coat on, it's snowing.",
      "answer": "pick",
      "options": [
-      "Motor radi, auto ide kao po loju.",
-      "Ne kupuj polovan telefon, to je mačka u džaku.",
-      "Obuci kaput, pada sneg."
+      "Obuci kaput, pada sneg.",
+      "Bole me bubrezi.",
+      "Do guše sam u poslu."
      ]
     },
     {
@@ -1648,8 +1645,8 @@
      "answer": "pick",
      "options": [
       "Ona ne baca pare, ona štedi.",
-      "Motor radi, auto ide kao po loju.",
-      "Ovce su na brdu."
+      "Sreća ga prati: opet je dobio nagradu.",
+      "U minusu sam."
      ]
     },
     {
@@ -1676,9 +1673,9 @@
      "translation": "Our prince sleeps till noon.",
      "answer": "pick",
      "options": [
-      "Kupio sam džak krompira.",
       "Naš princ spava do podne.",
-      "Nisam naivna, pročitala sam sve."
+      "Zoran je opet u dugovima.",
+      "Boli me guša, ne mogu da pričam."
      ]
     }
    ]
@@ -1697,9 +1694,9 @@
      "translation": "Choose one: the sea or the mountains.",
      "answer": "pick",
      "options": [
-      "Položio je kao po loju.",
       "Izaberi jedno: more ili planina.",
-      "Do guše smo u dugovima."
+      "Do guše smo u dugovima.",
+      "Ne može i jare i pare, izaberi."
      ]
     },
     {
@@ -1718,9 +1715,9 @@
      "translation": "I can hear a strange sound from the kitchen.",
      "answer": "pick",
      "options": [
-      "Hotel na moru je skup kao suvo zlato.",
+      "Nisam pao s kruške!",
       "Čujem čudan zvuk iz kuhinje.",
-      "Do guše smo u dugovima."
+      "Babin prsten je zlatan."
      ]
     },
     {
@@ -1739,9 +1736,9 @@
      "translation": "Granny's ring is gold.",
      "answer": "pick",
      "options": [
-      "Ova ovca je crna.",
-      "Obuci kaput, pada sneg.",
-      "Babin prsten je zlatan."
+      "Čuješ li zvuk motora?",
+      "Babin prsten je zlatan.",
+      "Jare je malo i belo."
      ]
     },
     {
@@ -1768,8 +1765,8 @@
      "translation": "How much does a programmer earn?",
      "answer": "pick",
      "options": [
-      "Bole me bubrezi.",
-      "Dve svinje i jedna krava.",
+      "Hoće i jare i pare: da ne radi, a da zarađuje!",
+      "Zoran je opet u dugovima.",
       "Koliko zarađuje programer?"
      ]
     },
@@ -1789,9 +1786,9 @@
      "translation": "Zoran's in debt again.",
      "answer": "pick",
      "options": [
-      "Za Dudu je Alberto princ.",
-      "Prevarili su nas na pijaci!",
-      "Zoran je opet u dugovima."
+      "Zoran je opet u dugovima.",
+      "Štednja za stan traje godinama.",
+      "Motor je hladan."
      ]
     },
     {
@@ -1818,9 +1815,9 @@
      "translation": "The hotel at the seaside costs a fortune.",
      "answer": "pick",
      "options": [
-      "Zlatan si, hvala ti!",
-      "Ne kupuj polovan telefon, to je mačka u džaku.",
-      "Hotel na moru je skup kao suvo zlato."
+      "Hotel na moru je skup kao suvo zlato.",
+      "Imao je sreće, a ja nisam.",
+      "Nisam pao s kruške!"
      ]
     }
    ]
@@ -1869,7 +1866,7 @@
      ],
      "distractors": [
       "kidney's",
-      "eat"
+      "paperwork"
      ]
     },
     {
@@ -1896,7 +1893,7 @@
      ],
      "distractors": [
       "on",
-      "bank"
+      "wastes"
      ]
     },
     {
@@ -1922,7 +1919,7 @@
       "They stayed in a luxury hotel."
      ],
      "distractors": [
-      "coat",
+      "cat",
       "buying"
      ]
     },
@@ -2015,8 +2012,8 @@
       "The company is on the brink of bankruptcy."
      ],
      "distractors": [
-      "in",
-      "a"
+      "born",
+      "it"
      ]
     },
     {
@@ -2121,7 +2118,7 @@
       "Is that a real diamond?"
      ],
      "distractors": [
-      "again",
+      "wears",
       "out"
      ]
     },
@@ -2175,7 +2172,7 @@
       "The watch is pretty but worthless."
      ],
      "distractors": [
-      "going",
+      "costs",
       "stupid"
      ]
     },
@@ -2344,9 +2341,9 @@
      "translation": "The neighbour has three goats.",
      "answer": "pick",
      "options": [
-      "Bubrezi ne vole pivo.",
-      "Komšija ima tri koze.",
-      "Do guše sam u poslu."
+      "Do guše sam u poslu.",
+      "Sve ide kao po loju.",
+      "Komšija ima tri koze."
      ]
     },
     {
@@ -2366,8 +2363,8 @@
      "answer": "pick",
      "options": [
       "Ova ovca je crna.",
-      "Imam dvesta dinara u kasici.",
-      "Sreća ga prati: opet je dobio nagradu."
+      "Kad radimo zajedno, sve ide kao po loju.",
+      "Ne može i jare i pare!"
      ]
     },
     {
@@ -2386,8 +2383,8 @@
      "translation": "A pig isn't a stupid animal.",
      "answer": "pick",
      "options": [
-      "Komšija ima tri koze.",
-      "Živi kao bubreg u loju.",
+      "Zdravlje je pravo bogatstvo.",
+      "Izaberi ti film večeras.",
       "Svinja nije glupa životinja."
      ]
     },
@@ -2407,9 +2404,9 @@
      "translation": "Two pigs and one cow.",
      "answer": "pick",
      "options": [
-      "Jedan bubreg je dosta za život.",
       "Dve svinje i jedna krava.",
-      "Babin prsten je zlatan."
+      "Jare je malo i belo.",
+      "Imam dvesta dinara u kasici."
      ]
     },
     {

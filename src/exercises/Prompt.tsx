@@ -6,7 +6,7 @@ import { GlossText } from '../ui/GlossText.tsx';
 import { SpeakButton } from './SpeakButton.tsx';
 
 /** The sentence to translate, in a bubble. Serbian prompts can be heard and tapped. */
-export function Prompt({ text, lang, color }: { text: string; lang: 'sr' | 'en'; color: AvatarColor }) {
+export function Prompt({ text, lang, color, tap = true }: { text: string; lang: 'sr' | 'en'; color: AvatarColor; /** False where a hint would be the answer. */ tap?: boolean }) {
   useEffect(() => {
     if (lang === 'sr') speakAuto(text);
   }, [lang, text]);
@@ -19,7 +19,7 @@ export function Prompt({ text, lang, color }: { text: string; lang: 'sr' | 'en';
         <div className="bubble-line">
           {lang === 'sr' && <SpeakButton text={text} small />}
           <span className={lang === 'sr' ? 'sr-text' : undefined}>
-            <GlossText text={text} lang={lang} />
+            <GlossText text={text} lang={lang} interactive={tap} />
           </span>
         </div>
       </div>

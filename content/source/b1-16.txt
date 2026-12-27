@@ -79,11 +79,11 @@ una: Ništa. Stavila bih sve u banku, za budućnost. = Nothing. I'd put it all i
 you: Ti si dosadna! = You're boring!
 una: Ja sam pametna. Na tvom mestu, ja bih kupila samo jednu kuću. = I'm smart. If I were you, I'd buy just one house.
 
-qe: What would Alberto do with more time? -> Study Serbian every day | Travel round the whole country | Sleep until noon
-qe: What would Alberto buy with the lottery money? -> A house by the sea | A new car for Una | Nothing, he'd save it
-qe: What would Una do with a million euros? -> Put it in the bank | Stop working at once | Buy a house by the sea
-say una: Šta bi uradio kad bi imao više vremena? = What would you do if you had more time? -> Učio bih više. | Učio sam više. | Na uglu, kod crkve.
-say una: Šta bi kupio kad bi dobio na lotou? = What would you buy if you won the lottery? -> Kupio bih kuću na moru. | Kupio sam kuću na moru. | Iz jednog grada na moru.
+qs: Šta bi Alberto radio kad bi imao više vremena? -> Učio bi srpski | Putovao bi | Spavao bi do podne @2
+qs: Šta bi Alberto kupio? -> Kuću na moru | Nov auto | Ništa @4
+qs: Gde bi Una stavila milion evra? -> U banku | U kuću na moru | U novu firmu @7
+s listen: Učio bih više. = I'd study more.
+s tiles: Kupio bih kuću na moru. = I'd buy a house at the seaside.
 fill: Kad ___ imao vremena, putovao bih. = If I had time, I'd travel. -> bih | bi | bismo
 match: na tvom mestu = if I were you; zamisli = imagine; rizik = risk; budućnost = future; bogat = rich
 
@@ -179,7 +179,7 @@ roleplay: Your turn: play "what if" with Una
 + Ne mogu ni da zamislim! -> end
 - Zamisli ti. :: Answer her dream: *Bilo bi divno!*
 
-say stefan: Da li bi promenio posao? = Would you change jobs? -> Možda, za više novca. | Možda, promenio sam juče. | Ja sam platio.
+s tiles: Možda, za više novca. = Maybe, for more money.
 s type: Kad bih bio bogat, putovao bih. = If I were rich, I'd travel.
 s tiles: Zamisli da imamo veliku terasu. = Imagine we had a big terrace.
 s listen: Kad bih mogao, spavao bih do podne. = If I could, I'd sleep till noon.

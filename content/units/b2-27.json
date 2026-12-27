@@ -194,6 +194,10 @@
    "en": "honey (genitive)",
    "vocab": "med"
   },
+  "košulji": {
+   "en": "shirt (location): na košulji",
+   "vocab": "kosulja"
+  },
   "izluđivati": {
    "en": "to drive crazy",
    "vocab": "izludjivati"
@@ -515,68 +519,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What happened when the boss asked why she was irritable?",
-     "optionsLang": "en",
+     "question": "*Kad je Uni pukao film?*",
+     "optionsLang": "sr",
      "options": [
-      "She snapped",
-      "She cried",
-      "She laughed"
+      "Kad je lift bio pokvaren",
+      "Kad je šef pitao zašto je nervozna",
+      "Kad je Maja otišla"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Una: *On mi kaže: \"Una, zašto si nervozna?\" I tu mi je pukao film.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Una find on her car?",
-     "optionsLang": "en",
+     "question": "*Šta je Una dobila za parking?*",
+     "optionsLang": "sr",
      "options": [
-      "A note from Vesna",
-      "A parking fine",
-      "A cat"
+      "Popust",
+      "Poruku",
+      "Kaznu"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Una: *Onda kazna za parking. Kad sam je videla, pala mi je sekira.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "How does the evening get worse?",
-     "optionsLang": "en",
+     "question": "*Zašto je Una opet ljuta?*",
+     "optionsLang": "sr",
      "options": [
-      "Jam on her white shirt",
-      "The lift stops again",
-      "There are no eggs"
+      "Nema džema",
+      "Džem je na košulji",
+      "Džem je loš"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Una: *Alberto! Moja bela košulja!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hoćeš li ti da kuvaš?",
-     "translation": "Do you want to cook?",
-     "options": [
-      "Mrzim me. Hajde da naručimo!",
-      "Ja ću Vas dodati, Lidija.",
-      "Mrzi me. Hajde da naručimo!"
+     "type": "fill",
+     "text": "___ me. Hajde da naručimo!",
+     "translation": "I can't be bothered. Let's order in!",
+     "accepted": [
+      "Mrzi"
      ],
-     "correct": 2
+     "options": [
+      "Mrzim",
+      "Mrzi"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Idemo na piće?",
-     "translation": "Shall we go for a drink?",
-     "options": [
-      "Pritisnite dugme i pričajte, baba!",
-      "Nisam mi do toga večeras.",
-      "Nije mi do toga večeras."
+     "type": "fill",
+     "text": "___ mi do toga večeras.",
+     "translation": "I'm not in the mood for that tonight.",
+     "accepted": [
+      "Nije"
      ],
-     "correct": 2
+     "options": [
+      "Nije",
+      "Nisam"
+     ]
     },
     {
      "id": "e7",

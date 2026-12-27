@@ -47,6 +47,10 @@ svadbe = wedding (genitive): pre svadbe = before the wedding
 glumi = acts, plays (a role): ko glumi = who's in it [v impf glumiti]
 seriji = series (location): u seriji = in the series
 
+## forms
+dramu ~ drama = drama (as object)
+vikao ~ vikati = shouted (man)
+
 ## english
 episode = epizoda / epizodu
 season = sezona / sezonu
@@ -96,11 +100,11 @@ sara: Hajde onda neku staru komediju. Ko to tamo peva? = Let's watch an old come
 tara: Tata je gledao taj film sto puta! = Dad's watched that film a hundred times!
 you: Onda ga gledamo i mi. = Then we're watching it too.
 
-qe: What's Alberto's series about? -> A taxi driver in Belgrade, thirty years ago | A football team from Niš that wins everything | A doctor in Italy, forty years ago
-qe: Why does Alberto stop Tara? -> He doesn't want to know the ending | He's tired and wants to go to bed | The film has already started
-qe: What do they watch in the end? -> An old comedy | A documentary | A drama
-say sara: O čemu se radi? = What's it about? -> Radnja se dešava u Beogradu. | Radnja se dešava juče. | Mislim da su to makaze.
-say tara: Na kraju taksista… = At the end the taxi driver… -> Nemoj da mi otkriješ kraj! | Nemoj da mi otkrijem kraj! | Mislim da su to makaze.
+qs: Ko je glavni lik u seriji? -> Taksista | Konobar | Lekar @5
+qs: Šta Tara ne sme da kaže? -> Kakav je kraj | Kako se zove serija | Ko je glavni lik @7
+qs: Šta gledaju na kraju? -> Staru komediju | Srpsku seriju | Dramu @9
+s tiles: Radnja se dešava u Beogradu. = It's set in Belgrade.
+fill: Nemoj da mi ___ kraj! = Don't give away the ending! -> otkriješ | otkrijem
 fill: Vredi ___. = It's worth watching. -> pogledati | pogledamo | gledaš
 match: sezona = season; lik = character; epizoda = episode; glumac = actor; pogledamo = (that) we watch
 
@@ -175,6 +179,7 @@ say nenad: Jesi li gledao Ko to tamo peva? = Have you seen Ko to tamo peva? -> N
 s listen: Uključi titlove, molim te. = Put the subtitles on, please.
 s type-en: Gledam sa titlovima. = I watch with subtitles / I watch with the subtitles on
 match: titlovima = subtitles (instr.); titlove = subtitles (object); komedija = comedy; sezona = season
+s tiles-en: Da li je taj glumac poznat? = Is that actor famous?
 
 ## lesson Your turn: movie night [your-turn]
 roleplay: Your turn: choose what to watch
@@ -195,7 +200,7 @@ roleplay: Your turn: choose what to watch
 + Može, vredi pogledati. -> end
 - Vredi pogledamo. :: *Vredi pogledati.*
 
-say ana: Da li ti se sviđa serija? = Do you like the series? -> Odlična je, vredi pogledati. | Odlična si, vredi pogledati. | Odličan, vredi pogledati.
+s tiles: Odlična je, vredi pogledati. = It's excellent, it's worth watching.
 s type: Ko je režiser? = Who's the director?
 s tiles: Ta epizoda je bila najbolja. = That episode was the best.
 s listen: Čekam novu sezonu. = I'm waiting for the new season.
@@ -295,13 +300,13 @@ una: I gde je sad? = And where is he now?
 you: Kod Vesne. Jede sarmu i priča joj sve o meni. = At Vesna's. He's eating sarma and telling her everything about me.
 una: Ovo je stvarno najčudniji dan! = This really is the strangest day!
 
-qe: Who got stuck in the lift? -> Vesna and Miloš | Alberto and Luka | Una
-qe: What was Miloš doing in the lift? -> Singing | Shouting | Sleeping
-qe: Why did Luka come? -> To see Marko and Ana before the wedding | To see Vesna and eat her famous sarma | To look for work before the summer
-qe: Where's Luka now? -> At Vesna's, eating sarma | In the lift, it's stuck | At the airport, waiting
-say una: Šta se desilo? = What happened? -> Vesna i Miloš su se zaglavili u liftu! | Vesna i Miloš si se zaglavili u liftu! | Kod Vesne. Jede sarmu i priča joj sve o meni.
-say una: Gde je Luka sad? = Where's Luka now? -> Kod Vesne, jede sarmu. | Kod Vesna, jede sarmu. | Da. Ona i Miloš su se zaglavili u liftu! Vesna je vikala, a Miloš je pevao.
-say una: Ovo je najčudniji dan! = This is the strangest day! -> Slažem se, stvarno jeste! | Najčudniji si! | Kod Vesne, jede sarmu.
+qs: Ko se zaglavio u liftu? -> Vesna i Miloš | Alberto i Luka | Una i Tara @5
+qs: Šta je Miloš radio u liftu? -> Pevao je | Vikao je | Spavao je @5
+qs: Zašto je Luka došao? -> Da vidi Marka i Anu | Da kupi stan | Da traži posao @11
+qs: Gde je Luka sad? -> Kod Vesne | U liftu | Na aerodromu @13
+s listen: Vesna i Miloš su se zaglavili u liftu! = Vesna and Miloš got stuck in the lift!
+fill: Kod ___, jede sarmu. = At Vesna's, he's eating sarma. -> Vesne | Vesna
+s tiles: Slažem se, stvarno jeste! = I agree, it really is!
 aspect: Vesna je ___, a Miloš je pevao. = Vesna was shouting, and Miloš was singing. -> *vikala | viknula :: The background, going on: *vikala*.
 aspect: Čim sam ___ majstora, lift je opet radio. = As soon as I called the repairman, the lift worked again. -> zvao | *pozvao :: One call, done: *pozvao*.
 s listen: Zaglavili su se u liftu. = They got stuck in the lift.

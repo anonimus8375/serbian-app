@@ -328,16 +328,16 @@
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Drago mi je, Alberto.",
-     "translation": "Nice to meet you, Alberto.",
-     "options": [
-      "Doviđenja, Ana.",
-      "I meni, Ana.",
-      "Dobro sam."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Nice to meet you too, Ana.",
+     "accepted": [
+      "I meni, Ana."
      ],
-     "correct": 1
+     "distractors": [
+      "ja",
+      "kafa"
+     ]
     },
     {
      "id": "e4",
@@ -347,9 +347,9 @@
      "translation": "Marko, this is Alberto.",
      "answer": "pick",
      "options": [
-      "On je Marko.",
       "Marko, ovo je Alberto.",
-      "Ime i prezime, molim."
+      "Kako se on zove?",
+      "Molim?"
      ]
     },
     {
@@ -362,8 +362,8 @@
       "Me too! And this is my girlfriend."
      ],
      "distractors": [
-      "surname",
-      "(a"
+      "hi",
+      "you"
      ]
     },
     {
@@ -438,34 +438,30 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who is Ana?",
+     "question": "*Ana je moja drugarica.* What does Una say about Ana?",
      "optionsLang": "en",
      "options": [
-      "Una's sister",
-      "A waitress in the café",
-      "Marko's girlfriend"
+      "She's my friend",
+      "She's my sister",
+      "She's my mother"
      ],
-     "correct": 2
+     "correct": 0
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kako se zoveš?",
-     "translation": "What's your name?",
-     "options": [
-      "Zovem se Alberto.",
-      "Kako se zoveš?",
-      "Drago mi je."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "My name is Alberto.",
+     "accepted": [
+      "Zovem se Alberto."
+     ]
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "“Zovem se Ana” means:",
+     "question": "*Zovem se Ana* What does it mean?",
      "optionsLang": "en",
      "options": [
       "My name is Ana",
@@ -482,9 +478,9 @@
      "translation": "Nice to meet you, Alberto.",
      "answer": "pick",
      "options": [
+      "Zdravo, Ana!",
       "Drago mi je, Alberto.",
-      "Ana je Markova devojka.",
-      "Zdravo! Ja sam Alberto."
+      "Zdravo, drago mi je."
      ]
     },
     {
@@ -570,8 +566,8 @@
       "I'm Marko."
      ],
      "distractors": [
-      "(a",
-      "me"
+      "please",
+      "he"
      ]
     },
     {
@@ -592,8 +588,8 @@
      "translation": "Her name is Una.",
      "answer": "pick",
      "options": [
-      "Kako se ona zove?",
-      "Kako se zoveš?",
+      "Ana je Markova devojka.",
+      "Zdravo, Ana!",
       "Zove se Una."
      ]
     },
@@ -710,9 +706,9 @@
      "translation": "What's his name?",
      "answer": "pick",
      "options": [
-      "Ja sam Ana.",
       "Kako se on zove?",
-      "Kako se zovete?"
+      "Moje ime je Una.",
+      "On je moj drug, a ona je moja drugarica."
      ]
     },
     {
@@ -757,16 +753,10 @@
     {
      "id": "e9",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "konobar",
-     "line": "Ime, molim?",
-     "translation": "Your name, please?",
-     "options": [
-      "Alberto.",
-      "Laku noć.",
-      "Doviđenja."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Marko, ovo je Alberto.",
+     "translation": "Marko, this is Alberto.",
+     "answer": "type"
     },
     {
      "id": "e10",
@@ -806,9 +796,9 @@
      "translation": "This is my friend Marko.",
      "answer": "pick",
      "options": [
-      "Ja sam Ana.",
-      "Ovo je moj drug Marko.",
-      "Marko je moj prijatelj."
+      "Ime i prezime, molim.",
+      "Marko, ovo je Alberto.",
+      "Ovo je moj drug Marko."
      ]
     },
     {
@@ -861,8 +851,8 @@
       "This is my boyfriend."
      ],
      "distractors": [
-      "(polite)",
-      "name"
+      "his",
+      "me"
      ]
     },
     {
@@ -978,9 +968,9 @@
      "translation": "Nice to meet you, Marko.",
      "answer": "pick",
      "options": [
-      "On je moj drug, a ona je moja drugarica.",
-      "On je moj drug, Marko.",
-      "Drago mi je, Marko."
+      "Ćao, ja sam Una.",
+      "Drago mi je, Marko.",
+      "Kako se zoveš?"
      ]
     },
     {
@@ -996,16 +986,16 @@
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Dobar dan! Zovem se Lidija.",
-     "translation": "Hello! My name is Lidija.",
-     "options": [
-      "Ćao, Lidija!",
-      "Šta ima?",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Hello! Nice to meet you.",
+     "accepted": [
       "Dobar dan! Drago mi je."
      ],
-     "correct": 2,
+     "distractors": [
+      "dečko",
+      "prezime"
+     ],
      "note": "With Una's mother: polite *Dobar dan*."
     },
     {
@@ -1018,15 +1008,15 @@
       "Nice to meet you, I'm Ana."
      ],
      "distractors": [
-      "please",
-      "marko"
+      "her",
+      "pardon"
      ]
     },
     {
      "id": "e8",
      "reviewed": true,
      "type": "choice",
-     "question": "“I meni” here means:",
+     "question": "*I meni* What does it mean here?",
      "optionsLang": "en",
      "options": [
       "And you, how are you?",
@@ -1096,9 +1086,9 @@
      "translation": "She is Ana.",
      "answer": "pick",
      "options": [
-      "Ćao, ja sam Una.",
-      "Kako se on zove?",
-      "Ona je Ana."
+      "Ona je Ana.",
+      "Ime i prezime, molim.",
+      "Zove se Una."
      ]
     },
     {
@@ -1121,8 +1111,8 @@
       "Ana is Marko's girlfriend."
      ],
      "distractors": [
-      "his",
-      "he's"
+      "what's",
+      "i'm"
      ]
     },
     {
@@ -1220,14 +1210,14 @@
      "id": "e1",
      "reviewed": true,
      "type": "choice",
-     "question": "How do you say š in “šta”?",
-     "optionsLang": "en",
+     "question": "Which word starts with the “sh” sound of Italian “scena”?",
+     "optionsLang": "sr",
      "options": [
-      "Like sc in Italian “scena”",
-      "Like s in English “sun”",
-      "Like z in English “zoo”"
+      "ime",
+      "šta",
+      "zdravo"
      ],
-     "correct": 0,
+     "correct": 1,
      "grammar": "sounds-s-z"
     },
     {
@@ -1241,39 +1231,28 @@
     {
      "id": "e3",
      "reviewed": true,
-     "type": "choice",
-     "question": "Which is softer: dž or đ?",
-     "optionsLang": "en",
-     "options": [
-      "dž",
-      "đ"
-     ],
-     "correct": 1,
-     "grammar": "sounds-s-z"
+     "type": "listen",
+     "text": "Doviđenja, Ana!",
+     "translation": "Goodbye, Ana!",
+     "answer": "type",
+     "grammar": "sounds-s-z",
+     "note": "*đ* is the soft one, with the tongue flat; *dž* is harder."
     },
     {
      "id": "e4",
-     "reviewed": true,
-     "type": "listen",
-     "text": "Doviđenja!",
-     "translation": "Goodbye!",
-     "answer": "type"
-    },
-    {
-     "id": "e5",
      "reviewed": true,
      "type": "listen",
      "text": "Drago mi je.",
      "translation": "Nice to meet you.",
      "answer": "pick",
      "options": [
+      "Drago mi je, Marko.",
       "Drago mi je.",
-      "On je Marko.",
-      "Ja sam Marko."
+      "Zovem se Ana."
      ]
     },
     {
-     "id": "e6",
+     "id": "e5",
      "reviewed": true,
      "type": "listen",
      "text": "Moje ime je Una.",
@@ -1281,20 +1260,18 @@
      "answer": "type"
     },
     {
-     "id": "e7",
+     "id": "e6",
      "reviewed": true,
-     "type": "choice",
-     "question": "In “doviđenja”, how do you type đ without the accent?",
-     "optionsLang": "en",
-     "options": [
-      "dz",
-      "d",
-      "dj"
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Goodbye! (polite)",
+     "accepted": [
+      "Doviđenja!"
      ],
-     "correct": 2
+     "note": "No *đ* on your keyboard? Type *dj*."
     },
     {
-     "id": "e8",
+     "id": "e7",
      "reviewed": true,
      "type": "tiles",
      "direction": "to-sr",
@@ -1308,7 +1285,7 @@
      ]
     },
     {
-     "id": "e9",
+     "id": "e8",
      "reviewed": true,
      "type": "type",
      "direction": "to-en",
@@ -1434,16 +1411,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Ovo je moja prijateljica, Ana.",
-     "translation": "This is my friend, Ana.",
-     "options": [
-      "Zdravo, Ana!",
-      "Kako ste?",
-      "Laku noć!"
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Zdravo, Ana!",
+     "translation": "Hi, Ana!",
+     "answer": "type"
     },
     {
      "id": "e3",

@@ -81,11 +81,11 @@ duda: Tajna. = A secret.
 you: A kad je kod vas Božić? = And when's Christmas here?
 duda: Sedmog januara, sine. Dođi, pa ćeš videti! = On the seventh of January, dear. Come and you'll see!
 
-qe: What does the first red egg do? -> It protects the house | You eat it before breakfast | It brings money and luck
-qe: Who wins the egg contest in the end? -> Duda | Tara | Alberto
-qe: When is Christmas in Serbia? -> On the seventh of January | On the twenty-fifth of December | On the first of January
-say duda: Hristos vaskrse! = Christ is risen! -> Vaistinu vaskrse! | Vaistinu se rodi! | Hvala, takođe!
-say tara: Tvoje jaje se razbilo! = Your egg broke! -> Dobro, ti si pobedila. | Dobro, ti si pobedio. | Taksista, on je duhovit.
+qs: Šta radi prvo crveno jaje? -> Čuva kuću | Donosi pare | Čuva pare @4
+qs: Ko je na kraju pobedio? -> Duda | Tara | Alberto @10
+qs: Kad je Božić u Srbiji? -> Sedmog januara | Dvadeset petog decembra | Prvog januara @13
+s listen: Vaistinu vaskrse! = He is risen indeed!
+fill: Dobro, ti si ___. = OK, you won. (to a woman) -> pobedila | pobedio
 fill: Božić je ___ januara. = Christmas is on the seventh of January. -> sedmog | sedam
 grammar: two-calendars
 match: badnjak = oak branch; česnica = Christmas bread; novčić = coin; praznici = holidays; crveno = red

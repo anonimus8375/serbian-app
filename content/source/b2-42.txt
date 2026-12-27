@@ -119,11 +119,11 @@ sara: Sledeći put igram glavnu ulogu. = Next time I'm playing the lead.
 you: Bravo! Koju? = Well done! Which one?
 sara: Kišu. = The rain.
 
-qe: What did Sara play? -> A tree | The king | A queen
-qe: What happened to the king? -> He went to the seaside | He was killed in a battle | He married a peasant girl
-qe: What will Sara play next time? -> The rain | A princess | The king
-say tara: Kako ti se dopala predstava? = How did you like the play? -> Dirljiva je! Ostao sam bez reči. | Dirljivo je! Ostao sam bez reč. | U velikoj sali, u deset.
-say nenad: Ja to ne razumem. To je umetnost?! = I don't understand it. That's art?! -> O ukusima se ne raspravlja, Nenade. | O ukusima se ne raspravlja, Nenad. | To je tatin kum.
+qs: Šta je Sara igrala? -> Drvo | Kralja | Princezu @5
+qs: Gde je otišao kralj? -> Na more | U rat | Na selo @9
+qs: Koju ulogu Sara igra sledeći put? -> Kišu | Princezu | Kralja @13
+s tiles: Dirljiva je! Ostao sam bez reči. = It's touching! I was left speechless.
+fill: O ukusima se ne raspravlja, ___. = There's no accounting for taste, Nenad. -> Nenade | Nenad
 fill: Kako ti se ___ predstava? = How did you like the play? -> dopala | dopao | dopalo
 grammar: talking-culture
 match: predstava = play; pozornica = stage; uloga = role; dopala = appealed (feminine); dirljiva = moving, touching (feminine)

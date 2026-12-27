@@ -46,6 +46,9 @@ posle teretane = after the gym
 kod zubara = to the dentist, at the dentist's
 šefa = boss (as object)
 
+## forms
+napraviti ~ napraviti = to make
+
 ## english
 body = telo
 throat = grlo
@@ -107,10 +110,10 @@ una: Zovi šefa. Napraviću ti čaj sa medom i limunom. = Call your boss. I'll m
 you: Hvala, ljubavi. Ti si najbolja! = Thanks, darling. You're the best!
 una: Brzo ozdravi! = Get well soon!
 
-qe: What's wrong with Alberto? -> A sore throat, headache, a cold | A broken leg and a black eye | A toothache since yesterday
-qe: What will Una make him? -> Tea with honey and lemon | Coffee with milk and sugar | Chicken soup
-say una: Šta te boli? = What hurts? -> Boli me grlo. | Bole me grlo. | Boli mi grlo.
-say una: Imaš li temperaturu? = Do you have a temperature? -> Imam, malo. | Imam, mala. | Temperatura je.
+qs: Šta boli Alberta? -> Grlo i glava | Noga | Zub @2
+qs: Šta će mu Una napraviti? -> Čaj sa medom | Kafu sa mlekom | Supu @9
+fill: ___ me grlo. = I have a sore throat. -> Boli | Bole
+fill: Imam, ___. = I do, a bit. -> malo | mala
 q: “My back hurts”: -> Bole me leđa. | Boli me leđa. | Bole mi leđa.
 match: grlo = throat; stomak = stomach; zub = tooth; leđa = back; koleno = knee
 
@@ -207,7 +210,7 @@ roleplay: Your turn: tell Una how you feel
 + Hvala, ti si najbolja! -> end
 - Brzo ozdravi! :: That's her wish for you. Say *Hvala!*
 
-say stefan: Gde si danas? = Where are you today? -> Kod kuće, imam grip. | Kod kuće, imaš grip. | Grip je.
+fill: Kod kuće, ___ grip. = At home, I have the flu. -> imam | imaš
 s type: Boli me stomak od torte. = I have a stomach ache from the cake.
 s tiles: Nemam temperaturu, samo kašljem. = I don't have a temperature, I'm just coughing.
 s listen: Spavaj, ljubavi. = Sleep, darling.

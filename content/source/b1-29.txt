@@ -75,11 +75,11 @@ you: Ne verujem! = I don't believe it!
 stefan: Sutra idemo na večeru. = We're going out for dinner tomorrow.
 you: Svaka čast! Pravo čudo! = Well done! A real miracle!
 
-qe: What happened on Monday? -> Stefan's car broke down | Stefan met a girl on the bus | Stefan lost his keys
-qe: Where did he meet the girl? -> At the garage | On the motorway | At work
-qe: What are they doing tomorrow? -> Going out for dinner | Staying at home, resting | Fixing Stefan's car
-say stefan: Pokvario mi se auto. = My car broke down. -> Kakav baksuz! | Svaka čast! | Pouzdan i duhovit.
-say stefan: Upoznao sam jednu devojku. = I met a girl. -> Ma nemoj! Pričaj! | Kakav baksuz! Pričaj! | Devojka sa kojom Una radi.
+qs: Šta ne radi od ponedeljka? -> Stefanov auto | Stefanov telefon | Lift u zgradi @3
+qs: Gde je Stefan upoznao devojku? -> U servisu | Na autoputu | Na poslu @9
+qs: Gde Stefan ide sutra? -> Na večeru sa devojkom | Na posao | Na put @11
+s listen: Pokvario mi se auto. = My car broke down.
+s tiles: Ma nemoj! Pričaj! = No way! Tell me!
 fill: Izgubio je ključeve? ___! = He lost his keys? What bad luck! -> Kakav baksuz | Svaka čast | Sjajno
 match: baksuz = bad luck; haos = chaos; katastrofa = disaster; čudo = miracle; sjajno = brilliant
 
@@ -174,7 +174,7 @@ roleplay: Your turn: react to Stefan's week
 + Sjajno! Srećno! -> end
 - Jao, baš mi je žao. :: Good news: *Svaka čast!*
 
-say vesna: Moja ćerka se udaje! = My daughter's getting married! -> Ma nemoj! Svaka čast! | Ma nemoj! Kakav baksuz! | Liči na neku glumicu.
+s listen: Ma nemoj! Svaka čast! = No way! Well done!
 s type: Bio sam u šoku. = I was in shock.
 s tiles: Kakva katastrofa! = What a disaster!
 s listen: Sve je bio jedan veliki haos. = It was all one big mess.

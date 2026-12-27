@@ -305,11 +305,11 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto ask Tara?",
+     "question": "*Pričaj sa mnom na srpskom.* What does Alberto ask Tara?",
      "optionsLang": "en",
      "options": [
-      "To speak a little more slowly",
       "To speak English",
+      "To speak more slowly",
       "To talk to him in Serbian"
      ],
      "correct": 2
@@ -318,42 +318,37 @@
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Which languages does Ana speak?",
-     "optionsLang": "en",
+     "question": "*Ko govori nemački?*",
+     "optionsLang": "sr",
      "options": [
-      "Spanish",
-      "Italian and English",
-      "German and Serbian"
+      "Ana",
+      "Tara",
+      "Alberto"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Ana: *Ja govorim nemački i srpski.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Govoriš li engleski?",
-     "translation": "Do you speak English?",
-     "options": [
-      "Ne razumem.",
-      "Da, ali pričaj sa mnom na srpskom.",
-      "Zovem se Alberto."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Yes, but speak Serbian to me.",
+     "accepted": [
+      "Da, ali pričaj sa mnom na srpskom."
      ],
-     "correct": 1
+     "distractors": [
+      "novi",
+      "ovde"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Tvoj srpski je odličan!",
-     "translation": "Your Serbian is excellent!",
-     "options": [
-      "Ma, ne baš.",
-      "Odličan sam.",
-      "Nema na čemu."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Ma, ne baš.",
+     "translation": "Oh, not really.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -449,9 +444,9 @@
      "translation": "Una speaks Italian.",
      "answer": "pick",
      "options": [
-      "Srpski nije težak.",
       "Una govori italijanski.",
-      "Da li Una govori italijanski?"
+      "Tvoj srpski je odličan!",
+      "Pričaš srpski?"
      ]
     },
     {
@@ -474,8 +469,8 @@
       "We speak Serbian."
      ],
      "distractors": [
-      "to",
-      "german"
+      "your",
+      "oh"
      ]
     },
     {
@@ -585,9 +580,9 @@
      "translation": "Do you speak Italian?",
      "answer": "pick",
      "options": [
-      "Govore li oni engleski?",
-      "Ana priča francuski.",
-      "Da li govoriš italijanski?"
+      "Novi telefon? Super!",
+      "Da li govoriš italijanski?",
+      "Stvarno dobro govoriš!"
      ]
     },
     {
@@ -687,9 +682,9 @@
      "translation": "She speaks a little Italian.",
      "answer": "pick",
      "options": [
-      "Tvoj srpski je odličan!",
-      "Ona govori malo italijanski.",
-      "Pričaj sa mnom na srpskom, molim te."
+      "Govorim engleski i španski.",
+      "Govoriš li francuski?",
+      "Ona govori malo italijanski."
      ]
     },
     {
@@ -709,7 +704,7 @@
      "id": "e5",
      "reviewed": true,
      "type": "choice",
-     "question": "“Tečno” means:",
+     "question": "*Tečno* What does it mean?",
      "optionsLang": "en",
      "options": [
       "a little",
@@ -738,8 +733,8 @@
       "You really speak well!"
      ],
      "distractors": [
-      "excellent",
-      "me"
+      "isn't",
+      "know"
      ]
     },
     {
@@ -814,9 +809,9 @@
      "translation": "You speak Serbian?",
      "answer": "pick",
      "options": [
-      "Pričaš srpski?",
-      "Govorim malo srpski.",
-      "Ma, ne baš."
+      "Mi govorimo srpski.",
+      "Govorite li engleski?",
+      "Pričaš srpski?"
      ]
     },
     {
@@ -854,8 +849,8 @@
       "Una talks fast."
      ],
      "distractors": [
-      "but",
-      "to"
+      "who",
+      "fluently"
      ]
     },
     {
@@ -952,9 +947,9 @@
      "translation": "Oh, not really.",
      "answer": "pick",
      "options": [
-      "Ma, ne baš.",
-      "Moj jezik je italijanski.",
-      "Govorim malo srpski."
+      "Novi telefon? Super!",
+      "Pričaš srpski?",
+      "Ma, ne baš."
      ]
     },
     {
@@ -977,8 +972,8 @@
       "My language is Italian."
      ],
      "distractors": [
-      "talk",
-      "german"
+      "excellent",
+      "fluently"
      ]
     },
     {
@@ -1089,9 +1084,9 @@
      "translation": "Does Ana speak Serbian?",
      "answer": "pick",
      "options": [
-      "Govore li oni engleski?",
-      "Govori li Ana srpski?",
-      "Tvoj srpski je odličan!"
+      "Ko priča francuski?",
+      "Ne baš.",
+      "Govori li Ana srpski?"
      ]
     },
     {
@@ -1114,8 +1109,8 @@
       "Do they speak English?"
      ],
      "distractors": [
-      "(polite)",
-      "hard"
+      "me",
+      "know"
      ]
     },
     {
@@ -1170,8 +1165,8 @@
       "I speak Russian, but not fluently."
      ],
      "distractors": [
-      "your",
-      "me"
+      "hard",
+      "new"
      ]
     },
     {
@@ -1197,8 +1192,8 @@
       "What does this sentence mean?"
      ],
      "distractors": [
-      "great",
-      "oh"
+      "a",
+      "they"
      ]
     },
     {
@@ -1358,16 +1353,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Govorite li vi nemački?",
-     "translation": "Do you all speak German?",
-     "options": [
-      "Zove se Marko.",
-      "To je Marko.",
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Not really.",
+     "accepted": [
       "Ne baš."
-     ],
-     "correct": 2
+     ]
     },
     {
      "id": "e3",
@@ -1419,8 +1410,8 @@
      "translation": "Ana speaks French.",
      "answer": "pick",
      "options": [
-      "Una priča brzo.",
-      "Srpski nije težak.",
+      "Srpski je težak? Ne baš.",
+      "Novi telefon? Super!",
       "Ana priča francuski."
      ]
     },
@@ -1472,9 +1463,9 @@
      "translation": "The language is hard, but I'm learning.",
      "answer": "pick",
      "options": [
-      "Pričaj sa mnom na srpskom, molim te.",
-      "Jezik je težak, ali učim.",
-      "Srpski je težak? Ne baš."
+      "Srpski je težak? Ne baš.",
+      "Da li govoriš italijanski?",
+      "Jezik je težak, ali učim."
      ]
     },
     {

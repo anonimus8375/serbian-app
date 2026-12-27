@@ -121,11 +121,11 @@ duda: Tiho! Žiri dolazi! = Quiet! The judges are coming!
 you: Prva nagrada… Duda! = First prize… Duda!
 duda: Ma, pusti. Skidam kapu psu: on je prvi probao! = Oh, forget it. I take my hat off to the dog: he tasted it first!
 
-qe: What does Alberto think of Rada's pie? -> It'll do, but the crust's dry | It's the best he's ever eaten | It's much too salty for him
-qe: What's Rada's secret, according to Duda? -> She buys the filo | She uses her mother's recipe | She bakes all night
-qe: What happened to Alberto's piece of pie? -> The dog ate it | Una ate it | The judges took it
-say duda: Dobila sam prvu nagradu! = I've won first prize! -> Svaka čast, baba! | Svako, baba! | Pritisnite dugme i pričajte, baba!
-say una: Miloš kaže da je najbolji na svetu. = Miloš says he's the best in the world. -> Ma, samo priča! | Ma, samo pričam! | Jako je vruće.
+qs: Kakva je Radina pita, po Albertu? -> Može da prođe | Najbolja je | Nema soli @6
+qs: Šta Rada kupuje u prodavnici? -> Kore | Celu pitu | Sir @8
+qs: Ko je pojeo Albertovo parče? -> Pas | Una | Žiri @11
+s tiles: Svaka čast, baba! = Well done, Grandma!
+fill: Ma, samo ___! = Oh, he's all talk! -> priča | pričam
 fill: ___ čast na torti! = Hats off for the cake! -> Svaka | Svako | Svaki
 grammar: praise-scale
 match: nagrada = prize; žiri = judges; medalja = medal; testo = dough; pečurke = mushrooms; pavlaka = sour cream
@@ -263,6 +263,7 @@ s listen: Una se pravi važna, ima novu haljinu. = Una's showing off, she's got 
 s listen: Moji prsti su puni testa. = My fingers are covered in dough.
 s pick: Ma, ne lupaj gluposti, molim te! = Oh, don't talk nonsense, please!
 s listen: Ne lupaj, nije bilo tako. = Don't talk rubbish, it wasn't like that.
+s tiles-en: Deda je bio dobar kao hleb. = Granddad was as good as gold.
 
 ## extra Well done!
 pohvala = praise [n f] | Hvala na pohvali! = Thanks for the compliment! | na pohvali = for the praise

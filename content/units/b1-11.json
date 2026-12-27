@@ -149,6 +149,10 @@
    "en": "break, pause",
    "vocab": "pauza"
   },
+  "traži": {
+   "en": "(he, she) asks for, is looking for",
+   "vocab": "traziti"
+  },
   "volan": {
    "en": "steering wheel",
    "vocab": "volan"
@@ -449,68 +453,59 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto say at the petrol station?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto traži na pumpi?*",
+     "optionsLang": "sr",
      "options": [
-      "Fill it up, diesel",
-      "Twenty litres of petrol",
-      "Just the toll"
+      "Dve karte",
+      "Pun rezervoar",
+      "Kafu i vodu"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Napunite rezervoar, molim Vas. Dizel.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does the policeman ask for?",
-     "optionsLang": "en",
+     "question": "*Šta traži policajac?*",
+     "optionsLang": "sr",
      "options": [
-      "His passport and visa",
-      "Money for the fine",
-      "Licence and registration"
+      "Vozačku i saobraćajnu",
+      "Pare",
+      "Pasoš i kartu"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Policajac: *Dobar dan. Vozačku i saobraćajnu, molim.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Does Alberto get a fine?",
-     "optionsLang": "en",
+     "question": "*Da li je Alberto dobio kaznu?*",
+     "optionsLang": "sr",
      "options": [
-      "No, not this time",
-      "Yes, a big one",
-      "He pays the toll instead"
+      "Jeste, ali malu",
+      "Jeste, veliku",
+      "Nije, ovaj put"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Policajac: *Vozili ste malo brzo. Ovaj put bez kazne. Vozite polako!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "radnik",
-     "line": "Šta ćemo?",
-     "translation": "What'll it be?",
-     "options": [
-      "Napunite rezervoar, molim Vas.",
-      "Benzin je.",
-      "Napuni rezervoar, molim te."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Napunite rezervoar, molim Vas.",
+     "translation": "Fill it up, please.",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "policajac",
-     "line": "Vozačku i saobraćajnu, molim.",
+     "type": "listen",
+     "text": "Vozačku i saobraćajnu, molim.",
      "translation": "Licence and registration, please.",
-     "options": [
-      "Izvolite.",
-      "Izvoli.",
-      "Kazna."
-     ],
-     "correct": 0
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -578,9 +573,9 @@
      "translation": "Who's driving?",
      "answer": "pick",
      "options": [
-      "Zaboravio sam vozačku kod kuće!",
+      "Policajac je bio fin.",
       "Ko je za volanom?",
-      "Jesi li parkirao?"
+      "Ne smeš da parkiraš ovde."
      ]
     },
     {
@@ -703,8 +698,8 @@
      "answer": "pick",
      "options": [
       "Saobraćaj je užasan u pet.",
-      "Da li sam nešto pogrešio?",
-      "Treba mi pauza."
+      "Hoćeš pauzu?",
+      "Na semaforu je uvek gužva."
      ]
     },
     {
@@ -727,8 +722,8 @@
       "We're waiting at the lights."
      ],
      "distractors": [
-      "it",
-      "need"
+      "park's",
+      "parked"
      ]
     },
     {
@@ -826,9 +821,9 @@
      "translation": "You can't park here.",
      "answer": "pick",
      "options": [
-      "Ne smeš da parkiraš ovde.",
-      "Dobio sam kaznu za parking.",
-      "Uzmi saobraćajnu iz auta."
+      "Platio sam kaznu.",
+      "Ovaj auto ide na dizel.",
+      "Ne smeš da parkiraš ovde."
      ]
     },
     {
@@ -851,7 +846,7 @@
       "The car park's full."
      ],
      "distractors": [
-      "shall",
+      "behind",
       "much"
      ]
     },
@@ -949,9 +944,9 @@
      "translation": "There's a queue at the petrol station.",
      "answer": "pick",
      "options": [
-      "Na pumpi je gužva.",
       "Na pumpi pijemo kafu.",
-      "Nemoj da pretičeš ovde!"
+      "Kasnimo zbog gužve.",
+      "Na pumpi je gužva."
      ]
     },
     {
@@ -1073,9 +1068,9 @@
      "translation": "Did I do something wrong?",
      "answer": "pick",
      "options": [
-      "Rezervoar je skoro prazan.",
-      "Uzmi saobraćajnu iz auta.",
-      "Da li sam nešto pogrešio?"
+      "Da li sam nešto pogrešio?",
+      "Stani na semaforu!",
+      "Pogrešio sam ulicu."
      ]
     },
     {
@@ -1196,9 +1191,9 @@
      "translation": "The motorway was empty.",
      "answer": "pick",
      "options": [
-      "Napunite rezervoar, molim Vas.",
+      "Ostavio sam vozačku u autu, a bez vozačke ne smem da vozim.",
       "Autoput je bio prazan.",
-      "Vozili smo ceo dan."
+      "Napunite rezervoar."
      ]
     },
     {
@@ -1221,7 +1216,7 @@
       "We're having a coffee at the petrol station."
      ],
      "distractors": [
-      "traffic",
+      "slowly",
       "eight"
      ]
     },
@@ -1296,9 +1291,9 @@
      "translation": "The policeman was nice.",
      "answer": "pick",
      "options": [
+      "Kazna je skupa.",
       "Policajac je bio fin.",
-      "Parking je pun.",
-      "Na autoputu se plaća putarina."
+      "U Beogradu vozi Una, a ja vozim na autoputu."
      ]
     },
     {
@@ -1317,9 +1312,9 @@
      "translation": "Petrol is expensive.",
      "answer": "pick",
      "options": [
-      "Hoćeš pauzu?",
-      "Jesi li parkirao?",
-      "Benzin je skup."
+      "Benzin je skup.",
+      "Policajac me je zaustavio na autoputu.",
+      "Govorite sporije, molim Vas."
      ]
     },
     {
@@ -1346,9 +1341,9 @@
      "translation": "The toll to Novi Sad isn't expensive.",
      "answer": "pick",
      "options": [
-      "Napunite rezervoar, molim Vas.",
+      "Izašli smo iz auta i prošetali.",
       "Putarina do Novog Sada nije skupa.",
-      "Ima parking iza kafića."
+      "Vozite polako, pada kiša!"
      ]
     },
     {
@@ -1367,9 +1362,9 @@
      "translation": "There's always a queue at the lights.",
      "answer": "pick",
      "options": [
-      "Na semaforu je uvek gužva.",
-      "Kazna je skupa.",
-      "Možeš da parkiraš ovde."
+      "Ne pretiči desno!",
+      "Vozili smo ceo dan.",
+      "Na semaforu je uvek gužva."
      ]
     },
     {
@@ -1388,8 +1383,8 @@
      "translation": "Don't overtake on the right!",
      "answer": "pick",
      "options": [
-      "Na semaforu je uvek gužva.",
-      "Nemamo benzina.",
+      "Treba mi benzin.",
+      "Vozačku i saobraćajnu, molim.",
       "Ne pretiči desno!"
      ]
     }
@@ -1417,9 +1412,9 @@
      "translation": "Don't overtake, you can't see a thing!",
      "answer": "pick",
      "options": [
-      "Ne pretiči, ništa se ne vidi!",
-      "Izašli smo iz auta i prošetali.",
-      "Benzin je skup."
+      "Ne smeš da parkiraš ovde.",
+      "Retko vozim u Beogradu.",
+      "Ne pretiči, ništa se ne vidi!"
      ]
     },
     {
@@ -1438,9 +1433,9 @@
      "translation": "Have you parked?",
      "answer": "pick",
      "options": [
-      "Parkirao sam auto ispred kafića.",
-      "Gde da parkiramo?",
-      "Jesi li parkirao?"
+      "Putarina do Novog Sada nije skupa.",
+      "Jesi li parkirao?",
+      "Saobraćaj je bolji posle osam."
      ]
     },
     {
@@ -1459,9 +1454,9 @@
      "translation": "I took the wrong street.",
      "answer": "pick",
      "options": [
-      "Vozite polako, pada kiša!",
-      "Govorite sporije, molim Vas.",
-      "Pogrešio sam ulicu."
+      "Pogrešio sam ulicu.",
+      "Ovaj auto ide na dizel.",
+      "Saobraćaj je bolji posle osam."
      ]
     },
     {
@@ -1480,9 +1475,9 @@
      "translation": "I left my licence in the car, and I can't drive without it.",
      "answer": "pick",
      "options": [
-      "Zbog tebe sam zakasnio!",
+      "Napunite rezervoar, molim Vas.",
       "Ostavio sam vozačku u autu, a bez vozačke ne smem da vozim.",
-      "Zbog kiše."
+      "Možeš da parkiraš ovde."
      ]
     },
     {
@@ -1501,9 +1496,9 @@
      "translation": "Where shall we park the car?",
      "answer": "pick",
      "options": [
-      "Benzin je skup.",
       "Gde da parkiramo auto?",
-      "Parking je pun."
+      "Gde da parkiramo?",
+      "Kakva gužva!"
      ]
     }
    ]
@@ -1530,9 +1525,9 @@
      "translation": "Do you want a break?",
      "answer": "pick",
      "options": [
-      "Zbog kiše ima mnogo gužve.",
+      "Retko vozim u Beogradu.",
       "Hoćeš pauzu?",
-      "Ja sam za volanom."
+      "Da li sam nešto pogrešio?"
      ]
     },
     {
@@ -1551,9 +1546,9 @@
      "translation": "How much is the toll?",
      "answer": "pick",
      "options": [
-      "Koliko je putarina?",
-      "Dobio sam kaznu za parking.",
-      "Ja sam za volanom."
+      "Napunite rezervoar, molim Vas.",
+      "Kasnim zbog posla.",
+      "Koliko je putarina?"
      ]
     },
     {
@@ -1572,9 +1567,9 @@
      "translation": "Stop overtaking all the time!",
      "answer": "pick",
      "options": [
-      "Ne pretiči, polako!",
-      "Nemoj stalno da pretičeš!",
-      "Napunite rezervoar."
+      "Zaustavio me je policajac.",
+      "Treba mi pauza.",
+      "Nemoj stalno da pretičeš!"
      ]
     },
     {
@@ -1593,9 +1588,9 @@
      "translation": "We were stuck in traffic for a whole hour.",
      "answer": "pick",
      "options": [
-      "Ceo sat smo bili u gužvi.",
-      "Treba mi pauza.",
-      "Na autoputu se plaća putarina."
+      "Napunite rezervoar, molim Vas.",
+      "Ne pretiči, polako!",
+      "Ceo sat smo bili u gužvi."
      ]
     },
     {
@@ -1614,9 +1609,9 @@
      "translation": "He got away without a fine.",
      "answer": "pick",
      "options": [
-      "Prošao je bez kazne.",
-      "Zbog kiše.",
-      "Saobraćaj je bolji posle osam."
+      "Zbog tebe sam zakasnio!",
+      "Do Novog Sada ima sat vremena.",
+      "Prošao je bez kazne."
      ]
     }
    ]
@@ -1643,9 +1638,9 @@
      "translation": "Speak more slowly, please.",
      "answer": "pick",
      "options": [
-      "Koliko je putarina?",
+      "Policajac ga je zaustavio.",
       "Govorite sporije, molim Vas.",
-      "Policajac je bio fin."
+      "Vozi sporo, molim te."
      ]
     },
     {
@@ -1664,9 +1659,9 @@
      "translation": "This day is awful!",
      "answer": "pick",
      "options": [
-      "Kakva gužva!",
-      "Ovaj dan je užasan!",
-      "Vozi sporo, molim te."
+      "Izađi iz auta, stigli smo!",
+      "Saobraćaj je bolji posle osam.",
+      "Ovaj dan je užasan!"
      ]
     },
     {
@@ -1685,9 +1680,9 @@
      "translation": "It's break time now.",
      "answer": "pick",
      "options": [
-      "Gde da parkiramo auto?",
       "Sad je pauza.",
-      "Na autoputu sam vozio sto dvadeset."
+      "Na semaforu je uvek gužva.",
+      "Ceo sat smo bili u gužvi."
      ]
     },
     {
@@ -1706,9 +1701,9 @@
      "translation": "I got a parking fine.",
      "answer": "pick",
      "options": [
-      "Zbog kiše ima mnogo gužve.",
+      "Vozite polako, pada kiša!",
       "Dobio sam kaznu za parking.",
-      "Stani na semaforu!"
+      "U Beogradu vozi Una, a ja vozim na autoputu."
      ]
     },
     {
@@ -1727,9 +1722,9 @@
      "translation": "The passport's in the bag, next to the driving licence.",
      "answer": "pick",
      "options": [
-      "Pasoš je u torbi, pored vozačke.",
-      "Kazna je bila velika.",
-      "Ne smeš da parkiraš ovde."
+      "Napuni rezervoar, molim te.",
+      "Gde da parkiramo auto?",
+      "Pasoš je u torbi, pored vozačke."
      ]
     },
     {
@@ -1741,8 +1736,8 @@
      "answer": "pick",
      "options": [
       "Policajac ga je zaustavio.",
-      "Vozite polako, pada kiša!",
-      "Izašli smo iz auta i prošetali."
+      "Vozili smo ceo dan.",
+      "Jesi li parkirao?"
      ]
     },
     {
@@ -1802,8 +1797,8 @@
       "The steering wheel is on the left."
      ],
      "distractors": [
-      "up",
-      "where"
+      "full",
+      "waiting"
      ]
     },
     {
@@ -1988,8 +1983,8 @@
       "You're driving too fast!"
      ],
      "distractors": [
-      "who's",
-      "can"
+      "drives",
+      "lights"
      ]
     },
     {
@@ -2166,8 +2161,8 @@
       "There's a hold-up on the bridge."
      ],
      "distractors": [
-      "what",
-      "is"
+      "who's",
+      "jam"
      ]
     },
     {
@@ -2193,8 +2188,8 @@
       "I saw a traffic accident."
      ],
      "distractors": [
-      "on",
-      "queue"
+      "driving",
+      "need"
      ]
     },
     {
@@ -2299,8 +2294,8 @@
       "Where's the car's registration?"
      ],
      "distractors": [
-      "front",
-      "café"
+      "we",
+      "can"
      ]
     },
     {
@@ -2326,7 +2321,7 @@
       "I have my driving test tomorrow."
      ],
      "distractors": [
-      "we're",
+      "safely",
       "break"
      ]
     },
@@ -2353,7 +2348,7 @@
       "If you're drunk, you don't drive."
      ],
      "distractors": [
-      "need",
+      "parked",
       "were"
      ]
     },
@@ -2509,16 +2504,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Kako je bilo na putu?",
-     "translation": "How was the journey?",
-     "options": [
-      "Dobro, samo malo gužva u Beogradu.",
-      "Za stolom, sa tatom.",
-      "Dobro, samo malo gužve u Beogradu."
+     "type": "fill",
+     "text": "Dobro, samo malo ___ u Beogradu.",
+     "translation": "Good, just a bit of traffic in Belgrade.",
+     "accepted": [
+      "gužve"
      ],
-     "correct": 2
+     "options": [
+      "gužve",
+      "gužva"
+     ]
     },
     {
      "id": "e3",
@@ -2570,9 +2565,9 @@
      "translation": "Because of you I was late!",
      "answer": "pick",
      "options": [
-      "Saobraćaj je bio užasan.",
-      "Zbog tebe sam zakasnio!",
-      "Uzmi saobraćajnu iz auta."
+      "Uzmi saobraćajnu iz auta.",
+      "Autoput je bio prazan.",
+      "Zbog tebe sam zakasnio!"
      ]
     },
     {
@@ -2591,8 +2586,8 @@
      "translation": "I've left my licence at home!",
      "answer": "pick",
      "options": [
-      "Parking u centru je skup.",
-      "Treba mi benzin.",
+      "Gde da parkiramo?",
+      "Vozili smo ceo dan.",
       "Zaboravio sam vozačku kod kuće!"
      ]
     },

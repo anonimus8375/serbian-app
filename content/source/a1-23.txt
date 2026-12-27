@@ -88,10 +88,10 @@ you: Pet do sedam. Kasnimo! = Five to seven. We're late!
 una: Ne kasnimo, mama uvek kasni! = We're not late, mum is always late!
 you: Žurim! = I'm hurrying!
 
-qe: What time is dinner? -> 7:30 | 8:30 | 6:15
-qe: What time is it when Alberto says they're late? -> 6:55 | 7:05 | 5:07
-say una: Koliko je sati? = What time is it? -> Sad je šest i petnaest. | Sat je šest. | Šest sata.
-say una: U koliko sati je večera? = What time is dinner? -> U pola osam. | Pola osam sati. | Večera je osam i pola.
+qs: U koliko sati je večera? -> U pola osam | U pola devet | U šest i petnaest @4
+qe: *Pet do sedam. Kasnimo!* What time is it? -> 6:55 | 7:05 | 5:07
+s tiles: Sad je šest i petnaest. = It's six fifteen now.
+s type: U pola osam. = At half past seven.
 q: 7:30: -> pola osam | pola sedam | sedam i pola sata
 match: sat = hour; pola = half; minut = minute; koliko je sati = what time is it?; u koliko sati = at what time?
 
@@ -124,9 +124,9 @@ s type-en: Jedan minut, molim. = One minute, please / Just a minute, please
 match: minut = minute; minuta = minutes; otprilike = about; imamo vremena = we have time
 
 ## lesson Half past: the trap [parts]
-qe: “Pola osam” is: -> 7:30 | 8:30 | 8:00
+qe: *Pola osam* What time is it? -> 7:30 | 8:30 | 8:00
 grammar: pola
-qe: “Pola dva” is: -> 1:30 | 2:30 | 12:30
+qe: *Pola dva* What time is it? -> 1:30 | 2:30 | 12:30
 grammar: pola
 s tiles: Pola osam. = Half past seven.
 s listen: U pola šest. = At half past five.
@@ -193,7 +193,7 @@ roleplay: Your turn: getting ready with Una
 + Kasno je! Kasnimo! -> end
 - Rano je, žurim. :: If it's early you don't hurry! Say *Kasno je!*
 
-say lidija: Kasnite! = You're late! -> Izvinite, kasnimo pet minuta. | Ja sam Alberto, novi komšija. | Rano je, žurim.
+s tiles: Izvinite, kasnimo pet minuta. = Sorry, we're five minutes late.
 s type: Sad je pola sedam. = It's half past six.
 s tiles: U koliko sati je doručak? = What time is breakfast?
 s listen: Radim od devet do pet. = I work from nine to five.

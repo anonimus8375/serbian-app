@@ -506,68 +506,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto think of Sara?",
-     "optionsLang": "en",
+     "question": "*Kakva je Sara, po Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "Lazy, selfish and rude",
-      "Clever, funny, a heart of gold",
-      "Stubborn but always kind"
+      "Tvrdoglava i lenja",
+      "Lenja i sebična",
+      "Pametna i duhovita"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Alberto: *Meni se mnogo dopada. Pametna je i duhovita.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Una say about Tara?",
-     "optionsLang": "en",
+     "question": "*Kakva je Tara?*",
+     "optionsLang": "sr",
      "options": [
-      "Patient and kind",
-      "Stingy but funny",
-      "Lazy but honest"
+      "Strpljiva i vredna",
+      "Lenja, ali iskrena",
+      "Stidljiva i dosadna"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Una: *Tara je lenja, ali je iskrena.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "How does Alberto describe Una?",
-     "optionsLang": "en",
+     "question": "*Kakva je Una, po Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "Lazy, disorganised, stubborn… but always funny",
-      "Wonderful, patient, honest… and a bit stubborn",
-      "Shy at first, then loud and cheerful"
+      "Lenja i duhovita",
+      "Divna i malo tvrdoglava",
+      "Stidljiva na početku"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *I malo tvrdoglava. Samo malo!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Kakva je Sara?",
-     "translation": "What's Sara like?",
-     "options": [
-      "Pametan je i duhovit.",
-      "Pametna je i duhovita.",
-      "Gde god hoćeš."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "She's clever and witty.",
+     "accepted": [
+      "Pametna je i duhovita."
      ],
-     "correct": 1
+     "distractors": [
+      "bolestan",
+      "novi"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kakva sam ja?",
-     "translation": "What am I like?",
-     "options": [
-      "Divna, ali malo tvrdoglava.",
-      "U gužvi smo, kasnimo malo.",
-      "Divna, ali malo tvrdoglav."
+     "type": "fill",
+     "text": "Divna, ali malo ___.",
+     "translation": "Wonderful, but a bit stubborn. (about a woman)",
+     "accepted": [
+      "tvrdoglava"
      ],
-     "correct": 0
+     "options": [
+      "tvrdoglava",
+      "tvrdoglav"
+     ]
     },
     {
      "id": "e7",
@@ -650,9 +653,9 @@
      "translation": "Nenad's hard-working, he's worked all his life.",
      "answer": "pick",
      "options": [
-      "Pošten čovek ne laže.",
-      "Ponekad kasni, ali uvek dođe.",
-      "Nenad je vredan, radi ceo život."
+      "Moraš da budeš strpljiva sa njim.",
+      "Nenad je vredan, radi ceo život.",
+      "Luka je vredan student."
      ]
     },
     {
@@ -691,8 +694,8 @@
       "Marko's reliable, he always helps."
      ],
      "distractors": [
-      "bit",
-      "something"
+      "difficult",
+      "when"
      ]
     },
     {
@@ -776,9 +779,9 @@
      "translation": "He's stingy, he never buys a drink.",
      "answer": "pick",
      "options": [
-      "Tara je lenja, ali je iskrena.",
       "On je škrt, nikad ne plaća piće.",
-      "Bila sam stidljiva kao dete."
+      "Štedi za stan.",
+      "Ima težak karakter."
      ]
     },
     {
@@ -801,8 +804,8 @@
       "I don't like it when someone's selfish."
      ],
      "distractors": [
-      "he's",
-      "good"
+      "stingy",
+      "tired"
      ]
     },
     {
@@ -900,9 +903,9 @@
      "translation": "He can be lazy on Sundays.",
      "answer": "pick",
      "options": [
-      "Odlično se slažu.",
-      "Pošten čovek ne laže.",
-      "Ume da bude lenj nedeljom."
+      "Ume da bude lenj nedeljom.",
+      "Marko je pouzdan, uvek pomogne.",
+      "Baš je dobar čovek."
      ]
     },
     {
@@ -925,8 +928,8 @@
       "He's always talking about football."
      ],
      "distractors": [
-      "get",
-      "not"
+      "got",
+      "una"
      ]
     },
     {
@@ -1024,9 +1027,9 @@
      "translation": "He's funny, it's never boring with him.",
      "answer": "pick",
      "options": [
-      "Ume da bude jako duhovit.",
-      "Duhovit je, sa njim nikad nije dosadno.",
-      "Duda je velikodušna, uvek nam nešto da."
+      "Ponekad kasni.",
+      "Ne mogu da ga podnesem.",
+      "Duhovit je, sa njim nikad nije dosadno."
      ]
     },
     {
@@ -1049,8 +1052,8 @@
       "Sara's shy, but funny."
      ],
      "distractors": [
-      "he's",
-      "they're"
+      "likes",
+      "as"
      ]
     },
     {
@@ -1147,9 +1150,9 @@
      "translation": "They're both stubborn.",
      "answer": "pick",
      "options": [
+      "Ona je iskrena.",
       "Oboje su tvrdoglavi.",
-      "Lidija je velikodušna prema nama.",
-      "Baš je dobar čovek."
+      "Pametna je i duhovita."
      ]
     },
     {
@@ -1172,8 +1175,8 @@
       "She has her faults, like everyone."
      ],
      "distractors": [
-      "honest",
-      "stefan's"
+      "to",
+      "hate"
      ]
     },
     {
@@ -1271,9 +1274,9 @@
      "translation": "Una's clever and hard-working.",
      "answer": "pick",
      "options": [
-      "Una je pametna i vredna.",
       "Uvek kasni.",
-      "On je velikodušan."
+      "Una je pametna i vredna.",
+      "Koje su tvoje mane?"
      ]
     },
     {
@@ -1296,8 +1299,8 @@
       "Una's the best person I know."
      ],
      "distractors": [
-      "parents",
-      "we're"
+      "just",
+      "in"
      ]
     },
     {
@@ -1372,9 +1375,9 @@
      "translation": "I'm not lazy, I'm just tired!",
      "answer": "pick",
      "options": [
+      "Una i Lidija se odlično slažu.",
       "Nisam lenj, samo sam umoran!",
-      "On je velikodušan.",
-      "Tara uvek zaboravlja ključ."
+      "Lidija je velikodušna prema nama."
      ]
     },
     {
@@ -1393,9 +1396,9 @@
      "translation": "Be patient, she'll come.",
      "answer": "pick",
      "options": [
-      "Ne laže nikad.",
-      "Nenad je vredan, radi ceo život.",
-      "Budi strpljiv, doći će."
+      "Ima dobar karakter.",
+      "Budi strpljiv, doći će.",
+      "Ne volim gužvu u centru."
      ]
     },
     {
@@ -1414,9 +1417,9 @@
      "translation": "Duda's generous, she always gives us something.",
      "answer": "pick",
      "options": [
-      "Duda je velikodušna, uvek nam nešto da.",
-      "Deca su tvrdoglava.",
-      "Oboje su tvrdoglavi."
+      "Ana nije škrta.",
+      "Uvek kasni.",
+      "Duda je velikodušna, uvek nam nešto da."
      ]
     },
     {
@@ -1435,9 +1438,9 @@
      "translation": "I was shy as a child.",
      "answer": "pick",
      "options": [
-      "Nisam lenj, samo sam umoran!",
-      "Danas sam lenja.",
-      "Bila sam stidljiva kao dete."
+      "On je škrt, nikad ne plaća piće.",
+      "Bila sam stidljiva kao dete.",
+      "Teško je živeti bez kafe."
      ]
     },
     {
@@ -1456,9 +1459,9 @@
      "translation": "Stefan's a reliable colleague.",
      "answer": "pick",
      "options": [
-      "Tara je lenja, ali duhovita.",
       "Stefan je pouzdan kolega.",
-      "Uvek kasni."
+      "Nije škrt, samo štedi.",
+      "Lepo je živeti na moru."
      ]
     },
     {
@@ -1485,9 +1488,9 @@
      "translation": "I can't stand traffic.",
      "answer": "pick",
      "options": [
-      "Ne mogu da podnesem gužvu.",
-      "Savršen je za tebe.",
-      "Svi imamo svoje mane."
+      "On je škrt, nikad ne plaća piće.",
+      "Sebičan je, nikad ne pomaže.",
+      "Ne mogu da podnesem gužvu."
      ]
     },
     {
@@ -1506,9 +1509,9 @@
      "translation": "He's perfect for you.",
      "answer": "pick",
      "options": [
-      "Dopada mi se tvoja drugarica.",
+      "Lepo je živeti na moru.",
       "Savršen je za tebe.",
-      "Una nije lenja, samo voli da spava."
+      "Teško je živeti bez kafe."
      ]
     },
     {
@@ -1527,9 +1530,9 @@
      "translation": "He can be very funny.",
      "answer": "pick",
      "options": [
-      "Strpljiv je sa Tarom.",
+      "Tara je lenja, ali duhovita.",
       "Ume da bude jako duhovit.",
-      "On je škrt, nikad ne plaća piće."
+      "Iskren da budem, ne sviđa mi se."
      ]
     },
     {
@@ -1548,8 +1551,8 @@
      "translation": "He never lies.",
      "answer": "pick",
      "options": [
-      "Tara je iskrena, a Sara je poštena.",
       "Tara uvek zaboravlja ključ.",
+      "Una je pametna i vredna.",
       "Ne laže nikad."
      ]
     },
@@ -1569,9 +1572,9 @@
      "translation": "I'm feeling lazy today.",
      "answer": "pick",
      "options": [
-      "Danas sam lenja.",
-      "Ne mogu da ga podnesem.",
-      "Una je duhovita i pametna."
+      "Ko časti večeras?",
+      "Uvek kasni.",
+      "Danas sam lenja."
      ]
     },
     {
@@ -1598,9 +1601,9 @@
      "translation": "What are your faults?",
      "answer": "pick",
      "options": [
+      "Ne volim kad je neko sebičan.",
       "Koje su tvoje mane?",
-      "Nije škrt, samo štedi.",
-      "Laže stalno."
+      "Ima zlatno srce."
      ]
     },
     {
@@ -1619,9 +1622,9 @@
      "translation": "She's selfish, she never helps.",
      "answer": "pick",
      "options": [
-      "Ume da bude lenj nedeljom.",
-      "Una je pametna i vredna.",
-      "Sebična je, nikad ne pomaže."
+      "Sebična je, nikad ne pomaže.",
+      "Sebičan je, nikad ne pomaže.",
+      "Samo malo!"
      ]
     },
     {
@@ -1632,9 +1635,9 @@
      "translation": "My grandma was generous.",
      "answer": "pick",
      "options": [
-      "Samo malo!",
-      "Tara je lenja, ali je iskrena.",
-      "Moja baba je bila velikodušna."
+      "Una nije lenja, samo voli da spava.",
+      "Moja baba je bila velikodušna.",
+      "Prema meni je uvek bio dobar."
      ]
     },
     {
@@ -1661,9 +1664,9 @@
      "translation": "The kids are stubborn.",
      "answer": "pick",
      "options": [
+      "Ne laže nikad.",
       "Deca su tvrdoglava.",
-      "Ume da bude jako duhovit.",
-      "Prema meni je uvek bio dobar."
+      "Tara uvek zaboravlja ključ."
      ]
     },
     {
@@ -1682,9 +1685,9 @@
      "translation": "Nenad always pays for everyone.",
      "answer": "pick",
      "options": [
+      "Ne volim kad je neko sebičan.",
       "Nenad uvek časti.",
-      "Lepo je živeti na moru.",
-      "Odlično se slažu."
+      "Hoću da živim, ne samo da radim."
      ]
     },
     {
@@ -1711,9 +1714,9 @@
      "translation": "It's nice to live by the sea.",
      "answer": "pick",
      "options": [
-      "Sara je stidljiva, ali duhovita.",
-      "Mrzim gužvu.",
-      "Lepo je živeti na moru."
+      "Samo malo!",
+      "Lepo je živeti na moru.",
+      "Nenad uvek časti."
      ]
     },
     {
@@ -1732,9 +1735,9 @@
      "translation": "He's got a good character.",
      "answer": "pick",
      "options": [
-      "Nenad je pošten čovek.",
-      "Ima dobar karakter.",
-      "Baba Duda ima zlatno srce."
+      "Ima težak karakter.",
+      "Lidija je velikodušna prema nama.",
+      "Ima dobar karakter."
      ]
     },
     {
@@ -1753,9 +1756,9 @@
      "translation": "I hate crowds.",
      "answer": "pick",
      "options": [
-      "Strpljiv je sa Tarom.",
+      "Stefan je pouzdan kolega.",
       "Mrzim gužvu.",
-      "Sara je stidljiva, ali duhovita."
+      "Nisam lenj, samo sam umoran!"
      ]
     },
     {
@@ -1774,9 +1777,9 @@
      "translation": "Ana isn't stingy.",
      "answer": "pick",
      "options": [
+      "Nije škrta, samo pazi na pare.",
       "Ana nije škrta.",
-      "Moja baba je bila velikodušna.",
-      "Pošten čovek ne laže."
+      "Ona je iskrena."
      ]
     },
     {
@@ -1795,8 +1798,8 @@
      "translation": "Una can be strict.",
      "answer": "pick",
      "options": [
-      "Sebičan je, nikad ne pomaže.",
-      "Budi strpljiv, doći će.",
+      "Malo je tvrdoglav.",
+      "Tara je lenja, ali je iskrena.",
       "Una ume da bude stroga."
      ]
     },
@@ -1824,9 +1827,9 @@
      "translation": "Tara always forgets her key.",
      "answer": "pick",
      "options": [
-      "Baba Duda ima zlatno srce.",
+      "Ima zlatno srce.",
       "Tara uvek zaboravlja ključ.",
-      "Duda je velikodušna, uvek nam nešto da."
+      "Baba Duda ima zlatno srce."
      ]
     },
     {
@@ -1845,9 +1848,9 @@
      "translation": "He lies all the time.",
      "answer": "pick",
      "options": [
-      "Nije škrta, samo pazi na pare.",
-      "Laže stalno.",
-      "Ima dobar karakter."
+      "Odlično se slažu.",
+      "Moraš da budeš strpljiva sa njim.",
+      "Laže stalno."
      ]
     },
     {
@@ -1866,9 +1869,9 @@
      "translation": "We're all a bit stubborn.",
      "answer": "pick",
      "options": [
+      "Uvek zaboravlja ključeve.",
       "Svi smo malo tvrdoglavi.",
-      "Marko štedi za novi auto.",
-      "Uvek kasni."
+      "Oboje su tvrdoglavi."
      ]
     },
     {
@@ -1887,9 +1890,9 @@
      "translation": "Marko's saving for a new car.",
      "answer": "pick",
      "options": [
-      "Ima težak karakter.",
-      "Marko štedi za novi auto.",
-      "Hoću da živim, ne samo da radim."
+      "Uvek kasni.",
+      "Duda je velikodušna, uvek nam nešto da.",
+      "Marko štedi za novi auto."
      ]
     }
    ]
@@ -1941,8 +1944,8 @@
       "That's a good trait."
      ],
      "distractors": [
-      "selfish",
-      "have"
+      "paying",
+      "best"
      ]
     },
     {
@@ -1968,8 +1971,8 @@
       "The driver was talkative."
      ],
      "distractors": [
-      "him",
-      "everything"
+      "not",
+      "on"
      ]
     },
     {
@@ -1995,8 +1998,8 @@
       "Why are you so quiet today?"
      ],
      "distractors": [
-      "about",
-      "nenad"
+      "he's",
+      "lidija"
      ]
     },
     {
@@ -2127,8 +2130,8 @@
       "Your father is good-natured."
      ],
      "distractors": [
-      "gives",
-      "work"
+      "character",
+      "comes"
      ]
     },
     {
@@ -2154,8 +2157,8 @@
       "Don't be so modest."
      ],
      "distractors": [
-      "have",
-      "who's"
+      "you're",
+      "football"
      ]
     },
     {
@@ -2181,8 +2184,8 @@
       "That was noble of you."
      ],
      "distractors": [
-      "sea",
-      "helps"
+      "what",
+      "drink"
      ]
     },
     {
@@ -2313,8 +2316,8 @@
       "He's a bit conceited."
      ],
      "distractors": [
-      "talks",
-      "not"
+      "of",
+      "with"
      ]
     },
     {
@@ -2340,8 +2343,8 @@
       "Don't be cheeky!"
      ],
      "distractors": [
-      "duda",
-      "una's"
+      "stand",
+      "saving"
      ]
     },
     {
@@ -2367,8 +2370,8 @@
       "Watch out, he's a conman."
      ],
      "distractors": [
-      "you're",
-      "crowds"
+      "and",
+      "has"
      ]
     },
     {
@@ -2499,8 +2502,8 @@
       "Children are always curious."
      ],
      "distractors": [
-      "she'll",
-      "brilliantly"
+      "not",
+      "an"
      ]
     },
     {
@@ -2526,8 +2529,8 @@
       "She's resourceful."
      ],
      "distractors": [
-      "it",
-      "when"
+      "stand",
+      "has"
      ]
     },
     {
@@ -2553,8 +2556,8 @@
       "Our new colleague is hard-working."
      ],
      "distractors": [
-      "get",
-      "something"
+      "like",
+      "sara's"
      ]
     },
     {
@@ -2681,8 +2684,8 @@
       "He lacks self-confidence."
      ],
      "distractors": [
-      "she's",
-      "lidija"
+      "saving",
+      "couple"
      ]
     },
     {
@@ -2708,8 +2711,8 @@
       "We're all vulnerable sometimes."
      ],
      "distractors": [
-      "shy",
-      "person"
+      "can't",
+      "tara"
      ]
     },
     {
@@ -2735,8 +2738,8 @@
       "Grandpa is a bit forgetful."
      ],
      "distractors": [
-      "isn't",
-      "both"
+      "wonderful",
+      "likes"
      ]
     },
     {
@@ -2828,8 +2831,8 @@
       "The boss is strict, but fair."
      ],
      "distractors": [
-      "duda's",
-      "someone's"
+      "can",
+      "today"
      ]
     },
     {
@@ -2855,8 +2858,8 @@
       "I'm waiting impatiently."
      ],
      "distractors": [
-      "lidija's",
-      "una"
+      "it's",
+      "you're"
      ]
     },
     {
@@ -2989,16 +2992,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Kakav je tvoj šef?",
-     "translation": "What's your boss like?",
-     "options": [
-      "Iz Novog Sada, na severu.",
-      "Poštena, ali malo tvrdoglava.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Honest, but a bit stubborn. (about a man)",
+     "accepted": [
       "Pošten, ali malo tvrdoglav."
      ],
-     "correct": 2
+     "distractors": [
+      "kažu",
+      "učim"
+     ]
     },
     {
      "id": "e3",
@@ -3050,9 +3053,9 @@
      "translation": "Be honest with me.",
      "answer": "pick",
      "options": [
-      "Uvek kasni.",
+      "Malo je tvrdoglav.",
       "Budi iskren sa mnom.",
-      "Moraš da budeš strpljiva sa njim."
+      "Ponekad kasni, ali uvek dođe."
      ]
     },
     {
@@ -3071,9 +3074,9 @@
      "translation": "An honest man doesn't lie.",
      "answer": "pick",
      "options": [
-      "Pošten čovek ne laže.",
-      "Tara uvek zaboravlja ključ.",
-      "Teško je živeti bez kafe."
+      "Sara je stidljiva, ali duhovita.",
+      "Malo je tvrdoglav.",
+      "Pošten čovek ne laže."
      ]
     },
     {

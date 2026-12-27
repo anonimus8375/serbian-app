@@ -341,55 +341,56 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Which flat is cheaper?",
-     "optionsLang": "en",
+     "question": "*Koji je stan jeftiniji?*",
+     "optionsLang": "sr",
      "options": [
-      "The first",
-      "Both the same",
-      "The second"
+      "Drugi",
+      "Prvi"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Una: *Ali je skuplji. Drugi je jeftiniji i u centru je.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto prefer?",
-     "optionsLang": "en",
+     "question": "*Šta je Albertu važnije?*",
+     "optionsLang": "sr",
      "options": [
-      "A better neighbourhood",
-      "A bigger flat, further out",
-      "A bigger kitchen"
+      "Veći stan",
+      "Veća kuhinja",
+      "Bolji kraj"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Više volim bolji kraj.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Koji je bolji?",
-     "translation": "Which one is better?",
-     "options": [
-      "Bolji je prvi je.",
-      "Prvi je dobar.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "The first one is better.",
+     "accepted": [
       "Prvi je bolji."
      ],
-     "correct": 2
+     "distractors": [
+      "čitam",
+      "taksi"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta više voliš, more ili planinu?",
-     "translation": "What do you prefer, the sea or the mountains?",
-     "options": [
-      "Više volim more.",
-      "Volim više je.",
-      "Više volim mora."
+     "type": "fill",
+     "text": "Više volim ___.",
+     "translation": "I prefer the sea.",
+     "accepted": [
+      "more"
      ],
-     "correct": 0
+     "options": [
+      "mora",
+      "more"
+     ]
     },
     {
      "id": "e6",
@@ -470,9 +471,9 @@
      "translation": "Belgrade is bigger than Novi Sad.",
      "answer": "pick",
      "options": [
-      "Sarma kod babe je bolja.",
       "Beograd je veći od Novog Sada.",
-      "Leto je lepše od zime."
+      "Jeftiniji je, ali je manji.",
+      "Danas je gore nego juče."
      ]
     },
     {
@@ -525,8 +526,8 @@
       "We want a bigger flat."
      ],
      "distractors": [
-      "why",
-      "sad"
+      "kitchen",
+      "what's"
      ]
     },
     {
@@ -640,8 +641,8 @@
       "This film is worse than the first."
      ],
      "distractors": [
-      "to",
-      "warmer"
+      "love",
+      "want"
      ]
     },
     {
@@ -743,8 +744,8 @@
      "translation": "Luka is younger than me.",
      "answer": "pick",
      "options": [
-      "Na pijaci je hrana jeftinija.",
-      "Što pre, to bolje.",
+      "Una je mlađa od mene.",
+      "Bolje kasno nego nikad!",
       "Luka je mlađi od mene."
      ]
     },
@@ -768,8 +769,8 @@
       "Coffee is more expensive than tea."
      ],
      "distractors": [
-      "italy",
-      "phone"
+      "today",
+      "sleep"
      ]
     },
     {
@@ -865,9 +866,9 @@
      "translation": "More or less.",
      "answer": "pick",
      "options": [
-      "Bolje kasno nego nikad!",
-      "Ovde je lepše.",
-      "Manje-više."
+      "Manje-više.",
+      "Jesen je lepša od zime.",
+      "Jedi manje, pij više vode."
      ]
     },
     {
@@ -890,8 +891,8 @@
       "This flat is cheaper."
      ],
      "distractors": [
-      "all",
-      "tea"
+      "neighbourhood",
+      "you"
      ]
     },
     {
@@ -988,9 +989,9 @@
      "translation": "The day is longer in summer.",
      "answer": "pick",
      "options": [
-      "Bliže je peške.",
+      "Prvi je bolji.",
       "Dan je duži leti.",
-      "Što pre, to bolje."
+      "Više volim more nego planinu."
      ]
     },
     {
@@ -1013,7 +1014,7 @@
       "Una is the most beautiful of all."
      ],
      "distractors": [
-      "sad",
+      "important",
       "prefer"
      ]
     },
@@ -1111,8 +1112,8 @@
      "answer": "pick",
      "options": [
       "Jeftiniji je, ali je manji.",
-      "Moj brat je mlađi od mene.",
-      "Leto je lepše od zime."
+      "Ovde je toplije nego u Italiji.",
+      "Kafa je skuplja u centru."
      ]
     },
     {
@@ -1135,8 +1136,8 @@
       "What's more important?"
      ],
      "distractors": [
-      "in",
-      "first"
+      "if",
+      "expensive"
      ]
     },
     {
@@ -1210,9 +1211,9 @@
      "translation": "Una is the most beautiful of all.",
      "answer": "pick",
      "options": [
-      "Luka je mlađi od mene.",
-      "Ovaj put je kraći.",
-      "Una je lepša od svih."
+      "Una je lepša od svih.",
+      "Više volim more nego planinu.",
+      "Koji ti se više sviđa?"
      ]
     },
     {
@@ -1231,9 +1232,9 @@
      "translation": "The sooner you come, the better.",
      "answer": "pick",
      "options": [
-      "Ovaj stan je bliže.",
-      "Sve bolje i bolje.",
-      "Što pre dođeš, to bolje."
+      "Što pre dođeš, to bolje.",
+      "Moj brat je mlađi od mene.",
+      "Kuhinja je manja."
      ]
     },
     {
@@ -1252,9 +1253,9 @@
      "translation": "This kitchen is worse.",
      "answer": "pick",
      "options": [
-      "Ovaj film je gori od prvog.",
       "Ova kuhinja je gora.",
-      "Mnogo je gore!"
+      "Kafa je skuplja nego čaj.",
+      "Na pijaci je hrana jeftinija."
      ]
     },
     {
@@ -1273,9 +1274,9 @@
      "translation": "The dress is more expensive than the jacket.",
      "answer": "pick",
      "options": [
-      "Ovaj stan je veći.",
       "Haljina je skuplja nego jakna.",
-      "Pica je jeftinija nego pljeskavica? Nije."
+      "Ovaj telefon je jeftiniji.",
+      "Una je lepša od svih."
      ]
     },
     {
@@ -1294,9 +1295,9 @@
      "translation": "What's more important, work or love?",
      "answer": "pick",
      "options": [
-      "Danas je toplije nego juče.",
-      "Jesen je lepša od zime.",
-      "Šta je važnije, posao ili ljubav?"
+      "Šta je važnije, posao ili ljubav?",
+      "Kuhinja je novija.",
+      "Kafa je skuplja u centru."
      ]
     },
     {
@@ -1323,9 +1324,9 @@
      "translation": "Spring is nicer than winter.",
      "answer": "pick",
      "options": [
-      "Proleće je lepše od zime.",
-      "Moja kuća je veća.",
-      "Hoću više vremena sa tobom."
+      "Bliže je peške.",
+      "Novi Sad je manji od Beograda.",
+      "Proleće je lepše od zime."
      ]
     },
     {
@@ -1344,9 +1345,9 @@
      "translation": "The bakery is closer.",
      "answer": "pick",
      "options": [
-      "Prvi je bolji, ali skuplji.",
       "Pekara je bliže.",
-      "Ova kuhinja je gora."
+      "Una je lepša od svih.",
+      "Manje-više."
      ]
     },
     {
@@ -1365,9 +1366,9 @@
      "translation": "It's closer on foot.",
      "answer": "pick",
      "options": [
-      "Koji ti se više sviđa?",
-      "Bliže je peške.",
-      "Jesen je lepša od zime."
+      "Novija je, ali gora.",
+      "Hoću kraći put.",
+      "Bliže je peške."
      ]
     },
     {
@@ -1386,9 +1387,9 @@
      "translation": "Why are we moving?",
      "answer": "pick",
      "options": [
+      "Hoću više vremena sa tobom.",
       "Zašto se selimo?",
-      "Koji ti se više sviđa?",
-      "Jesen je lepša od zime."
+      "Osećam se bolje."
      ]
     },
     {
@@ -1407,8 +1408,8 @@
      "translation": "Autumn is nicer than winter.",
      "answer": "pick",
      "options": [
-      "Ovaj stan je jeftiniji.",
-      "Jedi manje, pij više vode.",
+      "Ova kuhinja je gora.",
+      "Što pre, to bolje.",
       "Jesen je lepša od zime."
      ]
     },
@@ -1465,8 +1466,8 @@
       "The street is wide."
      ],
      "distractors": [
-      "or",
-      "feel"
+      "eat",
+      "less"
      ]
     },
     {
@@ -1492,8 +1493,8 @@
       "This dog is a bit fat."
      ],
      "distractors": [
-      "beautiful",
-      "than"
+      "bigger",
+      "sleep"
      ]
     },
     {
@@ -1567,8 +1568,8 @@
       "Careful, the knife is sharp!"
      ],
      "distractors": [
-      "we",
-      "mum"
+      "than",
+      "dress"
      ]
     },
     {
@@ -1594,8 +1595,8 @@
       "The bread is still soft."
      ],
      "distractors": [
-      "july",
-      "food"
+      "here",
+      "all"
      ]
     },
     {
@@ -1755,16 +1756,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Gde je bolje, u Beogradu ili u Italiji?",
-     "translation": "Where is it better, in Belgrade or in Italy?",
-     "options": [
-      "Manje-više isto!",
-      "Bolje je.",
-      "Manje-više bolji!"
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Manje-više isto!",
+     "translation": "More or less the same!",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1816,9 +1811,9 @@
      "translation": "Coffee is cheaper here.",
      "answer": "pick",
      "options": [
-      "Što pre, to bolje.",
       "Kafa je ovde jeftinija.",
-      "Jeftiniji je, ali je manji."
+      "Luka je mlađi od mene.",
+      "Kafa je skuplja nego čaj."
      ]
     },
     {
@@ -1837,9 +1832,9 @@
      "translation": "I want a shorter way.",
      "answer": "pick",
      "options": [
-      "Koji ti se više sviđa?",
-      "Veći je.",
-      "Hoću kraći put."
+      "Hoću kraći put.",
+      "Jesen je lepša od zime.",
+      "Luka je mlađi od mene."
      ]
     },
     {

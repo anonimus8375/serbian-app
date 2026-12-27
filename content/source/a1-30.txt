@@ -79,10 +79,10 @@ una: Tačno, ona je lekarka. A Tara? = Right, she's a doctor. And Tara?
 you: Tara je u parku sa psom. = Tara is in the park with the dog.
 una: Super. Vidimo se u restoranu u osam! = Great. See you at the restaurant at eight!
 
-qe: Where is Alberto? -> At the bakery | At the market | In the park
-qe: Where is Ana, and why? -> At the hospital: she works there | At home: she's ill today | At the bank: she needs money
-say una: Gde si? = Where are you? -> U pekari sam. | U pekara sam. | U sedam.
-say una: Gde je Marko? = Where's Marko? -> Na stanici. | U stanica. | Stanica je.
+qs: Gde je Alberto? -> U pekari | Na pijaci | U parku @2
+qs: Gde radi Ana? -> U bolnici | U pekari | U restoranu @6
+s tiles: U pekari sam. = I'm in the bakery.
+s type: Na stanici. = At the station.
 q: “In the park”: -> u parku | u park | park
 match: pekara = bakery; pijaca = market; bolnica = hospital; park = park; stanica = station
 
@@ -184,7 +184,7 @@ roleplay: Your turn: where is everyone?
 + Važi! U osam. -> end
 - U restoran. :: Being at a place: *u restoranu*.
 
-say vesna: Gde je pekara? = Where's the bakery? -> Na trgu. | Na trg. | Trg je.
+s listen: Gde je pekara? = Where's the bakery?
 s type: Tara je u parku sa psom. = Tara is in the park with the dog.
 s tiles: Apoteka je u centru. = The pharmacy is in the centre.
 s listen: Čekam te u restoranu. = I'm waiting for you at the restaurant.
@@ -195,6 +195,7 @@ s type: Trg je veliki. = The square is big.
 s pick: Marko je na ulici sa psom. = Marko is out in the street with the dog.
 s type-en: Banka je na trgu. = The bank is in the square
 s pick: Una i ja smo u parku. = Una and I are in the park.
+s tiles-en: Gde je trg? = Where's the square?
 
 ## extra Out and about
 benzinska stanica = petrol station [n f] | Benzinska stanica je blizu. = The petrol station is near. / The petrol station is nearby.

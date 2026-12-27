@@ -147,6 +147,10 @@
   "šefa": {
    "en": "boss (as object)"
   },
+  "napraviti": {
+   "en": "to make",
+   "vocab": "napraviti"
+  },
   "trepavica": {
    "en": "eyelash",
    "vocab": "trepavica"
@@ -530,55 +534,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's wrong with Alberto?",
-     "optionsLang": "en",
+     "question": "*Šta boli Alberta?*",
+     "optionsLang": "sr",
      "options": [
-      "A sore throat, headache, a cold",
-      "A broken leg and a black eye",
-      "A toothache since yesterday"
+      "Noga",
+      "Grlo i glava",
+      "Zub"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Boli me grlo i glava. Mislim da sam prehlađen.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What will Una make him?",
-     "optionsLang": "en",
+     "question": "*Šta će mu Una napraviti?*",
+     "optionsLang": "sr",
      "options": [
-      "Tea with honey and lemon",
-      "Chicken soup",
-      "Coffee with milk and sugar"
+      "Supu",
+      "Kafu sa mlekom",
+      "Čaj sa medom"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Una: *Zovi šefa. Napraviću ti čaj sa medom i limunom.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta te boli?",
-     "translation": "What hurts?",
-     "options": [
-      "Boli mi grlo.",
-      "Bole me grlo.",
-      "Boli me grlo."
+     "type": "fill",
+     "text": "___ me grlo.",
+     "translation": "I have a sore throat.",
+     "accepted": [
+      "Boli"
      ],
-     "correct": 2
+     "options": [
+      "Bole",
+      "Boli"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Imaš li temperaturu?",
-     "translation": "Do you have a temperature?",
-     "options": [
-      "Imam, malo.",
-      "Temperatura je.",
-      "Imam, mala."
+     "type": "fill",
+     "text": "Imam, ___.",
+     "translation": "I do, a bit.",
+     "accepted": [
+      "malo"
      ],
-     "correct": 0
+     "options": [
+      "malo",
+      "mala"
+     ]
     },
     {
      "id": "e6",
@@ -2542,16 +2548,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Gde si danas?",
-     "translation": "Where are you today?",
-     "options": [
-      "Grip je.",
-      "Kod kuće, imam grip.",
-      "Kod kuće, imaš grip."
+     "type": "fill",
+     "text": "Kod kuće, ___ grip.",
+     "translation": "At home, I have the flu.",
+     "accepted": [
+      "imam"
      ],
-     "correct": 1
+     "options": [
+      "imaš",
+      "imam"
+     ]
     },
     {
      "id": "e3",

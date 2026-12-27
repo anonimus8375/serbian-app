@@ -27,6 +27,10 @@ uglavnom = mostly, usually [adv]
 ujutru = in the morning [adv]
 uveče = in the evening [adv]
 
+## forms
+popije ~ popiti = (he, she) drinks, has (a coffee)
+doručkuje ~ doručkovati = (he, she) has breakfast
+
 ## english
 i get up = ustajem
 i wake up = budim se
@@ -74,12 +78,12 @@ you: Posle posla idem u teretanu, a uveče kuvam sa Unom. = After work I go to t
 una: I kasno ležeš! = And you go to bed late!
 you: Tačno, kasno ležem. = Right, I go to bed late.
 
-qe: What does Alberto do first? -> Has a coffee | Has a shower | Goes to the gym
-qe: What does he do after work? -> Goes to the gym | Sleeps on the sofa | Cooks for Una
-say lidija: U koliko sati ustaješ? = What time do you get up? -> Ustajem u sedam. | Ustaješ u sedam. | Budim se sedam.
-say lidija: A posle posla? = And after work? -> Idem u teretanu. | Pre posla. | Posao je.
+qs: Šta Alberto radi prvo? -> Popije kafu | Tušira se | Doručkuje @2
+qs: Gde ide Alberto posle posla? -> U teretanu | U bioskop | Kod Marka @8
+fill: ___ u sedam. = I get up at seven. -> Ustajem | Ustaješ
+s type: Idem u teretanu. = I go to the gym.
 q: “I get dressed”: -> Oblačim se. | Oblačim. | Se oblačim.
-match: ustajem = I get up; budim = (I) wake; tuširam = (I) shower; ležem = I go to bed; uglavnom = mostly
+match: ustajem = I get up; tuširam = (I) shower; ležem = I go to bed; uglavnom = mostly
 
 ## lesson Waking up [parts]
 s tiles: Budim se u sedam. = I wake up at seven.
@@ -170,7 +174,7 @@ roleplay: Your turn: tell Lidija about your day
 + Ne, rano ležem! -> end
 - Kasno ležeš. :: About yourself: *ležem*.
 
-say ana: Kada se budiš subotom? = When do you wake up on Saturdays? -> Kasno, u deset. | Kasno se budiš. | Deset sati je.
+s type: Kasno, u deset. = Late, at ten.
 s type: Brijem se ujutru. = I shave in the morning.
 s tiles: Uglavnom se budim u sedam. = I mostly wake up at seven.
 s listen: Una se sprema, a ja čekam. = Una is getting ready, and I'm waiting.
@@ -181,6 +185,7 @@ s tiles-en: Zašto se ne spremaš? = Why aren't you getting ready?
 s listen: Una se tušira. = Una is having a shower.
 s pick: Ko se tušira sad? = Who's in the shower now?
 s pick: Danas nema doručka. = There's no breakfast today.
+s listen: U koliko sati ustaješ subotom? = What time do you get up on Saturdays?
 
 ## extra Wash, comb, nap
 umivati se = to wash one's face [v impf] | Umivam se, pa se oblačim. = I wash my face, then I get dressed. | umivam = I wash my face (with “se”)

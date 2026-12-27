@@ -31,6 +31,9 @@ salveta = napkin [n f]
 so = salt [n f]
 biber = pepper (spice) [n m]
 
+## forms
+rakiju ~ rakija = rakija (as object)
+
 ## english
 take = uzmite
 have some more = uzmite još
@@ -86,10 +89,10 @@ una: Tetka, dosta! Alberto je sit. = Auntie, that's enough! Alberto is full.
 zoran: Dodaj mi hleb, Una. A posle, kolač! = Pass me the bread, Una. And afterwards, cake!
 you: Jao… = Oh no…
 
-qe: What do they drink first? -> Rakija | Wine | Juice
-qe: What does Alberto say about Mira? -> She's a great cook | She's very funny | She's a bit tired
-say mira: Uzmite još! = Have some more! -> Samo malo, hvala. | Uzmite još. | Još je.
-say mira: Ma, samo malo! = Oh, just a little! -> Stvarno više ne mogu! | Stvarno više ne možeš. | Malo je.
+qs: Šta piju prvo? -> Rakiju | Vino | Sok @2
+qe: *Odlično kuvate!* What does Alberto tell Mira? -> She's a great cook | She has a nice home | She must sit down
+s tiles: Samo malo, hvala. = Just a little, thanks.
+fill: Stvarno više ne ___! = I really can't eat any more! -> mogu | možeš
 q: To praise the cook: -> Odlično kuvate! | Odlično kuvam! | Odlično je kuvate.
 match: tanjir = plate; čaša = glass; viljuška = fork; nož = knife; pečenje = roast meat
 
@@ -188,7 +191,7 @@ roleplay: Your turn: lunch at Mira and Zoran's
 + Izvolite, teča. -> end
 - Dodaj mi hleb. :: He asked you. Hand it over: *Izvolite*.
 
-say una: Hoćeš još? = Do you want more? -> Ne, hvala, dosta mi je. | Ne, hvala, dosta ti je. | Supa je.
+s listen: Ne, hvala, dosta mi je. = No, thanks, I've had enough.
 s type: Dodaj mi tanjir, molim te. = Pass me a plate, please.
 s tiles: Kolač je za posle. = The cake is for afterwards.
 s listen: Nož i viljuška su na stolu. = The knife and fork are on the table.

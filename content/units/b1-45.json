@@ -469,68 +469,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What kind of account does Alberto open?",
-     "optionsLang": "en",
+     "question": "*Kakav račun Alberto hoće da otvori?*",
+     "optionsLang": "sr",
      "options": [
-      "Both dinar and foreign-currency",
-      "Only dinar, without a card",
-      "Only foreign-currency, for savings"
+      "I dinarski i devizni",
+      "Samo dinarski",
+      "Samo devizni"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Oba, ako može. A gde je najbliži bankomat?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where's the nearest cash machine?",
-     "optionsLang": "en",
+     "question": "*Gde je najbliži bankomat?*",
+     "optionsLang": "sr",
      "options": [
-      "On the second floor",
-      "In front of the bank",
-      "At the exchange office"
+      "Na drugom spratu",
+      "Preko puta banke",
+      "Ispred banke"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Službenica: *Ispred banke. Ali za devizni račun je provizija velika.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does he ask about interest?",
-     "optionsLang": "en",
+     "question": "*Hoće li Alberto kredit?*",
+     "optionsLang": "sr",
      "options": [
-      "He's buying a flat today",
-      "Una sent him",
-      "He's just asking"
+      "Hoće, danas",
+      "Hoće, ali Una neće",
+      "Neće, još štedi"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Ne, ne, samo pitam. Još štedimo!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "sluzbenica",
-     "line": "Izvolite?",
-     "translation": "How can I help?",
-     "options": [
-      "Hteo bi da otvorim račun.",
-      "Ja sam zadužen za sudove!",
-      "Hteo bih da otvorim račun."
+     "type": "fill",
+     "text": "Hteo ___ da otvorim račun.",
+     "translation": "I'd like to open an account.",
+     "accepted": [
+      "bih"
      ],
-     "correct": 2
+     "options": [
+      "bi",
+      "bih"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "sluzbenica",
-     "line": "Dinarski ili devizni račun?",
-     "translation": "Dinar or foreign-currency account?",
-     "options": [
-      "Sto dvadeset.",
-      "Obojica, ako može.",
-      "Oba, ako može."
+     "type": "fill",
+     "text": "___, ako može.",
+     "translation": "Both accounts, if possible.",
+     "accepted": [
+      "Oba"
      ],
-     "correct": 2
+     "options": [
+      "Obojica",
+      "Oba"
+     ]
     },
     {
      "id": "e7",

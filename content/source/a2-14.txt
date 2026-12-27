@@ -33,6 +33,9 @@ mislio = thought (man) [v impf misliti]
 dnevno = a day (per day: osam sati dnevno) [adv]
 čeka = (he, she) waits, is waiting
 
+## forms
+kupi ~ kupiti = (that he, she) buys; buy! (to a friend)
+
 ## english
 friends (many) = prijatelja
 guests (many) = gostiju
@@ -90,10 +93,10 @@ lidija: Pedeset pet! Ne pitaj… = Fifty-five! Don't ask…
 you: Gde je kupatilo? = Where's the bathroom?
 una: Tamo, ali ima red. Pet minuta! = Over there, but there's a queue. Five minutes!
 
-qe: How many guests are there? -> About thirty | Five | Fifty-five
-qe: How old is Lidija? -> Fifty-five | Thirty-five | Fifty exactly
-say una: Vidi koliko ljudi! = Look how many people! -> Kolika gužva! | Kolika ljudi! | Koliko je čovek.
-say lidija: Hvala za šal! = Thanks for the scarf! -> Nema na čemu! Srećan rođendan! | Nema na čemu, rođendan je. | Šal je.
+qs: Koliko gostiju ima? -> Oko trideset | Oko pet | Pedeset pet @3
+qs: Koliko godina ima Lidija? -> Pedeset pet | Trideset pet | Trideset @8
+s listen: Kolika gužva! = What a crowd!
+s tiles: Nema na čemu! Srećan rođendan! = You're welcome! Happy birthday!
 q: “Lots of people”: -> mnogo ljudi | mnogo čoveka | mnogo čovek
 match: gostiju = guests (many); dece = children (many); stvari = things; red = queue; većina = most
 
@@ -193,7 +196,7 @@ roleplay: Your turn: Lidija's birthday
 + Ne izgledate! -> end
 - Pedeset pet godine. :: After 5+: *godina*. But be kind: *Izgledate odlično!*
 
-say marko: Koliko ljudi je bilo na žurci? = How many people were at the party? -> Oko trideset. | Oko trideset čoveka. | Ljudi je.
+s type: Oko trideset. = About thirty.
 s type: Ima previše stvari u kući. = There are too many things in the house.
 s tiles: Većina gostiju je otišla. = Most of the guests have left.
 s listen: Imaš dovoljno para? = Do you have enough money?
@@ -236,8 +239,8 @@ you: Niko. Mislio sam da mama voli crvenu. = Nobody. I thought Mum likes red.
 una: Voli! Nosi ga ceo dan. = She does! She's been wearing it all day.
 you: Onda je moja buduća tašta srećna! = Then my future mother-in-law is happy!
 
-qe: How long was Alberto in the shopping centre? -> Three hours | One hour | All day
-qe: Was the scarf on sale? -> Yes, twenty percent off | Yes, fifty percent off | No, it was full price
-qe: Who told Alberto to buy red? -> Nobody | Una | Tara
-say una: Mama kaže da je šal super! = Mum says the scarf is great! -> Stvarno? Super! | Niko. Mislio sam da mama voli crvenu. | Ne pitaj! Ali bilo je dvadeset odsto popusta.
-say una: Koliko je koštao? = How much did it cost? -> Ne pitaj! | Ne pitaj je! | Voli! Nosi ga ceo dan.
+qs: Koliko je Alberto bio u tržnom centru? -> Tri sata | Jedan sat | Ceo dan @2
+qs: Kakav je bio popust? -> Dvadeset odsto | Pedeset odsto | Nije bilo popusta @6
+qs: Ko je rekao Albertu da kupi crveni šal? -> Niko | Una | Tara @8
+s listen: Stvarno? Super! = Really? Great!
+s listen: Ne pitaj! = Don't ask!

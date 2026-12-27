@@ -37,6 +37,9 @@ liče = (they) look alike: liče na = (they) look like
 izgledala ~ izgledati = looked (woman)
 mršava ~ mršav = thin (feminine)
 
+## forms
+kakve ~ kakav = what kind of, what … like (plural)
+
 ## english
 face = lice
 beard = bradu
@@ -85,11 +88,11 @@ una: Na koga liči? = Who does she look like?
 you: Liči na neku glumicu, ne znam koju. Tara je izgledala jako srećno! = She looks like some actress, I don't know which one. Tara looked really happy!
 una: Odmah zovem mamu! = I'm calling Mum right now!
 
-qe: What's the girl's hair like? -> Long, curly and dark | Short and blonde | She's bald
-qe: What colour are her eyes? -> Green, he thinks | Blue, he's sure | Brown, like Tara's
-qe: What does Una do at the end? -> She calls her mum | She calls Tara | She goes to the café
-say una: Kako izgleda? = What does she look like? -> Visoka je i ima dugu kosu. | Visoka je i ima duga kosa. | Sleteli smo, čekamo kofer.
-say una: Na koga liči? = Who does she look like? -> Liči na neku glumicu. | Liči na neka glumica. | Kod Nenada, naravno!
+qs: Kakva joj je kosa? -> Duga i kovrdžava | Kratka i plava | Kratka i crna @2
+qs: Kakve su joj oči? -> Zelene | Plave | Velike i lepe @4
+qs: Kome će Una odmah sve reći? -> Mami | Tari | Jeleni @11
+s tiles: Visoka je i ima dugu kosu. = She's tall and has long hair.
+s tiles: Liči na neku glumicu. = She looks like some actress.
 fill: Ima ___ kosu. = She's got curly hair. -> kovrdžavu | kovrdžava | kratka
 match: lice = face; bradu = beard (object); tetovažu = tattoo (object); naočare = glasses; vitka = slim (f)
 
@@ -186,7 +189,7 @@ roleplay: Your turn: tell Una about the girl
 + Ne znam, malo liči na tebe! -> end
 - Liči na neka glumica. :: *Ličiti na* + accusative: *na neku glumicu*.
 
-say tara: Ko vam je rekao?! = Who told you?! -> Niko! Samo sam te video u kafiću. | Niko! Samo si me video u kafiću. | Pravo, pa u prvu ulicu levo.
+s listen: Niko! Samo sam te video u kafiću. = Nobody! I just saw you in the café.
 s type: Ima kratku kosu. = She's got short hair.
 s tiles: Liči na neku glumicu. = She looks like some actress.
 s listen: Ana ima plavu kosu i plave oči. = Ana's got blonde hair and blue eyes.
@@ -223,6 +226,9 @@ s pick: Deca liče na mamu. = The kids look like their mum.
 s listen: Una i Lidija mnogo liče. = Una and Lidija look very alike.
 s pick: Imam smeđe oči kao tata. = I've got brown eyes like my dad.
 s listen: Moja mama ima zelene oči. = My mum has green eyes.
+s listen: Šta je nosio? = What was he wearing?
+s listen: Kako je izgledao? = What did he look like?
+s listen: Ima poznato lice. = He's got a familiar face.
 
 ## extra Build
 stas = build, figure [n m] | Ona ima lep stas. = She has a nice figure.

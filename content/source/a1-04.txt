@@ -84,11 +84,11 @@ una: Vidimo se sutra? = See you tomorrow?
 you: Može! = Sure!
 una: Važi! Ćao! = Deal! Bye!
 
-qe: What does the waiter say when he brings something? -> Izvolite | Izvinite | Molim?
+q: What does the waiter say when he brings something? -> Izvolite. | Izvinite. | Molim?
 q: Ana thanks you. What do you say? -> Nema na čemu. | Hvala puno. | Izvinite.
-say konobar: Izvolite. = Here you are. -> Hvala lepo! | Izvinite! | Može!
-say una: Vidimo se sutra? = See you tomorrow? -> Može! | Molim. | Nema na čemu.
-qe: Vesna bumps into you on the bus. What does she say? -> Izvinite! | Hvala lepo! | Važi!
+s listen: Hvala lepo! = Thank you very much!
+s tiles-en: Vidimo se sutra? = See you tomorrow?
+q: Vesna bumps into you on the bus. What does she say? -> Izvinite! | Hvala lepo! | Važi!
 match: hvala lepo = thank you very much; izvinite = excuse me; može = sure; nema problema = no problem; molim = you're welcome
 
 ## lesson Thank you [parts]
@@ -103,13 +103,13 @@ s type-en: Nema na čemu. = You're welcome / Not at all / Don't mention it
 match: hvala = thanks; lepo = nicely; puno = a lot; nema na čemu = you're welcome
 
 ## lesson Molim [parts]
-qe: “Molim?” with a questioning voice means: -> Pardon? | Please! | Thanks!
+qe: *Molim?* What does it mean, said like a question? -> Pardon? | Please! | Thanks!
 grammar: molim
 s listen: Molim? = Pardon?
 s tiles: Ime, molim. = Name, please.
 say vesna: Hvala lepo! = Thank you very much! -> Molim. | Molim? | Izvinite.
 s pick: Izvolite. = Here you are.
-say konobar: Izvolite? = What can I get you? -> Pica, molim. | Molim. | Nema na čemu.
+s listen: Hvala puno, Alberto! = Thanks a lot, Alberto!
 s type: Ime i prezime, molim. = Name and surname, please.
 s tiles-en: Izvoli, Una. = Here you are, Una.
 fill: Pica, ___. = A pizza, please. -> molim | hvala
@@ -138,7 +138,7 @@ say ana: Vidimo se kasnije? = See you later? -> Važi! | Molim. | Izvinite.
 s type: Da, naravno. = Yes, of course.
 s tiles-en: Možda sutra. = Maybe tomorrow.
 s listen: Ne, hvala. = No, thanks.
-say una: Pica? = Pizza? -> Može! | Nema na čemu. | Izvini.
+s listen: Nema na čemu. = You're welcome.
 s type-en: Sigurno! = Sure / Surely / For sure
 match: može = sure; važi = deal; naravno = of course; možda = maybe; sigurno = for sure
 
@@ -148,10 +148,10 @@ s listen: U redu je. = It's OK.
 say vesna: Izvinite! = Excuse me! / Sorry! -> Nema problema. | Hvala puno. | Važi.
 s pick: Nema problema, Marko. = No problem, Marko.
 s type: Izvini! – Nema problema. = Sorry! – No problem.
-qe: “Nema” means: -> there isn't | yes | thank you
+qe: *Nema* What does it mean? -> there isn't | yes | thank you
 s tiles-en: Hvala! – Nema na čemu. = Thanks! – You're welcome.
 s type-en: Naravno, nema problema. = Of course, no problem / Sure, no problem
-say ana: Izvini, zauzeta sam. = Sorry, I'm busy. -> Nema problema. Možda sutra? | Hvala lepo. | Nema na čemu.
+s tiles: Nema problema. Možda sutra? = No problem. Maybe tomorrow?
 
 ## lesson Polite or casual [parts]
 q: To Una's father: -> Izvinite, hvala lepo. | Izvini, hvala.
@@ -190,8 +190,9 @@ roleplay: Your turn: get through a busy day
 + Važi, ćao! -> end
 - Izvolite! :: Just say bye: *Ćao!*
 
-say marko: Izvini, Alberto! = Sorry, Alberto! -> Nema problema. | Nema na čemu. | Izvolite.
+s type: Nema problema. = No problem.
 s type: Hvala lepo! = Thank you very much!
 s tiles: Izvinite, molim. = Excuse me, please.
 s listen: Može, hvala. = Sure, thanks.
 s type-en: Važi, vidimo se! = Deal, see you / OK, see you
+s listen: Hvala, sigurno! = Thanks, for sure!

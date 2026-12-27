@@ -89,10 +89,10 @@ una: Naočare su tatine! Bio je ovde juče. = The glasses are Dad's! He was here
 you: Tvoj tata? Moj budući tast! = Your dad? My future father-in-law!
 una: Polako, ljubavi! = Slow down, darling!
 
-qe: Whose is the phone? -> Marko's | Ana's | Dad's
-qe: Whose are the glasses? -> Una's dad's | Jelena's | Marko's
-say una: Čiji je ovo telefon? = Whose phone is this? -> Markov. | Markova. | Marko je.
-say una: Čija je ova jakna? = Whose jacket is this? -> Jelenina. | Jelenin. | Jelena je jakna.
+qs: Čiji je telefon? -> Markov | Anin | Tatin @2
+qs: Čije su naočare? -> Tatine | Jelenine | Markove @7
+s listen: Čiji je ovo telefon? = Whose phone is this?
+s listen: Čija je ova jakna? = Whose jacket is this?
 q: “Whose bag is this?”: -> Čija je ovo torba? | Čiji je ovo torba? | Čije je ovo torba?
 match: čiji = whose (m); čija = whose (f); čije = whose (n); naočare = glasses; punjač = charger
 
@@ -197,7 +197,7 @@ roleplay: Your turn: sort out the lost things
 + Tvoj tata? Moj budući tast! -> end
 - Moja buduća tašta! :: *Tašta* is the mother-in-law. Dad is *tast*.
 
-say marko: Jesi li video moj telefon? = Have you seen my phone? -> Jesam, kod nas je! | Jesi, kod nas je. | Markov je.
+s tiles: Jesam, kod nas je! = I have, it's at our place!
 s type: Ovo je Unina torba. = This is Una's bag.
 s tiles: Mamina sarma je najbolja. = Mum's sarma is the best.
 s listen: Čija je ovo kafa? Moja! = Whose coffee is this? Mine!

@@ -454,68 +454,67 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Nenad propose?",
-     "optionsLang": "en",
+     "question": "*Šta Nenad predlaže?*",
+     "optionsLang": "sr",
      "options": [
-      "That Alberto find a new job",
-      "That Alberto call him *ti*",
-      "A football bet"
+      "Da nađemo posao",
+      "Da idemo na utakmicu",
+      "Da kažemo \"ti\""
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Nenad: *Možemo li, bre, da pređemo na ti?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What is respect, according to Lidija?",
-     "optionsLang": "en",
+     "question": "*Šta je poštovanje, po Lidiji?*",
+     "optionsLang": "sr",
      "options": [
-      "Doing the washing-up",
-      "Saying *Vi* to everybody",
-      "Wearing a tie at lunch"
+      "Kad opereš sudove",
+      "Kad kažeš \"Vi\"",
+      "Kad nosiš odelo"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Lidija: *Poštovanje je kad opereš sudove, sine.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "How does Alberto manage?",
-     "optionsLang": "en",
+     "question": "*Šta Albertu treba?*",
+     "optionsLang": "sr",
      "options": [
-      "He's perfect at it from the first day",
-      "He refuses and leaves the room",
-      "He keeps slipping back to *Vi*"
+      "Malo vremena",
+      "Još kafe",
+      "Nov posao"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Jeste! Treba mi vremena da se naviknem.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Zašto mi persiraš? Drugari smo!",
-     "translation": "Why are you saying *Vi* to me? We're mates!",
-     "options": [
-      "Izvini, omaklo mi se!",
-      "Izvinite, omaklo mi se!",
-      "Sa \"Poštovani\"."
+     "type": "fill",
+     "text": "___, omaklo mi se!",
+     "translation": "Sorry, it slipped out! (to a friend)",
+     "accepted": [
+      "Izvini"
      ],
-     "correct": 0
+     "options": [
+      "Izvinite",
+      "Izvini"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "direktorka",
-     "line": "Slobodno me zovite po imenu.",
-     "translation": "Feel free to call me by my first name.",
-     "options": [
-      "Sa \"Poštovani\".",
-      "Hvala ti, prezime.",
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Thank you, Marija. (polite)",
+     "accepted": [
       "Hvala Vam, Marija."
-     ],
-     "correct": 2
+     ]
     },
     {
      "id": "e7",
@@ -603,9 +602,9 @@
      "translation": "You say *Vi* to a doctor.",
      "answer": "pick",
      "options": [
-      "Lekaru se kaže \"Vi\".",
-      "Persiram svima, sigurno je sigurno.",
-      "Treba mi vremena da se naviknem."
+      "Direktorka je na sastanku mnogo ozbiljnija.",
+      "Treba mi vremena da se naviknem.",
+      "Lekaru se kaže \"Vi\"."
      ]
     },
     {
@@ -628,8 +627,8 @@
       "Say *Vi* to her until she tells you otherwise."
      ],
      "distractors": [
-      "sorry",
-      "una's"
+      "is",
+      "tie"
      ]
     },
     {
@@ -736,9 +735,9 @@
      "translation": "Let's switch to *ti*, it's easier.",
      "answer": "pick",
      "options": [
-      "Nenade, hoćeš li još kafe?",
-      "Moj stariji brat živi u Nišu.",
-      "Hajde da pređemo na ti, lakše je."
+      "Meni je persiranje normalno.",
+      "Hajde da pređemo na ti, lakše je.",
+      "Goran živi ispod nas."
      ]
     },
     {
@@ -762,7 +761,7 @@
      ],
      "distractors": [
       "alberto",
-      "manager's"
+      "beer"
      ]
     },
     {
@@ -867,8 +866,8 @@
      "answer": "pick",
      "options": [
       "Direktorka je na sastanku mnogo ozbiljnija.",
-      "Ana je ozbiljnija od Marka.",
-      "Obuci nešto pristojno za slavu."
+      "Izvinite, da li se mi znamo?",
+      "Persiraj svima dok ne naučiš."
      ]
     },
     {
@@ -891,8 +890,8 @@
       "He only calls me by my surname when he's angry."
      ],
      "distractors": [
-      "of",
-      "week"
+      "from",
+      "older"
      ]
     },
     {
@@ -996,9 +995,9 @@
      "translation": "Nenad, would you like more coffee?",
      "answer": "pick",
      "options": [
+      "Treba mi vremena da se naviknem.",
       "Nenade, hoćeš li još kafe?",
-      "Persiraj joj dok ti ne kaže drugačije.",
-      "Na poslu smo na Vi, a u kafani na ti."
+      "Možemo li da pređemo na ti?"
      ]
     },
     {
@@ -1021,8 +1020,8 @@
       "I still have the habit of saying *Vi*."
      ],
      "distractors": [
-      "slipped",
-      "bus"
+      "park",
+      "when"
      ]
     },
     {
@@ -1126,8 +1125,8 @@
      "answer": "pick",
      "options": [
       "Reci policajcu \"Vi\", uvek!",
-      "Treba mi vremena da se naviknem.",
-      "Goran i njegov pas idu u park."
+      "Izvinite, omaklo mi se!",
+      "Ta kravata je skuplja od jakne!"
      ]
     },
     {
@@ -1150,8 +1149,8 @@
       "What's your surname?"
      ],
      "distractors": [
-      "at",
-      "first"
+      "time",
+      "tells"
      ]
     },
     {
@@ -1254,9 +1253,9 @@
      "translation": "That was a bit rude.",
      "answer": "pick",
      "options": [
-      "Lekaru se kaže \"Vi\".",
       "To je bilo malo nepristojno.",
-      "Mira i ja smo još na Vi."
+      "Gospodine, dajte mi Vaše prezime.",
+      "Goran i njegov pas idu u park."
      ]
     },
     {
@@ -1279,8 +1278,8 @@
       "It isn't rude, it's just funny."
      ],
      "distractors": [
-      "decent",
-      "park"
+      "week",
+      "and"
      ]
     },
     {
@@ -1359,9 +1358,9 @@
      "translation": "I say *Vi* to everybody, better safe than sorry.",
      "answer": "pick",
      "options": [
-      "Hajde da pređemo na ti, lakše je.",
       "Persiram svima, sigurno je sigurno.",
-      "Mi smo na ti već godinama."
+      "Marija je službeno direktorka, a za nas samo Marija.",
+      "Marija je danas na sastanku."
      ]
     },
     {
@@ -1380,9 +1379,9 @@
      "translation": "Say *Vi* to everybody until you learn.",
      "answer": "pick",
      "options": [
-      "Persiraj svima dok ne naučiš.",
-      "Persiranje mi je bilo teško na početku.",
-      "Izvinite, da li se mi znamo?"
+      "Hvala Vam, Marija.",
+      "Moj stariji brat živi u Nišu.",
+      "Persiraj svima dok ne naučiš."
      ]
     },
     {
@@ -1401,9 +1400,9 @@
      "translation": "My pal from school is a doctor now.",
      "answer": "pick",
      "options": [
-      "Čiko, koliko je sati?",
-      "Bez poštovanja nema ljubavi.",
-      "Moj drugar iz škole je sad lekar."
+      "Kako Vam je prezime?",
+      "Moj drugar iz škole je sad lekar.",
+      "Goran živi ispod nas."
      ]
     },
     {
@@ -1422,7 +1421,7 @@
      "translation": "Una's more serious than usual today.",
      "answer": "pick",
      "options": [
-      "Na Vi smo već deset godina.",
+      "Možemo li da pređemo na ti?",
       "Reci policajcu \"Vi\", uvek!",
       "Una je danas ozbiljnija nego inače."
      ]
@@ -1443,9 +1442,9 @@
      "translation": "Look him up by his surname.",
      "answer": "pick",
      "options": [
-      "Ana je ozbiljnija od Marka.",
       "Traži ga po prezimenu.",
-      "Starijima treba dati mesto u autobusu."
+      "Pitaj ga pristojno.",
+      "Lekaru se kaže \"Vi\"."
      ]
     },
     {
@@ -1472,8 +1471,8 @@
      "translation": "Mister, what time is it?",
      "answer": "pick",
      "options": [
-      "Mi smo na ti već godinama.",
-      "Zašto mu persiraš? On ima deset godina!",
+      "Starijima uvek kažemo \"Vi\".",
+      "Direktorka je na sastanku mnogo ozbiljnija.",
       "Čiko, koliko je sati?"
      ]
     },
@@ -1493,9 +1492,9 @@
      "translation": "Goran lives below us.",
      "answer": "pick",
      "options": [
-      "Persiraj joj dok ti ne kaže drugačije.",
-      "Reci policajcu \"Vi\", uvek!",
-      "Goran živi ispod nas."
+      "Goran živi ispod nas.",
+      "Biografija je obavezna, slika nije.",
+      "Pristojan čovek kaže \"dobar dan\"."
      ]
     },
     {
@@ -1514,8 +1513,8 @@
      "translation": "Marija's at a meeting today.",
      "answer": "pick",
      "options": [
-      "Lekaru se kaže \"Vi\".",
-      "Službeno smo na Vi.",
+      "Da li ste Vi Alberto?",
+      "Na Vi smo već deset godina.",
       "Marija je danas na sastanku."
      ]
     },
@@ -1536,8 +1535,8 @@
      "answer": "pick",
      "options": [
       "Biografija je obavezna, slika nije.",
-      "Marija je danas na sastanku.",
-      "Kravata mu ne stoji."
+      "Sad sam i sa Mirom na ti.",
+      "Na poslu smo na Vi."
      ]
     },
     {
@@ -1556,9 +1555,9 @@
      "translation": "Mira and I are still on formal terms.",
      "answer": "pick",
      "options": [
-      "Treba mi vremena da se naviknem.",
+      "Navikneš se posle nedelju dana.",
       "Mira i ja smo još na Vi.",
-      "Kravata nije obavezna."
+      "Na poslu smo na Vi, a u kafani na ti."
      ]
     },
     {
@@ -1568,6 +1567,20 @@
      "text": "Starijima treba dati mesto u autobusu.",
      "translation": "You should give older people your seat on the bus.",
      "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Na Vi smo, naravno.",
+     "accepted": [
+      "We're on formal terms, of course."
+     ],
+     "distractors": [
+      "only",
+      "brother"
+     ]
     }
    ]
   },
@@ -1615,7 +1628,7 @@
      ],
      "distractors": [
       "compulsory",
-      "it's"
+      "respect"
      ]
     },
     {
@@ -1641,8 +1654,8 @@
       "The email is too formal."
      ],
      "distractors": [
-      "on",
-      "usual"
+      "tells",
+      "now"
      ]
     },
     {
@@ -1668,8 +1681,8 @@
       "It's just a formality."
      ],
      "distractors": [
-      "we've",
-      "niš"
+      "free",
+      "tie"
      ]
     },
     {
@@ -1765,8 +1778,8 @@
       "My grandma likes good manners."
      ],
      "distractors": [
-      "love",
-      "tells"
+      "look",
+      "seat"
      ]
     },
     {
@@ -1792,8 +1805,8 @@
       "We shook hands."
      ],
      "distractors": [
-      "just",
-      "there's"
+      "bro",
+      "older"
      ]
     },
     {
@@ -1966,9 +1979,9 @@
      "translation": "That tie's more expensive than the jacket!",
      "answer": "pick",
      "options": [
-      "Ta kravata je skuplja od jakne!",
-      "Možemo li da pređemo na ti?",
-      "Navikneš se posle nedelju dana."
+      "Marija je službeno direktorka, a za nas samo Marija.",
+      "Na ti smo, ne moraš tako.",
+      "Ta kravata je skuplja od jakne!"
      ]
     },
     {
@@ -1987,9 +2000,9 @@
      "translation": "A decent man says \"hello\".",
      "answer": "pick",
      "options": [
-      "Na ti smo, ne moraš tako.",
-      "Navikneš se posle nedelju dana.",
-      "Pristojan čovek kaže \"dobar dan\"."
+      "Hajde da pređemo na ti, lakše je.",
+      "Pristojan čovek kaže \"dobar dan\".",
+      "Izvinite, da li se mi znamo?"
      ]
     },
     {
@@ -2008,8 +2021,8 @@
      "translation": "Put on something decent for the slava.",
      "answer": "pick",
      "options": [
-      "Omaklo mi se.",
-      "Dolaze drugari na pivo.",
+      "Marija je službeno direktorka, a za nas samo Marija.",
+      "Treba mi vremena da se naviknem.",
       "Obuci nešto pristojno za slavu."
      ]
     },
@@ -2029,9 +2042,9 @@
      "translation": "Without respect there's no love.",
      "answer": "pick",
      "options": [
-      "Službeno smo na Vi.",
       "Zove me po prezimenu samo kad je ljut.",
-      "Bez poštovanja nema ljubavi."
+      "Bez poštovanja nema ljubavi.",
+      "Moj drugar iz škole je sad lekar."
      ]
     },
     {

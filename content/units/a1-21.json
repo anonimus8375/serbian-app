@@ -341,55 +341,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How many eggs does Alberto buy?",
-     "optionsLang": "en",
+     "question": "*Koliko jaja hoće Alberto?*",
+     "optionsLang": "sr",
      "options": [
-      "Six",
-      "Ten",
-      "Five"
+      "Deset",
+      "Šest",
+      "Pet"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Dajte mi šest jaja i onaj sir.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Does Alberto take a bag?",
-     "optionsLang": "en",
+     "question": "*Treba li Albertu kesa?*",
+     "optionsLang": "sr",
      "options": [
-      "Two bags",
-      "Yes",
-      "No"
+      "Treba",
+      "Ne treba",
+      "Ne zna"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Ne treba, hvala. To je sve.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Treba li vam kesa?",
-     "translation": "Do you need a bag?",
-     "options": [
-      "Treba li vam?",
-      "Kesa je.",
-      "Ne treba, hvala."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Ne treba, hvala.",
+     "translation": "No need, thanks.",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Još nešto?",
-     "translation": "Anything else?",
-     "options": [
-      "Još nešto.",
-      "Izvolite.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "No, thanks. That's all.",
+     "accepted": [
       "Ne, hvala. To je sve."
      ],
-     "correct": 2
+     "distractors": [
+      "stranci",
+      "nemamo"
+     ]
     },
     {
      "id": "e6",
@@ -471,8 +467,8 @@
      "answer": "pick",
      "options": [
       "Imate li jaja?",
-      "Jabuke? Skupo je!",
-      "Dajte mi šest jaja."
+      "Hleb, mleko i jaja.",
+      "Banane? Jeftino je."
      ]
     },
     {
@@ -509,8 +505,8 @@
       "We have bread and cheese."
      ],
      "distractors": [
-      "are",
-      "or"
+      "cucumber",
+      "take"
      ]
     },
     {
@@ -598,9 +594,9 @@
      "translation": "Give me the cheese.",
      "answer": "pick",
      "options": [
-      "Imate li voće?",
+      "Hleb, mleko i jaja.",
       "Daj mi sir.",
-      "Ne treba, hvala."
+      "Ova prodavnica je mala."
      ]
     },
     {
@@ -652,8 +648,8 @@
       "Give me an apple."
      ],
      "distractors": [
-      "cheap",
-      "we"
+      "bananas",
+      "have"
      ]
     },
     {
@@ -738,8 +734,8 @@
      "answer": "pick",
      "options": [
       "Uzimam onaj hleb.",
-      "Daj mi jabuku, molim te.",
-      "Ta šunka je skupa."
+      "To je sve, hvala.",
+      "Ne, hvala. To je sve."
      ]
     },
     {
@@ -794,8 +790,8 @@
       "That ham is expensive."
      ],
      "distractors": [
-      "need",
-      "there"
+      "it's",
+      "a"
      ]
     },
     {
@@ -877,9 +873,9 @@
      "translation": "Six eggs, please.",
      "answer": "pick",
      "options": [
+      "Imamo hleb i sir.",
       "Šest jaja, molim.",
-      "Jabuke ili banane?",
-      "Ova banana je mala."
+      "Ova banana je skupa."
      ]
     },
     {
@@ -902,8 +898,8 @@
       "This egg isn't good."
      ],
      "distractors": [
-      "bananas",
-      "fruit"
+      "expensive",
+      "we"
      ]
     },
     {
@@ -1003,9 +999,9 @@
      "translation": "Tomatoes and cucumber.",
      "answer": "pick",
      "options": [
-      "Ova banana je mala.",
-      "Paradajz i krastavac.",
-      "Ovo jaje nije dobro."
+      "Dajte mi šunku, molim.",
+      "Ovo nije kuća, to je prodavnica.",
+      "Paradajz i krastavac."
      ]
     },
     {
@@ -1028,8 +1024,8 @@
       "This apple is nice."
      ],
      "distractors": [
-      "there",
-      "a"
+      "bag",
+      "some"
      ]
     },
     {
@@ -1048,9 +1044,9 @@
      "translation": "The vegetables are in the shop.",
      "answer": "pick",
      "options": [
-      "Ovaj ili taj?",
-      "Taj sir, molim.",
-      "Povrće je u prodavnici."
+      "Šunka je u prodavnici.",
+      "Povrće je u prodavnici.",
+      "Ne treba, hvala."
      ]
     },
     {
@@ -1129,9 +1125,9 @@
      "translation": "That's all.",
      "answer": "pick",
      "options": [
-      "Banane? Jeftino je.",
+      "Una je u prodavnici.",
       "To je sve.",
-      "Daj mi jabuku, molim te."
+      "Ova banana je mala."
      ]
     },
     {
@@ -1168,8 +1164,8 @@
       "I have a bag, thanks."
      ],
      "distractors": [
-      "all",
-      "milk"
+      "shop",
+      "all"
      ]
     },
     {
@@ -1230,9 +1226,9 @@
      "translation": "The bread is in the shop.",
      "answer": "pick",
      "options": [
+      "Daj mi jabuku.",
       "Hleb je u prodavnici.",
-      "Dajte mi šunku, molim.",
-      "Nemamo jaja, izvinite."
+      "To je sve."
      ]
     },
     {
@@ -1263,8 +1259,8 @@
       "One banana, please."
      ],
      "distractors": [
-      "or",
-      "egg"
+      "i'll",
+      "is"
      ]
     },
     {
@@ -1283,9 +1279,9 @@
      "translation": "Give me the bag.",
      "answer": "pick",
      "options": [
+      "Ne, hvala. To je sve.",
       "Daj mi kesu.",
-      "Hleb je dobar?",
-      "Imate li hleb?"
+      "Uzimam ta jaja."
      ]
     },
     {
@@ -1348,8 +1344,8 @@
       "Do you have any toilet paper?"
      ],
      "distractors": [
-      "no",
-      "cucumber"
+      "cheap",
+      "isn't"
      ]
     },
     {
@@ -1376,8 +1372,8 @@
       "This powder is cheap."
      ],
      "distractors": [
-      "i",
-      "shop"
+      "good",
+      "i"
      ]
     },
     {
@@ -1479,7 +1475,7 @@
       "The basket is over there."
      ],
      "distractors": [
-      "in",
+      "i",
       "ten"
      ]
     },
@@ -1507,8 +1503,8 @@
       "I'm taking this tin."
      ],
      "distractors": [
-      "don't",
-      "please"
+      "eggs",
+      "don't"
      ]
     },
     {
@@ -1684,16 +1680,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta treba? Hleb?",
-     "translation": "What do we need? Bread?",
-     "options": [
-      "Treba li vam kesa?",
-      "Hleb, mleko i jaja.",
-      "Dajte mi."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Bread, milk and eggs.",
+     "accepted": [
+      "Hleb, mleko i jaja."
      ],
-     "correct": 1
+     "distractors": [
+      "zoveš",
+      "jeste"
+     ]
     },
     {
      "id": "e3",
@@ -1745,9 +1741,9 @@
      "translation": "I'll take those eggs.",
      "answer": "pick",
      "options": [
-      "Nemamo jaja, izvinite.",
       "Uzimam ta jaja.",
-      "Ne treba, to je sve."
+      "Kesa košta deset dinara.",
+      "Imamo hleb i sir."
      ]
     },
     {

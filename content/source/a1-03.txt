@@ -85,7 +85,7 @@ you: Drago mi je! = Nice to meet you!
 marko: I meni! A ovo je moja devojka. = Me too! And this is my girlfriend.
 
 q: What do you say when you meet someone? -> Drago mi je! | Laku noć! | Šta ima?
-say ana: Drago mi je, Alberto. = Nice to meet you, Alberto. -> I meni, Ana. | Doviđenja, Ana. | Dobro sam.
+s tiles: I meni, Ana. = Nice to meet you too, Ana.
 s pick: Marko, ovo je Alberto. = Marko, this is Alberto.
 s tiles-en: I meni! A ovo je moja devojka. = Me too! And this is my girlfriend.
 match: devojka = girlfriend; ovo = this; ovo je = this is; ja = I; drago mi je = nice to meet you
@@ -98,9 +98,9 @@ ana: Drago mi je, Alberto. = Nice to meet you, Alberto.
 you: I meni, Ana. = Nice to meet you too, Ana.
 una: Marko je moj drug, a Ana je moja drugarica. = Marko is my friend, and Ana is my friend.
 
-qe: Who is Ana? -> Marko's girlfriend | A waitress in the café | Una's sister
-say marko: Kako se zoveš? = What's your name? -> Zovem se Alberto. | Kako se zoveš? | Drago mi je.
-qe: “Zovem se Ana” means: -> My name is Ana | This is Ana | Ana is my friend
+qe: *Ana je moja drugarica.* What does Una say about Ana? -> She's my friend | She's my sister | She's my mother
+s type: Zovem se Alberto. = My name is Alberto.
+qe: *Zovem se Ana* What does it mean? -> My name is Ana | This is Ana | Ana is my friend
 s pick: Drago mi je, Alberto. = Nice to meet you, Alberto.
 match: drug = friend (male); ime = name; on = he; zovem se = my name is; zoveš = (you) call
 
@@ -128,7 +128,7 @@ s pick: Kako se on zove? = What's his name?
 s type-en: Kako se ona zove? = What's her name? / What is her name?
 fill: Kako se ___? = What's your name? (to a friend) -> zoveš | zovete
 s tiles: Ime i prezime, molim. = Name and surname, please.
-say konobar: Ime, molim? = Your name, please? -> Alberto. | Laku noć. | Doviđenja.
+s listen: Marko, ovo je Alberto. = Marko, this is Alberto.
 s listen: Molim? = Pardon?
 
 ## lesson This is… [parts]
@@ -153,10 +153,10 @@ say marko: Drago mi je! = Nice to meet you! -> I meni! | Drago mi je! | Molim?
 note: Answering *Drago mi je* with *I meni* is the natural reply; saying *Drago mi je* back is fine too.
 s pick: Drago mi je, Marko. = Nice to meet you, Marko.
 s type: Zdravo! Ja sam Alberto. = Hi! I'm Alberto.
-say lidija: Dobar dan! Zovem se Lidija. = Hello! My name is Lidija. -> Dobar dan! Drago mi je. | Ćao, Lidija! | Šta ima?
+s tiles: Dobar dan! Drago mi je. = Hello! Nice to meet you.
 note: With Una's mother: polite *Dobar dan*.
 s tiles-en: Drago mi je, ja sam Ana. = Nice to meet you, I'm Ana.
-qe: “I meni” here means: -> Nice to meet you too | I'm fine, thank you | And you, how are you?
+qe: *I meni* What does it mean here? -> Nice to meet you too | I'm fine, thank you | And you, how are you?
 s listen: Zdravo, drago mi je. = Hi, nice to meet you.
 match: drago mi je = nice to meet you; i meni = me too; molim = please; ona = she
 
@@ -173,15 +173,16 @@ say ana: Kako se on zove? = What's his name? -> Zove se Marko. | Zovem se Marko.
 match: drug = friend (male); drugarica = friend (female); prijatelj = friend (man); prijateljica = friend (woman); dečko = boyfriend
 
 ## lesson Sounds š, ž, dž, đ [parts]
-qe: How do you say š in “šta”? -> Like sc in Italian “scena” | Like s in English “sun” | Like z in English “zoo”
+q: Which word starts with the “sh” sound of Italian “scena”? -> šta | zdravo | ime
 grammar: sounds-s-z
 s listen: Šta ima? = What's up?
-qe: Which is softer: dž or đ? -> đ | dž
+s listen: Doviđenja, Ana! = Goodbye, Ana!
 grammar: sounds-s-z
-s listen: Doviđenja! = Goodbye!
+note: *đ* is the soft one, with the tongue flat; *dž* is harder.
 s pick: Drago mi je. = Nice to meet you.
 s listen: Moje ime je Una. = My name is Una.
-qe: In “doviđenja”, how do you type đ without the accent? -> dj | d | dz
+s type: Doviđenja! = Goodbye! (polite)
+note: No *đ* on your keyboard? Type *dj*.
 s tiles: Ćao, ja sam Una. = Hi, I'm Una.
 s type-en: Ovo je moja prijateljica Ana. = This is my friend Ana
 
@@ -207,7 +208,7 @@ roleplay: Your turn: meet Una's friends
 + Doviđenja! -> end
 - Kako se zoveš? :: You already know her name: say goodbye!
 
-say una: Ovo je moja prijateljica, Ana. = This is my friend, Ana. -> Zdravo, Ana! | Laku noć! | Kako ste?
+s listen: Zdravo, Ana! = Hi, Ana!
 s type: Kako se zoveš? = What's your name?
 s tiles: On je moj drug, Marko. = He's my friend, Marko.
 s listen: Una je moja devojka. = Una is my girlfriend.

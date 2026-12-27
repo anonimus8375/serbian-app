@@ -49,6 +49,11 @@ pređeš = (that) you cross
 kod banke = at the bank, by the bank
 kružnog toka = roundabout (after do, kod, posle)
 
+## forms
+kojoj ~ koji = which (place, feminine): na kojoj stanici
+siđe ~ sići = (that he, she) gets off
+uraditi ~ uraditi = to do
+
 ## english
 let's go = idimo
 let's turn = skrenimo
@@ -98,10 +103,10 @@ jelena: Na kružnom toku skreni levo. Moja zgrada je druga desno. = At the round
 you: Super. Ako se izgubim, zovem te! = Great. If I get lost, I'll call you!
 jelena: Čekaj, bolje da dođem po tebe! = Wait, better if I come and get you!
 
-qe: Which bus does Alberto take? -> Number four | Number three | Number two
-qe: What does Jelena decide at the end? -> To come and get him | To take a taxi home | To wait for him at home
-say jelena: Gde si? = Where are you? -> Na stanici sam. | Na stanica sam. | Dosadno mi je.
-say jelena: Siđi na trećoj stanici. = Get off at the third stop. -> Na trećoj, važi. | Na treći, važi. | To je tatin kum.
+qs: Na kojoj stanici Alberto treba da siđe? -> Na trećoj | Sad, ovde | Na semaforu @3
+qs: Šta će Jelena uraditi? -> Doći će po Alberta | Ići će autobusom | Neće doći @9
+fill: Na ___ sam. = I'm at the station. -> stanici | stanica
+fill: Na ___, važi. = At the third stop, OK. -> trećoj | treći
 q: To a stranger: “Cross the street”: -> Pređite ulicu. | Pređi ulicu. | Prođite ulicu.
 match: pešački prelaz = pedestrian crossing; kružni tok = roundabout; znak = sign; ulicu = street (object); stanici = stop (after na)
 
@@ -198,7 +203,7 @@ roleplay: Your turn: Jelena guides you
 + Hvala! Ako se izgubim, zovem te. -> end
 - Skrenite levo. :: She said it. Answer *Super, stižem!*
 
-say marko: Kuda da idem? = Which way do I go? -> Idi pravo, pa skreni levo. | Idite pravo, pa skreni levo. | Došao sam u dva.
+fill: ___ pravo, pa skreni levo. = Go straight on, then turn left. (to a friend) -> Idi | Idite
 s type: Čekaj me na stanici. = Wait for me at the station.
 s tiles: Nastavi pravo, blizu si. = Keep going straight, you're close.
 s listen: Prođi pored pekare i eto ga. = Go past the bakery and there it is.

@@ -531,68 +531,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who's definitely bringing the ice?",
-     "optionsLang": "en",
+     "question": "*Ko donosi led?*",
+     "optionsLang": "sr",
      "options": [
       "Miloš",
       "Alberto",
       "Jelena"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Mogu ja da ponesem led. Pošalji mi lokaciju!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why can't Jelena come early?",
-     "optionsLang": "en",
+     "question": "*Zašto Jelena ne može ranije?*",
+     "optionsLang": "sr",
      "options": [
-      "She's working",
-      "She's in Novi Sad",
-      "She's ill"
+      "U Novom Sadu je",
+      "Radi",
+      "Bolesna je"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Jelena: *Ne mogu pre deset, radim.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "How does Una know Miloš is offended?",
-     "optionsLang": "en",
+     "question": "*Kako Una zna da se Miloš uvredio?*",
+     "optionsLang": "sr",
      "options": [
-      "He left the group",
-      "He used a full stop",
-      "He sent a sticker"
+      "Poslao je stiker",
+      "Poslao je tačku",
+      "Izašao je napolje"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Una: *Jao, tačka. Uvredio se.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Šta radiš? Idemo na piće?",
-     "translation": "What are you doing? Shall we go for a drink?",
-     "options": [
-      "Smor, bukvalno sam spavao.",
-      "Ne mogu, radim. Sutra?",
-      "Ne može, radim. Sutra ti!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I can't, I'm working. Tomorrow?",
+     "accepted": [
+      "Ne mogu, radim. Sutra?"
      ],
-     "correct": 1
+     "distractors": [
+      "sedamsto",
+      "bukvalno"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Izvini što nisam odgovorio.",
-     "translation": "Sorry I didn't reply.",
-     "options": [
-      "Gotivan lik!",
-      "Nema na mreži!",
-      "Nema frke!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Nema frke!",
+     "translation": "No worries!",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -680,9 +677,9 @@
      "translation": "Reply when you see the message.",
      "answer": "pick",
      "options": [
-      "Kupi slame i plastične čaše.",
+      "Odgovori joj, čeka te!",
       "Odgovori mi kad vidiš poruku.",
-      "Gde su plastične slame?"
+      "Nema frke!"
      ]
     },
     {
@@ -705,8 +702,8 @@
       "Let me know when you get home."
      ],
      "distractors": [
-      "lidija",
-      "i'm"
+      "there's",
+      "they"
      ]
     },
     {
@@ -810,8 +807,8 @@
      "answer": "pick",
      "options": [
       "Zašto ne odgovaraš na poruke?",
-      "Naša grupa ima previše stikera.",
-      "Da isključim svetlo?"
+      "Izvinite, malo kasnimo, gužva je.",
+      "Stavi smajli da znaju da se šališ."
      ]
     },
     {
@@ -834,8 +831,8 @@
       "Two missed calls, and he's asleep!"
      ],
      "distractors": [
-      "sends",
-      "screenshot"
+      "were",
+      "get"
      ]
     },
     {
@@ -942,9 +939,9 @@
      "translation": "I can't listen to a voice message at work.",
      "answer": "pick",
      "options": [
-      "Ne mogu da slušam glasovnu na poslu.",
-      "Pošalji mi lokaciju.",
-      "Naša grupa ima previše stikera."
+      "Dajte mi vodu bez leda.",
+      "Stavi smajli da znaju da se šališ.",
+      "Ne mogu da slušam glasovnu na poslu."
      ]
     },
     {
@@ -967,8 +964,8 @@
       "Do you want me to record a voice message or write?"
      ],
      "distractors": [
-      "missed",
-      "he's"
+      "there's",
+      "so"
      ]
     },
     {
@@ -1062,9 +1059,9 @@
      "translation": "I want to mute this group, it keeps ringing.",
      "answer": "pick",
      "options": [
+      "Zašto ne odgovaraš na poruke?",
       "Hoću da isključim ovu grupu, stalno zvoni.",
-      "Zašto si stavila tačku?",
-      "Miloš šalje glasovne u ponoć."
+      "Ne mogu da slušam glasovnu na poslu."
      ]
     },
     {
@@ -1087,8 +1084,8 @@
       "Our group has too many stickers."
      ],
      "distractors": [
-      "on",
-      "left"
+      "or",
+      "greetings"
      ]
     },
     {
@@ -1194,9 +1191,9 @@
      "translation": "Put a smiley so they know you're joking.",
      "answer": "pick",
      "options": [
-      "Šta donosimo, tortu ili vino?",
-      "Javi kad stigneš kući.",
-      "Stavi smajli da znaju da se šališ."
+      "Čaše su u ormaru.",
+      "Stavi smajli da znaju da se šališ.",
+      "Samo velika slova, opet je ljut."
      ]
     },
     {
@@ -1219,8 +1216,8 @@
       "She read it and left me on read."
      ],
      "distractors": [
-      "angry",
-      "i'll"
+      "glasses",
+      "i"
      ]
     },
     {
@@ -1327,9 +1324,9 @@
      "translation": "Greetings to everybody, see you on Sunday!",
      "answer": "pick",
      "options": [
+      "Lokacija nije dobra, tu je reka!",
       "Pozdrav svima, vidimo se u nedelju!",
-      "Hvala na pozivu!",
-      "Ljutiš se?"
+      "Na moju poruku je stigao samo lajk."
      ]
     },
     {
@@ -1352,8 +1349,8 @@
       "Sorry, we're a bit late, there's traffic."
      ],
      "distractors": [
-      "days",
-      "work"
+      "has",
+      "wait"
      ]
     },
     {
@@ -1433,9 +1430,9 @@
      "translation": "I sent her a smiley.",
      "answer": "pick",
      "options": [
+      "Miloš šalje glasovne u ponoć.",
       "Poslao sam joj smajli.",
-      "Vidi, Tara kuca… već pet minuta.",
-      "Kupio sam plastične čaše."
+      "Tvoja glasovna traje šest minuta!"
      ]
     },
     {
@@ -1455,8 +1452,8 @@
      "answer": "pick",
      "options": [
       "Ovaj stiker je najbolji!",
-      "Ljutiš se?",
-      "Lokacija nije dobra, tu je reka!"
+      "Javi kad stigneš kući.",
+      "Šta donosimo, tortu ili vino?"
      ]
     },
     {
@@ -1476,8 +1473,8 @@
      "answer": "pick",
      "options": [
       "Imam skrinšot, znam da si rekao!",
-      "Dodaj Saru u grupu.",
-      "Pošalji mi lokaciju."
+      "Napravio sam skrinšot.",
+      "Pročitala je i ostavila me na \"seen\"."
      ]
     },
     {
@@ -1497,8 +1494,8 @@
      "answer": "pick",
      "options": [
       "Tri dana sam na \"seen\".",
-      "Imaš li leda?",
-      "Nema frke!"
+      "Hoćeš da snimim glasovnu ili da pišem?",
+      "Imam skrinšot, znam da si rekao!"
      ]
     },
     {
@@ -1510,8 +1507,8 @@
      "answer": "pick",
      "options": [
       "Stavi lajk na moju sliku!",
-      "Zašto ne odgovaraš na poruke?",
-      "Snimi mi glasovnu, vozim."
+      "Kupi slame i plastične čaše.",
+      "Nema frke!"
      ]
     },
     {
@@ -1522,9 +1519,9 @@
      "translation": "Only capital letters, he's angry again.",
      "answer": "pick",
      "options": [
+      "Dva propuštena poziva, a on spava!",
       "Samo velika slova, opet je ljut.",
-      "Izvinite, malo kasnimo, gužva je.",
-      "Donosimo dobre vesti!"
+      "Evo ti leda."
      ]
     },
     {
@@ -1573,8 +1570,8 @@
      "translation": "Answer her, she's waiting for you!",
      "answer": "pick",
      "options": [
-      "Odgovori mi kad vidiš poruku.",
-      "Ovaj stiker je najbolji!",
+      "Stavi smajli da znaju da se šališ.",
+      "Pročitala je i ostavila me na \"seen\".",
       "Odgovori joj, čeka te!"
      ]
     },
@@ -1594,9 +1591,9 @@
      "translation": "Forward me the photo, please.",
      "answer": "pick",
      "options": [
-      "Hoćeš da snimim glasovnu ili da pišem?",
+      "Zašto si stavila tačku? Ljutiš se?",
       "Prosledi mi sliku, molim te.",
-      "Napravio sam skrinšot."
+      "Kuliraj, bre, dobar je lik!"
      ]
     },
     {
@@ -1624,8 +1621,8 @@
      "answer": "pick",
      "options": [
       "Zvoni, ko je sad?",
-      "Poslao sam joj smajli.",
-      "Ljutiš se?"
+      "Kakav je to smajli?",
+      "Evo ti leda."
      ]
     },
     {
@@ -1644,9 +1641,9 @@
      "translation": "We bring good news!",
      "answer": "pick",
      "options": [
+      "Šta donosimo, tortu ili vino?",
       "Donosimo dobre vesti!",
-      "Zašto ne odgovaraš na poruke?",
-      "Tri dana sam na \"seen\"."
+      "Bila si na mreži, a ne odgovaraš!"
      ]
     }
    ]
@@ -1673,9 +1670,9 @@
      "translation": "Who listens to ten-minute voice messages?",
      "answer": "pick",
      "options": [
-      "Pošalji mi skrinšot.",
-      "Samo velika slova, opet je ljut.",
-      "Ko sluša glasovne od deset minuta?"
+      "Ko sluša glasovne od deset minuta?",
+      "Stavi lajk na moju sliku!",
+      "Stižem za deset minuta, pošalji mi lokaciju."
      ]
     },
     {
@@ -1687,8 +1684,8 @@
      "answer": "pick",
      "options": [
       "Kupio sam plastične čaše.",
-      "Snimi glasovnu.",
-      "Imaš li leda?"
+      "U grupi ima sto poruka!",
+      "Prosledi mi tu poruku."
      ]
     },
     {
@@ -1707,9 +1704,9 @@
      "translation": "She went out with some guy.",
      "answer": "pick",
      "options": [
+      "Dva propuštena poziva, a on spava!",
       "Izašla je s nekim likom.",
-      "Kupi slame i plastične čaše.",
-      "Zašto si stavila tačku?"
+      "Kuliraj, bre, dobar je lik!"
      ]
     },
     {
@@ -1773,8 +1770,8 @@
       "There's a comma missing here."
      ],
      "distractors": [
-      "wait",
-      "it"
+      "picture",
+      "now"
      ]
     },
     {
@@ -1800,8 +1797,8 @@
       "No exclamation marks, please."
      ],
      "distractors": [
-      "our",
-      "you"
+      "ok",
+      "listen"
      ]
     },
     {
@@ -1827,8 +1824,8 @@
       "It's written without a space."
      ],
      "distractors": [
-      "with",
-      "late"
+      "call",
+      "angry"
      ]
     },
     {
@@ -1924,8 +1921,8 @@
       "The text comes after the colon."
      ],
      "distractors": [
-      "invited",
-      "all"
+      "me",
+      "bought"
      ]
     },
     {
@@ -1951,8 +1948,8 @@
       "Put that in quotation marks."
      ],
      "distractors": [
-      "marko",
-      "voice"
+      "since",
+      "sara"
      ]
     },
     {
@@ -2057,8 +2054,8 @@
       "Typing on the phone is slow."
      ],
      "distractors": [
-      "delete",
-      "ice"
+      "one",
+      "tara's"
      ]
     },
     {
@@ -2084,8 +2081,8 @@
       "My phone keeps correcting my words."
      ],
      "distractors": [
-      "every",
-      "sara"
+      "send",
+      "listens"
      ]
     },
     {
@@ -2111,8 +2108,8 @@
       "Send me a screenshot."
      ],
      "distractors": [
-      "listens",
-      "who"
+      "ten",
+      "three"
      ]
     },
     {
@@ -2280,9 +2277,9 @@
      "translation": "Coffee and ice, now that's summer!",
      "answer": "pick",
      "options": [
-      "Kupi slame i plastične čaše.",
-      "Pošalji mi skrinšot.",
-      "Kafa i led, pa to je leto!"
+      "Ko je ovo u četu?",
+      "Kafa i led, pa to je leto!",
+      "Ovaj stiker je najbolji!"
      ]
     },
     {
@@ -2309,9 +2306,9 @@
      "translation": "The glasses are in the cupboard.",
      "answer": "pick",
      "options": [
-      "Zašto si stavila tačku?",
       "Čaše su u ormaru.",
-      "Otkad pričaš srpski ovako?"
+      "Prosledi mi tu poruku.",
+      "Dobar dan, Lidija! Stižemo u jedan."
      ]
     },
     {
@@ -2322,9 +2319,9 @@
      "translation": "I left the chat, too many messages.",
      "answer": "pick",
      "options": [
-      "Ko je u grupi?",
+      "Zašto ne odgovaraš na poruke?",
       "Izašao sam iz četa, previše poruka.",
-      "Tri dana sam na \"seen\"."
+      "Kafa i led, pa to je leto!"
      ]
     },
     {
@@ -2343,9 +2340,9 @@
      "translation": "Who's this in the chat?",
      "answer": "pick",
      "options": [
-      "Pričao je s nekim ljudima.",
-      "Prosledi mi tu poruku.",
-      "Ko je ovo u četu?"
+      "Ko je ovo u četu?",
+      "Naša grupa ima previše stikera.",
+      "Bila si na mreži, a ne odgovaraš!"
      ]
     },
     {
@@ -2444,68 +2441,65 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "How many people came to the party?",
-    "optionsLang": "en",
+    "question": "*Koliko je ljudi došlo na žurku?*",
+    "optionsLang": "sr",
     "options": [
-     "Ten",
-     "A hundred",
-     "About forty"
+     "Sto",
+     "Deset",
+     "Četrdeset"
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Marko: *Ma bre, zvao sam deset, došlo je četrdeset!*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Who's the \"guy\" on the terrace with Una?",
-    "optionsLang": "en",
+    "question": "*Ko je lik na terasi?*",
+    "optionsLang": "sr",
     "options": [
-     "Alberto's brother Luka",
-     "A stranger who's lost his way",
-     "Miloš, the new neighbour"
+     "Miloš",
+     "Stefan",
+     "Luka"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Luka: *Burazer! Oćeš cugu?*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "How has Luka learned Serbian?",
-    "optionsLang": "en",
+    "question": "*Kako je Luka naučio da priča ovako?*",
+    "optionsLang": "sr",
     "options": [
-     "From Marko's voice messages",
-     "At university, with a teacher",
-     "From an old book of Duda's"
+     "Uz Dudine knjige",
+     "Uz Markove glasovne poruke",
+     "Na fakultetu"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Luka: *Marko mi šalje glasovne. Svaki dan!*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "marko",
-    "line": "Oćeš pivo?",
-    "translation": "Do you want a beer?",
-    "options": [
-     "Oću, daj vamo!",
-     "Oćeš, daj vamo!",
-     "Una? Znači, ona je, ono, na terasi. Sa nekim likom."
+    "type": "fill",
+    "text": "___, daj vamo!",
+    "translation": "I do, give it here!",
+    "accepted": [
+     "Oću"
     ],
-    "correct": 0
+    "options": [
+     "Oću",
+     "Oćeš"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "luka",
-    "line": "Šta kažeš na moj srpski?",
-    "translation": "What do you say to my Serbian?",
-    "options": [
-     "Ludilo! Pričaš brže od mene!",
-     "Kuliraj, bre! Dobar je lik, visok, baš ti je sličan…",
-     "Smor! Pričaš brže od mene!"
-    ],
-    "correct": 0
+    "type": "listen",
+    "text": "Ludilo! Pričaš brže od mene!",
+    "translation": "Awesome! You speak faster than me!",
+    "answer": "type"
    },
    {
     "id": "e7",
@@ -2515,9 +2509,9 @@
     "translation": "I invited ten, forty came!",
     "answer": "pick",
     "options": [
+     "Ljutiš se?",
      "Zvao sam deset, došlo je četrdeset!",
-     "Snimi glasovnu.",
-     "Imam skrinšot, znam da si rekao!"
+     "Imaš li leda?"
     ]
    },
    {
@@ -2528,8 +2522,8 @@
     "translation": "Chill, man, he's a good guy!",
     "answer": "pick",
     "options": [
-     "Zašto si stavila tačku? Ljutiš se?",
-     "Izašao sam iz četa, previše poruka.",
+     "Mogu li da isključim muziku?",
+     "Hoću da isključim ovu grupu, stalno zvoni.",
      "Kuliraj, bre, dobar je lik!"
     ]
    },

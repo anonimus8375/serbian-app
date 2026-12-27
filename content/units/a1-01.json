@@ -371,61 +371,70 @@
     {
      "id": "e3",
      "reviewed": true,
-     "type": "choice",
-     "question": "What does Una offer you in the morning?",
-     "optionsLang": "en",
-     "options": [
-      "Tea",
-      "Water",
-      "Coffee"
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dobro! Kafa?",
+     "accepted": [
+      "Fine! Coffee?",
+      "Good! Coffee?"
      ],
-     "correct": 2
+     "distractors": [
+      "and",
+      "yes"
+     ]
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kako si?",
-     "translation": "How are you?",
-     "options": [
-      "Zdravo! Kako si?",
-      "Dobro, hvala. A ti?",
-      "Ne, hvala."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Yes, thanks!",
+     "accepted": [
+      "Da, hvala!"
      ],
-     "correct": 1,
-     "note": "*A ti?* gives the question back: and you?"
+     "distractors": [
+      "dobar",
+      "sutra"
+     ]
     },
     {
      "id": "e5",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Kafa?",
-     "translation": "Coffee?",
-     "options": [
-      "Zdravo!",
-      "Ne, hvala!",
-      "A ti?"
-     ],
-     "correct": 1,
-     "instruction": "You've just had one. Say no, thanks."
-    },
-    {
-     "id": "e6",
      "reviewed": true,
      "type": "listen",
      "text": "Dobro, hvala. A ti?",
      "translation": "Fine, thanks. And you?",
      "answer": "pick",
      "options": [
-      "Dobro jutro, Ana!",
-      "Dobro veče!",
+      "Doviđenja!",
+      "Dobro jutro!",
       "Dobro, hvala. A ti?"
-     ]
+     ],
+     "note": "*A ti?* gives the question back: and you?"
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Zdravo! Kako si?",
+     "translation": "Hi! How are you?",
+     "answer": "type"
     },
     {
      "id": "e7",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "No, thanks! How are you, Ana?",
+     "accepted": [
+      "Ne, hvala! Kako si, Ana?"
+     ],
+     "distractors": [
+      "doviđenja",
+      "sutra"
+     ]
+    },
+    {
+     "id": "e8",
      "reviewed": true,
      "type": "match",
      "pairs": [
@@ -524,15 +533,18 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "choice",
-     "question": "What do you order in the café?",
-     "optionsLang": "en",
-     "options": [
-      "Pizza",
-      "Coffee",
-      "Nothing, you leave"
+     "type": "fill",
+     "text": "Dobar dan! Ne, hvala. ___!",
+     "translation": "Hello! No, thanks. Pizza!",
+     "accepted": [
+      "Pica"
      ],
-     "correct": 0
+     "options": [
+      "Kafa",
+      "Pica",
+      "Doviđenja"
+     ],
+     "note": "*Dobar dan* is the polite hello for most of the day."
     },
     {
      "id": "e3",
@@ -550,44 +562,37 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Vidimo se sutra?",
+     "type": "listen",
+     "text": "Vidimo se sutra?",
      "translation": "See you tomorrow?",
-     "options": [
-      "Da, sutra!",
-      "Dobro veče!",
-      "Dobar dan!"
-     ],
-     "correct": 0
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "konobar",
-     "line": "Dobar dan! Kafa?",
-     "translation": "Hello! Coffee?",
-     "options": [
-      "Dobar dan! Da, hvala.",
-      "Laku noć!",
-      "Doviđenja! Ne, hvala."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Yes, tomorrow! Bye, Ana!",
+     "accepted": [
+      "Da, sutra! Ćao, Ana!"
      ],
-     "correct": 0,
-     "note": "*Dobar dan* is the polite hello for most of the day."
+     "distractors": [
+      "kasnije",
+      "kafa"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
      "type": "choice",
-     "question": "Lidija says “Laku noć!”. When?",
-     "optionsLang": "en",
+     "question": "Late in the evening, you're leaving. Lidija says good night. You answer:",
+     "optionsLang": "sr",
      "options": [
-      "When you arrive for dinner",
-      "When you leave, late in the evening",
-      "In the morning"
+      "Hvala, laku noć!",
+      "Dobar dan!",
+      "Dobro veče!"
      ],
-     "correct": 1
+     "correct": 0
     },
     {
      "id": "e7",
@@ -637,8 +642,8 @@
      "answer": "pick",
      "options": [
       "Zdravo!",
-      "Ćao!",
-      "Jutro"
+      "Hvala!",
+      "Vidimo se sutra!"
      ],
      "grammar": "pronunciation-vowels-r"
     },
@@ -650,9 +655,9 @@
      "translation": "Morning",
      "answer": "pick",
      "options": [
+      "Hvala, laku noć!",
       "Jutro",
-      "Hvala!",
-      "Vidimo se kasnije!"
+      "Dobro veče!"
      ]
     },
     {
@@ -747,8 +752,8 @@
       "Good morning, Ana!"
      ],
      "distractors": [
-      "later",
-      "evening"
+      "yes",
+      "how"
      ]
     }
    ]
@@ -800,16 +805,17 @@
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Ćao! Kako si?",
-     "translation": "Hi! How are you?",
-     "options": [
-      "Laku noć, Marko!",
-      "Zdravo, Marko! Dobro, a ti?",
-      "Doviđenja, Marko!"
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Zdravo, Marko! Dobro, a ti?",
+     "accepted": [
+      "Hi, Marko! Fine, and you?",
+      "Hi, Marko! Good, and you?"
      ],
-     "correct": 1,
+     "distractors": [
+      "see",
+      "later"
+     ],
      "note": "With a friend, *Ćao!* and *Zdravo!* both work."
     },
     {
@@ -852,8 +858,8 @@
      "answer": "pick",
      "options": [
       "Doviđenja!",
-      "Hvala!",
-      "Ćao, hvala!"
+      "Laku noć!",
+      "Dobro veče!"
      ]
     },
     {
@@ -883,17 +889,10 @@
     {
      "id": "e9",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Pozdrav!",
-     "translation": "Bye!",
-     "options": [
-      "Dobar dan!",
-      "Ćao!",
-      "Dobro jutro!"
-     ],
-     "correct": 1,
-     "instruction": "Una is leaving for work. Say bye."
+     "type": "listen",
+     "text": "Pozdrav, Una!",
+     "translation": "Bye, Una!",
+     "answer": "type"
     }
    ]
   },
@@ -1081,9 +1080,9 @@
      "translation": "Good night!",
      "answer": "pick",
      "options": [
-      "Doviđenja!",
-      "Laku noć!",
-      "Ćao, vidimo se sutra!"
+      "Ne, hvala.",
+      "Zdravo!",
+      "Laku noć!"
      ]
     },
     {
@@ -1109,7 +1108,7 @@
      "translation": "Good night, Alberto!",
      "options": [
       "Laku noć! Vidimo se sutra!",
-      "Dobro, hvala. A ti?"
+      "Dobro! Kafa?"
      ],
      "correct": 0,
      "buildWith": [
@@ -1217,16 +1216,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Vidimo se sutra?",
-     "translation": "See you tomorrow?",
-     "options": [
-      "Dobro jutro!",
-      "Laku noć!",
-      "Da, vidimo se!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Da, vidimo se!",
+     "translation": "Yes, see you!",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1252,15 +1245,15 @@
       "Bye, see you tomorrow!"
      ],
      "distractors": [
-      "hi",
-      "later"
+      "later",
+      "yes"
      ]
     },
     {
      "id": "e5",
      "reviewed": true,
      "type": "choice",
-     "question": "In a shop, the cashier says “Prijatno!”. What does it mean here?",
+     "question": "*Prijatno!* The cashier says this as you leave the shop. What does it mean?",
      "optionsLang": "en",
      "options": [
       "Goodbye, have a nice day",
@@ -1273,16 +1266,16 @@
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Prijatno!",
-     "translation": "Goodbye, have a nice day!",
-     "options": [
-      "Dobro jutro!",
-      "Hvala, doviđenja!",
-      "Laku noć!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Thanks, goodbye!",
+     "accepted": [
+      "Hvala, doviđenja!"
      ],
-     "correct": 1
+     "distractors": [
+      "veče",
+      "dan"
+     ]
     },
     {
      "id": "e7",
@@ -1292,9 +1285,9 @@
      "translation": "See you tomorrow!",
      "answer": "pick",
      "options": [
-      "Laku noć!",
+      "Sutra",
       "Vidimo se sutra!",
-      "Dobro jutro!"
+      "Vidimo se sutra, Ana!"
      ]
     },
     {
@@ -1325,21 +1318,6 @@
     {
      "id": "e10",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "konobar",
-     "line": "Pica?",
-     "translation": "Pizza?",
-     "options": [
-      "Vidimo se!",
-      "Ne, hvala.",
-      "Dobro veče!"
-     ],
-     "correct": 1,
-     "instruction": "The waiter offers pizza, but you're not hungry. Say no, thanks."
-    },
-    {
-     "id": "e11",
-     "reviewed": true,
      "type": "listen",
      "text": "Ne, hvala.",
      "translation": "No, thanks.",
@@ -1357,12 +1335,12 @@
      "id": "e1",
      "reviewed": true,
      "type": "choice",
-     "question": "Pizza is “pica” in Serbian. How do you say the c?",
-     "optionsLang": "en",
+     "question": "Which word has the “ts” sound of Italian “pizza”?",
+     "optionsLang": "sr",
      "options": [
-      "Like the z in Italian “pizza”",
-      "Like the ch in “church”",
-      "Like the c in English “cat”"
+      "pica",
+      "ćao",
+      "veče"
      ],
      "correct": 0,
      "grammar": "sounds-c-j-h"
@@ -1379,14 +1357,14 @@
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How do you say the j in “jutro”?",
-     "optionsLang": "en",
+     "question": "Which word starts with the “y” sound of English “yes”?",
+     "optionsLang": "sr",
      "options": [
-      "Like the i in Italian “ieri”",
-      "Like the j in “jam”",
-      "Like the h in English “hat”"
+      "hvala",
+      "dan",
+      "jutro"
      ],
-     "correct": 0,
+     "correct": 2,
      "grammar": "sounds-c-j-h"
     },
     {
@@ -1401,11 +1379,11 @@
      "id": "e5",
      "reviewed": true,
      "type": "choice",
-     "question": "Which is softer, with the tongue flat?",
-     "optionsLang": "en",
+     "question": "In which word is the “ch” softer, with the tongue flat?",
+     "optionsLang": "sr",
      "options": [
-      "ć, as in “ćao”",
-      "č, as in “veče”"
+      "ćao",
+      "veče"
      ],
      "correct": 0,
      "grammar": "sounds-c-j-h"
@@ -1681,16 +1659,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Ćao! Vidimo se kasnije?",
-     "translation": "Hi! See you later?",
-     "options": [
-      "Da! Ćao!",
-      "Doviđenja!",
-      "Dobro jutro!"
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Da! Ćao!",
+     "translation": "Yes! Bye!",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1728,17 +1700,10 @@
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Doviđenja, Alberto!",
-     "translation": "Goodbye, Alberto!",
-     "options": [
-      "Ćao, dobro jutro!",
-      "Hvala, dobar dan!",
-      "Hvala, doviđenja!"
-     ],
-     "correct": 2,
-     "instruction": "You had lunch at Lidija's. Thank her and say goodbye politely."
+     "type": "listen",
+     "text": "Hvala, doviđenja!",
+     "translation": "Thanks, goodbye!",
+     "answer": "type"
     },
     {
      "id": "e7",

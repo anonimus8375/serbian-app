@@ -35,6 +35,9 @@ sačekate = (that) you wait (Vi)
 zdravi = healthy (plural) [adj zdrav]
 budite = be (Vi, you all)!: budite zdravi = stay healthy
 
+## forms
+putuje ~ putovati = (he, she) travels
+
 ## english
 would = bih / bi / bismo / biste
 I'd like = voleo bih / želeo bih
@@ -83,11 +86,11 @@ marko: Iskreno? Voleo bih da se Ana i ja venčamo. = Honestly? I'd like Ana and 
 ana: Marko! Da li je to pitanje? = Marko! Is that a question?
 marko: Možda… = Maybe…
 
-qe: What would Ana like? -> To travel more | A bigger flat | To sleep
-qe: What does Alberto wish for? -> To speak Serbian like Una | To find a better job in Belgrade | To buy a new car
-qe: What is Marko's real wish? -> To marry Ana | To sleep all January | To travel
-say marko: Šta bi ti voleo? = What would you like? -> Voleo bih da govorim srpski bolje. | Voleo bi da govorim srpski bolje. | Zato što je moja devojka odavde.
-say ana: Bilo bi lepo! = That would be nice! -> Jeste, bilo bi super! | Jeste, bila sam super! | Bilo je lepo!
+qs: Šta bi volela Ana? -> Da putuje više | Da ima veći stan | Da spava @2
+qs: Šta bi voleo Alberto? -> Da govori srpski kao Una | Da nađe bolji posao | Da kupi auto @5
+qs: Šta bi Marko stvarno voleo? -> Da živi sa Anom | Da spava ceo januar | Da putuje @9
+fill: Voleo ___ da govorim srpski bolje. = I'd like to speak Serbian better. -> bih | bi
+s tiles: Jeste, bilo bi super! = Yes, it would be great!
 fill: Ja ___ voleo da putujem. = I'd like to travel. -> bih | bi | bismo
 match: bih = would (I); bismo = would (we); najradije = most of all; san = dream; želju = wish (object)
 
@@ -183,7 +186,7 @@ roleplay: Your turn: make a wish on New Year's Eve
 + Ozbiljno? Svaka čast! -> end
 - Venčali smo se. :: That's "we got married". Congratulate him: *Bravo!*
 
-say tara: Šta bi voleo za rođendan? = What would you like for your birthday? -> Voleo bih novu knjigu. | Voleo bi novu knjigu. | Dvadesetog marta.
+fill: Voleo ___ novu knjigu. = I'd like a new book. -> bih | bi
 s type: Voleli bismo da putujemo. = We'd like to travel.
 s tiles: Voleo bih da imam više vremena. = I'd like to have more time.
 s listen: Volela bih da živim u kući sa terasom. = I'd love to live in a house with a terrace.

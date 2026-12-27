@@ -351,28 +351,23 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How old is Tara today?",
-     "optionsLang": "en",
+     "question": "*Koliko godina ima Tara?*",
+     "optionsLang": "sr",
      "options": [
-      "12",
-      "32",
-      "22"
+      "Trideset dve",
+      "Dvanaest",
+      "Dvadeset dve"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Tara: *Hvala! Imam dvadeset dve godine.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Danas je moj rođendan!",
-     "translation": "Today is my birthday!",
-     "options": [
-      "Nema problema.",
-      "Dobro jutro!",
-      "Srećan rođendan!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Srećan rođendan!",
+     "translation": "Happy birthday!",
+     "answer": "type"
     },
     {
      "id": "e4",
@@ -395,9 +390,9 @@
      "translation": "Thanks! I'm twenty-two.",
      "answer": "pick",
      "options": [
-      "Ona ima dvadeset pet godina.",
-      "Hvala! Imam dvadeset dve godine.",
-      "Srećan rođendan!"
+      "Koliko imate godina?",
+      "Imam četrdeset godina.",
+      "Hvala! Imam dvadeset dve godine."
      ]
     },
     {
@@ -477,28 +472,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How old is grandma?",
-     "optionsLang": "en",
+     "question": "*Koliko godina ima baba?*",
+     "optionsLang": "sr",
      "options": [
-      "58",
-      "85",
-      "80"
+      "Pedeset osam",
+      "Osamdeset",
+      "Osamdeset pet"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Lidija: *Baba ima osamdeset pet godina.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Koliko imaš godina?",
-     "translation": "How old are you?",
-     "options": [
-      "Imam trideset dve godine.",
-      "Imam trideset dve godina.",
-      "Ja sam trideset."
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Koliko imaš godina?",
+     "accepted": [
+      "How old are you?"
      ],
-     "correct": 0
+     "distractors": [
+      "one",
+      "brothers"
+     ]
     },
     {
      "id": "e4",
@@ -508,9 +504,9 @@
      "translation": "You know, Una! I'm thirty-two.",
      "answer": "pick",
      "options": [
-      "Ti si stariji.",
-      "Moj brat je mlađi.",
-      "Ti znaš, Una! Imam trideset dve godine."
+      "Ti znaš, Una! Imam trideset dve godine.",
+      "Moj brat je mlad.",
+      "Baba ima osamdeset pet godina."
      ]
     },
     {
@@ -523,8 +519,8 @@
       "Grandma is eighty-five."
      ],
      "distractors": [
-      "una",
-      "sisters"
+      "how",
+      "eight"
      ]
     },
     {
@@ -625,8 +621,8 @@
      "translation": "Five, six, seven.",
      "answer": "pick",
      "options": [
-      "Ona ima dvadeset pet godina.",
-      "Jedanaest i četiri.",
+      "Sto godina!",
+      "Hvala! Imam dvadeset dve godine.",
       "Pet, šest, sedam."
      ]
     },
@@ -646,9 +642,9 @@
      "translation": "Eight, nine, ten.",
      "answer": "pick",
      "options": [
-      "Osam, devet, deset.",
-      "Tara je mlada.",
-      "Imam sedamdeset godina? Ne!"
+      "Trinaest.",
+      "Danas je moj rođendan.",
+      "Osam, devet, deset."
      ]
     },
     {
@@ -758,9 +754,9 @@
      "translation": "Ten, eleven, twelve.",
      "answer": "pick",
      "options": [
+      "Jedanaest i četiri.",
       "Deset, jedanaest, dvanaest.",
-      "Kad ti je rođendan, Una?",
-      "Pas je star."
+      "Baba ima sto godina? Ne, osamdeset pet!"
      ]
     },
     {
@@ -779,9 +775,9 @@
      "translation": "Fifteen.",
      "answer": "pick",
      "options": [
-      "Imam dva brata i dve sestre.",
-      "Ti znaš, Una! Imam trideset dve godine.",
-      "Petnaest."
+      "Petnaest.",
+      "Kad ti je rođendan?",
+      "Moj brat je mlađi."
      ]
     },
     {
@@ -914,9 +910,9 @@
      "translation": "Thirty-five.",
      "answer": "pick",
      "options": [
-      "Tara je mlada.",
-      "Koliko imaš godina?",
-      "Trideset pet."
+      "Koliko imate godina?",
+      "Trideset pet.",
+      "Devedeset devet, sto!"
      ]
     },
     {
@@ -935,9 +931,9 @@
      "translation": "Fifty-six.",
      "answer": "pick",
      "options": [
-      "Moj brat je mlađi.",
       "Pedeset šest.",
-      "Devedeset devet, sto!"
+      "Imam trideset dve godine.",
+      "Osam, devet, deset."
      ]
     },
     {
@@ -1038,9 +1034,9 @@
      "translation": "I'm thirty-two.",
      "answer": "pick",
      "options": [
-      "Imam trideset dve godine.",
       "Srećan rođendan, baba!",
-      "Tara je mlada."
+      "Imam trideset dve godine.",
+      "Jedanaest i četiri."
      ]
     },
     {
@@ -1184,9 +1180,9 @@
      "translation": "My brother is young.",
      "answer": "pick",
      "options": [
-      "Moj brat je mlad.",
-      "Deset, jedanaest, dvanaest.",
-      "Trideset pet."
+      "Sto godina!",
+      "Una je starija, Tara je mlađa.",
+      "Moj brat je mlad."
      ]
     },
     {
@@ -1237,8 +1233,8 @@
       "Tara is young."
      ],
      "distractors": [
-      "younger",
-      "know"
+      "you're",
+      "twenty-two"
      ]
     },
     {
@@ -1325,8 +1321,8 @@
      "translation": "Today is my birthday.",
      "answer": "pick",
      "options": [
-      "Pet, šest, sedam.",
-      "Koliko godina ima tvoj brat?",
+      "Broj jedanaest.",
+      "Jedan, dva, tri.",
       "Danas je moj rođendan."
      ]
     },
@@ -1364,7 +1360,7 @@
       "Is grandma a hundred? No, eighty-five!"
      ],
      "distractors": [
-      "una",
+      "how",
       "seventy"
      ]
     },
@@ -1429,9 +1425,9 @@
      "translation": "Fifty, forty, thirty.",
      "answer": "pick",
      "options": [
-      "Osamdeset pet.",
+      "Pet, šest, sedam.",
       "Pedeset, četrdeset, trideset.",
-      "Pas je star."
+      "Osam, devet, deset."
      ]
     },
     {
@@ -1461,16 +1457,12 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Koliko imate godina?",
-     "translation": "How old are you?",
-     "options": [
-      "Sto godina.",
-      "Imate trideset godina.",
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "I'm thirty-two.",
+     "accepted": [
       "Imam trideset dve godine."
-     ],
-     "correct": 2
+     ]
     },
     {
      "id": "e5",
@@ -1481,8 +1473,8 @@
      "answer": "pick",
      "options": [
       "Kad ti je rođendan, Una?",
-      "Ko je stariji?",
-      "Danas je moj rođendan."
+      "Koliko imate godina?",
+      "Petnaest."
      ]
     },
     {
@@ -1515,9 +1507,9 @@
      "translation": "Grandma isn't old, she's young!",
      "answer": "pick",
      "options": [
-      "Sto godina!",
       "Baba nije stara, mlada je!",
-      "Šest, sedam, osam, devet."
+      "Ti znaš, Una! Imam trideset dve godine.",
+      "Danas je moj rođendan."
      ]
     },
     {
@@ -1574,8 +1566,8 @@
       "My brother is fourteen years old."
      ],
      "distractors": [
-      "eleven",
-      "i"
+      "i",
+      "two"
      ]
     },
     {
@@ -1602,8 +1594,8 @@
       "I'm eighteen years old."
      ],
      "distractors": [
-      "fifteen",
-      "know"
+      "four",
+      "twenty-two"
      ]
     },
     {
@@ -1630,8 +1622,8 @@
       "Your brother is not a teenager."
      ],
      "distractors": [
-      "you",
-      "three"
+      "i'm",
+      "five"
      ]
     },
     {
@@ -1787,16 +1779,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Koliko ima godina tvoj brat?",
-     "translation": "How old is your brother?",
-     "options": [
-      "Imam dvadeset četiri godine.",
-      "Ima dvadeset četiri godine.",
-      "Ima dvadeset četiri godina."
+     "type": "fill",
+     "text": "___ dvadeset četiri godine.",
+     "translation": "He's twenty-four.",
+     "accepted": [
+      "Ima"
      ],
-     "correct": 1
+     "options": [
+      "Ima",
+      "Imam"
+     ]
     },
     {
      "id": "e3",
@@ -1850,9 +1842,9 @@
      "translation": "Six, seven, eight, nine.",
      "answer": "pick",
      "options": [
-      "Moj brat je mlađi.",
-      "Šest, sedam, osam, devet.",
-      "Jedan, dva, tri."
+      "Srećan rođendan!",
+      "Osam, devet, deset.",
+      "Šest, sedam, osam, devet."
      ]
     },
     {
@@ -1871,9 +1863,9 @@
      "translation": "Thirteen, fifteen, twelve.",
      "answer": "pick",
      "options": [
-      "Srećan rođendan!",
-      "Koliko imaš godina?",
-      "Trinaest, petnaest, dvanaest."
+      "Trinaest, petnaest, dvanaest.",
+      "Trinaest.",
+      "Srećan rođendan!"
      ]
     },
     {

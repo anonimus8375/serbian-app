@@ -324,28 +324,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "When does Alberto play football?",
-     "optionsLang": "en",
+     "question": "*Kada Alberto igra fudbal?*",
+     "optionsLang": "sr",
      "options": [
-      "Every day",
-      "On Saturdays",
-      "Never"
+      "Petkom",
+      "Subotom",
+      "Svaki dan"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Volim sport. Igram fudbal subotom.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Šta radiš u slobodno vreme?",
-     "translation": "What do you do in your free time?",
-     "options": [
-      "Igraš fudbal.",
-      "Igram fudbal i plivam.",
-      "Slobodno vreme."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I play football and swim.",
+     "accepted": [
+      "Igram fudbal i plivam."
      ],
-     "correct": 1
+     "distractors": [
+      "želi",
+      "sir"
+     ]
     },
     {
      "id": "e4",
@@ -355,9 +356,9 @@
      "translation": "I like sport. I play football on Saturdays.",
      "answer": "pick",
      "options": [
-      "Nikad!",
-      "Volim sport. Igram fudbal subotom.",
-      "Putujete li često?"
+      "Slobodno vreme? Nemam!",
+      "Trčiš li subotom?",
+      "Volim sport. Igram fudbal subotom."
      ]
     },
     {
@@ -371,7 +372,7 @@
      ],
      "distractors": [
       "does",
-      "swims"
+      "to"
      ]
     },
     {
@@ -451,28 +452,23 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Tara never do?",
-     "optionsLang": "en",
+     "question": "*Ko nikad ne pliva?*",
+     "optionsLang": "sr",
      "options": [
-      "Go out",
-      "Run",
-      "Swim"
+      "Alberto",
+      "Tara",
+      "Una"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Tara: *Ja nikad ne plivam. Ponekad trčim.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Izlaziš li često?",
-     "translation": "Do you go out often?",
-     "options": [
-      "Ja sam Unin dečko.",
-      "Ne, retko izlazim.",
-      "Ne, nikad izlazim."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Ne, retko izlazim.",
+     "translation": "No, I rarely go out.",
+     "answer": "type"
     },
     {
      "id": "e4",
@@ -496,8 +492,8 @@
      "answer": "pick",
      "options": [
       "Ja nikad ne plivam. Ponekad trčim.",
-      "Šetam sa Unom.",
-      "Igraš li često tenis?"
+      "Retko putujem.",
+      "Putujem u Italiju."
      ]
     },
     {
@@ -566,9 +562,9 @@
      "translation": "Marko plays tennis.",
      "answer": "pick",
      "options": [
+      "Putujete zajedno?",
       "Marko igra tenis.",
-      "Koliko često igraš fudbal?",
-      "Putujem u Italiju."
+      "Retko putujem."
      ]
     },
     {
@@ -608,7 +604,7 @@
      ],
      "distractors": [
       "have",
-      "you"
+      "run"
      ]
     },
     {
@@ -695,9 +691,9 @@
      "translation": "I like to go for walks.",
      "answer": "pick",
      "options": [
-      "Igramo fudbal subotom.",
+      "Nikad ne igram tenis.",
       "Volim da šetam.",
-      "Volim more i planinu."
+      "Igramo li sutra?"
      ]
     },
     {
@@ -720,8 +716,8 @@
       "Una swims often."
      ],
      "distractors": [
-      "lot",
-      "fridays"
+      "saturday",
+      "for"
      ]
     },
     {
@@ -819,8 +815,8 @@
      "translation": "I'm not going out today.",
      "answer": "pick",
      "options": [
-      "Nikad ne gledam seriju.",
-      "Nikad ne igram košarku.",
+      "Igraš li često tenis?",
+      "Putujemo u Italiju.",
       "Danas ne izlazim."
      ]
     },
@@ -844,8 +840,8 @@
       "I rarely go out, I work a lot."
      ],
      "distractors": [
-      "tennis",
-      "italy"
+      "marko",
+      "travelling"
      ]
     },
     {
@@ -942,8 +938,8 @@
      "translation": "I rarely drink coffee.",
      "answer": "pick",
      "options": [
-      "Una pliva često.",
-      "Retko putujem.",
+      "Često izlazimo.",
+      "Uvek pijem kafu? Ne, obično.",
       "Retko pijem kafu."
      ]
     },
@@ -994,8 +990,8 @@
       "Do I always drink coffee? No, usually."
      ],
      "distractors": [
-      "a",
-      "rarely"
+      "plays",
+      "shall"
      ]
     },
     {
@@ -1094,8 +1090,8 @@
      "answer": "pick",
      "options": [
       "Ana nikad ne jede meso.",
-      "Volim sport. Igram fudbal subotom.",
-      "Trčiš ili plivaš?"
+      "Igram fudbal i plivam.",
+      "Retko putujem."
      ]
     },
     {
@@ -1118,8 +1114,8 @@
       "I never work on Saturdays."
      ],
      "distractors": [
-      "ana",
-      "coffee"
+      "series",
+      "late"
      ]
     },
     {
@@ -1201,9 +1197,9 @@
      "translation": "I'm travelling to Italy.",
      "answer": "pick",
      "options": [
-      "Košarka je super sport.",
+      "Šetam sa Unom.",
       "Putujem u Italiju.",
-      "Uvek pijem kafu? Ne, obično."
+      "Volim da putujem."
      ]
     },
     {
@@ -1240,8 +1236,8 @@
       "Sometimes I travel with Una."
      ],
      "distractors": [
-      "at",
-      "work"
+      "eat",
+      "shall"
      ]
     },
     {
@@ -1319,7 +1315,7 @@
      "translation": "Free time? I don't have any!",
      "answer": "pick",
      "options": [
-      "Nikad ne igram tenis.",
+      "Trčim svaki dan.",
       "Slobodno vreme? Nemam!",
       "Volim sport."
      ]
@@ -1372,9 +1368,9 @@
      "translation": "Do you swim often?",
      "answer": "pick",
      "options": [
+      "Obično jedemo kod kuće.",
       "Plivaš li često?",
-      "Nikad ne kasnim.",
-      "Trčiš ili plivaš?"
+      "Ana pliva svaki dan."
      ]
     },
     {
@@ -1386,6 +1382,14 @@
      "accepted": [
       "You don't swim?"
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Nemam slobodno vreme!",
+     "translation": "I have no free time!",
+     "answer": "type"
     }
    ]
   },
@@ -1437,7 +1441,7 @@
      ],
      "distractors": [
       "or",
-      "travelling"
+      "love"
      ]
     },
     {
@@ -1465,7 +1469,7 @@
      ],
      "distractors": [
       "she",
-      "coffee"
+      "late"
      ]
     },
     {
@@ -1492,7 +1496,7 @@
       "I often photograph the city."
      ],
      "distractors": [
-      "work",
+      "shall",
       "time"
      ]
     },
@@ -1675,16 +1679,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta radiš subotom?",
-     "translation": "What do you do on Saturdays?",
-     "options": [
-      "Obično igraš fudbal.",
-      "Obično igram fudbal.",
-      "U pola osam."
+     "type": "fill",
+     "text": "Obično ___ fudbal.",
+     "translation": "I usually play football.",
+     "accepted": [
+      "igram"
      ],
-     "correct": 1
+     "options": [
+      "igram",
+      "igraš"
+     ]
     },
     {
      "id": "e3",
@@ -1736,9 +1740,9 @@
      "translation": "Tennis is an expensive sport.",
      "answer": "pick",
      "options": [
-      "Tenis je skup sport.",
-      "Često izlazimo.",
-      "Tara pliva? Ne, igra fudbal."
+      "Putujemo zajedno.",
+      "Šetam sa Unom.",
+      "Tenis je skup sport."
      ]
     },
     {
@@ -1759,7 +1763,7 @@
       "Are we playing tomorrow?"
      ],
      "distractors": [
-      "but",
+      "don't",
       "time"
      ]
     },

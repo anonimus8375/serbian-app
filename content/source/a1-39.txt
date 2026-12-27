@@ -95,10 +95,10 @@ you: Gledam dobru seriju. Nije loša! = I'm watching a good series. It's not bad
 marko: Moja serija je grozno dosadna. = My series is awfully boring.
 you: Onda gledamo zajedno! = Then let's watch together!
 
-qe: What's the flat like? -> Small but new | Big and old | Ugly
-qe: What's the kitchen like? -> Old and ugly | New and nice | Big
-say marko: Kakav je novi stan? = What's the new flat like? -> Jako je lep! | Jako je lepa! | Kakav je.
-say marko: Kakva je serija? = What's the series like? -> Nije loša! | Nije loš! | Kakva je.
+qs: Kakav je stan? -> Mali, ali nov | Veliki i star | Ružan @2
+qs: Kakva je kuhinja? -> Stara i ružna | Nova i lepa | Velika @4
+fill: Jako je ___! = The flat is very nice! -> lep | lepa
+fill: Nije ___! = The series isn't bad! -> loša | loš
 q: “The kitchen is old”: -> Kuhinja je stara. | Kuhinja je star. | Kuhinja je staro.
 match: nov = new (m); stari = old (m); ružan = ugly (m); zanimljiv = interesting (m); dosadan = boring (m)
 
@@ -199,7 +199,7 @@ roleplay: Your turn: Marko visits your flat
 + Gledam jednu zanimljivu seriju. -> end
 - Gledam dobra serija. :: Object: *dobru seriju*.
 
-say una: Kakva je kafa? = What's the coffee like? -> Loša! | Loš! | Kakva.
+s tiles-en: Kakva je kafa? = What's the coffee like?
 s type: Moj kompjuter je star. = My computer is old.
 s tiles: Ovo mesto je jako zanimljivo. = This place is really interesting.
 s listen: Ova haljina je ružna? Nije, lepa je! = Is this dress ugly? No, it's nice!

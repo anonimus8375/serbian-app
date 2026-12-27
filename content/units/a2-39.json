@@ -384,55 +384,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's in the photo?",
-     "optionsLang": "en",
+     "question": "*Koga su upoznali na plaži?*",
+     "optionsLang": "sr",
      "options": [
-      "The beach where they met",
-      "The view from Una's flat",
-      "The mountains, Zlatibor"
+      "Alberta",
+      "Jelenu",
+      "Marka"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Una: *Sećam se! To je plaža gde smo upoznali Alberta.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What is Alberto afraid of?",
-     "optionsLang": "en",
+     "question": "*Alberto, čega se bojiš?*",
+     "optionsLang": "sr",
      "options": [
-      "The sea",
-      "Una's dad",
-      "Dogs"
+      "Bojim se pasa.",
+      "Bojim se mora.",
+      "Ne bojim se."
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Ne smej se! Bojim se pasa.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Sećaš li se?",
-     "translation": "Do you remember?",
-     "options": [
-      "Sećam li.",
-      "Sećaš se!",
-      "Sećam se!"
+     "type": "fill",
+     "text": "___ se!",
+     "translation": "I remember!",
+     "accepted": [
+      "Sećam"
      ],
-     "correct": 2
+     "options": [
+      "Sećam",
+      "Sećaš"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Alberto se bojao psa!",
-     "translation": "Alberto was scared of the dog!",
-     "options": [
-      "Ne smej se!",
-      "Ne smeješ se!",
-      "Alberto, komšija."
+     "type": "fill",
+     "text": "Ne ___ se!",
+     "translation": "Don't laugh!",
+     "accepted": [
+      "smej"
      ],
-     "correct": 0
+     "options": [
+      "smeješ",
+      "smej"
+     ]
     },
     {
      "id": "e6",
@@ -1759,16 +1761,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Šta je smešno?",
-     "translation": "What's funny?",
-     "options": [
-      "Ništa, šalim se.",
-      "Smešno je.",
-      "Ništa, šališ se."
+     "type": "fill",
+     "text": "Ništa, ___ se.",
+     "translation": "Nothing, I'm joking.",
+     "accepted": [
+      "šalim"
      ],
-     "correct": 0
+     "options": [
+      "šališ",
+      "šalim"
+     ]
     },
     {
      "id": "e3",

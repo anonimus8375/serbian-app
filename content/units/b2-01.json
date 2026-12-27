@@ -532,30 +532,30 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Pada kiša, a mi idemo na vrh?",
-     "translation": "It's raining, and we're going to the summit?",
-     "options": [
-      "Idemo, bez obzira na kišu!",
-      "Idemo, bez obzira na kiša!",
-      "Devojka sa kojom Una radi."
+     "type": "fill",
+     "text": "Idemo, bez obzira na ___!",
+     "translation": "We're going regardless of the rain.",
+     "accepted": [
+      "kišu"
      ],
-     "correct": 0
+     "options": [
+      "kiša",
+      "kišu"
+     ]
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Jesi li umoran?",
-     "translation": "Are you tired?",
-     "options": [
-      "Jesam, ali ipak idem do vrha.",
-      "Jesam, iako ipak idem do vrh.",
-      "To je čovek koji živi dole."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I am, but I'm still going to the top.",
+     "accepted": [
+      "Jesam, ali ipak idem do vrha."
      ],
-     "correct": 0
+     "distractors": [
+      "treći",
+      "sokić"
+     ]
     },
     {
      "id": "e4",
@@ -567,8 +567,8 @@
       "On the path, I think."
      ],
      "distractors": [
-      "has",
-      "leaving"
+      "late",
+      "message"
      ]
     },
     {
@@ -579,9 +579,9 @@
      "translation": "You did, and still you were the first to set off!",
      "answer": "pick",
      "options": [
-      "Volim te, bez obzira na sve.",
-      "Rekao si, a ipak si prvi krenuo!",
-      "Idemo bez obzira na vreme."
+      "Vrh je blizu, mada ga ne vidim.",
+      "Ipak sam došao.",
+      "Rekao si, a ipak si prvi krenuo!"
      ]
     },
     {
@@ -651,27 +651,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Marko think he heard?",
-     "optionsLang": "en",
+     "question": "*Šta Marko misli da je u šumi?*",
+     "optionsLang": "sr",
      "options": [
-      "A car",
-      "A bear",
-      "A bird"
+      "Pas",
+      "Medved",
+      "Ptica"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Marko: *Medved! Ovde ima medveda!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is the tent?",
-     "optionsLang": "en",
+     "question": "*Gde je šator?*",
+     "optionsLang": "sr",
      "options": [
-      "Under a tree by the lake",
-      "At the summit, in the wind",
-      "In a field near the road"
+      "Pored puta",
+      "Na vrhu planine",
+      "Pod drvetom"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Ana: *Vidim jezero! I naš šator, pod drvetom!*"
     },
     {
      "id": "e4",
@@ -683,7 +685,7 @@
      "options": [
       "Šta je to? Nešto je u šumi!",
       "Videli smo medveda, ali na slici.",
-      "Tata je kupio čizme za sneg."
+      "Od jezera do vrha ima dva sata."
      ]
     },
     {
@@ -696,8 +698,8 @@
       "I can see the lake! And our tent, under the tree!"
      ],
      "distractors": [
-      "of",
-      "it"
+      "sky",
+      "rain"
      ]
     },
     {
@@ -772,14 +774,15 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Marko say about the weekend in the end?",
-     "optionsLang": "en",
+     "question": "*Kakav je bio vikend, po Marku?*",
+     "optionsLang": "sr",
      "options": [
-      "It's the best this year",
-      "He's never coming back",
-      "It was a mistake"
+      "Skup i hladan",
+      "Najbolji ove godine",
+      "Dosadan"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Marko: *Znate šta? Uprkos svemu, ovo je najbolji vikend ove godine.*"
     },
     {
      "id": "e3",
@@ -805,9 +808,9 @@
      "translation": "Even though you'll be complaining again tomorrow.",
      "answer": "pick",
      "options": [
+      "Uprkos tome, izdržali smo do kraja.",
       "Videli smo medveda, ali na slici.",
-      "Iako ćeš sutra opet da se žališ.",
-      "Uprkos tome, izdržali smo do kraja."
+      "Iako ćeš sutra opet da se žališ."
      ]
     },
     {
@@ -820,8 +823,8 @@
       "Of course. But I'm still coming next time too!"
      ],
      "distractors": [
-      "he",
-      "more"
+      "got",
+      "three"
      ]
     },
     {
@@ -890,9 +893,9 @@
      "translation": "Although I'm tired, I'm going to the lake.",
      "answer": "pick",
      "options": [
+      "Uprkos svemu, volim ovaj posao.",
       "Iako sam umoran, idem do jezera.",
-      "Jedan mali oblak, i on kaže: kiša!",
-      "Svuda je blato posle kiše."
+      "Idemo bez obzira na kišu."
      ]
     },
     {
@@ -915,8 +918,8 @@
       "The path is hard, although it's short."
      ],
      "distractors": [
-      "lit",
-      "stop"
+      "least",
+      "afraid"
      ]
     },
     {
@@ -1019,9 +1022,9 @@
      "translation": "I love the forest, though I'm afraid of bears.",
      "answer": "pick",
      "options": [
-      "Volim te, bez obzira na sve.",
-      "Volim šumu, mada se bojim medveda.",
-      "Mačka spava pod drvetom."
+      "Iako je mokra, trava lepo miriše.",
+      "Vatra gori uprkos kiši.",
+      "Volim šumu, mada se bojim medveda."
      ]
     },
     {
@@ -1044,8 +1047,8 @@
       "This rock's wet, don't sit there."
      ],
      "distractors": [
-      "once",
-      "there's"
+      "my",
+      "small"
      ]
     },
     {
@@ -1148,9 +1151,9 @@
      "translation": "I know it's far, but I'm still going.",
      "answer": "pick",
      "options": [
-      "Zar su i Marko i Ana pokisli?",
-      "Ako se umoriš, reci.",
-      "Znam da je daleko, ali ipak idem."
+      "Staza je teška, iako je kratka.",
+      "Znam da je daleko, ali ipak idem.",
+      "Uprkos tome, izdržali smo do kraja."
      ]
     },
     {
@@ -1173,8 +1176,8 @@
       "The boots are new, and still they're full of mud."
      ],
      "distractors": [
-      "path",
-      "small"
+      "one",
+      "am"
      ]
     },
     {
@@ -1277,9 +1280,9 @@
      "translation": "In spite of everything, I love this job.",
      "answer": "pick",
      "options": [
-      "Iako je kasno, hajde još jedno piće.",
-      "Kupiću te čizme bez obzira na cenu.",
-      "Uprkos svemu, volim ovaj posao."
+      "Uprkos svemu, volim ovaj posao.",
+      "Na vrhu je hladno.",
+      "Volim šumu, mada se bojim medveda."
      ]
     },
     {
@@ -1302,8 +1305,8 @@
       "We got soaked. In spite of that, we sang."
      ],
      "distractors": [
-      "once",
-      "it"
+      "it",
+      "came"
      ]
     },
     {
@@ -1407,9 +1410,9 @@
      "translation": "I love you, no matter what.",
      "answer": "pick",
      "options": [
-      "Pokisli smo, ali ipak smo stigli do vrha.",
-      "Volim te, bez obzira na sve.",
-      "Uprkos svemu, bilo je lepo."
+      "Izdržali smo tri dana bez telefona.",
+      "Ipak sam došao.",
+      "Volim te, bez obzira na sve."
      ]
     },
     {
@@ -1432,8 +1435,8 @@
       "Regardless of that, we have to find the path."
      ],
      "distractors": [
-      "despite",
-      "afraid"
+      "hour",
+      "soaked"
      ]
     },
     {
@@ -1536,9 +1539,9 @@
      "translation": "He was wet but happy.",
      "answer": "pick",
      "options": [
-      "Zar ti nije hladno?",
-      "Iako je mokra, trava lepo miriše.",
-      "Bio je mokar, ali srećan."
+      "Bio je mokar, ali srećan.",
+      "Ipak sam došao.",
+      "Iako je mokra, trava lepo miriše."
      ]
     },
     {
@@ -1561,8 +1564,8 @@
       "I agree, though you're not completely right."
      ],
      "distractors": [
-      "our",
-      "marko"
+      "so",
+      "job"
      ]
     },
     {
@@ -1642,9 +1645,9 @@
      "translation": "We saw a bear, but in a picture.",
      "answer": "pick",
      "options": [
-      "Uprkos kiši, upalili smo vatru.",
+      "Ova ptica peva celu noć.",
       "Videli smo medveda, ali na slici.",
-      "Medved spava celu zimu."
+      "Slažem se, mada nisi potpuno u pravu."
      ]
     },
     {
@@ -1664,8 +1667,8 @@
      "answer": "pick",
      "options": [
       "Izdržali smo tri dana bez telefona.",
-      "Ptice pevaju, iako je tek četiri ujutru!",
-      "Mačka spava pod drvetom."
+      "Izdrži još malo, vrh je blizu!",
+      "Zar su i Marko i Ana pokisli?"
      ]
     },
     {
@@ -1684,9 +1687,9 @@
      "translation": "The dog's wet and dirty.",
      "answer": "pick",
      "options": [
+      "Vrh je blizu, mada ga ne vidim.",
       "Pas je mokar i prljav.",
-      "Ne pali vatru u šumi!",
-      "Idemo bez obzira na vreme."
+      "Staro drvo je palo na stazu."
      ]
     },
     {
@@ -1698,8 +1701,8 @@
      "answer": "pick",
      "options": [
       "Zar su i Marko i Ana pokisli?",
-      "Uprkos svemu, bilo je lepo.",
-      "Ako se umoriš, stani makar pet minuta."
+      "Pod drvetom je suv kamen, sedi.",
+      "Pokisli smo. Uprkos tome, pevali smo."
      ]
     },
     {
@@ -1719,8 +1722,8 @@
      "answer": "pick",
      "options": [
       "Čizme su nove, a ipak su pune blata.",
-      "Ne pali vatru u šumi!",
-      "Iako pada kiša, idemo u šumu."
+      "Vidim jezero! I naš šator, pod drvetom!",
+      "Ne pali vatru u šumi!"
      ]
     },
     {
@@ -1739,9 +1742,9 @@
      "translation": "This bird sings all night.",
      "answer": "pick",
      "options": [
-      "Znam da je daleko, ali ipak idem.",
-      "Bio je mokar, ali srećan.",
-      "Ova ptica peva celu noć."
+      "Šta je to? Nešto je u šumi!",
+      "Ova ptica peva celu noć.",
+      "Iako pada kiša, idemo u šumu."
      ]
     }
    ]
@@ -1783,8 +1786,8 @@
      "answer": "pick",
      "options": [
       "Tata je kupio čizme za sneg.",
-      "Ptice pevaju, iako je tek četiri ujutru!",
-      "Oblaci su crni, a čizme su mi kod kuće."
+      "Staza je teška, iako je kratka.",
+      "Vidim jezero! I naš šator, pod drvetom!"
      ]
     },
     {
@@ -1803,9 +1806,9 @@
      "translation": "Aren't you cold?",
      "answer": "pick",
      "options": [
-      "Uprkos svemu, volim ovaj posao.",
-      "Zar ti nije hladno?",
-      "Idemo bez obzira na vreme."
+      "Volim te, bez obzira na sve.",
+      "Vatra gori uprkos kiši.",
+      "Zar ti nije hladno?"
      ]
     },
     {
@@ -1824,9 +1827,9 @@
      "translation": "It's dark outside.",
      "answer": "pick",
      "options": [
-      "Iako je mokra, trava lepo miriše.",
-      "Napolju je mrak.",
-      "Kakvo nebo večeras!"
+      "Zar ti nije hladno?",
+      "Mi smo mokri, mada je šator suv.",
+      "Napolju je mrak."
      ]
     },
     {
@@ -1846,8 +1849,8 @@
      "answer": "pick",
      "options": [
       "Mačka spava pod drvetom.",
-      "Ne pali vatru u šumi!",
-      "Kosa mi je mokra."
+      "Idemo bez obzira na vreme.",
+      "Bez obzira na to, moramo da nađemo stazu."
      ]
     }
    ]
@@ -1895,8 +1898,8 @@
       "Every obstacle is a new opportunity."
      ],
      "distractors": [
-      "phones",
-      "fire"
+      "say",
+      "first"
      ]
     },
     {
@@ -1922,8 +1925,8 @@
       "I've mastered the cases!"
      ],
      "distractors": [
-      "get",
-      "snow"
+      "it's",
+      "already"
      ]
     },
     {
@@ -1949,8 +1952,8 @@
       "Don't disturb me while I'm studying."
      ],
      "distractors": [
-      "has",
-      "without"
+      "you",
+      "hold"
      ]
     },
     {
@@ -2046,8 +2049,8 @@
       "It was a successful day."
      ],
      "distractors": [
-      "both",
-      "morning"
+      "small",
+      "you'll"
      ]
     },
     {
@@ -2073,8 +2076,8 @@
       "Don't be afraid of failure."
      ],
      "distractors": [
-      "i'm",
-      "sings"
+      "light",
+      "our"
      ]
     },
     {
@@ -2248,8 +2251,8 @@
      "answer": "pick",
      "options": [
       "Jedan mali oblak, i on kaže: kiša!",
-      "Volim te, bez obzira na sve.",
-      "Kakvo nebo večeras!"
+      "Ptice pevaju, iako je tek četiri ujutru!",
+      "Vidim jezero! I naš šator, pod drvetom!"
      ]
     },
     {
@@ -2260,9 +2263,9 @@
      "translation": "I'm sitting in the grass watching the birds.",
      "answer": "pick",
      "options": [
-      "Pod drvetom je suv kamen, sedi.",
-      "Sedim u travi i gledam ptice.",
-      "Uprkos svemu, bilo je lepo."
+      "Iako pada kiša, idemo u šumu.",
+      "Vrh je blizu, mada ga ne vidim.",
+      "Sedim u travi i gledam ptice."
      ]
     },
     {
@@ -2282,8 +2285,8 @@
      "answer": "pick",
      "options": [
       "Naš šator je blizu jezera.",
-      "Naravno. Ali ipak dolazim i sledeći put!",
-      "Bio je mokar, ali srećan."
+      "Zar već idete?",
+      "Bez obzira na to, moramo da nađemo stazu."
      ]
     },
     {
@@ -2295,7 +2298,7 @@
      "answer": "pick",
      "options": [
       "Svuda je blato posle kiše.",
-      "Uprkos svemu, bilo je lepo.",
+      "Pokisli smo. Uprkos tome, pevali smo.",
       "Pod drvetom je suv kamen, sedi."
      ]
     },
@@ -2316,8 +2319,8 @@
      "answer": "pick",
      "options": [
       "Deca vole blato!",
-      "Čizme su nove, a ipak su pune blata.",
-      "Idemo bez obzira na vreme."
+      "Pokisli smo, ali ipak smo stigli do vrha.",
+      "Kosa mi je mokra."
      ]
     },
     {

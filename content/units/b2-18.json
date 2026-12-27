@@ -446,68 +446,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why is Una angry?",
-     "optionsLang": "en",
+     "question": "*Zašto se Una ljuti?*",
+     "optionsLang": "sr",
      "options": [
-      "Alberto was late for dinner",
-      "Alberto joked about her singing",
-      "Alberto forgot her birthday"
+      "Pričao je kako ona peva",
+      "Zakasnio je na večeru",
+      "Zaboravio joj je rođendan"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Una: *Zašto? Zato što si svima pričao kako pevam pod tušem?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How does Alberto apologise?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto priznaje?*",
+     "optionsLang": "sr",
      "options": [
-      "He admits he went too far",
-      "He says nothing",
-      "He says she's too sensitive"
+      "Da ne voli njen glas",
+      "Da je preterao",
+      "Da se samo šalio sa Markom"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *U pravu si. Preterao sam.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Una want?",
-     "optionsLang": "en",
+     "question": "*Šta Una traži?*",
+     "optionsLang": "sr",
      "options": [
-      "A new shower and a lock",
-      "A song, sung in front of everybody",
-      "A week of dishes and flowers"
+      "Pesmu i ručak",
+      "Nov tuš",
+      "Sudove i cveće"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Una: *Pa… pereš sudove nedelju dana. I hoću cveće.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Povredio si me.",
-     "translation": "You hurt me.",
-     "options": [
-      "Mojim kolima!",
-      "Izvini, nisi tako mislio.",
-      "Izvini, nisam tako mislio."
+     "type": "fill",
+     "text": "Izvini, ___ tako mislio.",
+     "translation": "Sorry, I didn't mean it like that.",
+     "accepted": [
+      "nisam"
      ],
-     "correct": 2
+     "options": [
+      "nisam",
+      "nisi"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kasnim, izvini, brate!",
-     "translation": "I'm late, sorry, mate!",
-     "options": [
-      "Nije strašno.",
-      "Nije se brini.",
-      "Mog brata, Luke."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Nije strašno.",
+     "translation": "It's no big deal.",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -595,8 +592,8 @@
      "translation": "He never admits a mistake.",
      "answer": "pick",
      "options": [
-      "Nisam tako mislio.",
-      "Imaš lep glas.",
+      "Oprosti mi, molim te.",
+      "Čujem tvoj glas svuda.",
       "On nikad ne priznaje grešku."
      ]
     },
@@ -620,7 +617,7 @@
       "I know I offended you."
      ],
      "distractors": [
-      "mean",
+      "and",
       "say"
      ]
     },
@@ -724,9 +721,9 @@
      "translation": "No excuses: it's my fault.",
      "answer": "pick",
      "options": [
-      "Nisam bio u pravu.",
-      "Bez izgovora: ja sam kriv.",
-      "Preterao sam."
+      "On nikad ne priznaje grešku.",
+      "Opraštam ti, ali ovo je poslednji put.",
+      "Bez izgovora: ja sam kriv."
      ]
     },
     {
@@ -749,7 +746,7 @@
       "I threw away your newspaper by mistake."
      ],
      "distractors": [
-      "in",
+      "angry",
       "we"
      ]
     },
@@ -853,9 +850,9 @@
      "translation": "Excuse me, I'm really sorry.",
      "answer": "pick",
      "options": [
-      "Čujem tvoj glas svuda.",
-      "Hajde da se pomirimo.",
-      "Izvinite, stvarno mi je žao."
+      "Una više voli lale.",
+      "Izvinite, stvarno mi je žao.",
+      "Pevao je tihim glasom."
      ]
     },
     {
@@ -982,8 +979,8 @@
      "translation": "It's all right, don't worry.",
      "answer": "pick",
      "options": [
-      "Imaš lep glas.",
-      "Oprosti mi.",
+      "Zašto se ljutiš?",
+      "Ruža ispred kuće je bela.",
       "Sve je u redu, ne brini."
      ]
     },
@@ -1008,7 +1005,7 @@
      ],
      "distractors": [
       "up",
-      "excuse"
+      "me"
      ]
     },
     {
@@ -1109,9 +1106,9 @@
      "translation": "I want to make up for it, tell me how.",
      "answer": "pick",
      "options": [
-      "Preterao sam.",
-      "Pomirili su se posle pet minuta.",
-      "Hoću da se iskupim, reci mi kako."
+      "Hoću da se iskupim, reci mi kako.",
+      "Bacio sam tvoje novine greškom.",
+      "Ruža ispred kuće je bela."
      ]
     },
     {
@@ -1238,9 +1235,9 @@
      "translation": "Come on, give me a hug.",
      "answer": "pick",
      "options": [
-      "Hajde da se pomirimo.",
-      "Daj, zagrli me.",
-      "Una je malo preterala."
+      "Una mu je oprostila posle dva dana.",
+      "Jedna ruža je dosta.",
+      "Daj, zagrli me."
      ]
     },
     {
@@ -1343,9 +1340,9 @@
      "translation": "The rose in front of the house is white.",
      "answer": "pick",
      "options": [
+      "Sedeli smo u tišini.",
       "Ruža ispred kuće je bela.",
-      "Imaš lep glas.",
-      "Nisam tako mislio."
+      "Kakva tišina!"
      ]
     },
     {
@@ -1364,9 +1361,9 @@
      "translation": "The roses are from our garden.",
      "answer": "pick",
      "options": [
-      "Marko je pravi pametnjaković.",
+      "Zagrli babu za mene.",
       "Ruže su iz naše bašte.",
-      "Povredila sam ruku."
+      "Kupi cveće za Lidiju."
      ]
     },
     {
@@ -1385,9 +1382,9 @@
      "translation": "Don't be a smart alec!",
      "answer": "pick",
      "options": [
-      "Opraštam ti.",
-      "Dosta izgovora!",
-      "Ne budi pametnjaković!"
+      "Moraš se nekako iskupiti!",
+      "Ne budi pametnjaković!",
+      "Hoću da se iskupim, reci mi kako."
      ]
     },
     {
@@ -1406,9 +1403,9 @@
      "translation": "I've hurt my hand.",
      "answer": "pick",
      "options": [
-      "Uvredio si babu!",
-      "Povredila sam ruku.",
-      "Kupi cveće za Lidiju."
+      "Opraštam ti, ali ovo je poslednji put.",
+      "Kakva tišina!",
+      "Povredila sam ruku."
      ]
     },
     {
@@ -1427,9 +1424,9 @@
      "translation": "Why are you angry?",
      "answer": "pick",
      "options": [
-      "Hajde da se pomirimo.",
-      "Zašto se ljutiš?",
-      "Pevao je tihim glasom."
+      "On nikad ne priznaje grešku.",
+      "Kako da se iskupim?",
+      "Zašto se ljutiš?"
      ]
     },
     {
@@ -1456,9 +1453,9 @@
      "translation": "Dad never admits he's lost.",
      "answer": "pick",
      "options": [
-      "Nisam bio u pravu.",
+      "Jedna ruža je dosta.",
       "Tata nikad ne priznaje da se izgubio.",
-      "Žao mi je što sam te povredio."
+      "Preterao sam, priznajem."
      ]
     },
     {
@@ -1492,8 +1489,8 @@
      "answer": "pick",
      "options": [
       "Tara je uvređena i ne odgovara.",
-      "Hajde da se pomirimo.",
-      "Nisam tako mislio."
+      "Una je malo preterala.",
+      "Hajde da se pomirimo."
      ]
     },
     {
@@ -1512,9 +1509,9 @@
      "translation": "See you next year!",
      "answer": "pick",
      "options": [
-      "Preterao sam.",
-      "Zagrlio sam je i sve je prošlo.",
-      "Vidimo se dogodine!"
+      "Dobro, idemo dalje.",
+      "Vidimo se dogodine!",
+      "Zagrli babu za mene."
      ]
     },
     {
@@ -1533,8 +1530,8 @@
      "translation": "Not in front of the children!",
      "answer": "pick",
      "options": [
-      "Vidimo se dogodine!",
-      "Opraštam ti, ali ovo je poslednji put.",
+      "Tata nikad ne priznaje da se izgubio.",
+      "Kupi cveće za Lidiju.",
       "Nemoj pred decom!"
      ]
     },
@@ -1554,9 +1551,9 @@
      "translation": "He sang in a quiet voice.",
      "answer": "pick",
      "options": [
+      "Bacio sam tvoje novine greškom.",
       "Pevao je tihim glasom.",
-      "Nisam bio u pravu.",
-      "Bacio sam tvoje novine greškom."
+      "Una više voli lale."
      ]
     }
    ]
@@ -1584,7 +1581,7 @@
      "answer": "pick",
      "options": [
       "Ti uvek imaš deset izgovora.",
-      "Reci joj to tihim glasom.",
+      "Tara je uvređena i ne odgovara.",
       "Žao mi je što sam te povredio."
      ]
     },
@@ -1604,9 +1601,9 @@
      "translation": "Una likes red shoes.",
      "answer": "pick",
      "options": [
-      "Preterao sam.",
-      "Una voli crvene cipele.",
-      "Gde su moje crvene patike?"
+      "Čujem tvoj glas svuda.",
+      "Bacio sam tvoje novine greškom.",
+      "Una voli crvene cipele."
      ]
     },
     {
@@ -1625,9 +1622,9 @@
      "translation": "Forgive me, I didn't mean it like that.",
      "answer": "pick",
      "options": [
+      "Una više voli lale.",
       "Oprosti, nisam tako mislila.",
-      "Hajde da se pomirimo.",
-      "Bez izgovora: ja sam kriv."
+      "Čujem tvoj glas svuda."
      ]
     }
    ]
@@ -1667,7 +1664,7 @@
       "How embarrassing!"
      ],
      "distractors": [
-      "voice",
+      "in",
       "more"
      ]
     },
@@ -1792,8 +1789,8 @@
       "He's in a conciliatory mood today."
      ],
      "distractors": [
-      "threw",
-      "excuse"
+      "my",
+      "me"
      ]
     },
     {
@@ -1939,9 +1936,9 @@
      "translation": "I hear your voice everywhere.",
      "answer": "pick",
      "options": [
-      "Povredila sam ruku.",
       "Čujem tvoj glas svuda.",
-      "Sedeli smo u tišini."
+      "Izvini što sam te osramotio.",
+      "Povredila sam ruku."
      ]
     },
     {
@@ -1960,9 +1957,9 @@
      "translation": "Quiet, please!",
      "answer": "pick",
      "options": [
-      "Marko je pravi pametnjaković.",
-      "Tišina, molim!",
-      "Ne mogu to da kažem pred Lidijom."
+      "Nije strašno.",
+      "Izvinite, stvarno mi je žao.",
+      "Tišina, molim!"
      ]
     },
     {
@@ -1982,8 +1979,8 @@
      "answer": "pick",
      "options": [
       "Radim najbolje u tišini.",
-      "Preterao sam.",
-      "Ruže su iz naše bašte."
+      "Ruža ispred kuće je bela.",
+      "Preterao sam, priznajem."
      ]
     },
     {
@@ -2002,9 +1999,9 @@
      "translation": "Red tulips are the most beautiful.",
      "answer": "pick",
      "options": [
-      "Cveće pomaže, ali sudovi pomažu više.",
-      "Crvene lale su najlepše.",
-      "Dogodine idemo u Italiju."
+      "Jedna ruža je dosta.",
+      "Hajde da se pomirimo.",
+      "Crvene lale su najlepše."
      ]
     },
     {

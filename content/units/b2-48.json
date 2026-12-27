@@ -542,68 +542,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the tourist looking for?",
-     "optionsLang": "en",
+     "question": "*Šta traži početnik?*",
+     "optionsLang": "sr",
      "options": [
-      "The fortress",
-      "The station",
-      "A restaurant"
+      "Tvrđavu",
+      "Muzej",
+      "Restoran"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Turista: *Izvinite… gde je… kako se kaže… tvrđava?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why did both of them come to Serbia?",
-     "optionsLang": "en",
+     "question": "*Zašto su obojica došla u Srbiju?*",
+     "optionsLang": "sr",
      "options": [
-      "Because of a job",
-      "Because of a girl",
-      "Because of studies"
+      "Zbog fakulteta",
+      "Zbog devojke",
+      "Zbog posla"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Italijan. Došao sam zbog jedne devojke.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What should the tourist never ask about?",
-     "optionsLang": "en",
+     "question": "*Za šta početnik ne treba da pita?*",
+     "optionsLang": "sr",
      "options": [
-      "The derby",
-      "The sarma",
-      "The weather"
+      "Za vreme",
+      "Za derbi",
+      "Za sarmu"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Jedite sve. Recite da je sarma odlična. I nikad ne pitajte za derbi.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "turista",
-     "line": "Vi ste iz Beograda?",
-     "translation": "Are you from Belgrade?",
-     "options": [
-      "Mala kuća pored mora, i ti.",
-      "Ne, ali tu sam kod kuće.",
-      "Ne, ali tu sam kod kuću."
+     "type": "fill",
+     "text": "Ne, ali tu sam kod ___.",
+     "translation": "No, but I'm at home here.",
+     "accepted": [
+      "kuće"
      ],
-     "correct": 1
+     "options": [
+      "kuću",
+      "kuće"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "turista",
-     "line": "Pravim mnogo grešaka…",
+     "type": "listen",
+     "text": "Pravim mnogo grešaka…",
      "translation": "I make lots of mistakes…",
-     "options": [
-      "Svaka početak je teška!",
-      "Mala kuća pored mora, i ti.",
-      "Svaki početak je težak!"
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -1853,8 +1850,8 @@
      "answer": "pick",
      "options": [
       "Kako se snalaziš na novom poslu?",
-      "Pas me tužno gleda.",
-      "Snalaziš se bolje od mene!"
+      "Ćaskanje sa Vesnom traje dva sata.",
+      "Kako se zove onaj glumac? Na vrh jezika mi je!"
      ]
     },
     {
@@ -1873,9 +1870,9 @@
      "translation": "You've only got two mistakes!",
      "answer": "pick",
      "options": [
-      "Duda ponosno priča o Tari.",
       "Imaš samo dve greške!",
-      "To je moja greška, izvini."
+      "Sedimo u krugu oko vatre.",
+      "Svi sede u krugu, a Duda priča."
      ]
     },
     {
@@ -1894,9 +1891,9 @@
      "translation": "Speaking of which, who's paying?",
      "answer": "pick",
      "options": [
-      "Kako se zove onaj glumac? Na vrh jezika mi je!",
       "Kad smo već kod toga, ko plaća?",
-      "Znao sam tri reči: zdravo, hvala i pivo."
+      "Danas za ovim stolom sede dve porodice.",
+      "Pas me tužno gleda."
      ]
     },
     {
@@ -1915,9 +1912,9 @@
      "translation": "To cut a long story short, everything's fine.",
      "answer": "pick",
      "options": [
-      "Hteli su da se upoznaju godinama.",
-      "Jesi li čuo vesti?",
-      "Da ne dužim, sve je dobro."
+      "Da ne dužim, sve je dobro.",
+      "Nego, reci mi, kad dolaziš?",
+      "Kako bih rekao… malo smo u minusu."
      ]
     },
     {
@@ -1936,9 +1933,9 @@
      "translation": "What's that actor called? It's on the tip of my tongue!",
      "answer": "pick",
      "options": [
-      "Da ne dužim, sve je dobro.",
       "Jedna mala greška, ništa strašno.",
-      "Kako se zove onaj glumac? Na vrh jezika mi je!"
+      "Kako se zove onaj glumac? Na vrh jezika mi je!",
+      "Na vrh jezika mi je, samo malo…"
      ]
     },
     {
@@ -1965,9 +1962,9 @@
      "translation": "Let the children get to know each other.",
      "answer": "pick",
      "options": [
-      "Una prevodi pesme na italijanski.",
-      "Jesi li čuo vesti?",
-      "Neka se deca upoznaju."
+      "Kako bih rekao… pita je malo suva.",
+      "Neka se deca upoznaju.",
+      "Ha! Rekla sam ti!"
      ]
     },
     {
@@ -1986,9 +1983,9 @@
      "translation": "A chat with Vesna lasts two hours.",
      "answer": "pick",
      "options": [
-      "Sa vrha planine se vidi more!",
-      "Tužno je bez gostiju.",
-      "Ćaskanje sa Vesnom traje dva sata."
+      "Ćaskanje sa Vesnom traje dva sata.",
+      "Prevodim knjigu za decu.",
+      "Jesi li čuo vesti?"
      ]
     },
     {
@@ -2007,9 +2004,9 @@
      "translation": "He's excellent company to talk to.",
      "answer": "pick",
      "options": [
+      "Da ne dužim: posao je naš!",
       "On je odličan sagovornik.",
-      "Svi sede u krugu, a Duda priča.",
-      "Trčim jedan krug oko parka."
+      "Znao sam tri reči: zdravo, hvala i pivo."
      ]
     },
     {
@@ -2028,9 +2025,9 @@
      "translation": "Every beginning is hard, then it gets easier.",
      "answer": "pick",
      "options": [
-      "Nenad ponosno nosi dres.",
-      "Ispravi me ako grešim.",
-      "Svaki početak je težak, posle je lakše."
+      "Svaki početak je težak, posle je lakše.",
+      "Kako se snalaziš na novom poslu?",
+      "Nego, reci mi, kako su tvoji?"
      ]
     },
     {
@@ -2049,9 +2046,9 @@
      "translation": "All in all, we're fine.",
      "answer": "pick",
      "options": [
-      "Ispravi me ako grešim, ali to nije istina.",
-      "Jezik se uči korak po korak.",
-      "Sve u svemu, dobro smo."
+      "Sve u svemu, dobro smo.",
+      "Pismo bez grešaka, bravo!",
+      "Svi sede u krugu, a Duda priča."
      ]
     },
     {
@@ -2078,9 +2075,9 @@
      "translation": "That's my mistake, sorry.",
      "answer": "pick",
      "options": [
-      "Nego, reci mi, kako su tvoji?",
-      "Snalazim se.",
-      "To je moja greška, izvini."
+      "Volim ćaskanje uz kafu.",
+      "To je moja greška, izvini.",
+      "Kako se zove onaj glumac? Na vrh jezika mi je!"
      ]
     },
     {
@@ -2108,8 +2105,8 @@
      "answer": "pick",
      "options": [
       "Da ne dužim: posao je naš!",
-      "Snalazim se.",
-      "Ha, video sam te!"
+      "Ha, video sam te!",
+      "Una prevodi pesme na italijanski."
      ]
     },
     {
@@ -2128,9 +2125,9 @@
      "translation": "Nenad proudly wears the shirt.",
      "answer": "pick",
      "options": [
-      "Korak po korak.",
-      "Kako se zove onaj glumac? Na vrh jezika mi je!",
-      "Nenad ponosno nosi dres."
+      "Nenad ponosno nosi dres.",
+      "Dobar sagovornik više sluša nego što priča.",
+      "Ispravi me ako grešim, ali to nije istina."
      ]
     },
     {
@@ -2149,8 +2146,8 @@
      "translation": "It's sad without guests.",
      "answer": "pick",
      "options": [
-      "Šta da radim sa ovim stolom?",
-      "To je moja greška, izvini.",
+      "Pravio sam milion grešaka, a vi ste me učili dalje.",
+      "Ha! Rekla sam ti!",
       "Tužno je bez gostiju."
      ]
     },
@@ -2207,8 +2204,8 @@
       "What's your mother tongue?"
      ],
      "distractors": [
-      "pie's",
-      "new"
+      "lap",
+      "do"
      ]
     },
     {
@@ -2234,8 +2231,8 @@
       "You express yourself well."
      ],
      "distractors": [
-      "moment",
-      "charger"
+      "vesna",
+      "tell"
      ]
     },
     {
@@ -2261,8 +2258,8 @@
       "We communicate without any problem."
      ],
      "distractors": [
-      "what's",
-      "language"
+      "my",
+      "if"
      ]
     },
     {
@@ -2362,8 +2359,8 @@
       "How does this verb change?"
      ],
      "distractors": [
-      "songs",
-      "love"
+      "tired",
+      "than"
      ]
     },
     {
@@ -2389,8 +2386,8 @@
       "The adjective goes before the noun."
      ],
      "distractors": [
-      "vesna",
-      "guests"
+      "fine",
+      "table"
      ]
     },
     {
@@ -2416,8 +2413,8 @@
       "Serbian spelling is easy."
      ],
      "distractors": [
-      "city",
-      "i've"
+      "today",
+      "little"
      ]
     },
     {
@@ -2517,8 +2514,8 @@
       "Communication is the most important thing."
      ],
      "distractors": [
-      "at",
-      "other"
+      "better",
+      "family"
      ]
     },
     {
@@ -2544,8 +2541,8 @@
       "There was a bit of a misunderstanding."
      ],
      "distractors": [
-      "you've",
-      "without"
+      "girl",
+      "knew"
      ]
     },
     {
@@ -2571,8 +2568,8 @@
       "It's not farewell, it's goodbye!"
      ],
      "distractors": [
-      "hour",
-      "came"
+      "hello",
+      "everything"
      ]
     },
     {
@@ -2761,8 +2758,8 @@
      "answer": "pick",
      "options": [
       "Treba nam prevodilac za italijanski.",
-      "Kako bih rekao… pita je malo suva.",
-      "Živeli!"
+      "Sedimo u krugu oko vatre.",
+      "Kako se snalaziš na novom poslu?"
      ]
     },
     {
@@ -2781,9 +2778,9 @@
      "translation": "Una translates songs into Italian.",
      "answer": "pick",
      "options": [
+      "Znao sam tri reči: zdravo, hvala i pivo.",
       "Una prevodi pesme na italijanski.",
-      "Došao sam u Srbiju zbog jedne devojke.",
-      "To je moja greška, izvini."
+      "Svi sede u krugu, a Duda priča."
      ]
     },
     {
@@ -2802,8 +2799,8 @@
      "translation": "I'm translating a children's book.",
      "answer": "pick",
      "options": [
-      "Da ne dužim, sve je dobro.",
       "Prevodim knjigu za decu.",
+      "Pravim greške, ali se trudim.",
       "Da ne dužim: posao je naš!"
      ]
     },
@@ -2823,8 +2820,8 @@
      "translation": "I can't find my way around in this city.",
      "answer": "pick",
      "options": [
-      "Sve u svemu, bila je dobra godina.",
-      "Ha, video sam te!",
+      "Treba nam prevodilac za italijanski.",
+      "Na vrh jezika mi je, samo malo…",
       "Ne snalazim se u ovom gradu."
      ]
     },
@@ -2944,108 +2941,107 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Where does the story take place?",
-    "optionsLang": "en",
+    "question": "*Zašto baba kaže \"Stojim dobro, a ti sedi\"?*",
+    "optionsLang": "sr",
     "options": [
-     "In Duda's yard",
-     "At the seaside in Italy",
-     "In Alberto's flat"
+     "Luka je umoran",
+     "Nema više stolica",
+     "Luka je pogrešio jednu reč"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Luka: *Baba, ja pričam srpski! \"Kako stojiš?\"*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What do Lidija and Alberto's mother both want?",
-    "optionsLang": "en",
+    "question": "*Šta Lidija hoće da zna?*",
+    "optionsLang": "sr",
     "options": [
-     "Each other's recipes",
-     "To go home early",
-     "A bigger kitchen"
+     "Kako se pravi sarma",
+     "Kad idu kući",
+     "Kako se pravi testenina"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Lidija: *Alberto, pitaj mamu kako pravi testeninu. Tiho, to je tajna!*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What are Nenad and Alberto's father talking about?",
-    "optionsLang": "en",
+    "question": "*O čemu priča Albertov tata?*",
+    "optionsLang": "sr",
     "options": [
-     "The same football match, and they're arguing",
-     "Different things, and they don't mind",
-     "Politics, and Una has to translate it all"
+     "O Italiji",
+     "O Zvezdi",
+     "O poslu"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Alberto: *Nenade, on priča o Italiji, a ti o Zvezdi.*"
    },
    {
     "id": "e5",
     "reviewed": true,
     "type": "choice",
-    "question": "Which three words did Alberto know at the beginning?",
-    "optionsLang": "en",
+    "question": "*Koje je tri reči Alberto znao na početku?*",
+    "optionsLang": "sr",
     "options": [
-     "Hello, thank you and beer",
-     "Yes, no and please",
-     "Hello, love and coffee"
+     "Zdravo, ljubav i kafa",
+     "Da, ne i molim",
+     "Zdravo, hvala i pivo"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Alberto: *Znao sam tri reči: zdravo, hvala i pivo.*"
    },
    {
     "id": "e6",
     "reviewed": true,
     "type": "choice",
-    "question": "What does everybody at the table understand?",
-    "optionsLang": "en",
+    "question": "*Šta svi za stolom razumeju?*",
+    "optionsLang": "sr",
     "options": [
-     "\"Excuse me, please\"",
-     "\"Good night, everybody\"",
-     "\"Is there any more?\""
+     "\"Laku noć svima!\"",
+     "\"Izvinite, molim vas.\"",
+     "\"Ima još?\""
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Alberto: *Ovaj koji svi razumeju, baba. \"Ima još?\"*"
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "duda",
-    "line": "Je l' ti mama gladna?",
-    "translation": "Is your mum hungry?",
-    "options": [
-     "Mama pita kako se pravi sarma. I to je tajna.",
-     "Kaže da nije, ali daj joj još.",
-     "Kažeš da nije, ali daj joj još."
+    "type": "fill",
+    "text": "___ da nije, ali daj joj još.",
+    "translation": "She says she isn't, but give her more.",
+    "accepted": [
+     "Kaže"
     ],
-    "correct": 1
+    "options": [
+     "Kažeš",
+     "Kaže"
+    ]
    },
    {
     "id": "e8",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "lidija",
-    "line": "Kako da kažem tvojoj mami hvala?",
-    "translation": "How do I say thank you to your mum?",
-    "options": [
-     "Samo je zagrli, razumeće.",
-     "Samo ga zagrli, razumeju.",
-     "Nenade, on priča o Italiji, a ti o Zvezdi."
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "Just hug her, she'll understand.",
+    "accepted": [
+     "Samo je zagrli, razumeće."
     ],
-    "correct": 0
+    "distractors": [
+     "smejala",
+     "princeze"
+    ]
    },
    {
     "id": "e9",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "marko",
-    "line": "Govor je bio dobar, kume!",
-    "translation": "The speech was good, kum!",
-    "options": [
-     "Pa šta? Obojica smo tužni!",
-     "Hvala! Imao sam dobre učitelje.",
-     "Hvala! Imao sam dobri učitelji."
-    ],
-    "correct": 1
+    "type": "listen",
+    "text": "Hvala! Imao sam dobre učitelje.",
+    "translation": "Thank you! I had good teachers.",
+    "answer": "type"
    },
    {
     "id": "e10",
@@ -3172,8 +3168,8 @@
     "translation": "Today two families are sitting at this table.",
     "answer": "pick",
     "options": [
-     "Pravio sam milion grešaka, a vi ste me učili dalje.",
-     "Kako se snalaziš na novom poslu?",
+     "Došao sam u Srbiju zbog jedne devojke.",
+     "Imaš samo dve greške!",
      "Danas za ovim stolom sede dve porodice."
     ]
    },

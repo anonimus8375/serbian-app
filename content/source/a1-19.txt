@@ -97,10 +97,10 @@ konobar: Prijatno! = Enjoy your meal!
 konobar: Da li je sve u redu? = Is everything OK?
 una: Sve je bilo odlično! = Everything was excellent!
 
-qe: What does Una order? -> Soup and fish | Chicken and potatoes | Just a salad
-qe: What does the waiter say when he brings the food? -> Prijatno! | Izvolite jelovnik. | Hleb?
-say konobar: Izvolite jelovnik. = Here's the menu. -> Hvala. Šta preporučujete? | Sve je bilo odlično. | Prijatno!
-say konobar: A Vi? = And you? -> Ja ću piletinu. | Ja ću piletina. | Jedem piletina.
+qs: Šta hoće Una? -> Čorbu i ribu | Piletinu sa krompirom | Samo salatu @4
+q: What does the waiter say when he brings the food? -> Prijatno! | Izvolite jelovnik. | Hleb?
+s tiles: Hvala. Šta preporučujete? = Thanks. What do you recommend?
+fill: Ja ću ___. = I'll have the chicken. -> piletinu | piletina
 q: “Enjoy your meal!”: -> Prijatno! | Izvolite! | Živeli!
 match: jelovnik = menu; supa = soup; riba = fish; meso = meat; hleb = bread
 
@@ -168,6 +168,7 @@ s tiles-en: Pomfrit ili pirinač? = Chips or rice?
 s listen: Ja ću krompir, ne pomfrit. = I'll have potatoes, not chips.
 s type-en: Preporučujem pirinač. = I recommend the rice
 match: šta preporučujete = what do you recommend?; preporučujem = I recommend; krompir = potatoes; pomfrit = chips; pirinač = rice
+s tiles-en: Šta preporučuješ, ribu ili meso? = What do you recommend, fish or meat?
 
 ## lesson Is everything OK? [parts]
 s tiles: Da li je sve u redu? = Is everything OK?
@@ -179,6 +180,7 @@ s tiles-en: Riba je odlična. = The fish is excellent.
 s listen: Dezert? Ne, hvala, sit sam. = Dessert? No thanks, I'm full.
 s type-en: Hleb je dobar. = The bread is good
 match: sve je bilo odlično = everything was excellent; prijatno = enjoy your meal; sit sam = I'm full; odlična = excellent (f)
+s listen: Ne jedem svinjetinu. = I don't eat pork.
 
 ## lesson Your turn: dinner at the kafana [your-turn]
 roleplay: Your turn: order dinner
@@ -203,7 +205,7 @@ roleplay: Your turn: order dinner
 + Odlično, hvala! -> end
 - Izvolite jelovnik. :: That's the waiter's line. Tell him it was great!
 
-say una: Jedeš li meso? = Do you eat meat? -> Jedem. | Jede. | Jedeš.
+s listen: Jedeš li meso? = Do you eat meat?
 s type: Ja ću ribu sa pirinčem. = I'll have fish with rice.
 s tiles: Može hleb, molim? = Can I have some bread, please?
 s listen: Glavno jelo i dezert. = Main course and dessert.
@@ -219,10 +221,10 @@ s type-en: Sit sam, hvala. = I'm full, thanks
 s pick: Živeli! = Cheers!
 s listen: Salata je odlična. = The salad is excellent.
 s tiles-en: Krompir je dobar. = The potatoes are good.
-say marko: Živeli! = Cheers! -> Živeli, Marko! | Prijatno! | Sit sam.
+s listen: Živeli, Marko! = Cheers, Marko!
 s tiles: Ja ću ribu sa pirinčem. = I'll have fish with rice.
 s listen: Šta preporučuješ, Una? = What do you recommend, Una?
-say una: Šta preporučuješ? = What do you recommend? -> Ribu. | Preporučuješ. | Sit sam.
+s tiles-en: Dobro veče! Izvolite jelovnik. = Good evening! Here's the menu.
 s pick: Svinjetina je dobra. = The pork is good.
 s listen: Luk? Ne, hvala. = Onion? No, thanks.
 s type-en: Šta ćeš da jedeš, Marko? = What are you going to eat, Marko?

@@ -89,8 +89,8 @@ una: Nije na stolu! = It's not on the table!
 you: Onda na krevetu? = On the bed then?
 una: Evo ga! Upali svetlo, molim te. = Here it is! Turn on the light, please.
 
-qe: Where is the remote in the end? -> On the bed | On the table | In the fridge
-say una: Gde je daljinski? = Where's the remote? -> Na stolu. | Na sto. | Sto je.
+qs: Gde je daljinski? -> Na krevetu | Na stolu | U ormaru @4
+s listen: Na stolu. = On the table.
 q: “Turn off the TV”: -> Ugasi televizor. | Upali televizor. | Otvori televizor.
 s pick: Evo ga! Upali svetlo, molim te. = Here it is! Turn on the light, please.
 match: krevet = bed; daljinski = remote control; na krevetu = on the bed; evo ga = here it is; svetlo = light
@@ -103,8 +103,8 @@ you: Ja ću! A ti kuvaš sutra. = I will! And you're cooking tomorrow.
 una: Dogovoreno. Gde su ključevi? = Deal. Where are the keys?
 you: U ormaru, kao uvek. = In the wardrobe, as always.
 
-qe: Who's doing the dishes tonight? -> Alberto | Una | Nobody
-say una: Ko pere sudove? = Who's doing the dishes? -> Ja ću! | Ja pere. | Pere ja.
+qs: Ko pere sudove večeras? -> Alberto | Una | Ana @3
+s listen: Ja ću! = I'll do it!
 s pick: Važi. A ti zatvori prozor, hladno je. = OK. And you close the window, it's cold.
 s tiles-en: Ko pere sudove večeras? = Who's doing the dishes tonight?
 match: prozor = window; ključ = key; sto = table; vrata = door; zatvori = close!
@@ -202,7 +202,7 @@ roleplay: Your turn: an evening at home
 + Ja perem, ti kuvaš sutra. -> end
 - Ko pere sudove? :: Answer her: *Ja ću!*
 
-say una: Hladno je! = It's cold! -> Zatvori prozor! | Otvori prozor! | Prozor je.
+s listen: Zatvori prozor! = Close the window!
 s listen: Vruće je, otvori prozor. = It's hot, open the window.
 s pick: Mračno je, upali svetlo. = It's dark, turn on the light.
 s tiles: Kao uvek, ključevi su u ormaru. = As always, the keys are in the wardrobe.

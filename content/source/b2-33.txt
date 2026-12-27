@@ -123,7 +123,7 @@ you: Čuvši? Zašto ne kaže "kad je čuo"? = "Čuvši"? Why doesn't it say "wh
 una: Zato što su to vesti! "Pobegavši iz podruma, lopov je izgubio jednu patiku." = Because it's the news! "Having fled the cellar, the thief lost a trainer."
 you: Jadan čovek. = Poor man.
 
-qe: What was stolen? -> Forty jars of ajvar | A lorry full of peppers | Forty silver spoons
+qs: Šta je lopov uzeo? -> Četrdeset tegli ajvara | Četrdeset patika | Jednu patiku @1
 s tiles-en: Vlasnik je zvao policiju. = The owner called the police.
 s tiles: Četrdeset tegli ajvara! = Forty jars of ajvar!
 s pick: Jadan čovek. = Poor man.
@@ -137,10 +137,10 @@ una: "Osumnjičeni je sedeo u parku, gledajući zvezde. U ruci je imao kašiku."
 you: Razumem ga potpuno. Dobar je to ajvar. = I understand him completely. It's good ajvar.
 una: Čekaj… kako znaš da je dobar? = Wait… how do you know it's good?
 
-qe: How did the police find the thief? -> He'd lost a trainer | A neighbour saw him | He went back
-qe: What did he have in his hand? -> A spoon | A trainer | A phone
-say una: Gde si sreo Marka? = Where did you run into Marko? -> Idući kući, ispred banke. | Idući kući, ispred banku. | Zahvaljujući Ani, zna sve!
-say jelena: Kako si našao stan tako brzo? = How did you find a flat so quickly? -> Zahvaljujući Ani, zna sve! | Zahvaljujući Ana, zna sve! | Do kraja dana.
+qs: Zahvaljujući čemu je policija uhapsila lopova? -> Zahvaljujući patici | Zahvaljujući komšiji @1
+qs: Šta je osumnjičeni imao u ruci? -> Kašiku | Patiku | Telefon @3
+fill: Idući kući, ispred ___. = On the way home, in front of the bank. -> banke | banku
+fill: Zahvaljujući ___, zna sve! = Thanks to Ana, she knows everything! -> Ani | Ana
 fill: ___ kući, sreo sam Marka. = On my way home, I ran into Marko. -> Idući | Idu | Ide
 grammar: adverb-ci
 match: kašika = spoon; osumnjičeni = suspect; zatvor = prison; zahvaljujući = thanks to; uhapsila = arrested (she)

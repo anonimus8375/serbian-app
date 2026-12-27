@@ -28,6 +28,10 @@ nema veze = never mind, no worries
 vidimo se tamo = see you there
 ok = OK
 
+## forms
+igraju ~ igrati = (they) play
+piju ~ piti = (they) drink
+
 ## english
 message = poruka
 text = poruka
@@ -71,10 +75,10 @@ una: Nema veze. Javi se. = No worries. Let me know.
 marko: Ćao! Zovi me kad možeš. = Hi! Call me when you can.
 you: Ok, zovem te odmah! = OK, I'll call you right away!
 
-qe: What time is the coffee? -> Six | Ten | Seven
-qe: How late is Alberto? -> Ten minutes | One hour | He's not late
-say una: Gde si? = Where are you? -> Stižem! | Gde si! | Pošalji mi.
-say una: Kafa u šest? = Coffee at six? -> Može! Vidimo se tamo. | Kasnim tamo. | Zovi me.
+qs: U koliko sati je kafa? -> U šest | U deset | U sedam @3
+qs: Koliko kasni Alberto? -> Deset minuta | Šest minuta | Jedan sat @6
+s listen: Gde si? = Where are you?
+s tiles: Može! Vidimo se tamo. = Sure! See you there.
 q: “Call me”: -> Zovi me. | Zovem me. | Zove me.
 match: odmah = right away; nema veze = never mind; poruka = message; poziv = call; vidimo se tamo = see you there
 
@@ -144,7 +148,7 @@ s tiles: Bravo, Marko! = Well done, Marko!
 s listen: Jao, ne! = Oh no!
 s pick: Super, vidimo se! = Great, see you!
 say marko: Imam novi posao! = I have a new job! -> Bravo! Super! | Jao! | Nema veze.
-say una: Nemam telefon. = I don't have my phone. -> Nema veze. | Bravo! | Super!
+s listen: Nema veze. = Never mind.
 s type: Jao, gde je moj mobilni? = Oh no, where's my mobile?
 s tiles-en: Poziv za tebe! = A call for you!
 s listen: Pošalji mi broj, molim te. = Send me the number, please.
@@ -171,7 +175,7 @@ roleplay: Your turn: text with Una
 + Važi, zovem te! -> end
 - Javi se. :: Answer her: *Ok, stižem odmah!*
 
-say marko: Zovi me kad možeš. = Call me when you can. -> Ok, zovem te odmah. | Zovi me. | Zovem me.
+s tiles: Ok, zovem te odmah. = OK, I'll call you right away!
 s type: Pošalji mi poruku kad stižeš. = Send me a message when you're arriving.
 s tiles: Imaš li moj broj? = Do you have my number?
 s listen: Ne, nisam kod kuće. Javi se! = No, I'm not at home. Get in touch!
@@ -203,7 +207,7 @@ you: I ja. Ali Una više voli koncerte. = Me too. But Una prefers concerts.
 marko: Nema veze. Vidimo se u subotu! = No worries. See you on Saturday!
 you: Javi se kad stižeš! = Let me know when you're on your way!
 
-qe: What do they do on Saturday morning? -> Play football | Go to the cinema | Have coffee
-qe: What time is the film? -> 8 | 10 | 6
-qe: What does Una prefer? -> Concerts | Films | Football
-say marko: Fudbal u koliko sati? = Football at what time? -> U deset. | Deset sati je. | Sa deset.
+qs: Šta rade u subotu u deset? -> Igraju fudbal | Idu u bioskop | Piju kafu @4
+qs: U koliko sati je bioskop? -> U osam | U deset | U šest @8
+qs: Šta Una više voli? -> Koncerte | Filmove | Fudbal @10
+s listen: U deset. = At ten.

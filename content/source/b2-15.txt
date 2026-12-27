@@ -116,11 +116,11 @@ you: Ne smej se! Bio je veliki. = Don't laugh! It was a big one.
 una: Dobro. A kornjača? Ne laje i ne ujeda. = All right. What about a tortoise? It doesn't bark and it doesn't bite.
 you: I živi sto godina. To je velika odgovornost! = And it lives a hundred years. That's a big responsibility!
 
-qe: What does Una want? -> A dog | A hamster | A bigger flat
-qe: What's Alberto's first argument? -> They work all day | Dogs are expensive | Una's allergic
-qe: Which animal once bit Alberto? -> A hamster | A dog | A tortoise
-say una: Pas nije skup! = A dog isn't expensive! -> Razumem tvoj stav, ali stan je mali. | Razumem tvoj stav, ali stan je mala. | Čini mi se da je bolje da iznajmljujemo.
-say una: I još nešto hoću da kažem… = And there's something else I want to say… -> Dozvoli da ja prvo završim. | Dozvoli da ja prvo završio. | Na kraju je sve bilo u redu.
+qs: Šta je Una našla? -> Štene | Mačku | Veći stan @1
+qs: Zašto bi pas bio usamljen? -> Ceo dan rade | Stan je mali | Una se boji pasa @4
+qs: Ko je ujeo Alberta kad je bio mali? -> Hrčak | Pas | Kornjača @10
+fill: Razumem tvoj stav, ali stan je ___. = I understand your position, but the flat is small. -> mali | mala
+fill: Dozvoli da ja prvo ___. = Let me finish first. -> završim | završio
 fill: Stvar je u tome ___ nemamo vremena. = The thing is that we don't have time. -> što | da | jer
 grammar: arguing
 match: štene = puppy; mačić = kitten; kornjača = tortoise; hrčak = hamster; papagaj = parrot; zec = rabbit

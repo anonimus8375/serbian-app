@@ -99,10 +99,10 @@ tara: Tata, nije svako za Zvezdu! = Dad, not everyone supports Red Star!
 you: Ja ne navijam ni za koga. Tako je bolje. = I don't support anyone. It's better that way.
 nenad: Bravo, Alberto! = Well done, Alberto!
 
-qe: What does Luka play? -> Basketball | The guitar | Football
-qe: Which team does Nenad support? -> Red Star | Partizan | None
-say tara: Čime se baviš? = What are you into? -> Bavim se sportom. | Bavim sport. | Bavi se sportom.
-say nenad: Za koga navijaš? = Which team do you support? -> Ne navijam ni za koga. | Ne navijam nikoga. | U decembru, za Božić.
+qs: Šta igra Luka? -> Košarku | Fudbal | Tenis @2
+qs: Za koga navija Nenad? -> Za Zvezdu | Za Partizan | Ni za koga @7
+fill: ___ se sportom. = I do sport. -> Bavim | Bavi
+s tiles: Ne navijam ni za koga. = I don't support anyone.
 q: “I'm interested in history”: -> Zanima me istorija. | Zanima mi istorija. | Ja zanima istoriju.
 match: planinarenje = hiking; svako = everyone; sviram = I play (an instrument); gitaru = guitar (as object); fotografija = photography
 
@@ -196,7 +196,7 @@ roleplay: Your turn: talk about hobbies with Tara
 + Za Zvezdu, naravno! -> end
 - Navijam Zvezda. :: *Navijam za Zvezdu*.
 
-say una: Čime se bavi Marko? = What's Marko into? -> Igra fudbal i svira gitaru. | Igra fudbal i igra gitaru. | Bavi Marko.
+s tiles: Igra fudbal i svira gitaru. = He plays football and plays the guitar.
 s type: Bavim se fotografijom. = I do photography.
 s tiles: Zanima me fudbal. = I'm interested in football.
 s listen: Partizan je izgubio. = Partizan lost.

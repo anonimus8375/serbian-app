@@ -85,10 +85,10 @@ prodavacica: Treba li vam kesa? = Do you need a bag?
 you: Ne treba, hvala. To je sve. = No need, thanks. That's all.
 prodavacica: To je petsto dinara. = That's five hundred dinars.
 
-qe: How many eggs does Alberto buy? -> Six | Ten | Five
-qe: Does Alberto take a bag? -> No | Yes | Two bags
-say prodavacica: Treba li vam kesa? = Do you need a bag? -> Ne treba, hvala. | Treba li vam? | Kesa je.
-say prodavacica: Još nešto? = Anything else? -> Ne, hvala. To je sve. | Još nešto. | Izvolite.
+qs: Koliko jaja hoće Alberto? -> Šest | Deset | Pet @6
+qs: Treba li Albertu kesa? -> Ne treba | Treba | Ne zna @8
+s listen: Ne treba, hvala. = No need, thanks.
+s tiles: Ne, hvala. To je sve. = No, thanks. That's all.
 q: “Do you have bread?”: -> Imate li hleb? | Imaš li hleb? | Dajte li hleb?
 match: prodavnica = shop; hleb = bread; jaje = egg; kesa = bag; to je sve = that's all
 
@@ -189,7 +189,7 @@ roleplay: Your turn: buy groceries
 + Može jedna, hvala. -> end
 - Treba li vam kesa? :: She asked you: *Ne treba, hvala*.
 
-say una: Šta treba? Hleb? = What do we need? Bread? -> Hleb, mleko i jaja. | Treba li vam kesa? | Dajte mi.
+s tiles: Hleb, mleko i jaja. = Bread, milk and eggs.
 s type: Dajte mi jabuke i banane. = Give me apples and bananas.
 s tiles: Imate li krastavac? = Do you have cucumbers?
 s listen: Šunka je u prodavnici. = The ham is in the shop.

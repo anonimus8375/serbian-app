@@ -102,6 +102,10 @@
    "en": "you talk (Vi, plural)",
    "vocab": "pricati"
   },
+  "štede": {
+   "en": "(they) save (money)",
+   "vocab": "stedeti"
+  },
   "postići": {
    "en": "to achieve",
    "vocab": "postici"
@@ -373,68 +377,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Alberto study Serbian?",
-     "optionsLang": "en",
+     "question": "*Zašto Alberto uči srpski?*",
+     "optionsLang": "sr",
      "options": [
-      "To talk to Una's parents and understand Duda",
-      "To get a better job at a big Serbian company",
-      "To pass an exam at the university in Belgrade"
+      "Da bi razgovarao sa Uninim roditeljima",
+      "Da bi radio sa Unom",
+      "Da bi našao bolji posao"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Iz dva razloga, baba. Učim da bih razgovarao sa Uninim roditeljima.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How long does he practise every day?",
-     "optionsLang": "en",
+     "question": "*Koliko Alberto vežba svaki dan?*",
+     "optionsLang": "sr",
      "options": [
-      "Never, only on Sundays",
-      "Fifteen minutes",
-      "About an hour"
+      "Petnaest minuta",
+      "Pet minuta",
+      "Oko sat vremena"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Svaki dan vežbam petnaest minuta. Polako napredujem.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Why are Alberto and Una saving?",
-     "optionsLang": "en",
+     "question": "*Za šta Alberto i Una štede?*",
+     "optionsLang": "sr",
      "options": [
-      "For a flat in the centre",
-      "For a trip to Greece",
-      "For a new car"
+      "Za nov auto",
+      "Za stan u centru",
+      "Za put u Grčku"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Una: *I štedimo, baba. Hoćemo da idemo u Grčku leti.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Zašto toliko učiš?",
-     "translation": "Why do you study so much?",
-     "options": [
-      "Svaki dan vežbam malo.",
-      "Da bih razgovarao sa Uninim roditeljima.",
-      "Da sam razgovarao sa Uninim roditeljima."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Da bih razgovarao sa Uninim roditeljima.",
+     "translation": "To talk to Una's parents.",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Kako učiš?",
-     "translation": "How do you study?",
-     "options": [
-      "Svaki dan vežbaš malo.",
-      "Svaki dan vežbam malo.",
-      "Kupio bih kuću na moru."
+     "type": "fill",
+     "text": "Svaki dan ___ malo.",
+     "translation": "I practise a little every day.",
+     "accepted": [
+      "vežbam"
      ],
-     "correct": 1
+     "options": [
+      "vežbam",
+      "vežbaš"
+     ]
     },
     {
      "id": "e7",
@@ -517,9 +518,9 @@
      "translation": "I called to tell you something.",
      "answer": "pick",
      "options": [
-      "Hoću da razgovaram sa Uninim roditeljima bez problema.",
       "Zvao sam te da ti kažem nešto.",
-      "Razgovaram sa mamom svake nedelje."
+      "Potrudiću se.",
+      "Treba nam neko da nam pomogne."
      ]
     },
     {
@@ -558,8 +559,8 @@
       "She sat down to have a coffee."
      ],
      "distractors": [
-      "stay",
-      "quiet"
+      "one",
+      "tara"
      ]
     },
     {
@@ -643,9 +644,9 @@
      "translation": "I speak slowly so that you understand me.",
      "answer": "pick",
      "options": [
-      "Iz dva razloga.",
-      "Razgovarao sam sa Nenadom ceo sat.",
-      "Govorim sporo da bi me razumeo."
+      "Govorim sporo da bi me razumeo.",
+      "Koji je tvoj cilj?",
+      "Jeste li razgovarali sa Tarom?"
      ]
     },
     {
@@ -684,8 +685,8 @@
       "She got up early so as to arrive on time."
      ],
      "distractors": [
-      "here",
-      "know"
+      "that's",
+      "best"
      ]
     },
     {
@@ -769,9 +770,9 @@
      "translation": "I'm slowly making progress.",
      "answer": "pick",
      "options": [
+      "Ti vežbaš više od mene.",
       "Polako napredujem.",
-      "Došao je da nam pomogne.",
-      "Ćuti i slušaj."
+      "Sad sam zdrav."
      ]
     },
     {
@@ -794,8 +795,8 @@
       "I talked with Nenad for a whole hour."
      ],
      "distractors": [
-      "give",
-      "here"
+      "una",
+      "duda"
      ]
     },
     {
@@ -893,9 +894,9 @@
      "translation": "I'll do my best.",
      "answer": "pick",
      "options": [
-      "Jeste li razgovarali sa Tarom?",
       "Potrudiću se.",
-      "Napredak je spor, ali siguran."
+      "Zašto si ustao tako rano?",
+      "Uštedeli smo za stan."
      ]
     },
     {
@@ -918,8 +919,8 @@
       "What's your goal?"
      ],
      "distractors": [
-      "we",
-      "shop"
+      "know",
+      "quiet"
      ]
     },
     {
@@ -1017,9 +1018,9 @@
      "translation": "We've saved up a fair bit of money.",
      "answer": "pick",
      "options": [
-      "Hvala, nema potrebe.",
+      "Imam dobar razlog.",
       "Uštedeli smo dosta para.",
-      "Vežbam svaki dan."
+      "Učim srpski da razgovaram sa Unom."
      ]
     },
     {
@@ -1042,8 +1043,8 @@
       "We're not going to restaurants, we're saving."
      ],
      "distractors": [
-      "down",
-      "sat"
+      "stay",
+      "bit"
      ]
     },
     {
@@ -1141,9 +1142,9 @@
      "translation": "What's the reason?",
      "answer": "pick",
      "options": [
+      "Potrudiću se da dođem.",
       "Koji je razlog?",
-      "Imam dobar razlog.",
-      "Ne idemo u restoran, štedimo."
+      "Polako napredujem."
      ]
     },
     {
@@ -1166,8 +1167,8 @@
       "Why have you come? To see you."
      ],
      "distractors": [
-      "moved",
-      "there's"
+      "something",
+      "get"
      ]
     },
     {
@@ -1241,9 +1242,9 @@
      "translation": "Every day I practise words.",
      "answer": "pick",
      "options": [
-      "Došao je da nam pomogne.",
-      "Potrudiću se da stignem na vreme.",
-      "Svaki dan vežbam reči."
+      "Svaki dan vežbam reči.",
+      "Imam jedan cilj: da razumem sve.",
+      "Učim da bih razumeo."
      ]
     },
     {
@@ -1262,9 +1263,9 @@
      "translation": "I talk to Mum every week.",
      "answer": "pick",
      "options": [
-      "Daću ti broj.",
-      "Uštedeli smo dosta para.",
-      "Razgovaram sa mamom svake nedelje."
+      "Sedim sa Uninim roditeljima.",
+      "Razgovaram sa mamom svake nedelje.",
+      "Zbog toga sam ovde."
      ]
     },
     {
@@ -1284,8 +1285,8 @@
      "answer": "pick",
      "options": [
       "Razgovarao sam sa šefom o tome.",
-      "Moj cilj je da pričam tečno.",
-      "Posle odmora nemamo para."
+      "Potrudiću se da stignem na vreme.",
+      "Posle odmora počinjem da radim više."
      ]
     },
     {
@@ -1304,9 +1305,9 @@
      "translation": "I'm progressing, but slowly.",
      "answer": "pick",
      "options": [
-      "Napredujem, ali polako.",
-      "Razgovaram sa mamom svake nedelje.",
-      "Una je ustala u šest."
+      "Razgovarao sam sa Nenadom ceo sat.",
+      "Ustala je i otišla.",
+      "Napredujem, ali polako."
      ]
     },
     {
@@ -1325,9 +1326,9 @@
      "translation": "After the holiday I'm starting to work more.",
      "answer": "pick",
      "options": [
-      "Posle odmora počinjem da radim više.",
-      "Polako napredujem.",
-      "Potrudiću se, obećavam."
+      "Vežbam svaki dan.",
+      "Štedimo da bismo išli na put.",
+      "Posle odmora počinjem da radim više."
      ]
     },
     {
@@ -1354,9 +1355,9 @@
      "translation": "I'll do my best not to be late.",
      "answer": "pick",
      "options": [
-      "Potrudiću se da ne kasnim.",
-      "Hoću da razgovaram sa Uninim roditeljima bez problema.",
-      "Došao sam da te vidim."
+      "Učim da bih razumeo Dudu.",
+      "Bez problema, dođi kad hoćeš.",
+      "Potrudiću se da ne kasnim."
      ]
     },
     {
@@ -1375,9 +1376,9 @@
      "translation": "I'll give you my number.",
      "answer": "pick",
      "options": [
-      "Daću ti broj.",
-      "Vežbam svaki dan.",
-      "Razgovaram sa mamom svake nedelje."
+      "Potrudiću se da ne kasnim.",
+      "Došao sam da te vidim.",
+      "Daću ti broj."
      ]
     },
     {
@@ -1396,9 +1397,9 @@
      "translation": "She got up and left.",
      "answer": "pick",
      "options": [
+      "To je jednostavan recept.",
       "Ustala je i otišla.",
-      "Potrudiću se da ne kasnim.",
-      "Preselio sam se iz jednog razloga: zbog Une."
+      "Potrudiću se."
      ]
     },
     {
@@ -1417,9 +1418,9 @@
      "translation": "I got up early to study.",
      "answer": "pick",
      "options": [
-      "Sad sam zdrav.",
-      "Ustao sam rano da bih učio.",
-      "Uštedeli smo za stan."
+      "Govorim sporo da bi me razumeo.",
+      "Posle odmora nemamo para.",
+      "Ustao sam rano da bih učio."
      ]
     },
     {
@@ -1438,9 +1439,9 @@
      "translation": "You practise more than me.",
      "answer": "pick",
      "options": [
-      "Imam jedan cilj: da razumem sve.",
-      "Sela je da pije kafu.",
-      "Ti vežbaš više od mene."
+      "Uštedeli smo za stan.",
+      "Ti vežbaš više od mene.",
+      "Učim da bih razumeo."
      ]
     },
     {
@@ -1467,9 +1468,9 @@
      "translation": "We need someone to help us.",
      "answer": "pick",
      "options": [
+      "Štedim za novi telefon.",
       "Treba nam neko da nam pomogne.",
-      "Zašto si došao? Da te vidim.",
-      "Štedim za novi telefon."
+      "Vežbam sa Unom uveče."
      ]
     },
     {
@@ -1488,9 +1489,9 @@
      "translation": "I speak Serbian without any problems.",
      "answer": "pick",
      "options": [
-      "Vidim veliki napredak!",
-      "Iz dva razloga.",
-      "Govorim srpski bez problema."
+      "Imam dobar razlog.",
+      "Govorim srpski bez problema.",
+      "Preselio sam se iz jednog razloga: zbog Une."
      ]
     },
     {
@@ -1509,9 +1510,9 @@
      "translation": "We talked about it.",
      "answer": "pick",
      "options": [
-      "Sela je da pije kafu.",
-      "Razgovarali smo o tome.",
-      "Una je ustala u šest."
+      "Izašao sam da kupim novine.",
+      "Daću ti ključ sutra.",
+      "Razgovarali smo o tome."
      ]
     },
     {
@@ -1530,8 +1531,8 @@
      "translation": "Now I'm healthy.",
      "answer": "pick",
      "options": [
-      "Vidim veliki napredak!",
-      "Govorim srpski bez problema.",
+      "Svaki dan vežbam reči.",
+      "Bez problema, dođi kad hoćeš.",
       "Sad sam zdrav."
      ]
     },
@@ -1552,8 +1553,8 @@
      "answer": "pick",
      "options": [
       "Ćuti, film počinje!",
-      "Napredak je spor, ali siguran.",
-      "Treba nam neko da nam pomogne."
+      "Zbog toga sam ovde.",
+      "Potrudiću se, obećavam."
      ]
     },
     {
@@ -1572,9 +1573,9 @@
      "translation": "It's a simple recipe.",
      "answer": "pick",
      "options": [
-      "Ustala je rano da bi stigla na vreme.",
+      "Razgovarao sam sa šefom o tome.",
       "To je jednostavan recept.",
-      "Dugo smo razgovarali."
+      "Da bih razumeo."
      ]
     },
     {
@@ -1593,9 +1594,9 @@
      "translation": "I spend a lot when I travel.",
      "answer": "pick",
      "options": [
+      "Daću ti ključ sutra.",
       "Mnogo trošim kad putujem.",
-      "Učim srpski da razgovaram sa Unom.",
-      "Došao sam da te vidim."
+      "Treba nam neko da nam pomogne."
      ]
     },
     {
@@ -1604,6 +1605,14 @@
      "type": "listen",
      "text": "Jeste li razgovarali sa Tarom?",
      "translation": "Have you talked to Tara?",
+     "answer": "type"
+    },
+    {
+     "id": "e15",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Zašto si ustao tako rano?",
+     "translation": "Why did you get up so early? (to a man)",
      "answer": "type"
     }
    ]
@@ -1651,7 +1660,7 @@
       "I want to achieve something."
      ],
      "distractors": [
-      "work",
+      "speak",
       "saved"
      ]
     },
@@ -1678,8 +1687,8 @@
       "I study to perfect my Serbian."
      ],
      "distractors": [
-      "me",
-      "that"
+      "trip",
+      "than"
      ]
     },
     {
@@ -1705,8 +1714,8 @@
       "I want to reward you!"
      ],
      "distractors": [
-      "called",
-      "is"
+      "more",
+      "una's"
      ]
     },
     {
@@ -1810,8 +1819,8 @@
       "Thank you for the effort."
      ],
      "distractors": [
-      "there",
-      "film's"
+      "coffee",
+      "is"
      ]
     },
     {
@@ -1837,8 +1846,8 @@
       "Your persistence is incredible."
      ],
      "distractors": [
-      "spend",
-      "she"
+      "my",
+      "tell"
      ]
     },
     {
@@ -1864,8 +1873,8 @@
       "Are you still motivated?"
      ],
      "distractors": [
-      "there's",
-      "listen"
+      "can",
+      "good"
      ]
     },
     {
@@ -1984,8 +1993,8 @@
       "That's a useful word."
      ],
      "distractors": [
-      "serbian",
-      "gym"
+      "shop",
+      "every"
      ]
     },
     {
@@ -2011,8 +2020,8 @@
       "We hurried in vain."
      ],
      "distractors": [
-      "understand",
-      "late"
+      "holiday",
+      "evening"
      ]
     },
     {
@@ -2145,16 +2154,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Zašto si ustao tako rano?",
-     "translation": "Why did you get up so early?",
-     "options": [
-      "Da bi stigao na posao.",
-      "Da bih stigao na posao.",
-      "Kolege s posla."
+     "type": "fill",
+     "text": "Da ___ stigao na posao.",
+     "translation": "To get to work on time.",
+     "accepted": [
+      "bih"
      ],
-     "correct": 1
+     "options": [
+      "bi",
+      "bih"
+     ]
     },
     {
      "id": "e3",
@@ -2207,8 +2216,8 @@
      "translation": "I don't save, I spend everything.",
      "answer": "pick",
      "options": [
-      "Štedimo za odmor.",
-      "Ustao sam rano da bih učio.",
+      "Razgovarao sam sa šefom o tome.",
+      "Moj cilj je da razumem sve.",
       "Ne štedim, trošim sve."
      ]
     },
@@ -2228,9 +2237,9 @@
      "translation": "The reason is simple.",
      "answer": "pick",
      "options": [
-      "Idem u teretanu da bih bio zdrav.",
       "Razlog je jednostavan.",
-      "Sedim sa Uninim roditeljima."
+      "Bez problema, dođi kad hoćeš.",
+      "Učim srpski da razgovaram sa Unom."
      ]
     },
     {

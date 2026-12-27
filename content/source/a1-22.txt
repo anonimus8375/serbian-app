@@ -36,6 +36,9 @@ hajde da jedemo = let's eat
 šta ima za ručak = what's for lunch?
 grickalice = snacks, nibbles [n f]
 
+## forms
+časti ~ častiti = (he, she) treats, pays for everyone
+
 ## english
 hungry = gladan / gladna
 thirsty = žedan / žedna
@@ -94,10 +97,10 @@ una: Sutra? Sarma! = Tomorrow? Sarma!
 you: Super! Sad jedemo ćevape, a sutra sarmu. = Great! Now we eat ćevapi, and tomorrow sarma.
 una: Sad sam sita! = Now I'm full!
 
-qe: How is Una? -> Starving | Full | Tired
-qe: What do they eat now? -> Ćevapi | Pizza | Sarma
-say una: Umirem od gladi! = I'm starving! -> I ja sam gladan! | I ja sam gladna! | Sit sam.
-say una: Hajde da jedemo nešto. = Let's eat something. -> Može! | Ne jedem. | Hajde.
+qs: Ko je gladan? -> Una i Alberto | Samo Una | Samo Alberto @2
+qs: Šta jedu sad? -> Ćevape | Ribu | Sarmu @8
+fill: I ja sam ___! = I'm hungry too! (Alberto speaking) -> gladan | gladna
+s listen: Hajde da jedemo nešto. = Let's eat something.
 q: Una is full. She says: -> Sita sam. | Sit sam. | Gladna sam.
 match: gladan = hungry; žedan = thirsty; sit = full; ručak = lunch; večera = dinner
 
@@ -152,7 +155,7 @@ s pick: Za večeru supa. = Soup for dinner.
 s type: Ručak je u dva. = Lunch is at two.
 s tiles-en: Doručak je mali, a ručak je veliki. = Breakfast is small, and lunch is big.
 s listen: Večera je u osam? = Is dinner at eight?
-qe: When is ručak, the main meal? -> Around 2–4 pm | In the evening, about 8 pm | At 12 sharp
+q: It's 2 pm and the whole family is at the table. It's: -> ručak | doručak | večera
 s type-en: Šta jedeš za doručak? = What do you eat for breakfast? / What do you have for breakfast?
 match: doručak = breakfast; ručak = lunch; večera = dinner; za doručak = for breakfast; za večeru = for dinner
 
@@ -198,7 +201,7 @@ roleplay: Your turn: you're both starving
 + Hvala, sad sam sit. -> end
 - Sita sam. :: You're a man: *sit sam*.
 
-say lidija: Šta ima za ručak? Sarma! = What's for lunch? Sarma! -> Super, gladan sam! | Super, sita sam! | Sarma je gladna.
+s tiles: Super, gladan sam! = Great, I'm hungry!
 s type: Hajde da jedemo, gladan sam. = Let's eat, I'm hungry.
 s tiles: Una pije čaj, a ja pijem kafu. = Una drinks tea, and I drink coffee.
 s listen: Za ručak jedemo sarmu. = We're having sarma for lunch.
@@ -214,6 +217,8 @@ s listen: Doručkujem u sedam. = I have breakfast at seven.
 s pick: Piće je za mene. = The drink is for me.
 s type-en: Šta hoćeš za piće? = What do you want to drink? / What would you like to drink?
 s listen: Ovo piće je ljuto! = This drink is strong!
+s listen: Danas ručam kod kuće. = Today I'm having lunch at home.
+s listen: A za piće? = And to drink?
 
 ## extra A quick breakfast
 pahuljice = flakes, cereal [n f] | Za doručak jedem pahuljice. = For breakfast I eat cereal. / I eat cereal for breakfast.
@@ -238,8 +243,8 @@ you: Sit sam. Konobar, račun, molim! = I'm full. Waiter, the bill, please!
 konobar: To je četiri hiljade dinara. = That's four thousand dinars.
 marko: Ja častim! = My treat!
 
-qe: What does Una order? -> Sarma | Ćevapi | Fish
-qe: What does Alberto order? -> Ćevapi and a beer | Sarma | Pljeskavica with kajmak
-qe: How much is the bill? -> 4,000 dinars | 400 dinars | 1,400 dinars
-q: Who pays? -> Marko | Ana | Alberto
-say konobar: A za piće? = And to drink? -> Jedno pivo, molim. | Jedan pivo, molim. | Za piće, molim.
+qs: Šta jede Una? -> Sarmu | Ćevape | Ribu @6
+qs: Šta hoće Alberto? -> Ćevape i pivo | Sarmu i vodu | Pljeskavicu i kajmak @7
+qs: Koliko košta večera? -> Četiri hiljade dinara | Četiristo dinara | Hiljadu četiristo dinara @13
+qs: Ko časti? -> Marko | Ana | Alberto @14
+fill: ___ pivo, molim. = One beer, please. -> Jedno | Jedan

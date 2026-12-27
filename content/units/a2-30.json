@@ -147,6 +147,18 @@
   "kružnog toka": {
    "en": "roundabout (after do, kod, posle)"
   },
+  "kojoj": {
+   "en": "which (place, feminine): na kojoj stanici",
+   "vocab": "koji"
+  },
+  "siđe": {
+   "en": "(that he, she) gets off",
+   "vocab": "sici"
+  },
+  "uraditi": {
+   "en": "to do",
+   "vocab": "uraditi"
+  },
   "glavna ulica": {
    "en": "main street",
    "vocab": "glavna-ulica"
@@ -401,55 +413,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Which bus does Alberto take?",
-     "optionsLang": "en",
+     "question": "*Na kojoj stanici Alberto treba da siđe?*",
+     "optionsLang": "sr",
      "options": [
-      "Number two",
-      "Number four",
-      "Number three"
+      "Na semaforu",
+      "Sad, ovde",
+      "Na trećoj"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Jelena: *Uzmi četvorku i siđi na trećoj stanici.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Jelena decide at the end?",
-     "optionsLang": "en",
+     "question": "*Šta će Jelena uraditi?*",
+     "optionsLang": "sr",
      "options": [
-      "To take a taxi home",
-      "To wait for him at home",
-      "To come and get him"
+      "Neće doći",
+      "Ići će autobusom",
+      "Doći će po Alberta"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Jelena: *Čekaj, bolje da dođem po tebe!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Gde si?",
-     "translation": "Where are you?",
-     "options": [
-      "Na stanica sam.",
-      "Na stanici sam.",
-      "Dosadno mi je."
+     "type": "fill",
+     "text": "Na ___ sam.",
+     "translation": "I'm at the station.",
+     "accepted": [
+      "stanici"
      ],
-     "correct": 1
+     "options": [
+      "stanica",
+      "stanici"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Siđi na trećoj stanici.",
-     "translation": "Get off at the third stop.",
-     "options": [
-      "Na trećoj, važi.",
-      "To je tatin kum.",
-      "Na treći, važi."
+     "type": "fill",
+     "text": "Na ___, važi.",
+     "translation": "At the third stop, OK.",
+     "accepted": [
+      "trećoj"
      ],
-     "correct": 0
+     "options": [
+      "treći",
+      "trećoj"
+     ]
     },
     {
      "id": "e6",
@@ -2083,16 +2097,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kuda da idem?",
-     "translation": "Which way do I go?",
-     "options": [
-      "Idi pravo, pa skreni levo.",
-      "Idite pravo, pa skreni levo.",
-      "Došao sam u dva."
+     "type": "fill",
+     "text": "___ pravo, pa skreni levo.",
+     "translation": "Go straight on, then turn left. (to a friend)",
+     "accepted": [
+      "Idi"
      ],
-     "correct": 0
+     "options": [
+      "Idi",
+      "Idite"
+     ]
     },
     {
      "id": "e3",

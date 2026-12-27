@@ -416,55 +416,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "When did Alberto come to Belgrade?",
-     "optionsLang": "en",
+     "question": "*Kad je Alberto došao u Beograd?*",
+     "optionsLang": "sr",
      "options": [
-      "A month ago",
-      "Three years ago",
-      "Two years ago"
+      "Pre tri godine",
+      "Pre dve godine",
+      "Pre mesec dana"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Pre dve godine.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "When did they move into the flat?",
-     "optionsLang": "en",
+     "question": "*Kad su se Una i Alberto preselili?*",
+     "optionsLang": "sr",
      "options": [
-      "Two years ago",
-      "A month ago",
-      "A week ago"
+      "Pre mesec dana",
+      "Pre dve godine",
+      "Pre tri godine"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Una: *Preselili smo se nedavno, pre mesec dana.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Gde si rođen?",
-     "translation": "Where were you born?",
-     "options": [
-      "Rođena sam u Italiji.",
-      "Rođen sam u Italiji.",
-      "Rođen si u Italiji."
+     "type": "fill",
+     "text": "___ sam u Italiji.",
+     "translation": "I was born in Italy. (Alberto speaking)",
+     "accepted": [
+      "Rođen"
      ],
-     "correct": 1
+     "options": [
+      "Rođena",
+      "Rođen"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Kad si došao u Beograd?",
-     "translation": "When did you come to Belgrade?",
-     "options": [
-      "Pre dve godina.",
-      "Dve godine pre.",
-      "Pre dve godine."
+     "type": "fill",
+     "text": "Pre dve ___.",
+     "translation": "Two years ago.",
+     "accepted": [
+      "godine"
      ],
-     "correct": 2
+     "options": [
+      "godina",
+      "godine"
+     ]
     },
     {
      "id": "e6",
@@ -545,8 +547,8 @@
      "translation": "I was at the doctor's a week ago.",
      "answer": "pick",
      "options": [
-      "Od tada sam srećan!",
       "Ana je bila ovde pre mesec dana.",
+      "Nisam znao da si ovde.",
       "Bio sam kod lekara pre nedelju dana."
      ]
     },
@@ -673,9 +675,9 @@
      "translation": "It's been ages since I went to the cinema.",
      "answer": "pick",
      "options": [
-      "Nedavno.",
-      "Igrao sam fudbal svaki dan.",
-      "Davno sam bio u bioskopu."
+      "Davno sam bio u bioskopu.",
+      "Gde si rođen?",
+      "Odrastao sam na moru."
      ]
     },
     {
@@ -796,9 +798,9 @@
      "translation": "When I was little, I didn't like sarma.",
      "answer": "pick",
      "options": [
-      "Bio sam u Novom Sadu prošle godine.",
+      "Davno sam bio u bioskopu.",
       "Kad sam bio mali, nisam voleo sarmu.",
-      "Nedavno smo bili kod babe."
+      "Završio sam fakultet u Italiji."
      ]
     },
     {
@@ -919,9 +921,9 @@
      "translation": "Since then I've lived in Belgrade.",
      "answer": "pick",
      "options": [
+      "Od tada živim u Beogradu.",
       "Došao sam pre dve godine.",
-      "Davno nisam bio na moru.",
-      "Od tada živim u Beogradu."
+      "Davno nisam bio na moru."
      ]
     },
     {
@@ -1029,9 +1031,9 @@
      "translation": "Where were you born?",
      "answer": "pick",
      "options": [
-      "Nedavno sam video dobar film.",
-      "Gde si rođena, Ana?",
-      "Gde si rođen?"
+      "Gde si rođen?",
+      "Jelena je rođena u Novom Sadu.",
+      "Davno nisam bio na moru."
      ]
     },
     {
@@ -1130,9 +1132,9 @@
      "translation": "I moved because of Una.",
      "answer": "pick",
      "options": [
-      "Kad sam bio mali, igrao sam fudbal.",
-      "Preselio sam se zbog Une.",
-      "Pre nedelju dana sam bio bolestan."
+      "Odrastao sam na moru.",
+      "Upoznali smo se na moru. Od tada…",
+      "Preselio sam se zbog Une."
      ]
     },
     {
@@ -1151,8 +1153,8 @@
      "translation": "I played football every day.",
      "answer": "pick",
      "options": [
-      "Upoznali smo se pre tri godine.",
-      "Živeo sam u Italiji trideset godina.",
+      "Bio sam u Novom Sadu prošle godine.",
+      "Davno, kad sam bio mali.",
       "Igrao sam fudbal svaki dan."
      ]
     },
@@ -1173,8 +1175,8 @@
      "answer": "pick",
      "options": [
       "Zbog posla? Ne, zbog Une!",
-      "Nedavno smo bili kod babe.",
-      "Upoznali smo se na moru. Od tada…"
+      "Jedan mesec? Ne, dva.",
+      "Nisam znao da si ovde."
      ]
     },
     {
@@ -1193,8 +1195,8 @@
      "translation": "I didn't know you were here.",
      "answer": "pick",
      "options": [
+      "Kad sam bio mali, nisam voleo sarmu.",
       "Nisam znao da si ovde.",
-      "Završio sam fakultet davno.",
       "Živeo sam u Italiji trideset godina."
      ]
     },
@@ -1214,9 +1216,9 @@
      "translation": "I lived in Italy for thirty years.",
      "answer": "pick",
      "options": [
-      "Una je rođena u Beogradu.",
-      "Živeo sam u Italiji trideset godina.",
-      "Došao sam pre dve godine."
+      "Upoznao sam Marka na žurci.",
+      "Došao sam pre dve godine.",
+      "Živeo sam u Italiji trideset godina."
      ]
     },
     {
@@ -1257,8 +1259,8 @@
      "translation": "I'm late because of work.",
      "answer": "pick",
      "options": [
-      "Kad sam bio mali, igrao sam fudbal.",
-      "Jedan mesec? Ne, dva.",
+      "Rođena sam u Nišu, a odrasla u Beogradu.",
+      "Igrao sam fudbal svaki dan.",
       "Kasnim zbog posla."
      ]
     },
@@ -1654,16 +1656,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Kad ste se preselili?",
-     "translation": "When did you move?",
-     "options": [
-      "Nedavno, pre mesec dana.",
-      "Davno, pre mesec dana.",
-      "Preselio je."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Nedavno, pre mesec dana.",
+     "translation": "Recently, a month ago.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1715,9 +1711,9 @@
      "translation": "I was born in Niš, and grew up in Belgrade.",
      "answer": "pick",
      "options": [
-      "Ana je bila ovde pre mesec dana.",
       "Rođena sam u Nišu, a odrasla u Beogradu.",
-      "Zbog posla? Ne, zbog Une!"
+      "Ana je bila ovde pre mesec dana.",
+      "Davno, kad sam bio mali."
      ]
     },
     {

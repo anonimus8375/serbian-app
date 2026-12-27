@@ -39,6 +39,9 @@ sad = now [adv]
 upravo = right now, just [adv]
 nešto = something [pron]
 
+## forms
+čeka ~ čekati = (he, she) waits, is waiting for
+
 ## english
 what are you doing = šta radiš
 work = radim
@@ -85,8 +88,8 @@ una: Ja čekam Anu. = I'm waiting for Ana.
 you: Ja sad pišem nešto. Pišem ti kasnije! = I'm writing something now. I'll write to you later!
 una: Važi! = OK!
 
-qe: What is Alberto doing the first time Una asks? -> Working | Sleeping | Cooking
-say una: Šta radiš? = What are you doing? -> Radim. A ti? | Dobro sam. | Zovem se Alberto.
+qs: Šta radi Una? -> Čeka Anu | Piše nešto | Gleda seriju @3
+s tiles: Radim. A ti? = I'm working. And you?
 q: “I'll write to you later”: -> Pišem ti kasnije. | Pišeš kasnije. | Čitam kasnije.
 s pick: Ja sad pišem nešto. Pišem ti kasnije! = I'm writing something now. I'll write to you later!
 match: radim = I work; čekam = I wait; sad = now; pišem = I write; nešto = something
@@ -98,8 +101,8 @@ you: Ništa, odmaram. Gledam seriju. = Nothing, I'm resting. I'm watching a seri
 una: A ja kuvam! = And I'm cooking!
 you: Super! Vidimo se! = Great! See you!
 
-qe: What is Una doing at the end? -> Cooking | Reading | Watching a series
-say una: Šta radiš sad? = What are you doing now? -> Ništa, odmaram. | Ne razumem. | Iz Italije.
+qs: Ko sad kuva? -> Una | Alberto | Ana @3
+s listen: Šta radiš sad? = What are you doing now?
 s pick: Ništa, odmaram. Gledam seriju. = Nothing, I'm resting. I'm watching a series.
 s tiles-en: A ja kuvam! = And I'm cooking!
 match: gledam = I watch; kuvam = I cook; odmaram = I rest; seriju = a series (as object)
@@ -195,7 +198,7 @@ roleplay: Your turn: text with Una
 + Super, vidimo se! -> end
 - Šta radiš? :: You already asked. Say bye: *Važi, ćao!*
 
-say ana: Šta radi Una? = What is Una doing? -> Kuva. | Kuvam. | Kuvaš.
+s listen: Šta radi Una? = What is Una doing?
 s type: Ne radim, odmaram. = I'm not working, I'm resting.
 s tiles: Ja čitam, a Una spava. = I'm reading, and Una is sleeping.
 s listen: Gledaš seriju ili čitaš? = Are you watching a series or reading?

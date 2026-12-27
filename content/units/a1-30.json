@@ -313,55 +313,53 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is Alberto?",
-     "optionsLang": "en",
+     "question": "*Gde je Alberto?*",
+     "optionsLang": "sr",
      "options": [
-      "In the park",
-      "At the market",
-      "At the bakery"
+      "U pekari",
+      "U parku",
+      "Na pijaci"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *U pekari sam. A ti?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is Ana, and why?",
-     "optionsLang": "en",
+     "question": "*Gde radi Ana?*",
+     "optionsLang": "sr",
      "options": [
-      "At the bank: she needs money",
-      "At home: she's ill today",
-      "At the hospital: she works there"
+      "U restoranu",
+      "U pekari",
+      "U bolnici"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Ana radi. Ona je u bolnici.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde si?",
-     "translation": "Where are you?",
-     "options": [
-      "U sedam.",
-      "U pekara sam.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm in the bakery.",
+     "accepted": [
       "U pekari sam."
      ],
-     "correct": 2
+     "distractors": [
+      "ovaj",
+      "sad"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde je Marko?",
-     "translation": "Where's Marko?",
-     "options": [
-      "Na stanici.",
-      "U stanica.",
-      "Stanica je."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "At the station.",
+     "accepted": [
+      "Na stanici."
+     ]
     },
     {
      "id": "e6",
@@ -472,9 +470,9 @@
      "translation": "Tara is at the bank.",
      "answer": "pick",
      "options": [
-      "Gde je ta ulica?",
-      "Pekara je na trgu.",
-      "Tara je u banci."
+      "Tara je na fakultetu.",
+      "Tara je u banci.",
+      "Ana je u bolnici."
      ]
     },
     {
@@ -497,8 +495,8 @@
       "I'm at the pharmacy."
      ],
      "distractors": [
-      "bakery",
-      "university"
+      "street",
+      "no"
      ]
     },
     {
@@ -616,9 +614,9 @@
      "translation": "See you in the square.",
      "answer": "pick",
      "options": [
+      "Marko je na ulici sa psom.",
       "Vidimo se na trgu.",
-      "Banka je na trgu.",
-      "Izvinite, gde je toalet?"
+      "Čekam te u restoranu."
      ]
     },
     {
@@ -641,8 +639,8 @@
       "I'm waiting for you at the stop."
      ],
      "distractors": [
-      "who's",
-      "with"
+      "where's",
+      "dog"
      ]
     },
     {
@@ -766,9 +764,9 @@
      "translation": "I'm in the house.",
      "answer": "pick",
      "options": [
-      "Ja sam u kući.",
-      "Ana radi u bolnici.",
-      "Ana je u bolnici."
+      "Ko je u restoranu?",
+      "Gde je ta ulica?",
+      "Ja sam u kući."
      ]
     },
     {
@@ -857,9 +855,9 @@
      "translation": "Tara isn't at home, she's in the park.",
      "answer": "pick",
      "options": [
-      "Tara nije kod kuće, u parku je.",
-      "Stan je u centru.",
-      "Kod kuće sam."
+      "Ja nisam na poslu danas.",
+      "Čekam te u restoranu.",
+      "Tara nije kod kuće, u parku je."
      ]
     },
     {
@@ -896,8 +894,8 @@
       "Today I'm at home."
      ],
      "distractors": [
-      "square",
-      "work"
+      "park",
+      "stop"
      ]
     },
     {
@@ -980,7 +978,7 @@
      "translation": "Ana is at the hospital until eight.",
      "answer": "pick",
      "options": [
-      "Una i ja smo u parku.",
+      "Pekara je na trgu.",
       "Ja sam u kući.",
       "Ana je u bolnici do osam."
      ]
@@ -1005,8 +1003,8 @@
       "Is Marko at the bank? No, he works from home."
      ],
      "distractors": [
-      "we're",
-      "university"
+      "and",
+      "out"
      ]
     },
     {
@@ -1105,8 +1103,8 @@
      "answer": "pick",
      "options": [
       "Gde je apoteka?",
-      "Tara je u banci.",
-      "Ana je na ulici."
+      "Gde je Una? Kod kuće?",
+      "Ja sam u parku."
      ]
     },
     {
@@ -1143,8 +1141,8 @@
       "Where's the market?"
      ],
      "distractors": [
-      "flat",
-      "we're"
+      "for",
+      "town"
      ]
     },
     {
@@ -1258,8 +1256,8 @@
       "Excuse me, where is the embassy?"
      ],
      "distractors": [
-      "we're",
-      "street"
+      "with",
+      "not"
      ]
     },
     {
@@ -1415,16 +1413,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Gde je pekara?",
+     "type": "listen",
+     "text": "Gde je pekara?",
      "translation": "Where's the bakery?",
-     "options": [
-      "Na trgu.",
-      "Na trg.",
-      "Trg je."
-     ],
-     "correct": 0
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1468,8 +1460,8 @@
       "This is my street."
      ],
      "distractors": [
-      "town",
-      "bakery"
+      "park",
+      "he"
      ]
     },
     {
@@ -1480,9 +1472,9 @@
      "translation": "The street is small.",
      "answer": "pick",
      "options": [
-      "Ana je na poslu.",
-      "Marko je na stanici.",
-      "Ulica je mala."
+      "Ulica je mala.",
+      "Gde je restoran?",
+      "Izvinite, gde je toalet?"
      ]
     },
     {
@@ -1511,9 +1503,9 @@
      "translation": "Marko is out in the street with the dog.",
      "answer": "pick",
      "options": [
+      "Marko je na ulici sa psom.",
       "Na pijaci sam.",
-      "Ana nije kod kuće.",
-      "Marko je na ulici sa psom."
+      "Ana je u bolnici."
      ]
     },
     {
@@ -1534,9 +1526,23 @@
      "translation": "Una and I are in the park.",
      "answer": "pick",
      "options": [
-      "Gde je ta ulica?",
+      "Una je u kancelariji.",
       "Una i ja smo u parku.",
-      "Una je u restoranu."
+      "Gde je banka?"
+     ]
+    },
+    {
+     "id": "e13",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Gde je trg?",
+     "accepted": [
+      "Where's the square?"
+     ],
+     "distractors": [
+      "stop",
+      "bakery"
      ]
     }
    ]

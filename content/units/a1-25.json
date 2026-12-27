@@ -104,6 +104,10 @@
   },
   "pre posla": {
    "en": "before work"
+  },
+  "idu": {
+   "en": "(they) go",
+   "vocab": "ici"
   }
  },
  "glossaryEn": {
@@ -286,55 +290,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where are they going on Saturday?",
-     "optionsLang": "en",
+     "question": "*Gde idu u subotu?*",
+     "optionsLang": "sr",
      "options": [
-      "To the cinema, then a party",
-      "To a concert in the park",
-      "To the theatre, then dinner"
+      "U bioskop",
+      "Na koncert",
+      "U pozorište"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Hajde da idemo u bioskop.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What time do they meet?",
-     "optionsLang": "en",
+     "question": "*U koliko sati idu u bioskop?*",
+     "optionsLang": "sr",
      "options": [
-      "6",
-      "8",
-      "7"
+      "U osam",
+      "U sedam",
+      "U šest"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Marko: *Ne mogu u sedam, radim do šest. Može u osam?*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Šta je plan?",
-     "translation": "What's the plan?",
-     "options": [
-      "Plan je.",
-      "Hajde da idemo u bioskopu.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Let's go to the cinema.",
+     "accepted": [
       "Hajde da idemo u bioskop."
      ],
-     "correct": 2
+     "distractors": [
+      "izvolite",
+      "vidite"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Može u osam?",
-     "translation": "How about eight?",
-     "options": [
-      "Danas je četvrtak.",
-      "Osam je.",
-      "Može. Dogovoreno!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Može. Dogovoreno!",
+     "translation": "Sure. Agreed!",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -415,8 +415,8 @@
      "translation": "Ana is free on Friday.",
      "answer": "pick",
      "options": [
-      "Možeš li u osam?",
-      "Idemo na žurku!",
+      "Može u sedam?",
+      "Super plan!",
       "Ana je slobodna u petak."
      ]
     },
@@ -469,8 +469,8 @@
       "I don't have time, I'm working."
      ],
      "distractors": [
-      "works",
-      "going"
+      "shall",
+      "on"
      ]
     },
     {
@@ -553,9 +553,9 @@
      "translation": "I can't tomorrow, sorry.",
      "answer": "pick",
      "options": [
+      "Ne mogu u petak.",
       "Ne mogu sutra, izvini.",
-      "Može u nedelju?",
-      "Možeš li u osam?"
+      "Zauzet sam sutra."
      ]
     },
     {
@@ -593,8 +593,8 @@
       "Ana is busy this week."
      ],
      "distractors": [
-      "we're",
-      "i'm"
+      "about",
+      "going"
      ]
     },
     {
@@ -678,9 +678,9 @@
      "translation": "We're going to a party!",
      "answer": "pick",
      "options": [
-      "Neki drugi put?",
-      "Idemo na žurku!",
-      "Možeš li u osam?"
+      "Imaš li planove za vikend?",
+      "Ne mogu, imam planove.",
+      "Idemo na žurku!"
      ]
     },
     {
@@ -733,8 +733,8 @@
       "Shall we eat before? No, after!"
      ],
      "distractors": [
-      "great",
-      "doing"
+      "theatre",
+      "can"
      ]
     },
     {
@@ -836,9 +836,9 @@
      "translation": "How about tomorrow at six?",
      "answer": "pick",
      "options": [
-      "Super plan!",
       "Može sutra u šest?",
-      "Imaš li vremena sutra?"
+      "Ne mogu, radim.",
+      "Dogovoreno, vidimo se u subotu!"
      ]
     },
     {
@@ -861,8 +861,8 @@
       "Sure, see you at eight."
      ],
      "distractors": [
-      "working",
-      "how"
+      "busy",
+      "i"
      ]
     },
     {
@@ -945,9 +945,9 @@
      "translation": "OK, see you!",
      "answer": "pick",
      "options": [
+      "Dogovoreno, vidimo se u subotu!",
       "Važi, vidimo se!",
-      "Hajde da idemo u bioskop u subotu.",
-      "Možeš li u osam?"
+      "Nisam slobodan sutra."
      ]
     },
     {
@@ -984,8 +984,8 @@
       "Sure, agreed."
      ],
      "distractors": [
-      "we're",
-      "don't"
+      "week",
+      "do"
      ]
     },
     {
@@ -1069,9 +1069,9 @@
      "translation": "Sorry, another time.",
      "answer": "pick",
      "options": [
-      "Izvini, drugi put.",
-      "Može u petak u devet?",
-      "Nema problema, drugi put!"
+      "Idemo u bioskop posle posla.",
+      "Pozorište ili bioskop?",
+      "Izvini, drugi put."
      ]
     },
     {
@@ -1108,8 +1108,8 @@
       "I can't on Saturday, how about Sunday?"
      ],
      "distractors": [
-      "to",
-      "the"
+      "gym",
+      "other"
      ]
     },
     {
@@ -1207,9 +1207,9 @@
      "translation": "Before work I don't have time.",
      "answer": "pick",
      "options": [
-      "Može u subotu?",
-      "Može, dogovoreno.",
-      "Pre posla nemam vremena."
+      "Ne mogu u petak.",
+      "Pre posla nemam vremena.",
+      "Ne mogu, radim."
      ]
     },
     {
@@ -1222,8 +1222,8 @@
       "We're going to the cinema after work."
      ],
      "distractors": [
-      "another",
-      "do"
+      "not",
+      "doing"
      ]
     },
     {
@@ -1336,16 +1336,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Imaš li planove za vikend?",
-     "translation": "Do you have plans for the weekend?",
-     "options": [
-      "Imaš planove.",
-      "Vikend je plan.",
-      "Idemo u bioskop, Marko i ja."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Idemo u bioskop, Marko i ja.",
+     "translation": "We're going to the cinema, Marko and I.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1397,9 +1391,9 @@
      "translation": "Is the concert expensive?",
      "answer": "pick",
      "options": [
-      "Koncert je skup?",
-      "Može u petak u devet?",
-      "Ana je zauzeta ove nedelje."
+      "Idemo!",
+      "Kafa pre posla.",
+      "Koncert je skup?"
      ]
     },
     {
@@ -1418,9 +1412,9 @@
      "translation": "After work I go to the gym.",
      "answer": "pick",
      "options": [
-      "Posle posla idem u teretanu.",
-      "Može u subotu?",
-      "Imaš li vremena u nedelju?"
+      "Može. Dogovoreno!",
+      "Može u petak u devet?",
+      "Posle posla idem u teretanu."
      ]
     },
     {

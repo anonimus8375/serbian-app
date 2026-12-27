@@ -206,6 +206,10 @@
    "en": "signed (woman)",
    "vocab": "potpisati"
   },
+  "stanodavcu": {
+   "en": "landlord (to, for)",
+   "vocab": "stanodavac"
+  },
   "zakonski": {
    "en": "legal, statutory",
    "vocab": "zakonski"
@@ -502,68 +506,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How long is the notice period?",
-     "optionsLang": "en",
+     "question": "*Koliki je otkazni rok?*",
+     "optionsLang": "sr",
      "options": [
-      "Three months",
-      "One week",
-      "One month"
+      "Tri meseca",
+      "Nedelju dana",
+      "Mesec dana"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Otkazni rok je mesec dana, kirija se plaća unapred…*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does article seven forbid?",
-     "optionsLang": "en",
+     "question": "*Šta je zabranjeno posle osam uveče?*",
+     "optionsLang": "sr",
      "options": [
-      "Singing in the shower after eight",
-      "Using a drill on Sundays",
-      "Having a dog bigger than a cat"
+      "Pevanje pod tušem",
+      "Pušenje na terasi",
+      "Pas u stanu"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Una: *\"Zabranjeno je pevanje pod tušem posle osam uveče\"?!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Who complained?",
-     "optionsLang": "en",
+     "question": "*Ko je pisao stanodavcu?*",
+     "optionsLang": "sr",
      "options": [
+      "Una",
       "Miloš",
-      "Vesna",
-      "The landlord's wife"
+      "Vesna"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Stanodavac: *Znate, gospođa Vesna mi je pisala… Tri puta.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stanodavac",
-     "line": "Samo potpišite, sve je isto!",
-     "translation": "Just sign, it's all the same!",
-     "options": [
-      "Moram prvo da pročitam sitna slova.",
-      "Princeza! Zmaj samo hoće da jede.",
-      "Moram prvo da pročitam sitna slova su."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Moram prvo da pročitam sitna slova.",
+     "translation": "First I have to read the small print.",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Koliki je otkazni rok?",
-     "translation": "How long is the notice period?",
-     "options": [
-      "Mesec dana.",
-      "Sa \"Poštovani\".",
-      "Mesec dan."
+     "type": "fill",
+     "text": "Mesec ___.",
+     "translation": "A month.",
+     "accepted": [
+      "dana"
      ],
-     "correct": 0
+     "options": [
+      "dana",
+      "dan"
+     ]
     },
     {
      "id": "e7",
@@ -651,9 +652,9 @@
      "translation": "The landlord pays for repairs.",
      "answer": "pick",
      "options": [
-      "Bez pevanja nema slave.",
-      "Zakupodavac plaća popravke.",
-      "Kirija se plaća mesec dana unapred."
+      "Bolovanje traje do petka.",
+      "Treba mi dan ili dva pre nego što potpišem.",
+      "Zakupodavac plaća popravke."
      ]
     },
     {
@@ -676,8 +677,8 @@
       "The rent's paid a month in advance."
      ],
      "distractors": [
-      "employee",
-      "shampoo's"
+      "sleep",
+      "key"
      ]
     },
     {
@@ -783,9 +784,9 @@
      "translation": "An employee has twenty days' holiday.",
      "answer": "pick",
      "options": [
-      "Zaposleni ima dvadeset dana odmora.",
-      "Zaboravila sam šampon u hotelu.",
-      "Uvek čitaj sitna slova!"
+      "Šta tačno znači ova stavka?",
+      "Imaš li češalj?",
+      "Zaposleni ima dvadeset dana odmora."
      ]
     },
     {
@@ -808,8 +809,8 @@
       "Stefan's on sick leave, he's got a temperature."
      ],
      "distractors": [
-      "hair",
-      "nenad"
+      "good",
+      "never"
      ]
     },
     {
@@ -916,9 +917,9 @@
      "translation": "Everything's in accordance with the contract.",
      "answer": "pick",
      "options": [
-      "Stefan je na bolovanju, ima temperaturu.",
+      "Zakupodavac dolazi u subotu.",
       "Sve je u skladu sa ugovorom.",
-      "Potpisujemo ugovor sutra."
+      "Šta tačno znači ova stavka?"
      ]
     },
     {
@@ -941,8 +942,8 @@
       "I don't understand these two clauses."
      ],
      "distractors": [
-      "trial",
-      "period"
+      "hall's",
+      "only"
      ]
     },
     {
@@ -1044,9 +1045,9 @@
      "translation": "Two articles of the contract are new.",
      "answer": "pick",
      "options": [
+      "Otkazni rok je mesec dana.",
       "Dva člana ugovora su nova.",
-      "Probni rad traje tri meseca.",
-      "Gde treba da potpišem?"
+      "Lepa narukvica! Je l' zlatna?"
      ]
     },
     {
@@ -1069,8 +1070,8 @@
       "The letter's official, but it isn't scary."
      ],
      "distractors": [
-      "comb",
-      "out"
+      "pictures",
+      "paid"
      ]
     },
     {
@@ -1173,9 +1174,9 @@
      "translation": "Can you explain this clause to me?",
      "answer": "pick",
      "options": [
-      "Možete li da mi objasnite ovu stavku?",
-      "Uzmi sunđer i operi čaše.",
-      "Izvinite, omaklo mi se!"
+      "Izvinite, omaklo mi se!",
+      "Šta tačno znači \"zaposleni\"?",
+      "Možete li da mi objasnite ovu stavku?"
      ]
     },
     {
@@ -1198,8 +1199,8 @@
       "Can we take this clause out?"
      ],
      "distractors": [
-      "sponge",
-      "important"
+      "are",
+      "signed"
      ]
     },
     {
@@ -1302,9 +1303,9 @@
      "translation": "Only the second page is signed.",
      "answer": "pick",
      "options": [
-      "Treba nam novi sunđer.",
-      "Potpisuje se samo druga strana.",
-      "Hvala unapred!"
+      "Gde je sapun?",
+      "Radimo u skladu sa planom.",
+      "Potpisuje se samo druga strana."
      ]
     },
     {
@@ -1327,8 +1328,8 @@
       "I need a day or two before I sign."
      ],
      "distractors": [
-      "them",
-      "and"
+      "better",
+      "long"
      ]
     },
     {
@@ -1408,9 +1409,9 @@
      "translation": "Whose is the blue toothbrush?",
      "answer": "pick",
      "options": [
-      "Čija je plava četkica?",
       "Zaposleni ima dvadeset dana odmora.",
-      "Pušenje je zabranjeno."
+      "Čija je plava četkica?",
+      "Ko je novi zakupac?"
      ]
     },
     {
@@ -1429,9 +1430,9 @@
      "translation": "I need a comb, look at my hair!",
      "answer": "pick",
      "options": [
-      "Koja verzija je prava?",
+      "Stiglo je pismo od poslodavca.",
       "Treba mi češalj, vidi mi kosu!",
-      "Poslala sam pogrešnu verziju."
+      "Zakupodavac dolazi u subotu."
      ]
     },
     {
@@ -1450,9 +1451,9 @@
      "translation": "Have you got a comb?",
      "answer": "pick",
      "options": [
-      "Ne razumem ove dve stavke.",
-      "Imaš li češalj?",
-      "Stefan je na bolovanju, ima temperaturu."
+      "Potpisujemo ugovor sutra.",
+      "Ona nikad ne potpisuje odmah.",
+      "Imaš li češalj?"
      ]
     },
     {
@@ -1471,9 +1472,9 @@
      "translation": "Nice bracelet! Is it gold?",
      "answer": "pick",
      "options": [
-      "Šta tačno znači ova stavka?",
       "Lepa narukvica! Je l' zlatna?",
-      "Zakupodavac dolazi u subotu."
+      "Dva člana ugovora su nova.",
+      "Sastanak je za pet minuta."
      ]
     },
     {
@@ -1492,8 +1493,8 @@
      "translation": "Enough singing, go to sleep!",
      "answer": "pick",
      "options": [
+      "Potpisuje se samo druga strana.",
       "Gde treba da potpišem?",
-      "Potpiši ovde i ovde.",
       "Dosta pevanja, spavaj!"
      ]
     },
@@ -1521,9 +1522,9 @@
      "translation": "The sick leave lasts until Friday.",
      "answer": "pick",
      "options": [
-      "Koja verzija je prava?",
-      "Cena zakupa je ista kao prošle godine.",
-      "Bolovanje traje do petka."
+      "Bolovanje traje do petka.",
+      "Pročitaj sitna slova.",
+      "Otkazni rok je mesec dana."
      ]
     },
     {
@@ -1542,9 +1543,9 @@
      "translation": "The landlord's coming on Saturday.",
      "answer": "pick",
      "options": [
+      "Uvek čitaj sitna slova!",
       "Zakupodavac dolazi u subotu.",
-      "Crvena četkica je moja.",
-      "Ko će da plati struju?"
+      "Imaš li češalj?"
      ]
     },
     {
@@ -1563,9 +1564,9 @@
      "translation": "The new clause is on page three.",
      "answer": "pick",
      "options": [
-      "Zakupac plaća struju i vodu.",
-      "Nova stavka je na strani tri.",
-      "Probni rad traje tri meseca."
+      "Zakupodavac dolazi u subotu.",
+      "Otkazni rok je mesec dana.",
+      "Nova stavka je na strani tri."
      ]
     },
     {
@@ -1585,8 +1586,8 @@
      "answer": "pick",
      "options": [
       "Hvala unapred!",
-      "Svaki zaposleni ima svoj sto.",
-      "Imam dobrog poslodavca."
+      "Šta tačno znači ova stavka?",
+      "Svaki zaposleni ima svoj sto."
      ]
     },
     {
@@ -1605,9 +1606,9 @@
      "translation": "I'm going to the town hall for a certificate.",
      "answer": "pick",
      "options": [
-      "Idem do opštine po potvrdu.",
-      "Gde je sapun?",
-      "Svaki zaposleni ima svoj sto."
+      "Treba mi dan ili dva pre nego što potpišem.",
+      "Svaki zaposleni ima svoj sto.",
+      "Idem do opštine po potvrdu."
      ]
     },
     {
@@ -1634,9 +1635,9 @@
      "translation": "Let's come to an agreement.",
      "answer": "pick",
      "options": [
-      "Narukvica je poklon od Tare.",
-      "Hajde da se dogovorimo.",
-      "Šta tačno znači ova stavka?"
+      "Ne razumem ove dve stavke.",
+      "Dosta pevanja, spavaj!",
+      "Hajde da se dogovorimo."
      ]
     },
     {
@@ -1655,9 +1656,9 @@
      "translation": "We're signing the contract tomorrow.",
      "answer": "pick",
      "options": [
-      "Potpisujemo ugovor sutra.",
-      "Imam dobrog poslodavca.",
-      "Zaboravila sam šampon u hotelu."
+      "Probni rad traje tri meseca.",
+      "Šampon je opet prazan!",
+      "Potpisujemo ugovor sutra."
      ]
     },
     {
@@ -1676,9 +1677,9 @@
      "translation": "The new version's better.",
      "answer": "pick",
      "options": [
-      "Nova verzija je bolja.",
-      "Dosta pevanja, spavaj!",
-      "Stiglo je pismo od poslodavca."
+      "Svaki član porodice ima ključ.",
+      "Možemo da se dogovorimo za cenu.",
+      "Nova verzija je bolja."
      ]
     },
     {
@@ -1697,9 +1698,9 @@
      "translation": "Let's delete these pictures.",
      "answer": "pick",
      "options": [
-      "Kirija se plaća mesec dana unapred.",
-      "Nisam baš nova.",
-      "Hajde da izbrišemo ove slike."
+      "Svaki član porodice ima ključ.",
+      "Hajde da izbrišemo ove slike.",
+      "Potpisujemo ugovor sutra."
      ]
     }
    ]
@@ -1743,8 +1744,8 @@
       "That's my legal right."
      ],
      "distractors": [
-      "pictures",
-      "days'"
+      "understand",
+      "signing"
      ]
     },
     {
@@ -1770,8 +1771,8 @@
       "Our lawyer is reading the contract."
      ],
      "distractors": [
-      "wet",
-      "comb"
+      "accordance",
+      "healthy"
      ]
     },
     {
@@ -1880,8 +1881,8 @@
       "They signed an agreement."
      ],
      "distractors": [
-      "read",
-      "present"
+      "official",
+      "month"
      ]
     },
     {
@@ -1907,8 +1908,8 @@
       "I'll sue you!"
      ],
      "distractors": [
-      "mean",
-      "which"
+      "good",
+      "version's"
      ]
     },
     {
@@ -1934,8 +1935,8 @@
       "They were awarded damages."
      ],
      "distractors": [
-      "of",
-      "she"
+      "clauses",
+      "buy"
      ]
     },
     {
@@ -2130,9 +2131,9 @@
      "translation": "Where's the soap?",
      "answer": "pick",
      "options": [
+      "Cena zakupa je ista kao prošle godine.",
       "Gde je sapun?",
-      "Pušenje je zabranjeno.",
-      "Izvinite, omaklo mi se!"
+      "Pismo je službeno, ali nije strašno."
      ]
     },
     {
@@ -2151,9 +2152,9 @@
      "translation": "The shampoo's empty again!",
      "answer": "pick",
      "options": [
-      "Šampon je opet prazan!",
       "Ona nikad ne potpisuje odmah.",
-      "Zaboravila sam šampon u hotelu."
+      "Imaš li češalj?",
+      "Šampon je opet prazan!"
      ]
     },
     {
@@ -2172,9 +2173,9 @@
      "translation": "The sponge is wet.",
      "answer": "pick",
      "options": [
-      "Sunđer je mokar.",
-      "Otkazni rok je mesec dana.",
-      "Imam dobrog poslodavca."
+      "Moram prvo da pročitam sitna slova.",
+      "Nova stavka je na strani tri.",
+      "Sunđer je mokar."
      ]
     },
     {
@@ -2193,9 +2194,9 @@
      "translation": "We need a new sponge.",
      "answer": "pick",
      "options": [
-      "Pevanje je zdravo, kaže Una.",
       "Treba nam novi sunđer.",
-      "Član pet kaže da je pušenje zabranjeno."
+      "Imaš li češalj?",
+      "Sastanak je za pet minuta."
      ]
     },
     {
@@ -2304,68 +2305,71 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What mistake does Tara make?",
-    "optionsLang": "en",
+    "question": "*Kome je Tara rekla \"ti\"?*",
+    "optionsLang": "sr",
     "options": [
-     "She spills coffee on the manager",
-     "She says *ti* to the manager",
-     "She comes half an hour late"
+     "Albertu",
+     "Direktorki",
+     "Vesni"
     ],
-    "correct": 1
+    "correct": 1,
+    "note": "Direktorka: *Nisam baš nova. Ja sam direktorka.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Why did the manager take her on?",
-    "optionsLang": "en",
+    "question": "*Zašto je direktorka primila Taru?*",
+    "optionsLang": "sr",
     "options": [
-     "She was the only one who had applied",
-     "She liked the application with the guitar",
-     "Alberto had asked her to do him a favour"
+     "Druga prijava je bila dosadna",
+     "Alberto ju je zamolio",
+     "Niko drugi se nije prijavio"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Direktorka: *Zato sam Vas i primila. Druga verzija je bila dosadna.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "Who takes the minutes?",
-    "optionsLang": "en",
+    "question": "*Ko piše zapisnik?*",
+    "optionsLang": "sr",
     "options": [
      "Stefan",
      "Alberto",
      "Tara"
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Alberto: *Onaj ko pita, Tara.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "direktorka",
-    "line": "Da li se mi znamo?",
-    "translation": "Have we met?",
-    "options": [
-     "Jesam… Poslala sam pogrešnu verziju.",
-     "Ne još. Ja sam Tara, drago mi je.",
-     "Ne još. Ja sam Tara, drago ti je."
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "Not yet. I'm Tara, nice to meet you.",
+    "accepted": [
+     "Ne još. Ja sam Tara, drago mi je."
     ],
-    "correct": 1
+    "distractors": [
+     "rođendan",
+     "prilog"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "tara",
-    "line": "Rekla sam direktorki \"ćao\"!",
-    "translation": "I said \"hi\" to the manager!",
-    "options": [
-     "Kako hoćeš, ali ne majica sa medvedom, Tara.",
-     "Sve je u redu, smejala se.",
-     "Sve je u redu, smejao se."
+    "type": "fill",
+    "text": "Sve je u redu, ___ se.",
+    "translation": "It's all right, she laughed.",
+    "accepted": [
+     "smejala"
     ],
-    "correct": 1
+    "options": [
+     "smejao",
+     "smejala"
+    ]
    },
    {
     "id": "e7",
@@ -2383,9 +2387,9 @@
     "translation": "That's why I took you on.",
     "answer": "pick",
     "options": [
-     "Otkazni rok je mesec dana.",
-     "Kod njih su sitna slova važna.",
-     "Zato sam Vas i primila."
+     "Poslodavac plaća bolovanje.",
+     "Zato sam Vas i primila.",
+     "Crvena četkica je moja."
     ]
    },
    {

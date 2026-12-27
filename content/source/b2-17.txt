@@ -123,11 +123,11 @@ you: Četiristo? Odlično, hvala! Dajem Vam petsto! = Four hundred? Great, thank
 lidija: Alberto! Cena treba da ide dole, a ne gore! = Alberto! The price is supposed to go down, not up!
 you: Ali žena je tako ljubazna… = But she's such a kind lady…
 
-qe: How does Lidija get the lowest price? -> She takes a whole crate | She pays by card | She threatens to leave
-qe: What does Alberto do wrong? -> He offers more than the price | He asks for a bag and then leaves | He only speaks Italian to them
-qe: What does he buy? -> Cherries | Plums | A melon
-say prodavacica: Trista dinara kilo. = Three hundred dinars a kilo. -> Može li malo jeftinije? | Mogu li malo jeftinije? | Mojim kolima!
-say lidija: Pitaj koliko koštaju jagode. = Ask how much the strawberries are. -> Dobar dan, pošto su jagode? | Dobar dan, pošto je jagode? | Dvadeset evra po osobi.
+qs: Zašto je cena sad tako dobra? -> Lidija uzima celu gajbu | Lidija plaća karticom | Lidija kupuje samo kilo @7
+qs: Koliko Alberto hoće da plati? -> Petsto dinara | Četiristo dinara | Trista dinara @12
+qs: Šta Alberto kupuje? -> Trešnje | Šljive | Dinju @10
+fill: ___ li malo jeftinije? = Could it be a bit cheaper? -> Može | Mogu
+s tiles: Dobar dan, pošto su jagode? = Hello, how much are the strawberries?
 fill: Dajte mi kilo ___. = Give me a kilo of cherries. -> trešanja | trešnje | šljive
 grammar: fruit-genitive
 match: trešnje = cherries; jagode = strawberries; breskve = peaches; kruške = pears; šljive = plums; maline = raspberries

@@ -342,55 +342,53 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How many people are there?",
-     "optionsLang": "en",
+     "question": "*Za koliko osoba je sto?*",
+     "optionsLang": "sr",
      "options": [
-      "Four",
-      "Three",
-      "Five"
+      "Za tri",
+      "Za četiri",
+      "Za pet"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Ima nas pet. Imate li sto za pet osoba?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Ana want?",
-     "optionsLang": "en",
+     "question": "*Šta hoće Ana?*",
+     "optionsLang": "sr",
      "options": [
-      "Juice",
-      "Tea",
-      "Coffee"
+      "Sok",
+      "Čaj",
+      "Kafu"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Ana: *Ja ću čaj, ne sok.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "konobar",
-     "line": "Koliko vas je?",
-     "translation": "How many of you are there?",
-     "options": [
-      "Pet nas je ima.",
-      "Ima nas pet osobe.",
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "There are five of us.",
+     "accepted": [
       "Ima nas pet."
-     ],
-     "correct": 2
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "konobar",
-     "line": "Šta ćete?",
-     "translation": "What will you have?",
-     "options": [
-      "Dve kafa i tri piva.",
-      "Dva kafe i tri pivo.",
-      "Dve kafe i tri piva."
+     "type": "fill",
+     "text": "Dve ___ i tri piva.",
+     "translation": "Two coffees and three beers.",
+     "accepted": [
+      "kafe"
      ],
-     "correct": 2
+     "options": [
+      "kafa",
+      "kafe"
+     ]
     },
     {
      "id": "e6",
@@ -471,8 +469,8 @@
      "translation": "Four teas, please.",
      "answer": "pick",
      "options": [
-      "Koliko ljudi je bilo?",
-      "Jedna osoba ili dve?",
+      "Ima nas četiri? Ne, pet!",
+      "Toliko kafe nije dobro!",
       "Četiri čaja, molim Vas."
      ]
     },
@@ -526,7 +524,7 @@
       "Ana has two brothers."
      ],
      "distractors": [
-      "with",
+      "staying",
       "portion"
      ]
     },
@@ -610,9 +608,9 @@
      "translation": "There were ten of us.",
      "answer": "pick",
      "options": [
-      "Bilo nas je deset.",
-      "Pet piva za naš sto!",
-      "Četiri soka i jedan čaj."
+      "Nisam znao da je toliko!",
+      "Toliko kafe nije dobro!",
+      "Bilo nas je deset."
      ]
     },
     {
@@ -733,9 +731,9 @@
      "translation": "Tara is coming in a few days.",
      "answer": "pick",
      "options": [
-      "Toliko kafe nije dobro!",
-      "Bio sam na Zlatiboru jednom.",
-      "Tara dolazi za nekoliko dana."
+      "Šta ćete da popijete?",
+      "Tara dolazi za nekoliko dana.",
+      "Toliko, hvala."
      ]
     },
     {
@@ -759,7 +757,7 @@
      ],
      "distractors": [
       "tea",
-      "for"
+      "ana"
      ]
     },
     {
@@ -857,9 +855,9 @@
      "translation": "A table for four, please.",
      "answer": "pick",
      "options": [
-      "Pet porcija ćevapa? Previše!",
+      "Šta ima za jelo?",
       "Sto za četiri osobe, molim.",
-      "Za četiri osobe, molim."
+      "Tri piva i dve porcije ćevapa."
      ]
     },
     {
@@ -897,7 +895,7 @@
       "How many people were there?"
      ],
      "distractors": [
-      "only",
+      "times",
       "didn't"
      ]
     },
@@ -986,9 +984,9 @@
      "translation": "One portion for two people?",
      "answer": "pick",
      "options": [
-      "Pet piva za naš sto!",
       "Jedna porcija za dve osobe?",
-      "Tri kafe i dva čaja."
+      "Dve kafe i tri čaja.",
+      "Ima nas četiri? Ne, pet!"
      ]
     },
     {
@@ -1026,7 +1024,7 @@
      ],
      "distractors": [
       "would",
-      "minutes"
+      "here"
      ]
     },
     {
@@ -1110,9 +1108,9 @@
      "translation": "I go to the gym three times a week.",
      "answer": "pick",
      "options": [
-      "Idem u teretanu tri puta nedeljno.",
-      "Pet piva za naš sto!",
-      "Imam par minuta."
+      "Jedna osoba ili dve?",
+      "Jednom nedeljno idemo kod babe.",
+      "Idem u teretanu tri puta nedeljno."
      ]
     },
     {
@@ -1135,8 +1133,8 @@
       "I've only been skiing once."
      ],
      "distractors": [
-      "already",
-      "couple"
+      "minutes",
+      "a"
      ]
     },
     {
@@ -1393,16 +1391,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Koliko puta nedeljno ideš u teretanu?",
-     "translation": "How many times a week do you go to the gym?",
-     "options": [
-      "Tri puta je.",
-      "Tri jednom.",
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "Three times.",
+     "accepted": [
       "Tri puta."
-     ],
-     "correct": 2
+     ]
     },
     {
      "id": "e3",
@@ -1454,9 +1448,9 @@
      "translation": "Four juices and one tea.",
      "answer": "pick",
      "options": [
-      "Par minuta, molim.",
       "Tri piva i dve porcije ćevapa.",
-      "Četiri soka i jedan čaj."
+      "Četiri soka i jedan čaj.",
+      "Ana ima dva brata."
      ]
     },
     {
@@ -1475,9 +1469,9 @@
      "translation": "That much coffee isn't good!",
      "answer": "pick",
      "options": [
-      "Šta ćete da popijete?",
-      "Toliko kafe nije dobro!",
-      "Bilo je pet osoba."
+      "Bio sam tamo nekoliko puta.",
+      "Već deset minuta smo ovde!",
+      "Toliko kafe nije dobro!"
      ]
     },
     {
@@ -1496,9 +1490,9 @@
      "translation": "One person or two?",
      "answer": "pick",
      "options": [
-      "Imam par minuta.",
-      "Jedna osoba ili dve?",
-      "Samo nekoliko ljudi."
+      "Za četiri osobe, molim.",
+      "Četiri čaja, molim Vas.",
+      "Jedna osoba ili dve?"
      ]
     },
     {
@@ -1517,9 +1511,9 @@
      "translation": "And to eat? Ćevapi!",
      "answer": "pick",
      "options": [
-      "Pet kafa, molim.",
-      "Pet piva za naš sto!",
-      "A za jelo? Ćevapi!"
+      "Bio sam na Zlatiboru jednom.",
+      "A za jelo? Ćevapi!",
+      "Koliko vas je?"
      ]
     },
     {
@@ -1528,6 +1522,14 @@
      "type": "listen",
      "text": "Šta ima za jelo?",
      "translation": "What is there to eat?",
+     "answer": "type"
+    },
+    {
+     "id": "e15",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Koliko puta nedeljno ideš u teretanu?",
+     "translation": "How many times a week do you go to the gym?",
      "answer": "type"
     }
    ]

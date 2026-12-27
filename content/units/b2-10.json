@@ -262,6 +262,10 @@
    "en": "threw (away) (woman)",
    "vocab": "baciti"
   },
+  "snega": {
+   "en": "snow (genitive)",
+   "vocab": "sneg"
+  },
   "iluzija": {
    "en": "illusion",
    "vocab": "iluzija"
@@ -481,41 +485,37 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who was the naughty one, according to Lidija?",
-     "optionsLang": "en",
+     "question": "*Ko je bio nevaljao?*",
+     "optionsLang": "sr",
      "options": [
       "Una",
       "Alberto",
       "Tara"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Lidija: *Una je bila mirna, a Tara nevaljala.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Tara do to Una's doll?",
-     "optionsLang": "en",
+     "question": "*Gde je Unina lutka?*",
+     "optionsLang": "sr",
      "options": [
-      "She hid it",
-      "She lost it at the playground",
-      "She threw it off the terrace"
+      "Tara ju je sakrila",
+      "Una ju je izgubila u parku",
+      "Tara ju je bacila sa terase"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Una: *A ti si bacila moju lutku sa terase!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Nisam mogao da dođem na žurku.",
+     "type": "listen",
+     "text": "Nisam mogao da dođem na žurku.",
      "translation": "I couldn't come to the party.",
-     "options": [
-      "Biće da je Vesna.",
-      "Šteta da nisam došao!",
-      "Šteta što nisi došao!"
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e5",
@@ -610,28 +610,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Una wish they had?",
-     "optionsLang": "en",
+     "question": "*Šta bi Una htela da imaju?*",
+     "optionsLang": "sr",
      "options": [
-      "A time machine",
-      "More snow",
-      "A new album"
+      "Vremeplov",
+      "Više snega",
+      "Novi album"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Una: *Da bar imamo vremeplov, da te vidim!*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Jesi li na odmoru?",
-     "translation": "Are you on holiday?",
-     "options": [
-      "Kamo sreće! Radiš do petka.",
-      "Biće da je Vesna.",
-      "Kamo sreće! Radim do petka."
+     "type": "fill",
+     "text": "Kamo sreće! ___ do petka.",
+     "translation": "I wish! I'm working until Friday.",
+     "accepted": [
+      "Radim"
      ],
-     "correct": 2
+     "options": [
+      "Radiš",
+      "Radim"
+     ]
     },
     {
      "id": "e4",
@@ -641,9 +642,9 @@
      "translation": "When I was little, I played hide-and-seek till dark.",
      "answer": "pick",
      "options": [
-      "Mora da sam jedini čovek na stanici.",
-      "Leto je proletelo.",
-      "Kao mali, igrao sam žmurke do mraka."
+      "Kao mali, igrao sam žmurke do mraka.",
+      "Otkad se ti bojiš mačke?",
+      "Vreme prolazi, ali nema veze. Imamo uspomene."
      ]
     },
     {
@@ -656,8 +657,8 @@
       "Time goes by, but never mind. We've got the memories."
      ],
      "distractors": [
-      "hundred",
-      "said"
+      "years",
+      "for"
      ]
     },
     {
@@ -726,9 +727,9 @@
      "translation": "If only I knew where my keys were!",
      "answer": "pick",
      "options": [
-      "Najbolji sladoled je bio kod škole.",
-      "Žao mi je što nisam bio tu.",
-      "Da bar znam gde su mi ključevi!"
+      "Šteta što nemamo slike iz tvog detinjstva.",
+      "Da bar znam gde su mi ključevi!",
+      "Idemo na igralište posle škole."
      ]
     },
     {
@@ -751,8 +752,8 @@
       "If only it were Friday today!"
      ],
      "distractors": [
-      "the",
-      "said"
+      "desk",
+      "goes"
      ]
     },
     {
@@ -854,9 +855,9 @@
      "translation": "It's a pity we don't live closer.",
      "answer": "pick",
      "options": [
-      "Šteta što ne živimo bliže.",
-      "Pusti to!",
-      "Igrali smo žmurke na igralištu."
+      "Bacio je loptu u jezero.",
+      "Hoću i ja takav šešir!",
+      "Šteta što ne živimo bliže."
      ]
     },
     {
@@ -879,8 +880,8 @@
       "It's a pity we don't have pictures from your childhood."
      ],
      "distractors": [
-      "school",
-      "being"
+      "father",
+      "flown"
      ]
     },
     {
@@ -984,9 +985,9 @@
      "translation": "I'm sorry I wasn't there.",
      "answer": "pick",
      "options": [
-      "Na moru je sve bezbrižno.",
+      "Pusti ga, biće dobro.",
       "Žao mi je što nisam bio tu.",
-      "Klupa je mokra, šteta."
+      "Kao mali, igrao sam žmurke do mraka."
      ]
     },
     {
@@ -1009,8 +1010,8 @@
       "I was naughty, I'm sorry."
      ],
      "distractors": [
-      "are",
-      "serbia"
+      "quickly",
+      "i'll"
      ]
     },
     {
@@ -1112,9 +1113,9 @@
      "translation": "I hope Red Star win!",
      "answer": "pick",
      "options": [
-      "Pusti prošlost, živi sad.",
-      "Da bar Zvezda pobedi!",
-      "Uzmi mu broj telefona!"
+      "Šteta što ne živimo bliže.",
+      "Bacio je loptu u jezero.",
+      "Da bar Zvezda pobedi!"
      ]
     },
     {
@@ -1137,8 +1138,8 @@
       "Don't lose hope."
      ],
      "distractors": [
-      "i'd",
-      "on"
+      "we're",
+      "those"
      ]
     },
     {
@@ -1240,9 +1241,9 @@
      "translation": "We played hide-and-seek at the playground.",
      "answer": "pick",
      "options": [
-      "Una je bila mirna, a ne nevaljala.",
-      "Mora da sam jedini čovek na stanici.",
-      "Igrali smo žmurke na igralištu."
+      "Igrali smo žmurke na igralištu.",
+      "Žao mi je što je tvoja lutka nestala.",
+      "Nije lako pustiti stare stvari."
      ]
     },
     {
@@ -1265,8 +1266,8 @@
       "We sat at the same desk for eight years."
      ],
      "distractors": [
-      "wish",
-      "a"
+      "me",
+      "couldn't"
      ]
     },
     {
@@ -1383,8 +1384,8 @@
      "translation": "It isn't easy to let go of old things.",
      "answer": "pick",
      "options": [
-      "Pusti to!",
       "Nije lako pustiti stare stvari.",
+      "Hoćeš li sladoled?",
       "Propustio sam voz."
      ]
     },
@@ -1408,8 +1409,8 @@
       "The years have flown by, and we're the same."
      ],
      "distractors": [
-      "play",
-      "it"
+      "now",
+      "he'll"
      ]
     },
     {
@@ -1497,9 +1498,9 @@
      "translation": "The summer's flown by.",
      "answer": "pick",
      "options": [
-      "Leto je proletelo.",
-      "Novo igralište je blizu parka.",
-      "Pišem pismo starom učitelju."
+      "Šteta što nisi došao.",
+      "Učitelj mi je bio kao drugi otac.",
+      "Leto je proletelo."
      ]
     },
     {
@@ -1518,9 +1519,9 @@
      "translation": "Since when are you afraid of cats?",
      "answer": "pick",
      "options": [
-      "Igrali smo žmurke na igralištu.",
-      "Hoćeš li sladoled?",
-      "Otkad se ti bojiš mačke?"
+      "Otkad se ti bojiš mačke?",
+      "U mom detinjstvu nije bilo telefona.",
+      "Da bar imam više vremena!"
      ]
     },
     {
@@ -1539,8 +1540,8 @@
      "translation": "The cat's being naughty again.",
      "answer": "pick",
      "options": [
-      "Žao mi je što kasnim.",
-      "Da bar imam više vremena!",
+      "Čekam te na klupi ispred zgrade.",
+      "Otkad se ti bojiš mačke?",
       "Mačka je opet nevaljala."
      ]
     },
@@ -1560,9 +1561,9 @@
      "translation": "Forget the past.",
      "answer": "pick",
      "options": [
-      "Godine su proletele, a mi smo isti.",
-      "Žao mi je što kasnim.",
-      "Zaboravi prošlost."
+      "Uzmi mu broj telefona!",
+      "Zaboravi prošlost.",
+      "Pusti ga, biće dobro."
      ]
     },
     {
@@ -1574,8 +1575,8 @@
      "answer": "pick",
      "options": [
       "Ti si moja poslednja nada!",
-      "Žao mi je što kasnim.",
-      "To su lepe uspomene."
+      "Čekala ga je devojka u Srbiji.",
+      "Da bar dođe leto!"
      ]
     },
     {
@@ -1624,8 +1625,8 @@
      "translation": "We didn't have a car then.",
      "answer": "pick",
      "options": [
-      "Godine su proletele, a mi smo isti.",
-      "Da sam krenuo ranije, stigao bih.",
+      "Gde su sanke? Pada sneg!",
+      "Šteta što više ne radi naš stari bioskop.",
       "Tad nismo imali auto."
      ]
     },
@@ -1645,9 +1646,9 @@
      "translation": "I threw away my old trainers.",
      "answer": "pick",
      "options": [
-      "U mom detinjstvu nije bilo telefona.",
-      "Bacio sam stare patike.",
-      "Šteta što nemamo slike iz tvog detinjstva."
+      "Žao mi je što kasnim.",
+      "Klupa je mokra, šteta.",
+      "Bacio sam stare patike."
      ]
     },
     {
@@ -1666,9 +1667,9 @@
      "translation": "That's how you are, what can I do!",
      "answer": "pick",
      "options": [
-      "Mačka je opet nevaljala.",
-      "Takav si, šta da radim!",
-      "Mora da sam jedini čovek na stanici."
+      "Hoćeš li sladoled?",
+      "Šteta što nisi došao.",
+      "Takav si, šta da radim!"
      ]
     },
     {
@@ -1720,8 +1721,8 @@
       "It's just an illusion."
      ],
      "distractors": [
-      "calm",
-      "it"
+      "no",
+      "i'll"
      ]
     },
     {
@@ -1747,8 +1748,8 @@
       "The film was a big disappointment."
      ],
      "distractors": [
-      "wasn't",
-      "playground's"
+      "on",
+      "sat"
      ]
     },
     {
@@ -1845,8 +1846,8 @@
       "There's a real blizzard outside."
      ],
      "distractors": [
-      "that",
-      "those"
+      "on",
+      "childhood"
      ]
     },
     {
@@ -1872,8 +1873,8 @@
       "Let's have a snowball fight!"
      ],
      "distractors": [
-      "old",
-      "mind"
+      "party",
+      "made"
      ]
     },
     {
@@ -2019,9 +2020,9 @@
      "translation": "Where's the sledge? It's snowing!",
      "answer": "pick",
      "options": [
-      "Godine su proletele, a mi smo isti.",
+      "Žao mi je što kasnim.",
       "Gde su sanke? Pada sneg!",
-      "Žao mi je što je tvoja lutka nestala."
+      "Takav si, šta da radim!"
      ]
     },
     {
@@ -2040,9 +2041,9 @@
      "translation": "The children are making a snowman.",
      "answer": "pick",
      "options": [
-      "Mora da sam jedini čovek na stanici.",
       "Deca prave sneška belića.",
-      "U albumu ima sto slika."
+      "Mora da sam jedini čovek na stanici.",
+      "Žao mi je što je tvoja lutka nestala."
      ]
     },
     {
@@ -2062,8 +2063,8 @@
      "answer": "pick",
      "options": [
       "Idemo na igralište posle škole.",
-      "Tad nismo imali auto.",
-      "Bacio sam stare patike."
+      "Bacio je loptu u jezero.",
+      "Šteta što nisi došao."
      ]
     },
     {
@@ -2082,8 +2083,8 @@
      "translation": "I'll wait for you on the bench in front of the building.",
      "answer": "pick",
      "options": [
-      "Ko je bacio moje novine?",
-      "Mora da sam jedini čovek na stanici.",
+      "Da bar imam više vremena!",
+      "Da je bar danas petak!",
       "Čekam te na klupi ispred zgrade."
      ]
     },
@@ -2096,8 +2097,8 @@
      "answer": "pick",
      "options": [
       "Šteta što nisi došao.",
-      "Da bar dođe leto!",
-      "Hoćeš li sladoled?"
+      "Hoćeš li sladoled?",
+      "Da sam krenuo ranije, stigao bih."
      ]
     }
    ]
@@ -2188,68 +2189,71 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Why did Alberto miss the train?",
-    "optionsLang": "en",
+    "question": "*Zašto je Alberto propustio voz?*",
+    "optionsLang": "sr",
     "options": [
-     "He left five minutes late",
-     "He was asleep",
-     "The train was cancelled"
+     "Krenuo je pet minuta kasnije",
+     "Spavao je",
+     "Voz nije došao"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Alberto: *Da sam krenuo pet minuta ranije, stigao bih. Trebalo je da slušam zamenika.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Who does he meet at the station?",
-    "optionsLang": "en",
+    "question": "*Koga je Alberto sreo na stanici?*",
+    "optionsLang": "sr",
     "options": [
-     "A policeman looking for a lost bag",
-     "An old man who once missed a train",
-     "His new deputy, who's early for once"
+     "Dedu koji je propustio voz",
+     "Druga iz Milana",
+     "Jednu devojku"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Alberto: *Čekaj… sedi neki deda na klupi. Kaže da je i on propustio voz.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What does the old man's story have to do with Una?",
-    "optionsLang": "en",
+    "question": "*Kako se zvala devojka koja je čekala dedu?*",
+    "optionsLang": "sr",
     "options": [
-     "The girl may be her granny",
-     "He knows Nenad",
-     "He's Miloš's grandfather"
+     "Lidija",
+     "Una",
+     "Duda"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Alberto: *Da je stigao na taj voz, oženio bi se njom. Zvala se Duda.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Zašto si propustio voz?",
-    "translation": "Why did you miss the train?",
-    "options": [
-     "Trebalo je da krenuo ranije.",
-     "Za sat vremena. Mora da sam jedini čovek na stanici.",
-     "Trebalo je da krenem ranije."
+    "type": "fill",
+    "text": "Trebalo je da ___ ranije.",
+    "translation": "I should have set off earlier.",
+    "accepted": [
+     "krenem"
     ],
-    "correct": 2
+    "options": [
+     "krenuo",
+     "krenem"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "una",
-    "line": "Da sam bar tu sa tobom!",
-    "translation": "If only I were there with you!",
-    "options": [
-     "Šteta da jesi!",
-     "Pre šezdeset pet godina, kaže. Čekala ga je devojka u jednom selu u Srbiji.",
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "It's a pity you aren't!",
+    "accepted": [
      "Šteta što nisi!"
     ],
-    "correct": 2
+    "distractors": [
+     "uslugu",
+     "vratila"
+    ]
    },
    {
     "id": "e7",
@@ -2268,8 +2272,8 @@
     "answer": "pick",
     "options": [
      "Čekala ga je devojka u Srbiji.",
-     "Zaboravi prošlost.",
-     "Hoćeš li sladoled?"
+     "Učitelj mi je bio kao drugi otac.",
+     "Otkad se ti bojiš mačke?"
     ]
    },
    {

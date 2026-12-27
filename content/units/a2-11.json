@@ -356,55 +356,45 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Whose is the phone?",
-     "optionsLang": "en",
+     "question": "*Čiji je telefon?*",
+     "optionsLang": "sr",
      "options": [
-      "Marko's",
-      "Dad's",
-      "Ana's"
+      "Tatin",
+      "Anin",
+      "Markov"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *To je Markov telefon. Marko je opet zaboravio!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Whose are the glasses?",
-     "optionsLang": "en",
+     "question": "*Čije su naočare?*",
+     "optionsLang": "sr",
      "options": [
-      "Jelena's",
-      "Marko's",
-      "Una's dad's"
+      "Tatine",
+      "Markove",
+      "Jelenine"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Una: *Naočare su tatine! Bio je ovde juče.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Čiji je ovo telefon?",
+     "type": "listen",
+     "text": "Čiji je ovo telefon?",
      "translation": "Whose phone is this?",
-     "options": [
-      "Markov.",
-      "Markova.",
-      "Marko je."
-     ],
-     "correct": 0
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Čija je ova jakna?",
+     "type": "listen",
+     "text": "Čija je ova jakna?",
      "translation": "Whose jacket is this?",
-     "options": [
-      "Jelena je jakna.",
-      "Jelenina.",
-      "Jelenin."
-     ],
-     "correct": 1
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -485,9 +475,9 @@
      "translation": "Whose beer is this?",
      "answer": "pick",
      "options": [
-      "Ovo je jakna mog brata.",
       "Čije je ovo pivo?",
-      "Ona je naša snaja."
+      "Ovo je tatin auto.",
+      "Ovo je moje pivo!"
      ]
     },
     {
@@ -525,8 +515,8 @@
       "Whose house is this?"
      ],
      "distractors": [
-      "blue",
-      "brother"
+      "mum's",
+      "someone"
      ]
     },
     {
@@ -610,9 +600,9 @@
      "translation": "Mum's cake is the best.",
      "answer": "pick",
      "options": [
-      "Ovo je moje pivo!",
+      "Čija je ovo kuća?",
       "Mamin kolač je najbolji.",
-      "Od mog brata."
+      "Telefon je u torbi."
      ]
     },
     {
@@ -650,8 +640,8 @@
       "Dad's car is old."
      ],
      "distractors": [
-      "this",
-      "bag"
+      "burek",
+      "jacket"
      ]
     },
     {
@@ -738,9 +728,9 @@
      "translation": "Marko's jacket is black.",
      "answer": "pick",
      "options": [
-      "To je Markov punjač.",
+      "Nenad je Unin tata.",
       "Markova jakna je crna.",
-      "Babin burek je najbolji!"
+      "Neko je zaboravio naočare."
      ]
     },
     {
@@ -777,8 +767,8 @@
       "Tara's charger doesn't work."
      ],
      "distractors": [
-      "beer",
-      "these"
+      "una",
+      "are"
      ]
     },
     {
@@ -861,9 +851,9 @@
      "translation": "I was at my brother's.",
      "answer": "pick",
      "options": [
+      "Markova jakna je crna.",
       "Bio sam kod mog brata.",
-      "Ovo je moje pivo!",
-      "Markov telefon."
+      "Ovo je mamina sarma."
      ]
     },
     {
@@ -886,8 +876,8 @@
       "I have a message from my brother."
      ],
      "distractors": [
-      "in",
-      "these"
+      "it's",
+      "italy"
      ]
     },
     {
@@ -983,9 +973,9 @@
      "translation": "Is Lidija my future mother-in-law?",
      "answer": "pick",
      "options": [
+      "Markova jakna je crna.",
       "Lidija je moja buduća tašta?",
-      "Telefon je u torbi.",
-      "Ana je Markova devojka."
+      "Tarin punjač ne radi."
      ]
     },
     {
@@ -1008,8 +998,8 @@
       "She's our daughter-in-law."
      ],
      "distractors": [
-      "a",
-      "beer"
+      "charger",
+      "old"
      ]
     },
     {
@@ -1105,9 +1095,9 @@
      "translation": "These are Dad's glasses.",
      "answer": "pick",
      "options": [
-      "Ovo su tatine naočare.",
-      "Una, moja buduća žena!",
-      "Babin burek je odličan."
+      "Neko je pojeo moju tortu!",
+      "Čiji je ovo telefon?",
+      "Ovo su tatine naočare."
      ]
     },
     {
@@ -1145,7 +1135,7 @@
      ],
      "distractors": [
       "glasses",
-      "girlfriend"
+      "think"
      ]
     },
     {
@@ -1164,9 +1154,9 @@
      "translation": "Someone ate my cake!",
      "answer": "pick",
      "options": [
-      "Ovo je moje pivo!",
-      "Babin kolač je na stolu.",
-      "Neko je pojeo moju tortu!"
+      "Neko je pojeo moju tortu!",
+      "Torba je kod Marka.",
+      "Čiji je ovo punjač?"
      ]
     },
     {
@@ -1185,9 +1175,9 @@
      "translation": "The phone is in the bag.",
      "answer": "pick",
      "options": [
-      "Gde je moja torba?",
-      "Markov telefon.",
-      "Telefon je u torbi."
+      "Ovo nije Markov, ovo je moj.",
+      "Telefon je u torbi.",
+      "Tast i tašta."
      ]
     }
    ]
@@ -1215,8 +1205,8 @@
      "answer": "pick",
      "options": [
       "Ovo je najbolji dan!",
-      "Ona je naša snaja.",
-      "Nenad je Unin tata."
+      "Unina jakna je plava.",
+      "Stan mog brata je u Italiji."
      ]
     },
     {
@@ -1236,8 +1226,8 @@
      "answer": "pick",
      "options": [
       "Babin kolač je na stolu.",
-      "Babin burek je najbolji!",
-      "Ovo je najbolji dan!"
+      "Čije su ovo naočare?",
+      "Ovo je tatin auto."
      ]
     },
     {
@@ -1256,9 +1246,9 @@
      "translation": "Ana is my best friend.",
      "answer": "pick",
      "options": [
-      "Čiji je ovo punjač?",
       "Ana je moja najbolja drugarica.",
-      "Gde je moja torba?"
+      "Čije je ovo pivo?",
+      "Čija je ovo torba?"
      ]
     },
     {
@@ -1352,8 +1342,8 @@
       "Whose handbag is this?"
      ],
      "distractors": [
-      "excellent",
-      "from"
+      "sarma",
+      "blue"
      ]
     },
     {
@@ -1379,8 +1369,8 @@
       "This is Una's key ring."
      ],
      "distractors": [
-      "cooks",
-      "think"
+      "ana",
+      "marko's"
      ]
     },
     {
@@ -1406,8 +1396,8 @@
       "The headphones are rechargeable."
      ],
      "distractors": [
-      "their",
-      "girlfriend"
+      "blue",
+      "friend"
      ]
     },
     {
@@ -1589,16 +1579,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Jesi li video moj telefon?",
-     "translation": "Have you seen my phone?",
-     "options": [
-      "Jesam, kod nas je!",
-      "Markov je.",
-      "Jesi, kod nas je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I have, it's at our place!",
+     "accepted": [
+      "Jesam, kod nas je!"
      ],
-     "correct": 0
+     "distractors": [
+      "idete",
+      "Italija"
+     ]
     },
     {
      "id": "e3",
@@ -1650,9 +1640,9 @@
      "translation": "Tara's charger is in the bag.",
      "answer": "pick",
      "options": [
-      "Ovo je Unin telefon.",
       "Tarin punjač je u torbi.",
-      "Unina mama je Lidija."
+      "Moja tašta odlično kuva.",
+      "Mamin kolač je najbolji."
      ]
     },
     {
@@ -1671,9 +1661,9 @@
      "translation": "Whose is this bag?",
      "answer": "pick",
      "options": [
-      "Una, moja buduća žena!",
       "Čija je ova torba?",
-      "Tatin auto je star."
+      "Ana je Markova devojka.",
+      "Ti si naš zet!"
      ]
     },
     {
@@ -1692,9 +1682,9 @@
      "translation": "Dad's phone is old.",
      "answer": "pick",
      "options": [
-      "Ona je naša snaja.",
       "Tatin telefon je stari.",
-      "Mamin kolač!"
+      "Unina mama je Lidija.",
+      "Ana je moja najbolja drugarica."
      ]
     },
     {

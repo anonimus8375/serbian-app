@@ -200,6 +200,14 @@
    "en": "full (plural)",
    "vocab": "sit"
   },
+  "sinova": {
+   "en": "sons (genitive)",
+   "vocab": "sin"
+  },
+  "ženi": {
+   "en": "woman, wife (to, for)",
+   "vocab": "zena"
+  },
   "kraljica": {
    "en": "queen",
    "vocab": "kraljica"
@@ -501,68 +509,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the dragon like?",
-     "optionsLang": "en",
+     "question": "*Kakav je zmaj?*",
+     "optionsLang": "sr",
      "options": [
-      "Wicked",
-      "Hungry",
-      "Very old"
+      "Gladan",
+      "Star",
+      "Zao"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Ne, gladan. Živeo je u kuli, preko sedam gora i sedam mora.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does the princess have instead of a sword?",
-     "optionsLang": "en",
+     "question": "*Šta je imala princeza?*",
+     "optionsLang": "sr",
      "options": [
-      "A golden apple",
-      "A magic horse",
-      "A magic pot"
+      "Zlatnu jabuku",
+      "Čarobni lonac",
+      "Čarobni mač"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Ima. Princeza nije imala mač, nego lonac. Čarobni lonac!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Who falls asleep?",
-     "optionsLang": "en",
+     "question": "*Ko je zaspao?*",
+     "optionsLang": "sr",
      "options": [
-      "Alberto",
       "Marko",
-      "The little girl"
+      "Mala",
+      "Alberto"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Ana: *Ne spava ona, Alberto. Marko spava.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Kako počinje bajka?",
-     "translation": "How does a fairy tale begin?",
-     "options": [
-      "Bila jednom jedan car…",
-      "Bio jednom jedan car…",
-      "Kad budem znao, reći ću ti."
+     "type": "fill",
+     "text": "___ jednom jedan car…",
+     "translation": "Once upon a time there was an emperor.",
+     "accepted": [
+      "Bio"
      ],
-     "correct": 1
+     "options": [
+      "Bila",
+      "Bio"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "A kraj bajke?",
-     "translation": "And the end of the tale?",
-     "options": [
-      "I živeli su srećan do kraj života.",
-      "I živeli su srećno do kraja života.",
-      "Ljubav na prvi pogled, bar moja!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "And they lived happily ever after.",
+     "accepted": [
+      "I živeli su srećno do kraja života."
      ],
-     "correct": 1
+     "distractors": [
+      "prugasta",
+      "jesam"
+     ]
     },
     {
      "id": "e7",
@@ -650,9 +661,9 @@
      "translation": "She lived over seven mountains and seven seas.",
      "answer": "pick",
      "options": [
+      "Bio jednom jedan car, i imao je tri sina.",
       "Živela je preko sedam gora i sedam mora.",
-      "Zla veštica živi u kuli.",
-      "Bio jednom jedan car, i imao je tri sina."
+      "Tri princeze, a samo jedan junak!"
      ]
     },
     {
@@ -675,8 +686,8 @@
       "The emperor had three sons and one daughter."
      ],
      "distractors": [
-      "no",
-      "wait"
+      "good",
+      "wicked"
      ]
     },
     {
@@ -783,9 +794,9 @@
      "translation": "The dragon guards the golden apple.",
      "answer": "pick",
      "options": [
-      "Princeza živi u kuli, a radi od kuće.",
-      "Zmaj ne jede princeze, on jede pitu.",
-      "Zmaj čuva zlatnu jabuku."
+      "Zmaj čuva zlatnu jabuku.",
+      "Tri princeze, a samo jedan junak!",
+      "Bio jednom jedan Italijan u Beogradu."
      ]
     },
     {
@@ -808,8 +819,8 @@
       "The emperor was wicked, and the empress was good."
      ],
      "distractors": [
-      "song",
-      "have"
+      "know",
+      "first"
      ]
     },
     {
@@ -894,9 +905,9 @@
      "translation": "\"Kći\" is an old word for daughter.",
      "answer": "pick",
      "options": [
-      "Išao je tri dana i tri noći.",
-      "Kći je stara reč za ćerku.",
-      "I živeli su srećno do kraja života."
+      "Zrno kafe miriše divno.",
+      "Kad budeš gladan, posadi ovo.",
+      "Kći je stara reč za ćerku."
      ],
      "grammar": "tale-telling"
     },
@@ -932,8 +943,8 @@
       "Said the emperor: \"Whoever beats the dragon gets the castle!\""
      ],
      "distractors": [
-      "but",
-      "saved"
+      "a",
+      "after"
      ]
     },
     {
@@ -962,9 +973,9 @@
      "translation": "The empress has a golden dress.",
      "answer": "pick",
      "options": [
-      "Hrabri junak je spasao princezu.",
-      "Carica ima zlatnu haljinu.",
-      "Svaka pesma ima svoju bajku."
+      "Dudina rakija je čarobna!",
+      "Reče car: \"Ko pobedi zmaja, dobija dvorac!\"",
+      "Carica ima zlatnu haljinu."
      ]
     },
     {
@@ -1037,9 +1048,9 @@
      "translation": "There was nobody in the castle, only a cat.",
      "answer": "pick",
      "options": [
+      "Moje najveće bogatstvo je Una.",
       "U dvorcu nije bilo nikoga, samo mačka.",
-      "Spasi me od zmaja!",
-      "Jedna zlatna jabuka, tri sina."
+      "I živeli su srećno."
      ]
     },
     {
@@ -1062,8 +1073,8 @@
       "He fights with his sword for three days and three nights."
      ],
      "distractors": [
-      "she's",
-      "balcony"
+      "nobody",
+      "brave"
      ]
     },
     {
@@ -1170,9 +1181,9 @@
      "translation": "\"My golden one, my golden one…\" What's that Zoran's singing?",
      "answer": "pick",
      "options": [
-      "I živeli su srećno do kraja života.",
-      "\"Zlatna moja, zlatna…\" Šta to Zoran peva?",
-      "Idući kući, srete ona medveda."
+      "Bio jednom jedan Italijan u Beogradu.",
+      "Živela je preko sedam gora i sedam mora.",
+      "\"Zlatna moja, zlatna…\" Šta to Zoran peva?"
      ]
     },
     {
@@ -1285,8 +1296,8 @@
      "translation": "He didn't have a sword, but he had a phone.",
      "answer": "pick",
      "options": [
-      "Znam ovu pesmu!",
-      "Bio jednom jedan Italijan u Beogradu.",
+      "Išao je tri dana i tri noći.",
+      "Stare pesme pričaju bajke.",
       "Nije imao mač, ali je imao telefon."
      ]
     },
@@ -1310,8 +1321,8 @@
       "He went over seven seas because of love."
      ],
      "distractors": [
-      "girl",
-      "dragon"
+      "fairy",
+      "her"
      ]
     },
     {
@@ -1391,9 +1402,9 @@
      "translation": "One golden apple, three sons.",
      "answer": "pick",
      "options": [
-      "Jedna zlatna jabuka, tri sina.",
-      "Junak uze mač i ode u dvorac.",
-      "Dvorac ima sto soba."
+      "Dođe zmaj!",
+      "U dvorcu nije bilo nikoga, samo mačka.",
+      "Jedna zlatna jabuka, tri sina."
      ]
     },
     {
@@ -1412,9 +1423,9 @@
      "translation": "A wicked man has no friends.",
      "answer": "pick",
      "options": [
-      "Bio jednom jedan car.",
-      "Zao čovek nema prijatelja.",
-      "Bio jednom jedan stari dvorac."
+      "To je najveće jezero u Srbiji.",
+      "Prvo ode zmaju, pa caru.",
+      "Zao čovek nema prijatelja."
      ]
     },
     {
@@ -1433,9 +1444,9 @@
      "translation": "She isn't wicked, she's just tired.",
      "answer": "pick",
      "options": [
-      "Bila jednom jedna princeza.",
       "Nije ona zla, samo je umorna.",
-      "Tri princeze, a samo jedan junak!"
+      "\"Zlatna moja, zlatna…\" Šta to Zoran peva?",
+      "Bio jednom jedan car."
      ]
     },
     {
@@ -1454,9 +1465,9 @@
      "translation": "Tell us a fairy tale, Granny!",
      "answer": "pick",
      "options": [
-      "I živeli su srećno.",
-      "Bio jednom jedan car.",
-      "Ispričaj nam bajku, baba!"
+      "Ispričaj nam bajku, baba!",
+      "Zla veštica živi u kuli.",
+      "Princeza živi u kuli, a radi od kuće."
      ]
     },
     {
@@ -1491,7 +1502,7 @@
      "options": [
       "Junak uze mač i ode u dvorac.",
       "Spasi poslednji komad torte za mene!",
-      "Dođe zmaj!"
+      "Bajke nisu samo za decu."
      ]
     }
    ]
@@ -1518,9 +1529,9 @@
      "translation": "A coffee bean smells wonderful.",
      "answer": "pick",
      "options": [
-      "Junak uze mač i ode u dvorac.",
-      "Glad i zima, teška vremena.",
-      "Zrno kafe miriše divno."
+      "Zrno kafe miriše divno.",
+      "Bila jednom jedna princeza.",
+      "Srete junak zmaja u šumi."
      ]
     },
     {
@@ -1539,9 +1550,9 @@
      "translation": "Hunger's the best cook.",
      "answer": "pick",
      "options": [
+      "Srete junak zmaja u šumi.",
       "Glad je najbolji kuvar.",
-      "Išao je preko sedam mora zbog ljubavi.",
-      "Idući kući, srete ona medveda."
+      "Svi se smejahu, samo car ne."
      ]
     },
     {
@@ -1560,9 +1571,9 @@
      "translation": "My greatest treasure is Una.",
      "answer": "pick",
      "options": [
-      "I živeli su srećno do kraja života.",
-      "Moje najveće bogatstvo je Una.",
-      "Zla veštica živi u kuli."
+      "Junak uze mač i ode u dvorac.",
+      "Kći ne sluša ni cara.",
+      "Moje najveće bogatstvo je Una."
      ]
     },
     {
@@ -1581,9 +1592,9 @@
      "translation": "On her way home, she met a bear.",
      "answer": "pick",
      "options": [
-      "\"Zlatna moja, zlatna…\" Šta to Zoran peva?",
-      "Živela je preko sedam gora i sedam mora.",
-      "Idući kući, srete ona medveda."
+      "Dudina rakija je čarobna!",
+      "Idući kući, srete ona medveda.",
+      "Hrabra Tara ide kod zubara."
      ]
     },
     {
@@ -1602,9 +1613,9 @@
      "translation": "Everybody was laughing, except the emperor.",
      "answer": "pick",
      "options": [
+      "Posadi zrno, zalij ga i čekaj.",
       "Svi se smejahu, samo car ne.",
-      "Spasao sam mačku sa drveta.",
-      "Prvo ode zmaju, pa caru."
+      "Zao čovek nema prijatelja."
      ]
     },
     {
@@ -1632,8 +1643,8 @@
      "answer": "pick",
      "options": [
       "Iz zrna naraste drvo.",
-      "Car je imao tri sina i jednu kćer.",
-      "\"Zlatna moja, zlatna…\" Šta to Zoran peva?"
+      "Bio jednom jedan car, i imao je tri sina.",
+      "Zla veštica živi u kuli."
      ]
     }
    ]
@@ -1681,8 +1692,8 @@
       "The queen had no children."
      ],
      "distractors": [
-      "then",
-      "princesses"
+      "brave",
+      "said"
      ]
     },
     {
@@ -1708,8 +1719,8 @@
       "The king was sitting on the throne."
      ],
      "distractors": [
-      "man",
-      "and"
+      "dress",
+      "biggest"
      ]
     },
     {
@@ -1735,8 +1746,8 @@
       "The knight saved the princess."
      ],
      "distractors": [
-      "way",
-      "called"
+      "daughter",
+      "lives"
      ]
     },
     {
@@ -1832,8 +1843,8 @@
       "The wizard lives in the forest."
      ],
      "distractors": [
-      "tales",
-      "me"
+      "tower",
+      "grows"
      ]
     },
     {
@@ -1859,8 +1870,8 @@
       "The giant was good and sad."
      ],
      "distractors": [
-      "girl",
-      "listen"
+      "smells",
+      "rooms"
      ]
     },
     {
@@ -1965,8 +1976,8 @@
       "The fight lasted three days."
      ],
      "distractors": [
-      "wicked",
-      "once"
+      "own",
+      "ever"
      ]
     },
     {
@@ -1992,8 +2003,8 @@
       "He fought like a lion."
      ],
      "distractors": [
-      "up",
-      "now"
+      "hunger",
+      "flowers"
      ]
     },
     {
@@ -2019,8 +2030,8 @@
       "Careful, it's a trap!"
      ],
      "distractors": [
-      "over",
-      "programmer"
+      "this",
+      "days"
      ]
     },
     {
@@ -2112,8 +2123,8 @@
       "The king was greedy."
      ],
      "distractors": [
-      "una",
-      "good"
+      "smells",
+      "sons"
      ]
     },
     {
@@ -2139,8 +2150,8 @@
       "As a child I was disobedient."
      ],
      "distractors": [
-      "be",
-      "flowers"
+      "own",
+      "she's"
      ]
     },
     {
@@ -2286,9 +2297,9 @@
      "translation": "The castle has a hundred rooms.",
      "answer": "pick",
      "options": [
-      "Dvorac ima sto soba.",
-      "Stare pesme pričaju bajke.",
-      "Junak ima čarobni mač."
+      "Zmaj čuva zlatnu jabuku.",
+      "Svaka pesma ima svoju bajku.",
+      "Dvorac ima sto soba."
      ]
     },
     {
@@ -2307,9 +2318,9 @@
      "translation": "Three princesses, and only one hero!",
      "answer": "pick",
      "options": [
+      "Svi se smejahu, samo car ne.",
       "Tri princeze, a samo jedan junak!",
-      "I živeli su srećno.",
-      "Nije imao mač, ali je imao telefon."
+      "Jedna zlatna jabuka, tri sina."
      ]
     },
     {
@@ -2328,9 +2339,9 @@
      "translation": "The dragon doesn't eat princesses, he eats pie.",
      "answer": "pick",
      "options": [
-      "Znam ovu pesmu!",
       "Zmaj ne jede princeze, on jede pitu.",
-      "Svi se smejahu, samo car ne."
+      "U dvorcu nije bilo nikoga, samo mačka.",
+      "Reče car: \"Ko pobedi zmaja, dobija dvorac!\""
      ]
     },
     {
@@ -2349,9 +2360,9 @@
      "translation": "His daughter doesn't listen even to the emperor.",
      "answer": "pick",
      "options": [
-      "Čarobna reč je \"molim\".",
+      "Kad naraste, biće programer.",
       "Kći ne sluša ni cara.",
-      "U dvorcu nije bilo nikoga, samo mačka."
+      "Lidija peva pesmu o caru i devojci."
      ]
     },
     {
@@ -2450,68 +2461,65 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What does the emperor ask for?",
-    "optionsLang": "en",
+    "question": "*Šta car traži od sinova?*",
+    "optionsLang": "sr",
     "options": [
-     "The sharpest sword",
-     "An apple made of gold",
-     "The greatest treasure"
+     "Najlepši dvorac",
+     "Čarobni lonac",
+     "Najveće bogatstvo"
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Baba Duda: *Jednog dana reče car: \"Ko mi donese najveće bogatstvo, dobija dvorac.\"*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Who does the third son help?",
-    "optionsLang": "en",
+    "question": "*Kome je treći sin dao hleb?*",
+    "optionsLang": "sr",
     "options": [
-     "A dragon with a broken wing",
-     "His two older brothers",
-     "An old woman in the forest"
+     "Caru",
+     "Jednom zmaju",
+     "Jednoj staroj ženi"
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Baba Duda: *Bila je gladna, a on joj dade svoj hleb.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "Why was the seed the best gift?",
-    "optionsLang": "en",
+    "question": "*Zašto je zrno najveće bogatstvo?*",
+    "optionsLang": "sr",
     "options": [
-     "It was made of gold",
-     "It was magic and could talk",
-     "It fed the whole town"
+     "Zna da priča",
+     "Od zlata je",
+     "Od njega je ceo grad imao žito"
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Baba Duda: *Zlato se ne jede, ni mač. A iz zrna naraste žito za ceo grad.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "tara",
-    "line": "Uvek tri sina!",
-    "translation": "Always three sons!",
-    "options": [
-     "Ćuti i slušaj, Tara!",
-     "I živeli su srećno do kraja života.",
-     "Ćutiš i slušaš, Tara!"
-    ],
-    "correct": 0
+    "type": "listen",
+    "text": "Ćuti i slušaj, Tara!",
+    "translation": "Be quiet and listen, Tara!",
+    "answer": "type"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "duda",
-    "line": "Šta je najveće bogatstvo, sine?",
-    "translation": "What's the greatest treasure, son?",
-    "options": [
-     "Dobar srce, baba. I hleb!",
-     "Dobro srce, baba. I hleb!",
-     "I šta je doneo caru?"
+    "type": "fill",
+    "text": "___ srce, baba. I hleb!",
+    "translation": "A good heart, Grandma. And bread!",
+    "accepted": [
+     "Dobro"
     ],
-    "correct": 1
+    "options": [
+     "Dobar",
+     "Dobro"
+    ]
    },
    {
     "id": "e7",
@@ -2529,9 +2537,9 @@
     "translation": "And now, good night.",
     "answer": "pick",
     "options": [
-     "Kći ne sluša ni cara.",
-     "Zmaj ne jede princeze, on jede pitu.",
-     "A sad, laku noć."
+     "A sad, laku noć.",
+     "Svi se smejahu, samo car ne.",
+     "Živela je preko sedam gora i sedam mora."
     ]
    },
    {

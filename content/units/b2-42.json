@@ -552,68 +552,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Sara play?",
-     "optionsLang": "en",
+     "question": "*Šta je Sara igrala?*",
+     "optionsLang": "sr",
      "options": [
-      "A queen",
-      "The king",
-      "A tree"
+      "Kralja",
+      "Drvo",
+      "Princezu"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Sara: *Hvala! Ali ja sam igrala drvo.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What happened to the king?",
-     "optionsLang": "en",
+     "question": "*Gde je otišao kralj?*",
+     "optionsLang": "sr",
      "options": [
-      "He went to the seaside",
-      "He was killed in a battle",
-      "He married a peasant girl"
+      "Na selo",
+      "U rat",
+      "Na more"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Tara: *Niko! Kralj je otišao na more. Savremena umetnost!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What will Sara play next time?",
-     "optionsLang": "en",
+     "question": "*Koju ulogu Sara igra sledeći put?*",
+     "optionsLang": "sr",
      "options": [
-      "The king",
-      "A princess",
-      "The rain"
+      "Kišu",
+      "Princezu",
+      "Kralja"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Sara: *Kišu.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Kako ti se dopala predstava?",
-     "translation": "How did you like the play?",
-     "options": [
-      "U velikoj sali, u deset.",
-      "Dirljivo je! Ostao sam bez reč.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It's touching! I was left speechless.",
+     "accepted": [
       "Dirljiva je! Ostao sam bez reči."
      ],
-     "correct": 2
+     "distractors": [
+      "stotine",
+      "vrh"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Ja to ne razumem. To je umetnost?!",
-     "translation": "I don't understand it. That's art?!",
-     "options": [
-      "O ukusima se ne raspravlja, Nenade.",
-      "O ukusima se ne raspravlja, Nenad.",
-      "To je tatin kum."
+     "type": "fill",
+     "text": "O ukusima se ne raspravlja, ___.",
+     "translation": "There's no accounting for taste, Nenad.",
+     "accepted": [
+      "Nenade"
      ],
-     "correct": 0
+     "options": [
+      "Nenad",
+      "Nenade"
+     ]
     },
     {
      "id": "e7",
@@ -697,9 +700,9 @@
      "translation": "That music isn't to my taste.",
      "answer": "pick",
      "options": [
-      "To je najpoznatiji glumac u Srbiji.",
-      "Idemo na izložbu u petak.",
-      "Ta muzika nije po mom ukusu."
+      "Ta muzika nije po mom ukusu.",
+      "Vino, sir i savremena muzika.",
+      "Savremena muzika nije po mom ukusu."
      ]
     },
     {
@@ -722,8 +725,8 @@
       "He plays like a real artist."
      ],
      "distractors": [
-      "exhibition",
-      "music's"
+      "leading",
+      "most"
      ]
     },
     {
@@ -831,9 +834,9 @@
      "translation": "The film's about love, as always.",
      "answer": "pick",
      "options": [
-      "Idemo na izložbu.",
+      "Vajar živi u našoj ulici.",
       "Film je o ljubavi, kao i uvek.",
-      "To je njegovo najbolje delo."
+      "Idemo na izložbu."
      ]
     },
     {
@@ -856,8 +859,8 @@
       "The leading role was excellent, and the ending was boring."
      ],
      "distractors": [
-      "about",
-      "to"
+      "recommendation",
+      "nenad"
      ]
     },
     {
@@ -961,9 +964,9 @@
      "translation": "There are a thousand novels in the bookshop.",
      "answer": "pick",
      "options": [
-      "Na izložbi je bila samo jedna slika.",
-      "Zaplet je slab, a muzika odlična.",
-      "U knjižari ima hiljadu romana."
+      "Nije po mom ukusu.",
+      "U knjižari ima hiljadu romana.",
+      "Ko je najpoznatiji pisac kod vas?"
      ]
     },
     {
@@ -986,8 +989,8 @@
       "Una reads novels, and I read recipes."
      ],
      "distractors": [
-      "music",
-      "word"
+      "knows",
+      "family"
      ]
     },
     {
@@ -1093,9 +1096,9 @@
      "translation": "Tickets for the play are expensive.",
      "answer": "pick",
      "options": [
-      "Kako ti se dopao koncert?",
-      "Karte za predstavu su skupe.",
-      "Idemo na izložbu u petak."
+      "Zaplet je slab.",
+      "Glavna uloga je bila odlična, a kraj dosadan.",
+      "Karte za predstavu su skupe."
      ]
     },
     {
@@ -1118,8 +1121,8 @@
       "That isn't art, that's my coat!"
      ],
      "distractors": [
-      "café",
-      "novels"
+      "play",
+      "good"
      ]
     },
     {
@@ -1226,9 +1229,9 @@
      "translation": "Nenad loves the old classics.",
      "answer": "pick",
      "options": [
+      "Poezija je njegova velika ljubav.",
       "Nenad voli stare klasike.",
-      "Zaplet je slab.",
-      "Ovaj roman ima petsto strana!"
+      "Izložba traje do nedelje."
      ]
     },
     {
@@ -1251,8 +1254,8 @@
       "I read poetry slowly, word by word."
      ],
      "distractors": [
-      "plays",
-      "plot's"
+      "great",
+      "coat"
      ]
     },
     {
@@ -1360,9 +1363,9 @@
      "translation": "Your recommendation was excellent!",
      "answer": "pick",
      "options": [
+      "Film je o ljubavi, kao i uvek.",
       "Tvoja preporuka je bila odlična!",
-      "Idemo na glavnu ulicu.",
-      "O ukusima se ne raspravlja."
+      "Poezija je njegova velika ljubav."
      ]
     },
     {
@@ -1385,8 +1388,8 @@
       "Contemporary music isn't to my taste."
      ],
      "distractors": [
-      "stage",
-      "duda's"
+      "who",
+      "every"
      ]
     },
     {
@@ -1466,9 +1469,9 @@
      "translation": "The art museum's closed.",
      "answer": "pick",
      "options": [
+      "Moraš to da vidiš, ostavlja bez reči!",
       "Muzej umetnosti je zatvoren.",
-      "Čitam dobar roman.",
-      "Svira kao pravi umetnik."
+      "Glumac je dobio ulogu života."
      ]
     },
     {
@@ -1487,9 +1490,9 @@
      "translation": "It was so moving that I cried.",
      "answer": "pick",
      "options": [
-      "U knjižari ima hiljadu romana.",
-      "Bilo je tako dirljivo da sam plakala.",
-      "To je najpoznatiji glumac u Srbiji."
+      "Idemo na izložbu.",
+      "Ispričaj mi zaplet, ali bez kraja!",
+      "Bilo je tako dirljivo da sam plakala."
      ]
     },
     {
@@ -1508,9 +1511,9 @@
      "translation": "A bookshop and a café in one place!",
      "answer": "pick",
      "options": [
+      "Dve predstave za jednu kartu!",
       "Knjižara i kafić na jednom mestu!",
-      "Glavna uloga je bila odlična, a kraj dosadan.",
-      "Imaš li neku preporuku za vikend?"
+      "Savremena muzika nije po mom ukusu."
      ]
     },
     {
@@ -1530,8 +1533,8 @@
      "answer": "pick",
      "options": [
       "Poezija je njegova velika ljubav.",
-      "Nije po mom ukusu.",
-      "Taj film je klasik."
+      "Ta muzika nije po mom ukusu.",
+      "Bilo je tako dirljivo da sam plakala."
      ]
     },
     {
@@ -1551,8 +1554,8 @@
      "answer": "pick",
      "options": [
       "O ukusima se ne raspravlja.",
-      "Vino, sir i savremena muzika.",
-      "Kako ti se dopao koncert?"
+      "Ta pesma me ostavlja bez reči.",
+      "Vino, sir i savremena muzika."
      ]
     },
     {
@@ -1600,9 +1603,9 @@
      "translation": "Who's the most famous writer in your country?",
      "answer": "pick",
      "options": [
+      "O ukusima se ne raspravlja.",
       "Ko je najpoznatiji pisac kod vas?",
-      "Ta pesma je pravo remek-delo.",
-      "Tvoja preporuka je bila odlična!"
+      "Ko igra glavnu ulogu?"
      ]
     },
     {
@@ -1622,8 +1625,8 @@
      "answer": "pick",
      "options": [
       "Ko je ubio kralja?",
-      "Vidimo se u knjižari.",
-      "Ta pesma je pravo remek-delo."
+      "Svira kao pravi umetnik.",
+      "Ko igra glavnu ulogu?"
      ]
     },
     {
@@ -1642,9 +1645,9 @@
      "translation": "Who killed the princess, the dragon?",
      "answer": "pick",
      "options": [
-      "Čitam dobar roman.",
+      "To nije umetnost, to je moj kaput!",
       "Ko je ubio princezu, zmaj?",
-      "Na izložbi je bila samo jedna slika."
+      "Idemo na izložbu."
      ]
     },
     {
@@ -1663,9 +1666,9 @@
      "translation": "I didn't like that place.",
      "answer": "pick",
      "options": [
-      "Ta pesma me ostavlja bez reči.",
-      "Čitam roman o staroj porodici.",
-      "Nije mi se dopalo to mesto."
+      "Na pozornici je bila i mačka!",
+      "Nije mi se dopalo to mesto.",
+      "Dirljiva je! Ostao sam bez reči."
      ]
     },
     {
@@ -1684,9 +1687,9 @@
      "translation": "Do you have a book by Ivo Andrić?",
      "answer": "pick",
      "options": [
-      "Ovaj roman ima petsto strana!",
-      "Imaš li knjigu Ive Andrića?",
-      "Svako ima svoju ulogu u porodici."
+      "Pesme ovog pesnika zna svako dete.",
+      "Glavna uloga je bila odlična, a kraj dosadan.",
+      "Imaš li knjigu Ive Andrića?"
      ]
     },
     {
@@ -1746,8 +1749,8 @@
       "The acting was excellent."
      ],
      "distractors": [
-      "picture",
-      "this"
+      "loves",
+      "song's"
      ]
     },
     {
@@ -1773,8 +1776,8 @@
       "I'm taking you to the ballet."
      ],
      "distractors": [
-      "contemporary",
-      "cheese"
+      "museum's",
+      "family"
      ]
     },
     {
@@ -1800,8 +1803,8 @@
       "The auditorium was full."
      ],
      "distractors": [
-      "song",
-      "this"
+      "making",
+      "serbia"
      ]
     },
     {
@@ -1924,8 +1927,8 @@
       "This is a portrait of my grandma."
      ],
      "distractors": [
-      "his",
-      "leading"
+      "stage",
+      "artist"
      ]
     },
     {
@@ -1951,8 +1954,8 @@
       "It's oil on canvas."
      ],
      "distractors": [
-      "five",
-      "excellent"
+      "cow",
+      "accounting"
      ]
     },
     {
@@ -2057,8 +2060,8 @@
       "The melody sounds familiar."
      ],
      "distractors": [
-      "great",
-      "work"
+      "didn't",
+      "recipes"
      ]
     },
     {
@@ -2084,8 +2087,8 @@
       "This is my favourite line."
      ],
      "distractors": [
-      "art",
-      "thousand"
+      "child",
+      "evening"
      ]
     },
     {
@@ -2111,8 +2114,8 @@
       "The conductor was excellent."
      ],
      "distractors": [
-      "song",
-      "everybody"
+      "this",
+      "he's"
      ]
     },
     {
@@ -2208,8 +2211,8 @@
       "I read Serbian literature."
      ],
      "distractors": [
-      "pages",
-      "knows"
+      "it's",
+      "he's"
      ]
     },
     {
@@ -2235,8 +2238,8 @@
       "Who's the author of this book?"
      ],
      "distractors": [
-      "speechless",
-      "boring"
+      "best",
+      "eight"
      ]
     },
     {
@@ -2341,8 +2344,8 @@
       "This is a cultural centre."
      ],
      "distractors": [
-      "classics",
-      "most"
+      "best",
+      "on"
      ]
     },
     {
@@ -2368,8 +2371,8 @@
       "He has a musical talent."
      ],
      "distractors": [
-      "too",
-      "closed"
+      "sculptor's",
+      "reading"
      ]
     },
     {
@@ -2395,8 +2398,8 @@
       "This city inspires me."
      ],
      "distractors": [
-      "contemporary",
-      "andrić's"
+      "museum's",
+      "accounting"
      ]
     },
     {
@@ -2565,8 +2568,8 @@
      "answer": "pick",
      "options": [
       "Dve predstave za jednu kartu!",
-      "To nije umetnost, to je moj kaput!",
-      "Kako ti se dopalo jezero?"
+      "Imaš li neku preporuku za vikend?",
+      "To nije umetnost, to je moj kaput!"
      ]
     },
     {
@@ -2585,9 +2588,9 @@
      "translation": "There was a cat on the stage too!",
      "answer": "pick",
      "options": [
-      "Kako ti se dopao koncert?",
-      "Na pozornici je bila i mačka!",
-      "Zaplet je slab."
+      "Una čita romane, a ja recepte.",
+      "Nenad voli stare klasike.",
+      "Na pozornici je bila i mačka!"
      ]
     },
     {
@@ -2606,9 +2609,9 @@
      "translation": "Everybody has their role in the family.",
      "answer": "pick",
      "options": [
-      "Na izložbi je bila samo jedna slika.",
-      "Svako ima svoju ulogu u porodici.",
-      "Glavna uloga je bila odlična, a kraj dosadan."
+      "Ispričaj mi zaplet, ali bez kraja!",
+      "Svira kao pravi umetnik.",
+      "Svako ima svoju ulogu u porodici."
      ]
     },
     {
@@ -2627,8 +2630,8 @@
      "translation": "This artist died young.",
      "answer": "pick",
      "options": [
+      "Moja uloga je mala.",
       "Ovaj umetnik je umro mlad.",
-      "Moja baba voli romane Ive Andrića.",
       "Idemo na izložbu."
      ]
     },

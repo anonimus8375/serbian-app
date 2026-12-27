@@ -515,68 +515,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How does Lidija get the lowest price?",
-     "optionsLang": "en",
+     "question": "*Zašto je cena sad tako dobra?*",
+     "optionsLang": "sr",
      "options": [
-      "She takes a whole crate",
-      "She threatens to leave",
-      "She pays by card"
+      "Lidija plaća karticom",
+      "Lidija kupuje samo kilo",
+      "Lidija uzima celu gajbu"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Lidija: *A ako uzmem celu gajbu?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto do wrong?",
-     "optionsLang": "en",
+     "question": "*Koliko Alberto hoće da plati?*",
+     "optionsLang": "sr",
      "options": [
-      "He asks for a bag and then leaves",
-      "He offers more than the price",
-      "He only speaks Italian to them"
+      "Trista dinara",
+      "Četiristo dinara",
+      "Petsto dinara"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Alberto: *Četiristo? Odlično, hvala! Dajem Vam petsto!*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What does he buy?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto kupuje?*",
+     "optionsLang": "sr",
      "options": [
-      "Cherries",
-      "Plums",
-      "A melon"
+      "Šljive",
+      "Trešnje",
+      "Dinju"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Dobar dan. Koliko su trešnje?*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Trista dinara kilo.",
-     "translation": "Three hundred dinars a kilo.",
-     "options": [
-      "Može li malo jeftinije?",
-      "Mogu li malo jeftinije?",
-      "Mojim kolima!"
+     "type": "fill",
+     "text": "___ li malo jeftinije?",
+     "translation": "Could it be a bit cheaper?",
+     "accepted": [
+      "Može"
      ],
-     "correct": 0
+     "options": [
+      "Može",
+      "Mogu"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Pitaj koliko koštaju jagode.",
-     "translation": "Ask how much the strawberries are.",
-     "options": [
-      "Dobar dan, pošto je jagode?",
-      "Dobar dan, pošto su jagode?",
-      "Dvadeset evra po osobi."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Hello, how much are the strawberries?",
+     "accepted": [
+      "Dobar dan, pošto su jagode?"
      ],
-     "correct": 1
+     "distractors": [
+      "u",
+      "ortak"
+     ]
     },
     {
      "id": "e7",
@@ -664,9 +667,9 @@
      "translation": "Lower the price a bit, I'll take two.",
      "answer": "pick",
      "options": [
-      "Ti si mi važniji od posla.",
+      "Uzeo sam ga džabe, za pet evra!",
       "Spustite malo cenu, uzeću dva.",
-      "Kupili smo televizor na rate."
+      "Odlična cena, uzimam!"
      ]
     },
     {
@@ -689,8 +692,8 @@
       "I got it dirt cheap, for five euros!"
      ],
      "distractors": [
-      "or",
-      "won't"
+      "cheaper",
+      "strawberries"
      ]
     },
     {
@@ -798,9 +801,9 @@
      "translation": "A kilo of plums and two kilos of pears.",
      "answer": "pick",
      "options": [
-      "Mogu da platim tri meseca unapred.",
-      "Depozit je jedna kirija.",
-      "Kilo šljiva i dva kila krušaka."
+      "Kilo šljiva i dva kila krušaka.",
+      "Imaš ponudu iz Milana!",
+      "Kupili smo stari gramofon."
      ]
     },
     {
@@ -823,8 +826,8 @@
       "One crate's enough for us."
      ],
      "distractors": [
-      "where's",
-      "price"
+      "year",
+      "where's"
      ]
     },
     {
@@ -931,8 +934,8 @@
      "answer": "pick",
      "options": [
       "Je l' ispravan ovaj sat?",
-      "Džabe pričaš, neću.",
-      "Od šljiva se pravi rakija."
+      "Od šljiva se pravi rakija.",
+      "Gramofon je star, ali ispravan."
      ]
     },
     {
@@ -955,8 +958,8 @@
       "The flea market's only open at weekends."
      ],
      "distractors": [
-      "does",
-      "deposit's"
+      "paying",
+      "are"
      ]
     },
     {
@@ -1060,8 +1063,8 @@
      "answer": "pick",
      "options": [
       "Depozit je jedna kirija.",
-      "Tvoje jagode mirišu na leto.",
-      "Gde je buvlja pijaca?"
+      "Spustite malo cenu, uzeću dva.",
+      "Volim breskve više od jabuka."
      ]
     },
     {
@@ -1084,8 +1087,8 @@
       "If I pay a year in advance, can it be cheaper?"
      ],
      "distractors": [
-      "bought",
-      "got"
+      "pays",
+      "works"
      ]
     },
     {
@@ -1188,9 +1191,9 @@
      "translation": "I cook, you do the dishes. OK?",
      "answer": "pick",
      "options": [
-      "Buvlja pijaca radi samo vikendom.",
-      "Ja kuvam, ti pereš sudove. Važi?",
-      "Spusti cenu, pa ću razmisliti."
+      "Na buvljoj pijaci uvek nađeš nešto.",
+      "Spusti cenu, pa ću razmisliti.",
+      "Ja kuvam, ti pereš sudove. Važi?"
      ]
     },
     {
@@ -1213,8 +1216,8 @@
       "Offer them half, you'll see what they say."
      ],
      "distractors": [
-      "an",
-      "pay"
+      "market's",
+      "month's"
      ]
     },
     {
@@ -1318,8 +1321,8 @@
      "answer": "pick",
      "options": [
       "Kupili smo televizor na rate.",
-      "Prihvatam, ali samo ovaj put.",
-      "Možete li malo da spustite kiriju?"
+      "Kupio sam dve ploče na pijaci.",
+      "Jedna gajba šljiva, molim."
      ]
     },
     {
@@ -1342,8 +1345,8 @@
       "Agreed: you pay for the drinks, I'll pay for dinner."
      ],
      "distractors": [
-      "records",
-      "do"
+      "if",
+      "a"
      ]
     },
     {
@@ -1424,9 +1427,9 @@
      "translation": "I bought two records at the market.",
      "answer": "pick",
      "options": [
-      "Kupio sam telefon na rate.",
-      "Kupio sam dve ploče na pijaci.",
-      "Dajte mi kilo jagoda."
+      "Volim breskve više od jabuka.",
+      "Važi, dogovoreno!",
+      "Kupio sam dve ploče na pijaci."
      ]
     },
     {
@@ -1445,9 +1448,9 @@
      "translation": "Excuse me, young man, where's the post office?",
      "answer": "pick",
      "options": [
+      "Uzeo sam ga džabe, za pet evra!",
       "Izvinite, mladiću, gde je pošta?",
-      "Una se cenka bolje od mene.",
-      "Šljive su sa sela."
+      "Imaš ponudu iz Milana!"
      ]
     },
     {
@@ -1466,9 +1469,9 @@
      "translation": "These cakes smell nice.",
      "answer": "pick",
      "options": [
+      "Naći ćemo se na pola puta.",
       "Ovi kolači lepo mirišu.",
-      "Volim breskve više od jabuka.",
-      "Naći ćemo se na pola puta."
+      "Važi, dogovoreno!"
      ]
     },
     {
@@ -1495,9 +1498,9 @@
      "translation": "The flea market's full of people.",
      "answer": "pick",
      "options": [
-      "Na buvljoj pijaci uvek nađeš nešto.",
-      "Buvlja pijaca je puna ljudi.",
-      "Koja je poslednja cena?"
+      "Ako platim godinu unapred, je l' može jeftinije?",
+      "Može li malo jeftinije?",
+      "Buvlja pijaca je puna ljudi."
      ]
     },
     {
@@ -1516,9 +1519,9 @@
      "translation": "You bargain like Lidija!",
      "answer": "pick",
      "options": [
-      "Dogovoreno!",
-      "Ti se cenkaš kao Lidija!",
-      "Ja kuvam, ti pereš sudove. Važi?"
+      "Una se cenka bolje od mene.",
+      "Na pijaci se cenkaš, u prodavnici ne.",
+      "Ti se cenkaš kao Lidija!"
      ]
     }
    ]
@@ -1545,9 +1548,9 @@
      "translation": "The strawberries are sweet as honey.",
      "answer": "pick",
      "options": [
+      "Na buvljoj pijaci uvek nađeš nešto.",
       "Jagode su slatke kao med.",
-      "Naći ćemo se na pola puta.",
-      "Ako platim godinu unapred, je l' može jeftinije?"
+      "Od šljiva se pravi rakija."
      ]
     },
     {
@@ -1566,9 +1569,9 @@
      "translation": "I accept, but only this time.",
      "answer": "pick",
      "options": [
-      "Ovi kolači lepo mirišu.",
       "Prihvatam, ali samo ovaj put.",
-      "Ja kuvam, ti pereš sudove. Važi?"
+      "Kupio sam telefon na rate.",
+      "Ovi kolači lepo mirišu."
      ]
     },
     {
@@ -1587,9 +1590,9 @@
      "translation": "Buy a melon, please.",
      "answer": "pick",
      "options": [
-      "Prihvatam ponudu.",
-      "Kupi jednu dinju, molim te.",
-      "Dajte mi kilo trešanja."
+      "Odlična cena, uzimam!",
+      "Koja je poslednja cena?",
+      "Kupi jednu dinju, molim te."
      ]
     },
     {
@@ -1609,7 +1612,7 @@
      "answer": "pick",
      "options": [
       "Jedna gajba šljiva, molim.",
-      "Kupi jednu dinju, molim te.",
+      "Gde je buvlja pijaca?",
       "Je l' ispravan ovaj sat?"
      ]
     },
@@ -1630,8 +1633,8 @@
      "answer": "pick",
      "options": [
       "Imaš ponudu iz Milana!",
-      "Zašto se ne cenkaš?",
-      "Plaćam unapred."
+      "Uzeo sam ga džabe, za pet evra!",
+      "Kvalitet je važniji od cene."
      ]
     }
    ]
@@ -1666,9 +1669,9 @@
      "translation": "You're wasting your breath, I won't.",
      "answer": "pick",
      "options": [
-      "Plaćate li odmah ili na rate?",
-      "Ti se cenkaš kao Lidija!",
-      "Džabe pričaš, neću."
+      "Vratio mi je depozit.",
+      "Džabe pričaš, neću.",
+      "Nenad se ne cenka, on plati i ide."
      ]
     },
     {
@@ -1687,9 +1690,9 @@
      "translation": "Are you paying now or in instalments?",
      "answer": "pick",
      "options": [
-      "Spustite malo cenu, uzeću dva.",
-      "Plaćate li odmah ili na rate?",
-      "Nenad se ne cenka, on plati i ide."
+      "Niko se ne cenka u prodavnici.",
+      "Buvlja pijaca je puna ljudi.",
+      "Plaćate li odmah ili na rate?"
      ]
     },
     {
@@ -1708,9 +1711,9 @@
      "translation": "Quality's more important than price.",
      "answer": "pick",
      "options": [
-      "Breskve su zrele i mirišu lepo.",
-      "Kvalitet je važniji od cene.",
-      "Je l' ova dinja zrela?"
+      "Kupili smo televizor na rate.",
+      "Buvlja pijaca radi samo vikendom.",
+      "Kvalitet je važniji od cene."
      ]
     },
     {
@@ -1759,9 +1762,9 @@
      "translation": "Nenad doesn't bargain, he pays and goes.",
      "answer": "pick",
      "options": [
-      "Dogovoreno!",
-      "Kupio sam telefon na rate.",
-      "Nenad se ne cenka, on plati i ide."
+      "Važi, dogovoreno!",
+      "Nenad se ne cenka, on plati i ide.",
+      "Gramofon je star, ali ispravan."
      ]
     }
    ]
@@ -1813,8 +1816,8 @@
       "No market without haggling!"
      ],
      "distractors": [
-      "three",
-      "player"
+      "any",
+      "now"
      ]
     },
     {
@@ -1840,8 +1843,8 @@
       "The garage is full of junk."
      ],
      "distractors": [
-      "why",
-      "post"
+      "pays",
+      "whole"
      ]
     },
     {
@@ -1867,8 +1870,8 @@
       "The table is well preserved."
      ],
      "distractors": [
-      "cook",
-      "gave"
+      "do",
+      "quality's"
      ]
     },
     {
@@ -1995,8 +1998,8 @@
       "We bought it at a very good price."
      ],
      "distractors": [
-      "free",
-      "rent"
+      "is",
+      "free"
      ]
     },
     {
@@ -2022,8 +2025,8 @@
       "Can you bring the price down?"
      ],
      "distractors": [
-      "una",
-      "cheap"
+      "got",
+      "can't"
      ]
     },
     {
@@ -2049,8 +2052,8 @@
       "An agreement is an agreement."
      ],
      "distractors": [
-      "or",
-      "deposit's"
+      "don't",
+      "your"
      ]
     },
     {
@@ -2218,9 +2221,9 @@
      "translation": "I like peaches more than apples.",
      "answer": "pick",
      "options": [
-      "Gramofon je star, ali ispravan.",
-      "Odlična cena, uzimam!",
-      "Volim breskve više od jabuka."
+      "Dobar dan, pošto su jagode?",
+      "Volim breskve više od jabuka.",
+      "Prihvatam ponudu."
      ]
     },
     {
@@ -2239,9 +2242,9 @@
      "translation": "Three pears and one melon.",
      "answer": "pick",
      "options": [
-      "Kupi jednu dinju, molim te.",
-      "Gramofon je star, ali ispravan.",
-      "Tri kruške i jedna dinja."
+      "Zašto se ne cenkaš?",
+      "Tri kruške i jedna dinja.",
+      "Je l' ova dinja zrela?"
      ]
     },
     {
@@ -2260,9 +2263,9 @@
      "translation": "I like yoghurt and raspberries.",
      "answer": "pick",
      "options": [
-      "Je l' ova dinja zrela?",
-      "Naći ćemo se na pola puta.",
-      "Volim jogurt i maline."
+      "Volim jogurt i maline.",
+      "Orasi su odlični za kolače.",
+      "Buvlja pijaca radi samo vikendom."
      ]
     },
     {
@@ -2281,9 +2284,9 @@
      "translation": "Is this melon ripe?",
      "answer": "pick",
      "options": [
+      "Ništa nije džabe.",
       "Je l' ova dinja zrela?",
-      "Gde je buvlja pijaca?",
-      "Dogovoreno: ti plaćaš piće, ja večeru."
+      "Mladiću, Vaš kusur!"
      ]
     },
     {

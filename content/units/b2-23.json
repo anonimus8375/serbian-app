@@ -510,28 +510,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why can't Tara pay for lunch?",
-     "optionsLang": "en",
+     "question": "*Zašto Tara ne može da plati?*",
+     "optionsLang": "sr",
      "options": [
-      "She forgot her wallet",
-      "She's broke",
-      "She's paying next time"
+      "Kartica joj ne radi",
+      "Nema love",
+      "Zaboravila je novčanik"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Tara: *Kuliraj, to se tako kaže. Samo… nemam love.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Idemo na klopu?",
-     "translation": "Shall we go for some food?",
-     "options": [
-      "Može, ali nemam love!",
-      "Može, ali nemam lova!",
-      "Baš je dobar lik."
+     "type": "fill",
+     "text": "Može, ali nemam ___!",
+     "translation": "Sure, but I've got no cash!",
+     "accepted": [
+      "love"
      ],
-     "correct": 0
+     "options": [
+      "love",
+      "lova"
+     ]
     },
     {
      "id": "e4",
@@ -645,41 +646,43 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Tara think of Miloš?",
-     "optionsLang": "en",
+     "question": "*Kakav je Miloš, po Tari?*",
+     "optionsLang": "sr",
      "options": [
-      "He's boring",
-      "He's too old",
-      "She likes him"
+      "Smor",
+      "Dosadan",
+      "Kul"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Tara: *Miloš je kul, gotivim ga. Ali njegov novi cimer… smor!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the new flatmate really doing?",
-     "optionsLang": "en",
+     "question": "*Šta cimer stvarno radi?*",
+     "optionsLang": "sr",
      "options": [
-      "Sleeping all day",
-      "Studying for exams",
-      "Watching series"
+      "Gleda serije",
+      "Uči",
+      "Svira"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Tara: *Ma kakvi! Provalila sam ga: gleda serije.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "sara",
-     "line": "Kakav je Stefan?",
-     "translation": "What's Stefan like?",
-     "options": [
-      "Baš je dobar lik.",
-      "Baš je dobra lik.",
-      "Tobože u biblioteci!"
+     "type": "fill",
+     "text": "Baš je ___ lik.",
+     "translation": "He's a really good guy.",
+     "accepted": [
+      "dobar"
      ],
-     "correct": 0
+     "options": [
+      "dobra",
+      "dobar"
+     ]
     },
     {
      "id": "e5",

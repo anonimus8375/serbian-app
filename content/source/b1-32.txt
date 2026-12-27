@@ -31,6 +31,10 @@ misle = (they) think
 u poslednjem trenutku = at the last moment
 znamo = we know
 
+## forms
+kiriji ~ kirija = rent (after o)
+iznajmljuju ~ iznajmljivati = (they) rent
+
 ## english
 it seems to me = čini mi se
 thinks = misli
@@ -76,11 +80,11 @@ una: Ali ja sam ubeđena da se kupovina isplati. = But I'm convinced that buying
 you: Znaš šta? Predomislio sam se. Una je u pravu. = You know what? I've changed my mind. Una's right.
 nenad: Pametan momak! = Smart lad!
 
-qe: What does Una think of rent? -> It's money down the drain | It's cheap for this area | It's a good idea for now
-qe: Why does Alberto first prefer renting? -> They don't know where they'll work in five years | Rent is much cheaper than a loan just now | Lidija told him that flats will get cheaper
-qe: What happens in the end? -> Alberto changes his mind | Una changes her mind | Nenad gets angry
-say nenad: Kakav je tvoj stav? = What's your view? -> Čini mi se da je bolje da iznajmljujemo. | Čini ti se da je bolje da iznajmljujemo. | Pravo, pa levo, deset minuta peške.
-say una: Šta ti misliš? = What do you think? -> Po meni, ti si u pravu. | Po tebi, ti si u pravu. | Da bih stigao na posao.
+qs: Šta Una misli o kiriji? -> Da je to bacanje para | Da je dobra za sada | Da je veliki rizik @2
+qs: Zašto bi Alberto da iznajmljuju? -> Ne znaju gde će raditi | Kredit je jeftin | Vole svoj stan @7
+qs: Ko se predomislio? -> Alberto | Una | Nenad @10
+s tiles: Čini mi se da je bolje da iznajmljujemo. = It seems to me that it's better to rent.
+s listen: Po meni, ti si u pravu. = In my opinion, you're right.
 fill: ___ sam se. = I've changed my mind. -> Predomislio | Predomislila | Mislim
 match: stav = view; istina = truth; laž = lie; činjenica = fact; kredit = mortgage
 
@@ -175,7 +179,7 @@ roleplay: Your turn: give your opinion at lunch
 + Hvala, Nenade. -> end
 - Pametna devojka! :: He means you: *Hvala!*
 
-say jelena: Šta misliš o Beogradu? = What do you think of Belgrade? -> Po meni, to je najlepši grad. | Po tebi, to je najlepši grad. | Da bih živeo sa Unom.
+s tiles: Po meni, to je najlepši grad. = In my opinion, it's the most beautiful city.
 s type: Mislim da nije istina. = I don't think it's true.
 s tiles: Smatram da je to pametno. = I think that's sensible.
 s listen: Kakav je tvoj stav? = What's your position?
@@ -204,6 +208,7 @@ s pick: Ako se predomisliš, javi mi. = If you change your mind, let me know.
 s listen: Uvek sve radim u poslednjem trenutku. = I always do everything at the last moment.
 s pick: Smatraš li da je to dobro? = Do you think that's good?
 s listen: Ipak je bolje kupiti. = It's still better to buy.
+s listen: Kupili su stan bez kredita. = They bought a flat without a mortgage.
 
 ## extra Worth it?
 vrednost = value [n f] | Ova slika ima veliku vrednost. = This picture has great value.

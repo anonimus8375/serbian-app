@@ -40,6 +40,9 @@ zar ne = isn't it? right?
 nakit = jewellery [n m]
 torbu = bag (as object)
 
+## forms
+vrati ~ vratiti = (that he, she) returns, takes back
+
 ## english
 i'm just looking = samo gledam
 shopping centre = tržni centar
@@ -94,10 +97,10 @@ prodavacica: Možete, sa računom. = You can, with the receipt.
 you: Super. Možete li da zapakujete? = Great. Can you gift-wrap it?
 prodavacica: Naravno. Platite na kasi. = Of course. Pay at the till.
 
-qe: What does Alberto buy? -> A red scarf | A blue scarf | Perfume
-qe: Can he return it? -> Yes, with the receipt | Yes, but only on Saturday | No, it was on sale
-say prodavacica: Mogu li da Vam pomognem? = Can I help you? -> Samo gledam, hvala. | Samo gledaš, hvala. | Tražim li.
-say prodavacica: Za koga je poklon? = Who's the present for? -> Za Uninu mamu. | Za Unina mama. | Poklon je.
+qs: Koji šal je za Unu? -> Crveni šal | Plavi šal | Crni šal @8
+qs: Može li Alberto da vrati šal? -> Može, sa računom | Može, ali samo u subotu | Ne može @9
+fill: Samo ___, hvala. = I'm just looking, thanks. -> gledam | gledaš
+s tiles: Za Uninu mamu. = For Una's mum.
 q: “Can you gift-wrap it?”: -> Možete li da zapakujete? | Mogu li da zapakujete? | Možete li zapakujete?
 match: tržni centar = shopping centre; šal = scarf; parfem = perfume; zar ne = isn't it? right?; u drugoj boji = in another colour
 
@@ -194,7 +197,7 @@ roleplay: Your turn: buy Lidija's present
 + Mogu li da vratim ako joj se ne sviđa? -> end
 - Možeš li? :: Use *Vi* with the shop assistant: *Možete li da zapakujete?*
 
-say una: Šta si kupio za mamu? = What did you buy for Mum? -> Crveni šal, na sniženju! | Crvena šal. | Kupio je.
+s listen: Crveni šal, na sniženju! = A red scarf, on sale!
 s type: U tržnom centru je gužva. = It's busy in the shopping centre.
 s tiles: Sve je na sniženju! = Everything's on sale!
 s listen: Dvadeset odsto popusta! = Twenty percent off!
@@ -224,6 +227,8 @@ s listen: Šta tražite? Samo gledam. = What are you looking for? I'm just looki
 s pick: Video sam Marka u tržnom centru. = I saw Marko in the shopping centre.
 s pick: Nemate veći broj? = You don't have a bigger size?
 s listen: Tražim nešto za taštu. = I'm looking for something for my mother-in-law.
+s listen: Mogu li da Vam pomognem? = Can I help you?
+s listen: Nemate račun? = You don't have the receipt? (polite)
 
 ## extra In the shop window
 izlog = shop window [n m] | Gledam patike u izlogu. = I'm looking at the trainers in the window. | u izlogu = in the window

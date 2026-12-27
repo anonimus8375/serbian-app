@@ -149,6 +149,10 @@
   "na četvrtom spratu": {
    "en": "on the fourth floor"
   },
+  "nose": {
+   "en": "(they) carry",
+   "vocab": "nositi"
+  },
   "preseljenje": {
    "en": "move (to a new home)",
    "vocab": "preseljenje"
@@ -400,68 +404,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What do they carry first?",
-     "optionsLang": "en",
+     "question": "*Šta nose prvo?*",
+     "optionsLang": "sr",
      "options": [
-      "The bed",
-      "The boxes",
-      "The sofa"
+      "Krevet",
+      "Kauč",
+      "Kutije"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Marko: *Prvo kutije, pa nameštaj.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's in the heavy box?",
-     "optionsLang": "en",
+     "question": "*Zašto je kutija teška?*",
+     "optionsLang": "sr",
      "options": [
-      "Books",
-      "Plates",
-      "Clothes"
+      "Tu su patike",
+      "Tu je hrana",
+      "Tu su knjige"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Ana: *Pazi, ta kutija je teška! Unutra su knjige.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the problem with the new flat?",
-     "optionsLang": "en",
+     "question": "*Šta nema novi stan?*",
+     "optionsLang": "sr",
      "options": [
-      "There's no lift",
-      "It has no terrace",
-      "It's small and dark"
+      "Kuhinju",
+      "Lift",
+      "Terasu"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Marko: *Novi stan je veći i ima terasu. Ali nema lift!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Pazi, teško je!",
-     "translation": "Careful, it's heavy!",
-     "options": [
-      "Polako… Gde da ga stavim?",
-      "Polako… Gde ga je stavio?",
-      "Ja sam platio."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Slowly… Where should I put it?",
+     "accepted": [
+      "Polako… Gde da ga stavim?"
      ],
-     "correct": 0
+     "distractors": [
+      "vratiš",
+      "sinoć"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Pravimo useljenje u subotu!",
-     "translation": "We're having a housewarming on Saturday!",
-     "options": [
-      "Po mom mišljenju, Ana.",
-      "Super, iselili smo se!",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Great, we'll come!",
+     "accepted": [
       "Super, doći ćemo!"
      ],
-     "correct": 2
+     "distractors": [
+      "radiš",
+      "bolji"
+     ]
     },
     {
      "id": "e7",
@@ -529,9 +536,9 @@
      "translation": "Marko and Ana are moving to a bigger flat.",
      "answer": "pick",
      "options": [
+      "Ima još mesta u kombiju.",
       "Marko i Ana se sele u veći stan.",
-      "Gde ćeš da staviš orman?",
-      "Iselili smo se iz starog stana."
+      "Imamo nove stolice."
      ]
     },
     {
@@ -554,8 +561,8 @@
       "Put the books in boxes."
      ],
      "distractors": [
-      "got",
-      "housewarming"
+      "many",
+      "together"
      ]
     },
     {
@@ -652,9 +659,9 @@
      "translation": "Carry the boxes out of the van.",
      "answer": "pick",
      "options": [
-      "Pozvali su nas na useljenje u subotu.",
-      "Pravimo ručak za sve.",
-      "Nosi kutije iz kombija."
+      "Nosi kutije iz kombija.",
+      "Idemo na žurku kod Marka.",
+      "Kutija je u sobi."
      ]
     },
     {
@@ -677,8 +684,8 @@
       "There's still room in the van."
      ],
      "distractors": [
-      "we're",
-      "want"
+      "careful",
+      "them"
      ]
     },
     {
@@ -776,9 +783,9 @@
      "translation": "We're carrying the sofa up to the fourth floor.",
      "answer": "pick",
      "options": [
-      "Ovo je četvrti put da zovem!",
-      "Nosimo kauč na četvrti sprat.",
-      "Kasnim jer nema autobusa."
+      "Deca spavaju u sobi.",
+      "Jeste li raspakovali sve?",
+      "Nosimo kauč na četvrti sprat."
      ]
     },
     {
@@ -801,8 +808,8 @@
       "They've got a lot of furniture."
      ],
      "distractors": [
-      "picture",
-      "what"
+      "have",
+      "lamp"
      ]
     },
     {
@@ -900,9 +907,9 @@
      "translation": "We've moved out of the old flat.",
      "answer": "pick",
      "options": [
-      "Kombi je dole.",
       "Iselili smo se iz starog stana.",
-      "Iz starog stana nosimo samo kauč."
+      "Slika je na zidu.",
+      "Kutija je u sobi."
      ]
     },
     {
@@ -925,8 +932,8 @@
       "It's a flat with a terrace."
      ],
      "distractors": [
-      "anything",
-      "table"
+      "what",
+      "has"
      ]
     },
     {
@@ -1024,9 +1031,9 @@
      "translation": "The picture's on the wall.",
      "answer": "pick",
      "options": [
+      "Srećno useljenje!",
       "Slika je na zidu.",
-      "Gde da stavim policu?",
-      "Ovo je četvrti put da zovem!"
+      "Selimo se."
      ]
     },
     {
@@ -1065,8 +1072,8 @@
       "I don't know where I put the keys."
      ],
      "distractors": [
-      "lots",
-      "together"
+      "bed",
+      "are"
      ]
     },
     {
@@ -1150,9 +1157,9 @@
      "translation": "What shall we take to the housewarming?",
      "answer": "pick",
      "options": [
-      "Kombi je dole.",
+      "Kada se seliš?",
       "Šta da ponesemo na useljenje?",
-      "Pozvali su nas na useljenje u subotu."
+      "Ima mesta za sve."
      ]
     },
     {
@@ -1175,8 +1182,8 @@
       "We bought them a lamp for the housewarming."
      ],
      "distractors": [
-      "full",
-      "what"
+      "day",
+      "happy"
      ]
     },
     {
@@ -1251,9 +1258,9 @@
      "translation": "There are boxes everywhere!",
      "answer": "pick",
      "options": [
+      "Stavi tu lampu ovde, pored kauča.",
       "Kutije su svuda!",
-      "Kutije su još u kombiju.",
-      "Kombi je dole."
+      "Ovaj zid je lep."
      ]
     },
     {
@@ -1272,8 +1279,8 @@
      "translation": "I need to unpack the kitchen.",
      "answer": "pick",
      "options": [
-      "Novi nameštaj je lep, ali skup.",
-      "Pazi, teško je!",
+      "Gde da stavim ovo?",
+      "Uselili smo se, ali nismo raspakovali ništa.",
       "Treba da raspakujem kuhinju."
      ]
     },
@@ -1293,9 +1300,9 @@
      "translation": "We've got new chairs.",
      "answer": "pick",
      "options": [
-      "Stari stan je bio mali.",
-      "Uselili smo se, ali nismo raspakovali ništa.",
-      "Imamo nove stolice."
+      "Imamo nove stolice.",
+      "Selimo se jer nam treba više mesta.",
+      "Gde je kombi?"
      ]
     },
     {
@@ -1316,7 +1323,7 @@
      "options": [
       "Uselili smo se, ali nismo raspakovali ništa.",
       "Stavi tu lampu ovde, pored kauča.",
-      "Imamo kombi za ceo dan."
+      "Stan sa terasom je skuplji."
      ]
     },
     {
@@ -1335,9 +1342,9 @@
      "translation": "When are they moving? Next week.",
      "answer": "pick",
      "options": [
-      "Stavi lampu na sto.",
       "Kada se sele? Sledeće nedelje.",
-      "Knjige idu na policu."
+      "Imamo kombi za ceo dan.",
+      "Nosi kutije iz kombija."
      ]
     },
     {
@@ -1364,9 +1371,9 @@
      "translation": "There's nothing on the wall.",
      "answer": "pick",
      "options": [
-      "Hoćeš da staviš sliku ovde?",
-      "Gde ćeš da staviš orman?",
-      "Na zidu nema ništa."
+      "Polako, polako!",
+      "Na zidu nema ništa.",
+      "Sele se jer im treba više mesta."
      ]
     },
     {
@@ -1385,9 +1392,9 @@
      "translation": "A flat with a terrace is more expensive.",
      "answer": "pick",
      "options": [
-      "Ovo je četvrti put da zovem!",
-      "Kasnim jer nema autobusa.",
-      "Stan sa terasom je skuplji."
+      "Ta polica je za knjige.",
+      "Stan sa terasom je skuplji.",
+      "Selimo se jer nam treba više mesta."
      ]
     },
     {
@@ -1406,9 +1413,9 @@
      "translation": "The books go on the shelf.",
      "answer": "pick",
      "options": [
-      "Ta polica je za knjige.",
-      "Ovaj zid je lep.",
-      "Knjige idu na policu."
+      "Knjige idu na policu.",
+      "Marko i Ana se sele u veći stan.",
+      "Pazi, teško je!"
      ]
     },
     {
@@ -1427,9 +1434,9 @@
      "translation": "We're moving because we need more space.",
      "answer": "pick",
      "options": [
-      "Imaju mnogo nameštaja.",
-      "Ima još mesta u kombiju.",
-      "Selimo se jer nam treba više mesta."
+      "Selimo se jer nam treba više mesta.",
+      "Šta nosimo sad?",
+      "Nosi kutije iz kombija."
      ]
     },
     {
@@ -1448,8 +1455,8 @@
      "translation": "I'm not going because I'm tired.",
      "answer": "pick",
      "options": [
-      "Kutija je puna knjiga.",
-      "Šta da donesemo?",
+      "Kada se sele? Sledeće nedelje.",
+      "Kupili smo im lampu za useljenje.",
       "Ne idem jer sam umoran."
      ]
     },
@@ -1478,8 +1485,8 @@
      "answer": "pick",
      "options": [
       "Ima mesta za sve.",
-      "Šta da donesemo?",
-      "Kutija je u sobi."
+      "Šta da ponesemo na useljenje?",
+      "Super, doći ćemo!"
      ]
     },
     {
@@ -1498,9 +1505,9 @@
      "translation": "We're going to a party at Marko's.",
      "answer": "pick",
      "options": [
-      "Idemo na žurku kod Marka.",
-      "Kauč je težak, polako!",
-      "Kombi je dole."
+      "Kupili smo im lampu za useljenje.",
+      "Kada se seliš?",
+      "Idemo na žurku kod Marka."
      ]
     },
     {
@@ -1519,9 +1526,9 @@
      "translation": "The bag isn't heavy.",
      "answer": "pick",
      "options": [
+      "Sele se jer im treba više mesta.",
       "Torba nije teška.",
-      "Ne idem jer sam umoran.",
-      "Pazi, teško je!"
+      "Imamo nove stolice."
      ]
     },
     {
@@ -1540,9 +1547,9 @@
      "translation": "This is the fourth time I've called!",
      "answer": "pick",
      "options": [
-      "Hoćeš da staviš sliku ovde?",
       "Ovo je četvrti put da zovem!",
-      "Novi nameštaj je lep, ali skup."
+      "Pazi, teško je!",
+      "Gde ćeš da staviš orman?"
      ]
     },
     {
@@ -1561,9 +1568,9 @@
      "translation": "What do we carry now?",
      "answer": "pick",
      "options": [
-      "Šta nosimo sad?",
-      "Kutija je puna knjiga.",
-      "Gde da stavim ovo?"
+      "Kutija je teška, pazi!",
+      "Gde da stavim ovo?",
+      "Šta nosimo sad?"
      ]
     },
     {
@@ -1590,9 +1597,9 @@
      "translation": "The lamp is new.",
      "answer": "pick",
      "options": [
-      "Ta kutija je za knjige.",
-      "Gde da stavim policu?",
-      "Lampa je nova."
+      "Lampa je nova.",
+      "Kutija je teška, pazi!",
+      "Ta polica je za knjige."
      ]
     },
     {
@@ -1612,8 +1619,8 @@
      "answer": "pick",
      "options": [
       "Ta kutija je za knjige.",
-      "Polako, polako!",
-      "Imamo previše kutija!"
+      "Kombi je dole.",
+      "Kutije su svuda!"
      ]
     },
     {
@@ -1633,8 +1640,8 @@
      "answer": "pick",
      "options": [
       "Kutija je puna knjiga.",
-      "Jeste li raspakovali sve?",
-      "Imam policu za knjige."
+      "Deca spavaju u sobi.",
+      "Marko i Ana se sele u veći stan."
      ]
     },
     {
@@ -1654,8 +1661,8 @@
      "answer": "pick",
      "options": [
       "Imam ključ od starog stana.",
-      "Šta da donesemo?",
-      "Iselili smo se juče."
+      "Kada se sele? Sledeće nedelje.",
+      "Vozač čeka u kombiju."
      ]
     },
     {
@@ -1675,8 +1682,8 @@
      "answer": "pick",
      "options": [
       "Raspakovali smo kuhinju.",
-      "Kutija je teška, pazi!",
-      "Stari stan je bio mali."
+      "Posle useljenja, stan je bio prljav.",
+      "Šta da ponesemo na put?"
      ]
     },
     {
@@ -1703,9 +1710,9 @@
      "translation": "What shall we bring?",
      "answer": "pick",
      "options": [
-      "Gde je lampa?",
       "Šta da donesemo?",
-      "Šta da ponesemo na put?"
+      "Iselili smo se juče.",
+      "Kutija je puna knjiga."
      ]
     },
     {
@@ -1724,9 +1731,9 @@
      "translation": "What shall we take for the trip?",
      "answer": "pick",
      "options": [
+      "Ta kutija je za knjige.",
       "Šta da ponesemo na put?",
-      "Kutija je u sobi.",
-      "Pravimo ručak za sve."
+      "Imamo previše kutija!"
      ]
     },
     {
@@ -1747,7 +1754,7 @@
      "options": [
       "Pazi, teško je!",
       "Deca spavaju u sobi.",
-      "To je stan sa terasom."
+      "Super, doći ćemo!"
      ]
     },
     {
@@ -1766,8 +1773,8 @@
      "translation": "After the housewarming, the flat was dirty.",
      "answer": "pick",
      "options": [
+      "Sele se jer im treba više mesta.",
       "Posle useljenja, stan je bio prljav.",
-      "Pre useljenja moramo da kupimo stolice.",
       "Gde ćeš da staviš orman?"
      ]
     },
@@ -1787,9 +1794,9 @@
      "translation": "This wall is nice.",
      "answer": "pick",
      "options": [
-      "Raspakovali smo kuhinju.",
-      "Ovaj zid je lep.",
-      "Imamo nove stolice."
+      "Posle useljenja je bilo puno posla.",
+      "Imaju mnogo nameštaja.",
+      "Ovaj zid je lep."
      ]
     },
     {
@@ -1808,8 +1815,8 @@
      "translation": "Ana's on the fourth floor, waiting for us.",
      "answer": "pick",
      "options": [
-      "Novi stan je veći i ima terasu.",
-      "Nosimo sve zajedno.",
+      "Nosi kutije iz kombija.",
+      "Žive na četvrtom spratu i nosimo sve peške.",
       "Ana je na četvrtom spratu, čeka nas."
      ]
     }
@@ -1854,8 +1861,8 @@
       "The move is on Saturday."
      ],
      "distractors": [
-      "put",
-      "i'm"
+      "go",
+      "wall"
      ]
     },
     {
@@ -1881,8 +1888,8 @@
       "We have to take the bed apart."
      ],
      "distractors": [
-      "whole",
-      "next"
+      "sofa's",
+      "party"
      ]
     },
     {
@@ -1983,8 +1990,8 @@
       "Where are we going to put all this?"
      ],
      "distractors": [
-      "out",
-      "live"
+      "still",
+      "haven't"
      ]
     },
     {
@@ -2010,8 +2017,8 @@
       "Let's exchange numbers."
      ],
      "distractors": [
-      "down",
-      "of"
+      "it's",
+      "picture"
      ]
     },
     {
@@ -2171,16 +2178,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta da kupimo Marku i Ani za useljenje?",
-     "translation": "What shall we get Marko and Ana for the housewarming?",
-     "options": [
-      "Jednu lepu lampa.",
-      "Jednu lepu lampu.",
-      "Posle pet."
+     "type": "fill",
+     "text": "Jednu lepu ___.",
+     "translation": "A nice lamp.",
+     "accepted": [
+      "lampu"
      ],
-     "correct": 1
+     "options": [
+      "lampu",
+      "lampa"
+     ]
     },
     {
      "id": "e3",
@@ -2233,9 +2240,9 @@
      "translation": "The sofa's heavy, easy does it!",
      "answer": "pick",
      "options": [
-      "Gde ćeš da staviš orman?",
-      "Kutija je u sobi.",
-      "Kauč je težak, polako!"
+      "Kauč je težak, polako!",
+      "Nosimo sve zajedno.",
+      "Pozvali su nas na useljenje u subotu."
      ]
     },
     {
@@ -2254,9 +2261,9 @@
      "translation": "Do you want to put the picture here?",
      "answer": "pick",
      "options": [
+      "Stavi tu lampu ovde, pored kauča.",
       "Hoćeš da staviš sliku ovde?",
-      "Imaju mnogo nameštaja.",
-      "Hajde da ponesemo kišobran."
+      "Novi stan je na četvrtom spratu."
      ]
     },
     {

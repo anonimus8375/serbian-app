@@ -374,28 +374,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What is Alberto at the wedding?",
-     "optionsLang": "en",
+     "question": "*Šta je Alberto na svadbi?*",
+     "optionsLang": "sr",
      "options": [
-      "The registrar",
-      "The best man",
-      "A musician"
+      "Kum",
+      "Mladoženja",
+      "Matičar"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Marko: *Kume, imaš li burme?*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Kume, imaš li burme?",
-     "translation": "Kum, have you got the rings?",
-     "options": [
-      "Imam, ne brini!",
-      "Imaš, ne brini!",
-      "Deci iz zgrade."
+     "type": "fill",
+     "text": "___, ne brini!",
+     "translation": "I do, don't worry!",
+     "accepted": [
+      "Imam"
      ],
-     "correct": 0
+     "options": [
+      "Imaš",
+      "Imam"
+     ]
     },
     {
      "id": "e4",
@@ -507,41 +508,43 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What happens if you catch the *bidermajer*?",
-     "optionsLang": "en",
+     "question": "*Šta je bidermajer?*",
+     "optionsLang": "sr",
      "options": [
-      "You have to pay for the brass band",
-      "You have to make a speech for the couple",
-      "You'll be the next to get married"
+      "Mladino cveće",
+      "Haljina i cipele",
+      "Muzika na svadbi"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Tara: *Mladino cveće. Ko ga uhvati, sledeći je na redu!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto say about the kolo?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto ne zna?*",
+     "optionsLang": "sr",
      "options": [
-      "He can't dance it",
-      "He's tired of it",
-      "He loves dancing it"
+      "Da peva",
+      "Da svira gitaru",
+      "Da igra kolo"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Ali ja ne znam da igram kolo!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hajde u kolo!",
-     "translation": "Come and dance the kolo!",
-     "options": [
-      "Ali ne znam da igram!",
-      "Ali ne znam da igraš!",
-      "Ja! Biće to dobra godina."
+     "type": "fill",
+     "text": "Ali ne znam da ___!",
+     "translation": "But I can't dance!",
+     "accepted": [
+      "igram"
      ],
-     "correct": 0
+     "options": [
+      "igram",
+      "igraš"
+     ]
     },
     {
      "id": "e5",

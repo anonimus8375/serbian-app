@@ -561,68 +561,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How did they go to the seaside?",
-     "optionsLang": "en",
+     "question": "*Kako su išli na more?*",
+     "optionsLang": "sr",
      "options": [
-      "Five people in a tiny car",
-      "By plane, for the first time",
-      "By train, all night long"
+      "Vozom, celu noć",
+      "Petoro u malom autu",
+      "Avionom"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Nenad: *Ja! To je bio naš fića. Nas petoro do mora, i kofer na krovu!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does the second photo show?",
-     "optionsLang": "en",
+     "question": "*Zašto su ljudi stajali u redu?*",
+     "optionsLang": "sr",
      "options": [
-      "A wedding in the village",
-      "A queue for bread",
-      "A factory at night"
+      "Zbog karata",
+      "Zbog pasoša",
+      "Zbog hleba"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Lidija: *Devedesete. U redu za hleb, od pet ujutru.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What did they do without electricity?",
-     "optionsLang": "en",
+     "question": "*Šta su radili kad nije bilo struje?*",
+     "optionsLang": "sr",
      "options": [
-      "Danced by candlelight",
-      "Moved to the village",
-      "Went to bed early"
+      "Išli su kod komšija",
+      "Igrali su uz sveće",
+      "Išli su da spavaju"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Lidija: *Struje nije bilo, a mi smo igrali uz sveće.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "O ratu ne volim da pričam.",
-     "translation": "I don't like to talk about the war.",
-     "options": [
-      "Razumem. Ne moraš da odgovoriš.",
-      "Lepa je, ali ništa nisam razumeo.",
-      "Razumem. Nije bilo teško."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I understand. You don't have to answer.",
+     "accepted": [
+      "Razumem. Ne moraš da odgovoriš."
      ],
-     "correct": 0
+     "distractors": [
+      "kraj",
+      "zabranjeno"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Deda je radio u fabrici, i peške je išao na posao.",
-     "translation": "Grandad worked in a factory, and he walked to work.",
-     "options": [
-      "Svaki dan? Koliko je to bila daleko?",
-      "Svaki dan? Koliko je to bilo daleko?",
-      "Dobar je, ali zaplet je čudan."
+     "type": "fill",
+     "text": "Svaki dan? Koliko je to ___ daleko?",
+     "translation": "Every day? How far was it?",
+     "accepted": [
+      "bilo"
      ],
-     "correct": 1
+     "options": [
+      "bila",
+      "bilo"
+     ]
     },
     {
      "id": "e7",
@@ -710,8 +713,8 @@
      "translation": "Granny keeps all the postcards.",
      "answer": "pick",
      "options": [
-      "Rado ću vam pomoći.",
-      "Šta se promenilo?",
+      "Bio je godinu dana u vojsci.",
+      "Nije nam falilo ništa.",
       "Baba čuva sve razglednice."
      ]
     },
@@ -735,8 +738,8 @@
       "There were no telephones then, only letters."
      ],
      "distractors": [
-      "have",
-      "walked"
+      "me",
+      "countries"
      ]
     },
     {
@@ -844,9 +847,9 @@
      "translation": "Yugoslavia was a big country.",
      "answer": "pick",
      "options": [
-      "Dve države, jedna reka.",
-      "Jugoslavija je bila velika država.",
-      "Nije nam falilo ništa."
+      "Deda je pričao da nikad nije kasnio.",
+      "Nije nam falilo ništa.",
+      "Jugoslavija je bila velika država."
      ]
     },
     {
@@ -869,8 +872,8 @@
       "I was born in Yugoslavia, and I haven't moved!"
      ],
      "distractors": [
-      "it's",
-      "since"
+      "his",
+      "letters"
      ]
     },
     {
@@ -977,8 +980,8 @@
      "translation": "Because of the petrol shortage everybody walked.",
      "answer": "pick",
      "options": [
+      "Klub je otvoren do četiri.",
       "Zbog nestašice benzina svi su išli peške.",
-      "Tada sam imao kosu!",
       "Vojska je za njega bila teška."
      ]
     },
@@ -1002,8 +1005,8 @@
       "The average salary was like five euros today!"
      ],
      "distractors": [
-      "keeps",
-      "one"
+      "once",
+      "only"
      ]
     },
     {
@@ -1111,9 +1114,9 @@
      "translation": "Everything's changed, only the river hasn't.",
      "answer": "pick",
      "options": [
+      "Zbog nestašice benzina svi su išli peške.",
       "Sve se promenilo, samo reka nije.",
-      "Svaki dan je sve teže.",
-      "Grad se mnogo promenio."
+      "Poznajem tvog oca."
      ]
     },
     {
@@ -1136,8 +1139,8 @@
       "Where the old factories were, there are flats now."
      ],
      "distractors": [
-      "factory",
-      "gone"
+      "him",
+      "lot"
      ]
     },
     {
@@ -1232,9 +1235,9 @@
      "translation": "That's a painful subject for my father.",
      "answer": "pick",
      "options": [
-      "Ovde je nekad bila fabrika, a sad je klub.",
-      "Rođena sam u Jugoslaviji.",
-      "To je bolna tema za mog oca."
+      "O tome ne pričam rado.",
+      "To je bolna tema za mog oca.",
+      "Devedesetih je bilo teško."
      ]
     },
     {
@@ -1257,8 +1260,8 @@
       "Thank you for telling me."
      ],
      "distractors": [
-      "nobody",
-      "nenad"
+      "where",
+      "telephones"
      ]
     },
     {
@@ -1361,8 +1364,8 @@
      "translation": "I remember that summer fondly.",
      "answer": "pick",
      "options": [
-      "Rado se sećam mladosti.",
-      "Bile su sankcije, i svega je falilo.",
+      "Sve se promenilo, samo reka nije.",
+      "Falilo je hleba i mleka.",
       "Rado se sećam tog leta."
      ]
     },
@@ -1386,8 +1389,8 @@
       "Nobody sends postcards any more."
      ],
      "distractors": [
-      "help",
-      "thank"
+      "thank",
+      "up"
      ]
     },
     {
@@ -1480,9 +1483,9 @@
      "translation": "I was born in Yugoslavia.",
      "answer": "pick",
      "options": [
+      "Šta je u ovoj kutiji?",
       "Rođena sam u Jugoslaviji.",
-      "Deda je pričao da nikad nije kasnio.",
-      "U vreme Jugoslavije…"
+      "Prosečna plata je bila kao pet evra danas!"
      ]
     },
     {
@@ -1501,9 +1504,9 @@
      "translation": "The nineties were hard years.",
      "answer": "pick",
      "options": [
-      "Grad se mnogo promenio.",
+      "Ne moraš da odgovoriš.",
       "Devedesete su bile teške godine.",
-      "U vreme Jugoslavije…"
+      "Grad se mnogo promenio."
      ]
     },
     {
@@ -1522,9 +1525,9 @@
      "translation": "The sanctions lasted for years.",
      "answer": "pick",
      "options": [
+      "Kutija je puna slika.",
       "Sankcije su trajale godinama.",
-      "Ovde je nekad bila fabrika, a sad je klub.",
-      "Baba čuva sve razglednice."
+      "Stajali smo u redu za hleb i pričali."
      ]
     },
     {
@@ -1543,8 +1546,8 @@
      "translation": "Youth is short.",
      "answer": "pick",
      "options": [
-      "Ta pesma je iz moje mladosti.",
-      "Ovo je teže od ispita!",
+      "Devedesetih je bilo teško.",
+      "Rođena sam u Jugoslaviji.",
       "Mladost je kratka."
      ]
     },
@@ -1580,9 +1583,9 @@
      "translation": "I'll gladly help you.",
      "answer": "pick",
      "options": [
-      "Gde su stare fabrike, sad su stanovi.",
-      "Rado ću vam pomoći.",
-      "Deda je radio u fabrici."
+      "Šta se promenilo?",
+      "Rado se sećam mladosti.",
+      "Rado ću vam pomoći."
      ]
     },
     {
@@ -1609,9 +1612,9 @@
      "translation": "The village has changed, and Duda hasn't.",
      "answer": "pick",
      "options": [
-      "Šta je u ovoj kutiji?",
-      "Devedesetih je bilo teško.",
-      "Selo se promenilo, a Duda nije."
+      "Dve države, jedna reka.",
+      "Selo se promenilo, a Duda nije.",
+      "U vreme Jugoslavije išli smo na more svake godine."
      ]
     },
     {
@@ -1630,9 +1633,9 @@
      "translation": "Everything's changed since then.",
      "answer": "pick",
      "options": [
-      "Deda je pričao da nikad nije kasnio.",
-      "Ovo je teže od ispita!",
-      "Od tada se promenilo sve."
+      "U vreme Jugoslavije…",
+      "Od tada se promenilo sve.",
+      "Ličiš na oca."
      ]
     },
     {
@@ -1643,8 +1646,8 @@
      "translation": "There wasn't enough bread and milk.",
      "answer": "pick",
      "options": [
-      "Stajali smo u redu za hleb i pričali.",
-      "Kad su bile sankcije, baba je pravila sapun.",
+      "Tada sam imao kosu!",
+      "Ovde je nekad bila fabrika, a sad je klub.",
       "Falilo je hleba i mleka."
      ]
     },
@@ -1664,9 +1667,9 @@
      "translation": "The club's open till four.",
      "answer": "pick",
      "options": [
-      "Bio je godinu dana u vojsci.",
-      "Klub je otvoren do četiri.",
-      "Gde su stare fabrike, sad su stanovi."
+      "Razumem. Ne moraš da odgovoriš.",
+      "Nije nam falilo ništa.",
+      "Klub je otvoren do četiri."
      ]
     },
     {
@@ -1693,9 +1696,9 @@
      "translation": "Every day it's harder and harder.",
      "answer": "pick",
      "options": [
-      "Rođen sam u Jugoslaviji, a nisam se selio!",
-      "Svaki dan je sve teže.",
-      "Dok smo bili u redu za hleb, padao je sneg."
+      "Selo se promenilo, a Duda nije.",
+      "Ova država ima lepe planine.",
+      "Svaki dan je sve teže."
      ]
     },
     {
@@ -1714,9 +1717,9 @@
      "translation": "I know your father.",
      "answer": "pick",
      "options": [
-      "Dok smo bili u redu za hleb, padao je sneg.",
-      "Devedesetih je bilo teško.",
-      "Poznajem tvog oca."
+      "Poznajem tvog oca.",
+      "Zbog nestašice benzina svi su išli peške.",
+      "Ovde je nekad bila fabrika, a sad je klub."
      ]
     },
     {
@@ -1735,9 +1738,9 @@
      "translation": "The average rent has gone up.",
      "answer": "pick",
      "options": [
-      "Idemo u klub, hoćeš li i ti?",
-      "O tome ne pričam rado.",
-      "Prosečna kirija je porasla."
+      "Prosečna plata je bila kao pet evra danas!",
+      "Prosečna kirija je porasla.",
+      "Šest država, a ista muzika."
      ]
     },
     {
@@ -1748,8 +1751,8 @@
      "translation": "We stood in the bread queue and chatted.",
      "answer": "pick",
      "options": [
-      "Od tada se promenilo sve.",
-      "Jugoslavija je bila i moja zemlja.",
+      "Poznajem tvog oca.",
+      "U našoj državi se jede kasno.",
       "Stajali smo u redu za hleb i pričali."
      ]
     },
@@ -1802,8 +1805,8 @@
       "My ancestors were farmers."
      ],
      "distractors": [
-      "young",
-      "same"
+      "postcards",
+      "petrol"
      ]
     },
     {
@@ -1830,7 +1833,7 @@
      ],
      "distractors": [
       "listened",
-      "like"
+      "it"
      ]
     },
     {
@@ -1939,8 +1942,8 @@
       "The Second World War lasted six years."
      ],
      "distractors": [
-      "every",
-      "walked"
+      "our",
+      "to"
      ]
     },
     {
@@ -1966,8 +1969,8 @@
       "Grandma survived the war."
      ],
      "distractors": [
-      "don't",
-      "five"
+      "more",
+      "like"
      ]
     },
     {
@@ -1993,8 +1996,8 @@
       "The occupation was hard."
      ],
      "distractors": [
-      "summer",
-      "of"
+      "greece",
+      "summer"
      ]
     },
     {
@@ -2125,8 +2128,8 @@
       "Communism was before my time."
      ],
      "distractors": [
-      "same",
-      "year"
+      "it",
+      "then"
      ]
     },
     {
@@ -2152,8 +2155,8 @@
       "Mum was a pioneer."
      ],
      "distractors": [
-      "made",
-      "but"
+      "everybody",
+      "euros"
      ]
     },
     {
@@ -2179,8 +2182,8 @@
       "It was a real revolution."
      ],
      "distractors": [
-      "village",
-      "may"
+      "factories",
+      "gone"
      ]
     },
     {
@@ -2299,8 +2302,8 @@
       "There's a typewriter in the attic."
      ],
      "distractors": [
-      "mountains",
-      "records"
+      "it's",
+      "factory"
      ]
     },
     {
@@ -2326,8 +2329,8 @@
       "This school is his endowment."
      ],
      "distractors": [
-      "because",
-      "eat"
+      "going",
+      "open"
      ]
     },
     {
@@ -2473,8 +2476,8 @@
      "translation": "What's in this box?",
      "answer": "pick",
      "options": [
-      "Jugoslavija je bila i moja zemlja.",
-      "Kutija je puna slika.",
+      "Stari fića još radi!",
+      "Tada sam imao kosu!",
       "Šta je u ovoj kutiji?"
      ]
     },
@@ -2495,8 +2498,8 @@
      "answer": "pick",
      "options": [
       "Stigla je razglednica iz Grčke!",
-      "To je bolna istina.",
-      "Ta pesma je iz moje mladosti."
+      "Tada nije bilo telefona, samo pisma.",
+      "Grad se mnogo promenio."
      ]
     },
     {
@@ -2515,9 +2518,9 @@
      "translation": "Two countries, one river.",
      "answer": "pick",
      "options": [
+      "Tada nije bilo telefona, samo pisma.",
       "Dve države, jedna reka.",
-      "Nekad smo slušali kasete, a sad telefon.",
-      "Kako je bilo tada, ako smem da pitam?"
+      "Jugoslavija je bila i moja zemlja."
      ]
     },
     {
@@ -2536,9 +2539,9 @@
      "translation": "A chocolate factory! Let's go!",
      "answer": "pick",
      "options": [
-      "Grad se mnogo promenio.",
-      "Fabrika čokolade! Idemo!",
-      "Deda je pričao da je išao u školu peške."
+      "Rado se sećam tog leta.",
+      "Razumem. Ne moraš da odgovoriš.",
+      "Fabrika čokolade! Idemo!"
      ]
     },
     {
@@ -2549,9 +2552,9 @@
      "translation": "The old Fića still runs!",
      "answer": "pick",
      "options": [
-      "Jugoslavija je bila velika država.",
-      "Tada nije bilo telefona, samo pisma.",
-      "Stari fića još radi!"
+      "Stari fića još radi!",
+      "Selo se promenilo, a Duda nije.",
+      "Kako je bilo tada, ako smem da pitam?"
      ]
     }
    ]

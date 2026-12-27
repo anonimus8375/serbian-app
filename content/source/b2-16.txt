@@ -116,8 +116,8 @@ you: Nikad nisam jahao konja! = I've never ridden a horse!
 marko: Pa probaj bar jednom! Šta imaš da izgubiš? = Well, try it just once! What have you got to lose?
 you: Zdravlje? = My health?
 
-qe: What does Alberto need for the rafting? -> A helmet, a life jacket and a paddle | A parachute, warm gloves and good luck | Boots, a hat and a map
-say marko: Hajde na rafting! = Come rafting! -> Nema šanse, bojim se! | Nema šanse, bojiš se! | Ona koja ide do reke.
+qs: Šta Alberto dobija za rafting? -> Kacigu, prsluk i veslo | Padobran i rukavice | Čizme i kapu @3
+fill: Nema šanse, ___ se! = No chance, I'm scared! -> bojim | bojiš
 s pick: Nema šanse. Voda je hladna! = No way. The water's cold!
 s tiles-en: Nikad nisam jahao konja! = I've never ridden a horse!
 match: konj = horse; kaciga = helmet; veslo = paddle; prsluk = vest; rafting = rafting
@@ -131,9 +131,9 @@ you: Una?! Padobranom?! = Una?! With a parachute?!
 marko: Ruku na srce, ona je hrabra. A ti si… magarac! = To be honest, she's brave. And you're… a donkey!
 you: Dobro, ubedio si me! Ali hoću malog konja. = All right, you've convinced me! But I want a small horse.
 
-qe: What is Una going to do? -> A parachute jump | Horse riding | Nothing, she's staying home
-qe: How does Marko finally convince Alberto? -> Una's going too, and she's brave | He promises him a good lunch by the river | It's free, and there's no danger at all
-say una: Bojim se da skočim. = I'm afraid to jump. -> Veruj mi, uživaćeš! | Veruj mene, uživaćeš! | Nas četvoro, molim.
+qs: Kako će Una skočiti? -> Padobranom | Sa mosta | Sa konja @3
+qs: Kakva je Una, po Marku? -> Hrabra | Lenja | Umorna @5
+s tiles: Veruj mi, uživaćeš! = Trust me, you'll enjoy it!
 fill: Una će skočiti ___. = Una's going to do a parachute jump. -> padobranom | padobran | sa padobran
 grammar: instrumental-means
 match: magarac = donkey; padobran = parachute; skočiti = jump; hrabra = brave (feminine)

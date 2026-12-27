@@ -120,6 +120,14 @@
   "venčate": {
    "en": "(that) you get married (plural, Vi)"
   },
+  "predlaže": {
+   "en": "(he, she) suggests",
+   "vocab": "predlagati"
+  },
+  "sačeka": {
+   "en": "(that he, she) waits",
+   "vocab": "sacekati"
+  },
   "izlet": {
    "en": "trip, outing",
    "vocab": "izlet"
@@ -345,68 +353,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Una suggest?",
-     "optionsLang": "en",
+     "question": "*Šta Una predlaže?*",
+     "optionsLang": "sr",
      "options": [
-      "Moving to a bigger flat",
-      "Going to Italy for the summer",
-      "Buying a car for the two of them"
+      "Da nađu veći stan",
+      "Da nađu bolji posao",
+      "Da idu u Italiju"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Una: *Kako bi bilo da se preselimo u veći stan?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Alberto want to wait?",
-     "optionsLang": "en",
+     "question": "*Zašto bi Alberto da sačeka?*",
+     "optionsLang": "sr",
      "options": [
-      "They're saving for Greece",
-      "He's too busy at work now",
-      "He likes the neighbours too much"
+      "Štede za put",
+      "Voli komšije",
+      "Ima mnogo posla"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Zbog puta u Grčku. Štedimo, sećaš se?*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the compromise?",
-     "optionsLang": "en",
+     "question": "*Kakav je kompromis?*",
+     "optionsLang": "sr",
      "options": [
-      "Move out now, pay less",
-      "Stay until autumn, then look",
-      "Never move, buy new furniture"
+      "Do jeseni ovde, a onda novi stan",
+      "Odmah novi stan",
+      "Uvek ovde"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Una: *U pravu si. Predlažem kompromis: ostajemo ovde do jeseni, a onda tražimo.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kako bi bilo da se preselimo?",
-     "translation": "How about moving?",
-     "options": [
-      "Moram da razmislim.",
-      "Izgubili su nam ga!",
-      "Moram da razmislićemo."
+     "type": "fill",
+     "text": "Moram da ___.",
+     "translation": "I need to think about it.",
+     "accepted": [
+      "razmislim"
      ],
-     "correct": 0
+     "options": [
+      "razmislim",
+      "razmislićemo"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Predlažem kompromis.",
-     "translation": "I suggest a compromise.",
-     "options": [
-      "Zvuči dobar!",
-      "Loše, kašljem.",
-      "Zvuči dobro!"
+     "type": "fill",
+     "text": "Zvuči ___!",
+     "translation": "Sounds good!",
+     "accepted": [
+      "dobro"
      ],
-     "correct": 2
+     "options": [
+      "dobar",
+      "dobro"
+     ]
     },
     {
      "id": "e7",
@@ -2043,16 +2054,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Kako bi bilo da idemo svi na Zlatibor?",
-     "translation": "How about us all going to Zlatibor?",
-     "options": [
-      "Odrastao sam na moru.",
-      "Zvuči dobra, kad?",
-      "Zvuči dobro, kad?"
+     "type": "fill",
+     "text": "Zvuči ___, kad?",
+     "translation": "Sounds good, when?",
+     "accepted": [
+      "dobro"
      ],
-     "correct": 2
+     "options": [
+      "dobra",
+      "dobro"
+     ]
     },
     {
      "id": "e3",

@@ -105,6 +105,10 @@
   "budite": {
    "en": "be (Vi, you all)!: budite zdravi = stay healthy"
   },
+  "putuje": {
+   "en": "(he, she) travels",
+   "vocab": "putovati"
+  },
   "maštanje": {
    "en": "daydreaming",
    "vocab": "mastanje"
@@ -334,68 +338,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What would Ana like?",
-     "optionsLang": "en",
+     "question": "*Šta bi volela Ana?*",
+     "optionsLang": "sr",
      "options": [
-      "To travel more",
-      "A bigger flat",
-      "To sleep"
+      "Da ima veći stan",
+      "Da spava",
+      "Da putuje više"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Ana: *Ja bih volela da putujemo više.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto wish for?",
-     "optionsLang": "en",
+     "question": "*Šta bi voleo Alberto?*",
+     "optionsLang": "sr",
      "options": [
-      "To buy a new car",
-      "To speak Serbian like Una",
-      "To find a better job in Belgrade"
+      "Da nađe bolji posao",
+      "Da govori srpski kao Una",
+      "Da kupi auto"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Ja bih voleo da govorim srpski kao Una.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What is Marko's real wish?",
-     "optionsLang": "en",
+     "question": "*Šta bi Marko stvarno voleo?*",
+     "optionsLang": "sr",
      "options": [
-      "To travel",
-      "To marry Ana",
-      "To sleep all January"
+      "Da živi sa Anom",
+      "Da putuje",
+      "Da spava ceo januar"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Marko: *Iskreno? Voleo bih da se Ana i ja venčamo.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Šta bi ti voleo?",
-     "translation": "What would you like?",
-     "options": [
-      "Voleo bi da govorim srpski bolje.",
-      "Zato što je moja devojka odavde.",
-      "Voleo bih da govorim srpski bolje."
+     "type": "fill",
+     "text": "Voleo ___ da govorim srpski bolje.",
+     "translation": "I'd like to speak Serbian better.",
+     "accepted": [
+      "bih"
      ],
-     "correct": 2
+     "options": [
+      "bih",
+      "bi"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Bilo bi lepo!",
-     "translation": "That would be nice!",
-     "options": [
-      "Bilo je lepo!",
-      "Jeste, bila sam super!",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Yes, it would be great!",
+     "accepted": [
       "Jeste, bilo bi super!"
      ],
-     "correct": 2
+     "distractors": [
+      "zovem",
+      "baba"
+     ]
     },
     {
      "id": "e7",
@@ -479,8 +486,8 @@
      "answer": "pick",
      "options": [
       "Voleli bismo da dođete.",
-      "Biste li mogli da ponovite?",
-      "Voleo bih da putujem."
+      "Una bi volela da Tara završi fakultet.",
+      "To je moj san."
      ]
     },
     {
@@ -519,8 +526,8 @@
       "Would you like some tea?"
      ],
      "distractors": [
-      "go",
-      "greece"
+      "that's",
+      "ana"
      ]
     },
     {
@@ -604,9 +611,9 @@
      "translation": "I'd like to ask you something.",
      "answer": "pick",
      "options": [
-      "Bilo bi super da dođeš.",
-      "Najradije bih spavao ceo dan.",
-      "Hteo bih da te pitam nešto."
+      "Hteo bih da te pitam nešto.",
+      "Šta si sanjao?",
+      "Najradije bih spavao ceo dan."
      ]
     },
     {
@@ -629,7 +636,7 @@
       "I wouldn't like us to be late."
      ],
      "distractors": [
-      "sad",
+      "pay",
       "let's"
      ]
     },
@@ -727,9 +734,9 @@
      "translation": "It would be great if you came.",
      "answer": "pick",
      "options": [
-      "Voleo bih da živim na moru.",
-      "Bilo bi super da dođeš.",
-      "Ostao sam kod kuće."
+      "Hajde da odemo na kafu.",
+      "Voleli bismo da dođete.",
+      "Bilo bi super da dođeš."
      ]
     },
     {
@@ -752,8 +759,8 @@
       "I'd love to live by the sea."
      ],
      "distractors": [
-      "flat",
-      "dream"
+      "daydream",
+      "came"
      ]
     },
     {
@@ -853,7 +860,7 @@
      "options": [
       "Da li biste mogli da sačekate?",
       "Sanjam o tome svake noći.",
-      "Hteo bih da te pitam nešto."
+      "Voleo bih kafu."
      ]
     },
     {
@@ -876,8 +883,8 @@
       "What would you like for dinner?"
      ],
      "distractors": [
-      "if",
-      "waiting"
+      "don't",
+      "great"
      ]
     },
     {
@@ -974,9 +981,9 @@
      "translation": "We'd love you to come to ours.",
      "answer": "pick",
      "options": [
-      "O čemu je film?",
+      "Ne bih voleo da kasnimo.",
       "Voleli bismo da dođete kod nas.",
-      "Bi li volela da odemo na more?"
+      "Maštam o moru."
      ]
     },
     {
@@ -999,8 +1006,8 @@
       "Happy New Year!"
      ],
      "distractors": [
-      "in",
-      "eat"
+      "like",
+      "around"
      ]
     },
     {
@@ -1098,9 +1105,9 @@
      "translation": "That's my dream.",
      "answer": "pick",
      "options": [
+      "Važno je da smo zdravi.",
       "To je moj san.",
-      "Sanjam o tome svake noći.",
-      "Živela je na selu."
+      "Hteo bih da te pitam nešto."
      ]
     },
     {
@@ -1123,8 +1130,8 @@
       "If I could, I'd live by the sea."
      ],
      "distractors": [
-      "travel",
-      "they'd"
+      "what's",
+      "again"
      ]
     },
     {
@@ -1199,8 +1206,8 @@
      "translation": "I'd most like to eat pizza.",
      "answer": "pick",
      "options": [
-      "Una bi volela da Tara završi fakultet.",
-      "Mogli bismo da idemo na doček kod Marka.",
+      "Želeo bih da platim.",
+      "To je moj san.",
       "Najradije bih jeo picu."
      ]
     },
@@ -1221,8 +1228,8 @@
      "answer": "pick",
      "options": [
       "Svako ima neki san.",
-      "Da li biste voleli čaj?",
-      "Bilo bi lepo da odemo na more."
+      "Voleo bih da budeš srećna.",
+      "Šta biste voleli za večeru?"
      ]
     },
     {
@@ -1241,9 +1248,9 @@
      "translation": "Granny lived in the village all her life.",
      "answer": "pick",
      "options": [
-      "Da li bi mogla da mi pomogneš?",
-      "Radim celu godinu.",
-      "Baba je živela na selu ceo život."
+      "Sinoć sam sanjao Italiju.",
+      "Baba je živela na selu ceo život.",
+      "Da li biste mogli da sačekate?"
      ]
     },
     {
@@ -1262,9 +1269,9 @@
      "translation": "Could you help me?",
      "answer": "pick",
      "options": [
-      "Najradije bih spavao ceo dan.",
-      "Sledeće godine idemo u Grčku.",
-      "Da li bi mogla da mi pomogneš?"
+      "Da li bi mogla da mi pomogneš?",
+      "Kad bih mogao, živeo bih na moru.",
+      "Sledeće godine idemo u Grčku."
      ]
     },
     {
@@ -1283,9 +1290,9 @@
      "translation": "The New Year's Eve party is at Marko and Ana's.",
      "answer": "pick",
      "options": [
-      "Šta bismo mogli da kupimo Ani?",
-      "Doček je kod Marka i Ane.",
-      "Budite dobri, deco!"
+      "Da li biste mogli da sačekate?",
+      "Najradije bih ostao kod kuće.",
+      "Doček je kod Marka i Ane."
      ]
     },
     {
@@ -1312,8 +1319,8 @@
      "translation": "Next year we're going to Greece.",
      "answer": "pick",
      "options": [
-      "Šta bi ti voleo?",
-      "Važno je da smo zdravi.",
+      "O čemu je film?",
+      "Opet maštaš!",
       "Sledeće godine idemo u Grčku."
      ]
     },
@@ -1333,9 +1340,9 @@
      "translation": "We could go to Marko's for New Year's Eve.",
      "answer": "pick",
      "options": [
-      "Svako ima neki san.",
-      "Bilo bi lepo da odemo na more.",
-      "Mogli bismo da idemo na doček kod Marka."
+      "Ne znam ništa o tome.",
+      "Mogli bismo da idemo na doček kod Marka.",
+      "Una bi volela da Tara završi fakultet."
      ]
     },
     {
@@ -1354,8 +1361,8 @@
      "translation": "I never dream.",
      "answer": "pick",
      "options": [
-      "Najradije bih spavao ceo dan.",
       "Bi li volela da odemo na more?",
+      "Najradije bih spavao ceo dan.",
       "Nikad ne sanjam."
      ]
     },
@@ -1375,9 +1382,9 @@
      "translation": "What could we buy Ana?",
      "answer": "pick",
      "options": [
-      "Šta si sanjao?",
-      "Šta bi ti voleo?",
-      "Šta bismo mogli da kupimo Ani?"
+      "To je moj san.",
+      "Šta bismo mogli da kupimo Ani?",
+      "Hteo bih da kupim kuću na moru."
      ]
     },
     {
@@ -1396,9 +1403,9 @@
      "translation": "We're talking about you!",
      "answer": "pick",
      "options": [
-      "Voleli bismo da putujemo.",
-      "Pričamo o tebi!",
-      "Sanjam o tome svake noći."
+      "Sanjam o tome svake noći.",
+      "Maštam o moru.",
+      "Pričamo o tebi!"
      ]
     },
     {
@@ -1425,9 +1432,9 @@
      "translation": "I don't know anything about it.",
      "answer": "pick",
      "options": [
-      "Želela bih da platim karticom.",
-      "Ne znam ništa o tome.",
-      "Marko bi voleo da spava."
+      "Budite dobri, deco!",
+      "Da li biste voleli čaj?",
+      "Ne znam ništa o tome."
      ]
     },
     {
@@ -1446,9 +1453,9 @@
      "translation": "Let's go for a coffee.",
      "answer": "pick",
      "options": [
-      "Molim Vas da sačekate ovde.",
-      "Ne bih voleo da kasnimo.",
-      "Hajde da odemo na kafu."
+      "Hajde da odemo na kafu.",
+      "Imam jednu želju.",
+      "Voleo bih da budeš srećna."
      ]
     },
     {
@@ -1468,8 +1475,8 @@
      "answer": "pick",
      "options": [
       "Budite zdravi!",
-      "Una bi volela veći stan.",
-      "To je moj san."
+      "Voleo bih da putujem.",
+      "Biste li mogli da ponovite?"
      ]
     },
     {
@@ -1488,9 +1495,9 @@
      "translation": "I dreamt I was flying.",
      "answer": "pick",
      "options": [
-      "Možete li da sačekate pet minuta?",
-      "Sanjao sam da letim.",
-      "Šta bismo mogli da kupimo Ani?"
+      "Da li biste mogli da sačekate?",
+      "Una bi želela da ide na more.",
+      "Sanjao sam da letim."
      ]
     },
     {
@@ -1509,9 +1516,9 @@
      "translation": "You're daydreaming again!",
      "answer": "pick",
      "options": [
-      "Šta bi ti voleo?",
-      "Doček je kod Marka i Ane.",
-      "Opet maštaš!"
+      "Bilo bi lepo.",
+      "Opet maštaš!",
+      "Maštam o moru."
      ]
     },
     {
@@ -1530,9 +1537,9 @@
      "translation": "I've been waiting for it all year.",
      "answer": "pick",
      "options": [
+      "Voleli bi da idu na more.",
       "Čekam to celu godinu.",
-      "Voleo bih da imam više vremena.",
-      "Ti stalno maštaš."
+      "Šta bismo mogli da kupimo Ani?"
      ]
     },
     {
@@ -1551,9 +1558,9 @@
      "translation": "Be good, kids!",
      "answer": "pick",
      "options": [
+      "Možete li da sačekate pet minuta?",
       "Budite dobri, deco!",
-      "Gde ćete na doček?",
-      "Da li biste voleli čaj?"
+      "Baba je živela na selu ceo život."
      ]
     },
     {
@@ -1572,8 +1579,8 @@
      "translation": "What matters is that we're healthy.",
      "answer": "pick",
      "options": [
+      "Imam jednu želju.",
       "Važno je da smo zdravi.",
-      "Ne bih voleo da živim na selu.",
       "Mogli bismo da idemo na doček kod Marka."
      ]
     }
@@ -1618,8 +1625,8 @@
       "Daydreaming is free."
      ],
      "distractors": [
-      "call",
-      "are"
+      "don't",
+      "nice"
      ]
     },
     {
@@ -1645,8 +1652,8 @@
       "That's where the magic is."
      ],
      "distractors": [
-      "know",
-      "have"
+      "was",
+      "stay"
      ]
     },
     {
@@ -1806,16 +1813,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Šta bi voleo za rođendan?",
-     "translation": "What would you like for your birthday?",
-     "options": [
-      "Dvadesetog marta.",
-      "Voleo bi novu knjigu.",
-      "Voleo bih novu knjigu."
+     "type": "fill",
+     "text": "Voleo ___ novu knjigu.",
+     "translation": "I'd like a new book.",
+     "accepted": [
+      "bih"
      ],
-     "correct": 2
+     "options": [
+      "bih",
+      "bi"
+     ]
     },
     {
      "id": "e3",
@@ -1869,8 +1876,8 @@
      "answer": "pick",
      "options": [
       "Svako ima neki san.",
-      "Voleo bih kafu.",
-      "Ne bih voleo da živim na selu."
+      "Ne bih voleo da živim na selu.",
+      "Ostao sam kod kuće."
      ]
     },
     {
@@ -1889,8 +1896,8 @@
      "translation": "It would be nice if Luka came too.",
      "answer": "pick",
      "options": [
+      "Pričamo o tebi!",
       "Sanjam o tome svake noći.",
-      "Bilo bi super da dođeš.",
       "Bilo bi lepo da dođe i Luka."
      ]
     },

@@ -602,68 +602,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Vesna think Alberto bought?",
-     "optionsLang": "en",
+     "question": "*Šta je Alberto kupio, po Vesni?*",
+     "optionsLang": "sr",
      "options": [
-      "The building",
-      "A car",
-      "A villa"
+      "Vilu",
+      "Celu zgradu",
+      "Auto"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Vesna: *Priča se. A navodno ste kupili i vilu!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where did she get the story?",
-     "optionsLang": "en",
+     "question": "*Ko je izvor vesti?*",
+     "optionsLang": "sr",
      "options": [
-      "From Una, who was there and saw everything",
-      "From a news site, with photos",
-      "From her hairdresser, who got it from Miloš"
+      "Frizerka",
+      "Una",
+      "Marko"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Vesna: *Frizerka. A njoj je rekao Miloš.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What frightens Vesna most at the end?",
-     "optionsLang": "en",
+     "question": "*Čega se Vesna najviše boji?*",
+     "optionsLang": "sr",
      "options": [
-      "The ghost",
-      "The draught",
-      "The move"
+      "Promaje",
+      "Selidbe",
+      "Duha"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Vesna: *Promaja?! To je još gore!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Je l' istina da se selite?",
-     "translation": "Is it true you're moving?",
-     "options": [
-      "Koliko ja znam, ne!",
-      "Izgrađena je pre rata, valjda.",
-      "Koliko ja znaš, ne!"
+     "type": "fill",
+     "text": "Koliko ja ___, ne!",
+     "translation": "Not as far as I know.",
+     "accepted": [
+      "znam"
      ],
-     "correct": 0
+     "options": [
+      "znam",
+      "znaš"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Priča se da si novi direktor!",
-     "translation": "They say you're the new manager!",
-     "options": [
-      "Ne veruj svemu što čuješ!",
-      "Sa njim, sa starim drugom.",
-      "Ne veruj sve što čuješ!"
+     "type": "fill",
+     "text": "Ne veruj ___ što čuješ!",
+     "translation": "Don't believe everything you hear! (to a friend)",
+     "accepted": [
+      "svemu"
      ],
-     "correct": 0
+     "options": [
+      "svemu",
+      "sve"
+     ]
     },
     {
      "id": "e7",
@@ -2579,68 +2582,71 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What has the downstairs neighbour heard about Alberto?",
-    "optionsLang": "en",
+    "question": "*Šta je komšija čuo?*",
+    "optionsLang": "sr",
     "options": [
-     "That he's a chef",
-     "That he's ill",
-     "That he stole a ship"
+     "Da je Alberto kuvar",
+     "Da je Alberto bolestan",
+     "Da je Alberto ukrao brod"
     ],
-    "correct": 2
+    "correct": 2,
+    "note": "Komšija: *Nije valjda! A ja sam čuo da je ukrao brod.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What do they pretend to be talking about?",
-    "optionsLang": "en",
+    "question": "*O čemu komšije kažu da pričaju?*",
+    "optionsLang": "sr",
     "options": [
-     "The parcel",
-     "The weather",
-     "The lift"
+     "O poslu",
+     "O vremenu",
+     "O Milošu"
     ],
-    "correct": 1
+    "correct": 1,
+    "note": "Komšija: *O… o vremenu. Očekuje se sneg.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What is Alberto's \"island\"?",
-    "optionsLang": "en",
+    "question": "*Koje je Albertovo \"ostrvo\"?*",
+    "optionsLang": "sr",
     "options": [
-     "The kitchen",
-     "His office",
-     "The attic"
+     "Kuhinja",
+     "Kancelarija",
+     "Tavan"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Alberto: *Imam. Zove se \"kuhinja\". Tamo sam kralj.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "komsija",
-    "line": "Je l' istina da ste kralj?",
-    "translation": "Is it true you're a king?",
-    "options": [
-     "Samo u kuhinji!",
-     "O… o vremenu. Očekuje se sneg.",
-     "Samo u kuhinja!"
+    "type": "fill",
+    "text": "Samo u ___!",
+    "translation": "Only in the kitchen!",
+    "accepted": [
+     "kuhinji"
     ],
-    "correct": 0
+    "options": [
+     "kuhinji",
+     "kuhinja"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "vesna",
-    "line": "Priča se da imate brod!",
-    "translation": "They say you've got a ship!",
-    "options": [
-     "Dobro veče, komšije. O kome pričate?",
-     "Ne veruj svemu što čujete!",
-     "Ne verujte svemu što čujete!"
+    "type": "fill",
+    "text": "Ne ___ svemu što čujete!",
+    "translation": "Don't believe everything you hear! (polite)",
+    "accepted": [
+     "verujte"
     ],
-    "correct": 2
+    "options": [
+     "veruj",
+     "verujte"
+    ]
    },
    {
     "id": "e7",

@@ -397,68 +397,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto need the certificate for?",
-     "optionsLang": "en",
+     "question": "*Zašto Albertu treba potvrda?*",
+     "optionsLang": "sr",
      "options": [
-      "His new job",
-      "His flat",
-      "His car"
+      "Zbog novog posla",
+      "Zbog stana",
+      "Zbog auta"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Potrebna mi je potvrda za novi posao.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's missing?",
-     "optionsLang": "en",
+     "question": "*Šta fali?*",
+     "optionsLang": "sr",
      "options": [
-      "The stamp",
-      "The photocopy",
-      "The fee"
+      "Fotokopija",
+      "Pečat",
+      "Obrazac"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Službenica: *Ovde. Ali fali pečat. Pečat je na šalteru dva.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "When will the certificate be ready?",
-     "optionsLang": "en",
+     "question": "*Kad će potvrda biti gotova?*",
+     "optionsLang": "sr",
      "options": [
-      "Today",
-      "Tomorrow",
-      "On Friday"
+      "Sutra",
+      "Danas",
+      "U petak"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Službenica: *Svaka čast! Dođite sutra po potvrdu.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Ko je poslednji?",
+     "type": "listen",
+     "text": "Ko je poslednji?",
      "translation": "Who's last?",
-     "options": [
-      "Ispod mašine.",
-      "Ja sam.",
-      "Ja si."
-     ],
-     "correct": 1
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "sluzbenica",
-     "line": "Izvolite?",
-     "translation": "Yes?",
-     "options": [
-      "Potreban mi je potvrda.",
-      "Potrebna mi je potvrda.",
-      "Potvrda li."
+     "type": "fill",
+     "text": "___ mi je potvrda.",
+     "translation": "I need a certificate.",
+     "accepted": [
+      "Potrebna"
      ],
-     "correct": 1
+     "options": [
+      "Potreban",
+      "Potrebna"
+     ]
     },
     {
      "id": "e7",
@@ -542,9 +539,9 @@
      "translation": "Excuse me, I was before you.",
      "answer": "pick",
      "options": [
+      "Sutra idemo u opštinu.",
       "Izvinite, ja sam bio pre Vas.",
-      "Kad dobijate rešenje?",
-      "Hteo bih stalni boravak."
+      "Imam privremeni boravak."
      ]
     },
     {
@@ -567,8 +564,8 @@
       "I've been waiting for two hours!"
      ],
      "distractors": [
-      "do",
-      "hall"
+      "tomorrow",
+      "in"
      ]
     },
     {
@@ -666,9 +663,9 @@
      "translation": "The photocopy has to be certified.",
      "answer": "pick",
      "options": [
-      "Idem u opštinu po uverenje.",
       "Fotokopija mora biti overena.",
-      "Ovde dobijate pečat."
+      "Nemam više strpljenja.",
+      "Šta mi je sve potrebno?"
      ]
     },
     {
@@ -691,8 +688,8 @@
       "My documents are in my bag."
      ],
      "distractors": [
-      "have",
-      "sign"
+      "be",
+      "i'd"
      ]
     },
     {
@@ -794,8 +791,8 @@
      "translation": "The application must have a stamp.",
      "answer": "pick",
      "options": [
+      "Ugovor treba overiti u opštini.",
       "Već sam popunio taj obrazac.",
-      "Gde se to može overiti?",
       "Zahtev mora da ima pečat."
      ]
     },
@@ -819,8 +816,8 @@
       "I've already filled in that form."
      ],
      "distractors": [
-      "valid",
-      "was"
+      "busy",
+      "mup"
      ]
     },
     {
@@ -917,9 +914,9 @@
      "translation": "For a passport and a permit you go to the MUP.",
      "answer": "pick",
      "options": [
-      "Čekam već dva sata!",
-      "Za pasoš i boravak ideš u MUP.",
-      "Ja sam stalni gost na šalteru pet!"
+      "Šta mi je sve potrebno?",
+      "Ja sam stalni gost na šalteru pet!",
+      "Za pasoš i boravak ideš u MUP."
      ]
     },
     {
@@ -942,8 +939,8 @@
       "I'd like permanent residence."
      ],
      "distractors": [
-      "will",
-      "since"
+      "id",
+      "on"
      ]
     },
     {
@@ -1033,9 +1030,9 @@
      "translation": "Where should I hand in the documents?",
      "answer": "pick",
      "options": [
-      "Potrebna mi je potvrda.",
-      "Možete da predate zahtev preko interneta.",
-      "Gde treba da predam dokumenta?"
+      "Ugovor treba overiti u opštini.",
+      "Gde treba da predam dokumenta?",
+      "Gde da platim taksu?"
      ]
     },
     {
@@ -1058,8 +1055,8 @@
       "I got the certificate first time!"
      ],
      "distractors": [
-      "certificate's",
-      "i'd"
+      "morning",
+      "paid"
      ]
     },
     {
@@ -1157,9 +1154,9 @@
      "translation": "I'm going from counter to counter!",
      "answer": "pick",
      "options": [
-      "Potreban mi je pečat.",
       "Idem od šaltera do šaltera!",
-      "Ko je poslednji?"
+      "Možete da predate zahtev preko interneta.",
+      "Opština radi do tri."
      ]
     },
     {
@@ -1182,8 +1179,8 @@
       "Excuse me, but I've been waiting since this morning."
      ],
      "distractors": [
-      "more",
-      "out"
+      "going",
+      "photocopy"
      ]
     },
     {
@@ -1251,9 +1248,9 @@
      "translation": "I have to hand in the application by Friday.",
      "answer": "pick",
      "options": [
-      "Polako, sve će biti u redu.",
+      "Moj boravak uskoro ističe.",
       "Moram da predam zahtev do petka.",
-      "Zahtev mora da ima pečat."
+      "Sutra idemo u opštinu."
      ]
     },
     {
@@ -1272,9 +1269,9 @@
      "translation": "I'm a regular at counter five!",
      "answer": "pick",
      "options": [
-      "Potreban mi je pečat.",
+      "Moram da predam zahtev do petka.",
       "Ja sam stalni gost na šalteru pet!",
-      "Fali jedna fotokopija."
+      "Polako, sve će biti u redu."
      ]
     },
     {
@@ -1293,9 +1290,9 @@
      "translation": "The certificate isn't certified.",
      "answer": "pick",
      "options": [
-      "Dokumenta su mi u torbi.",
+      "Hteo bih stalni boravak.",
       "Potvrda nije overena.",
-      "Nemam više strpljenja."
+      "Ovde dobijate pečat."
      ]
     },
     {
@@ -1314,8 +1311,8 @@
      "translation": "That's my temporary job.",
      "answer": "pick",
      "options": [
-      "Idem u opštinu po uverenje.",
-      "Kad dobijate rešenje?",
+      "Potreban mi je pečat.",
+      "Kad će biti gotovo?",
       "To je moj privremeni posao."
      ]
     },
@@ -1336,8 +1333,8 @@
      "answer": "pick",
      "options": [
       "MUP ne radi vikendom.",
-      "Potrebna mi je potvrda.",
-      "Fotokopija mora biti overena."
+      "Kad će biti gotovo?",
+      "Potreban mi je pečat."
      ]
     },
     {
@@ -1361,6 +1358,20 @@
      "text": "Ovde dobijate pečat.",
      "translation": "You get the stamp here.",
      "answer": "type"
+    },
+    {
+     "id": "e12",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sutra idemo u opštinu.",
+     "accepted": [
+      "Tomorrow we're going to the town hall."
+     ],
+     "distractors": [
+      "this",
+      "was"
+     ]
     }
    ]
   },
@@ -1411,8 +1422,8 @@
       "I need an extract from the register."
      ],
      "distractors": [
-      "friday",
-      "fine"
+      "i've",
+      "going"
      ]
     },
     {
@@ -1438,8 +1449,8 @@
       "Do you have a valid passport?"
      ],
      "distractors": [
-      "that",
-      "first"
+      "fill",
+      "got"
      ]
     },
     {
@@ -1465,8 +1476,8 @@
       "My passport has expired."
      ],
      "distractors": [
-      "you",
-      "photocopy"
+      "photocopy",
+      "easy"
      ]
     },
     {
@@ -1593,8 +1604,8 @@
       "The clerk was kind."
      ],
      "distractors": [
-      "out",
-      "hours"
+      "temporary",
+      "can"
      ]
     },
     {
@@ -1620,8 +1631,8 @@
       "I hate bureaucracy!"
      ],
      "distractors": [
-      "very",
-      "fee"
+      "permit",
+      "time"
      ]
     },
     {
@@ -1647,8 +1658,8 @@
       "Write legibly, please."
      ],
      "distractors": [
-      "get",
-      "town"
+      "me",
+      "that's"
      ]
     },
     {
@@ -1748,8 +1759,8 @@
       "The notary is open until four."
      ],
      "distractors": [
-      "filled",
-      "be"
+      "that's",
+      "first"
      ]
     },
     {
@@ -1775,8 +1786,8 @@
       "Is this the original or a copy?"
      ],
      "distractors": [
-      "since",
-      "stamp"
+      "soon",
+      "i'm"
      ]
     },
     {
@@ -1802,8 +1813,8 @@
       "I'm not authorised to sign that."
      ],
      "distractors": [
-      "when",
-      "online"
+      "hand",
+      "i"
      ]
     },
     {
@@ -1972,7 +1983,7 @@
      "answer": "pick",
      "options": [
       "Idem u opštinu po uverenje.",
-      "Izvinite, ja sam bio pre Vas.",
+      "Nemam više strpljenja.",
       "Ja sam poslednja."
      ]
     },
@@ -1992,9 +2003,9 @@
      "translation": "The certificate's valid for a year.",
      "answer": "pick",
      "options": [
-      "Ko je poslednji u redu?",
-      "Ko je poslednji?",
-      "Uverenje važi godinu dana."
+      "Čekam već dva sata!",
+      "Uverenje važi godinu dana.",
+      "Potrebna mi je potvrda."
      ]
     },
     {
@@ -2005,9 +2016,9 @@
      "translation": "Where can that be certified?",
      "answer": "pick",
      "options": [
-      "Danas je velika gužva u opštini.",
+      "Gde da platim taksu?",
       "Gde se to može overiti?",
-      "Uverenje važi godinu dana."
+      "Moram da idem u opštinu."
      ]
     },
     {
@@ -2018,9 +2029,9 @@
      "translation": "The contract has to be certified at the town hall.",
      "answer": "pick",
      "options": [
-      "Čekam već dva sata!",
+      "Uverenje važi godinu dana.",
       "Ugovor treba overiti u opštini.",
-      "Moj boravak uskoro ističe."
+      "Kad će biti gotovo?"
      ]
     },
     {
@@ -2039,9 +2050,9 @@
      "translation": "Where do I pay the fee?",
      "answer": "pick",
      "options": [
-      "Potrebna mi je potvrda.",
+      "Ja sam poslednja.",
       "Gde da platim taksu?",
-      "Fotokopija mora biti overena."
+      "Vaš pasoš ističe u petak."
      ]
     },
     {

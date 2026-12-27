@@ -74,10 +74,10 @@ you: Treba ti pomoć? = Do you need help?
 una: Ne, hvala, idem ja. = No thanks, I'll go.
 you: Kako hoćeš. Ja kuvam! = As you like. I'm cooking!
 
-qe: What does Alberto need? -> A rest | Help | Bread
-qe: What do they need to buy? -> Bread and milk | Beer and wine | Nothing at all
-say una: Šta hoćeš da radimo večeras? = What do you want to do tonight? -> Hoću da spavam. | Hoću spavam. | Hoćeš da spavaš.
-say una: Hoćeš da gledamo film? = Do you want to watch a film? -> Može. Svejedno mi je koji. | Svejedno mi. | Danas je četvrtak.
+qs: Šta treba Albertu? -> Odmor | Pomoć | Hleb @2
+qs: Šta još treba Uni i Albertu? -> Hleb i mleko | Pivo i vino | Ništa @5
+s tiles: Hoću da spavam. = I want to sleep.
+s listen: Može. Svejedno mi je koji. = Sure. I don't mind which.
 q: “I need help”: -> Treba mi pomoć. | Treba ti pomoć. | Treba da pomoć.
 match: pomoć = help; odmor = rest; svejedno mi je = I don't mind; kako hoćeš = as you like; radije = rather
 
@@ -173,7 +173,7 @@ roleplay: Your turn: plan a quiet evening
 + Važi, ljubavi. -> end
 - Kako hoću! :: To her: *Kako hoćeš!*
 
-say ana: Šta želiš za rođendan? = What do you want for your birthday? -> Ništa mi ne treba! | Ništa ti ne treba! | Sad je šest i petnaest.
+s tiles: Ništa mi ne treba! = I don't need anything!
 s type: Hoću da naučim srpski brzo. = I want to learn Serbian fast.
 s tiles: Treba mi tvoja pomoć. = I need your help.
 s listen: Treba da kupimo kafu. = We need to buy coffee.

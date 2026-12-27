@@ -97,6 +97,14 @@
   "znamo": {
    "en": "we know"
   },
+  "kiriji": {
+   "en": "rent (after o)",
+   "vocab": "kirija"
+  },
+  "iznajmljuju": {
+   "en": "(they) rent",
+   "vocab": "iznajmljivati"
+  },
   "vrednost": {
    "en": "value",
    "vocab": "vrednost"
@@ -331,68 +339,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Una think of rent?",
-     "optionsLang": "en",
+     "question": "*Šta Una misli o kiriji?*",
+     "optionsLang": "sr",
      "options": [
-      "It's money down the drain",
-      "It's a good idea for now",
-      "It's cheap for this area"
+      "Da je veliki rizik",
+      "Da je to bacanje para",
+      "Da je dobra za sada"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Una: *Po meni, kirija je bacanje para.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Alberto first prefer renting?",
-     "optionsLang": "en",
+     "question": "*Zašto bi Alberto da iznajmljuju?*",
+     "optionsLang": "sr",
      "options": [
-      "Rent is much cheaper than a loan just now",
-      "They don't know where they'll work in five years",
-      "Lidija told him that flats will get cheaper"
+      "Ne znaju gde će raditi",
+      "Vole svoj stan",
+      "Kredit je jeftin"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Zato što ne znamo gde ćemo raditi za pet godina.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What happens in the end?",
-     "optionsLang": "en",
+     "question": "*Ko se predomislio?*",
+     "optionsLang": "sr",
      "options": [
-      "Una changes her mind",
-      "Alberto changes his mind",
-      "Nenad gets angry"
+      "Nenad",
+      "Alberto",
+      "Una"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Znaš šta? Predomislio sam se. Una je u pravu.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Kakav je tvoj stav?",
-     "translation": "What's your view?",
-     "options": [
-      "Pravo, pa levo, deset minuta peške.",
-      "Čini ti se da je bolje da iznajmljujemo.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It seems to me that it's better to rent.",
+     "accepted": [
       "Čini mi se da je bolje da iznajmljujemo."
      ],
-     "correct": 2
+     "distractors": [
+      "doneću",
+      "stigneš"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta ti misliš?",
-     "translation": "What do you think?",
-     "options": [
-      "Po meni, ti si u pravu.",
-      "Da bih stigao na posao.",
-      "Po tebi, ti si u pravu."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Po meni, ti si u pravu.",
+     "translation": "In my opinion, you're right.",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -475,9 +480,9 @@
      "translation": "I don't think that's a good idea.",
      "answer": "pick",
      "options": [
-      "Ne mislim da je to dobra ideja.",
-      "Istina je da nemamo para.",
-      "Mislio sam da je skupo, ali sad mislim da se isplati."
+      "Po meni, Beograd je najlepši grad.",
+      "Šta Vi mislite?",
+      "Ne mislim da je to dobra ideja."
      ]
     },
     {
@@ -500,8 +505,8 @@
       "What do you think about it?"
      ],
      "distractors": [
-      "according",
-      "drain"
+      "crazy",
+      "most"
      ]
     },
     {
@@ -598,9 +603,9 @@
      "translation": "I think that's fair.",
      "answer": "pick",
      "options": [
-      "Stigao sam u poslednjem trenutku.",
+      "Auto je bacanje para u Beogradu.",
       "Smatram da je to pošteno.",
-      "Po meni, Beograd je najlepši grad."
+      "Ubeđen sam da je to istina."
      ]
     },
     {
@@ -623,8 +628,8 @@
       "Nenad thinks old music is better."
      ],
      "distractors": [
-      "parents",
-      "rain"
+      "late",
+      "idea"
      ]
     },
     {
@@ -722,9 +727,9 @@
      "translation": "How does the new flat seem to you?",
      "answer": "pick",
      "options": [
-      "Lidija smatra da treba da se venčamo.",
-      "Ubeđen sam.",
-      "Kako ti se čini novi stan?"
+      "Kako ti se čini novi stan?",
+      "Mislim da je skupo.",
+      "Po meni, to je najlepši grad."
      ]
     },
     {
@@ -747,8 +752,8 @@
       "It seems to me it's not true."
      ],
      "distractors": [
-      "the",
-      "her"
+      "still",
+      "opinion"
      ]
     },
     {
@@ -846,9 +851,9 @@
      "translation": "How does it seem to you?",
      "answer": "pick",
      "options": [
-      "Kako ti se čini?",
-      "To je činjenica, nije mišljenje.",
-      "Ubeđen sam da je to istina."
+      "Lidija smatra da treba da se venčamo.",
+      "Istina je da nemamo para.",
+      "Kako ti se čini?"
      ]
     },
     {
@@ -871,8 +876,8 @@
       "What do your parents think?"
      ],
      "distractors": [
-      "mortgage",
-      "after"
+      "my",
+      "change"
      ]
     },
     {
@@ -970,9 +975,9 @@
      "translation": "I'm not sure, but I think so.",
      "answer": "pick",
      "options": [
-      "Ipak je bolje kupiti.",
       "Nisam siguran, ali mislim da da.",
-      "Predomislio sam se."
+      "Una misli da treba da kupimo stan.",
+      "Kupili su stan bez kredita."
      ]
     },
     {
@@ -995,8 +1000,8 @@
       "That's a fact, not an opinion."
      ],
      "distractors": [
-      "late",
-      "worth"
+      "got",
+      "do"
      ]
     },
     {
@@ -1094,8 +1099,8 @@
      "translation": "Don't change your mind!",
      "answer": "pick",
      "options": [
-      "Mislim da nije istina.",
-      "Ubeđen sam.",
+      "Šta ti misliš?",
+      "Ne isplati se.",
       "Nemoj da se predomisliš!"
      ]
     },
@@ -1119,8 +1124,8 @@
       "I thought it was expensive, but now I think it's worth it."
      ],
      "distractors": [
-      "of",
-      "what"
+      "say",
+      "know"
      ]
     },
     {
@@ -1195,8 +1200,8 @@
      "answer": "pick",
      "options": [
       "Bez kredita ne možemo da kupimo stan.",
-      "Po meni, to je greška.",
-      "Mislio sam da je skupo, ali sad mislim da se isplati."
+      "Ubeđena sam da će doći.",
+      "Šta ti kažeš?"
      ]
     },
     {
@@ -1216,8 +1221,8 @@
      "answer": "pick",
      "options": [
       "Smatraš li da je skupo?",
-      "Smatram da je to pošteno.",
-      "Čini se da niko ne zna."
+      "Po meni, to je greška.",
+      "Kako ti se čini?"
      ]
     },
     {
@@ -1237,8 +1242,8 @@
      "answer": "pick",
      "options": [
       "Ubeđena sam da će doći.",
-      "Lidija smatra da treba da se venčamo.",
-      "Čini se da niko ne zna."
+      "Šta Vi mislite?",
+      "Ako se predomisliš, javi mi."
      ]
     },
     {
@@ -1257,9 +1262,9 @@
      "translation": "Una thinks we should buy a flat.",
      "answer": "pick",
      "options": [
-      "Smatraš li da je to dobro?",
+      "Čini mi se da nije istina.",
       "Una misli da treba da kupimo stan.",
-      "Auto je bacanje para u Beogradu."
+      "Una se predomislila, ipak ide."
      ]
     },
     {
@@ -1278,8 +1283,8 @@
      "translation": "Everyone thinks I'm crazy.",
      "answer": "pick",
      "options": [
-      "To je laž!",
-      "Šta Vi mislite?",
+      "Po meni.",
+      "Čini mi se da sam ga već video.",
       "Svi misle da sam lud."
      ]
     },
@@ -1307,9 +1312,9 @@
      "translation": "We don't know yet.",
      "answer": "pick",
      "options": [
-      "Čini se da niko ne zna.",
-      "Ne znamo još.",
-      "Predomislila se u poslednjem trenutku."
+      "Una misli da treba da kupimo stan.",
+      "Ubeđen sam.",
+      "Ne znamo još."
      ]
     },
     {
@@ -1328,9 +1333,9 @@
      "translation": "I'll come after all.",
      "answer": "pick",
      "options": [
-      "Ako se predomisliš, javi mi.",
       "Ipak ću doći.",
-      "Uvek sve radim u poslednjem trenutku."
+      "Ubeđena sam da će doći.",
+      "Po meni, to je greška."
      ]
     },
     {
@@ -1349,9 +1354,9 @@
      "translation": "When are you going to buy a flat?",
      "answer": "pick",
      "options": [
-      "Bez kredita ne možemo da kupimo stan.",
+      "Po meni, Beograd je najlepši grad.",
       "Kada ćete da kupite stan?",
-      "Šta misle tvoji roditelji?"
+      "Šta Vi mislite?"
      ]
     },
     {
@@ -1370,9 +1375,9 @@
      "translation": "If you change your mind, let me know.",
      "answer": "pick",
      "options": [
-      "Ako se predomisliš, javi mi.",
-      "Predomislila se u poslednjem trenutku.",
-      "Smatram da je to pošteno."
+      "Nikad ne govori laž.",
+      "Mislim da je skupo.",
+      "Ako se predomisliš, javi mi."
      ]
     },
     {
@@ -1391,9 +1396,9 @@
      "translation": "Do you think that's good?",
      "answer": "pick",
      "options": [
-      "Po meni.",
+      "Ako se predomisliš, javi mi.",
       "Smatraš li da je to dobro?",
-      "Una se predomislila, ipak ide."
+      "Imaju kredit za stan."
      ]
     },
     {
@@ -1402,6 +1407,14 @@
      "type": "listen",
      "text": "Ipak je bolje kupiti.",
      "translation": "It's still better to buy.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Kupili su stan bez kredita.",
+     "translation": "They bought a flat without a mortgage.",
      "answer": "type"
     }
    ]
@@ -1449,8 +1462,8 @@
       "This picture has great value."
      ],
      "distractors": [
-      "according",
-      "when"
+      "right",
+      "nobody"
      ]
     },
     {
@@ -1476,8 +1489,8 @@
       "The phone is good, but too expensive."
      ],
      "distractors": [
-      "it",
-      "she's"
+      "of",
+      "now"
      ]
     },
     {
@@ -1503,8 +1516,8 @@
       "This city is underrated."
      ],
      "distractors": [
-      "for",
-      "lidija"
+      "mortgage",
+      "how"
      ]
     },
     {
@@ -1596,8 +1609,8 @@
       "The restaurant has an excellent rating."
      ],
      "distractors": [
-      "everything",
-      "get"
+      "and",
+      "it's"
      ]
     },
     {
@@ -1623,8 +1636,8 @@
       "What can we conclude?"
      ],
      "distractors": [
-      "mistake",
-      "opinion"
+      "on",
+      "let"
      ]
     },
     {
@@ -1757,16 +1770,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Šta misliš o Beogradu?",
-     "translation": "What do you think of Belgrade?",
-     "options": [
-      "Po tebi, to je najlepši grad.",
-      "Po meni, to je najlepši grad.",
-      "Da bih živeo sa Unom."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "In my opinion, it's the most beautiful city.",
+     "accepted": [
+      "Po meni, to je najlepši grad."
      ],
-     "correct": 1
+     "distractors": [
+      "dovešću",
+      "nož"
+     ]
     },
     {
      "id": "e3",
@@ -1818,8 +1831,8 @@
      "translation": "That's not true!",
      "answer": "pick",
      "options": [
-      "Ubeđen sam.",
-      "Šta ti misliš?",
+      "Čini mi se da je umoran.",
+      "Čini mi se.",
       "To nije istina!"
      ]
     },
@@ -1839,9 +1852,9 @@
      "translation": "He never tells a lie.",
      "answer": "pick",
      "options": [
-      "Nikad ne govori laž.",
-      "Ipak je bolje kupiti.",
-      "Po meni, Beograd je najlepši grad."
+      "Čini mi se da kasni.",
+      "Kada ćete da kupite stan?",
+      "Nikad ne govori laž."
      ]
     },
     {

@@ -103,6 +103,14 @@
   "ponesi": {
    "en": "take (with you)! (to a friend)"
   },
+  "praviti": {
+   "en": "to make",
+   "vocab": "praviti"
+  },
+  "seći": {
+   "en": "to cut",
+   "vocab": "seci"
+  },
   "medo": {
    "en": "teddy bear",
    "vocab": "medo"
@@ -337,68 +345,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does \"kafica\" really mean?",
-     "optionsLang": "en",
+     "question": "*Kakva je kafica, po Uni?*",
+     "optionsLang": "sr",
      "options": [
-      "A coffee that's gone cold",
-      "A very small, strong coffee",
-      "A nice coffee with company"
+      "Hladna",
+      "Mala",
+      "Lepa"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Una: *Dušo, kafica nije mala. Kafica je lepa!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who does Granny call \"zlato moje\"?",
-     "optionsLang": "en",
+     "question": "*Koga Duda zove \"zlato moje\"?*",
+     "optionsLang": "sr",
      "options": [
-      "Marko",
-      "Tara",
-      "Alberto"
+      "Taru",
+      "Unu",
+      "Alberta"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Una: *Moja baba tebe zove \"zlato moje\", a Taru samo \"Tara\".*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What was Alberto's mistake?",
-     "optionsLang": "en",
+     "question": "*Ko je za Alberta \"sreća\"?*",
+     "optionsLang": "sr",
      "options": [
-      "He ordered the wrong coffee",
-      "He didn't pay",
-      "He called the waiter \"darling\""
+      "Ana",
+      "Una",
+      "Konobar"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Una: *Alberto! On je konobar, a ne tvoja devojka!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Hoćemo na kaficu?",
-     "translation": "Shall we go for a coffee?",
-     "options": [
-      "Može, idete!",
-      "Može, idemo!",
-      "Prvi je bolji."
+     "type": "fill",
+     "text": "Može, ___!",
+     "translation": "Sure, let's go!",
+     "accepted": [
+      "idemo"
      ],
-     "correct": 1
+     "options": [
+      "idete",
+      "idemo"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde si, dušo?",
-     "translation": "Where are you, darling?",
-     "options": [
-      "Evo me, ljubavi!",
-      "Evo ga, ljubavi!",
-      "Zato što je danas post."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Evo me, ljubavi!",
+     "translation": "Here I am, love!",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -481,9 +486,9 @@
      "translation": "Do you want some juice?",
      "answer": "pick",
      "options": [
+      "Ko drži zdravicu?",
       "Hoćeš li sokić?",
-      "Kakva lepa kućica!",
-      "Kako si, bakice?"
+      "Vidi, maca!"
      ]
     },
     {
@@ -506,8 +511,8 @@
       "Coffee and a biscuit, what else do you need?"
      ],
      "distractors": [
-      "look",
-      "language"
+      "that",
+      "are"
      ]
     },
     {
@@ -610,9 +615,9 @@
      "translation": "It's a small town near the sea.",
      "answer": "pick",
      "options": [
-      "To je mali gradić blizu mora.",
-      "Imamo stančić u centru.",
-      "Zlato moje, hoćeš li kolačić?"
+      "Spavaj, pile moje.",
+      "Marko ima smešan nadimak.",
+      "To je mali gradić blizu mora."
      ]
     },
     {
@@ -635,8 +640,8 @@
       "Our flat is small but nice."
      ],
      "distractors": [
-      "some",
-      "got"
+      "for",
+      "are"
      ]
     },
     {
@@ -736,8 +741,8 @@
      "answer": "pick",
      "options": [
       "Srećo, jesi li gladan?",
-      "Kako si, bakice?",
-      "Mili moj, dobro došao!"
+      "Ovaj kolačić je moj!",
+      "Sunce moje, kako si?"
      ]
     },
     {
@@ -760,8 +765,8 @@
       "My dear, everything's going to be all right."
      ],
      "distractors": [
-      "front",
-      "here"
+      "look",
+      "dance"
      ]
     },
     {
@@ -860,9 +865,9 @@
      "translation": "Look, a kitty!",
      "answer": "pick",
      "options": [
-      "Mili moj, dobro došao!",
       "Vidi, maca!",
-      "Ova porodica je sad i moja."
+      "Laku noć, pile moje.",
+      "Samo minutić!"
      ]
     },
     {
@@ -885,8 +890,8 @@
       "Come here, sweetie, the soup's ready!"
      ],
      "distractors": [
-      "biscuits",
-      "near"
+      "he",
+      "bread"
      ]
     },
     {
@@ -985,9 +990,9 @@
      "translation": "Granny, the soup's excellent!",
      "answer": "pick",
      "options": [
-      "Kakva lepa kućica!",
-      "Ponesi kolačiće za put.",
-      "Bakice, supica je odlična!"
+      "Bakice, supica je odlična!",
+      "Sunce moje, kako si?",
+      "Ispred kuće je mala kućica za psa."
      ]
     },
     {
@@ -1010,8 +1015,8 @@
       "My dear boy, why aren't you eating?"
      ],
      "distractors": [
-      "let's",
-      "don't"
+      "came",
+      "everyone"
      ]
     },
     {
@@ -1109,9 +1114,9 @@
      "translation": "Don't say \"darling\" at work!",
      "answer": "pick",
      "options": [
-      "Zašto drži telefon u ruci?",
-      "Ova porodica je sad i moja.",
-      "Nemoj da kažeš \"dušo\" na poslu!"
+      "Imamo jedan mali problemčić.",
+      "Nemoj da kažeš \"dušo\" na poslu!",
+      "Svi su brzo naučili."
      ]
     },
     {
@@ -1134,8 +1139,8 @@
       "It's not a little problem, it's a problem!"
      ],
      "distractors": [
-      "i've",
-      "right"
+      "else",
+      "eating"
      ]
     },
     {
@@ -1219,9 +1224,9 @@
      "translation": "Welcome, my dear!",
      "answer": "pick",
      "options": [
-      "Hladno pivce i utakmica!",
+      "Vidi, maca!",
       "Mili moj, dobro došao!",
-      "Vidi, maca!"
+      "Mnogo smo naučili."
      ]
     },
     {
@@ -1240,8 +1245,8 @@
      "translation": "Come on, darling, we're late!",
      "answer": "pick",
      "options": [
-      "Kako ti je nadimak?",
-      "Imamo jedan mali problemčić.",
+      "Danas Alberto drži zdravicu.",
+      "Hvala Vam, to mi mnogo znači.",
       "Hajde, srećo, kasnimo!"
      ]
     },
@@ -1261,9 +1266,9 @@
      "translation": "Nenad always gives the toast.",
      "answer": "pick",
      "options": [
-      "Mili moj, zašto ne jedeš?",
-      "Ponesi kolačiće za put.",
-      "Nenad uvek drži zdravicu."
+      "Nenad uvek drži zdravicu.",
+      "Hajde, srećo, kasnimo!",
+      "Imaš li minutić?"
      ]
     },
     {
@@ -1290,9 +1295,9 @@
      "translation": "We've learned a lot.",
      "answer": "pick",
      "options": [
-      "Imam poklončić za tebe.",
+      "Hvala Vam, to mi mnogo znači.",
       "Mnogo smo naučili.",
-      "Svi su brzo naučili."
+      "Bakice, supica je odlična!"
      ]
     },
     {
@@ -1319,9 +1324,9 @@
      "translation": "Everyone learned quickly.",
      "answer": "pick",
      "options": [
-      "Hoćemo na kaficu?",
-      "Svi su brzo naučili.",
-      "Imam poklončić za tebe."
+      "Nije problemčić, nego problem!",
+      "Vidi, maca!",
+      "Svi su brzo naučili."
      ]
     },
     {
@@ -1340,9 +1345,9 @@
      "translation": "When do we cut the bread?",
      "answer": "pick",
      "options": [
-      "Kakva lepa kućica!",
-      "Ovaj poklončić je za Dudu.",
-      "Kad sečemo kolač?"
+      "Kad sečemo kolač?",
+      "Mili moj, dobro došao!",
+      "Vidi, maca!"
      ]
     },
     {
@@ -1361,9 +1366,9 @@
      "translation": "Take a jacket, it's cold.",
      "answer": "pick",
      "options": [
-      "Marko ima smešan nadimak.",
       "Ponesi jaknu, hladno je.",
-      "Nenad uvek drži zdravicu."
+      "Naučili smo ga da igra kolo.",
+      "Mila moja, sve će biti u redu."
      ]
     },
     {
@@ -1433,8 +1438,8 @@
       "She doesn't sleep without her teddy."
      ],
      "distractors": [
-      "town",
-      "some"
+      "where",
+      "just"
      ]
     },
     {
@@ -1460,8 +1465,8 @@
       "Our cat is very cuddly."
      ],
      "distractors": [
-      "granny's",
-      "match"
+      "it's",
+      "going"
      ]
     },
     {
@@ -1487,8 +1492,8 @@
       "Don't talk to me like a baby!"
      ],
      "distractors": [
-      "today",
-      "mine"
+      "eat",
+      "love"
      ]
     },
     {
@@ -1648,9 +1653,9 @@
      "translation": "Coffee at noon, every day.",
      "answer": "pick",
      "options": [
-      "Babina supica je najbolja!",
       "Kafica u podne, svaki dan.",
-      "Kafica i kolačić, šta još treba?"
+      "Kafica i kolačić, šta još treba?",
+      "Kupio sam poklončić za Unu."
      ]
     },
     {
@@ -1669,9 +1674,9 @@
      "translation": "A juice for the child, please.",
      "answer": "pick",
      "options": [
+      "Dođi, zlato, supica je gotova!",
       "Sokić za dete, molim.",
-      "Hladno pivce i utakmica!",
-      "Imaš li minutić?"
+      "Svi su brzo naučili."
      ]
     },
     {
@@ -1690,9 +1695,9 @@
      "translation": "In front of the house there's a little house for the dog.",
      "answer": "pick",
      "options": [
-      "Kako ti je nadimak?",
+      "Hvala Vam, to mi mnogo znači.",
       "Ispred kuće je mala kućica za psa.",
-      "Hoćemo na kaficu?"
+      "Laku noć, pile moje."
      ]
     },
     {
@@ -1711,9 +1716,9 @@
      "translation": "This little present is for Duda.",
      "answer": "pick",
      "options": [
-      "Dođi, zlato, supica je gotova!",
-      "Gde je maca? Ispod stola!",
-      "Ovaj poklončić je za Dudu."
+      "Imam poklončić za tebe.",
+      "Ovaj poklončić je za Dudu.",
+      "Mnogo smo naučili."
      ]
     },
     {
@@ -1732,9 +1737,9 @@
      "translation": "Have you got a minute?",
      "answer": "pick",
      "options": [
-      "Zašto drži telefon u ruci?",
-      "Imaš li minutić?",
-      "Ova porodica je sad i moja."
+      "Ponesi vino na slavu.",
+      "Sunce moje, kako si?",
+      "Imaš li minutić?"
      ]
     }
    ]
@@ -1825,95 +1830,99 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What didn't Alberto know in advance?",
-    "optionsLang": "en",
+    "question": "*Šta Alberto nije znao?*",
+    "optionsLang": "sr",
     "options": [
-     "That he was giving the toast",
-     "That it was the family's slava",
-     "That Marko and Ana were coming too"
+     "Da dolaze Marko i Ana",
+     "Da drži zdravicu",
+     "Da je slava"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Nenad: *Tako je. Danas Alberto drži zdravicu.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Why is the sarma without meat?",
-    "optionsLang": "en",
+    "question": "*Kakva je danas sarma?*",
+    "optionsLang": "sr",
     "options": [
-     "Duda's on a diet",
-     "It's during a fast",
-     "Lidija forgot it"
+     "Hladna",
+     "Posna",
+     "Ljuta"
     ],
-    "correct": 1
+    "correct": 1,
+    "note": "Alberto: *Sad znam da je danas posna!*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Nenad promise for next year?",
-    "optionsLang": "en",
+    "question": "*Šta će Nenad i Alberto raditi sledeće godine?*",
+    "optionsLang": "sr",
     "options": [
-     "Alberto will cut the bread with him",
-     "They'll all go to Italy together",
-     "Alberto will cook everything himself"
+     "Zajedno će praviti sarmu",
+     "Zajedno će ići u Italiju",
+     "Seći će kolač zajedno"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Nenad: *Živeli, sine. Sledeće godine kolač sečemo zajedno.*"
    },
    {
     "id": "e5",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Alberto say about the family?",
-    "optionsLang": "en",
+    "question": "*Šta Alberto kaže o porodici?*",
+    "optionsLang": "sr",
     "options": [
-     "It's his now too",
-     "It's loud but nice",
-     "It's too big for him"
+     "Da je sad i njegova",
+     "Da je smešna",
+     "Da je velika"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Alberto: *Ova porodica je sad i moja. Živeli!*"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "lidija",
-    "line": "Uđite, prvo žito!",
-    "translation": "Come in, first the žito!",
-    "options": [
-     "Hvala. Srećan slava, domaćice!",
-     "Hvala. Srećna slava, domaćice!",
-     "Tata! Nisi mu rekao!"
+    "type": "fill",
+    "text": "Hvala. ___ slava, domaćice!",
+    "translation": "Thank you. Happy slava, hostess!",
+    "accepted": [
+     "Srećna"
     ],
-    "correct": 1
+    "options": [
+     "Srećna",
+     "Srećan"
+    ]
    },
    {
     "id": "e7",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "nenad",
-    "line": "Danas je zdravica tvoja.",
-    "translation": "Today the toast is yours.",
-    "options": [
-     "Ja? Dobro… Živeli domaćina!",
-     "Ja? Dobro… Živeli domaćini!",
-     "Sad znam da je danas posna!"
+    "type": "fill",
+    "text": "Ja? Dobro… Živeli ___!",
+    "translation": "Me? OK… Cheers to the hosts!",
+    "accepted": [
+     "domaćini"
     ],
-    "correct": 1
+    "options": [
+     "domaćini",
+     "domaćina"
+    ]
    },
    {
     "id": "e8",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "nenad",
-    "line": "Sledeće godine kolač sečemo zajedno.",
-    "translation": "Next year we're cutting the bread together.",
-    "options": [
-     "Hvala Vam, to ti mnogo znači.",
-     "Hvala Vam, to mi mnogo znači.",
-     "Pre dve godine nije znao šta je sarma."
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "Thank you, that means a lot to me. (polite)",
+    "accepted": [
+     "Hvala Vam, to mi mnogo znači."
     ],
-    "correct": 1
+    "distractors": [
+     "razočarana",
+     "vrati"
+    ]
    },
    {
     "id": "e9",
@@ -1931,9 +1940,9 @@
     "translation": "This family is mine now too.",
     "answer": "pick",
     "options": [
-     "Sokić za dete, molim.",
+     "Spavaj, pile moje.",
      "Ova porodica je sad i moja.",
-     "Baba je napravila kolačiće."
+     "Ovaj kolačić je moj!"
     ]
    },
    {

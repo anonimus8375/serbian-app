@@ -4,7 +4,7 @@ import { taughtUpTo, type Course } from '../content/course.ts';
 import type { Exercise, ExerciseType, GrammarCard, Lesson, PassageEx, Unit } from '../content/schema.ts';
 import { written } from '../content/names.ts';
 import { practiceExercise, type PracticeItem } from '../content/practice.ts';
-import { sentenceWithMeaning, spokenLines, taughtTexts } from '../content/texts.ts';
+import { questionParts, sentenceWithMeaning, spokenLines, taughtTexts } from '../content/texts.ts';
 import { grammarItem, isWordItem, itemKey, wordItem, type Progress } from '../progress/progress.ts';
 import { dayNumber } from '../progress/dates.ts';
 import { isWeak, retrievability, weakness, type Card } from '../progress/srs.ts';
@@ -154,7 +154,7 @@ export function roundSession(course: Course, unit: Unit, lesson: Lesson, progres
     const exercises = lesson.kind === 'parts' ? withTranslations(lesson.exercises, unit, rng) : lesson.exercises;
     session = { ...lessonSession(course, unit, { ...lesson, exercises }, progress, today, rng), lesson, round };
     const glossary = taughtUpTo(course, unit.id);
-    session.steps = pace(course, session.steps, progress, unit.id, (ex) => itemsIn(ex, glossary));
+    session.steps = pace(course, session.steps, progress, unit.id, (ex) => itemsIn(ex, glossary), rng);
   }
   return challenging(course, session, rng, progress);
 }
@@ -405,7 +405,7 @@ function recycle(course: Course, lesson: Lesson, progress: Progress, t: number, 
     return 50 - Math.min(49, c.due - t) - Math.min(10, c.reps); // soon due or rarely seen
   };
   const candidates = pool(course, startedUnits(course, progress))
-    .filter((p) => p.lesson.id !== lesson.id && progress.lessons[p.lesson.id] && p.ex.type !== 'match' && (practice || !p.practice))
+    .filter((p) => p.lesson.id !== lesson.id && progress.lessons[p.lesson.id] && p.ex.type !== 'match' && !isTalk(p.ex) && (practice || !p.practice))
     .map((p) => {
       const known = p.items.filter((id) => progress.cards[id]);
       const due = p.asks.filter((id) => progress.cards[id] && progress.cards[id].due <= t).length;
@@ -424,9 +424,17 @@ function recycle(course: Course, lesson: Lesson, progress: Progress, t: number, 
   return chosen.map((c, i) => ({ ...entryStep(c, c.ex, c.known, 100 + i), recycled: true }));
 }
 
+/**
+ * A conversation to follow or to take part in. A session has one at most: its lesson's own, or the
+ * roleplay that ends a unit review. What comes back from other lessons is always something to write,
+ * put together or hear.
+ */
+export const isTalk = (ex: Exercise) => ex.type === 'conversation' || ex.type === 'dialogue' || ex.type === 'roleplay';
+
 /** Exercises worth reusing outside their lesson (not the long conversation). */
 const REUSABLE: ExerciseType[] = ['dialogue', 'tiles', 'type', 'listen', 'match', 'fill', 'aspect', 'choice'];
-const isReusable = (ex: Exercise) => REUSABLE.includes(ex.type) && !(ex.type === 'choice' && ex.optionsLang === 'en');
+/** A question in Serbian is about the conversation before it: nobody could answer it elsewhere. */
+const isReusable = (ex: Exercise) => REUSABLE.includes(ex.type) && !(ex.type === 'choice' && (ex.optionsLang === 'en' || questionParts(ex.question).sr));
 
 interface PoolEntry {
   readonly ex: Exercise;
@@ -513,12 +521,12 @@ export function unitReviewSession(course: Course, unit: Unit, rng: Rng = Math.ra
   const sentences = pool(course, [unit]).filter((p) => p.practice);
   const written = longestAgo(sentences.filter((p) => p.practice!.back), (p) => p.items).slice(0, REVIEW_RETURNS - returned.length);
   const practice = cover(sentences.filter((p) => !written.includes(p)), REVIEW_PRACTICE, weight, rng);
-  const own = [...practice, ...cover(pool(course, [unit]).filter((p) => !p.practice), 15 - practice.length, weight, rng)];
+  const own = [...practice, ...cover(pool(course, [unit]).filter((p) => !p.practice && !isTalk(p.ex)), 15 - practice.length, weight, rng)];
   const latest = Math.max(0, ...Object.values(progress?.cards ?? {}).map((c) => c.last));
   const isDue = (id: string) => (progress?.cards[id]?.due ?? Infinity) <= latest;
   // Grammar from earlier units that came back in this one takes the place of some of the older sentences.
   const backs = shuffle(unit.lessons.flatMap((l) => returningIn(course, l.id)), rng).slice(0, REVIEW_BACKS);
-  const earlier = cover(shuffle(pool(course, course.units.slice(0, index)).filter((p) => !p.practice), rng).slice(0, 400), Math.max(0, (backs.length ? 2 : 3) - returned.length - written.length), (id) => (isDue(id) ? 1 : 0), rng);
+  const earlier = cover(shuffle(pool(course, course.units.slice(0, index)).filter((p) => !p.practice && !isTalk(p.ex)), rng).slice(0, 400), Math.max(0, (backs.length ? 2 : 3) - returned.length - written.length), (id) => (isDue(id) ? 1 : 0), rng);
   const finale = unit.lessons.flatMap((l) => l.exercises.filter((e) => e.type === 'roleplay').map((ex) => ({ ex, lesson: l })));
   const steps = shuffle([...[...own, ...written, ...earlier].map((p, i) => entryStep(p, typed(p.ex, rng), p.items, i)), ...backs.map((r, i) => lookBackStep(course, r, 100 + i)), ...returned.map((r, i) => ({ ...lookBackStep(course, r, 200 + i), ex: typed(r.ex, rng) }))], rng);
   if (finale.length) {
@@ -544,7 +552,7 @@ export function testOutSession(course: Course, unit: Unit, rng: Rng = Math.rando
   const units = unitsToSkip(course, unit, progress);
   const each = Math.max(JUMP_QUESTIONS, Math.ceil(JUMP_LEAST / Math.max(1, units.length)));
   const chosen = units.flatMap((u, ui) => {
-    const left = shuffle(unitPool(course, u), rng).filter((p) => p.ex.type !== 'match' && !p.practice);
+    const left = shuffle(unitPool(course, u), rng).filter((p) => p.ex.type !== 'match' && !isTalk(p.ex) && !p.practice);
     const kinds: ((ex: Exercise) => boolean)[] = [toSerbianSentence, (ex) => ex.type === 'listen' || isTranslation(ex), () => true];
     return Array.from({ length: Math.min(each, left.length) }, (_, i): PoolEntry => {
       const at = left.findIndex((p) => kinds[i % kinds.length](p.ex));
@@ -566,7 +574,7 @@ export function checkpointSession(course: Course, unit: Unit, rng: Rng = Math.ra
     key: `${unit.id}-checkpoint/${ex.id}/${i}`,
   }));
   const sectionUnits = course.units.filter((u) => u.level === unit.level && u.section === unit.section);
-  const test = shuffle(pool(course, sectionUnits), rng)
+  const test = shuffle(pool(course, sectionUnits).filter((p) => !isTalk(p.ex)), rng)
     .slice(0, 12)
     .map((p, i) => entryStep(p, typed(p.ex, rng), p.items, 200 + i));
   return challenging(course, { kind: 'checkpoint', title: unit.checkpoint?.title ?? 'Checkpoint', unit, steps: [...story, ...test] }, rng);
@@ -730,7 +738,7 @@ export function reviewSession(
     };
     const write = mature(item);
     for (const p of byItem.get(item) ?? []) {
-      if (used.has(p.ex) || used.has(fullSentence(p.ex) ?? p.ex)) continue;
+      if (used.has(p.ex) || used.has(fullSentence(p.ex) ?? p.ex) || (isTalk(p.ex) && count(p.ex.type))) continue;
       const ex = write && count('type') < MOST.typed ? typed(p.ex, rng) : p.ex;
       consider(rate(p, ex, write, item));
       // A sentence only read or heard so far: the due word can be left out of it, to be written.

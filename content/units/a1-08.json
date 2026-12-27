@@ -370,28 +370,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where does Alberto live?",
-     "optionsLang": "en",
+     "question": "*Gde živi Alberto?*",
+     "optionsLang": "sr",
      "options": [
-      "In a flat in the centre",
-      "In a house with his brother",
-      "In a village near Belgrade"
+      "Na selu",
+      "U Beogradu, u centru",
+      "U kući, daleko"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Živim u Beogradu, u centru.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Gde živiš?",
-     "translation": "Where do you live?",
-     "options": [
-      "Zovem se Alberto.",
-      "Iz Italije sam.",
-      "Živim u Beogradu."
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da, stan je mali, ali je u centru.",
+     "accepted": [
+      "Yes, the flat is small, but it's in the centre."
      ],
-     "correct": 2
+     "distractors": [
+      "i",
+      "una"
+     ]
     },
     {
      "id": "e4",
@@ -401,9 +402,9 @@
      "translation": "Where do you live, Alberto?",
      "answer": "pick",
      "options": [
-      "Gde živi Marko?",
       "Gde živiš, Alberto?",
-      "Gde živite?"
+      "Tu, blizu. Nije daleko.",
+      "Živim ovde."
      ]
     },
     {
@@ -416,8 +417,8 @@
       "I live in Belgrade, in the centre."
      ],
      "distractors": [
-      "town",
-      "not"
+      "great",
+      "my"
      ]
     },
     {
@@ -492,28 +493,23 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where do Una's parents live?",
-     "optionsLang": "en",
+     "question": "*Gde živi Lidija?*",
+     "optionsLang": "sr",
      "options": [
-      "In a big house, far away",
-      "In Italy, by the sea",
-      "In a small flat in the centre"
+      "U kući, daleko",
+      "U stanu, blizu",
+      "U centru"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Lidija: *Mi živimo u kući, daleko.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Da li je stan daleko?",
-     "translation": "Is the flat far?",
-     "options": [
-      "Jeste, blizu je.",
-      "Nije, blizu je.",
-      "Mali je."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Nije, blizu je.",
+     "translation": "No, it's near.",
+     "answer": "type"
     },
     {
      "id": "e4",
@@ -537,8 +533,8 @@
      "answer": "pick",
      "options": [
       "Tu, blizu. Nije daleko.",
-      "Ovo je mali grad.",
-      "Gde živite?"
+      "U Beogradu, u centru.",
+      "Živimo u gradu."
      ]
     },
     {
@@ -622,9 +618,9 @@
      "translation": "I live in a flat.",
      "answer": "pick",
      "options": [
+      "Mama živi daleko.",
       "Živim u stanu.",
-      "Centar nije daleko.",
-      "Živim u Beogradu, u centru."
+      "Stan je mali, ali je super."
      ]
     },
     {
@@ -647,8 +643,8 @@
       "Una lives in Belgrade."
      ],
      "distractors": [
-      "near",
-      "great"
+      "lidija",
+      "don't"
      ]
     },
     {
@@ -761,9 +757,9 @@
      "translation": "Where does Marko live?",
      "answer": "pick",
      "options": [
-      "Tu, blizu. Nije daleko.",
       "Gde živi Marko?",
-      "Stan je mali, ali je u centru."
+      "Gde živite?",
+      "Centar je daleko?"
      ]
     },
     {
@@ -786,8 +782,8 @@
       "Where do Una and Tara live?"
      ],
      "distractors": [
-      "here",
-      "but"
+      "my",
+      "by"
      ]
     },
     {
@@ -863,8 +859,8 @@
      "answer": "pick",
      "options": [
       "Oni žive na selu.",
-      "Lidija živi na selu? Ne, u gradu.",
-      "Selo je blizu."
+      "Gde živi Marko?",
+      "Živimo u gradu."
      ]
     },
     {
@@ -901,8 +897,8 @@
       "Does Lidija live in the country? No, in town."
      ],
      "distractors": [
-      "together",
-      "far"
+      "away",
+      "alberto"
      ]
     },
     {
@@ -1015,9 +1011,9 @@
      "translation": "A small house, a big city.",
      "answer": "pick",
      "options": [
-      "Živim u Beogradu, u centru.",
-      "Mala kuća, veliki grad.",
-      "Živim u stanu."
+      "Tu je, blizu.",
+      "Stan je blizu.",
+      "Mala kuća, veliki grad."
      ]
     },
     {
@@ -1040,8 +1036,8 @@
       "The house is small, but it's close."
      ],
      "distractors": [
-      "don't",
-      "village"
+      "centre",
+      "una"
      ]
     },
     {
@@ -1130,8 +1126,8 @@
      "answer": "pick",
      "options": [
       "Tu je, blizu.",
-      "Ovo je mali grad.",
-      "Blizu ili daleko?"
+      "Da li je kuća blizu?",
+      "Gde živite?"
      ]
     },
     {
@@ -1154,8 +1150,8 @@
       "The centre isn't far."
      ],
      "distractors": [
-      "great",
-      "your"
+      "or",
+      "we"
      ]
     },
     {
@@ -1174,9 +1170,9 @@
      "translation": "City or village?",
      "answer": "pick",
      "options": [
-      "Živim u Beogradu, u centru.",
-      "Grad ili selo?",
-      "Selo je blizu."
+      "Tvoja kuća je velika!",
+      "Živimo zajedno u stanu.",
+      "Grad ili selo?"
      ]
     },
     {
@@ -1282,8 +1278,8 @@
      "translation": "Do you live together?",
      "answer": "pick",
      "options": [
-      "Živim u Beogradu.",
-      "Gde živiš, Alberto?",
+      "Tu je, blizu.",
+      "Da li je kuća blizu?",
       "Vi živite zajedno?"
      ]
     },
@@ -1321,8 +1317,8 @@
       "They live together in a house."
      ],
      "distractors": [
-      "marko",
-      "isn't"
+      "country",
+      "is"
      ]
     },
     {
@@ -1397,8 +1393,8 @@
       "We live in the suburbs."
      ],
      "distractors": [
-      "or",
-      "this"
+      "your",
+      "don't"
      ]
     },
     {
@@ -1424,7 +1420,7 @@
       "The house isn't on the outskirts."
      ],
      "distractors": [
-      "this",
+      "lidija",
       "belgrade"
      ]
     },
@@ -1555,16 +1551,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Gde živi Una?",
-     "translation": "Where does Una live?",
-     "options": [
-      "Iz Srbije.",
-      "U Beogradu, u centru.",
-      "Nema problema."
-     ],
-     "correct": 1
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "In Belgrade, in the centre.",
+     "accepted": [
+      "U Beogradu, u centru."
+     ]
     },
     {
      "id": "e3",
@@ -1617,8 +1609,8 @@
      "translation": "Is the centre far?",
      "answer": "pick",
      "options": [
-      "Gde živite?",
-      "Oni žive zajedno u kući.",
+      "Živim u Beogradu, u centru.",
+      "Gde živiš?",
       "Centar je daleko?"
      ]
     }

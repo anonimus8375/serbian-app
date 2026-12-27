@@ -70,11 +70,11 @@ milos: Nije, dao sam je Vesni. Rekla je da joj treba! = No, I gave it to Vesna. 
 una: A Vesna mi ju je dala jutros. Tu je, u kutiji! = And Vesna gave it to me this morning. It's here, in the box!
 marko: Znači, svi su je imali, samo ja ne! = So everyone's had it except me!
 
-qe: Who did Una lend the drill to? -> Ana | Marko | Miloš
-qe: Why did Miloš give the drill to Vesna? -> She said she needed it | He was moving to a new flat | Marko told him to do it
-qe: Where's the drill now? -> In a box at Una's | On the shelf at Vesna's | Nobody knows, it's lost
-say marko: Gde je moja bušilica? = Where's my drill? -> Vratio sam ti je u subotu. | Vratio sam je ti u subotu. | Divna, ali malo tvrdoglava.
-say ana: Je l' ti Una dala kutiju? = Did Una give you the box? -> Da, dala mi ju je. | Da, dala je mi ju. | Samo Anu i Marka.
+qs: Kome je Una pozajmila bušilicu? -> Ani | Marku | Milošu @4
+qs: Zašto je Miloš dao bušilicu Vesni? -> Rekla je da joj treba | Bila mu je teška | Marko mu je tako rekao @9
+qs: Gde je bušilica sad? -> U kutiji kod Une | Kod Vesne | Kod Miloša @10
+s tiles: Vratio sam ti je u subotu. = I gave it back to you on Saturday.
+s tiles: Da, dala mi ju je. = Yes, she gave it to me.
 fill: Dao sam ___ ga. = I gave it to him. -> mu | njega | on
 grammar: clitic-order
 match: nestala = disappeared (f); pozajmila = lent (f); redosled = order; pismo = letter; kome = to whom

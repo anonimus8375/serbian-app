@@ -77,10 +77,10 @@ vesna: Nije, pet minuta peške. Apoteka je pored banke. = No, five minutes on fo
 you: Pored banke. Hvala lepo! = Next to the bank. Thank you very much!
 vesna: Nema na čemu. Preko puta je pekara, isto na uglu. = You're welcome. Opposite there's a bakery, also on the corner.
 
-qe: Where do you turn? -> Left at the traffic lights | Right at the next corner | Nowhere, straight on
-qe: Where is the pharmacy? -> Next to the bank | Behind the bakery | Opposite the park
-say vesna: Idite pravo. = Go straight on. -> Pravo. Hvala! | Ja častim! | Levo je.
-say vesna: Skrenite levo. = Turn left. -> Levo. Da li je daleko? | Desno, hvala. | Pravo, hvala.
+qs: Gde treba levo? -> Na semaforu | Na uglu | Na trgu @4
+qs: Gde je apoteka? -> Pored banke | Iza zgrade | Preko puta parka @6
+s listen: Pravo. Hvala! = Straight on. Thanks!
+s listen: Levo. Da li je daleko? = Left. Is it far?
 q: “Turn right” (polite): -> Skrenite desno. | Skreni desno. | Skrenite levo.
 match: levo = left; pravo = straight on; preko puta = opposite; idite pravo = go straight on (polite); na semaforu = at the traffic lights
 
@@ -149,7 +149,7 @@ s pick: Idite pravo do semafora. = Go straight on to the traffic lights.
 s listen: Na semaforu skrenite desno. = At the lights, turn right.
 s pick: Skrenite levo, pa idite pravo. = Turn left, then go straight on.
 s listen: Banka je na uglu, preko puta parka. = The bank is on the corner, opposite the park.
-qe: “Na uglu” means: -> on the corner | at the lights | on the bridge
+qe: *Na uglu* What does it mean? -> on the corner | at the lights | on the bridge
 s tiles: Pored banke, na uglu. = Next to the bank, on the corner.
 s type: Skrenite desno, pa levo. = Turn right, then left.
 s listen: Pet minuta peške, pored banke. = Five minutes on foot, next to the bank.
@@ -172,7 +172,7 @@ roleplay: Your turn: find the pharmacy
 + Prijatno! -> end
 - Nema na čemu! :: That's her line. Say goodbye: *Doviđenja!*
 
-say una: Gde si? = Where are you? -> Ispred pekare, na uglu. | Ispred pekara. | Pekara je.
+s tiles: Ispred pekare, na uglu. = In front of the bakery, on the corner.
 s type: Čekam te preko puta parka. = I'm waiting for you opposite the park.
 s tiles: Skreni levo na uglu. = Turn left at the corner.
 s listen: Stan je iza zgrade, pored banke. = The flat is behind the building, next to the bank.

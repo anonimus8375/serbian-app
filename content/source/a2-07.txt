@@ -102,10 +102,10 @@ una: A mejl za stan? Jesi li ga napisao? = And the email about the flat? Did you
 you: Jesam! Pisao sam ga dva sata. = Yes! I was writing it for two hours.
 una: Bravo! Srećom! = Well done! Luckily!
 
-qe: Why does Alberto's foot hurt? -> He bumped into the table | He fell down the stairs | He broke it playing football
-qe: What did Alberto eat? -> The whole cake | Half of the pizza | Nothing at all
-say una: Šta se desilo? = What happened? -> Ništa strašno. | Strašno ništa. | Desilo se.
-say una: Pojeo si celu tortu? = You ate the whole cake? -> Jesam, izvini! | Pojela sam. | Torta je.
+qs: Šta se desilo Albertu? -> Udario se u sto | Pao je u liftu | Izgubio je novčanik @2
+qs: Šta je Alberto pojeo? -> Celu tortu | Celu picu | Ništa @6
+s listen: Ništa strašno. = Nothing serious.
+s listen: Jesam, izvini! = I did, sorry!
 q: “I ate it all” (Alberto): -> Pojeo sam sve. | Jeo sam sve. | Pojela sam sve.
 match: šta se desilo = what happened?; ništa strašno = nothing serious; ma nemoj = no way!; srećom = luckily; udario = hit, bumped (man)
 
@@ -203,7 +203,7 @@ roleplay: Your turn: explain to Una
 + Jesam! Pisao sam ga dva sata. -> end
 - Napisao si ga. :: About yourself: *napisao sam*.
 
-say tara: Ko je pojeo tortu? = Who ate the cake? -> Ja, izvini! | Ti, izvini! | Pojela je.
+s listen: Ja, izvini! = Me, sorry!
 s type: Jesi li uradio sve? = Did you get everything done?
 s tiles: Desilo se nešto strašno. = Something terrible happened.
 s listen: Strašno dobro! = Terribly good!
@@ -225,6 +225,8 @@ s pick: Jelena je slomila telefon. = Jelena broke her phone.
 s listen: Baba je slomila ruku? Ne, srećom! = Did granny break her arm? No, luckily!
 s pick: Pao sam mnogo puta. = I fell many times.
 s listen: Video sam taj film mnogo puta. = I've seen that film many times.
+s listen: Kakva sreća! = What luck!
+s tiles-en: Torta je bila odlična! = The cake was excellent!
 
 ## extra Trips and slips
 nezgoda = accident, mishap [n f] | Imao sam malu nezgodu. = I had a small accident. | nezgodu = accident (as object); malu ~ mali = small (feminine, as object)
@@ -257,8 +259,8 @@ stefan: Ma nemoj! = No way!
 you: Srećom, Ana je lekarka! Uveče smo jeli i pili u kafani. = Luckily, Ana is a doctor! In the evening we ate and drank in a kafana.
 stefan: Ja sam opet radio ceo vikend… = I worked all weekend again…
 
-qe: Where were they at the weekend? -> On Zlatibor | At the seaside | In Novi Sad
-qe: What happened to Marko? -> He broke his arm | He lost his wallet | He got lost
-qe: How often did Alberto fall? -> Lots of times | Only once | Never, he says
-say stefan: Šta se desilo? = What happened? -> Pao sam, ali ništa strašno. | Pala sam, ali ništa. | Super! Kako je bilo?
-say stefan: Ja sam opet radio ceo vikend. = I worked all weekend again. -> Jao, žao mi je! | Jeste li bili na skijanju? | Pao sam mnogo puta… Ali ništa strašno.
+qs: Gde su bili za vikend? -> Na Zlatiboru | Na moru | Na selu @2
+qs: Šta se desilo Marku? -> Slomio je ruku | Izgubio je novčanik | Razbio je čašu @10
+qs: Da li je Alberto pao na skijanju? -> Jeste, mnogo puta | Nije pao | Pao je samo danas @8
+s listen: Pao sam, ali ništa strašno. = I fell, but it's nothing serious.
+s tiles: Jao, žao mi je! = Oh no, I'm sorry!

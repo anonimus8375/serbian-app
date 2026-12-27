@@ -113,6 +113,10 @@
   },
   "šalim se": {
    "en": "I'm joking, just kidding"
+  },
+  "ide": {
+   "en": "(he, she) goes",
+   "vocab": "ici"
   }
  },
  "glossaryEn": {
@@ -323,55 +327,53 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What day is it?",
-     "optionsLang": "en",
+     "question": "*Koji je danas dan?*",
+     "optionsLang": "sr",
      "options": [
-      "Monday",
-      "Friday",
-      "Thursday"
+      "Ponedeljak",
+      "Četvrtak",
+      "Petak"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Ne, danas je četvrtak.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "When does Ana really go to the gym?",
-     "optionsLang": "en",
+     "question": "*Kada Ana ide u teretanu?*",
+     "optionsLang": "sr",
      "options": [
-      "Saturday and Sunday",
-      "Monday and Wednesday",
-      "Every single day"
+      "Svaki dan",
+      "Subotom",
+      "U ponedeljak i u sredu"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Ana: *Šalim se. U ponedeljak i u sredu.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Koji je danas dan?",
-     "translation": "What day is it today?",
-     "options": [
-      "Četvrtak dan.",
-      "Danas je u četvrtak.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Today is Thursday.",
+     "accepted": [
       "Danas je četvrtak."
      ],
-     "correct": 2
+     "distractors": [
+      "francuski",
+      "govori"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Šta radiš subotom?",
-     "translation": "What do you do on Saturdays?",
-     "options": [
-      "Idem u teretanu.",
-      "Zato što radim.",
-      "Subota je."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "I go to the gym.",
+     "accepted": [
+      "Idem u teretanu."
+     ]
     },
     {
      "id": "e6",
@@ -476,9 +478,9 @@
      "translation": "Monday, Tuesday, Wednesday.",
      "answer": "pick",
      "options": [
-      "Juče: ponedeljak. Danas: utorak.",
       "Ponedeljak, utorak, sreda.",
-      "Ovog vikenda odmaram."
+      "Svaki ponedeljak kasnim.",
+      "Sutra je subota."
      ]
     },
     {
@@ -623,9 +625,9 @@
      "translation": "On Friday I'm not working.",
      "answer": "pick",
      "options": [
+      "Prekosutra je nedelja.",
       "U petak ne radim.",
-      "U teretani sam svaki dan.",
-      "U nedelju ručamo kod babe."
+      "Prekosutra je subota."
      ]
     },
     {
@@ -648,8 +650,8 @@
       "On Thursday? Sure."
      ],
      "distractors": [
-      "week",
-      "you"
+      "study",
+      "are"
      ]
     },
     {
@@ -725,9 +727,9 @@
      "translation": "On Mondays I work in the office.",
      "answer": "pick",
      "options": [
-      "Sledeće nedelje radim svaki dan.",
-      "Ponedeljkom radim u kancelariji.",
-      "Svaki ponedeljak kasnim."
+      "Vikend je super!",
+      "Svaki ponedeljak kasnim.",
+      "Ponedeljkom radim u kancelariji."
      ]
     },
     {
@@ -764,8 +766,8 @@
       "Every Monday I'm late."
      ],
      "distractors": [
-      "sleep",
-      "thursday"
+      "lidija's",
+      "kidding"
      ]
     },
     {
@@ -852,9 +854,9 @@
      "translation": "Yesterday: Monday. Today: Tuesday.",
      "answer": "pick",
      "options": [
-      "Vidimo se u petak!",
-      "Sledeće nedelje radim svaki dan.",
-      "Juče: ponedeljak. Danas: utorak."
+      "Juče: ponedeljak. Danas: utorak.",
+      "Subotom idem u teretanu.",
+      "Ponedeljak, utorak, sreda."
      ]
     },
     {
@@ -891,8 +893,8 @@
       "The day after tomorrow I'm not working."
      ],
      "distractors": [
-      "from",
-      "fridays"
+      "expensive",
+      "every"
      ]
     },
     {
@@ -975,9 +977,9 @@
      "translation": "This weekend I'm resting.",
      "answer": "pick",
      "options": [
-      "Danas je sreda.",
       "Ovog vikenda odmaram.",
-      "U petak ne radim."
+      "Svaki ponedeljak kasnim.",
+      "Teretana je skupa."
      ]
     },
     {
@@ -1000,8 +1002,8 @@
       "Next week I'm working every day."
      ],
      "distractors": [
-      "friday",
-      "just"
+      "to",
+      "this"
      ]
     },
     {
@@ -1098,9 +1100,9 @@
      "translation": "The gym is close.",
      "answer": "pick",
      "options": [
+      "Prekosutra je subota.",
       "Teretana je blizu.",
-      "Ponedeljkom radim u kancelariji.",
-      "Sutra je subota."
+      "Teretana je skupa."
      ]
     },
     {
@@ -1123,8 +1125,8 @@
       "On Sundays I have lunch at Lidija's."
      ],
      "distractors": [
-      "sure",
-      "just"
+      "doing",
+      "are"
      ]
     },
     {
@@ -1282,16 +1284,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Kada ste kod kuće?",
+     "type": "listen",
+     "text": "Kada ste kod kuće?",
      "translation": "When are you at home?",
-     "options": [
-      "Petkom.",
-      "Petak je.",
-      "Juče."
-     ],
-     "correct": 0
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1385,8 +1381,8 @@
      "translation": "Who is at home?",
      "answer": "pick",
      "options": [
-      "Radim od ponedeljka do petka.",
-      "Ana je u teretani.",
+      "U četvrtak? Može.",
+      "Kod babe je super.",
       "Ko je kod kuće?"
      ]
     },
@@ -1398,10 +1394,18 @@
      "translation": "Just kidding, today is Wednesday.",
      "answer": "pick",
      "options": [
-      "Teretana je skupa.",
       "Ovog vikenda sam kod kuće.",
-      "Šalim se, danas je sreda."
+      "Šalim se, danas je sreda.",
+      "Ponedeljkom radim u kancelariji."
      ]
+    },
+    {
+     "id": "e13",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Petkom radim od kuće.",
+     "translation": "On Fridays I work from home.",
+     "answer": "type"
     }
    ]
   }

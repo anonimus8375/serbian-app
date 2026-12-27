@@ -23,6 +23,9 @@ jednostavno = simple, simply [adv]
 prao = washed (man) [v impf prati]
 predlažeš = you suggest
 
+## forms
+bira ~ birati = (he, she) chooses
+
 ## english
 you agree = slažeš se
 agreed = složio / složila
@@ -65,11 +68,11 @@ you: Ajde da se ne svađamo. Na primer, sto gostiju i mali bend? = Let's not arg
 ana: To zvuči ubedljivo. = That sounds convincing.
 marko: Dobro. Ali muziku biram ja! = OK. But I'm choosing the music!
 
-qe: How many guests does Ana want? -> Two hundred | Fifty | A hundred
-qe: What does Alberto suggest? -> A hundred guests and a small band | No wedding at all, just a trip to the sea | Fifty guests and a big orchestra
-qe: What does Marko want to choose? -> The music | The guests | The food
-say ana: Šta ti misliš? = What do you think? -> Delimično se slažem sa oboje. | Delimično se slažeš sa oboje. | U decembru, za Božić.
-say marko: Dvesta gostiju je previše! = Two hundred guests is too many! -> Imaš pravo, to je mnogo. | Imaš pravo, to je malo. | Čini mi se da je jako fina.
+qs: Koliko gostiju hoće Ana? -> Dvesta | Pedeset | Sto @1
+qs: Šta Alberto predlaže? -> Sto gostiju i mali bend | Pedeset gostiju i veliki bend | Svadbu bez gostiju @9
+qs: Šta Marko hoće da bira? -> Muziku | Goste | Hranu @11
+fill: Delimično se ___ sa oboje. = I partly agree with you both. -> slažem | slažeš
+s tiles: Imaš pravo, to je mnogo. = You're right, that's a lot.
 fill: Ne bih se ___. = I wouldn't agree. -> složio | slažem | slažeš
 match: argument = argument; primer = example; dokaz = proof; rasprava = discussion; bend = band
 
@@ -132,6 +135,7 @@ say tara: Ti nikad ne pereš sudove! = You never wash the dishes! -> Nije istina
 s listen: Na primer, juče si opet kasnio. = For example, you were late again yesterday.
 s type-en: To nije istina! = That's not true! / That isn't true!
 match: dokaz = proof; primer = example; argument = argument; delimično = partly
+s listen: Ti uvek pobeđuješ! = You always win!
 
 ## lesson Ending the discussion [parts]
 s tiles: Ajde da se ne svađamo. = Let's not argue.
@@ -144,6 +148,7 @@ say ana: Ti uvek moraš da imaš poslednju reč! = You always have to have the l
 s listen: To je bilo ubedljivo. = That was convincing.
 s type-en: Svako ima svoje mišljenje. = Everyone's got their own opinion / Everyone has their own opinion
 match: rasprava = discussion; ubedljivo = convincing; slažeš = you agree; gostima = guests (dat./instr.)
+s tiles-en: Jednostavno ne mogu. = I simply can't.
 
 ## lesson Your turn: the wedding debate [your-turn]
 roleplay: Your turn: settle the wedding debate
@@ -164,7 +169,7 @@ roleplay: Your turn: settle the wedding debate
 + Sto gostiju, a muziku biraš ti. -> end
 - Na primer, dvesta gostiju. :: That's what Ana wants! A compromise: *Sto gostiju i mali bend?*
 
-say lidija: Mislim da je ovo najbolja sarma u Beogradu. = I think this is the best sarma in Belgrade. -> Potpuno se slažem! | Potpuno se slažeš! | Mislim da je Unin.
+fill: Potpuno se ___! = I completely agree. -> slažem | slažeš
 s type: Ne slažem se. = I don't agree.
 s tiles: Na primer, pica. = For example, pizza.
 s listen: Bend svira do ponoći. = The band plays till midnight.

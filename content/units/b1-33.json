@@ -74,6 +74,10 @@
   "predlažeš": {
    "en": "you suggest"
   },
+  "bira": {
+   "en": "(he, she) chooses",
+   "vocab": "birati"
+  },
   "pristalica": {
    "en": "supporter",
    "vocab": "pristalica"
@@ -323,68 +327,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How many guests does Ana want?",
-     "optionsLang": "en",
+     "question": "*Koliko gostiju hoće Ana?*",
+     "optionsLang": "sr",
      "options": [
-      "Fifty",
-      "A hundred",
-      "Two hundred"
+      "Sto",
+      "Pedeset",
+      "Dvesta"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Ana: *Hoću veliku svadbu: dvesta gostiju i bend.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto suggest?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto predlaže?*",
+     "optionsLang": "sr",
      "options": [
-      "No wedding at all, just a trip to the sea",
-      "Fifty guests and a big orchestra",
-      "A hundred guests and a small band"
+      "Svadbu bez gostiju",
+      "Pedeset gostiju i veliki bend",
+      "Sto gostiju i mali bend"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Ajde da se ne svađamo. Na primer, sto gostiju i mali bend?*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Marko want to choose?",
-     "optionsLang": "en",
+     "question": "*Šta Marko hoće da bira?*",
+     "optionsLang": "sr",
      "options": [
-      "The music",
-      "The food",
-      "The guests"
+      "Goste",
+      "Muziku",
+      "Hranu"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Marko: *Dobro. Ali muziku biram ja!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Šta ti misliš?",
-     "translation": "What do you think?",
-     "options": [
-      "Delimično se slažeš sa oboje.",
-      "U decembru, za Božić.",
-      "Delimično se slažem sa oboje."
+     "type": "fill",
+     "text": "Delimično se ___ sa oboje.",
+     "translation": "I partly agree with you both.",
+     "accepted": [
+      "slažem"
      ],
-     "correct": 2
+     "options": [
+      "slažeš",
+      "slažem"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Dvesta gostiju je previše!",
-     "translation": "Two hundred guests is too many!",
-     "options": [
-      "Čini mi se da je jako fina.",
-      "Imaš pravo, to je mnogo.",
-      "Imaš pravo, to je malo."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "You're right, that's a lot.",
+     "accepted": [
+      "Imaš pravo, to je mnogo."
      ],
-     "correct": 1
+     "distractors": [
+      "zamisli",
+      "zabavlja"
+     ]
     },
     {
      "id": "e7",
@@ -467,9 +474,9 @@
      "translation": "Exactly!",
      "answer": "pick",
      "options": [
-      "Bio si u pravu, izvini.",
       "Tako je!",
-      "Nismo se složili."
+      "Izvini, ali nije baš tako.",
+      "Donekle se slažem."
      ]
     },
     {
@@ -492,8 +499,8 @@
       "Do you agree with me?"
      ],
      "distractors": [
-      "an",
-      "win"
+      "day",
+      "exactly"
      ]
     },
     {
@@ -590,9 +597,9 @@
      "translation": "You're right to some extent.",
      "answer": "pick",
      "options": [
-      "Tako je!",
+      "Ne bih se složio.",
       "Donekle imaš pravo.",
-      "Imaš pravo, ali ja mislim drugačije."
+      "Izvini, ali nije baš tako."
      ]
     },
     {
@@ -615,8 +622,8 @@
       "I partly agree with Ana."
      ],
      "distractors": [
-      "discussion",
-      "better"
+      "extent",
+      "yesterday"
      ]
     },
     {
@@ -714,9 +721,9 @@
      "translation": "It's not quite like that.",
      "answer": "pick",
      "options": [
-      "Nije tako jednostavno.",
-      "Donekle imaš pravo.",
-      "Nije baš tako."
+      "Gde je dokaz?",
+      "Nije baš tako.",
+      "Tako je!"
      ]
     },
     {
@@ -739,8 +746,8 @@
       "I don't agree, but I understand you."
      ],
      "distractors": [
-      "do",
-      "didn't"
+      "not",
+      "find"
      ]
     },
     {
@@ -838,9 +845,9 @@
      "translation": "Ana's right.",
      "answer": "pick",
      "options": [
-      "Dobro, ti pobeđuješ.",
       "Ana je u pravu.",
-      "Imaš pravo, ali ja mislim drugačije."
+      "Ne slažeš se?",
+      "To nije ubedljivo."
      ]
     },
     {
@@ -863,8 +870,8 @@
       "You were right, sorry."
      ],
      "distractors": [
-      "that's",
-      "simple"
+      "not",
+      "till"
      ]
     },
     {
@@ -961,9 +968,9 @@
      "translation": "That's not an argument.",
      "answer": "pick",
      "options": [
-      "To nije argument.",
-      "Potpuno se slažem.",
-      "Imaš pravo, ali ja mislim drugačije."
+      "Rasprava je bila duga.",
+      "Bili smo na svadbi ceo dan.",
+      "To nije argument."
      ]
     },
     {
@@ -986,8 +993,8 @@
       "Give me an example."
      ],
      "distractors": [
-      "quite",
-      "like"
+      "got",
+      "differently"
      ]
     },
     {
@@ -1045,6 +1052,14 @@
        "partly"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Ti uvek pobeđuješ!",
+     "translation": "You always win!",
+     "answer": "type"
     }
    ]
   },
@@ -1085,9 +1100,9 @@
      "translation": "OK, you win.",
      "answer": "pick",
      "options": [
+      "Nije baš tako.",
       "Imaš pravo.",
-      "Dobro, ti pobeđuješ.",
-      "Na svadbi je bilo sto gostiju."
+      "Dobro, ti pobeđuješ."
      ]
     },
     {
@@ -1110,8 +1125,8 @@
       "The discussion was long."
      ],
      "distractors": [
-      "where's",
-      "talking"
+      "sorry",
+      "guests"
      ]
     },
     {
@@ -1169,6 +1184,20 @@
        "guests (dat./instr.)"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Jednostavno ne mogu.",
+     "accepted": [
+      "I simply can't."
+     ],
+     "distractors": [
+      "understand",
+      "have"
+     ]
     }
    ]
   },
@@ -1186,9 +1215,9 @@
      "translation": "A good discussion, but that's enough.",
      "answer": "pick",
      "options": [
+      "Ne bih se složio.",
       "Dobra rasprava, ali dosta je.",
-      "Svi su se složili.",
-      "Ana je pričala sa gostima."
+      "Delimično."
      ]
     },
     {
@@ -1207,9 +1236,9 @@
      "translation": "A band played at the wedding.",
      "answer": "pick",
      "options": [
-      "Daj mi bolji argument.",
-      "Nije baš tako.",
-      "Na svadbi je svirao bend."
+      "Delimično se slažem.",
+      "Na svadbi je svirao bend.",
+      "Daj mi bolji argument."
      ]
     },
     {
@@ -1229,8 +1258,8 @@
      "answer": "pick",
      "options": [
       "Ne slažeš se?",
-      "Nije tako jednostavno.",
-      "Nemaš dokaz."
+      "To nije argument.",
+      "Jednostavno ne mogu."
      ]
     },
     {
@@ -1249,8 +1278,8 @@
      "translation": "It's not that simple.",
      "answer": "pick",
      "options": [
-      "Ne slažem se.",
-      "Hajde da nađemo kompromis.",
+      "Imaš pravo.",
+      "Ko je prao auto?",
       "Nije tako jednostavno."
      ]
     },
@@ -1270,9 +1299,9 @@
      "translation": "Who washed the car?",
      "answer": "pick",
      "options": [
-      "Ko je prao auto?",
-      "Rasprava je bila duga.",
-      "Gde je dokaz?"
+      "Na primer, juče si opet kasnio.",
+      "Imaš pravo.",
+      "Ko je prao auto?"
      ]
     },
     {
@@ -1291,9 +1320,9 @@
      "translation": "Have you got anything better to suggest?",
      "answer": "pick",
      "options": [
+      "Nije tako jednostavno.",
       "Predlažeš li nešto bolje?",
-      "Na primer.",
-      "Donekle je istina."
+      "To nije argument."
      ]
     },
     {
@@ -1313,8 +1342,8 @@
      "answer": "pick",
      "options": [
       "Donekle se slažem.",
-      "Ne bih se složila sa tim.",
-      "Imaš li dokaz?"
+      "Imamo dokaz!",
+      "Da li se slažeš sa mnom?"
      ]
     },
     {
@@ -1333,9 +1362,9 @@
      "translation": "We were at the wedding all day.",
      "answer": "pick",
      "options": [
-      "Hajde da nađemo kompromis.",
-      "Imamo dokaz!",
-      "Bili smo na svadbi ceo dan."
+      "Svako ima svoje mišljenje.",
+      "Bili smo na svadbi ceo dan.",
+      "Gde je dokaz?"
      ]
     }
    ]
@@ -1383,8 +1412,8 @@
       "I'm not a supporter of that idea."
      ],
      "distractors": [
-      "everyone's",
-      "opinion"
+      "wedding",
+      "you've"
      ]
     },
     {
@@ -1410,8 +1439,8 @@
       "I'm not against it."
      ],
      "distractors": [
-      "there",
-      "band"
+      "sorry",
+      "extent"
      ]
     },
     {
@@ -1437,8 +1466,8 @@
       "Our family is united."
      ],
      "distractors": [
-      "everyone",
-      "argument"
+      "where's",
+      "let's"
      ]
     },
     {
@@ -1538,8 +1567,8 @@
       "It was a good discussion."
      ],
      "distractors": [
-      "who",
-      "wedding"
+      "to",
+      "the"
      ]
     },
     {
@@ -1565,8 +1594,8 @@
       "We've been discussing it for an hour."
      ],
      "distractors": [
-      "not",
-      "agree"
+      "isn't",
+      "not"
      ]
     },
     {
@@ -1593,7 +1622,7 @@
      ],
      "distractors": [
       "plays",
-      "find"
+      "that's"
      ]
     },
     {
@@ -1748,16 +1777,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Mislim da je ovo najbolja sarma u Beogradu.",
-     "translation": "I think this is the best sarma in Belgrade.",
-     "options": [
-      "Potpuno se slažeš!",
-      "Mislim da je Unin.",
-      "Potpuno se slažem!"
+     "type": "fill",
+     "text": "Potpuno se ___!",
+     "translation": "I completely agree.",
+     "accepted": [
+      "slažem"
      ],
-     "correct": 2
+     "options": [
+      "slažeš",
+      "slažem"
+     ]
     },
     {
      "id": "e3",
@@ -1810,9 +1839,9 @@
      "translation": "We've got proof!",
      "answer": "pick",
      "options": [
+      "Ne bih se složila sa tim.",
       "Imamo dokaz!",
-      "Ana je u pravu.",
-      "Predlažeš li nešto bolje?"
+      "Imaš pravo, ali ja mislim drugačije."
      ]
     },
     {
@@ -1831,9 +1860,9 @@
      "translation": "Give me a better argument.",
      "answer": "pick",
      "options": [
-      "Nije baš tako.",
-      "Daj mi bolji argument.",
-      "Hajde da nađemo kompromis."
+      "Na svadbi je svirao bend.",
+      "Delimično se slažem.",
+      "Daj mi bolji argument."
      ]
     },
     {

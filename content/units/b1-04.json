@@ -87,6 +87,10 @@
   "počinjemo": {
    "en": "we start, we begin"
   },
+  "spremi": {
+   "en": "(that he, she) gets ready, makes (food)",
+   "vocab": "spremiti"
+  },
   "raspitati se": {
    "en": "to make enquiries",
    "vocab": "raspitati-se"
@@ -336,55 +340,45 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why can't Alberto go shopping right away?",
-     "optionsLang": "en",
+     "question": "*Zašto Alberto ne može odmah da ide?*",
+     "optionsLang": "sr",
      "options": [
-      "He has to finish an email",
-      "He's tired and wants to sleep",
-      "He has to go to the gym first"
+      "Mora da završi mejl",
+      "Mora da spremi večeru",
+      "Čeka Marka i Anu"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Ne mogu odmah, moram da završim jedan mejl.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who's coming tonight?",
-     "optionsLang": "en",
+     "question": "*Ko dolazi večeras?*",
+     "optionsLang": "sr",
      "options": [
-      "Lidija and Nenad",
-      "Tara",
-      "Marko and Ana"
+      "Tara i Luka",
+      "Lidija i Nenad",
+      "Marko i Ana"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Una: *I hoću da ti kažem nešto: večeras dolaze Marko i Ana.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kad završiš, zovi me.",
-     "translation": "When you finish, call me.",
-     "options": [
-      "Važi, zovem te svaki dan.",
-      "Važi, zvaću te.",
-      "Jedan poznanik."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Važi, zvaću te.",
+     "translation": "OK, I'll call you.",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hoćeš da ti pomognem?",
-     "translation": "Do you want me to help you?",
-     "options": [
-      "Drugi, jeftiniji je.",
-      "Hoću, hvala!",
-      "Hoću da pomažeš svaki dan."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Hoću, hvala!",
+     "translation": "I do, thanks!",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -465,7 +459,7 @@
      "translation": "I want to invite Marko to dinner.",
      "answer": "pick",
      "options": [
-      "Ko će spremiti ručak?",
+      "Hoću da ti kažem istinu.",
       "Hoću da pozovem Marka na večeru.",
       "Spremiću sve dok ti dođeš."
      ]
@@ -504,8 +498,8 @@
       "I need to make dinner."
      ],
      "distractors": [
-      "them",
-      "of"
+      "where",
+      "work"
      ]
     },
     {
@@ -588,9 +582,9 @@
      "translation": "As soon as I arrive, we start.",
      "answer": "pick",
      "options": [
-      "Uvek kad dolazim, donosim nešto.",
+      "Ko ti pomaže?",
       "Čim dođem, počinjemo.",
-      "Ako stignem ranije, javiću ti."
+      "Hoću da kupim nove patike."
      ]
     },
     {
@@ -613,8 +607,8 @@
       "If you see Una, tell her I'm late."
      ],
      "distractors": [
-      "we",
-      "only"
+      "at",
+      "bread"
      ]
     },
     {
@@ -713,8 +707,8 @@
      "answer": "pick",
      "options": [
       "Pozvaću te večeras.",
-      "Spremiću sve dok ti dođeš.",
-      "Hoćeš da ti pomognem?"
+      "Hvala što mi pomažeš.",
+      "Javi kad stigneš."
      ]
     },
     {
@@ -751,8 +745,8 @@
       "I'll try to come."
      ],
      "distractors": [
-      "we're",
-      "going"
+      "and",
+      "always"
      ]
     },
     {
@@ -875,8 +869,8 @@
       "While you make dinner, I'll buy wine."
      ],
      "distractors": [
-      "help",
-      "let"
+      "shop",
+      "you're"
      ]
     },
     {
@@ -960,9 +954,9 @@
      "translation": "I'm not saying anything!",
      "answer": "pick",
      "options": [
-      "Hoćeš da ti pomognem?",
-      "Ne kažem ništa!",
-      "Javi kad stigneš."
+      "Kupiću hleb.",
+      "Hoću da ti kažem nešto.",
+      "Ne kažem ništa!"
      ]
     },
     {
@@ -999,8 +993,8 @@
       "You're always helping me."
      ],
      "distractors": [
-      "try",
-      "bread"
+      "there",
+      "wait"
      ]
     },
     {
@@ -1082,9 +1076,9 @@
      "translation": "If it rains, we'll stay at home.",
      "answer": "pick",
      "options": [
+      "Ako stigneš ranije, javi.",
       "Ako bude kiša, ostaćemo kod kuće.",
-      "Spremiću sve dok ti dođeš.",
-      "Kad završiš, zovi me."
+      "Javi mi kad budeš imao vremena."
      ]
     },
     {
@@ -1107,8 +1101,8 @@
       "When you come, I'll call Marko."
      ],
      "distractors": [
-      "need",
-      "see"
+      "every",
+      "time"
      ]
     },
     {
@@ -1182,8 +1176,8 @@
      "translation": "I'll do everything needed.",
      "answer": "pick",
      "options": [
-      "Spremiću ručak, ti kupi hleb.",
-      "Ako stignem ranije, javiću ti.",
+      "Kada da te pozovem?",
+      "Mama mi uvek pomaže. Pomažem i ja njoj.",
       "Uradiću sve što treba."
      ]
     },
@@ -1203,9 +1197,9 @@
      "translation": "While you work, I'll cook.",
      "answer": "pick",
      "options": [
-      "Ako stignem ranije, javiću ti.",
       "Dok ti radiš, ja ću kuvati.",
-      "Hoću da kupim nove patike."
+      "Moram da se spremim, kasnim!",
+      "Hoću da ti kažem istinu."
      ]
     },
     {
@@ -1224,9 +1218,9 @@
      "translation": "I'm leaving you the key at Vesna's.",
      "answer": "pick",
      "options": [
-      "Spremiću ručak, ti kupi hleb.",
-      "Hoćeš da ti pomognem?",
-      "Ostavljam ti ključ kod Vesne."
+      "Ako bude kiša, ostaćemo kod kuće.",
+      "Ostavljam ti ključ kod Vesne.",
+      "Treba da spremim večeru."
      ]
     },
     {
@@ -1245,9 +1239,9 @@
      "translation": "Do you want to leave a message?",
      "answer": "pick",
      "options": [
-      "Hoćeš da ostaviš poruku?",
-      "Ti mi stalno pomažeš.",
-      "Kad završim, zvaću te."
+      "Moram da kupim hleb.",
+      "Javiću ti sutra.",
+      "Hoćeš da ostaviš poruku?"
      ]
     },
     {
@@ -1267,8 +1261,8 @@
      "answer": "pick",
      "options": [
       "Čekaću do šest.",
-      "Hoćeš da ostaviš poruku?",
-      "Probaću sutra."
+      "Pozvaću ih sutra.",
+      "Dok ti spremaš večeru, ja ću kupiti vino."
      ]
     },
     {
@@ -1295,8 +1289,8 @@
      "translation": "I'll have everything ready by the time you come.",
      "answer": "pick",
      "options": [
-      "Čekaću te.",
-      "Dok čekam, čitam.",
+      "Hoću da pozovem Marka na večeru.",
+      "Kupovaću hleb svako jutro.",
       "Spremiću sve dok ti dođeš."
      ]
     },
@@ -1316,9 +1310,9 @@
      "translation": "Shall I let you know?",
      "answer": "pick",
      "options": [
-      "Da li da ti javim?",
+      "Sad kupujem hleb, a sutra ću kupiti vino.",
       "Probaću da dođem.",
-      "Dok ti radiš, ja ću kuvati."
+      "Da li da ti javim?"
      ]
     },
     {
@@ -1337,9 +1331,9 @@
      "translation": "Who's helping you?",
      "answer": "pick",
      "options": [
-      "Kupovaću kafu samo ovde.",
       "Ko ti pomaže?",
-      "Čim dođem, počinjemo."
+      "Spremiću sve dok ti dođeš.",
+      "Uradiću to sutra."
      ]
     },
     {
@@ -1358,9 +1352,9 @@
      "translation": "I'll make the coffee.",
      "answer": "pick",
      "options": [
-      "Ako bude kiša, ostaćemo kod kuće.",
+      "Kupovaću hleb svako jutro.",
       "Ja ću spremiti kafu.",
-      "Kad završim, zvaću te."
+      "Ko ti pomaže?"
      ]
     },
     {
@@ -1379,9 +1373,9 @@
      "translation": "I'll make lunch, you buy bread.",
      "answer": "pick",
      "options": [
-      "Spremiću ručak, ti kupi hleb.",
-      "Hoću da ti kažem nešto.",
-      "Probaću da dođem."
+      "Hoću da te pozovem na kafu.",
+      "Kad završiš, zovi me.",
+      "Spremiću ručak, ti kupi hleb."
      ]
     },
     {
@@ -1391,6 +1385,28 @@
      "text": "Pozvaću ih sutra.",
      "translation": "I'll call them tomorrow.",
      "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Možeš da ostaviš torbu ovde.",
+     "translation": "You can leave the bag here.",
+     "answer": "type"
+    },
+    {
+     "id": "e12",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hvala što mi pomažeš.",
+     "accepted": [
+      "Thank you for helping me."
+     ],
+     "distractors": [
+      "ready",
+      "cook"
+     ]
     }
    ]
   },
@@ -1437,8 +1453,8 @@
       "I'll ask about the price."
      ],
      "distractors": [
-      "buy",
-      "while"
+      "stay",
+      "always"
      ]
     },
     {
@@ -1464,8 +1480,8 @@
       "I want to ask your advice."
      ],
      "distractors": [
-      "everything",
-      "a"
+      "new",
+      "do"
      ]
     },
     {
@@ -1491,8 +1507,8 @@
       "That's not a good comparison."
      ],
      "distractors": [
-      "it",
-      "when"
+      "dinner",
+      "helps"
      ]
     },
     {
@@ -1596,8 +1612,8 @@
       "I chose the blue dress."
      ],
      "distractors": [
-      "marko",
-      "come"
+      "key",
+      "always"
      ]
     },
     {
@@ -1623,8 +1639,8 @@
       "I've set money aside for a holiday."
      ],
      "distractors": [
-      "dinner",
-      "helping"
+      "needed",
+      "start"
      ]
     },
     {
@@ -1650,7 +1666,7 @@
       "The shoes are good quality."
      ],
      "distractors": [
-      "can",
+      "a",
       "every"
      ]
     },
@@ -1833,16 +1849,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Šta da donesem večeras?",
-     "translation": "What shall I bring tonight?",
-     "options": [
-      "Ništa, samo donosim!",
-      "Ništa, samo dođi!",
-      "Čim završim posao."
+     "type": "fill",
+     "text": "Ništa, samo ___!",
+     "translation": "Nothing, just come!",
+     "accepted": [
+      "dođi"
      ],
-     "correct": 1
+     "options": [
+      "donosim",
+      "dođi"
+     ]
     },
     {
      "id": "e3",
@@ -1894,9 +1910,9 @@
      "translation": "Every time I come, I bring something.",
      "answer": "pick",
      "options": [
+      "Hoću, hvala!",
       "Uvek kad dolazim, donosim nešto.",
-      "Mama mi uvek pomaže. Pomažem i ja njoj.",
-      "Ja ću spremiti kafu."
+      "Dok ti spremaš večeru, ja ću kupiti vino."
      ]
     },
     {
@@ -1915,9 +1931,9 @@
      "translation": "I'll try tomorrow.",
      "answer": "pick",
      "options": [
-      "Probaću sutra.",
-      "Hoću da te pozovem na kafu.",
-      "Una mi uvek pomaže."
+      "Javiću ti.",
+      "Čim završim posao, idem u prodavnicu.",
+      "Probaću sutra."
      ]
     },
     {

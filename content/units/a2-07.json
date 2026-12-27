@@ -437,55 +437,45 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Alberto's foot hurt?",
-     "optionsLang": "en",
+     "question": "*Šta se desilo Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "He bumped into the table",
-      "He fell down the stairs",
-      "He broke it playing football"
+      "Udario se u sto",
+      "Pao je u liftu",
+      "Izgubio je novčanik"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Ništa strašno. Udario sam se u sto.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Alberto eat?",
-     "optionsLang": "en",
+     "question": "*Šta je Alberto pojeo?*",
+     "optionsLang": "sr",
      "options": [
-      "Nothing at all",
-      "Half of the pizza",
-      "The whole cake"
+      "Ništa",
+      "Celu tortu",
+      "Celu picu"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Pojeo sam celu tortu.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta se desilo?",
-     "translation": "What happened?",
-     "options": [
-      "Desilo se.",
-      "Strašno ništa.",
-      "Ništa strašno."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Ništa strašno.",
+     "translation": "Nothing serious.",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Pojeo si celu tortu?",
-     "translation": "You ate the whole cake?",
-     "options": [
-      "Jesam, izvini!",
-      "Pojela sam.",
-      "Torta je."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Jesam, izvini!",
+     "translation": "I did, sorry!",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -566,9 +556,9 @@
      "translation": "Something terrible happened!",
      "answer": "pick",
      "options": [
+      "Razbio sam čašu.",
       "Desilo se nešto strašno!",
-      "Slomio sam nogu.",
-      "Na Zlatiboru je pao sneg."
+      "Marko je pao i slomio ruku."
      ]
     },
     {
@@ -591,8 +581,8 @@
       "Nothing serious, don't worry."
      ],
      "distractors": [
-      "fell",
-      "way"
+      "everything",
+      "working"
      ]
     },
     {
@@ -689,9 +679,9 @@
      "translation": "Did you get that done?",
      "answer": "pick",
      "options": [
+      "Marko je pojeo sve.",
       "Jesi li uradio to?",
-      "Šta se desilo?",
-      "Ma nemoj!"
+      "Pojeo sam sve."
      ]
     },
     {
@@ -742,8 +732,8 @@
       "Una got everything done."
      ],
      "distractors": [
-      "glass",
-      "message"
+      "drank",
+      "is"
      ]
     },
     {
@@ -828,8 +818,8 @@
      "answer": "pick",
      "options": [
       "Ko je pojeo pljeskavicu?",
-      "Ma nemoj!",
-      "Jesi li se udario?"
+      "Šta se desilo?",
+      "Marko je pojeo sve."
      ]
     },
     {
@@ -866,8 +856,8 @@
       "Una ate up the salad."
      ],
      "distractors": [
-      "times",
-      "reading"
+      "wrote",
+      "on"
      ]
     },
     {
@@ -951,9 +941,9 @@
      "translation": "I bumped into the table.",
      "answer": "pick",
      "options": [
-      "Srećom, sve je u redu.",
-      "Udario sam se u sto.",
-      "Šta si uradio?"
+      "Komšija je slomio nogu.",
+      "Ma nemoj!",
+      "Udario sam se u sto."
      ]
     },
     {
@@ -991,8 +981,8 @@
       "The neighbour broke his leg."
      ],
      "distractors": [
-      "street",
-      "film"
+      "film",
+      "message"
      ]
     },
     {
@@ -1079,9 +1069,9 @@
      "translation": "Ana broke her phone.",
      "answer": "pick",
      "options": [
-      "Desilo se nešto strašno!",
       "Ana je razbila telefon.",
-      "Šta se desilo? Pao si?"
+      "Pao sam.",
+      "Na Zlatiboru je lepo zimi."
      ]
     },
     {
@@ -1104,8 +1094,8 @@
       "Marko ate everything."
      ],
      "distractors": [
-      "happen",
-      "happened"
+      "luck",
+      "ok"
      ]
     },
     {
@@ -1190,8 +1180,8 @@
      "answer": "pick",
      "options": [
       "Ma nemoj! Celu tortu?",
-      "To je sreća!",
-      "Ma nemoj!"
+      "Ja, izvini!",
+      "Torta je bila odlična!"
      ]
     },
     {
@@ -1228,8 +1218,8 @@
       "It's nothing serious."
      ],
      "distractors": [
-      "happen",
-      "yourself"
+      "are",
+      "leg"
      ]
     },
     {
@@ -1299,9 +1289,9 @@
      "translation": "It's snowed!",
      "answer": "pick",
      "options": [
-      "Udario sam se u sto.",
+      "Jao, žao mi je!",
       "Pao je sneg!",
-      "Napisao sam mejl."
+      "Bili smo na Zlatiboru prošle godine."
      ]
     },
     {
@@ -1320,9 +1310,9 @@
      "translation": "We were on Zlatibor last year.",
      "answer": "pick",
      "options": [
-      "Kad se to desilo?",
+      "Ana je razbila telefon.",
       "Bili smo na Zlatiboru prošle godine.",
-      "Desilo se nešto strašno."
+      "Uradio sam sve."
      ]
     },
     {
@@ -1343,8 +1333,8 @@
       "Zlatibor is lovely in winter."
      ],
      "distractors": [
-      "got",
-      "day"
+      "i've",
+      "wrote"
      ]
     },
     {
@@ -1363,9 +1353,9 @@
      "translation": "Who drank my beer?",
      "answer": "pick",
      "options": [
-      "Pisao sam poruku kad si došla.",
-      "Jesi li pao na skijanju? Jesam, mnogo puta!",
-      "Ko je popio moje pivo?"
+      "Jao, žao mi je!",
+      "Ko je popio moje pivo?",
+      "Šta si uradio?"
      ]
     },
     {
@@ -1384,9 +1374,9 @@
      "translation": "Jelena broke her phone.",
      "answer": "pick",
      "options": [
-      "Strašno! Jesi li dobro?",
-      "Komšija je slomio nogu.",
-      "Jelena je slomila telefon."
+      "Nije ništa strašno.",
+      "Jelena je slomila telefon.",
+      "Una je pala na ulici."
      ]
     },
     {
@@ -1405,9 +1395,9 @@
      "translation": "I fell many times.",
      "answer": "pick",
      "options": [
-      "Ko je popio moje pivo?",
-      "Pao sam mnogo puta.",
-      "Jelena je slomila telefon."
+      "Video sam taj film mnogo puta.",
+      "Jesam, izvini!",
+      "Pao sam mnogo puta."
      ]
     },
     {
@@ -1417,6 +1407,28 @@
      "text": "Video sam taj film mnogo puta.",
      "translation": "I've seen that film many times.",
      "answer": "type"
+    },
+    {
+     "id": "e14",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Kakva sreća!",
+     "translation": "What luck!",
+     "answer": "type"
+    },
+    {
+     "id": "e15",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Torta je bila odlična!",
+     "accepted": [
+      "The cake was excellent!"
+     ],
+     "distractors": [
+      "yes",
+      "lucky"
+     ]
     }
    ]
   },
@@ -1463,8 +1475,8 @@
       "I had a small accident."
      ],
      "distractors": [
-      "pljeskavica",
-      "many"
+      "broke",
+      "street"
      ]
     },
     {
@@ -1490,8 +1502,8 @@
       "I slipped in the street."
      ],
      "distractors": [
-      "break",
-      "he"
+      "times",
+      "didn't"
      ]
     },
     {
@@ -1517,8 +1529,8 @@
       "I was cooking lunch and I cut myself."
      ],
      "distractors": [
-      "neighbour",
-      "message"
+      "yesterday",
+      "drank"
      ]
     },
     {
@@ -1622,8 +1634,8 @@
       "I have a big bruise."
      ],
      "distractors": [
-      "terribly",
-      "reading"
+      "me",
+      "on"
      ]
     },
     {
@@ -1649,8 +1661,8 @@
       "The cut is small, it's not terrible."
      ],
      "distractors": [
-      "way",
-      "good"
+      "fine",
+      "went"
      ]
     },
     {
@@ -1676,8 +1688,8 @@
       "He fell and now he's bleeding."
      ],
      "distractors": [
-      "have",
-      "leg"
+      "message",
+      "writing"
      ]
     },
     {
@@ -1859,16 +1871,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Ko je pojeo tortu?",
-     "translation": "Who ate the cake?",
-     "options": [
-      "Ti, izvini!",
-      "Ja, izvini!",
-      "Pojela je."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Ja, izvini!",
+     "translation": "Me, sorry!",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1920,9 +1926,9 @@
      "translation": "When she fell, she broke her arm.",
      "answer": "pick",
      "options": [
-      "Pao je sneg!",
-      "Kad je pala, slomila je ruku.",
-      "Ništa se nije desilo."
+      "Ko je popio moje pivo?",
+      "Šta se desilo?",
+      "Kad je pala, slomila je ruku."
      ]
     },
     {
@@ -1941,9 +1947,9 @@
      "translation": "Did you fall when skiing? Yes, many times!",
      "answer": "pick",
      "options": [
-      "Jesi li pao na skijanju? Jesam, mnogo puta!",
-      "Ko je popio moje pivo?",
-      "Pio sam vodu ceo dan."
+      "Ma nemoj! Celu tortu?",
+      "Pojeo sam celu tortu.",
+      "Jesi li pao na skijanju? Jesam, mnogo puta!"
      ]
     },
     {
@@ -1954,9 +1960,9 @@
      "translation": "Did you hurt yourself?",
      "answer": "pick",
      "options": [
-      "Jesi li se udario?",
-      "Komšija je slomio nogu.",
-      "Jeo sam tortu i gledao film."
+      "Ozbiljno? Slomio je nogu?",
+      "Bio sam na skijanju i nisam pao!",
+      "Jesi li se udario?"
      ]
     }
    ]
@@ -2042,68 +2048,65 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Where were they at the weekend?",
-    "optionsLang": "en",
+    "question": "*Gde su bili za vikend?*",
+    "optionsLang": "sr",
     "options": [
-     "At the seaside",
-     "On Zlatibor",
-     "In Novi Sad"
+     "Na Zlatiboru",
+     "Na selu",
+     "Na moru"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Alberto: *Bili smo na Zlatiboru, Una, Marko, Ana i ja.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What happened to Marko?",
-    "optionsLang": "en",
+    "question": "*Šta se desilo Marku?*",
+    "optionsLang": "sr",
     "options": [
-     "He lost his wallet",
-     "He broke his arm",
-     "He got lost"
+     "Slomio je ruku",
+     "Razbio je čašu",
+     "Izgubio je novčanik"
     ],
-    "correct": 1
+    "correct": 0,
+    "note": "Alberto: *Marko je pao i slomio ruku.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "How often did Alberto fall?",
-    "optionsLang": "en",
+    "question": "*Da li je Alberto pao na skijanju?*",
+    "optionsLang": "sr",
     "options": [
-     "Never, he says",
-     "Only once",
-     "Lots of times"
+     "Pao je samo danas",
+     "Jeste, mnogo puta",
+     "Nije pao"
     ],
-    "correct": 2
+    "correct": 1,
+    "note": "Alberto: *Pao sam mnogo puta… Ali ništa strašno.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "stefan",
-    "line": "Šta se desilo?",
-    "translation": "What happened?",
-    "options": [
-     "Pao sam, ali ništa strašno.",
-     "Pala sam, ali ništa.",
-     "Super! Kako je bilo?"
-    ],
-    "correct": 0
+    "type": "listen",
+    "text": "Pao sam, ali ništa strašno.",
+    "translation": "I fell, but it's nothing serious.",
+    "answer": "type"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "stefan",
-    "line": "Ja sam opet radio ceo vikend.",
-    "translation": "I worked all weekend again.",
-    "options": [
-     "Jao, žao mi je!",
-     "Pao sam mnogo puta… Ali ništa strašno.",
-     "Jeste li bili na skijanju?"
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "Oh no, I'm sorry!",
+    "accepted": [
+     "Jao, žao mi je!"
     ],
-    "correct": 0
+    "distractors": [
+     "bravo",
+     "došla"
+    ]
    }
   ]
  }

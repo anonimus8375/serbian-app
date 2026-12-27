@@ -526,14 +526,15 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What was stolen?",
-     "optionsLang": "en",
+     "question": "*Šta je lopov uzeo?*",
+     "optionsLang": "sr",
      "options": [
-      "A lorry full of peppers",
-      "Forty silver spoons",
-      "Forty jars of ajvar"
+      "Četrdeset tegli ajvara",
+      "Četrdeset patika",
+      "Jednu patiku"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Una: *Slušaj ovo! \"Nepoznati lopov ušao je sinoć u jedan podrum i uzeo četrdeset tegli ajvara.\"*"
     },
     {
      "id": "e3",
@@ -648,55 +649,56 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How did the police find the thief?",
-     "optionsLang": "en",
+     "question": "*Zahvaljujući čemu je policija uhapsila lopova?*",
+     "optionsLang": "sr",
      "options": [
-      "A neighbour saw him",
-      "He went back",
-      "He'd lost a trainer"
+      "Zahvaljujući patici",
+      "Zahvaljujući komšiji"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Una: *\"Zahvaljujući toj patici, policija ga je uhapsila.\"*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What did he have in his hand?",
-     "optionsLang": "en",
+     "question": "*Šta je osumnjičeni imao u ruci?*",
+     "optionsLang": "sr",
      "options": [
-      "A spoon",
-      "A trainer",
-      "A phone"
+      "Telefon",
+      "Patiku",
+      "Kašiku"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Una: *\"Osumnjičeni je sedeo u parku, gledajući zvezde. U ruci je imao kašiku.\"*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde si sreo Marka?",
-     "translation": "Where did you run into Marko?",
-     "options": [
-      "Idući kući, ispred banku.",
-      "Idući kući, ispred banke.",
-      "Zahvaljujući Ani, zna sve!"
+     "type": "fill",
+     "text": "Idući kući, ispred ___.",
+     "translation": "On the way home, in front of the bank.",
+     "accepted": [
+      "banke"
      ],
-     "correct": 1
+     "options": [
+      "banke",
+      "banku"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Kako si našao stan tako brzo?",
-     "translation": "How did you find a flat so quickly?",
-     "options": [
-      "Zahvaljujući Ana, zna sve!",
-      "Do kraja dana.",
-      "Zahvaljujući Ani, zna sve!"
+     "type": "fill",
+     "text": "Zahvaljujući ___, zna sve!",
+     "translation": "Thanks to Ana, she knows everything!",
+     "accepted": [
+      "Ani"
      ],
-     "correct": 2
+     "options": [
+      "Ana",
+      "Ani"
+     ]
     },
     {
      "id": "e6",

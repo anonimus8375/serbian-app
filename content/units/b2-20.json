@@ -215,6 +215,10 @@
    "en": "others (dative): jedni drugima = to each other",
    "vocab": "drugi"
   },
+  "glasati": {
+   "en": "to vote",
+   "vocab": "glasati"
+  },
   "parlament": {
    "en": "parliament",
    "vocab": "parlament"
@@ -625,68 +629,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why doesn't Alberto vote in Serbia?",
-     "optionsLang": "en",
+     "question": "*Zašto Alberto ne glasa?*",
+     "optionsLang": "sr",
      "options": [
-      "He's a foreigner",
-      "He forgot to register",
-      "He doesn't like any party"
+      "Zaboravio je",
+      "Stranac je",
+      "Ne voli stranke"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Ja ovde ne glasam, ja sam stranac.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How does Alberto get Nenad to calm down?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto pita Nenada?*",
+     "optionsLang": "sr",
      "options": [
-      "He asks what it was like for him",
-      "He leaves the table",
-      "He changes the subject to football"
+      "Za koga će glasati",
+      "Kako je bilo pre trideset godina",
+      "Da li hoće tortu"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *A kako je to bilo za vas, pre trideset godina?*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "What do they all finally agree on?",
-     "optionsLang": "en",
+     "question": "*Za šta Nenad na kraju glasa?*",
+     "optionsLang": "sr",
      "options": [
-      "History",
-      "The cake",
-      "The government"
+      "Za Zvezdu",
+      "Za tortu",
+      "Za istoriju"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Nenad: *Ja glasam za tortu!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Šta misliš o našoj vladi?",
-     "translation": "What do you think of our government?",
-     "options": [
-      "Ne znam dovoljno o tome. A Vi?",
-      "Ne znam dovoljno o to. A Vi?",
-      "Zato što razmišljam o ponudi."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't know enough about it. And you? (polite)",
+     "accepted": [
+      "Ne znam dovoljno o tome. A Vi?"
      ],
-     "correct": 0
+     "distractors": [
+      "šljiva",
+      "detinjstva"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Hoćeš li da pričamo o politici?",
-     "translation": "Do you want to talk about politics?",
-     "options": [
-      "Ne biste o tome, ako može.",
-      "Ne bih o tome, ako može.",
-      "Izgledate deset godina mlađe!"
+     "type": "fill",
+     "text": "Ne ___ o tome, ako može.",
+     "translation": "I'd rather not talk about it, if that's OK.",
+     "accepted": [
+      "bih"
      ],
-     "correct": 1
+     "options": [
+      "biste",
+      "bih"
+     ]
     },
     {
      "id": "e7",
@@ -770,8 +777,8 @@
      "translation": "Everyone sees it their own way.",
      "answer": "pick",
      "options": [
-      "Ja sam stranac.",
-      "Ne bih o tome.",
+      "Danas je običan dan.",
+      "Ne bih o tome za stolom.",
       "Svako ima svoje viđenje."
      ]
     },
@@ -795,8 +802,8 @@
       "I respect you, but I don't agree."
      ],
      "distractors": [
-      "law",
-      "listens"
+      "mean",
+      "today's"
      ]
     },
     {
@@ -900,8 +907,8 @@
      "translation": "Is the government the same as before?",
      "answer": "pick",
      "options": [
-      "Ne sudi ako ne znaš.",
-      "Sve ima granice.",
+      "Kako je to bilo za vas?",
+      "Stvar je u tome što ga volim.",
       "Je l' vlada ista kao pre?"
      ]
     },
@@ -925,8 +932,8 @@
       "Why do so many people not vote?"
      ],
      "distractors": [
-      "customs",
-      "this"
+      "sensitive",
+      "you"
      ]
     },
     {
@@ -1029,9 +1036,9 @@
      "translation": "That's a great injustice.",
      "answer": "pick",
      "options": [
-      "Zakon treba da bude isti za sve.",
-      "To je novi zakon.",
-      "To je velika nepravda."
+      "Dozvoli da završim!",
+      "To je velika nepravda.",
+      "Strani pasoš i srpsko srce!"
      ]
     },
     {
@@ -1054,8 +1061,8 @@
       "We all have prejudices, me too."
      ],
      "distractors": [
-      "country",
-      "cold"
+      "honest",
+      "injustice"
      ]
     },
     {
@@ -1162,9 +1169,9 @@
      "translation": "A sensitive subject, I'd rather not now.",
      "answer": "pick",
      "options": [
-      "Zašto toliko ljudi ne glasa?",
-      "Treba poštovati običaje.",
-      "Osetljiva tema, ne bih sad."
+      "Kad su izbori?",
+      "Osetljiva tema, ne bih sad.",
+      "Naš hotel je blizu granice."
      ]
     },
     {
@@ -1187,8 +1194,8 @@
       "Speaking of cake, who wants more?"
      ],
      "distractors": [
-      "soup's",
-      "foreign"
+      "are",
+      "and"
      ]
     },
     {
@@ -1292,9 +1299,9 @@
      "translation": "As a foreigner, I see some things differently.",
      "answer": "pick",
      "options": [
-      "To je novi zakon.",
+      "Sve ima granice.",
       "Kao stranac, vidim neke stvari drukčije.",
-      "Njegov otac je bio izbeglica."
+      "Na granici smo čekali tri sata."
      ]
     },
     {
@@ -1317,8 +1324,8 @@
       "We waited three hours at the border."
      ],
      "distractors": [
-      "i'm",
-      "their"
+      "i've",
+      "in"
      ]
     },
     {
@@ -1424,9 +1431,9 @@
      "translation": "I'm not a believer, but I respect the customs.",
      "answer": "pick",
      "options": [
-      "Nisam vernik, ali poštujem običaje.",
-      "Kako ti to vidiš?",
-      "Ne sudim, samo slušam."
+      "Naš hotel je blizu granice.",
+      "Na granici smo čekali tri sata.",
+      "Nisam vernik, ali poštujem običaje."
      ]
     },
     {
@@ -1449,8 +1456,8 @@
       "You should respect customs."
      ],
      "distractors": [
-      "sunday",
-      "some"
+      "film",
+      "tonight"
      ]
     },
     {
@@ -1537,9 +1544,9 @@
      "translation": "Everything has its limits.",
      "answer": "pick",
      "options": [
+      "Strani pasoš i srpsko srce!",
       "Sve ima granice.",
-      "Zašto toliko ljudi ne glasa?",
-      "Stvar je u tome što ga volim."
+      "Izbori su u nedelju."
      ]
     },
     {
@@ -1558,9 +1565,9 @@
      "translation": "That's only a prejudice.",
      "answer": "pick",
      "options": [
-      "To je samo predrasuda.",
-      "Ne znam dovoljno o tome.",
-      "Svako ima svoje viđenje."
+      "Izvini, sine, nisam tako mislio.",
+      "Ruku na srce, malo ste vikali.",
+      "To je samo predrasuda."
      ]
     },
     {
@@ -1580,8 +1587,8 @@
      "answer": "pick",
      "options": [
       "Duda je vernik, a Tara nije.",
-      "Dosta! Supa je hladna.",
-      "Ja sam stranac."
+      "Slušam te.",
+      "Danas je običan dan."
      ]
     },
     {
@@ -1592,8 +1599,8 @@
      "translation": "Don't judge if you don't know.",
      "answer": "pick",
      "options": [
-      "Ne znam dovoljno o tome.",
-      "Naš hotel je blizu granice.",
+      "Nisam vernik, ali poštujem običaje.",
+      "Slušam te.",
       "Ne sudi ako ne znaš."
      ]
     },
@@ -1613,9 +1620,9 @@
      "translation": "I'm learning a foreign language.",
      "answer": "pick",
      "options": [
-      "Izbori su u nedelju.",
-      "Osetljiva tema, ne bih sad.",
-      "Učim strani jezik."
+      "To je njihova stvar.",
+      "Učim strani jezik.",
+      "Duda je vernik, a Tara nije."
      ]
     },
     {
@@ -1643,8 +1650,8 @@
      "answer": "pick",
      "options": [
       "To je teška tema za ručak.",
-      "Za koga glasaš? To se ne pita!",
-      "Kakva nepravda, nema više torte!"
+      "Nenad stalno priča o vladi.",
+      "O veri i politici ne pričam na poslu."
      ]
     },
     {
@@ -1677,8 +1684,8 @@
      "translation": "Politics is boring.",
      "answer": "pick",
      "options": [
-      "Naš hotel je blizu granice.",
-      "Izbori su u nedelju.",
+      "Ja sam stranac.",
+      "Ne znam dovoljno o tome.",
       "Politika je dosadna."
      ]
     },
@@ -1698,9 +1705,9 @@
      "translation": "I've got a personal question.",
      "answer": "pick",
      "options": [
-      "Duda je vernik, a Tara nije.",
-      "Dozvoli da završim!",
-      "Imam jedno lično pitanje."
+      "Imam jedno lično pitanje.",
+      "Ni kod nas nije bolje, veruj mi.",
+      "Izvini, sine, nisam tako mislio."
      ]
     },
     {
@@ -1719,9 +1726,9 @@
      "translation": "I saw him on television.",
      "answer": "pick",
      "options": [
-      "Dozvoli da završim!",
+      "Una je danas malo osetljiva.",
       "Video sam ga na televiziji.",
-      "Treba poštovati običaje."
+      "Stvar je u tome što ga volim."
      ]
     },
     {
@@ -1740,9 +1747,9 @@
      "translation": "Neighbours help each other.",
      "answer": "pick",
      "options": [
-      "Slušam te, nastavi.",
-      "Na granici smo čekali tri sata.",
-      "Komšije pomažu jedni drugima."
+      "Komšije pomažu jedni drugima.",
+      "Običan čovek hoće samo mir.",
+      "Ne znam dovoljno o tome."
      ]
     },
     {
@@ -1751,6 +1758,36 @@
      "type": "listen",
      "text": "Jedni pevaju, drugi igraju.",
      "translation": "Some sing, others dance.",
+     "answer": "type"
+    },
+    {
+     "id": "e12",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Šta misliš o našoj vladi?",
+     "translation": "What do you think of our government?",
+     "answer": "type"
+    },
+    {
+     "id": "e13",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ne govori ništa o vladi!",
+     "accepted": [
+      "Don't say anything about the government!"
+     ],
+     "distractors": [
+      "peace",
+      "personal"
+     ]
+    },
+    {
+     "id": "e14",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Nenad stalno priča o vladi.",
+     "translation": "Nenad is always talking about the government.",
      "answer": "type"
     }
    ]
@@ -1802,8 +1839,8 @@
       "The parliament is in the centre."
      ],
      "distractors": [
-      "we",
-      "film"
+      "eat",
+      "his"
      ]
     },
     {
@@ -1829,8 +1866,8 @@
       "The MP didn't answer the question."
      ],
      "distractors": [
-      "speaking",
-      "cake"
+      "at",
+      "an"
      ]
     },
     {
@@ -1856,8 +1893,8 @@
       "Every voter matters."
      ],
      "distractors": [
-      "judging",
-      "dance"
+      "boring",
+      "some"
      ]
     },
     {
@@ -1984,8 +2021,8 @@
       "There's a protest in the square tomorrow."
      ],
      "distractors": [
-      "nicer",
-      "judging"
+      "go",
+      "all"
      ]
     },
     {
@@ -2011,8 +2048,8 @@
       "There are no buses because of the demonstrations."
      ],
      "distractors": [
-      "something",
-      "doesn't"
+      "things",
+      "limits"
      ]
     },
     {
@@ -2038,8 +2075,8 @@
       "We need a reform."
      ],
      "distractors": [
-      "it",
-      "are"
+      "prejudices",
+      "let's"
      ]
     },
     {
@@ -2143,8 +2180,8 @@
       "Democracy isn't perfect."
      ],
      "distractors": [
-      "agree",
-      "is"
+      "government",
+      "so"
      ]
     },
     {
@@ -2170,8 +2207,8 @@
       "Freedom has no price."
      ],
      "distractors": [
-      "how",
-      "eat"
+      "judging",
+      "do"
      ]
     },
     {
@@ -2197,8 +2234,8 @@
       "There's no freedom without equality."
      ],
      "distractors": [
-      "day",
-      "don't"
+      "some",
+      "say"
      ]
     },
     {
@@ -2329,8 +2366,8 @@
       "We're a minority here."
      ],
      "distractors": [
-      "old",
-      "other"
+      "that's",
+      "things"
      ]
     },
     {
@@ -2356,8 +2393,8 @@
       "The film is too violent."
      ],
      "distractors": [
-      "we",
-      "only"
+      "as",
+      "believer"
      ]
     },
     {
@@ -2383,8 +2420,8 @@
       "Tolerance is learned at home."
      ],
      "distractors": [
-      "about",
-      "me"
+      "you",
+      "everyone"
      ]
     },
     {
@@ -2507,8 +2544,8 @@
       "Corruption is the same problem everywhere."
      ],
      "distractors": [
-      "limits",
-      "it's"
+      "are",
+      "finish"
      ]
     },
     {
@@ -2534,8 +2571,8 @@
       "It's an independent newspaper."
      ],
      "distractors": [
-      "doesn't",
-      "and"
+      "eat",
+      "agree"
      ]
     },
     {
@@ -2636,8 +2673,8 @@
       "My grandpa was a soldier."
      ],
      "distractors": [
-      "peace",
-      "him"
+      "parties",
+      "believer"
      ]
     },
     {
@@ -2663,8 +2700,8 @@
       "The bomb fell on the bridge."
      ],
      "distractors": [
-      "it",
-      "how"
+      "people",
+      "some"
      ]
     },
     {
@@ -2837,9 +2874,9 @@
      "translation": "Nenad voted this morning.",
      "answer": "pick",
      "options": [
-      "U Italiji je svake godine nova vlada.",
-      "Stvar je u tome što ga volim.",
-      "Nenad je glasao jutros."
+      "Nenad je glasao jutros.",
+      "Kao stranac, vidim neke stvari drukčije.",
+      "Ko sluša, ne sudi."
      ]
     },
     {
@@ -2858,9 +2895,9 @@
      "translation": "A new party, the same old stories.",
      "answer": "pick",
      "options": [
-      "Ne bih o tome.",
       "Nova stranka, stare priče.",
-      "Ne znam dovoljno o tome."
+      "Ne bih o tome.",
+      "Ne sudim, samo slušam."
      ]
     },
     {
@@ -2887,9 +2924,9 @@
      "translation": "These people love to eat.",
      "answer": "pick",
      "options": [
-      "Kakva nepravda, nema više torte!",
       "Ovaj narod voli da jede.",
-      "Poštujem te, ali ne slažem se."
+      "Živimo u običnom stanu.",
+      "Imam jedno lično pitanje."
      ]
     },
     {
@@ -2908,8 +2945,8 @@
      "translation": "We live in an ordinary flat.",
      "answer": "pick",
      "options": [
-      "Je l' vlada ista kao pre?",
-      "Danas je običan dan.",
+      "Za koga glasaš? To se ne pita!",
+      "Duda je vernik, a Tara nije.",
       "Živimo u običnom stanu."
      ]
     }
@@ -2996,68 +3033,65 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What do Nenad and Tara argue about?",
-    "optionsLang": "en",
+    "question": "*O čemu je rasprava?*",
+    "optionsLang": "sr",
     "options": [
-     "Politics",
-     "Money",
-     "Football"
+     "O fudbalu",
+     "O poslu",
+     "O politici"
     ],
-    "correct": 2
+    "correct": 0,
+    "note": "Nenad: *Rekao sam: Partizan nema šanse!*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Alberto tell Nenad?",
-    "optionsLang": "en",
+    "question": "*Šta Alberto kaže Nenadu?*",
+    "optionsLang": "sr",
     "options": [
-     "That the soup's cold",
-     "That he shouted a bit",
-     "That he's right"
+     "Da je u pravu",
+     "Da je malo vikao",
+     "Da je supa hladna"
     ],
-    "correct": 1
+    "correct": 1,
+    "note": "Alberto: *Nenade, ruku na srce… Vi ste malo vikali.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "How do father and daughter make up?",
-    "optionsLang": "en",
+    "question": "*Gde će Nenad i Tara zajedno?*",
+    "optionsLang": "sr",
     "options": [
-     "They'll go to the match together",
-     "Tara promises to change her team",
-     "Nenad buys her the scarf of her team"
+     "Na utakmicu",
+     "Na slavu",
+     "Na more"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Tara: *Nije strašno, tata. Ajde na pola puta: idemo zajedno na utakmicu.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "nenad",
-    "line": "Zašto se Tara ljuti?",
-    "translation": "Why's Tara angry?",
-    "options": [
-     "Ruku na srce, malo ste vikali.",
-     "Ruku na srce, malo si vikala.",
-     "Dogovoreno! Ali ja nosim crveni šal!"
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "To be honest, you did shout a bit.",
+    "accepted": [
+     "Ruku na srce, malo ste vikali."
     ],
-    "correct": 0
+    "distractors": [
+     "velik",
+     "pobedili"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "tara",
-    "line": "Izvini što sam vikala.",
-    "translation": "I'm sorry I shouted.",
-    "options": [
-     "Bolji?! To svake godine kažeš!",
-     "Nije strašno, idemo dalje.",
-     "Nije se strašno, idemo dalje."
-    ],
-    "correct": 1
+    "type": "listen",
+    "text": "Nije strašno, idemo dalje.",
+    "translation": "It's no big deal, let's move on.",
+    "answer": "type"
    },
    {
     "id": "e7",
@@ -3075,9 +3109,9 @@
     "translation": "Let me finish!",
     "answer": "pick",
     "options": [
+     "Izbori su u nedelju.",
      "Dozvoli da završim!",
-     "Slušam te.",
-     "Ni kod nas nije bolje, veruj mi."
+     "Ovaj narod voli da jede."
     ]
    },
    {

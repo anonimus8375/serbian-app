@@ -471,68 +471,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where does Alberto see them in five years?",
-     "optionsLang": "en",
+     "question": "*Gde Alberto vidi Unu i sebe za pet godina?*",
+     "optionsLang": "sr",
      "options": [
-      "In a flat with a balcony",
-      "In the village, at Duda's",
-      "In a house on an island"
+      "Na selu, kod Dude",
+      "U kući na ostrvu",
+      "U stanu sa terasom"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Ozbiljno? U stanu sa terasom. I sa mačkom.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How would they split the year?",
-     "optionsLang": "en",
+     "question": "*Koliko bi živeli u Italiji?*",
+     "optionsLang": "sr",
      "options": [
-      "All of it in Belgrade",
-      "Summers in Greece, winters in Italy",
-      "Half in Serbia, half in Italy"
+      "Samo leti",
+      "Pola godine",
+      "Celu godinu"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Alberto: *Možda pola godine ovde, pola tamo. Moji roditelji su sve stariji.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Does Alberto propose?",
-     "optionsLang": "en",
+     "question": "*Da li je Alberto zaprosio Unu?*",
+     "optionsLang": "sr",
      "options": [
-      "Yes, with a ring",
-      "No, he changes the subject",
-      "Not yet, but he knows the words"
+      "Jeste, večeras",
+      "Neće nikad",
+      "Nije još"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Ne još. Ali sad znam sve reči.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde ćemo živeti?",
-     "translation": "Where will we live?",
-     "options": [
-      "Zbog smoga, ne vidi se ni reka!",
-      "Dokle god smo zajedno, svejedno me je.",
-      "Dokle god smo zajedno, svejedno mi je."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Dokle god smo zajedno, svejedno mi je.",
+     "translation": "As long as we're together, I don't mind.",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Hoćete li decu?",
-     "translation": "Do you want children?",
-     "options": [
-      "Voleli bismo, ali polako.",
-      "Voleo bismo, ali polako.",
-      "\"Danas ću govoriti o…\""
+     "type": "fill",
+     "text": "___ bismo, ali polako.",
+     "translation": "We'd like to, but no rush.",
+     "accepted": [
+      "Voleli"
      ],
-     "correct": 0
+     "options": [
+      "Voleli",
+      "Voleo"
+     ]
     },
     {
      "id": "e7",
@@ -620,9 +617,9 @@
      "translation": "Regardless of the price, I want a balcony!",
      "answer": "pick",
      "options": [
-      "Živimo u većem stanu.",
       "Deda je u penziji već dvadeset godina.",
-      "Bez obzira na cenu, hoću terasu!"
+      "Bez obzira na cenu, hoću terasu!",
+      "Dođi u svakom slučaju!"
      ]
     },
     {
@@ -645,8 +642,8 @@
       "Wherever we live, Duda will come."
      ],
      "distractors": [
-      "there",
-      "years"
+      "till",
+      "flat"
      ]
     },
     {
@@ -749,9 +746,9 @@
      "translation": "Regardless of work, we have dinner together.",
      "answer": "pick",
      "options": [
-      "Pola godine ovde, pola godine kod mojih.",
-      "Hoćeš li da se udaš za mene?",
-      "Bez obzira na posao, večeramo zajedno."
+      "Gde god živimo, Duda će doći.",
+      "Bez obzira na posao, večeramo zajedno.",
+      "Prsten je u džepu već mesec dana."
      ]
     },
     {
@@ -774,8 +771,8 @@
       "I'd like to work less and live more."
      ],
      "distractors": [
-      "luka",
-      "lost"
+      "it'll",
+      "retirement"
      ]
     },
     {
@@ -880,8 +877,8 @@
      "answer": "pick",
      "options": [
       "Voleo bih da ostarimo zajedno.",
-      "Deda je u penziji već dvadeset godina.",
-      "Šta god bude, biće dobro."
+      "Šta god bude, biće dobro.",
+      "Deda je u penziji već dvadeset godina."
      ]
     },
     {
@@ -904,8 +901,8 @@
       "Stefan's engaged? Since when?!"
      ],
      "distractors": [
-      "if",
-      "by"
+      "don't",
+      "up"
      ]
     },
     {
@@ -1007,9 +1004,9 @@
      "translation": "At nursery he speaks Serbian, and at home both.",
      "answer": "pick",
      "options": [
+      "Bez obzira na cenu, hoću terasu!",
       "Deca će govoriti srpski.",
-      "U vrtiću priča srpski, a kod kuće oba.",
-      "Kolevka je prazna, beba spava kod mame."
+      "U vrtiću priča srpski, a kod kuće oba."
      ]
     },
     {
@@ -1032,8 +1029,8 @@
       "Our children will grow up bilingual."
      ],
      "distractors": [
-      "have",
-      "bought"
+      "duda",
+      "house"
      ]
     },
     {
@@ -1140,9 +1137,9 @@
      "translation": "Whoever inherits the house inherits the hens too!",
      "answer": "pick",
      "options": [
-      "Bez obzira na posao, večeramo zajedno.",
-      "Ko nasledi kuću, nasledi i kokoške!",
-      "Ova kolevka je stara sto godina."
+      "Imamo dve porodice i dva jezika.",
+      "U svakom slučaju, javi se.",
+      "Ko nasledi kuću, nasledi i kokoške!"
      ]
     },
     {
@@ -1165,8 +1162,8 @@
       "Regardless of everything, we talk every day."
      ],
      "distractors": [
-      "door",
-      "he's"
+      "can",
+      "her"
      ]
     },
     {
@@ -1268,8 +1265,8 @@
      "answer": "pick",
      "options": [
       "Imamo velike snove i mali stan.",
-      "Dođi u svakom slučaju!",
-      "Svaki san se ostvari kad radiš."
+      "Šta god bude, biće dobro.",
+      "Živimo u većem stanu."
      ]
     },
     {
@@ -1292,8 +1289,8 @@
       "If one dream comes true, that's enough."
      ],
      "distractors": [
-      "till",
-      "a"
+      "been",
+      "together"
      ]
     },
     {
@@ -1373,9 +1370,9 @@
      "translation": "The pram's by the door.",
      "answer": "pick",
      "options": [
-      "Kolica su pored vrata.",
       "Penzija je daleko, a more je blizu.",
-      "Pola godine ovde, pola godine kod mojih."
+      "Kolica su pored vrata.",
+      "Bez obzira na sve, čujemo se svaki dan."
      ]
     },
     {
@@ -1394,8 +1391,8 @@
      "translation": "Marko and Luka aren't twins.",
      "answer": "pick",
      "options": [
-      "Blizanci imaju istu frizuru.",
-      "Imaš li planove za sledeću godinu?",
+      "Bez obzira na sve, čujemo se svaki dan.",
+      "Ona radi u vrtiću.",
       "Marko i Luka nisu blizanci."
      ]
     },
@@ -1407,9 +1404,9 @@
      "translation": "The twins have the same hairstyle.",
      "answer": "pick",
      "options": [
+      "Pola godine ovde, pola godine kod mojih.",
       "Blizanci imaju istu frizuru.",
-      "Dve porodice, dva jezika.",
-      "Blizanci! Dva kreveta, dva imena!"
+      "Marko i Luka nisu blizanci."
      ]
     },
     {
@@ -1428,9 +1425,9 @@
      "translation": "This cradle's a hundred years old.",
      "answer": "pick",
      "options": [
-      "Voleo bih da živimo pored reke.",
-      "Ova kolevka je stara sto godina.",
-      "Dokle god sanjamo, mladi smo."
+      "Dokle god smo zajedno, svejedno mi je.",
+      "Blizanci imaju istu frizuru.",
+      "Ova kolevka je stara sto godina."
      ]
     },
     {
@@ -1450,8 +1447,8 @@
      "answer": "pick",
      "options": [
       "Deda je u penziji već dvadeset godina.",
-      "O čemu sanjaš?",
-      "Neka ti se snovi ostvare!"
+      "Voleo bih da živimo pored reke.",
+      "Deca će govoriti srpski."
      ]
     },
     {
@@ -1470,8 +1467,8 @@
      "translation": "When are you getting married?",
      "answer": "pick",
      "options": [
-      "Snovi se nekad ostvare.",
-      "U vrtiću priča srpski, a kod kuće oba.",
+      "Ova kolevka je stara sto godina.",
+      "Hrana je, bez obzira na sve, bila odlična.",
       "Kad ćeš da se udaš?"
      ]
     }
@@ -1500,8 +1497,8 @@
      "answer": "pick",
      "options": [
       "Živimo u većem stanu.",
-      "U vrtiću priča srpski, a kod kuće oba.",
-      "O čemu sanjaš?"
+      "Planovi su lepi, a život je lepši.",
+      "Deca će govoriti srpski."
      ]
     },
     {
@@ -1520,9 +1517,9 @@
      "translation": "Write the message in both languages.",
      "answer": "pick",
      "options": [
+      "Ako se jedan san ostvari, dosta je.",
       "Voleo bih da živimo pored reke.",
-      "Napiši poruku dvojezično.",
-      "Kad ćeš da se udaš?"
+      "Napiši poruku dvojezično."
      ]
     },
     {
@@ -1541,8 +1538,8 @@
      "translation": "Every dream comes true when you work.",
      "answer": "pick",
      "options": [
-      "Bez obzira na posao, večeramo zajedno.",
-      "Ako Tara nasledi auto, neće više peške.",
+      "Imamo velike snove i mali stan.",
+      "Planovi se menjaju, i to je u redu.",
       "Svaki san se ostvari kad radiš."
      ]
     },
@@ -1562,9 +1559,9 @@
      "translation": "Tell me your dreams.",
      "answer": "pick",
      "options": [
-      "Šta god bude, biće dobro.",
       "Pričaj mi svoje snove.",
-      "Gde god živimo, Duda će doći."
+      "Dve porodice, dva jezika.",
+      "Igračke su svuda!"
      ]
     },
     {
@@ -1583,9 +1580,9 @@
      "translation": "When we grow old, we're going to the country.",
      "answer": "pick",
      "options": [
-      "U vrtiću priča srpski, a kod kuće oba.",
-      "Kad ostarimo, idemo na selo.",
-      "Bez obzira na sve, čujemo se svaki dan."
+      "Neka ti se snovi ostvare!",
+      "Naša deca će rasti dvojezično.",
+      "Kad ostarimo, idemo na selo."
      ]
     },
     {
@@ -1604,9 +1601,9 @@
      "translation": "Come in any case!",
      "answer": "pick",
      "options": [
-      "Ta igračka je za psa.",
-      "Stefan je veren? Od kad?!",
-      "Dođi u svakom slučaju!"
+      "Dođi u svakom slučaju!",
+      "Dve porodice, dva jezika.",
+      "Bez obzira na posao, večeramo zajedno."
      ]
     },
     {
@@ -1625,8 +1622,8 @@
      "translation": "Whoever inherits Granny's recipe is lucky.",
      "answer": "pick",
      "options": [
-      "Hrana je, bez obzira na sve, bila odlična.",
-      "O čemu sanjaš?",
+      "Bez obzira na cenu, hoću terasu!",
+      "Ona radi u vrtiću.",
       "Ko nasledi babin recept, srećan je."
      ]
     },
@@ -1687,8 +1684,8 @@
       "It's time I settled down."
      ],
      "distractors": [
-      "years",
-      "with"
+      "near",
+      "here"
      ]
     },
     {
@@ -1714,8 +1711,8 @@
       "Loyalty matters most to me."
      ],
      "distractors": [
-      "week",
-      "what"
+      "kitchen",
+      "he"
      ]
     },
     {
@@ -1741,8 +1738,8 @@
       "I'm looking for a stable job."
      ],
      "distractors": [
-      "works",
-      "home"
+      "school",
+      "that"
      ]
     },
     {
@@ -1865,8 +1862,8 @@
       "He dedicated a song to her."
      ],
      "distractors": [
-      "with",
-      "for"
+      "my",
+      "lucky"
      ]
     },
     {
@@ -1892,8 +1889,8 @@
       "We've experienced a lot."
      ],
      "distractors": [
-      "sometimes",
-      "baby's"
+      "whoever",
+      "retirement"
      ]
     },
     {
@@ -1990,8 +1987,8 @@
       "Dad retired in May."
      ],
      "distractors": [
-      "whenever",
-      "big"
+      "both",
+      "happens"
      ]
     },
     {
@@ -2017,8 +2014,8 @@
       "Grandma doesn't want to go into an old people's home."
      ],
      "distractors": [
-      "live",
-      "whenever"
+      "enough",
+      "small"
      ]
     },
     {
@@ -2165,8 +2162,8 @@
      "answer": "pick",
      "options": [
       "Naša deca će rasti dvojezično.",
-      "Pokupi igračke, molim te.",
-      "Izgubila je prsten u testu!"
+      "Izgubila je prsten u testu!",
+      "Vereni su od prošle nedelje!"
      ]
     },
     {
@@ -2185,9 +2182,9 @@
      "translation": "Our nursery's open till five.",
      "answer": "pick",
      "options": [
-      "Imamo dve porodice i dva jezika.",
-      "U većem gradu ima više posla.",
-      "Naš vrtić radi do pet."
+      "Naš vrtić radi do pet.",
+      "Kupio je prsten, ali niko ne zna!",
+      "Njegova igračka je moj telefon."
      ]
     },
     {
@@ -2206,8 +2203,8 @@
      "translation": "That toy's for the dog.",
      "answer": "pick",
      "options": [
-      "Vereni su od prošle nedelje!",
-      "Deca će govoriti srpski.",
+      "Moja stara kolevka je kod Dude.",
+      "U penziji je svaki dan nedelja!",
       "Ta igračka je za psa."
      ]
     },
@@ -2227,8 +2224,8 @@
      "translation": "There are toys everywhere!",
      "answer": "pick",
      "options": [
-      "Blizanci! Dva kreveta, dva imena!",
       "Igračke su svuda!",
+      "Stefan je veren? Od kad?!",
       "Možeš da se udaš kad hoćeš."
      ]
     },

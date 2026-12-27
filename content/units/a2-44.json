@@ -314,55 +314,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where is the best pizza, says Alberto?",
-     "optionsLang": "en",
+     "question": "*Gde je najbolja pica, po Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "In Novi Sad",
-      "In Belgrade",
-      "In Italy"
+      "U Italiji",
+      "U Beogradu",
+      "U Novom Sadu"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Ne, najbolja je u Italiji, naravno.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the most beautiful place in the world for Alberto?",
-     "optionsLang": "en",
+     "question": "*Koje je najlepše mesto na svetu, po Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "The mountains, on Zlatibor",
-      "The old fortress in Belgrade",
-      "The beach where he met Una"
+      "Beograd",
+      "Njegov grad u Italiji",
+      "Plaža gde je upoznao Unu"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *To je lako: plaža gde sam upoznao Unu.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Koji ti je omiljeni film?",
-     "translation": "What's your favourite film?",
-     "options": [
-      "Jedan stari italijanski.",
-      "Jedna stara italijanska.",
-      "U decembru, za Božić."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Jedan stari italijanski.",
+     "translation": "An old Italian one.",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Najbolja pica?",
-     "translation": "The best pizza?",
-     "options": [
-      "U Italiji, naravno!",
-      "Jedan stari italijanski.",
-      "U Italija, naravno!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "In Italy, of course!",
+     "accepted": [
+      "U Italiji, naravno!"
      ],
-     "correct": 0
+     "distractors": [
+      "nedostaješ",
+      "idimo"
+     ]
     },
     {
      "id": "e6",
@@ -443,9 +439,9 @@
      "translation": "It's best at granny's.",
      "answer": "pick",
      "options": [
-      "Una je najbolja.",
-      "Najbolje je kod babe.",
-      "Dobar odgovor!"
+      "Ovo je poseban dan.",
+      "Ovo je najbolje mesto na svetu.",
+      "Najbolje je kod babe."
      ]
     },
     {
@@ -483,8 +479,8 @@
       "Are the best ćevapi in Niš? So they say!"
      ],
      "distractors": [
-      "love",
-      "one"
+      "day",
+      "world"
      ]
     },
     {
@@ -567,9 +563,9 @@
      "translation": "Monday is the worst day.",
      "answer": "pick",
      "options": [
-      "Ponedeljak je najgori dan.",
-      "Najveći grad Srbije je Beograd.",
-      "Biram ovu."
+      "Ona je najlepša od svih.",
+      "Ti biraš!",
+      "Ponedeljak je najgori dan."
      ]
     },
     {
@@ -592,8 +588,8 @@
       "The worst is when it rains."
      ],
      "distractors": [
-      "belgrade",
-      "world"
+      "ana",
+      "hard"
      ]
     },
     {
@@ -691,9 +687,9 @@
      "translation": "It's most beautiful at the seaside.",
      "answer": "pick",
      "options": [
-      "Kakav je tvoj odgovor?",
+      "Znaš li ove ljude?",
       "Najlepše je na moru.",
-      "Teško pitanje!"
+      "Biram ovu."
      ]
     },
     {
@@ -716,8 +712,8 @@
       "Who eats the most? Tara!"
      ],
      "distractors": [
-      "are",
-      "i"
+      "monday",
+      "hard"
      ]
     },
     {
@@ -816,8 +812,8 @@
      "answer": "pick",
      "options": [
       "Najlepše mesto na svetu!",
-      "Za mene si posebna.",
-      "Svet je mali!"
+      "Moje omiljeno jelo je sarma.",
+      "Izabrao sam crvenu."
      ]
     },
     {
@@ -840,7 +836,7 @@
       "Is the biggest flat in the building ours? No."
      ],
      "distractors": [
-      "these",
+      "you",
       "she's"
      ]
     },
@@ -938,9 +934,9 @@
      "translation": "What's your favourite colour?",
      "answer": "pick",
      "options": [
-      "Najlepše je na moru.",
-      "Koja ti je omiljena boja?",
-      "Beograd je najveći grad u Srbiji."
+      "Jelo je odlično.",
+      "Koji ti je omiljeni film?",
+      "Koja ti je omiljena boja?"
      ]
     },
     {
@@ -978,8 +974,8 @@
       "This is my favourite place."
      ],
      "distractors": [
-      "say",
-      "saturday"
+      "coffee",
+      "world"
      ]
     },
     {
@@ -1062,9 +1058,9 @@
      "translation": "I chose the red one.",
      "answer": "pick",
      "options": [
-      "Najveći grad Srbije je Beograd.",
-      "Izabrao sam crvenu.",
-      "Najlepše mesto na svetu!"
+      "Na svetu.",
+      "Najlepše mesto na svetu!",
+      "Izabrao sam crvenu."
      ]
     },
     {
@@ -1087,8 +1083,8 @@
       "Good choice!"
      ],
      "distractors": [
-      "you're",
-      "choose"
+      "do",
+      "in"
      ]
     },
     {
@@ -1167,9 +1163,9 @@
      "translation": "I chose sarma.",
      "answer": "pick",
      "options": [
-      "Novi Sad nije glavni grad Srbije.",
-      "Izabrao sam sarmu.",
-      "Najgore je što kasnim."
+      "Na svetu.",
+      "Dobar izbor!",
+      "Izabrao sam sarmu."
      ]
     },
     {
@@ -1189,8 +1185,8 @@
      "answer": "pick",
      "options": [
       "Teško pitanje!",
-      "Šta ste izabrali?",
-      "Najveći grad je Beograd."
+      "Najveći stan u zgradi je naš? Nije.",
+      "Kakav je tvoj odgovor?"
      ]
     },
     {
@@ -1209,9 +1205,9 @@
      "translation": "Ana is special.",
      "answer": "pick",
      "options": [
+      "Ponedeljak je najgori dan.",
       "Ana je posebna.",
-      "Najbolji ćevapi su u Nišu? Kažu!",
-      "Najveći stan u zgradi je naš? Nije."
+      "Una je najbolja."
      ]
     },
     {
@@ -1230,9 +1226,9 @@
      "translation": "You choose!",
      "answer": "pick",
      "options": [
-      "Izabrali smo stan!",
       "Biraš ti!",
-      "Ponedeljak je najgori dan."
+      "Glavni grad Srbije je Beograd.",
+      "Najgore je što…"
      ]
     },
     {
@@ -1251,9 +1247,9 @@
      "translation": "I love the people here.",
      "answer": "pick",
      "options": [
-      "Omiljeni grad mi je Beograd.",
-      "Najveći grad je Beograd.",
-      "Volim ljude ovde."
+      "Volim ljude ovde.",
+      "Najveći stan u zgradi je naš? Nije.",
+      "Najbolji ćevapi su u Nišu? Kažu!"
      ]
     },
     {
@@ -1280,9 +1276,9 @@
      "translation": "What's your answer?",
      "answer": "pick",
      "options": [
-      "Najviše volim leto.",
-      "Omiljeni dan mi je subota.",
-      "Kakav je tvoj odgovor?"
+      "Kakav je tvoj odgovor?",
+      "Šta biraš? Teško je izabrati!",
+      "Ovo je poseban dan."
      ]
     },
     {
@@ -1301,9 +1297,9 @@
      "translation": "The most beautiful beach is in Greece.",
      "answer": "pick",
      "options": [
-      "Najveći stan u zgradi je naš? Nije.",
-      "Ovo je najbolja pica u gradu.",
-      "Najlepša plaža je u Grčkoj."
+      "Najlepša plaža je u Grčkoj.",
+      "Najviše volim leto.",
+      "Najveći stan u zgradi je naš? Nije."
      ]
     },
     {
@@ -1322,9 +1318,9 @@
      "translation": "What are you choosing? It's hard to choose!",
      "answer": "pick",
      "options": [
-      "Ana je posebna.",
-      "Šta biraš? Teško je izabrati!",
-      "Omiljeni grad mi je Beograd."
+      "Znaš li ove ljude?",
+      "U Italiji, naravno!",
+      "Šta biraš? Teško je izabrati!"
      ]
     },
     {
@@ -1335,9 +1331,23 @@
      "translation": "Novi Sad isn't the capital of Serbia.",
      "answer": "pick",
      "options": [
-      "Ovo je poseban dan.",
-      "Glavni grad Srbije je Beograd.",
-      "Novi Sad nije glavni grad Srbije."
+      "Novi Sad nije glavni grad Srbije.",
+      "Ti si najbolji!",
+      "To je dobro pitanje."
+     ]
+    },
+    {
+     "id": "e7",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "To je dobro pitanje.",
+     "accepted": [
+      "That's a good question."
+     ],
+     "distractors": [
+      "your",
+      "you're"
      ]
     }
    ]
@@ -1385,8 +1395,8 @@
       "Our team is the champion!"
      ],
      "distractors": [
-      "tara",
-      "late"
+      "summer",
+      "she's"
      ]
     },
     {
@@ -1412,8 +1422,8 @@
       "That's a new record!"
      ],
      "distractors": [
-      "belgrade",
-      "answer"
+      "she's",
+      "question"
      ]
     },
     {
@@ -1439,8 +1449,8 @@
       "The food was exceptional."
      ],
      "distractors": [
-      "we",
-      "saturday"
+      "summer",
+      "hard"
      ]
     },
     {
@@ -1595,16 +1605,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Ko je tvoj najbolji prijatelj?",
-     "translation": "Who's your best friend?",
-     "options": [
-      "Marko, naravno.",
-      "Marka, naravno.",
-      "Manje-više isto!"
+     "type": "fill",
+     "text": "___, naravno.",
+     "translation": "Marko, of course.",
+     "accepted": [
+      "Marko"
      ],
-     "correct": 0
+     "options": [
+      "Marko",
+      "Marka"
+     ]
     },
     {
      "id": "e3",
@@ -1656,9 +1666,9 @@
      "translation": "The biggest city is Belgrade.",
      "answer": "pick",
      "options": [
+      "Teško pitanje!",
       "Najveći grad je Beograd.",
-      "Jelo je odlično.",
-      "Beograd je najveći grad u Srbiji."
+      "Ovo je moje omiljeno mesto."
      ]
     },
     {

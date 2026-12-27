@@ -117,11 +117,11 @@ una: Jao, tačka. Uvredio se. = Oh no, a full stop. He's offended.
 you: Ko je poslao trideset stikera? = Who sent thirty stickers?
 tara: Ćao, vidimo se! = Bye, see you!
 
-qe: Who's definitely bringing the ice? -> Alberto | Jelena | Miloš
-qe: Why can't Jelena come early? -> She's working | She's ill | She's in Novi Sad
-qe: How does Una know Miloš is offended? -> He used a full stop | He left the group | He sent a sticker
-say tara: Šta radiš? Idemo na piće? = What are you doing? Shall we go for a drink? -> Ne mogu, radim. Sutra? | Ne može, radim. Sutra ti! | Smor, bukvalno sam spavao.
-say marko: Izvini što nisam odgovorio. = Sorry I didn't reply. -> Nema frke! | Nema na mreži! | Gotivan lik!
+qs: Ko donosi led? -> Alberto | Jelena | Miloš @8
+qs: Zašto Jelena ne može ranije? -> Radi | Bolesna je | U Novom Sadu je @4
+qs: Kako Una zna da se Miloš uvredio? -> Poslao je tačku | Izašao je napolje | Poslao je stiker @12
+s tiles: Ne mogu, radim. Sutra? = I can't, I'm working. Tomorrow?
+s listen: Nema frke! = No worries!
 fill: Pošalji mi ___! = Send me your location! -> lokaciju | lokacija | na mreži
 grammar: text-codes
 match: lokacija = location; odgovori = reply!; prosledi = forward!; propušten = missed (m); na mreži = online; nema frke = no worries
@@ -290,11 +290,11 @@ you: Luka?! Zajebavaš me! Otkad pričaš srpski ovako?! = Luka?! You're kidding
 luka: Marko mi šalje glasovne. Svaki dan! = Marko sends me voice messages. Every day!
 you: Majku mu, on priča brže od mene! = Damn it, he talks faster than me!
 
-qe: How many people came to the party? -> About forty | Ten | A hundred
-qe: Who's the "guy" on the terrace with Una? -> Alberto's brother Luka | Miloš, the new neighbour | A stranger who's lost his way
-qe: How has Luka learned Serbian? -> From Marko's voice messages | At university, with a teacher | From an old book of Duda's
-say marko: Oćeš pivo? = Do you want a beer? -> Oću, daj vamo! | Oćeš, daj vamo! | Una? Znači, ona je, ono, na terasi. Sa nekim likom.
-say luka: Šta kažeš na moj srpski? = What do you say to my Serbian? -> Ludilo! Pričaš brže od mene! | Smor! Pričaš brže od mene! | Kuliraj, bre! Dobar je lik, visok, baš ti je sličan…
+qs: Koliko je ljudi došlo na žurku? -> Četrdeset | Deset | Sto @3
+qs: Ko je lik na terasi? -> Luka | Miloš | Stefan @11
+qs: Kako je Luka naučio da priča ovako? -> Uz Markove glasovne poruke | Na fakultetu | Uz Dudine knjige @13
+fill: ___, daj vamo! = I do, give it here! -> Oću | Oćeš
+s listen: Ludilo! Pričaš brže od mene! = Awesome! You speak faster than me!
 s pick: Zvao sam deset, došlo je četrdeset! = I invited ten, forty came!
 s pick: Kuliraj, bre, dobar je lik! = Chill, man, he's a good guy!
 s listen: Otkad pričaš srpski ovako? = Since when do you speak Serbian like this?

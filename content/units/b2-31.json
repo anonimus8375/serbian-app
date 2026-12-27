@@ -191,6 +191,10 @@
    "en": "little girl",
    "vocab": "devojcica"
   },
+  "zeza": {
+   "en": "teases, is joking: zeza se",
+   "vocab": "zezati"
+  },
   "zafrkancija": {
    "en": "joking around",
    "vocab": "zafrkancija"
@@ -467,68 +471,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How can you tell Marko's joking?",
-     "optionsLang": "en",
+     "question": "*Kad se Marko zeza, šta ide gore?*",
+     "optionsLang": "sr",
      "options": [
-      "He starts laughing first",
-      "One eyebrow goes up",
-      "He winks at Una"
+      "Ruka",
+      "Glas",
+      "Obrva"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Ana: *Gledaj obrvu. Kad mu obrva ide gore, to je zezanje.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Marko say he'd sold?",
-     "optionsLang": "en",
+     "question": "*Šta su prodali, kaže Marko?*",
+     "optionsLang": "sr",
      "options": [
-      "Alberto's phone",
-      "His own flat",
-      "Alberto's car"
+      "Svoj stan",
+      "Albertov telefon",
+      "Albertov auto"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Marko: *Alberto, ozbiljno: prodali smo tvoj auto.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Does Alberto really not get the joke?",
-     "optionsLang": "en",
+     "question": "*Kakav je vic, po Albertu?*",
+     "optionsLang": "sr",
      "options": [
-      "No, he's completely lost",
-      "He does, he's teasing",
-      "Yes, and he's angry"
+      "Dosadan",
+      "Dobar",
+      "Tužan"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Zezam te! Dobar je. Crni humor.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Tvoj brat je opet izgubio pasoš.",
-     "translation": "Your brother's lost his passport again.",
-     "options": [
-      "Zezaš me?",
-      "Dosadan. Direktor lupa gluposti.",
-      "Zezam te?"
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Zezaš me?",
+     "translation": "Are you kidding me?",
+     "answer": "type"
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Ti si najgori kuvar na svetu!",
-     "translation": "You're the worst cook in the world!",
-     "options": [
-      "Baš si duhovita!",
-      "Skidam kapu, Lidija!",
-      "Baš si duhovit!"
+     "type": "fill",
+     "text": "Baš si ___!",
+     "translation": "You're so funny! (to a woman)",
+     "accepted": [
+      "duhovita"
      ],
-     "correct": 0
+     "options": [
+      "duhovita",
+      "duhovit"
+     ]
     },
     {
      "id": "e7",
@@ -616,8 +617,8 @@
      "translation": "Teasing's normal in this family.",
      "answer": "pick",
      "options": [
-      "Digao je jednu obrvu.",
-      "Malo kasnim.",
+      "Uđe klovn kod lekara i kaže: \"Nešto mi je smešno.\"",
+      "Baš lepo, opet pada kiša.",
       "U ovoj porodici je zezanje normalno."
      ]
     },
@@ -641,8 +642,8 @@
       "No kidding, you really passed?"
      ],
      "distractors": [
-      "mouth",
-      "broken"
+      "glass",
+      "two"
      ]
     },
     {
@@ -745,8 +746,8 @@
      "translation": "That was irony, not a compliment.",
      "answer": "pick",
      "options": [
-      "Naš humor je crn kao kafa.",
-      "Bio je dobar kao hleb.",
+      "Devojčica traži svoju mamu.",
+      "Udario sam čelo.",
       "To je bila ironija, ne kompliment."
      ]
     },
@@ -770,8 +771,8 @@
       "Oh, great, you've broken the other glass too."
      ],
      "distractors": [
-      "teeth",
-      "that's"
+      "can",
+      "red"
      ]
     },
     {
@@ -874,9 +875,9 @@
      "translation": "Sarcasm hurts more than the truth.",
      "answer": "pick",
      "options": [
+      "Imaš nešto na čelu.",
       "Sarkazam boli više od istine.",
-      "Poljubi me!",
-      "Nije duhovit, nego bezobrazan."
+      "Toplo ti je čelo, bolestan si."
      ]
     },
     {
@@ -899,8 +900,8 @@
       "He isn't witty, he's rude."
      ],
      "distractors": [
-      "you've",
-      "jokes"
+      "coffee",
+      "love"
      ]
     },
     {
@@ -1003,9 +1004,9 @@
      "translation": "Nenad's been telling the same jokes for thirty years.",
      "answer": "pick",
      "options": [
+      "Vicevi o meni nisu dobri!",
       "Nenad priča iste viceve trideset godina.",
-      "Ne zezaj, stvarno si položio?",
-      "Malo kasnim."
+      "Volim crni humor, ali ne na slavi."
      ]
     },
     {
@@ -1028,8 +1029,8 @@
       "A clown walks into a doctor's and says: \"I feel funny.\""
      ],
      "distractors": [
-      "singing",
-      "even"
+      "just",
+      "rude"
      ]
     },
     {
@@ -1148,8 +1149,8 @@
       "Grandad says: \"I'm healthy, I'm just old and ill.\""
      ],
      "distractors": [
-      "sara's",
-      "telling"
+      "mouth's",
+      "another"
      ]
     },
     {
@@ -1254,9 +1255,9 @@
      "translation": "Enough, I'm serious.",
      "answer": "pick",
      "options": [
-      "Baš si duhovit.",
-      "Dosta, ozbiljno ti kažem.",
-      "To je crni humor."
+      "Ispričaj nam neki vic!",
+      "Deda kaže: \"Zdrav sam, samo sam star i bolestan.\"",
+      "Dosta, ozbiljno ti kažem."
      ]
     },
     {
@@ -1279,8 +1280,8 @@
       "You can see it on her forehead: she's not in the mood for jokes."
      ],
      "distractors": [
-      "offended",
-      "hand"
+      "his",
+      "seriously"
      ]
     },
     {
@@ -1361,8 +1362,8 @@
      "answer": "pick",
      "options": [
       "Poljubi babu u obraz.",
-      "Uđe klovn kod lekara i kaže: \"Nešto mi je smešno.\"",
-      "Pijanac peva ispod prozora."
+      "Digao sam deset kila!",
+      "Humor nas čuva."
      ]
     },
     {
@@ -1381,8 +1382,8 @@
      "translation": "It's cold, your cheeks are red.",
      "answer": "pick",
      "options": [
-      "Ta poruka je bila bezobrazna.",
-      "Devojčica traži svoju mamu.",
+      "Ko kasno dolazi, mnogo jede!",
+      "To više nije šala, to boli.",
       "Hladno je, imaš crvene obraze."
      ]
     },
@@ -1402,8 +1403,8 @@
      "translation": "There's a clown standing by the school.",
      "answer": "pick",
      "options": [
-      "Usta su mi suva.",
-      "Nije duhovit, nego bezobrazan.",
+      "Ne ljuti se, zezam te!",
+      "Ne pričaj sa punim ustima!",
       "Pored škole stoji klovn."
      ]
     },
@@ -1424,8 +1425,8 @@
      "answer": "pick",
      "options": [
       "Nije on pijanac, samo voli rakiju.",
-      "Obrva ti je bela od snega!",
-      "Dosta zezanja, idemo!"
+      "Nije duhovit, nego bezobrazan.",
+      "Obrva ti je bela od snega!"
      ]
     },
     {
@@ -1437,8 +1438,8 @@
      "answer": "pick",
      "options": [
       "Vicevi su teški na drugom jeziku.",
-      "Ko kasno dolazi, mnogo jede!",
-      "Pored škole stoji klovn."
+      "Poljubi tatu za laku noć.",
+      "Baba nas je sve nasmejala."
      ]
     },
     {
@@ -1457,9 +1458,9 @@
      "translation": "Granny made us all laugh.",
      "answer": "pick",
      "options": [
-      "Digao je jednu obrvu.",
-      "Ozbiljno?",
-      "Baba nas je sve nasmejala."
+      "Baba nas je sve nasmejala.",
+      "Namiguje mi neki lik!",
+      "U ustima imam samo dva zuba, kaže deda."
      ]
     }
    ]
@@ -1486,9 +1487,9 @@
      "translation": "Some guy's winking at me!",
      "answer": "pick",
      "options": [
-      "To više nije šala, to boli.",
-      "Dosta zezanja, idemo!",
-      "Namiguje mi neki lik!"
+      "Namiguje mi neki lik!",
+      "Malo kasnim.",
+      "U ustima imam samo dva zuba, kaže deda."
      ]
     },
     {
@@ -1515,9 +1516,9 @@
      "translation": "Humour keeps us going.",
      "answer": "pick",
      "options": [
-      "Poljubi me!",
       "Humor nas čuva.",
-      "Zatvori usta i slušaj."
+      "Pijanac peva ispod prozora.",
+      "Digao sam deset kila!"
      ]
     },
     {
@@ -1536,9 +1537,9 @@
      "translation": "Put on a black coat.",
      "answer": "pick",
      "options": [
-      "Nasmejao si me, hvala.",
-      "Obuci crn kaput.",
-      "Poljubi me!"
+      "Da ti ispričam jedan vic.",
+      "Ozbiljno?",
+      "Obuci crn kaput."
      ]
     },
     {
@@ -1557,9 +1558,9 @@
      "translation": "Kiss Dad goodnight.",
      "answer": "pick",
      "options": [
-      "Stefan me je nasmejao i na najgori dan.",
+      "Strpljen, spašen, deda Sveto!",
       "Poljubi tatu za laku noć.",
-      "Samo ti nastavi!"
+      "To je crni humor."
      ]
     },
     {
@@ -1578,9 +1579,9 @@
      "translation": "Miloš raised his hand.",
      "answer": "pick",
      "options": [
-      "Nenad priča iste viceve trideset godina.",
-      "Ne ljuti se, zezam te!",
-      "Miloš je digao ruku."
+      "Sarkazam nije za posao.",
+      "Miloš je digao ruku.",
+      "Namiguje mi neki lik!"
      ]
     },
     {
@@ -1599,9 +1600,9 @@
      "translation": "A little girl's singing.",
      "answer": "pick",
      "options": [
-      "U ovoj porodici je zezanje normalno.",
-      "Mala devojčica peva.",
-      "Poljubi tatu za laku noć."
+      "Zezam te!",
+      "Baš lepo, razbio si i drugu čašu.",
+      "Mala devojčica peva."
      ]
     },
     {
@@ -1620,9 +1621,9 @@
      "translation": "Jokes about me aren't good!",
      "answer": "pick",
      "options": [
-      "Naš humor je crn kao kafa.",
+      "Udario sam čelo.",
       "Vicevi o meni nisu dobri!",
-      "To više nije šala, to boli."
+      "Naš humor je crn kao kafa."
      ]
     }
    ]
@@ -1670,8 +1671,8 @@
       "We were just joking around."
      ],
      "distractors": [
-      "truth",
-      "snow"
+      "us",
+      "in"
      ]
     },
     {
@@ -1697,8 +1698,8 @@
       "I fell for the prank."
      ],
      "distractors": [
-      "lot",
-      "just"
+      "shut",
+      "offended"
      ]
     },
     {
@@ -1724,8 +1725,8 @@
       "Nenad is a great joker."
      ],
      "distractors": [
-      "are",
-      "doll"
+      "girl's",
+      "boss"
      ]
     },
     {
@@ -1825,8 +1826,8 @@
       "You're a real comedian!"
      ],
      "distractors": [
-      "another",
-      "i"
+      "eats",
+      "been"
      ]
     },
     {
@@ -1852,8 +1853,8 @@
       "Una can be sarcastic."
      ],
      "distractors": [
-      "us",
-      "around"
+      "it's",
+      "irony"
      ]
     },
     {
@@ -1879,8 +1880,8 @@
       "She gave me a smile."
      ],
      "distractors": [
-      "old",
-      "window"
+      "got",
+      "hard"
      ]
     },
     {
@@ -2048,8 +2049,8 @@
      "translation": "Don't talk with your mouth full!",
      "answer": "pick",
      "options": [
+      "Digao sam deset kila!",
       "Čaj je crn, bez mleka.",
-      "To je crni humor.",
       "Ne pričaj sa punim ustima!"
      ]
     },
@@ -2070,8 +2071,8 @@
      "answer": "pick",
      "options": [
       "Zatvori usta i slušaj.",
-      "Poljubi tatu za laku noć.",
-      "Čaj je crn, bez mleka."
+      "Toplo ti je čelo, bolestan si.",
+      "Znaš li neki dobar vic?"
      ]
     },
     {
@@ -2090,8 +2091,8 @@
      "translation": "You've got something on your forehead.",
      "answer": "pick",
      "options": [
-      "Zezaš me? Stvarno dolaziš?",
-      "Digao je jednu obrvu.",
+      "Znaš li neki dobar vic?",
+      "Bio je dobar kao hleb.",
       "Imaš nešto na čelu."
      ]
     },
@@ -2111,9 +2112,9 @@
      "translation": "Your eyebrow's white with snow!",
      "answer": "pick",
      "options": [
-      "Pored škole stoji klovn.",
-      "Da ti ispričam jedan vic.",
-      "Obrva ti je bela od snega!"
+      "Neko je došao da te vidi.",
+      "Obrva ti je bela od snega!",
+      "Boli me zub, i ceo obraz."
      ]
     },
     {
@@ -2212,68 +2213,71 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Who is the visitor?",
-    "optionsLang": "en",
+    "question": "*Zašto je Sveta zakasnio šezdeset pet godina?*",
+    "optionsLang": "sr",
     "options": [
-     "The man Alberto met at Milan station",
-     "Duda's brother, back from Germany",
-     "Rada's husband, from the next village"
+     "Izgubio je pismo",
+     "Bio je u ratu",
+     "Propustio je voz"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Deda Sveta: *Propustio sam voz. Ali strpljen, spašen.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "Why did Sveta stop writing?",
-    "optionsLang": "en",
+    "question": "*Šta je otac rekao Sveti?*",
+    "optionsLang": "sr",
     "options": [
-     "He'd fallen in love with somebody else",
-     "He was told Duda had married",
-     "He'd lost her address in the war"
+     "Da Duda ide u grad",
+     "Da Duda ne voli pisma",
+     "Da se Duda udala"
     ],
-    "correct": 1
+    "correct": 2,
+    "note": "Deda Sveta: *Pisao sam. Otac mi je rekao: \"Ona se udala.\"*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "Is \"He who comes late eats a lot\" a real proverb?",
-    "optionsLang": "en",
+    "question": "*Kakav je bio Dudin muž?*",
+    "optionsLang": "sr",
     "options": [
-     "No, he's just made it up",
-     "Yes, a very old one from the village",
-     "Yes, but it's an Italian one"
+     "Dobar kao hleb",
+     "Tvrdoglav",
+     "Lenj"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Baba Duda: *Jesam. Za dobrog čoveka. Bio je dobar kao hleb.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "sveta",
-    "line": "Kasnim samo šezdeset pet godina!",
-    "translation": "I'm only sixty-five years late!",
-    "options": [
-     "Kratke noge, deda Sveto!",
-     "Nema te izreke!",
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "Good things come to those who wait, Grandpa Sveta!",
+    "accepted": [
      "Strpljen, spašen, deda Sveto!"
     ],
-    "correct": 2
+    "distractors": [
+     "nada",
+     "ukratko"
+    ]
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "duda",
-    "line": "Nema te izreke!",
-    "translation": "There's no such saying!",
-    "options": [
-     "Sad imaš, baba!",
-     "Sad ima, baba!",
-     "Jesam. Za dobrog čoveka. Bio je dobar kao hleb."
+    "type": "fill",
+    "text": "Sad ___, baba!",
+    "translation": "There is now, Grandma!",
+    "accepted": [
+     "ima"
     ],
-    "correct": 1
+    "options": [
+     "ima",
+     "imaš"
+    ]
    },
    {
     "id": "e7",
@@ -2291,9 +2295,9 @@
     "translation": "He who comes late eats a lot!",
     "answer": "pick",
     "options": [
-     "Ispričaj nam neki vic!",
+     "Ne pričaj gluposti!",
      "Ko kasno dolazi, mnogo jede!",
-     "Sarkazam boli više od istine."
+     "Udario sam čelo."
     ]
    },
    {

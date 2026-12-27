@@ -75,10 +75,10 @@ marko: Važi. Ja ću doći kod vas u devet, ako uspem. = OK. I'll come to yours 
 you: Kad stigneš, javi se. = When you get here, let me know.
 marko: Može. Ako ne, ništa, vidimo se u bioskopu! = Sure. If not, never mind, see you at the cinema!
 
-qe: What will they do if it's nice? -> Go to the mountain | Go to the cinema | Stay at home
-qe: When is Una coming? -> If she finishes work | At nine, as always | Never, she's ill
-say marko: A ako pada kiša? = And if it rains? -> Onda idemo u bioskop. | Onda idemo u bioskopu. | Ako kiša.
-say marko: Hoćeš li doći? = Will you come? -> Ako uspem. | Ako uspeš. | Pola kile, molim.
+qs: Gde idu ako bude lepo? -> Na planinu | U bioskop | Na more @2
+qs: Hoće li Una doći? -> Hoće, ako završi posao | Hoće, u devet | Neće, bolesna je @6
+s tiles: Onda idemo u bioskop. = Then we're going to the cinema.
+fill: Ako ___. = If I manage. -> uspem | uspeš
 q: “If it's nice, we'll go”: -> Ako bude lepo, idemo. | Ako je bude lepo, idemo. | Bude lepo ako, idemo.
 match: ako = if; inače = otherwise; zavisi = it depends; ako uspem = if I manage; kad stigneš = when you arrive
 
@@ -172,7 +172,7 @@ roleplay: Your turn: plan Saturday with Marko
 + Može, vidimo se! -> end
 - Ako ne uspeš, zvaću te. :: That's his line. Say *Važi!*
 
-say una: Hoćeš da ideš sa nama? = Do you want to come with us? -> Ako budem imao vremena. | Ako budem imala vremena. | Tri puta.
+fill: Ako budem ___ vremena. = If I have time. (Alberto speaking) -> imao | imala
 s type: Ako hoćeš, idemo u šetnju. = If you want, let's go for a walk.
 s tiles: Ako bude lepo, kupaćemo se. = If it's nice, we'll swim.
 s listen: Kad stigneš na more, javi se. = When you get to the seaside, let me know.

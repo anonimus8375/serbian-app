@@ -84,11 +84,11 @@ sluzbenica: Za to idite na drugi sprat. Krediti su tamo. = For that, go to the s
 you: Ne, ne, samo pitam. Još štedimo! = No, no, I'm just asking. We're still saving!
 sluzbenica: Svi štede, a sve je skuplje i skuplje. = Everyone's saving, and everything's more and more expensive.
 
-qe: What kind of account does Alberto open? -> Both dinar and foreign-currency | Only dinar, without a card | Only foreign-currency, for savings
-qe: Where's the nearest cash machine? -> In front of the bank | On the second floor | At the exchange office
-qe: Why does he ask about interest? -> He's just asking | He's buying a flat today | Una sent him
-say sluzbenica: Izvolite? = How can I help? -> Hteo bih da otvorim račun. | Hteo bi da otvorim račun. | Ja sam zadužen za sudove!
-say sluzbenica: Dinarski ili devizni račun? = Dinar or foreign-currency account? -> Oba, ako može. | Obojica, ako može. | Sto dvadeset.
+qs: Kakav račun Alberto hoće da otvori? -> I dinarski i devizni | Samo dinarski | Samo devizni @4
+qs: Gde je najbliži bankomat? -> Ispred banke | Na drugom spratu | Preko puta banke @5
+qs: Hoće li Alberto kredit? -> Neće, još štedi | Hoće, danas | Hoće, ali Una neće @10
+fill: Hteo ___ da otvorim račun. = I'd like to open an account. -> bih | bi
+fill: ___, ako može. = Both accounts, if possible. -> Oba | Obojica
 fill: Kakav ___ kurs danas? = What's the exchange rate today? -> je | su | sam
 grammar: bank
 match: bankomat = cash machine; kurs = exchange rate; kamata = interest; provizija = fee; rata = instalment

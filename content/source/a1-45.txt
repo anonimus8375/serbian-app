@@ -22,6 +22,9 @@ pozdravite = say hello to… (polite)
 ponovo = again [adv]
 srećan put = have a good trip (lit. happy road)
 
+## forms
+koga ~ ko = whom, who (as object)
+
 ## english
 it was excellent = bilo je odlično
 it was lovely = bilo je lepo
@@ -68,10 +71,10 @@ mira: Una, pozdravi mamu! = Una, say hi to your mum!
 una: Hoću! Ćao, tetka! Ćao, teča! = I will! Bye, auntie! Bye, uncle!
 zoran: Srećan put, deco! = Safe trip home, kids!
 
-qe: Why do Una and Alberto leave? -> It's late | They're ill | They're bored
-qe: Who should Una say hello to? -> Her mum | Her brother | Ana
-say mira: Već idete? = Leaving already? -> Da, moramo da idemo. Kasno je. | Da, kasno si. | Već je.
-say zoran: Bilo mi je drago, Alberto. = It was a pleasure, Alberto. -> I meni! Hvala na svemu. | Drago mi je. | Drago je.
+qs: Zašto Una i Alberto idu kući? -> Kasno je | Una je umorna | Hladno je @1
+qs: Koga Una treba da pozdravi? -> Mamu | Tetku | Anu @8
+s tiles: Da, moramo da idemo. Kasno je. = Yes, we have to go. It's late.
+s tiles: I meni! Hvala na svemu. = Me too! Thanks for everything.
 q: Thanking for the lunch: -> Hvala, bilo je odlično! | Hvala, je bilo odlično! | Hvala, bilo odlično je!
 match: bilo = was; uskoro = soon; ponovo = again; pozdravi = say hi to; dođite = come (polite)
 
@@ -166,7 +169,7 @@ roleplay: Your turn: leaving Mira and Zoran's
 + Važi! Hvala na svemu! -> end
 - Dođite opet! :: That's what she said. Answer *Hoću! Vidimo se uskoro!*
 
-say una: Kako ti je bilo kod tetke? = How was it at my aunt's? -> Bilo je odlično! | Bilo je odličan. | Kod tetke.
+fill: Bilo je ___! = It was excellent! -> odlično | odličan
 s type: Vidimo se uskoro, deco! = See you soon, kids!
 s tiles: Pozdravi Anu, Marko! = Say hi to Ana, Marko!
 s listen: Srećan put! Javi se! = Have a good trip! Get in touch!
@@ -192,8 +195,8 @@ you: Jao! Dobro, samo malo. = Oh no! OK, just a little.
 lidija: Alberto, tvoj srpski je odličan! = Alberto, your Serbian is excellent!
 you: Hvala! Učim svaki dan. = Thanks! I study every day.
 
-qe: What does Alberto bring Lidija? -> Flowers | Chocolate | Rakija
-qe: What's the weather like in Belgrade? -> It's snowing | It's hot | It's sunny
-qe: What comes at the end? -> Cake | Soup | Rakija
-say duda: Uzmi još! = Have some more! -> Hvala, stvarno više ne mogu. | Toplo je! A ovde pada sneg. | Hvala! Učim svaki dan.
-say lidija: Tvoj srpski je odličan! = Your Serbian is excellent! -> Hvala! Učim svaki dan. | Odličan je srpski. | Hvala, sit sam.
+qs: Šta je za Lidiju? -> Cveće | Čokolada | Rakija @3
+qs: Kakvo je vreme u Beogradu? -> Pada sneg | Toplo je | Pada kiša @7
+qs: Šta još jedu? -> Kolač | Supu | Sarmu @10
+s listen: Hvala, stvarno više ne mogu. = Thanks, I really can't eat any more.
+s tiles: Hvala! Učim svaki dan. = Thanks! I study every day.

@@ -83,11 +83,11 @@ you: A ovde ima sarme! Živeli domaćini! = And here there's sarma! To the hosts
 vesna: Živeli! A kad ćemo kod vas dvoje na slavu? = Cheers! And when are we coming to you two for a slava?
 una: Vesna! Jedi, Alberto. = Vesna! Eat, Alberto.
 
-qe: What do you do first at a slava? -> Eat a spoonful of žito | Give a toast to the host | Cut the bread with the host
-qe: Which saint does Una's family celebrate? -> Saint Nicholas | Saint Mark | Saint George
-qe: Why is there no meat on Saint Nicholas's day? -> It's during a fast | It's too expensive | Nobody likes it
-say vesna: Uđite, uđite! = Come in, come in! -> Srećna slava, domaćice! | Srećan slava, domaćice! | Niz ulicu, pa kroz park.
-say vesna: Prvo žito, izvolite. = First the žito, please. -> Hvala. Srećna slava! | Hvala. Srećan put! | Nas četvoro, molim.
+qs: Šta se prvo jede na slavi? -> Žito | Sarma | Kolač @2
+qs: Koga slavi Unina porodica? -> Svetog Nikolu | Svetog Marka @7
+qs: Zašto je hrana u decembru posna? -> Post je | Vesna je na dijeti | Meso je skupo @9
+fill: ___ slava, domaćice! = Happy slava, hostess! -> Srećna | Srećan
+s listen: Hvala. Srećna slava! = Thank you. Happy slava!
 fill: Kolač ___ seče u podne. = The bread's cut at noon. -> se | je | su
 grammar: passive-se
 match: svetac = saint; žito = cooked wheat; sveštenik = priest; trpeza = festive table; post = fast

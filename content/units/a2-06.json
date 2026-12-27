@@ -292,55 +292,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where did they meet?",
-     "optionsLang": "en",
+     "question": "*Gde su se upoznali?*",
+     "optionsLang": "sr",
      "options": [
-      "At the seaside in Italy",
-      "At a party in Belgrade",
-      "At work, in the lift"
+      "Na poslu",
+      "Na moru",
+      "U Beogradu"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Upoznali smo se pre tri godine, na moru u Italiji.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who introduced them?",
-     "optionsLang": "en",
+     "question": "*Ko je upoznao Unu i Alberta?*",
+     "optionsLang": "sr",
      "options": [
       "Zoran",
       "Marko",
       "Ana"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Bila je žurka na plaži, i Ana nas je upoznala.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "mira",
-     "line": "Kako ste se upoznali?",
-     "translation": "How did you meet?",
-     "options": [
-      "Kako smo.",
-      "Upoznao sam se.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Through friends, at the seaside.",
+     "accepted": [
       "Preko prijatelja, na moru."
      ],
-     "correct": 2
+     "distractors": [
+      "odmarao",
+      "odlično"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "zoran",
-     "line": "Kako ti se svidela Una?",
-     "translation": "How did you like Una?",
-     "options": [
-      "Odmah mi se svidela!",
-      "Odmah mi se svideo!",
-      "Odmah se sviđa."
+     "type": "fill",
+     "text": "Odmah mi se ___!",
+     "translation": "I liked her straight away.",
+     "accepted": [
+      "svidela"
      ],
-     "correct": 0
+     "options": [
+      "svidela",
+      "svideo"
+     ]
     },
     {
      "id": "e6",
@@ -421,9 +423,9 @@
      "translation": "We met through a friend.",
      "answer": "pick",
      "options": [
+      "Meni se svideo film.",
       "Upoznali smo se preko prijatelja.",
-      "Kako ti se svideo Beograd?",
-      "Meni se svideo film."
+      "Izašli smo prvi put u subotu."
      ]
     },
     {
@@ -461,8 +463,8 @@
       "I met Marko at a party."
      ],
      "distractors": [
-      "ana",
-      "granny's"
+      "time",
+      "who"
      ]
     },
     {
@@ -545,9 +547,9 @@
      "translation": "I went out with her on Saturday.",
      "answer": "pick",
      "options": [
-      "I od tada smo zajedno.",
-      "Una se odmah zaljubila? Ne, posle nedelju dana!",
-      "Izašao sam sa njom u subotu."
+      "Izašao sam sa njom u subotu.",
+      "A meni ne!",
+      "Upoznali smo se pre tri godine."
      ]
     },
     {
@@ -584,8 +586,8 @@
       "We went out for a pljeskavica."
      ],
      "distractors": [
-      "friend",
-      "sarma"
+      "have",
+      "liked"
      ]
     },
     {
@@ -673,9 +675,9 @@
      "translation": "Marko moved to the centre.",
      "answer": "pick",
      "options": [
-      "Gde ste se upoznali?",
-      "Onda sam se zaljubio.",
-      "Marko se preselio u centar."
+      "Marko se preselio u centar.",
+      "Una kaže: „Svideo mi se posle nedelju dana!“",
+      "Prvi sastanak."
      ]
     },
     {
@@ -713,8 +715,8 @@
       "When did you move?"
      ],
      "distractors": [
-      "tried",
-      "italy"
+      "night",
+      "later"
      ]
     },
     {
@@ -797,9 +799,9 @@
      "translation": "How did you like Belgrade?",
      "answer": "pick",
      "options": [
-      "Mama i baba su bile u kuhinji.",
-      "Kako ti se svideo Beograd?",
-      "Marko se preselio u centar."
+      "Odmah mi se svidela.",
+      "Bilo je romantično, na plaži.",
+      "Kako ti se svideo Beograd?"
      ]
     },
     {
@@ -836,8 +838,8 @@
       "I didn't like him."
      ],
      "distractors": [
-      "party",
-      "restaurant"
+      "fell",
+      "not"
      ]
     },
     {
@@ -920,9 +922,9 @@
      "translation": "Then I fell in love.",
      "answer": "pick",
      "options": [
-      "Onda sam se zaljubio.",
-      "Meni se svideo film.",
-      "Izašli smo prvi put u subotu."
+      "Svidela mi se Una.",
+      "Upoznali smo se preko prijatelja.",
+      "Onda sam se zaljubio."
      ]
     },
     {
@@ -945,8 +947,8 @@
       "A year later I moved."
      ],
      "distractors": [
-      "love",
-      "what's"
+      "last",
+      "friends"
      ]
     },
     {
@@ -1040,7 +1042,7 @@
      "translation": "Ana introduced us.",
      "answer": "pick",
      "options": [
-      "Kad si se preselio?",
+      "Bilo je romantično, na plaži.",
       "Ana nas je upoznala.",
       "Zajedno smo godinu dana? Ne, tri godine!"
      ]
@@ -1079,8 +1081,8 @@
       "We've been together three years."
      ],
      "distractors": [
-      "night",
-      "granny"
+      "me",
+      "met"
      ]
     },
     {
@@ -1141,8 +1143,8 @@
      "answer": "pick",
      "options": [
       "Prvi put sam probao sarmu kod babe.",
-      "Zajedno smo tri godine.",
-      "Kako ste se upoznali?"
+      "Svidela mi se Una.",
+      "Posle godinu dana sam se preselio."
      ]
     },
     {
@@ -1161,8 +1163,8 @@
      "translation": "Mum and granny were in the kitchen.",
      "answer": "pick",
      "options": [
-      "Kad si se preselio?",
-      "Posle godinu dana sam se preselio.",
+      "Gde ste se upoznali?",
+      "Izašao sam sa Markom sinoć.",
       "Mama i baba su bile u kuhinji."
      ]
     },
@@ -1182,9 +1184,9 @@
      "translation": "Not me!",
      "answer": "pick",
      "options": [
-      "A meni ne!",
-      "Svideo mi se film.",
-      "Kako ste se upoznali?"
+      "Prvi sastanak.",
+      "Koliko ste dugo zajedno?",
+      "A meni ne!"
      ]
     },
     {
@@ -1205,7 +1207,7 @@
      "options": [
       "Učim srpski godinu dana.",
       "Gde ste se upoznali?",
-      "Una nas je videla u gradu."
+      "Ko vas je upoznao?"
      ]
     },
     {
@@ -1261,8 +1263,8 @@
       "He's an old crush of mine."
      ],
      "distractors": [
-      "pizza",
-      "since"
+      "film",
+      "her"
      ]
     },
     {
@@ -1288,8 +1290,8 @@
       "First it was just messaging."
      ],
      "distractors": [
-      "who",
-      "for"
+      "not",
+      "have"
      ]
     },
     {
@@ -1315,8 +1317,8 @@
       "When's the engagement?"
      ],
      "distractors": [
-      "through",
-      "that"
+      "fell",
+      "seaside"
      ]
     },
     {
@@ -1471,16 +1473,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Znaš? Ja sam vas upoznala!",
-     "translation": "You know what? I introduced you!",
-     "options": [
-      "Upoznali smo se.",
-      "Ti si upoznala.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "That's right! Thank you, Ana!",
+     "accepted": [
       "Tačno! Hvala ti, Ana!"
      ],
-     "correct": 2
+     "distractors": [
+      "sunčano",
+      "ideš"
+     ]
     },
     {
      "id": "e3",
@@ -1532,8 +1534,8 @@
      "translation": "That was fate.",
      "answer": "pick",
      "options": [
-      "Odmah mi se svidela.",
       "To je bila sudbina.",
+      "Posle nedelju dana smo izašli prvi put.",
       "A meni ne!"
      ]
     },
@@ -1553,9 +1555,9 @@
      "translation": "It was romantic, on the beach.",
      "answer": "pick",
      "options": [
-      "Zaljubila sam se u Italiju.",
-      "Zajedno smo tri godine.",
-      "Bilo je romantično, na plaži."
+      "Izašao sam sa njom u subotu.",
+      "Bilo je romantično, na plaži.",
+      "Una i Ana su bile na moru."
      ]
     },
     {

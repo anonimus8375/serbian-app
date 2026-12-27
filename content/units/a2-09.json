@@ -84,6 +84,18 @@
   "izvini što kasnim": {
    "en": "sorry I'm late"
   },
+  "čega": {
+   "en": "of what; čega nema = what is missing",
+   "vocab": "sta"
+  },
+  "interneta": {
+   "en": "(of) internet: nema interneta",
+   "vocab": "internet"
+  },
+  "šećera": {
+   "en": "(of) sugar",
+   "vocab": "secer"
+  },
   "nestanak struje": {
    "en": "power cut",
    "vocab": "nestanak-struje"
@@ -342,55 +354,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What's missing at home?",
-     "optionsLang": "en",
+     "question": "*Čega nema kod kuće?*",
+     "optionsLang": "sr",
      "options": [
-      "Bread, milk and internet",
-      "Electricity and water",
-      "Coffee, sugar and salt"
+      "Struje i vode",
+      "Hleba, mleka i interneta",
+      "Kafe i šećera"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Una: *Ima struje. Samo nema interneta. Zvala sam, ali niko ne odgovara.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's open on Sunday?",
-     "optionsLang": "en",
+     "question": "*Šta radi nedeljom?*",
+     "optionsLang": "sr",
      "options": [
-      "The bakery on the corner",
-      "The big shop in the centre",
-      "Nothing, not even cafés"
+      "Ništa",
+      "Prodavnica",
+      "Pekara na uglu"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Una: *Pekara na uglu radi.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Nema hleba.",
-     "translation": "There's no bread.",
-     "options": [
-      "Nema hleb.",
-      "Idem u pekaru.",
-      "Hleba je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I'm going to the bakery.",
+     "accepted": [
+      "Idem u pekaru."
      ],
-     "correct": 1
+     "distractors": [
+      "zgodan",
+      "naš"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde je telefon?",
-     "translation": "Where's the phone?",
-     "options": [
-      "Telefon je nigde.",
-      "Ne znam, nigde ga nema!",
-      "Ne znam, nigde ga ima!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't know, it's nowhere to be found!",
+     "accepted": [
+      "Ne znam, nigde ga nema!"
      ],
-     "correct": 1
+     "distractors": [
+      "srećom",
+      "slučajno"
+     ]
     },
     {
      "id": "e6",
@@ -425,10 +439,6 @@
       [
        "struja",
        "electricity"
-      ],
-      [
-       "para",
-       "money"
       ]
      ]
     }
@@ -471,9 +481,9 @@
      "translation": "There's no water!",
      "answer": "pick",
      "options": [
-      "Niko nije bio tamo.",
-      "Nema problema!",
-      "Nema vode!"
+      "Ne vidim ništa, nema struje!",
+      "Nema vode!",
+      "Ništa ne radi."
      ]
     },
     {
@@ -511,7 +521,7 @@
       "There's no bread in the kitchen."
      ],
      "distractors": [
-      "eaten",
+      "can't",
       "burek"
      ]
     },
@@ -596,9 +606,9 @@
      "translation": "I don't have time today, sorry.",
      "answer": "pick",
      "options": [
-      "Nedelja je, ništa ne radi.",
-      "Danas nemam vremena, izvini.",
-      "Niko nije došao."
+      "Ništa nisam jeo danas.",
+      "Ništa ne znam.",
+      "Danas nemam vremena, izvini."
      ]
     },
     {
@@ -635,8 +645,8 @@
       "We don't have money for the seaside."
      ],
      "distractors": [
-      "time",
-      "going"
+      "fridge",
+      "they"
      ]
     },
     {
@@ -720,9 +730,9 @@
      "translation": "There's nobody at home.",
      "answer": "pick",
      "options": [
-      "Nema nikoga kod kuće.",
-      "U kuhinji nema hleba.",
-      "Zvao sam, ali nema nikoga."
+      "Internet ne radi.",
+      "Niko ne zna.",
+      "Nema nikoga kod kuće."
      ]
     },
     {
@@ -760,8 +770,8 @@
       "I can't see anybody."
      ],
      "distractors": [
-      "bread",
-      "mind"
+      "to",
+      "way"
      ]
     },
     {
@@ -846,8 +856,8 @@
      "answer": "pick",
      "options": [
       "Ništa nisam jeo danas.",
-      "Ne vidim nikoga.",
-      "Danas nemam vremena, izvini."
+      "Izvini što kasnim! Nema veze.",
+      "Nedelja je, ništa ne radi."
      ]
     },
     {
@@ -885,8 +895,8 @@
       "I don't like anything."
      ],
      "distractors": [
-      "darling",
-      "was"
+      "mind",
+      "building"
      ]
     },
     {
@@ -970,9 +980,9 @@
      "translation": "I'm looking for the keys. Where are they?",
      "answer": "pick",
      "options": [
+      "Ne vidim ništa, nema struje!",
       "Tražim ključeve. Gde su?",
-      "Ništa nisam jeo danas.",
-      "Nema signala ovde."
+      "Nigde ga nema."
      ]
     },
     {
@@ -995,8 +1005,8 @@
       "There's no room anywhere."
      ],
      "distractors": [
-      "they",
-      "was"
+      "where",
+      "building"
      ]
     },
     {
@@ -1094,9 +1104,9 @@
      "translation": "No problem!",
      "answer": "pick",
      "options": [
-      "Tražim ključeve. Gde su?",
-      "Ne vidim nikoga.",
-      "Nema problema!"
+      "Nema problema!",
+      "Nema hleba.",
+      "Nema mleka u frižideru."
      ]
     },
     {
@@ -1133,8 +1143,8 @@
       "Sorry I'm late! Never mind."
      ],
      "distractors": [
-      "here",
-      "be"
+      "signal",
+      "open"
      ]
     },
     {
@@ -1195,9 +1205,9 @@
      "translation": "There's no signal in the lift.",
      "answer": "pick",
      "options": [
-      "Idem u pekaru. Hoćeš burek?",
-      "Nema nikoga kod kuće.",
-      "Nema signala u liftu."
+      "Nema signala u liftu.",
+      "Nemamo para za more.",
+      "Ima piva, ali nema vina."
      ]
     },
     {
@@ -1216,9 +1226,9 @@
      "translation": "I called you yesterday!",
      "answer": "pick",
      "options": [
-      "Nedelja je, ništa ne radi.",
+      "Niko ne zna.",
       "Zvao sam te juče!",
-      "Ne vidim nikoga."
+      "Niko ne odgovara."
      ]
     },
     {
@@ -1237,9 +1247,9 @@
      "translation": "I'm going to the bakery. Do you want a burek?",
      "answer": "pick",
      "options": [
-      "Niko ne zna.",
-      "Nema struje u zgradi.",
-      "Idem u pekaru. Hoćeš burek?"
+      "Idem u pekaru. Hoćeš burek?",
+      "Nemam para danas.",
+      "Nigde ga nema!"
      ]
     },
     {
@@ -1258,8 +1268,8 @@
      "translation": "Sorry I'm late, darling.",
      "answer": "pick",
      "options": [
-      "Nema struje u zgradi.",
-      "Ne idem nigde.",
+      "Danas nemam vremena, izvini.",
+      "Nemam para, izvini.",
       "Izvini što kasnim, ljubavi."
      ]
     },
@@ -1279,9 +1289,9 @@
      "translation": "Mum called.",
      "answer": "pick",
      "options": [
-      "Nema mleka u frižideru.",
+      "Ne znam, nigde ga nema!",
       "Mama je zvala.",
-      "Tražim ključeve. Gde su?"
+      "Nigde ga nema."
      ]
     },
     {
@@ -1341,8 +1351,8 @@
       "There's a power cut in the building."
      ],
      "distractors": [
-      "sorry",
-      "for"
+      "beer",
+      "there"
      ]
     },
     {
@@ -1368,8 +1378,8 @@
       "We have no more matches."
      ],
      "distractors": [
-      "bread",
-      "i'm"
+      "going",
+      "phone"
      ]
     },
     {
@@ -1395,8 +1405,8 @@
       "There's no more stock."
      ],
      "distractors": [
-      "electricity",
-      "is"
+      "me",
+      "don't"
      ]
     },
     {
@@ -1578,16 +1588,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Imaš li para za pivo?",
-     "translation": "Do you have money for a beer?",
-     "options": [
-      "Para je.",
-      "Imam para, izvini.",
-      "Nemam para, izvini."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Nemam para, izvini.",
+     "translation": "I have no money, sorry.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -1640,9 +1644,9 @@
      "translation": "Isn't the power working? There's no electricity.",
      "answer": "pick",
      "options": [
-      "Ništa ne razumem.",
+      "Niko nije bio tamo.",
       "Struja ne radi? Nema struje.",
-      "Nema šanse!"
+      "Nema problema!"
      ]
     },
     {
@@ -1661,9 +1665,9 @@
      "translation": "There's nobody in the street.",
      "answer": "pick",
      "options": [
-      "Nema hleba.",
       "Nema nikoga na ulici.",
-      "Nedelja je, ništa ne radi."
+      "Zvao sam, ali nema nikoga.",
+      "Ništa ne radi."
      ]
     },
     {

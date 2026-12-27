@@ -258,55 +258,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who pays?",
-     "optionsLang": "en",
+     "question": "*Koliko je račun?*",
+     "optionsLang": "sr",
      "options": [
-      "Una and Ana",
-      "Nobody",
-      "Alberto"
+      "Hiljadu dvesta dinara",
+      "Dvesta dinara",
+      "Dve hiljade dinara"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Konobar: *To je hiljadu dvesta dinara.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How does Alberto pay?",
-     "optionsLang": "en",
+     "question": "*Kako Alberto plaća?*",
+     "optionsLang": "sr",
      "options": [
-      "Una pays",
-      "By card",
-      "In cash"
+      "Ne plaća",
+      "Odvojeno",
+      "Karticom"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Alberto: *Može kartica?*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "konobar",
-     "line": "Zajedno ili odvojeno?",
-     "translation": "Together or separately?",
-     "options": [
-      "Može kartica.",
-      "Zajedno, ja častim.",
-      "Račun, molim."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Together, it's on me.",
+     "accepted": [
+      "Zajedno, ja častim."
      ],
-     "correct": 1
+     "distractors": [
+      "čekam",
+      "nastavnica"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Hvala, Alberto!",
-     "translation": "Thanks, Alberto!",
-     "options": [
-      "Ja sam Alberto, novi komšija.",
-      "Ja častim.",
-      "Nema na čemu!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Nema na čemu!",
+     "translation": "You're welcome.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -335,16 +331,8 @@
        "card"
       ],
       [
-       "kusur",
-       "change"
-      ],
-      [
-       "odvojeno",
-       "separately"
-      ],
-      [
-       "gotovina",
-       "cash"
+       "sledeći put",
+       "next time"
       ]
      ]
     }
@@ -389,7 +377,7 @@
      "options": [
       "Plaćamo odvojeno.",
       "Konobar, račun, molim!",
-      "Račun je ovde?"
+      "Ja častim!"
      ]
     },
     {
@@ -428,8 +416,8 @@
       "Is the bill here?"
      ],
      "distractors": [
-      "buying",
-      "work"
+      "sorry",
+      "by"
      ]
     },
     {
@@ -514,9 +502,9 @@
      "translation": "I'm paying by card.",
      "answer": "pick",
      "options": [
+      "Plaćam karticom.",
       "Imaš keš?",
-      "Ana plaća kafu, a ja pivo.",
-      "Plaćam karticom."
+      "Kartica ne radi?"
      ]
     },
     {
@@ -553,8 +541,8 @@
       "Cash only, sorry."
      ],
      "distractors": [
-      "tip",
-      "dinars"
+      "am",
+      "keep"
      ]
     },
     {
@@ -638,8 +626,8 @@
      "answer": "pick",
      "options": [
       "Zajedno, hvala.",
-      "Gde je moj kusur?",
-      "Gotovina ili kartica?"
+      "Napojnica je za Anu.",
+      "Karticom ili gotovinom?"
      ]
     },
     {
@@ -676,8 +664,8 @@
       "Ana is paying for the coffee, and I'm paying for the beer."
      ],
      "distractors": [
-      "hundred",
-      "next"
+      "in",
+      "can"
      ]
     },
     {
@@ -760,9 +748,9 @@
      "translation": "Today it's your treat.",
      "answer": "pick",
      "options": [
-      "Gde je moj kusur?",
+      "Zajedno, hvala.",
       "Danas ti častiš.",
-      "Račun, molim. Možemo li da platimo karticom?"
+      "Ana plaća kafu, a ja pivo."
      ]
     },
     {
@@ -793,12 +781,12 @@
      "id": "e6",
      "reviewed": true,
      "type": "choice",
-     "question": "In Serbia, who usually pays?",
-     "optionsLang": "en",
+     "question": "You want to pay for everyone. You say:",
+     "optionsLang": "sr",
      "options": [
-      "Whoever invited",
-      "The youngest",
-      "Everyone separately"
+      "Ja častim!",
+      "Račun, molim.",
+      "Odvojeno, molim."
      ],
      "correct": 0
     },
@@ -812,8 +800,8 @@
       "It's your treat? Thanks!"
      ],
      "distractors": [
-      "beers",
-      "tip"
+      "is",
+      "how"
      ]
     },
     {
@@ -898,9 +886,9 @@
      "translation": "This is the tip.",
      "answer": "pick",
      "options": [
-      "Izvolite kusur.",
-      "Ovo je za Vas.",
-      "Ovo je bakšiš."
+      "Ovo je bakšiš.",
+      "Ko plaća?",
+      "Račun je ovde?"
      ]
     },
     {
@@ -917,14 +905,14 @@
      "id": "e5",
      "reviewed": true,
      "type": "choice",
-     "question": "How much do people usually tip in a café?",
-     "optionsLang": "en",
+     "question": "You want to leave a tip. You say:",
+     "optionsLang": "sr",
      "options": [
-      "They round up, about 10%",
-      "Exactly a quarter of the bill",
-      "Nothing, it's rude"
+      "Može kartica?",
+      "Zadržite kusur.",
+      "Zajedno ili odvojeno?"
      ],
-     "correct": 0
+     "correct": 1
     },
     {
      "id": "e6",
@@ -936,8 +924,8 @@
       "The tip is for her."
      ],
      "distractors": [
-      "here's",
-      "your"
+      "thanks",
+      "waiter"
      ]
     },
     {
@@ -1033,9 +1021,9 @@
      "translation": "The bill is expensive!",
      "answer": "pick",
      "options": [
-      "Ti častiš? Hvala!",
+      "Izvolite kusur.",
       "Račun je skup!",
-      "Častim pivo!"
+      "Hvala, sledeći put ja častim."
      ]
     },
     {
@@ -1058,8 +1046,8 @@
       "Next time it's your treat!"
      ],
      "distractors": [
-      "beer",
-      "can"
+      "on",
+      "who's"
      ]
     },
     {
@@ -1179,16 +1167,12 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Ko plaća danas?",
-     "translation": "Who's paying today?",
-     "options": [
-      "Ja častim!",
-      "Napojnica je za nju.",
-      "Ti plaćaš."
-     ],
-     "correct": 0
+     "type": "type",
+     "direction": "to-sr",
+     "prompt": "My treat!",
+     "accepted": [
+      "Ja častim!"
+     ]
     },
     {
      "id": "e3",
@@ -1241,9 +1225,9 @@
      "translation": "Cash or card?",
      "answer": "pick",
      "options": [
-      "Zadržite kusur.",
       "Gotovina ili kartica?",
-      "Bakšiš? Sto dinara."
+      "Ja častim!",
+      "Napojnica je za nju."
      ]
     },
     {
@@ -1252,6 +1236,36 @@
      "type": "listen",
      "text": "Bakšiš? Sto dinara.",
      "translation": "The tip? A hundred dinars.",
+     "answer": "type"
+    },
+    {
+     "id": "e9",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Napojnica je za Anu.",
+     "translation": "The tip is for Ana.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Danas ti plaćaš.",
+     "accepted": [
+      "Today you're paying."
+     ],
+     "distractors": [
+      "ana",
+      "bill"
+     ]
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Kako plaćamo?",
+     "translation": "How are we paying?",
      "answer": "type"
     }
    ]

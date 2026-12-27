@@ -307,55 +307,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Who is coming to the barbecue?",
-     "optionsLang": "en",
+     "question": "*Ko dolazi na roštilj?*",
+     "optionsLang": "sr",
      "options": [
-      "Marko and Ana",
-      "Nobody, it's raining",
-      "Vesna and Stefan"
+      "Vesna i Stefan",
+      "Marko i Ana",
+      "Niko"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Marko: *Važi, dolazimo. Šta da donesem?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why can't Stefan come?",
-     "optionsLang": "en",
+     "question": "*Zašto Stefan ne može da dođe?*",
+     "optionsLang": "sr",
      "options": [
-      "He already has plans",
-      "He's working all day",
-      "He's ill in bed"
+      "Već ima planove",
+      "Radi ceo dan",
+      "Bolestan je"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Stefan: *Baš mi je žao, ne mogu. Već imam planove.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "you",
-     "line": "Hoćeš da dođeš u subotu?",
+     "type": "listen",
+     "text": "Hoćeš da dođeš u subotu?",
      "translation": "Do you want to come on Saturday?",
-     "options": [
-      "Dođeš.",
-      "Rado je!",
-      "Rado!"
-     ],
-     "correct": 2
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Ne mogu, žao mi je.",
-     "translation": "I can't, I'm sorry.",
-     "options": [
-      "Nema veze, drugi put!",
-      "Nema veze, drugi put je.",
-      "Žao je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Never mind, another time!",
+     "accepted": [
+      "Nema veze, drugi put!"
      ],
-     "correct": 0
+     "distractors": [
+      "linija",
+      "jakna"
+     ]
     },
     {
      "id": "e6",
@@ -436,8 +432,8 @@
      "translation": "Do you want to come to the barbecue?",
      "answer": "pick",
      "options": [
-      "Hoćeš da dođeš?",
-      "Ajde, biće super!",
+      "Hvala na pozivu!",
+      "Hoćeš da dođeš na večeru?",
       "Hoćete da dođete na roštilj?"
      ]
     },
@@ -476,8 +472,8 @@
       "Do you want to come to dinner?"
      ],
      "distractors": [
-      "i'll",
-      "with"
+      "something",
+      "i'd"
      ]
     },
     {
@@ -562,8 +558,8 @@
      "answer": "pick",
      "options": [
       "Super, hvala na pozivu!",
-      "Hoćete da dođete u petak?",
-      "Rado ću doći."
+      "Ne morate ništa, imamo sve.",
+      "Hoćete da dođete u petak?"
      ]
     },
     {
@@ -600,8 +596,8 @@
       "We're coming together!"
      ],
      "distractors": [
-      "later",
-      "time"
+      "with",
+      "bring"
      ]
     },
     {
@@ -685,9 +681,9 @@
      "translation": "I'm really sorry!",
      "answer": "pick",
      "options": [
-      "Hoćeš da dođeš?",
-      "Šta da donesem?",
-      "Baš mi je žao!"
+      "Ana će doneti kolač.",
+      "Baš mi je žao!",
+      "Ćevapi na roštilju su najbolji."
      ]
     },
     {
@@ -724,8 +720,8 @@
       "Thanks, but I can't."
      ],
      "distractors": [
-      "want",
-      "how"
+      "i'd",
+      "need"
      ]
     },
     {
@@ -808,9 +804,9 @@
      "translation": "I can't, I'm going to granny's.",
      "answer": "pick",
      "options": [
-      "Može drugi put?",
-      "Ajde, dođi!",
-      "Ne mogu, idem kod babe."
+      "Važi, dolazim.",
+      "Ne mogu, idem kod babe.",
+      "Hoćeš da dođeš na večeru?"
      ]
     },
     {
@@ -833,8 +829,8 @@
       "I can't, Luka's staying with us."
      ],
      "distractors": [
-      "it'll",
-      "see"
+      "need",
+      "i'd"
      ]
     },
     {
@@ -931,8 +927,8 @@
      "translation": "Next Saturday?",
      "answer": "pick",
      "options": [
-      "Volim ćevape na roštilju.",
       "Hoćeš da dođeš na večeru?",
+      "Sledeći put dolazim sigurno!",
       "Sledeće subote?"
      ]
     },
@@ -956,8 +952,8 @@
       "Let's do it another time."
      ],
      "distractors": [
-      "deal",
-      "cake"
+      "everything",
+      "ana"
      ]
     },
     {
@@ -1054,9 +1050,9 @@
      "translation": "Bring beer, if you want.",
      "answer": "pick",
      "options": [
-      "Rado!",
-      "Donesi pivo, ako hoćeš.",
-      "Doneću salatu."
+      "Ne morate ništa, imamo sve.",
+      "Drugi put, obećavam!",
+      "Donesi pivo, ako hoćeš."
      ]
     },
     {
@@ -1079,8 +1075,8 @@
       "I'll bring a salad."
      ],
      "distractors": [
-      "cake",
-      "deal"
+      "want",
+      "five"
      ]
     },
     {
@@ -1155,9 +1151,9 @@
      "translation": "Do you (two) want to come on Friday?",
      "answer": "pick",
      "options": [
-      "Hoćete da dođete u petak?",
-      "Baš mi je žao!",
-      "Dolazimo u šest!"
+      "Moram da radim.",
+      "Žao mi je, bolestan sam.",
+      "Hoćete da dođete u petak?"
      ]
     },
     {
@@ -1176,9 +1172,9 @@
      "translation": "I'll bring a cake.",
      "answer": "pick",
      "options": [
+      "Dogovoreno!",
       "Doneću kolač.",
-      "Hoćeš da dođeš na večeru?",
-      "Sledeći put dolazim sigurno!"
+      "Ćevapi na roštilju su najbolji."
      ]
     },
     {
@@ -1197,9 +1193,9 @@
      "translation": "You don't need to bring anything, we have everything.",
      "answer": "pick",
      "options": [
-      "Dogovoreno!",
       "Ne morate ništa, imamo sve.",
-      "Doneću kolač."
+      "Izvini, otkazujem. Nije mi dobro.",
+      "Ćevapi na roštilju su najbolji."
      ]
     },
     {
@@ -1226,7 +1222,7 @@
      "translation": "How about next Saturday?",
      "answer": "pick",
      "options": [
-      "Sledeći put dolazim sigurno!",
+      "Dogovoreno!",
       "Može sledeće subote?",
       "Ne mogu, moram da radim."
      ]
@@ -1237,6 +1233,14 @@
      "type": "listen",
      "text": "Sledeće subote sam slobodan.",
      "translation": "Next Saturday I'm free.",
+     "answer": "type"
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Doneću i ja nešto.",
+     "translation": "I'll bring something too.",
      "answer": "type"
     }
    ]
@@ -1284,8 +1288,8 @@
       "Let's have a picnic!"
      ],
      "distractors": [
-      "over",
-      "anything"
+      "salad",
+      "bread"
      ]
     },
     {
@@ -1311,8 +1315,8 @@
       "Do we have charcoal for the barbecue?"
      ],
      "distractors": [
-      "bring",
-      "is"
+      "how",
+      "if"
      ]
     },
     {
@@ -1338,8 +1342,8 @@
       "We have to return the invitation."
      ],
      "distractors": [
-      "do",
-      "how"
+      "let's",
+      "coffee"
      ]
     },
     {
@@ -1494,16 +1498,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Hoćeš da dođeš u Novi Sad za vikend?",
-     "translation": "Do you want to come to Novi Sad for the weekend?",
-     "options": [
-      "Novi Sad je.",
-      "Rado, hvala na pozivu!",
-      "Rado, hvala na poziv!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Gladly, thanks for the invitation!",
+     "accepted": [
+      "Rado, hvala na pozivu!"
      ],
-     "correct": 1
+     "distractors": [
+      "spavao",
+      "dobru"
+     ]
     },
     {
      "id": "e3",
@@ -1557,8 +1561,8 @@
      "answer": "pick",
      "options": [
       "Roštilj je u pet.",
-      "Donesi samo pivo!",
-      "Može drugi put?"
+      "Ajde, dođi!",
+      "Doneću salatu."
      ]
     },
     {
@@ -1577,9 +1581,9 @@
      "translation": "Do you want to come for a coffee?",
      "answer": "pick",
      "options": [
-      "Dogovoreno, vidimo se u subotu.",
+      "Može drugi put?",
       "Hoćeš da dođeš na kafu?",
-      "Moram da radim."
+      "Hoćete da dođete u petak?"
      ]
     },
     {

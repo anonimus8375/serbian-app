@@ -36,6 +36,9 @@ na železničkoj stanici = at the train station
 hiljadu šesto = one thousand six hundred
 za Niš = to Niš
 
+## forms
+putuju ~ putovati = (they) travel
+
 ## english
 bus station = autobuska stanica
 at the bus station = na autobuskoj stanici
@@ -84,12 +87,12 @@ prodavacica: Hiljadu šesto dinara za oboje. = One thousand six hundred dinars f
 una: Alberto, vidi, autobus kasni pola sata! = Alberto, look, the bus is half an hour late!
 you: Onda imamo vremena za kafu. = Then we have time for a coffee.
 
-qe: Where are they going? -> Novi Sad | Niš | Zlatibor
-qe: Which platform? -> Three | Ten | One
-say prodavacica: U jednom pravcu ili povratne? = One way or return? -> Povratne, molim. | Povratna, molim. | Povratne je.
-say una: Sa kog perona? = From which platform? -> Sa trećeg. | Sa treći. | Peron je.
+qs: Kuda putuju? -> U Novi Sad | U Beograd | Na more @1
+qs: Sa kog perona polazi autobus? -> Sa trećeg | Sa desetog | Sa prvog @4
+fill: ___, molim. = Return tickets, please. -> Povratne | Povratna
+fill: Sa ___. = From the third one. -> trećeg | treći
 q: “It's half an hour late”: -> Kasni pola sata. | Kasni pola sat. | Kasno pola sata.
-match: polazak = departure; dolazak = arrival; peron = platform; sedište = seat; prtljag = luggage
+match: polazak = departure; dolazak = arrival; peron = platform; sedište = seat
 
 ## lesson Buying tickets [parts]
 s tiles: Jednu kartu za Novi Sad, molim. = One ticket to Novi Sad, please.
@@ -181,7 +184,7 @@ roleplay: Your turn: at the ticket office
 + Sa trećeg, hvala. -> end
 - Sa treći. :: *Sa trećeg (perona)*.
 
-say marko: Kako ste putovali? = How did you travel? -> Autobusom, direktno. | Autobus, direktno. | Stigli smo na stanicu!
+fill: ___, direktno. = By bus, direct. -> Autobusom | Autobus
 s type: Kada polazi poslednji autobus? = When does the last bus leave?
 s tiles: Kupio sam povratnu kartu. = I bought a return ticket.
 s listen: Polazak za deset minuta! = Departure in ten minutes!

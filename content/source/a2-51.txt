@@ -53,6 +53,10 @@ puno cveća = full of flowers, lots of flowers
 veliku = big (feminine, as object)
 krave = cow (after bojati se, od…)
 
+## forms
+kasnio ~ kasniti = was late (man)
+ostanu ~ ostati = (that they) stay
+
 ## english
 welcome (to a man) = dobro došao
 finally = konačno
@@ -108,10 +112,10 @@ duda: Prvo rakija. Šljivovica, od naših šljiva. Samo jednu čašicu! = First,
 you: Samo jednu, baba. Živeli! = Just one, granny. Cheers!
 duda: Živeli, deco! = Cheers, kids!
 
-qe: Why are they late? -> A flat tyre | They got lost | The bus was late
-qe: What is the rakija made from? -> Granny's plums | Grapes from Italy | Granny's apples
-say duda: Dobro došao, sine! = Welcome, son! -> Hvala, baba! Izvinite što kasnimo. | Hvala, sine! | Došao sam.
-say duda: Samo jednu čašicu! = Just one small glass! -> Samo jednu, baba. Živeli! | Samo jednu, baba je. | Samo jednom.
+qs: Zašto kasne? -> Pukla im je guma | Izgubili su se | Autobus je kasnio @2
+qs: Kako se zove babina rakija? -> Šljivovica | Sarma | Ajvar @7
+s listen: Hvala, baba! Izvinite što kasnimo. = Thank you, Grandma! Sorry we're late.
+s tiles: Samo jednu, baba. Živeli! = Just one, granny. Cheers!
 q: “Everything is homemade”: -> Sve je domaće. | Sve je domaći. | Svi su domaće.
 match: bašta = garden; dvorište = yard; konačno = finally, at last; spremno = ready; spremila = prepared (woman)
 
@@ -193,7 +197,7 @@ roleplay: Your turn: a weekend at granny Duda's
 + Samo malo, odlično je! -> end
 - Uzmi ti. :: Answer *Hvala, stvarno više ne mogu*.
 
-say una: Kako ti se sviđa selo? = How do you like the village? -> Predivno je, mirno! | Predivan je, mirno! | Tamo, levo.
+fill: ___ je, mirno! = It's wonderful, peaceful! -> Predivno | Predivan
 s type: Navratite opet, deco! = Come again, kids!
 s tiles: Kokoške su u bašti! = The hens are in the garden!
 s listen: Hvala na svemu, baba. Navratićemo opet. = Thanks for everything, granny. We'll come again.
@@ -303,8 +307,8 @@ duda: Sine… Navratite opet, i javite se kad stignete! = Son… Come again, and
 una: Hoćemo, obećavamo. Volimo te, baba! = We will, we promise. We love you, granny!
 duda: I ja vas, deco. Srećan put! = And I love you, kids. Have a good trip!
 
-qe: Why can't they stay another night? -> They work tomorrow | The car is broken | It's raining
-qe: What does granny give them? -> Preserves and rakija for Nenad | Money for the trip and a cake | A cake for Lidija and wine for Tara
-qe: What does granny ask them to do? -> Call when they arrive | Come again next week | Bring Lidija next time
-say duda: Ostanite još jednu noć! = Stay one more night! -> Ne možemo, baba, sutra radimo. | Ne možete, baba. | I ja vas, deco. Srećan put!
-say duda: Navratite opet! = Come again! -> Hoćemo, obećavamo! | Hoćete, obećavamo! | Treba, treba! U gradu ništa nije domaće.
+qs: Zašto ne mogu da ostanu još jednu noć? -> Sutra rade | Auto ne radi | Pada kiša @2
+qs: Šta je za Nenada? -> Flaša rakije | Torta | Pare @5
+qs: Šta treba da urade kad stignu? -> Da se jave | Da spavaju | Da jedu @9
+s tiles: Ne možemo, baba, sutra radimo. = We can't, granny. We work tomorrow.
+fill: ___, obećavamo! = We will, we promise! -> Hoćemo | Hoćete

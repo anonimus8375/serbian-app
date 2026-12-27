@@ -35,6 +35,7 @@ const lines = (o: Record<string, unknown>) => `{\n${Object.entries(o).map(([k, v
 export function compileAll(): { units: number; words: number } {
   const characters = JSON.parse(readFileSync(join(ROOT, 'content', 'characters.json'), 'utf8')) as { id: string; name: string; role?: boolean }[];
   const speakers = new Set(characters.map((c) => c.id));
+  const names = Object.fromEntries(characters.map((c) => [c.id, c.name]));
   const files = readdirSync(SOURCE).filter((f) => f.endsWith('.txt')).sort();
   const earlierWords: string[] = [];
   const vocab: VocabEntry[] = [];
@@ -46,7 +47,7 @@ export function compileAll(): { units: number; words: number } {
     const text = readFileSync(join(SOURCE, f), 'utf8').replace(/^\uFEFF/, '');
     let compiled;
     try {
-      compiled = compileUnit(text, { earlierWords: [...earlierWords], speakers });
+      compiled = compileUnit(text, { earlierWords: [...earlierWords], speakers, names });
     } catch (e) {
       if (e instanceof SourceError) throw new SourceError(`content/source/${f}: ${e.message}`);
       throw e;

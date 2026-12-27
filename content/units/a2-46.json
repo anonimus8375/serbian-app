@@ -400,55 +400,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "When is the deadline?",
-     "optionsLang": "en",
+     "question": "*Kad je rok?*",
+     "optionsLang": "sr",
      "options": [
-      "On Friday",
-      "Next week",
-      "Today"
+      "Sledeće nedelje",
+      "Danas",
+      "U petak"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Ne baš. Imam sastanak u deset, a rok je u petak.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Why is Stefan changing jobs?",
-     "optionsLang": "en",
+     "question": "*Šta kaže Stefan? Zašto menja posao?*",
+     "optionsLang": "sr",
      "options": [
-      "He doesn't like Alberto",
-      "Better pay and no overtime",
-      "He's moving to Italy"
+      "Šefica je na godišnjem",
+      "Plata je bolja",
+      "Alberto mu smeta"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Stefan: *U firmu u centru. Bolja plata i ne radim prekovremeno!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Imaš li vremena?",
-     "translation": "Do you have time?",
-     "options": [
-      "Ne baš, imam sastanak.",
-      "Ne baš, imaš sastanak.",
-      "Drugi, jeftiniji je."
+     "type": "fill",
+     "text": "Ne baš, ___ sastanak.",
+     "translation": "Not really, I have a meeting.",
+     "accepted": [
+      "imam"
      ],
-     "correct": 0
+     "options": [
+      "imaš",
+      "imam"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Menjam posao!",
-     "translation": "I'm changing jobs!",
-     "options": [
-      "Ozbiljno? Bravo!",
-      "Ozbiljno? Menjam.",
-      "Posao je."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Ozbiljno? Bravo!",
+     "translation": "Seriously? Well done!",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -529,9 +525,9 @@
      "translation": "The colleagues are in the office.",
      "answer": "pick",
      "options": [
-      "Kolege su u kancelariji.",
-      "Šefica je na godišnjem.",
-      "Sastanak je bio dosadan."
+      "Posle posla idem u teretanu.",
+      "Plata je mala, posao je velik.",
+      "Kolege su u kancelariji."
      ]
     },
     {
@@ -554,8 +550,8 @@
       "She's the new colleague."
      ],
      "distractors": [
-      "on",
-      "day"
+      "it",
+      "calling"
      ]
     },
     {
@@ -653,9 +649,9 @@
      "translation": "Stefan is on sick leave.",
      "answer": "pick",
      "options": [
-      "Laptop mi je spor.",
+      "Zadovoljan sam!",
       "Stefan je na bolovanju.",
-      "Posle sastanka idemo na ručak."
+      "Ovo je moj poslednji dan."
      ]
     },
     {
@@ -678,8 +674,8 @@
       "I'm going on annual leave in July."
      ],
      "distractors": [
-      "is",
-      "fridays"
+      "less",
+      "done"
      ]
     },
     {
@@ -777,9 +773,9 @@
      "translation": "I can't, I'm in a meeting.",
      "answer": "pick",
      "options": [
-      "Ona je nova koleginica.",
-      "Imam puno posla.",
-      "Ne mogu, na sastanku sam."
+      "Ručak je skoro gotov.",
+      "Ne mogu, na sastanku sam.",
+      "Rok je u petak."
      ]
     },
     {
@@ -802,8 +798,8 @@
       "The client is happy."
      ],
      "distractors": [
-      "since",
-      "working"
+      "colleague",
+      "fridays"
      ]
     },
     {
@@ -900,9 +896,9 @@
      "translation": "I'm working overtime this week.",
      "answer": "pick",
      "options": [
-      "Klijent je zadovoljan.",
-      "Radim prekovremeno ove nedelje.",
-      "Kada se vraća šefica?"
+      "Kod kuće radim više.",
+      "Laptop je na stolu u kancelariji.",
+      "Radim prekovremeno ove nedelje."
      ]
     },
     {
@@ -925,8 +921,8 @@
       "The project is almost done."
      ],
      "distractors": [
-      "when",
-      "day"
+      "have",
+      "desk"
      ]
     },
     {
@@ -1024,9 +1020,9 @@
      "translation": "I have a meeting with a client.",
      "answer": "pick",
      "options": [
-      "Jesi li zadovoljan?",
-      "Imam sastanak sa klijentom.",
-      "Ovo je moj poslednji dan."
+      "Kada Vam odgovara sastanak?",
+      "Kod kuće radim više.",
+      "Imam sastanak sa klijentom."
      ]
     },
     {
@@ -1049,8 +1045,8 @@
       "At home I work more."
      ],
      "distractors": [
-      "when",
-      "jobs"
+      "was",
+      "with"
      ]
     },
     {
@@ -1147,9 +1143,9 @@
      "translation": "Payday is on Friday!",
      "answer": "pick",
      "options": [
-      "Imam sastanak sa klijentom.",
       "Plata je u petak!",
-      "U kancelariji."
+      "Kada se vraća šef?",
+      "Danas radim od kuće."
      ]
     },
     {
@@ -1172,8 +1168,8 @@
       "Stefan is changing jobs."
      ],
      "distractors": [
-      "a",
-      "works"
+      "already",
+      "home"
      ]
     },
     {
@@ -1248,9 +1244,9 @@
      "translation": "When is the boss coming back?",
      "answer": "pick",
      "options": [
-      "Kada se vraća šef?",
-      "Internet je spor danas.",
-      "Kada se vraća šefica?"
+      "Srećno, Stefane!",
+      "Na godišnjem je.",
+      "Kada se vraća šef?"
      ]
     },
     {
@@ -1269,9 +1265,9 @@
      "translation": "I have news!",
      "answer": "pick",
      "options": [
+      "Radim od kuće.",
       "Imam novost!",
-      "Šef je bio na bolovanju nedelju dana.",
-      "Danas radim od kuće."
+      "Una radi u kancelariji, a ja kod kuće."
      ]
     },
     {
@@ -1290,9 +1286,9 @@
      "translation": "I was in a meeting with a client.",
      "answer": "pick",
      "options": [
-      "Rok je sutra, a nisam završio!",
-      "Kada se vraća šefica?",
-      "Bio sam na sastanku sa klijentom."
+      "Nedostajaćeš mi, kolega.",
+      "Bio sam na sastanku sa klijentom.",
+      "Radim prekovremeno ove nedelje."
      ]
     },
     {
@@ -1311,9 +1307,9 @@
      "translation": "I'm satisfied!",
      "answer": "pick",
      "options": [
-      "Srećno sutra!",
-      "Zadovoljan sam!",
-      "Posle posla idem u teretanu."
+      "Kada se vraća šefica?",
+      "Ručak je skoro gotov.",
+      "Zadovoljan sam!"
      ]
     },
     {
@@ -1332,9 +1328,9 @@
      "translation": "Lunch is almost ready.",
      "answer": "pick",
      "options": [
+      "Klijenti su zadovoljni.",
       "Ručak je skoro gotov.",
-      "Radim u firmi od prošle godine.",
-      "Laptop je na stolu u kancelariji."
+      "Nova šefica je fina."
      ]
     },
     {
@@ -1361,9 +1357,9 @@
      "translation": "I start on Monday.",
      "answer": "pick",
      "options": [
-      "Šef je na sastanku.",
-      "Je l' gotov projekat? Skoro.",
-      "Počinjem u ponedeljak."
+      "Počinjem u ponedeljak.",
+      "Kako je u novoj firmi?",
+      "Rok je u petak."
      ]
     },
     {
@@ -1382,9 +1378,9 @@
      "translation": "The new boss is nice.",
      "answer": "pick",
      "options": [
-      "Bio sam na sastanku sa klijentom.",
-      "Nova šefica je fina.",
-      "Danas radim od kuće."
+      "Šefica je zadovoljna, klijenti su zadovoljni.",
+      "Radim u firmi od prošle godine.",
+      "Nova šefica je fina."
      ]
     },
     {
@@ -1403,9 +1399,9 @@
      "translation": "I'm changing flats, not jobs!",
      "answer": "pick",
      "options": [
-      "Kada Vam odgovara sastanak?",
-      "Imam puno posla.",
-      "Menjam stan, ne posao!"
+      "Menjam stan, ne posao!",
+      "Radimo zajedno u firmi.",
+      "Klijenti čekaju."
      ]
     },
     {
@@ -1424,9 +1420,9 @@
      "translation": "Stefan works at the new company.",
      "answer": "pick",
      "options": [
-      "Imam novost!",
+      "Moj laptop je spor.",
       "Stefan radi u novoj firmi.",
-      "Mama je zadovoljna."
+      "Šefica je zadovoljna, klijenti su zadovoljni."
      ]
     },
     {
@@ -1445,9 +1441,9 @@
      "translation": "I start tomorrow at the new company.",
      "answer": "pick",
      "options": [
-      "Počinjem u ponedeljak.",
-      "Počinjem sutra u novoj firmi.",
-      "Kada se vraća šefica?"
+      "Šefica je dobra.",
+      "Radim od kuće.",
+      "Počinjem sutra u novoj firmi."
      ]
     },
     {
@@ -1474,8 +1470,8 @@
      "translation": "The boss is happy, the clients are happy.",
      "answer": "pick",
      "options": [
-      "Radim od kuće.",
-      "Una je zadovoljna.",
+      "Klijenti su zadovoljni.",
+      "Imam sastanak sa klijentom.",
       "Šefica je zadovoljna, klijenti su zadovoljni."
      ]
     },
@@ -1495,9 +1491,9 @@
      "translation": "I'm having lunch with a client.",
      "answer": "pick",
      "options": [
-      "Rok je u petak.",
       "Ručam sa klijentom.",
-      "Kolege su u kancelariji."
+      "Ovo je moj poslednji dan.",
+      "Ne mogu, na sastanku sam."
      ]
     },
     {
@@ -1516,9 +1512,9 @@
      "translation": "The internet is slow today.",
      "answer": "pick",
      "options": [
-      "Počinjem sutra u novoj firmi.",
       "Internet je spor danas.",
-      "Je l' gotov projekat? Skoro."
+      "Srećno, Stefane!",
+      "Zadovoljan sam!"
      ]
     },
     {
@@ -1537,9 +1533,9 @@
      "translation": "Mum is happy.",
      "answer": "pick",
      "options": [
-      "Stefan je na bolovanju.",
-      "Posle posla sam umoran.",
-      "Mama je zadovoljna."
+      "Bolja plata, manje posla.",
+      "Mama je zadovoljna.",
+      "Kod kuće radim više."
      ]
     },
     {
@@ -1550,10 +1546,18 @@
      "translation": "Una is happy.",
      "answer": "pick",
      "options": [
-      "Na sastanku sam.",
-      "U kancelariji.",
-      "Una je zadovoljna."
+      "Una je zadovoljna.",
+      "Stefan radi u novoj firmi.",
+      "Laptop je na stolu u kancelariji."
      ]
+    },
+    {
+     "id": "e9",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Danas mi je poslednji dan.",
+     "translation": "Today is my last day.",
+     "answer": "type"
     }
    ]
   },
@@ -1600,8 +1604,8 @@
       "Send me that file."
      ],
      "distractors": [
-      "colleague",
-      "she's"
+      "have",
+      "coming"
      ]
     },
     {
@@ -1627,8 +1631,8 @@
       "I have to print this."
      ],
      "distractors": [
-      "sick",
-      "fridays"
+      "lots",
+      "working"
      ]
     },
     {
@@ -1654,8 +1658,8 @@
       "Call the technician, the internet isn't working."
      ],
      "distractors": [
-      "project",
-      "finished"
+      "jobs",
+      "my"
      ]
     },
     {
@@ -1759,8 +1763,8 @@
       "This week I'm working the second shift."
      ],
      "distractors": [
-      "jobs",
-      "gym"
+      "works",
+      "to"
      ]
     },
     {
@@ -1786,8 +1790,8 @@
       "The boss is absent today."
      ],
      "distractors": [
-      "back",
-      "for"
+      "you",
+      "shall"
      ]
     },
     {
@@ -1813,8 +1817,8 @@
       "My boss is a workaholic."
      ],
      "distractors": [
-      "calling",
-      "laptop"
+      "july",
+      "tomorrow"
      ]
     },
     {
@@ -1996,16 +2000,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Kako je na poslu?",
-     "translation": "How's work?",
-     "options": [
-      "Posao je.",
-      "Puno posao, ali dobro.",
-      "Puno posla, ali dobro."
+     "type": "fill",
+     "text": "Puno ___, ali dobro.",
+     "translation": "Lots of work, but good.",
+     "accepted": [
+      "posla"
      ],
-     "correct": 2
+     "options": [
+      "posla",
+      "posao"
+     ]
     },
     {
      "id": "e3",
@@ -2058,9 +2062,9 @@
      "translation": "I don't work overtime.",
      "answer": "pick",
      "options": [
-      "Ana je jako fina.",
       "Ne radim prekovremeno.",
-      "Menjam stan, ne posao!"
+      "Srećno, Stefane!",
+      "Danas radim od kuće."
      ]
     },
     {
@@ -2079,8 +2083,8 @@
      "translation": "The laptop is on the desk in the office.",
      "answer": "pick",
      "options": [
-      "Stefan menja posao.",
-      "Menjam stan, ne posao!",
+      "Una radi u kancelariji, a ja kod kuće.",
+      "Rok je u petak.",
       "Laptop je na stolu u kancelariji."
      ]
     },
@@ -2175,68 +2179,65 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "Why is Stefan changing jobs?",
-    "optionsLang": "en",
+    "question": "*Šta Stefan neće raditi u novoj firmi?*",
+    "optionsLang": "sr",
     "options": [
-     "Better pay, no overtime",
-     "He's moving abroad with Ana",
-     "He was fired last week"
+     "Sa kolegama",
+     "Od kuće",
+     "Prekovremeno"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Stefan: *Malo. Ali plata je bolja i ne radim prekovremeno.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What's the new boss like?",
-    "optionsLang": "en",
+    "question": "*Kakva je nova šefica?*",
+    "optionsLang": "sr",
     "options": [
-     "Always angry",
-     "Old and very strict",
-     "Young and very nice"
+     "Stara i dosadna",
+     "Mlada i fina",
+     "Uvek ljuta"
     ],
-    "correct": 2
+    "correct": 1,
+    "note": "Stefan: *Šefica je mlada i, kažu, jako fina.*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "Who pays for the drinks?",
-    "optionsLang": "en",
+    "question": "*Ko časti?*",
+    "optionsLang": "sr",
     "options": [
      "Alberto",
-     "Stefan",
-     "The boss"
+     "Šefica",
+     "Stefan"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Alberto: *Idemo na piće, ja častim.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "stefan",
-    "line": "Danas mi je poslednji dan.",
-    "translation": "Today is my last day.",
-    "options": [
-     "Već? Nedostajaćeš mi!",
-     "Ona je na godišnjem, ali nemoj da kažeš!",
-     "Već? Nedostajem ti!"
-    ],
-    "correct": 0
+    "type": "listen",
+    "text": "Već? Nedostajaćeš mi!",
+    "translation": "Already? I'll miss you!",
+    "answer": "type"
    },
    {
     "id": "e6",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "stefan",
-    "line": "Hvala na svemu, kolega!",
-    "translation": "Thanks for everything, colleague!",
-    "options": [
-     "I tebi! Javi se!",
-     "Bolja od naše?",
-     "I tebi je!"
+    "type": "tiles",
+    "direction": "to-sr",
+    "prompt": "Thank you too! Keep in touch!",
+    "accepted": [
+     "I tebi! Javi se!"
     ],
-    "correct": 0
+    "distractors": [
+     "ova",
+     "rukom"
+    ]
    }
   ]
  }

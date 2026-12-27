@@ -599,68 +599,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Lidija want to see?",
-     "optionsLang": "en",
+     "question": "*Šta zanima Lidiju?*",
+     "optionsLang": "sr",
      "options": [
-      "The sports news",
-      "The forecast",
-      "A film"
+      "Sport",
+      "Prognoza",
+      "Film"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Lidija: *Mene zanima samo prognoza.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "According to the minister, what's falling?",
-     "optionsLang": "en",
+     "question": "*Šta pada, prema rečima ministra?*",
+     "optionsLang": "sr",
      "options": [
-      "Snow",
-      "Salaries",
-      "Inflation"
+      "Plate",
+      "Inflacija",
+      "Sneg"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Novinarka: *\"Prema rečima ministra, inflacija pada, a plate rastu.\"*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Why is Una in the news?",
-     "optionsLang": "en",
+     "question": "*Šta neko radi svake noći?*",
+     "optionsLang": "sr",
      "options": [
-      "She sings in the shower",
-      "She's on strike with her colleagues",
-      "She has won a singing prize"
+      "Peva pod tušem",
+      "Svira gitaru",
+      "Viče na terasi"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Novinarka: *\"I na kraju: čudan slučaj u centru Beograda. Prema rečima svedoka, neko svake noći peva pod tušem.\"*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Ministar opet laže!",
-     "translation": "The minister's lying again!",
-     "options": [
-      "Nenade, on te ne čuje.",
-      "Bio jednom jedan car…",
-      "Nenade, on ti ne čuje."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Nenad, he can't hear you.",
+     "accepted": [
+      "Nenade, on te ne čuje."
      ],
-     "correct": 0
+     "distractors": [
+      "pažnji",
+      "pričaju"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Čula sam da se sele!",
-     "translation": "I've heard they're moving!",
-     "options": [
-      "Kad je to čula, nasmejala se.",
-      "Prema rečima koja komšinica?",
-      "Prema rečima koje komšinice?"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Prema rečima koje komšinice?",
+     "translation": "According to which neighbour?",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -749,8 +746,8 @@
      "answer": "pick",
      "options": [
       "Svi naslovi su isti danas.",
-      "Gledamo uživo, sve se vidi.",
-      "Novinarka traži intervju sa Unom!"
+      "Izbori su u nedelju.",
+      "Vlada ima nov plan."
      ]
     },
     {
@@ -773,8 +770,8 @@
       "The journalist asked, and the minister didn't answer."
      ],
      "distractors": [
-      "decided",
-      "read"
+      "it's",
+      "wet"
      ]
     },
     {
@@ -881,9 +878,9 @@
      "translation": "Two parties, and the same story.",
      "answer": "pick",
      "options": [
+      "Na jugu su poplave, povređenih nema.",
       "Dve stranke, a ista priča.",
-      "Pitali su ministra o cenama.",
-      "Svi naslovi su isti danas."
+      "Na izborima je glasalo pola građana."
      ]
     },
     {
@@ -906,8 +903,8 @@
       "The citizens are waiting for the government's answer."
      ],
      "distractors": [
-      "works",
-      "travels"
+      "holiday",
+      "three"
      ]
     },
     {
@@ -1014,9 +1011,9 @@
      "translation": "Prices rise faster than salaries.",
      "answer": "pick",
      "options": [
-      "Cene rastu brže od plata.",
       "Ta stranka nema plan.",
-      "Pitali su ministra o cenama."
+      "Cene rastu brže od plata.",
+      "Na jugu su poplave, povređenih nema."
      ]
     },
     {
@@ -1039,8 +1036,8 @@
       "The figures are good, and the wallet's empty."
      ],
      "distractors": [
-      "last",
-      "step's"
+      "rain",
+      "court"
      ]
     },
     {
@@ -1147,8 +1144,8 @@
      "translation": "The judge asked: \"Why ajvar?\"",
      "answer": "pick",
      "options": [
-      "Svedok kaže da ga je video.",
       "Sudija je pitao: \"Zašto baš ajvar?\"",
+      "Gledamo uživo, sve se vidi.",
       "Lažne vesti idu brže od pravih."
      ]
     },
@@ -1172,8 +1169,8 @@
       "As was announced, the court has decided: one year without ajvar."
      ],
      "distractors": [
-      "last",
-      "floor"
+      "everybody's",
+      "grandad"
      ]
     },
     {
@@ -1281,9 +1278,9 @@
      "translation": "The roadworks have been going on for a year.",
      "answer": "pick",
      "options": [
-      "Vozači autobusa su u štrajku.",
+      "Pitali su ministra o cenama.",
       "Radovi na putu traju već godinu dana.",
-      "Filmovi danas traju tri sata!"
+      "To su lažne vesti."
      ]
     },
     {
@@ -1306,8 +1303,8 @@
       "Snow is expected in the mountains."
      ],
      "distractors": [
-      "road's",
-      "nobody"
+      "same",
+      "saw"
      ]
     },
     {
@@ -1413,9 +1410,9 @@
      "translation": "Nothing new: rain, politics and sport.",
      "answer": "pick",
      "options": [
-      "Grad ima dva miliona građana.",
+      "Naslovi nisu uvek tačni.",
       "Ništa novo: kiša, politika i sport.",
-      "Jesi li čuo za poplave?"
+      "Jesi li čuo za štrajk?"
      ]
     },
     {
@@ -1438,8 +1435,8 @@
       "We're watching live, you can see everything."
      ],
      "distractors": [
-      "as",
-      "about"
+      "on",
+      "as"
      ]
     },
     {
@@ -1522,9 +1519,9 @@
      "translation": "The teachers are on strike.",
      "answer": "pick",
      "options": [
-      "Učitelji su u štrajku.",
-      "Danas je na sudu.",
-      "U kupatilu je poplava!"
+      "Radovi počinju u ponedeljak.",
+      "Vlada ima nov plan.",
+      "Učitelji su u štrajku."
      ]
     },
     {
@@ -1543,9 +1540,9 @@
      "translation": "The citizens are angry because of the flood.",
      "answer": "pick",
      "options": [
-      "Pitali su ministra o cenama.",
+      "Lažne vesti idu brže od pravih.",
       "Građani su ljuti zbog poplave.",
-      "Predsednik nije na vestima samo kad spava."
+      "Čitam samo naslove."
      ]
     },
     {
@@ -1564,9 +1561,9 @@
      "translation": "Ana wanted to be a journalist.",
      "answer": "pick",
      "options": [
-      "Ana je htela da bude novinarka.",
-      "Zanimljiv intervju, pročitaj ga.",
-      "Novinar pita, a svi ćute."
+      "Vozači su u štrajku.",
+      "Radovi počinju u ponedeljak.",
+      "Ana je htela da bude novinarka."
      ]
     },
     {
@@ -1585,9 +1582,9 @@
      "translation": "The data aren't correct.",
      "answer": "pick",
      "options": [
-      "Izbori su u nedelju.",
-      "Jesi li čuo za poplave?",
-      "Podaci nisu tačni."
+      "Čitam samo naslove.",
+      "Podaci nisu tačni.",
+      "Do petog sprata ima sto stepenica."
      ]
     },
     {
@@ -1606,8 +1603,8 @@
      "translation": "Luckily, nobody's injured.",
      "answer": "pick",
      "options": [
-      "U kupatilu je poplava!",
-      "Jesi li čuo za poplave?",
+      "Filmovi danas traju tri sata!",
+      "Dve stranke, a ista priča.",
       "Srećom, nema povređenih."
      ]
     },
@@ -1635,8 +1632,8 @@
      "translation": "Watch out, roadworks!",
      "answer": "pick",
      "options": [
-      "Koncert je večeras uživo.",
-      "Vozači su u štrajku.",
+      "Grad ima dva miliona građana.",
+      "Učitelji imaju dug odmor.",
       "Pazi, radovi na putu!"
      ]
     },
@@ -1656,9 +1653,9 @@
      "translation": "The news lasts half an hour.",
      "answer": "pick",
      "options": [
-      "Lopov ajvara je danas na sudu.",
-      "Grad ima dva miliona građana.",
-      "Vesti traju pola sata."
+      "Plaćamo poreze kao svi.",
+      "Vesti traju pola sata.",
+      "Optužen je, a ništa nije uradio."
      ]
     },
     {
@@ -1677,9 +1674,9 @@
      "translation": "Our teachers were good.",
      "answer": "pick",
      "options": [
-      "Izbori su u nedelju.",
+      "Lažne vesti idu brže od pravih.",
       "Naši učitelji su bili dobri.",
-      "Ministar je dao intervju."
+      "Jesi li čuo za štrajk?"
      ]
     },
     {
@@ -1700,7 +1697,7 @@
      "options": [
       "Svi podaci su tačni.",
       "Lažne vesti idu brže od pravih.",
-      "Grad ima dva miliona građana."
+      "Ministar je dao intervju."
      ]
     },
     {
@@ -1719,9 +1716,9 @@
      "translation": "One step's wet, careful!",
      "answer": "pick",
      "options": [
-      "Naslov je odličan, a vest dosadna.",
-      "Svedok kaže da ga je video.",
-      "Jedna stepenica je mokra, pazi!"
+      "Jedna stepenica je mokra, pazi!",
+      "Ništa novo: kiša, politika i sport.",
+      "Lažne vesti idu brže od pravih."
      ]
     },
     {
@@ -1741,8 +1738,8 @@
      "answer": "pick",
      "options": [
       "Zanimljiv intervju, pročitaj ga.",
-      "Građani su ljuti zbog poplave.",
-      "Radovi počinju u ponedeljak."
+      "Jedna stepenica je mokra, pazi!",
+      "Zbog poplave je put zatvoren."
      ]
     },
     {
@@ -1761,8 +1758,8 @@
      "translation": "The city has two million citizens.",
      "answer": "pick",
      "options": [
-      "Izbori su u nedelju.",
-      "Danas je na sudu.",
+      "Optužen je zbog četrdeset tegli ajvara.",
+      "Inflacija pada.",
       "Grad ima dva miliona građana."
      ]
     }
@@ -1815,8 +1812,8 @@
       "The press is writing about it."
      ],
      "distractors": [
-      "tonight",
-      "because"
+      "teachers",
+      "una"
      ]
     },
     {
@@ -1842,8 +1839,8 @@
       "This weekly comes out on Thursdays."
      ],
      "distractors": [
-      "inflation",
-      "watch"
+      "party",
+      "why"
      ]
     },
     {
@@ -1869,8 +1866,8 @@
       "Our correspondent is in Rome."
      ],
      "distractors": [
-      "was",
-      "work"
+      "everybody's",
+      "hours"
      ]
     },
     {
@@ -1997,8 +1994,8 @@
       "Everybody's reporting on the flood."
      ],
      "distractors": [
-      "rain",
-      "or"
+      "are",
+      "party"
      ]
     },
     {
@@ -2024,8 +2021,8 @@
       "There was a small earthquake."
      ],
      "distractors": [
-      "fifth",
-      "faster"
+      "inflation",
+      "money"
      ]
     },
     {
@@ -2051,8 +2048,8 @@
       "There's a state of emergency in the city."
      ],
      "distractors": [
-      "new",
-      "salaries"
+      "you",
+      "and"
      ]
     },
     {
@@ -2152,8 +2149,8 @@
       "The economy is growing slowly."
      ],
      "distractors": [
-      "why",
-      "everybody"
+      "according",
+      "heard"
      ]
     },
     {
@@ -2179,8 +2176,8 @@
       "Yet another crisis."
      ],
      "distractors": [
-      "nobody's",
-      "was"
+      "aren't",
+      "concert's"
      ]
     },
     {
@@ -2206,8 +2203,8 @@
       "Something has finally got cheaper!"
      ],
      "distractors": [
-      "snow",
-      "tomorrow"
+      "start",
+      "basketball"
      ]
     },
     {
@@ -2311,8 +2308,8 @@
       "She works at the ministry."
      ],
      "distractors": [
-      "politics",
-      "story"
+      "correct",
+      "did"
      ]
     },
     {
@@ -2338,8 +2335,8 @@
       "Grandpa's a pensioner, but he doesn't sit still."
      ],
      "distractors": [
-      "south",
-      "again"
+      "jars",
+      "strike"
      ]
     },
     {
@@ -2365,8 +2362,8 @@
       "That's not news, that's propaganda."
      ],
      "distractors": [
-      "salaries",
-      "bus"
+      "angry",
+      "step's"
      ]
     },
     {
@@ -2562,8 +2559,8 @@
      "answer": "pick",
      "options": [
       "Naš predsednik voli košarku.",
-      "Jesi li pročitao članak ili samo naslov?",
-      "Vlada ima nov plan."
+      "Pitali su ministra o cenama.",
+      "Gledamo uživo, sve se vidi."
      ]
     },
     {
@@ -2582,9 +2579,9 @@
      "translation": "They asked the minister about prices.",
      "answer": "pick",
      "options": [
-      "Novinar pita, a svi ćute.",
+      "Gledamo uživo, sve se vidi.",
       "Pitali su ministra o cenama.",
-      "Novinarka je pitala, a ministar nije odgovorio."
+      "Do petog sprata ima sto stepenica."
      ]
     },
     {
@@ -2603,9 +2600,9 @@
      "translation": "That party has no plan.",
      "answer": "pick",
      "options": [
+      "Do petog sprata ima sto stepenica.",
       "Ta stranka nema plan.",
-      "Lažne vesti idu brže od pravih.",
-      "Do petog sprata ima sto stepenica."
+      "Radovi počinju u ponedeljak."
      ]
     },
     {
@@ -2624,9 +2621,9 @@
      "translation": "He's been charged, and he didn't do anything.",
      "answer": "pick",
      "options": [
-      "Podaci nisu tačni.",
+      "Građani čekaju odgovor vlade.",
       "Optužen je, a ništa nije uradio.",
-      "Ministar je dao intervju."
+      "Ta stranka nema plan."
      ]
     },
     {

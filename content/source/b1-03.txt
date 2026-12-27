@@ -65,10 +65,10 @@ nenad: Odjednom je došao jedan konobar i dao mi ga. Našao ga je u restoranu. =
 you: Sreća! = Lucky!
 nenad: A sad… sad povremeno idem u kafanu i to je to. = And now… now I go to the kafana from time to time and that's that.
 
-qe: How did Nenad go to work in the old days? -> By bike, every day | On foot, with Lidija | By car, with a friend
-qe: What happened in Italy? -> He lost his passport | He fell and broke his arm | He met Lidija there
-say nenad: Šta radiš svako jutro? = What do you do every morning? -> Pijem kafu. | Popijem kafu je. | U devet.
-say nenad: Jesi li ikad izgubio pasoš? = Have you ever lost your passport? -> Nikad, srećom. | Svaki put, srećom. | Pasoš je.
+qs: Kako je Nenad nekada išao na posao? -> Biciklom | Peške | Autom @1
+qs: Šta je Nenad izgubio u Italiji? -> Pasoš | Novčanik | Telefon @5
+s type: Pijem kafu. = I drink coffee.
+s listen: Nikad, srećom. = Never, luckily.
 aspect: Nekada sam svaki dan ___ biciklom. = In the old days I went by bike every day. -> *išao | otišao :: Every day, a habit: *išao*.
 match: dvaput = twice; nekada = in the old days; odjednom = suddenly; stalno = all the time; povremeno = from time to time
 
@@ -166,7 +166,7 @@ roleplay: Your turn: tell Nenad about your habits
 + Zvao sam policiju. -> end
 - Zvao sam policiju svaki dan. :: One action: just *Zvao sam policiju*.
 
-say ana: Koliko često vidiš Marka? = How often do you see Marko? -> Povremeno, kad ima vremena. | Odjednom, kad ima vremena. | Marko, naravno.
+s tiles: Povremeno, kad ima vremena. = From time to time, when he has time.
 s type: Nekada sam pio mnogo kafe. = I used to drink lots of coffee.
 s tiles: Dvaput sam bio u Novom Sadu. = I've been to Novi Sad twice.
 s listen: Stalno pada kiša ove nedelje! = It's been raining all the time this week!

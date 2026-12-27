@@ -441,68 +441,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Alberto say to Lidija?",
-     "optionsLang": "en",
+     "question": "*Ko je čuo \"jebiga\"?*",
+     "optionsLang": "sr",
      "options": [
-      "A strong insult about her cooking",
-      "Nothing at all, he was silent and red",
-      "A medium-strength swear word"
+      "Duda",
+      "Nenad",
+      "Lidija"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Pitala je zašto kasnim. A ja: \"Jebiga, gužva.\"*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where should you not use even the mild ones?",
-     "optionsLang": "en",
+     "question": "*Gde to ne može?*",
+     "optionsLang": "sr",
      "options": [
-      "In the car, when you're stuck in traffic",
-      "Among friends, when you're playing cards",
-      "In front of parents and grandparents"
+      "Među drugovima",
+      "Pred mamom",
+      "Kod Marka"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Una: *Srednja. Među drugovima može, pred mamom ne.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "How did Lidija react?",
-     "optionsLang": "en",
+     "question": "*A šta je uradila Lidija?*",
+     "optionsLang": "sr",
      "options": [
-      "She laughed",
-      "She was offended",
-      "She left the room"
+      "Plakala je",
+      "Smejala se",
+      "Bila je ljuta"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Čekaj… a zašto se Lidija smejala?*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Zašto kasniš?",
-     "translation": "Why are you late?",
-     "options": [
-      "Jebiga, velika je gužva!",
-      "Boli me dupe!",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Sorry, there's a lot of traffic!",
+     "accepted": [
       "Izvinite, velika je gužva!"
      ],
-     "correct": 2
+     "distractors": [
+      "važi",
+      "donela"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Izgubili smo, jebiga.",
-     "translation": "We lost, oh well.",
-     "options": [
-      "Miran je i sve je blizu.",
-      "Šta da se radi, biće bolje.",
-      "Sto mu gromova, pobedili smo!"
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Šta da se radi, biće bolje.",
+     "translation": "What can you do, it'll get better.",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -590,9 +587,9 @@
      "translation": "Blast it, where are my glasses?",
      "answer": "pick",
      "options": [
+      "Ne ponavljaj isto sto puta!",
       "Sto mu gromova, gde su mi naočare?",
-      "Bicikl je na trotoaru.",
-      "Bem ti sreću, nema više karata!"
+      "\"Boli me kurac\" je jače od \"baš me briga\"."
      ]
     },
     {
@@ -615,8 +612,8 @@
       "Damn, it's cold!"
      ],
      "distractors": [
-      "our",
-      "mine"
+      "weather's",
+      "flat"
      ]
     },
     {
@@ -697,8 +694,8 @@
       "We're late, oh well."
      ],
      "distractors": [
-      "shouting",
-      "than"
+      "anything",
+      "luck"
      ],
      "grammar": "swear-use"
     },
@@ -710,9 +707,9 @@
      "translation": "Bloody hell, this burek's good!",
      "answer": "pick",
      "options": [
-      "On viče na sve, prava stoka!",
-      "Jebote, što je dobar ovaj burek!",
-      "Bicikl je na trotoaru."
+      "Bem ti sreću, nema više karata!",
+      "Majku mu!",
+      "Jebote, što je dobar ovaj burek!"
      ]
     },
     {
@@ -723,9 +720,9 @@
      "translation": "What a pain in the arse, I've lost my phone.",
      "answer": "pick",
      "options": [
-      "Dođavola s tim!",
-      "Ne psuj pred decom!",
-      "Kakvo sranje, izgubio sam telefon."
+      "Nenad psuje samo kad gleda fudbal.",
+      "Kakvo sranje, izgubio sam telefon.",
+      "Uvreda nije argument."
      ]
     },
     {
@@ -736,9 +733,9 @@
      "translation": "Are you kidding me?",
      "answer": "pick",
      "options": [
-      "Ne reci \"kurac\" pred mamom.",
       "Zajebavaš me?",
-      "\"Kurac!\" viče neko kad udari prst."
+      "Koja je najgora psovka?",
+      "U pičku materinu, udario me je!"
      ]
     },
     {
@@ -751,8 +748,8 @@
       "I'm only messing with you!"
      ],
      "distractors": [
-      "fucking",
-      "swear"
+      "my",
+      "day"
      ]
     },
     {
@@ -777,9 +774,9 @@
      "translation": "You're full of crap, it wasn't like that!",
      "answer": "pick",
      "options": [
-      "Nije lepo, ali nije ni ružno.",
-      "Ma sereš, nije bilo tako!",
-      "\"U pičku materinu\" ćeš čuti u saobraćaju."
+      "Jedna srednja pica, molim.",
+      "Dođavola s tim!",
+      "Ma sereš, nije bilo tako!"
      ]
     },
     {
@@ -790,9 +787,9 @@
      "translation": "I don't give a damn what they think.",
      "answer": "pick",
      "options": [
-      "\"Kurac!\" viče neko kad udari prst.",
-      "On misli da mi ne znamo ništa. Ma sereš!",
-      "Boli me dupe šta oni misle."
+      "Boli me dupe šta oni misle.",
+      "Ko gubi, plaća piće!",
+      "Ne reci \"kurac\" pred mamom."
      ]
     },
     {
@@ -843,8 +840,8 @@
      "answer": "pick",
      "options": [
       "Taksista viče: \"Pička ti materina!\"",
-      "\"Šta da se radi\" je lepše od \"jebiga\".",
-      "\"Kurva\" je teška uvreda, nikad to ne reci."
+      "Ne psuj pred decom!",
+      "Ne budi budala, uzmi kišobran."
      ],
      "grammar": "swear-scale"
     },
@@ -858,8 +855,8 @@
       "That's a strong swear word, don't repeat it."
      ],
      "distractors": [
-      "crap",
-      "friends"
+      "pičku",
+      "children"
      ]
     },
     {
@@ -870,8 +867,8 @@
      "translation": "Fucking hell, he hit me!",
      "answer": "pick",
      "options": [
-      "Majku mu, zaboravio sam ključeve!",
-      "Ponavljaj posle mene!",
+      "Zajebavaš me?",
+      "Izvinite, velika je gužva!",
       "U pičku materinu, udario me je!"
      ]
     },
@@ -885,8 +882,8 @@
       "\"I don't give a fuck\" is strong and ugly."
      ],
      "distractors": [
-      "how",
-      "hear"
+      "real",
+      "bum"
      ]
     },
     {
@@ -912,8 +909,8 @@
      "answer": "pick",
      "options": [
       "\"Kurac!\" viče neko kad udari prst.",
-      "Među drugovima to nije uvreda.",
-      "Ma sereš, nisi to platio!"
+      "Jedna srednja pica, molim.",
+      "Nije lepo, ali nije ni ružno."
      ]
     },
     {
@@ -926,8 +923,8 @@
       "\"Whore\" is a serious insult, never say it."
      ],
      "distractors": [
-      "grandad",
-      "this"
+      "phone",
+      "their"
      ]
     },
     {
@@ -996,9 +993,9 @@
      "translation": "I'm not stupid, I understand everything.",
      "answer": "pick",
      "options": [
-      "Ne psuj pred decom!",
       "Nisam ja glupak, sve razumem.",
-      "Danas je vreme blago."
+      "\"Pička ti materina\" je teška uvreda.",
+      "Pao sam na dupe, boli!"
      ]
     },
     {
@@ -1021,8 +1018,8 @@
       "\"Stoka\" is a serious insult, careful."
      ],
      "distractors": [
-      "keys",
-      "her"
+      "materina",
+      "they"
      ]
     },
     {
@@ -1047,8 +1044,8 @@
      "translation": "The word \"debil\" is ugly, don't.",
      "answer": "pick",
      "options": [
-      "Kakvo sranje, izgubio sam telefon.",
-      "Igraju se na trotoaru.",
+      "Na poslu ne psujem.",
+      "Jebote, što je dobar ovaj burek!",
       "Reč \"debil\" je ružna, nemoj."
      ]
     },
@@ -1121,8 +1118,8 @@
       "Bloody hell, how tall are you!"
      ],
      "distractors": [
-      "anything",
-      "crap"
+      "nenad",
+      "words"
      ],
      "grammar": "swear-use"
     },
@@ -1134,9 +1131,9 @@
      "translation": "How are you, you fool, I haven't seen you in ages!",
      "answer": "pick",
      "options": [
-      "Taksista viče: \"Pička ti materina!\"",
-      "Ne reci \"kurac\" pred mamom.",
-      "Gde si, budalo, nisam te video sto godina!"
+      "\"Boli me kurac\" je jako i ružno.",
+      "Gde si, budalo, nisam te video sto godina!",
+      "Jedna srednja pica, molim."
      ]
     },
     {
@@ -1147,9 +1144,9 @@
      "translation": "Among friends that isn't an insult.",
      "answer": "pick",
      "options": [
-      "Među drugovima to nije uvreda.",
-      "\"Jebem ti sunce\" je psovka, nije vreme.",
-      "Ma sereš, nije bilo tako!"
+      "Ne budi budala!",
+      "Boli me dupe šta oni misle.",
+      "Među drugovima to nije uvreda."
      ]
     },
     {
@@ -1162,8 +1159,8 @@
       "Come here, you silly thing!"
      ],
      "distractors": [
-      "than",
-      "give"
+      "how",
+      "no"
      ]
     },
     {
@@ -1188,9 +1185,9 @@
      "translation": "\"What can you do\" is nicer than \"jebiga\".",
      "answer": "pick",
      "options": [
-      "Dođavola s tim!",
-      "Srednja soba je moja.",
-      "\"Šta da se radi\" je lepše od \"jebiga\"."
+      "\"Šta da se radi\" je lepše od \"jebiga\".",
+      "Bem ti, što je hladno!",
+      "Boli me dupe za to!"
      ]
     },
     {
@@ -1277,8 +1274,8 @@
      "translation": "I don't swear at work.",
      "answer": "pick",
      "options": [
-      "Uvreda nije argument.",
-      "Taksista viče: \"Pička ti materina!\"",
+      "To nije psovka, to je ime sela!",
+      "Ma sereš, nisi to platio!",
       "Na poslu ne psujem."
      ]
     },
@@ -1302,8 +1299,8 @@
       "Swear words are the first thing a foreigner learns."
      ],
      "distractors": [
-      "materinu",
-      "insults"
+      "pizza",
+      "mum"
      ]
     },
     {
@@ -1323,16 +1320,16 @@
     {
      "id": "e7",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Mačka je pojela tvoj kolač!",
-     "translation": "The cat's eaten your cake!",
-     "options": [
-      "Majku mu, baba, kakva šteta!",
-      "Joj, baba, kakva šteta!",
-      "Od mog ćaleta."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Oh, Grandma, what a pity!",
+     "accepted": [
+      "Joj, baba, kakva šteta!"
      ],
-     "correct": 1
+     "distractors": [
+      "zauzeta",
+      "kanta"
+     ]
     },
     {
      "id": "e8",
@@ -1389,9 +1386,9 @@
      "translation": "\"Blast it,\" says Grandad, and Granny laughs.",
      "answer": "pick",
      "options": [
-      "Sto mu gromova, opet promaja!",
-      "Stoka je teška uvreda, pazi.",
-      "Sto mu gromova, kaže deda, a baba se smeje."
+      "Boli me dupe za to!",
+      "Sto mu gromova, kaže deda, a baba se smeje.",
+      "\"Boli me kurac\" je jako i ružno."
      ]
     },
     {
@@ -1402,9 +1399,9 @@
      "translation": "Blast our luck, there are no tickets left!",
      "answer": "pick",
      "options": [
-      "\"U pičku materinu\" ćeš čuti u saobraćaju.",
-      "Bem ti ovaj telefon, opet je prazan.",
-      "Bem ti sreću, nema više karata!"
+      "Bem ti sreću, nema više karata!",
+      "Danas je vreme blago.",
+      "Bem ti ovaj telefon, opet je prazan."
      ]
     },
     {
@@ -1416,8 +1413,8 @@
      "answer": "pick",
      "options": [
       "Kreten iz banke mi je dao pogrešan papir.",
-      "On misli da mi ne znamo ništa. Ma sereš!",
-      "Uvreda nije argument."
+      "Ne psuj pred decom!",
+      "Joj, baba, kakva šteta!"
      ]
     },
     {
@@ -1436,9 +1433,9 @@
      "translation": "He shouts at everybody, a real brute!",
      "answer": "pick",
      "options": [
-      "Jebote, koliko si visok!",
+      "\"Jebem ti sunce\" je psovka, nije vreme.",
       "On viče na sve, prava stoka!",
-      "Taksista viče: \"Pička ti materina!\""
+      "Ne budi budala!"
      ]
     },
     {
@@ -1449,9 +1446,9 @@
      "translation": "I don't give a damn about that!",
      "answer": "pick",
      "options": [
+      "Kakav gol, jebote!",
       "Boli me dupe za to!",
-      "\"U pičku materinu\" ćeš čuti u saobraćaju.",
-      "Ublaži malo, molim te."
+      "Srednja soba je moja."
      ]
     },
     {
@@ -1462,9 +1459,9 @@
      "translation": "He thinks we don't know anything. Bullshit!",
      "answer": "pick",
      "options": [
+      "Bicikl je na trotoaru.",
       "On misli da mi ne znamo ništa. Ma sereš!",
-      "Zajebavaš me?",
-      "Ne psuj pred decom!"
+      "\"Boli me kurac\" je jače od \"baš me briga\"."
      ]
     },
     {
@@ -1477,8 +1474,8 @@
       "\"Pička ti materina\" is a serious insult."
      ],
      "distractors": [
-      "than",
-      "but"
+      "burek's",
+      "briga"
      ]
     },
     {
@@ -1491,8 +1488,8 @@
       "You'll hear \"u pičku materinu\" in traffic."
      ],
      "distractors": [
-      "pizza",
-      "drinks"
+      "walk",
+      "everything"
      ]
     },
     {
@@ -1505,8 +1502,8 @@
       "\"Boli me kurac\" is stronger than \"baš me briga\"."
      ],
      "distractors": [
-      "careful",
-      "bullshit"
+      "give",
+      "dead"
      ]
     }
    ]
@@ -1527,8 +1524,8 @@
       "\"Jebem ti sunce\" is swearing, not the weather."
      ],
      "distractors": [
-      "down",
-      "luck"
+      "finger",
+      "are"
      ]
     },
     {
@@ -1541,8 +1538,8 @@
       "Don't say \"kurac\" in front of Mum."
      ],
      "distractors": [
-      "finger",
-      "stoka"
+      "arse",
+      "draught"
      ]
     },
     {
@@ -1561,9 +1558,9 @@
      "translation": "Red Star are losing, Dad's silent.",
      "answer": "pick",
      "options": [
+      "Danas je vreme blago.",
       "Zvezda gubi, tata ćuti.",
-      "Ne budi budala, uzmi kišobran.",
-      "Ublaži malo, molim te."
+      "Izvinite, velika je gužva!"
      ]
     },
     {
@@ -1582,9 +1579,9 @@
      "translation": "The loser buys the drinks!",
      "answer": "pick",
      "options": [
-      "Sto mu gromova, kaže deda, a baba se smeje.",
       "Ko gubi, plaća piće!",
-      "Zakasnili smo, jebiga."
+      "Jebote, što je dobar ovaj burek!",
+      "Šta da se radi, biće bolje."
      ]
     },
     {
@@ -1603,9 +1600,9 @@
      "translation": "The middle room's mine.",
      "answer": "pick",
      "options": [
-      "Dođavola, izgubili smo!",
-      "Koja je najgora psovka?",
-      "Srednja soba je moja."
+      "Srednja soba je moja.",
+      "Ne budi budala!",
+      "\"Šta da se radi\" je lepše od \"jebiga\"."
      ]
     },
     {
@@ -1624,8 +1621,8 @@
      "translation": "The weather's mild today.",
      "answer": "pick",
      "options": [
-      "\"Pička ti materina\" je teška uvreda.",
-      "Ma sereš, nisi to platio!",
+      "Ne psuj pred decom!",
+      "Reč \"debil\" je ružna, nemoj.",
       "Danas je vreme blago."
      ]
     }
@@ -1654,8 +1651,8 @@
      "answer": "pick",
      "options": [
       "Ne ponavljaj isto sto puta!",
-      "Ponavljaj posle mene!",
-      "\"Debil\" je teška reč, ne koristi je."
+      "Reč \"debil\" je ružna, nemoj.",
+      "Kakav kreten, parkirao je na trotoaru!"
      ]
     },
     {
@@ -1674,9 +1671,9 @@
      "translation": "What a goal, bloody hell!",
      "answer": "pick",
      "options": [
-      "Kreten iz banke mi je dao pogrešan papir.",
-      "To nije psovka, to je ime sela!",
-      "Kakav gol, jebote!"
+      "Kakav gol, jebote!",
+      "Ma samo te zajebavam!",
+      "Bem ti sreću, nema više karata!"
      ]
     },
     {
@@ -1695,8 +1692,8 @@
      "translation": "This is the wrong bus!",
      "answer": "pick",
      "options": [
-      "U pičku materinu, udario me je!",
-      "Psovke su prvo što stranac nauči.",
+      "Dođavola s tim!",
+      "Nije lepo, ali nije ni ružno.",
       "Ovo je pogrešan autobus!"
      ]
     },
@@ -1716,9 +1713,9 @@
      "translation": "It isn't pretty, but it isn't ugly either.",
      "answer": "pick",
      "options": [
-      "Ne budi budala!",
-      "Ponavljaj posle mene!",
-      "Nije lepo, ali nije ni ružno."
+      "Nije lepo, ali nije ni ružno.",
+      "Zakasnili smo, jebiga.",
+      "Taksista viče: \"Pička ti materina!\""
      ]
     },
     {
@@ -1729,9 +1726,9 @@
      "translation": "\"Debil\" is a harsh word, don't use it.",
      "answer": "pick",
      "options": [
-      "Nije lepo, ali nije ni ružno.",
-      "Nenad psuje samo kad gleda fudbal.",
-      "\"Debil\" je teška reč, ne koristi je."
+      "Ne psuj pred decom!",
+      "\"Debil\" je teška reč, ne koristi je.",
+      "Jedna srednja pica, molim."
      ]
     },
     {
@@ -1744,8 +1741,8 @@
       "If somebody shouts \"kurva\", just walk on."
      ],
      "distractors": [
-      "we",
-      "stoka"
+      "blast",
+      "pizza"
      ]
     },
     {
@@ -1764,9 +1761,9 @@
      "translation": "The bike's on the pavement.",
      "answer": "pick",
      "options": [
-      "Gde si, budalo, nisam te video sto godina!",
       "Bicikl je na trotoaru.",
-      "Dođavola, opet je pukla guma!"
+      "Ma samo te zajebavam!",
+      "Srednja soba je moja."
      ]
     },
     {
@@ -1777,9 +1774,9 @@
      "translation": "Bullshit, you didn't pay for that!",
      "answer": "pick",
      "options": [
-      "Ovo je pogrešan autobus!",
+      "\"Kurva\" je teška uvreda, nikad to ne reci.",
       "Ma sereš, nisi to platio!",
-      "U pičku materinu, udario me je!"
+      "To nije psovka, to je ime sela!"
      ]
     },
     {
@@ -1790,9 +1787,9 @@
      "translation": "Soften the message, it's too strong.",
      "answer": "pick",
      "options": [
-      "Bem ti sreću, nema više karata!",
-      "Ublaži poruku, previše je jaka.",
-      "Ko gubi, plaća piće!"
+      "On viče na sve, prava stoka!",
+      "Bem ti ovaj telefon, opet je prazan.",
+      "Ublaži poruku, previše je jaka."
      ]
     }
    ]
@@ -1844,8 +1841,8 @@
       "Don't be vulgar!"
      ],
      "distractors": [
-      "where",
-      "careful"
+      "learns",
+      "best"
      ]
     },
     {
@@ -1871,8 +1868,8 @@
       "That word is really vulgar."
      ],
      "distractors": [
-      "left",
-      "isn't"
+      "again",
+      "shouting"
      ]
     },
     {
@@ -1898,8 +1895,8 @@
       "The little one's a real rascal."
      ],
      "distractors": [
-      "seen",
-      "cold"
+      "bloody",
+      "front"
      ]
     },
     {
@@ -2094,9 +2091,9 @@
      "translation": "That isn't a swear word, it's the name of a village!",
      "answer": "pick",
      "options": [
-      "Psovke su prvo što stranac nauči.",
-      "To nije psovka, to je ime sela!",
-      "Ublaži to malo, tu su deca."
+      "\"Kurac!\" viče neko kad udari prst.",
+      "Taksista viče: \"Pička ti materina!\"",
+      "To nije psovka, to je ime sela!"
      ]
     },
     {
@@ -2115,8 +2112,8 @@
      "translation": "Insults don't help.",
      "answer": "pick",
      "options": [
-      "Izvinite, pogrešan broj.",
-      "Nije lepo, ali nije ni ružno.",
+      "Gol! Pobedili smo!",
+      "Jedna srednja pica, molim.",
       "Uvrede ne pomažu."
      ]
     },
@@ -2136,9 +2133,9 @@
      "translation": "To hell with it!",
      "answer": "pick",
      "options": [
-      "Ublaži poruku, previše je jaka.",
       "Dođavola s tim!",
-      "Ako neko viče \"kurva\", samo idi dalje."
+      "Ma samo te zajebavam!",
+      "Ti si jedan veliki idiot. I moj najbolji drug!"
      ]
     },
     {
@@ -2157,8 +2154,8 @@
      "translation": "I fell on my bum, it hurts!",
      "answer": "pick",
      "options": [
-      "\"Debil\" je teška reč, ne koristi je.",
-      "Majku mu, zaboravio sam ključeve!",
+      "Izvinite, velika je gužva!",
+      "Joj, baba, kakva šteta!",
       "Pao sam na dupe, boli!"
      ]
     },

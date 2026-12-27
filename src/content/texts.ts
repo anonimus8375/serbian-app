@@ -20,6 +20,15 @@ export function tileWords(sentence: string): string[] {
     .filter(Boolean);
 }
 
+/**
+ * The Serbian a question starts from, and what is asked about it in English, if anything:
+ * "*Gde je Una?*" or "*Pola osam* What time is it?". A question all in English has no `sr`.
+ */
+export function questionParts(question: string): { sr?: string; en: string } {
+  const m = /^\*([^*]+)\*\s*(.*)$/.exec(question);
+  return m ? { sr: m[1], en: m[2] } : { en: question };
+}
+
 /** Every Serbian line in an exercise, with its speaker where there is one. */
 export function spokenLines(ex: Exercise): SpokenLine[] {
   switch (ex.type) {
@@ -40,7 +49,7 @@ export function spokenLines(ex: Exercise): SpokenLine[] {
     case 'aspect':
       return [fillGap(ex.text, ex.options[ex.correct]), ...ex.options].map((text) => ({ text }));
     case 'choice':
-      return ex.optionsLang === 'sr' ? ex.options.map((text) => ({ text })) : [];
+      return [...(questionParts(ex.question).sr ? [questionParts(ex.question).sr!] : []), ...(ex.optionsLang === 'sr' ? ex.options : [])].map((text) => ({ text }));
     case 'roleplay':
       return Object.values(ex.nodes).flatMap((n) => [
         { text: n.line, speaker: n.speaker },
@@ -72,7 +81,7 @@ export function taughtTexts(ex: Exercise): string[] {
     case 'aspect':
       return [fillGap(ex.text, ex.options[ex.correct])];
     case 'choice':
-      return ex.optionsLang === 'sr' ? [ex.options[ex.correct]] : [];
+      return [...(questionParts(ex.question).sr ? [questionParts(ex.question).sr!] : []), ...(ex.optionsLang === 'sr' ? [ex.options[ex.correct]] : [])];
     case 'roleplay':
       return Object.values(ex.nodes).flatMap((n) => [n.line, ...n.replies.filter((r) => !r.wrong).map((r) => r.text)]);
     default:

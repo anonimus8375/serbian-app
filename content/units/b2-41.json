@@ -605,68 +605,71 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Which team does Nenad support?",
-     "optionsLang": "en",
+     "question": "*Za šta je Alberto na kraju?*",
+     "optionsLang": "sr",
      "options": [
-      "Zvezda",
-      "Neither",
-      "Partizan"
+      "Za semenke",
+      "Za Partizan",
+      "Za Zvezdu"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Ja sam za semenke.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Who scored the last goal?",
-     "optionsLang": "en",
+     "question": "*Ko je dao poslednji gol?*",
+     "optionsLang": "sr",
      "options": [
-      "The referee, by accident",
-      "A Partizan striker, with his head",
-      "Zvezda's own goalkeeper"
+      "Alberto",
+      "Sudija",
+      "Golman Zvezde"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Tara: *Vaš golman… u svoj gol.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Why's Alberto glad about the draw?",
-     "optionsLang": "en",
+     "question": "*Ko je pobedio na kraju?*",
+     "optionsLang": "sr",
      "options": [
-      "He'd bet some money on it",
-      "Nobody will argue at lunch",
-      "He wants to watch extra time"
+      "Zvezda",
+      "Partizan",
+      "Niko, nerešeno je"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Alberto: *Nerešeno. Savršeno za ručak u nedelju.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Je l' bio penal?!",
-     "translation": "Was that a penalty?!",
-     "options": [
-      "Bio je penal, naravno!",
-      "Bila je penal, naravno!",
-      "Za sve koji dele semenke."
+     "type": "fill",
+     "text": "___ je penal, naravno!",
+     "translation": "It was a penalty, of course!",
+     "accepted": [
+      "Bio"
      ],
-     "correct": 0
+     "options": [
+      "Bila",
+      "Bio"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Za koga navijaš?",
-     "translation": "Who do you support?",
-     "options": [
-      "U velikoj sali, u deset.",
-      "Za sve koji dele semenke.",
-      "Za svi koji dele semenke."
+     "type": "fill",
+     "text": "Za ___ koji dele semenke.",
+     "translation": "For everyone who shares their sunflower seeds.",
+     "accepted": [
+      "sve"
      ],
-     "correct": 1
+     "options": [
+      "svi",
+      "sve"
+     ]
     },
     {
      "id": "e7",

@@ -129,8 +129,8 @@ una: Dvanaestog oktobra. Nemoj da zaboraviš! = On the twelfth of October. Don't
 you: Neću! A naša godišnjica? = I won't! And our anniversary?
 una: U julu, kad smo se upoznali na moru. = In July, when we met at the seaside.
 
-qe: When is Alberto's birthday? -> On the twentieth of March | In July | On the twelfth of October
-say una: Kad ti je rođendan? = When's your birthday? -> Dvadesetog marta. | Dvadeseti mart je. | U martu je dvadeseti.
+qs: Kad je Albertov rođendan? -> Dvadesetog marta | Dvanaestog oktobra | U julu @2
+s listen: Dvadesetog marta. = On the twentieth of March.
 q: “In August”: -> u avgustu | u avgust | na avgustu
 s pick: Dvanaestog oktobra. Nemoj da zaboraviš! = On the twelfth of October. Don't forget!
 match: godišnjica = anniversary; praznik = public holiday; datum = date; kalendar = calendar; dvadesetog = (on the) twentieth
@@ -143,8 +143,8 @@ you: A za Novu godinu? = And for New Year?
 una: Prvog januara smo kod kuće, a sedmog januara, za Božić, kod mame. = On the first of January we're at home, and on the seventh, for Christmas, at Mum's.
 you: Super, sad znam sve! = Great, now I know everything!
 
-qe: When is the family's slava? -> On the nineteenth of December | On the seventh of January | In July
-say una: Koji je danas datum? = What's the date today? -> Danas je peti jul. | Danas je petog jula je. | Peti je.
+qs: Kad je slava? -> Devetnaestog decembra | Sedmog januara | Prvog januara @2
+s tiles: Danas je peti jul. = Today is the fifth of July.
 s pick: Tačno. A kada je vaša slava? = Right. And when is your family's slava?
 s tiles-en: A za Novu godinu? = And for New Year?
 match: Božić = Christmas; slava = slava; Sveti Nikola = Saint Nicholas (19 December); devetnaestog = (on the) nineteenth; decembra = December (in dates)
@@ -240,7 +240,7 @@ roleplay: Your turn: fill in the calendar with Una
 + Za Novu godinu smo kod kuće. -> end
 - Za Nova godina. :: After *za*: *za Novu godinu*.
 
-say marko: Kad ideš u Italiju? = When are you going to Italy? -> U decembru, za Božić. | U decembar, za Božić. | Decembar je.
+s tiles: U decembru, za Božić. = In December, for Christmas.
 s type: Danas je prvi maj. = Today is the first of May.
 s tiles: Dolazimo dvadesetog avgusta. = We're coming on the twentieth of August.
 s listen: Jun, jul i avgust su leto. = June, July and August are summer.
@@ -291,6 +291,7 @@ s pick: Ovo je februar? = Is this February?
 s listen: Dođi na slavu! = Come to the slava!
 s pick: Kratak sastanak. = A short meeting.
 s listen: Ovo je deseti mejl danas! = This is the tenth email today!
+s listen: Danas je dvadeseti mart. = Today is the twentieth of March.
 
 ## extra New Year
 Nova godina = New Year [n f] | Srećna Nova godina! = Happy New Year!

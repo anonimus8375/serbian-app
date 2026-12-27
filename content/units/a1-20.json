@@ -116,6 +116,10 @@
   "još malo": {
    "en": "a little more"
   },
+  "obožava": {
+   "en": "(he, she) loves, adores",
+   "vocab": "obozavati"
+  },
   "punjene paprike": {
    "en": "stuffed peppers",
    "vocab": "punjene-paprike"
@@ -376,55 +380,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What kind of burek does Una have?",
-     "optionsLang": "en",
+     "question": "*Šta hoće Una?*",
+     "optionsLang": "sr",
      "options": [
-      "With nothing",
-      "With meat",
-      "With cheese"
+      "Burek sa mesom",
+      "Burek sa sirom",
+      "Pljeskavicu"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Una: *Ja ću sa sirom. I jogurt!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto adore?",
-     "optionsLang": "en",
+     "question": "*Šta obožava Alberto?*",
+     "optionsLang": "sr",
      "options": [
-      "Ajvar",
+      "Jogurt",
       "Kajmak",
-      "Yoghurt"
+      "Ajvar"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Obožavam kajmak!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hoćeš burek?",
-     "translation": "Do you want burek?",
-     "options": [
-      "Sa sirom je ljuto.",
-      "Može! Sa sirom.",
-      "Zove se Luka."
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Može! Sa sirom.",
+     "translation": "Sure! With cheese.",
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "konobar",
-     "line": "Izvolite, pljeskavica.",
-     "translation": "Here you are, pljeskavica.",
-     "options": [
-      "Ja sam Alberto, novi komšija.",
-      "Hvala! Je l' ljuto?",
-      "Hvala! Ljuto je? Ne."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Thanks! Is it spicy?",
+     "accepted": [
+      "Hvala! Je l' ljuto?"
      ],
-     "correct": 1
+     "distractors": [
+      "govori",
+      "tri"
+     ]
     },
     {
      "id": "e6",
@@ -505,9 +505,9 @@
      "translation": "Burek and yoghurt.",
      "answer": "pick",
      "options": [
+      "Je l' slatko?",
       "Burek i jogurt.",
-      "Je l' ljuto?",
-      "Pasulj je ukusan."
+      "Malo je preslano? Ne, ukusno je."
      ]
     },
     {
@@ -530,8 +530,8 @@
       "I adore burek!"
      ],
      "distractors": [
-      "cheese",
-      "una"
+      "una",
+      "too"
      ]
     },
     {
@@ -629,9 +629,9 @@
      "translation": "Can I have a pljeskavica?",
      "answer": "pick",
      "options": [
-      "Una voli ćevape.",
-      "Ćevapi su super.",
-      "Može jedna pljeskavica?"
+      "Kajmak je baš ukusan.",
+      "Može jedna pljeskavica?",
+      "Kiselo je, ali je dobro."
      ]
     },
     {
@@ -654,8 +654,8 @@
       "Pljeskavica and kajmak."
      ],
      "distractors": [
-      "bean",
-      "ćevapi"
+      "bread",
+      "isn't"
      ]
     },
     {
@@ -753,8 +753,8 @@
      "translation": "Gibanica with cheese.",
      "answer": "pick",
      "options": [
-      "Obožavam ćevape.",
-      "Ukusno je!",
+      "Može još malo kajmaka?",
+      "Može još malo?",
       "Gibanica sa sirom."
      ]
     },
@@ -793,8 +793,8 @@
       "Lidija is cooking bean stew."
      ],
      "distractors": [
-      "loves",
-      "want"
+      "love",
+      "this"
      ]
     },
     {
@@ -877,8 +877,8 @@
      "translation": "Bread and ajvar.",
      "answer": "pick",
      "options": [
-      "Sarma je baš ukusna.",
-      "Baš je ukusno!",
+      "Nije previše ljuto.",
+      "Obožavam ćevape.",
       "Hleb i ajvar."
      ]
     },
@@ -902,8 +902,8 @@
       "The ajvar isn't spicy."
      ],
      "distractors": [
-      "great",
-      "kajmak"
+      "sweet",
+      "this"
      ]
     },
     {
@@ -1001,9 +1001,9 @@
      "translation": "It's sweet.",
      "answer": "pick",
      "options": [
-      "Može jedna pljeskavica?",
-      "Slatko je.",
-      "Može još malo kajmaka?"
+      "Volim sarmu.",
+      "Kajmak je baš ukusan.",
+      "Slatko je."
      ]
     },
     {
@@ -1041,8 +1041,8 @@
       "Is it sweet?"
      ],
      "distractors": [
-      "isn't",
-      "ajvar"
+      "and",
+      "i'll"
      ]
     },
     {
@@ -1130,9 +1130,9 @@
      "translation": "It's a bit spicy.",
      "answer": "pick",
      "options": [
-      "Sarma je ukusna.",
+      "Obožavam ajvar.",
       "Malo je ljuto.",
-      "Ljuto je, ali je ukusno."
+      "Kiselo je, ali je dobro."
      ]
     },
     {
@@ -1169,8 +1169,8 @@
       "It's too salty."
      ],
      "distractors": [
-      "is",
-      "like"
+      "lidija",
+      "more"
      ]
     },
     {
@@ -1271,9 +1271,9 @@
      "translation": "Is it a bit too salty? No, it's tasty.",
      "answer": "pick",
      "options": [
-      "Može još malo kajmaka?",
+      "Pljeskavica i kajmak.",
       "Malo je preslano? Ne, ukusno je.",
-      "Volim sarmu."
+      "Ćevapi, pljeskavica i kajmak!"
      ]
     },
     {
@@ -1294,8 +1294,8 @@
       "Do you want ćevapi?"
      ],
      "distractors": [
-      "bit",
-      "no"
+      "doesn't",
+      "it"
      ]
     }
    ]
@@ -1348,8 +1348,8 @@
       "I adore stuffed peppers!"
      ],
      "distractors": [
-      "cooking",
-      "or"
+      "adore",
+      "great"
      ]
     },
     {
@@ -1376,8 +1376,8 @@
       "Another sausage, please."
      ],
      "distractors": [
-      "gibanica",
-      "it"
+      "delicious",
+      "bit"
      ]
     },
     {
@@ -1403,8 +1403,8 @@
       "Cornbread and kajmak, please."
      ],
      "distractors": [
-      "are",
-      "is"
+      "una",
+      "bean"
      ]
     },
     {
@@ -1531,8 +1531,8 @@
       "I'll have a crescent roll and a yoghurt."
      ],
      "distractors": [
-      "bit",
-      "good"
+      "too",
+      "grandma"
      ]
     },
     {
@@ -1558,8 +1558,8 @@
       "Do you want a doughnut?"
      ],
      "distractors": [
-      "not",
-      "can"
+      "adore",
+      "salty"
      ]
     },
     {
@@ -1586,8 +1586,8 @@
       "Can I have one more slice of bread?"
      ],
      "distractors": [
-      "do",
-      "it's"
+      "tasty",
+      "bit"
      ]
     },
     {
@@ -1742,16 +1742,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Hoćeš sarmu?",
-     "translation": "Do you want some sarma?",
-     "options": [
-      "Obožavam sarma!",
-      "Sarmu je ukusno.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Sure, I love sarma!",
+     "accepted": [
       "Može, obožavam sarmu!"
      ],
-     "correct": 2
+     "distractors": [
+      "italijanski",
+      "vidite"
+     ]
     },
     {
      "id": "e3",
@@ -1804,9 +1804,9 @@
      "translation": "Bean stew or sarma?",
      "answer": "pick",
      "options": [
-      "Pasulj ili sarma?",
-      "Ajvar nije ljut.",
-      "Ćevapi ili pljeskavica?"
+      "Kajmak, sir i ajvar.",
+      "Burek sa sirom, molim.",
+      "Pasulj ili sarma?"
      ]
     },
     {
@@ -1826,8 +1826,8 @@
      "answer": "pick",
      "options": [
       "Kiselo je, ali je dobro.",
-      "Ukusno je!",
-      "Slatko je."
+      "Ovo je preslano.",
+      "Nije slano, slatko je."
      ]
     },
     {

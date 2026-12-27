@@ -416,55 +416,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How did Nenad get to school?",
-     "optionsLang": "en",
+     "question": "*Kako je Nenad išao u školu?*",
+     "optionsLang": "sr",
      "options": [
-      "He rode his father's bike",
-      "He took the first bus",
-      "He walked five kilometres"
+      "Biciklom",
+      "Peške",
+      "Autobusom"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Nenad: *Tako je. Svaki dan sam išao peške u školu, pet kilometara!*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Where did Alberto grow up?",
-     "optionsLang": "en",
+     "question": "*Gde je Alberto odrastao?*",
+     "optionsLang": "sr",
      "options": [
-      "In Belgrade",
-      "In a village",
-      "By the sea"
+      "Na moru",
+      "Na selu",
+      "U Beogradu"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Odrastao sam na moru. Svako leto smo bili na plaži ceo dan.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Gde si odrastao?",
-     "translation": "Where did you grow up?",
-     "options": [
-      "Odrastao si na moru.",
-      "Na moru je.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I grew up by the sea.",
+     "accepted": [
       "Odrastao sam na moru."
      ],
-     "correct": 2
+     "distractors": [
+      "Beograda",
+      "avionom"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Šta ste radili leti?",
-     "translation": "What did you do in summer?",
-     "options": [
-      "Plivali smo i igrali loptu.",
-      "Čim završim posao.",
-      "Idemo na more sutra."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Plivali smo i igrali loptu.",
+     "translation": "We swam and played ball.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -545,9 +541,9 @@
      "translation": "Nenad grew up in the village.",
      "answer": "pick",
      "options": [
-      "Moj deda mi je kupovao igračke.",
-      "U srednju školu sam išao u gradu.",
-      "Nenad je odrastao na selu."
+      "Nenad je odrastao na selu.",
+      "Školu sam završio u Italiji.",
+      "Škola je bila blizu."
      ]
     },
     {
@@ -571,7 +567,7 @@
      ],
      "distractors": [
       "loved",
-      "teacher"
+      "they"
      ]
     },
     {
@@ -669,9 +665,9 @@
      "translation": "My teacher was really strict.",
      "answer": "pick",
      "options": [
-      "Moja učiteljica je bila jako stroga.",
-      "Igrali smo loptu.",
-      "U školi sam učio engleski."
+      "Igrali smo loptu ispred kuće.",
+      "Nekada je bilo drugačije.",
+      "Moja učiteljica je bila jako stroga."
      ]
     },
     {
@@ -708,8 +704,8 @@
       "I went to secondary school in town."
      ],
      "distractors": [
-      "primary",
-      "don't"
+      "was",
+      "zlatibor"
      ]
     },
     {
@@ -792,9 +788,9 @@
      "translation": "In the holidays I was always at granny's.",
      "answer": "pick",
      "options": [
-      "Deca se igraju u parku.",
-      "Gde si odrastao?",
-      "Za raspust sam uvek bio kod babe."
+      "Nenad je odrastao na selu.",
+      "Za raspust sam uvek bio kod babe.",
+      "Završio sam srednju školu i otišao na fakultet."
      ]
     },
     {
@@ -817,8 +813,8 @@
       "We were at the seaside every summer."
      ],
      "distractors": [
-      "always",
-      "a"
+      "till",
+      "day"
      ]
     },
     {
@@ -916,9 +912,9 @@
      "translation": "We played outside till dark.",
      "answer": "pick",
      "options": [
-      "Sećaš li se tog filma?",
-      "Volim raspust!",
-      "Igrali smo se napolju do mraka."
+      "U drugom razredu sam dobio mačku.",
+      "Igrali smo se napolju do mraka.",
+      "Školu sam završio u Italiji."
      ]
     },
     {
@@ -941,8 +937,8 @@
       "My toys are still at Mum's."
      ],
      "distractors": [
-      "for",
-      "hens"
+      "secondary",
+      "got"
      ]
     },
     {
@@ -1040,9 +1036,9 @@
      "translation": "I don't remember.",
      "answer": "pick",
      "options": [
-      "Kad je bila mala, Una je htela da bude lekar.",
-      "Ne sećam se.",
-      "Sećam se babe."
+      "Ključevi su kod mame.",
+      "Sećam se babe.",
+      "Ne sećam se."
      ]
     },
     {
@@ -1065,8 +1061,8 @@
       "I remember it was always sunny."
      ],
      "distractors": [
-      "zlatibor",
-      "still"
+      "at",
+      "to"
      ]
     },
     {
@@ -1165,8 +1161,8 @@
      "answer": "pick",
      "options": [
       "Deca danas ne igraju napolju.",
-      "U prvom razredu, učiteljica je bila jako dobra.",
-      "Kad sam bio mali, mnogo sam čitao."
+      "Moja učiteljica je bila jako stroga.",
+      "Leti smo bili na moru."
      ]
     },
     {
@@ -1190,7 +1186,7 @@
      ],
      "distractors": [
       "grew",
-      "always"
+      "two"
      ]
     },
     {
@@ -1265,9 +1261,9 @@
      "translation": "At the seaside it was nice, but hot.",
      "answer": "pick",
      "options": [
-      "Na moru je bilo lepo, ali vruće.",
       "To je bilo u drugom razredu.",
-      "Uvek sam pomagao tati u bašti."
+      "Sećam se tog dana.",
+      "Na moru je bilo lepo, ali vruće."
      ]
     },
     {
@@ -1286,8 +1282,8 @@
      "translation": "The teacher loved us a lot.",
      "answer": "pick",
      "options": [
-      "Ne sećam se.",
-      "Na selu je život bio težak.",
+      "Na moru smo bili svako leto.",
+      "Baba me je mnogo volela.",
       "Učiteljica nas je mnogo volela."
      ]
     },
@@ -1307,9 +1303,9 @@
      "translation": "I love the school holidays!",
      "answer": "pick",
      "options": [
-      "U školi sam bio dobar, ali ne odličan.",
+      "Moja škola je imala veliko dvorište.",
       "Volim raspust!",
-      "Kad sam bio mali, živeli smo u malom stanu."
+      "Sećam se, bio sam jako nervozan!"
      ]
     },
     {
@@ -1328,9 +1324,9 @@
      "translation": "I always helped Dad in the garden.",
      "answer": "pick",
      "options": [
+      "Una je odrasla u Beogradu.",
       "Uvek sam pomagao tati u bašti.",
-      "Kad je bila mala, Una je htela da bude lekar.",
-      "Šta igraju? Fudbal."
+      "Plivali smo u moru do mraka."
      ]
     },
     {
@@ -1349,9 +1345,9 @@
      "translation": "That was in year two.",
      "answer": "pick",
      "options": [
-      "To je bilo u drugom razredu.",
-      "Išao sam u osnovnu školu blizu kuće.",
-      "Plivali smo u moru do mraka."
+      "Odrastao sam na moru.",
+      "Ne sećam se.",
+      "To je bilo u drugom razredu."
      ]
     },
     {
@@ -1379,8 +1375,8 @@
      "answer": "pick",
      "options": [
       "Završio sam srednju školu i otišao na fakultet.",
-      "Moje igračke su bile stare.",
-      "Igrali smo loptu ispred kuće."
+      "Igrali smo loptu ispred kuće.",
+      "Baba me je mnogo volela."
      ]
     },
     {
@@ -1400,8 +1396,8 @@
      "answer": "pick",
      "options": [
       "U školi sam učio engleski.",
-      "Igračke su bile drugačije.",
-      "Odrastao sam u malom gradu."
+      "Moja škola je imala veliko dvorište.",
+      "Svako leto smo išli kod babe."
      ]
     },
     {
@@ -1420,8 +1416,8 @@
      "translation": "Mum was strict.",
      "answer": "pick",
      "options": [
-      "Završio sam srednju školu i otišao na fakultet.",
-      "U drugom razredu sam dobio mačku.",
+      "Igračke su bile drugačije.",
+      "Volim raspust!",
       "Mama je bila stroga."
      ]
     },
@@ -1441,8 +1437,8 @@
      "translation": "What are they playing? Football.",
      "answer": "pick",
      "options": [
-      "Plivali smo u moru do mraka.",
-      "U prvom razredu, učiteljica je bila jako dobra.",
+      "Nenad je odrastao na selu.",
+      "Baba me je mnogo volela.",
       "Šta igraju? Fudbal."
      ]
     },
@@ -1462,9 +1458,9 @@
      "translation": "In year two I got a cat.",
      "answer": "pick",
      "options": [
-      "U srednju školu sam išao u gradu.",
       "U drugom razredu sam dobio mačku.",
-      "Volim raspust!"
+      "Svako leto smo išli kod babe.",
+      "U školi sam bio dobar, ali ne odličan."
      ]
     },
     {
@@ -1483,7 +1479,7 @@
      "translation": "Mum loved cooking for us.",
      "answer": "pick",
      "options": [
-      "Sećam se da je uvek bilo sunčano.",
+      "Kad sam bio mali, mnogo sam čitao.",
       "Mama je volela da kuva za nas.",
       "Kad sam bio mali."
      ]
@@ -1541,8 +1537,8 @@
       "I was on the swing all day."
      ],
      "distractors": [
-      "doctor",
-      "cooking"
+      "a",
+      "their"
      ]
     },
     {
@@ -1568,8 +1564,8 @@
       "The seesaw was my favourite."
      ],
      "distractors": [
-      "hot",
-      "home"
+      "nenad",
+      "had"
      ]
     },
     {
@@ -1595,8 +1591,8 @@
       "The children are playing with blocks."
      ],
      "distractors": [
-      "neighbourhood",
-      "student"
+      "belgrade",
+      "front"
      ]
     },
     {
@@ -1696,8 +1692,8 @@
       "On Saturdays we used to watch a cartoon."
      ],
      "distractors": [
-      "day",
-      "teacher"
+      "town",
+      "in"
      ]
     },
     {
@@ -1723,8 +1719,8 @@
       "I used to read comics in bed."
      ],
      "distractors": [
-      "on",
-      "did"
+      "una",
+      "at"
      ]
     },
     {
@@ -1750,8 +1746,8 @@
       "We all dressed up."
      ],
      "distractors": [
-      "one",
-      "most"
+      "that",
+      "wanted"
      ]
     },
     {
@@ -1847,8 +1843,8 @@
       "The child goes to nursery school."
      ],
      "distractors": [
-      "belgrade",
-      "seaside"
+      "day",
+      "one"
      ]
     },
     {
@@ -1874,8 +1870,8 @@
       "We need a nanny for our son."
      ],
      "distractors": [
-      "life",
-      "most"
+      "una",
+      "primary"
      ]
     },
     {
@@ -1980,8 +1976,8 @@
       "I was very naughty."
      ],
      "distractors": [
-      "always",
-      "nice"
+      "every",
+      "at"
      ]
     },
     {
@@ -2007,8 +2003,8 @@
       "I'm grounded today, I can't go to the party."
      ],
      "distractors": [
-      "home",
-      "two"
+      "english",
+      "grow"
      ]
     },
     {
@@ -2034,8 +2030,8 @@
       "I love petting the cat."
      ],
      "distractors": [
-      "all",
-      "their"
+      "always",
+      "full"
      ]
     },
     {
@@ -2127,8 +2123,8 @@
       "Upbringing starts at home."
      ],
      "distractors": [
-      "swam",
-      "my"
+      "football",
+      "seaside"
      ]
     },
     {
@@ -2154,8 +2150,8 @@
       "Don't be rude."
      ],
      "distractors": [
-      "time",
-      "you"
+      "yard",
+      "dad"
      ]
     },
     {
@@ -2288,16 +2284,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Sećaš li se kad si prvi put došao kod nas?",
-     "translation": "Do you remember when you first came to us?",
-     "options": [
-      "Sećam se, bio sam jako nervozan!",
-      "Odrastao sam na moru.",
-      "Sećaš se, bio si nervozan!"
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I remember, I was very nervous!",
+     "accepted": [
+      "Sećam se, bio sam jako nervozan!"
      ],
-     "correct": 0
+     "distractors": [
+      "utakmicu",
+      "javim"
+     ]
     },
     {
      "id": "e3",
@@ -2349,9 +2345,9 @@
      "translation": "I finished school in Italy.",
      "answer": "pick",
      "options": [
-      "Gde si odrastao?",
-      "Šta igraju? Fudbal.",
-      "Školu sam završio u Italiji."
+      "Školu sam završio u Italiji.",
+      "Igrali smo se napolju do mraka.",
+      "Sećam se da je uvek bilo sunčano."
      ]
     },
     {
@@ -2370,9 +2366,9 @@
      "translation": "Is Tara at school? No, she's a student.",
      "answer": "pick",
      "options": [
-      "U prvom razredu, učiteljica je bila jako dobra.",
-      "Tara ide u školu? Ne, ona je studentkinja.",
-      "Kad sam bio mali, živeli smo u malom stanu."
+      "Odrastao sam na moru.",
+      "Plivali smo u moru do mraka.",
+      "Tara ide u školu? Ne, ona je studentkinja."
      ]
     },
     {

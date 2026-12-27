@@ -87,10 +87,10 @@ you: Više volim pivo nego vino. = I prefer beer to wine.
 una: Ja najviše volim vino. = Most of all I like wine.
 you: Važi. Idemo! = OK. Let's go!
 
-qe: Does Alberto like the Italian film? -> No | Yes | He doesn't know it
-qe: What does Alberto prefer, beer or wine? -> Beer | Wine | Neither
-say una: Sviđa ti se ovaj film? = Do you like this film? -> Ne sviđa mi se. | Ne sviđaju mi se. | Sviđaju mi se.
-say una: Volim koncerte! = I love concerts! -> I ja! | Ni meni. | Sviđa ti se.
+qs: Šta Alberto voli? -> Koncerte | Filmove | Vino @6
+qs: Ko najviše voli vino? -> Una | Alberto | Marko @9
+fill: Ne ___ mi se. = I don't like it. -> sviđa | sviđaju
+s listen: I ja! = Me too.
 q: “I prefer beer”: -> Više volim pivo. | Najviše pivo. | Volim više pivo nego.
 match: mrzim = I hate; više volim = I prefer; nego = than; uopšte = at all; film = film
 
@@ -151,7 +151,7 @@ s tiles: Sviđa li ti se? = Do you like it?
 grammar: svida-mi-se
 s listen: Da li ti se sviđa Beograd? = Do you like Belgrade?
 say ana: Sviđa li ti se ova muzika? = Do you like this music? -> Sviđa mi se! | Sviđa ti se! | Sviđaju mi se.
-say vesna: Volite li Srbiju? = Do you love Serbia? -> Volim! | Volite! | Voli.
+s tiles-en: Volite li Srbiju? = Do you love Serbia?
 s pick: Volite li kafu? = Do you like coffee?
 s type: Sviđa ti se film? = Do you like the film?
 s tiles-en: Kako ti se sviđa Beograd? = How do you like Belgrade?
@@ -163,7 +163,7 @@ s tiles: Sviđa mi se! – I meni! = I like it! – Me too!
 grammar: svida-mi-se
 s listen: Ne sviđa mi se. – Ni meni. = I don't like it. – Me neither.
 say una: Sviđa mi se ovaj kafić. = I like this café. -> I meni! | I ja. | Ni meni.
-say marko: Ne volim ponedeljak. = I don't like Mondays. -> Ni ja! | I ja! | Ni meni se.
+s type: Ni ja! = Me neither!
 note: After *volim*: *I ja / Ni ja*. After *sviđa mi se*: *I meni / Ni meni*.
 s pick: Volim pivo! – I ja! = I like beer! – Me too!
 s type: Ni meni se ne sviđa. = I don't like it either.
@@ -188,7 +188,7 @@ roleplay: Your turn: decide what to do tonight
 + Najviše volim vino. -> end
 - Više volim pivo više vino. :: “Than” is *nego*: *više volim pivo nego vino*.
 
-say ana: Šta voliš više, more ili planinu? = What do you prefer, the sea or the mountains? -> Više volim more. | Volim više. | More je.
+s tiles: Više volim more. = I prefer the sea.
 s type: Volim Beograd, ali više volim Italiju. = I love Belgrade, but I prefer Italy.
 s tiles: Najviše mi se sviđa centar. = I like the centre most of all.
 s listen: Sviđaju mi se jabuke. = I like apples.

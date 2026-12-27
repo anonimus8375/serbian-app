@@ -81,10 +81,10 @@ stefan: Baš mi je žao, ne mogu. Već imam planove. = I'm really sorry, I can't
 you: Nema veze. Može drugi put! = Never mind. Another time!
 stefan: Sigurno! Hvala na pozivu. = Definitely! Thanks for the invitation.
 
-qe: Who is coming to the barbecue? -> Marko and Ana | Vesna and Stefan | Nobody, it's raining
-qe: Why can't Stefan come? -> He already has plans | He's ill in bed | He's working all day
-say you: Hoćeš da dođeš u subotu? = Do you want to come on Saturday? -> Rado! | Rado je! | Dođeš.
-say stefan: Ne mogu, žao mi je. = I can't, I'm sorry. -> Nema veze, drugi put! | Nema veze, drugi put je. | Žao je.
+qs: Ko dolazi na roštilj? -> Marko i Ana | Vesna i Stefan | Niko @4
+qs: Zašto Stefan ne može da dođe? -> Već ima planove | Bolestan je | Radi ceo dan @8
+s listen: Hoćeš da dođeš u subotu? = Do you want to come on Saturday?
+s tiles: Nema veze, drugi put! = Never mind, another time!
 q: “What should I bring?”: -> Šta da donesem? | Šta donesem? | Šta da doneti?
 match: roštilj = barbecue; rado = gladly; drugi put = another time; dogovoreno = agreed; poziv = invitation
 
@@ -177,7 +177,7 @@ roleplay: Your turn: invite Marko to the barbecue
 + Super, vidimo se! -> end
 - Žao mi je, ne mogu. :: It's your barbecue! Say *Vidimo se!*
 
-say jelena: Hoćeš da dođeš u Novi Sad za vikend? = Do you want to come to Novi Sad for the weekend? -> Rado, hvala na pozivu! | Rado, hvala na poziv! | Novi Sad je.
+s tiles: Rado, hvala na pozivu! = Gladly, thanks for the invitation!
 s type: Hvala na pozivu! = Thanks for the invitation!
 s tiles: Hoćete da dođete na večeru? = Do you want to come to dinner?
 s listen: Rado ću doći, ali kasnije. = I'll gladly come, but later.
@@ -195,6 +195,7 @@ s listen: Volim ćevape na roštilju. = I love ćevapi from the barbecue.
 s listen: Dolazimo u šest! = We're coming at six!
 s pick: Može sledeće subote? = How about next Saturday?
 s listen: Sledeće subote sam slobodan. = Next Saturday I'm free.
+s listen: Doneću i ja nešto. = I'll bring something too.
 
 ## extra Barbecue and picnic
 piknik = picnic [n m] | Hajde da napravimo piknik! = Let's have a picnic! | napravimo ~ napraviti = we make

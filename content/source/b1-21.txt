@@ -67,11 +67,11 @@ una: To je pas jednog kolege. Čovek čiji pas laje celu noć. = That's a collea
 you: Neko je doveo psa na žurku? = Someone brought a dog to the party?
 una: Nekako, da. Dobro došao u moju firmu! = Somehow, yes. Welcome to my company!
 
-qe: Who is Maja? -> The girl Una works with | Una's boss from her old job | A neighbour from upstairs
-qe: What's special about the tall man? -> He's the boss Una talked about | He has a very big dog with him | He's from Italy, like Alberto
-qe: What's odd about the party? -> Someone brought a dog | It's outside, in the rain | There's no food left
-say una: To je devojka sa kojom radim. = That's the girl I work with. -> Ona o kojoj stalno pričaš? | Ona o koja stalno pričaš? | To je čovek koji živi dole.
-say una: Čiji je onaj pas? = Whose is that dog? -> Ne znam, jednog kolege. | Ne znam, čija kolege. | U jednoj firmi u centru.
+qs: Ko je Maja? -> Devojka sa kojom Una radi | Devojka koja živi iznad njih | Unina šefica @1
+qs: Ko je visoki čovek? -> Šef o kojem je Una pričala | Kolega koji ima psa | Unin rođak @3
+qs: Šta je čudno na žurci? -> Neko je doveo psa | Šef peva | Nema hrane @8
+fill: Ona o ___ stalno pričaš? = The one you're always talking about? -> kojoj | koja
+s listen: Ne znam, jednog kolege. = I don't know, a colleague's.
 fill: To je devojka sa ___ radim. = That's the girl I work with. -> kojom | kojim | koja
 match: sa kojom = with whom (f); kojeg = whom (m); čiji = whose; negde = somewhere; nekako = somehow
 
@@ -169,7 +169,7 @@ roleplay: Your turn: who's who at the party
 + Hvala, baš je zanimljivo! -> end
 - Ljudi sa kojim radiš. :: Plural: *sa kojima*.
 
-say jelena: Ko je ta osoba? = Who's that person? -> Neko koga ne poznajem. | Neko koju ne poznajem. | Kupio bih kuću na moru.
+fill: Neko ___ ne poznajem. = Someone I don't know. -> koga | koju
 s type: Firma u kojoj radim. = The company I work for.
 s tiles: To je kafić u kojem pijem kafu. = That's the café where I have my coffee.
 s listen: Ostavio sam negde telefon. = I've left my phone somewhere.

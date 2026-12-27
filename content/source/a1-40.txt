@@ -100,12 +100,12 @@ una: Ne, Marko je nizak i ima kratku kosu. Jako je smešan! = No, Marko is short
 jelena: Ćao! Ti si Alberto? Una kaže da si jako simpatičan. = Hi! Are you Alberto? Una says you're really nice.
 you: Hvala! Ti si Jelena? Una kaže da si jako draga. = Thanks! You're Jelena? Una says you're really sweet.
 
-qe: What does Jelena look like? -> Tall, long black hair | Short, blonde hair | Short, short hair
-qe: What is Marko like? -> Funny | Serious | Tall
-say you: Kako izgleda? = What does she look like? -> Visoka je i ima dugu kosu. | Visok je i ima dugu kosu. | Ima visoka.
-say una: Kakva je Jelena? = What's Jelena like? -> Jako je draga. | Jako je drag. | Kakva je.
+qs: Šta ima Jelena? -> Dugu i crnu kosu | Kratku i plavu kosu | Kratku i crnu kosu @3
+qs: Kakav je Marko? -> Smešan | Ozbiljan | Visok @7
+fill: ___ je i ima dugu kosu. = She's tall and has long hair. -> Visoka | Visok
+fill: Jako je ___. = She's really sweet. -> draga | drag
 q: “She has blue eyes”: -> Ima plave oči. | Je plave oči. | Ima plava oči.
-match: visok = tall (m); nizak = short (m); kosa = hair; oči = eyes; draga = sweet, kind (feminine)
+match: visok = tall (m); kosa = hair; oči = eyes; draga = sweet, kind (feminine)
 
 ## lesson Tall and short [parts]
 s tiles: Visoka je. = She's tall.

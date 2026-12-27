@@ -386,68 +386,65 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How many suitcases do they check in?",
-     "optionsLang": "en",
+     "question": "*Koliko kofera imaju?*",
+     "optionsLang": "sr",
      "options": [
-      "None",
-      "One",
-      "Two"
+      "Jedan",
+      "Dva",
+      "Tri"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Alberto: *Jedan kofer. Ostalo je ručni prtljag.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How late is the flight?",
-     "optionsLang": "en",
+     "question": "*Koliko kasni let?*",
+     "optionsLang": "sr",
      "options": [
-      "About an hour",
-      "Two hours",
-      "It's cancelled"
+      "Oko sat vremena",
+      "Dva sata",
+      "Pet minuta"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Službenica: *Izvolite. Ukrcavanje je na izlazu pet. Let malo kasni, oko sat vremena.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Who's waiting at arrivals?",
-     "optionsLang": "en",
+     "question": "*Ko ih čeka ispred izlaza?*",
+     "optionsLang": "sr",
      "options": [
       "Jelena",
-      "Alberto's mum",
-      "Luka"
+      "Luka",
+      "Mama"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Luka: *Sleteli ste? Čekam vas ispred izlaza!*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "sluzbenica",
-     "line": "Prozor ili prolaz?",
-     "translation": "Window or aisle?",
-     "options": [
-      "Pola kile, molim.",
-      "Prozor, molim te.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Window, please!",
+     "accepted": [
       "Prozor, molim Vas."
      ],
-     "correct": 2
+     "distractors": [
+      "slobodno",
+      "krevet"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Gde ste?",
-     "translation": "Where are you?",
-     "options": [
-      "Sleteli smo, čekamo kofer.",
-      "Sleteo sam kofer, čekamo.",
-      "U subotu, i treba mi pomoć!"
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Sleteli smo, čekamo kofer.",
+     "translation": "We've landed, we're waiting for the suitcase.",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -515,9 +512,9 @@
      "translation": "How many suitcases have you got?",
      "answer": "pick",
      "options": [
-      "Moj kofer nije stigao.",
-      "Avion sleće u pet.",
-      "Koliko kofera imate?"
+      "Prošli smo kontrolu.",
+      "Koliko kofera imate?",
+      "Roditelje retko vidim."
      ]
     },
     {
@@ -540,8 +537,8 @@
       "Check-in starts two hours before the flight."
      ],
      "distractors": [
-      "i'm",
-      "on"
+      "full",
+      "you"
      ]
     },
     {
@@ -639,9 +636,9 @@
      "translation": "Liquids can't go in hand luggage.",
      "answer": "pick",
      "options": [
-      "Imam jedan kofer.",
+      "Moj kofer nije stigao.",
       "Tečnosti ne mogu u ručni prtljag.",
-      "Prošli smo kontrolu."
+      "Avion poleće za deset minuta."
      ]
     },
     {
@@ -664,8 +661,8 @@
       "Put the laptop here, please."
      ],
      "distractors": [
-      "is",
-      "security"
+      "hour",
+      "parents'"
      ]
     },
     {
@@ -764,8 +761,8 @@
      "answer": "pick",
      "options": [
       "Naš let je otkazan!",
-      "Imamo kašnjenje zbog kiše.",
-      "Zbog kašnjenja smo stigli kasno."
+      "Stavite laptop ovde, molim Vas.",
+      "Kada je ukrcavanje?"
      ]
     },
     {
@@ -788,8 +785,8 @@
       "When does the plane take off?"
      ],
      "distractors": [
-      "see",
-      "rain"
+      "on",
+      "it's"
      ]
     },
     {
@@ -886,9 +883,9 @@
      "translation": "I'm sitting by the window, and Una's on the aisle.",
      "answer": "pick",
      "options": [
-      "Kašnjenje je sat vremena.",
+      "Kontrola je brza.",
       "Ja sedim do prozora, a Una do prolaza.",
-      "Ukrcavanje počinje za deset minuta."
+      "Moj kofer nije stigao."
      ]
     },
     {
@@ -911,8 +908,8 @@
       "The plane takes off in ten minutes."
      ],
      "distractors": [
-      "bus",
-      "with"
+      "hand",
+      "airport"
      ]
     },
     {
@@ -1010,8 +1007,8 @@
      "translation": "My suitcase hasn't arrived.",
      "answer": "pick",
      "options": [
-      "Pokvario mi se telefon.",
-      "Avion poleće za deset minuta.",
+      "Kada sleće tvoj avion? Sleće u pet.",
+      "Prošli smo kontrolu za pet minuta.",
       "Moj kofer nije stigao."
      ]
     },
@@ -1035,8 +1032,8 @@
       "They stole his phone at the airport."
      ],
      "distractors": [
-      "only",
-      "rain"
+      "starts",
+      "delay"
      ]
     },
     {
@@ -1134,9 +1131,9 @@
      "translation": "When does your plane land? It lands at five.",
      "answer": "pick",
      "options": [
-      "Mama nas čeka sa ručkom.",
+      "Kašnjenje je sat vremena.",
       "Kada sleće tvoj avion? Sleće u pet.",
-      "Tečnosti stavite u kesu."
+      "Prozor, molim Vas."
      ]
     },
     {
@@ -1160,7 +1157,7 @@
      ],
      "distractors": [
       "full",
-      "outside"
+      "easy"
      ]
     },
     {
@@ -1235,9 +1232,9 @@
      "translation": "Gate number five is on the left.",
      "answer": "pick",
      "options": [
-      "Volim da letim avionom.",
       "Izlaz broj pet je levo.",
-      "Idemo kod roditelja za Božić."
+      "Kada sleće tvoj avion? Sleće u pet.",
+      "Čekam te ispred izlaza."
      ]
     },
     {
@@ -1256,9 +1253,9 @@
      "translation": "The belt doesn't work.",
      "answer": "pick",
      "options": [
-      "Pojas ne radi.",
-      "Na aerodromu je uvek gužva.",
-      "Avion kasni."
+      "Imamo kašnjenje zbog kiše.",
+      "Koliko imate prtljaga?",
+      "Pojas ne radi."
      ]
     },
     {
@@ -1277,9 +1274,9 @@
      "translation": "Put liquids in a bag.",
      "answer": "pick",
      "options": [
+      "Kofer je težak.",
       "Tečnosti stavite u kesu.",
-      "Čekam te ispred izlaza.",
-      "Sleteli smo!"
+      "Ukrali su mu novčanik."
      ]
     },
     {
@@ -1298,9 +1295,9 @@
      "translation": "It's easy without luggage.",
      "answer": "pick",
      "options": [
-      "Bez prtljaga je lako.",
-      "Ukrcavanje je na izlazu pet.",
-      "Zbog kašnjenja smo stigli kasno."
+      "Avion kasni.",
+      "Gde ti je pasoš?",
+      "Bez prtljaga je lako."
      ]
     },
     {
@@ -1319,9 +1316,9 @@
      "translation": "I rarely see my parents.",
      "answer": "pick",
      "options": [
-      "Roditelje retko vidim.",
-      "Let kasni dva sata.",
-      "Zbog kašnjenja nismo stigli na ručak."
+      "Mama nas čeka sa ručkom.",
+      "Naš let je otkazan.",
+      "Roditelje retko vidim."
      ]
     },
     {
@@ -1348,9 +1345,9 @@
      "translation": "My phone's broken.",
      "answer": "pick",
      "options": [
-      "Pokvario mi se telefon.",
-      "Izgubili su mi kofer.",
-      "Voz je kasnio dva sata."
+      "Kada sleće avion iz Italije?",
+      "Kada sleće tvoj avion? Sleće u pet.",
+      "Pokvario mi se telefon."
      ]
     },
     {
@@ -1369,9 +1366,9 @@
      "translation": "They stole his wallet.",
      "answer": "pick",
      "options": [
-      "Ukrali su mu novčanik.",
-      "Let kasni dva sata.",
-      "Naš let je otkazan!"
+      "Avion je pun.",
+      "Čekam te ispred izlaza.",
+      "Ukrali su mu novčanik."
      ]
     },
     {
@@ -1390,9 +1387,9 @@
      "translation": "The plane landed on time.",
      "answer": "pick",
      "options": [
-      "Koji je broj leta?",
-      "Prošli smo kontrolu.",
-      "Avion je sleteo na vreme."
+      "Avion je sleteo na vreme.",
+      "Pojas ne radi.",
+      "Izlaz broj pet je levo."
      ]
     },
     {
@@ -1412,8 +1409,8 @@
      "answer": "pick",
      "options": [
       "Avion sleće u pet.",
-      "Vežite pojas, poleće avion!",
-      "Avion je sleteo na vreme."
+      "Naš let je otkazan!",
+      "Kontrola je brza."
      ]
     },
     {
@@ -1433,8 +1430,8 @@
      "answer": "pick",
      "options": [
       "Prošli smo kontrolu za pet minuta.",
-      "Moj kofer nije stigao.",
-      "Prošli smo kontrolu."
+      "Naš let je otkazan!",
+      "Volim da letim avionom."
      ]
     },
     {
@@ -1461,9 +1458,9 @@
      "translation": "I want to sit by the window.",
      "answer": "pick",
      "options": [
-      "Ukrali su mu telefon na aerodromu.",
       "Hoću da sedim do prozora.",
-      "Na aerodromu je bilo puno ljudi."
+      "Avion sleće u pet.",
+      "Gde je moje sedište?"
      ]
     },
     {
@@ -1482,8 +1479,8 @@
      "translation": "How long is the flight?",
      "answer": "pick",
      "options": [
-      "Mama nas čeka sa ručkom.",
-      "Ja sedim do prozora, a Una do prolaza.",
+      "Kontrola je bila brza.",
+      "Sleteo sam!",
       "Koliko traje let?"
      ]
     },
@@ -1503,9 +1500,9 @@
      "translation": "The bus was half an hour late.",
      "answer": "pick",
      "options": [
-      "Moj kofer nije stigao.",
-      "Koliko imate prtljaga?",
-      "Autobus je kasnio pola sata."
+      "Stavite kofer ovde.",
+      "Autobus je kasnio pola sata.",
+      "Izvinite zbog kašnjenja."
      ]
     },
     {
@@ -1524,9 +1521,9 @@
      "translation": "I'm flying to Italy on Friday.",
      "answer": "pick",
      "options": [
-      "Sedi do prolaza, imaš više mesta.",
       "Letim za Italiju u petak.",
-      "Gde ti je kofer?"
+      "Idemo kod roditelja za Božić.",
+      "Stavite kofer ovde."
      ]
     },
     {
@@ -1545,9 +1542,9 @@
      "translation": "Because of the delay we didn't make it to lunch.",
      "answer": "pick",
      "options": [
-      "Kontrola je bila brza.",
+      "Lidija nas čeka sa ručkom.",
       "Zbog kašnjenja nismo stigli na ručak.",
-      "Kašnjenje je sat vremena."
+      "Koliko imate prtljaga?"
      ]
     },
     {
@@ -1568,7 +1565,7 @@
      "options": [
       "Lidija nas čeka sa ručkom.",
       "Let kasni dva sata.",
-      "Čekam te ispred izlaza."
+      "Na aerodromu je bilo puno ljudi."
      ]
     },
     {
@@ -1628,8 +1625,8 @@
       "We went through customs."
      ],
      "distractors": [
-      "five",
-      "laptop"
+      "quick",
+      "have"
      ]
     },
     {
@@ -1655,8 +1652,8 @@
       "There's a queue at passport control."
      ],
      "distractors": [
-      "before",
-      "sit"
+      "stole",
+      "room"
      ]
     },
     {
@@ -1682,8 +1679,8 @@
       "The plane is on the runway."
      ],
      "distractors": [
-      "one",
-      "an"
+      "land",
+      "bag"
      ]
     },
     {
@@ -1814,8 +1811,8 @@
       "Take-off is at eight."
      ],
      "distractors": [
-      "we",
-      "laptop"
+      "to",
+      "security"
      ]
     },
     {
@@ -1841,8 +1838,8 @@
       "The crew was kind."
      ],
      "distractors": [
-      "delay",
-      "at"
+      "italy",
+      "off"
      ]
     },
     {
@@ -1868,8 +1865,8 @@
       "I'm afraid of turbulence."
      ],
      "distractors": [
-      "lost",
-      "fasten"
+      "lots",
+      "lasts"
      ]
     },
     {
@@ -2051,16 +2048,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Kako je bio let?",
-     "translation": "How was the flight?",
-     "options": [
-      "Dobro, samo je malo otkazan.",
-      "Dobro, samo je malo kasnio.",
-      "U gužvi smo, kasnimo malo."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Good, it was just a bit late.",
+     "accepted": [
+      "Dobro, samo je malo kasnio."
      ],
-     "correct": 1
+     "distractors": [
+      "javiću",
+      "prtljag"
+     ]
     },
     {
      "id": "e3",
@@ -2113,9 +2110,9 @@
      "translation": "The plane's full.",
      "answer": "pick",
      "options": [
-      "Avion je pun.",
-      "Bez prtljaga je lako.",
-      "Čekam te ispred izlaza."
+      "Moji roditelji jedva čekaju Unu.",
+      "Gde ti je pasoš?",
+      "Avion je pun."
      ]
     },
     {
@@ -2134,9 +2131,9 @@
      "translation": "Because of the delay we arrived late.",
      "answer": "pick",
      "options": [
-      "Zbog kašnjenja smo stigli kasno.",
-      "Gde je moje sedište?",
-      "Sleteo sam!"
+      "Avion kasni.",
+      "Kofer je težak.",
+      "Zbog kašnjenja smo stigli kasno."
      ]
     },
     {

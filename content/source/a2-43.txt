@@ -88,10 +88,10 @@ una: Šta je važnije, veći stan ili bolji kraj? = What's more important, a big
 you: Više volim bolji kraj. = I prefer a better neighbourhood.
 una: I ja! Onda drugi. Što pre, to bolje! = Me too! Then the second one. The sooner, the better!
 
-qe: Which flat is cheaper? -> The second | The first | Both the same
-qe: What does Alberto prefer? -> A better neighbourhood | A bigger flat, further out | A bigger kitchen
-say una: Koji je bolji? = Which one is better? -> Prvi je bolji. | Prvi je dobar. | Bolji je prvi je.
-say una: Šta više voliš, more ili planinu? = What do you prefer, the sea or the mountains? -> Više volim more. | Više volim mora. | Volim više je.
+qs: Koji je stan jeftiniji? -> Drugi | Prvi @3
+qs: Šta je Albertu važnije? -> Bolji kraj | Veći stan | Veća kuhinja @8
+s tiles: Prvi je bolji. = The first one is better.
+fill: Više volim ___. = I prefer the sea. -> more | mora
 q: “Belgrade is bigger than Novi Sad”: -> Beograd je veći od Novog Sada. | Beograd je veći od Novi Sad. | Beograd je velik od Novog Sada.
 match: bolji = better; gori = worse; veći = bigger; manji = smaller; skuplji = more expensive
 
@@ -187,7 +187,7 @@ roleplay: Your turn: choose a flat with Una
 + Što pre! -> end
 - Što pre, to dobro. :: *Što pre, to bolje!*
 
-say luka: Gde je bolje, u Beogradu ili u Italiji? = Where is it better, in Belgrade or in Italy? -> Manje-više isto! | Manje-više bolji! | Bolje je.
+s listen: Manje-više isto! = More or less the same!
 s type: Ovaj telefon je jeftiniji. = This phone is cheaper.
 s tiles: Moj brat je mlađi od mene. = My brother is younger than me.
 s listen: Danas je toplije nego juče. = Today is warmer than yesterday.

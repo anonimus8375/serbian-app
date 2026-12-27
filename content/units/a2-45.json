@@ -433,55 +433,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "How do Italians drink coffee, says Alberto?",
-     "optionsLang": "en",
+     "question": "*Kako se pije kafa u Italiji?*",
+     "optionsLang": "sr",
      "options": [
-      "Slowly, for two hours",
-      "Only at home, after lunch",
-      "Quickly, at the bar"
+      "Brzo, na šanku",
+      "Samo kod kuće",
+      "Dva sata"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Alberto: *Kafa! Kod nas se pije brzo, na šanku.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What's the same in both countries?",
-     "optionsLang": "en",
+     "question": "*Šta je isto u Italiji i u Srbiji?*",
+     "optionsLang": "sr",
      "options": [
-      "Nothing at all, he says",
-      "Coffee and food",
-      "Family and driving"
+      "Ništa",
+      "Kafa",
+      "Nedeljni ručak"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *To je isto kao kod nas. Nedeljni ručak, mama kuva, svi pričaju glasno.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Šta je drugačije?",
-     "translation": "What's different?",
-     "options": [
-      "Kafa je potpuno drugačija.",
-      "Kafa je potpuno drugačiji.",
-      "Oko osam."
+     "type": "fill",
+     "text": "Kafa je potpuno ___.",
+     "translation": "Coffee is completely different.",
+     "accepted": [
+      "drugačija"
      ],
-     "correct": 0
+     "options": [
+      "drugačiji",
+      "drugačija"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Vi ste slični nama!",
-     "translation": "You're similar to us!",
-     "options": [
-      "Mnogo slični!",
-      "Mnogo sličan!",
-      "Marko, naravno."
+     "type": "fill",
+     "text": "Mnogo ___!",
+     "translation": "Very similar!",
+     "accepted": [
+      "slični"
      ],
-     "correct": 0
+     "options": [
+      "slični",
+      "sličan"
+     ]
     },
     {
      "id": "e6",
@@ -562,8 +564,8 @@
      "translation": "Pizza is better back home, ćevapi here!",
      "answer": "pick",
      "options": [
-      "Una i Ana su slične.",
-      "Hrana je odlična, a ljudi još bolji.",
+      "Italijani su otvoreni kao Srbi.",
+      "Volim ove običaje.",
       "Pica je kod nas bolja, ćevapi ovde!"
      ]
     },
@@ -587,8 +589,8 @@
       "Sarma? That's only here."
      ],
      "distractors": [
-      "jacket",
-      "we"
+      "a",
+      "spend"
      ]
     },
     {
@@ -686,8 +688,8 @@
      "answer": "pick",
      "options": [
       "To je velika razlika.",
-      "Svaka kultura ima svoje običaje.",
-      "Imamo iste navike."
+      "Imamo iste navike.",
+      "Moja navika: kafa posle ručka."
      ]
     },
     {
@@ -710,8 +712,8 @@
       "People here spend more time together."
      ],
      "distractors": [
-      "pizza",
-      "cheaper"
+      "i",
+      "this"
      ]
     },
     {
@@ -809,8 +811,8 @@
      "answer": "pick",
      "options": [
       "To je naš običaj.",
-      "Porodice su slične.",
-      "Ova haljina je slična."
+      "Beograd mi je kao druga kuća.",
+      "Porodice su slične."
      ]
     },
     {
@@ -833,8 +835,8 @@
       "Everyone talks loudly, like back home."
      ],
      "distractors": [
-      "in",
-      "cheaper"
+      "own",
+      "guys"
      ]
     },
     {
@@ -933,8 +935,8 @@
      "answer": "pick",
      "options": [
       "Hrana je drugačija, ali isto dobra.",
-      "Kod nas mama isto kuva previše.",
-      "U Italiji ljudi voze isto."
+      "U Italiji ljudi voze isto.",
+      "Svaka kultura ima svoje običaje."
      ]
     },
     {
@@ -957,8 +959,8 @@
       "What's the way of driving like here?"
      ],
      "distractors": [
-      "culture",
-      "cooking"
+      "guys",
+      "that's"
      ]
     },
     {
@@ -1058,7 +1060,7 @@
      "options": [
       "Ljudi su ovde otvoreni.",
       "Brza kafa, pa na posao.",
-      "Srbi i Italijani su slični."
+      "Ljudi su ovde glasni."
      ]
     },
     {
@@ -1081,8 +1083,8 @@
       "Every culture has its own customs."
      ],
      "distractors": [
-      "custom",
-      "are"
+      "for",
+      "pizza"
      ]
     },
     {
@@ -1193,9 +1195,9 @@
      "translation": "The food is excellent, and the people even better.",
      "answer": "pick",
      "options": [
-      "Volim kulturu i ljude ovde.",
-      "Kafa sa prijateljima je najbolja.",
-      "Hrana je odlična, a ljudi još bolji."
+      "Nedeljni ručak je običaj i kod nas.",
+      "Hrana je odlična, a ljudi još bolji.",
+      "Volim kulturu i ljude ovde."
      ]
     },
     {
@@ -1218,8 +1220,8 @@
       "Belgrade is like a second home to me."
      ],
      "distractors": [
-      "do",
-      "late"
+      "italy",
+      "sunday"
      ]
     },
     {
@@ -1293,9 +1295,9 @@
      "translation": "A quick coffee, then off to work.",
      "answer": "pick",
      "options": [
-      "Život u Beogradu je zanimljiv.",
       "Brza kafa, pa na posao.",
-      "Ljudi su ovde otvoreni."
+      "Kafa sa prijateljima je običaj.",
+      "Imamo sličnu kulturu."
      ]
     },
     {
@@ -1314,8 +1316,8 @@
      "translation": "Is the coffee the same? It isn't the same.",
      "answer": "pick",
      "options": [
-      "Volim srpsku kulturu.",
-      "Velika je razlika? Nije velika.",
+      "Ovde je drugačije.",
+      "Ovde je potpuno drugačije.",
       "Kafa je ista? Nije ista."
      ]
     },
@@ -1335,9 +1337,9 @@
      "translation": "What do you eat for breakfast?",
      "answer": "pick",
      "options": [
+      "Momci su glasni u kafani.",
       "Šta jedete za doručak?",
-      "Kupio sam sličnu jaknu.",
-      "Ovde je potpuno drugačije."
+      "Kupio sam sličnu jaknu."
      ]
     },
     {
@@ -1356,8 +1358,8 @@
      "translation": "I love the culture and the people here.",
      "answer": "pick",
      "options": [
-      "Kultura je slična.",
-      "Sarma? To je samo ovde.",
+      "Ovde ljudi voze glasno, sa muzikom!",
+      "Od vožnje me boli glava.",
       "Volim kulturu i ljude ovde."
      ]
     },
@@ -1377,9 +1379,9 @@
      "translation": "It's cheaper at the bar.",
      "answer": "pick",
      "options": [
-      "Idem na pivo sa prijateljima.",
-      "Na šanku je jeftinije.",
-      "Kakav je način vožnje ovde?"
+      "Vi ste slični nama.",
+      "Nedeljni ručak je običaj i kod nas.",
+      "Na šanku je jeftinije."
      ]
     },
     {
@@ -1406,9 +1408,9 @@
      "translation": "Sunday lunch is at Mum's.",
      "answer": "pick",
      "options": [
-      "Ovde se kafa pije dugo.",
-      "Nedeljni ručak je kod mame.",
-      "Kod nas je kafa brza."
+      "Kod nas je kafa brza.",
+      "To je isto kao kod nas.",
+      "Nedeljni ručak je kod mame."
      ]
     },
     {
@@ -1429,7 +1431,7 @@
      "options": [
       "Ljudi su ovde otvoreni.",
       "Brza kafa, pa na posao.",
-      "Srbi i Italijani su slični."
+      "Ljudi su ovde glasni."
      ]
     },
     {
@@ -1448,9 +1450,9 @@
      "translation": "Families are big.",
      "answer": "pick",
      "options": [
-      "Na isti način.",
-      "Razlika je mala, samo jezik.",
-      "Porodice su velike."
+      "Kod nas je kafa brza.",
+      "Porodice su velike.",
+      "Kultura kafe je ovde posebna."
      ]
     },
     {
@@ -1469,9 +1471,9 @@
      "translation": "Coffee with friends is the best.",
      "answer": "pick",
      "options": [
-      "Kakav je način vožnje ovde?",
-      "Kafa sa prijateljima je najbolja.",
-      "Italijani su otvoreni kao Srbi."
+      "Vama se sviđa Beograd?",
+      "Hrana je drugačija, ali isto dobra.",
+      "Kafa sa prijateljima je najbolja."
      ]
     },
     {
@@ -1491,8 +1493,8 @@
      "answer": "pick",
      "options": [
       "Strani ljudi vole Beograd.",
-      "Slušam srpsku muziku.",
-      "Vama se sviđa Beograd?"
+      "Beograd mi je kao druga kuća.",
+      "Strani ljudi su uglavnom u centru."
      ]
     },
     {
@@ -1519,9 +1521,9 @@
      "translation": "Thank you!",
      "answer": "pick",
      "options": [
-      "Kod nas u Italiji jedemo testeninu.",
+      "Ovde je život drugačiji.",
       "Hvala vama!",
-      "Šta jedete za doručak?"
+      "Kod nas se večera kasno."
      ]
     },
     {
@@ -1532,9 +1534,9 @@
      "translation": "Do you like Belgrade?",
      "answer": "pick",
      "options": [
-      "Kafa je ista? Nije ista.",
-      "Kuće su ovde slične.",
-      "Vama se sviđa Beograd?"
+      "Vama se sviđa Beograd?",
+      "Volim način na koji se ljudi druže.",
+      "Kod nas je vožnja drugačija."
      ]
     },
     {
@@ -1553,9 +1555,9 @@
      "translation": "I don't like the way people drive here.",
      "answer": "pick",
      "options": [
-      "Kod nas je kafa brza.",
-      "Ne volim način vožnje ovde.",
-      "Ovde je život drugačiji."
+      "Ova haljina je slična.",
+      "Pijem kafu na šanku.",
+      "Ne volim način vožnje ovde."
      ]
     },
     {
@@ -1574,9 +1576,9 @@
      "translation": "Life in Belgrade is interesting.",
      "answer": "pick",
      "options": [
+      "Kultura je slična.",
       "Život u Beogradu je zanimljiv.",
-      "To je isto kao kod nas.",
-      "To je dobra navika."
+      "Imam loše navike."
      ]
     },
     {
@@ -1595,9 +1597,9 @@
      "translation": "Una and Ana are similar.",
      "answer": "pick",
      "options": [
-      "Svi pričaju glasno, kao kod nas.",
-      "Italijani su otvoreni kao Srbi.",
-      "Una i Ana su slične."
+      "Una i Ana su slične.",
+      "Život je lep!",
+      "Strani ljudi vole Beograd."
      ]
     },
     {
@@ -1616,9 +1618,9 @@
      "translation": "I love big families.",
      "answer": "pick",
      "options": [
-      "Imamo sličnu hranu.",
-      "Volim velike porodice.",
-      "Kafa sa prijateljima je običaj."
+      "Ovde ljudi voze glasno, sa muzikom!",
+      "To je dobra navika.",
+      "Volim velike porodice."
      ]
     }
    ]
@@ -1646,8 +1648,8 @@
      "answer": "pick",
      "options": [
       "Imamo slične običaje.",
-      "Porodice su velike.",
-      "Una i Ana su slične."
+      "Svaka kultura ima svoje običaje.",
+      "Ovde je potpuno drugačije."
      ]
     },
     {
@@ -1667,8 +1669,8 @@
      "answer": "pick",
      "options": [
       "Od vožnje me boli glava.",
-      "Ova haljina je slična.",
-      "Svaka kultura ima svoje običaje."
+      "Pijem kafu na šanku.",
+      "Velika je razlika između Beograda i sela."
      ]
     },
     {
@@ -1687,9 +1689,9 @@
      "translation": "The culture is similar.",
      "answer": "pick",
      "options": [
-      "Velika je razlika između Beograda i sela.",
-      "Kultura je slična.",
-      "Strani ljudi vole Beograd."
+      "Imamo sličnu kulturu.",
+      "Ova haljina je slična.",
+      "Kultura je slična."
      ]
     },
     {
@@ -1700,9 +1702,9 @@
      "translation": "The guys are loud in the kafana.",
      "answer": "pick",
      "options": [
-      "Volim srpsku kulturu.",
-      "Imamo sličnu kulturu.",
-      "Momci su glasni u kafani."
+      "Momci su glasni u kafani.",
+      "Kultura kafe je ovde posebna.",
+      "Imamo sličnu hranu."
      ]
     },
     {
@@ -1721,9 +1723,9 @@
      "translation": "I love Serbian culture.",
      "answer": "pick",
      "options": [
-      "Ova kafa je brza.",
-      "Šta jedete za doručak?",
-      "Volim srpsku kulturu."
+      "Kod nas mama isto kuva previše.",
+      "Volim srpsku kulturu.",
+      "Šta jedete za doručak?"
      ]
     },
     {
@@ -1742,9 +1744,9 @@
      "translation": "Una cooks Serbian food.",
      "answer": "pick",
      "options": [
-      "Kod nas mama isto kuva previše.",
-      "Una kuva srpsku hranu.",
-      "Ovde je život drugačiji."
+      "To je isto kao kod nas.",
+      "Beograd mi je kao druga kuća.",
+      "Una kuva srpsku hranu."
      ]
     }
    ]
@@ -1796,8 +1798,8 @@
       "Belgrade is the capital of Serbia."
      ],
      "distractors": [
-      "special",
-      "life"
+      "customs",
+      "culture"
      ]
     },
     {
@@ -1823,8 +1825,8 @@
       "Before the match we hear the anthem."
      ],
      "distractors": [
-      "coffee",
-      "you're"
+      "mostly",
+      "also"
      ]
     },
     {
@@ -1850,8 +1852,8 @@
       "Serbian is the official language."
      ],
      "distractors": [
-      "are",
-      "thank"
+      "interesting",
+      "terrible"
      ]
     },
     {
@@ -1978,8 +1980,8 @@
       "Thank you for your hospitality!"
      ],
      "distractors": [
-      "we",
-      "then"
+      "special",
+      "this"
      ]
     },
     {
@@ -2005,8 +2007,8 @@
       "We have a similar temperament."
      ],
      "distractors": [
-      "gives",
-      "serbs"
+      "then",
+      "after"
      ]
     },
     {
@@ -2032,8 +2034,8 @@
       "That's just a stereotype."
      ],
      "distractors": [
-      "then",
-      "this"
+      "food",
+      "everyone"
      ]
     },
     {
@@ -2129,8 +2131,8 @@
       "My family is traditional."
      ],
      "distractors": [
-      "headache",
-      "slowly"
+      "better",
+      "have"
      ]
     },
     {
@@ -2156,8 +2158,8 @@
       "Sorry for my behaviour."
      ],
      "distractors": [
-      "work",
-      "we're"
+      "all",
+      "una"
      ]
     },
     {
@@ -2317,16 +2319,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "luka",
-     "line": "Je l' Beograd kao Italija?",
-     "translation": "Is Belgrade like Italy?",
-     "options": [
-      "Malo slična, malo drugačija.",
-      "Sličan je je.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "A bit similar, a bit different.",
+     "accepted": [
       "Malo sličan, malo drugačiji."
      ],
-     "correct": 2
+     "distractors": [
+      "nismo",
+      "devetnaestog"
+     ]
     },
     {
      "id": "e3",
@@ -2378,9 +2380,9 @@
      "translation": "In the same way.",
      "answer": "pick",
      "options": [
-      "Volim ove običaje.",
-      "Na isti način.",
-      "Vožnja je potpuno drugačija."
+      "Kupio sam sličnu jaknu.",
+      "Slušam srpsku muziku.",
+      "Na isti način."
      ]
     },
     {
@@ -2399,8 +2401,8 @@
      "translation": "Foreigners say we're loud.",
      "answer": "pick",
      "options": [
+      "Hrana je odlična, a ljudi još bolji.",
       "Kod nas je ručak kasnije.",
-      "Volim ove običaje.",
       "Strani ljudi kažu da smo glasni."
      ]
     },

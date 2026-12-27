@@ -376,68 +376,64 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What do you do first at a slava?",
-     "optionsLang": "en",
+     "question": "*Šta se prvo jede na slavi?*",
+     "optionsLang": "sr",
      "options": [
-      "Cut the bread with the host",
-      "Eat a spoonful of žito",
-      "Give a toast to the host"
+      "Kolač",
+      "Žito",
+      "Sarma"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Vesna: *Hvala, deco! Uđite, prvo žito.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Which saint does Una's family celebrate?",
-     "optionsLang": "en",
+     "question": "*Koga slavi Unina porodica?*",
+     "optionsLang": "sr",
      "options": [
-      "Saint Mark",
-      "Saint George",
-      "Saint Nicholas"
+      "Svetog Marka",
+      "Svetog Nikolu"
      ],
-     "correct": 2
+     "correct": 1,
+     "note": "Miloš: *Moja porodica slavi Svetog Nikolu, kao i Unina.*"
     },
     {
      "id": "e4",
      "reviewed": true,
      "type": "choice",
-     "question": "Why is there no meat on Saint Nicholas's day?",
-     "optionsLang": "en",
+     "question": "*Zašto je hrana u decembru posna?*",
+     "optionsLang": "sr",
      "options": [
-      "It's too expensive",
-      "It's during a fast",
-      "Nobody likes it"
+      "Meso je skupo",
+      "Vesna je na dijeti",
+      "Post je"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Vesna: *Ali u decembru je post, pa je hrana posna: riba i pasulj.*"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Uđite, uđite!",
-     "translation": "Come in, come in!",
-     "options": [
-      "Srećna slava, domaćice!",
-      "Niz ulicu, pa kroz park.",
-      "Srećan slava, domaćice!"
+     "type": "fill",
+     "text": "___ slava, domaćice!",
+     "translation": "Happy slava, hostess!",
+     "accepted": [
+      "Srećna"
      ],
-     "correct": 0
+     "options": [
+      "Srećan",
+      "Srećna"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "vesna",
-     "line": "Prvo žito, izvolite.",
-     "translation": "First the žito, please.",
-     "options": [
-      "Nas četvoro, molim.",
-      "Hvala. Srećan put!",
-      "Hvala. Srećna slava!"
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Hvala. Srećna slava!",
+     "translation": "Thank you. Happy slava!",
+     "answer": "type"
     },
     {
      "id": "e7",
@@ -521,9 +517,9 @@
      "translation": "It's an old tradition.",
      "answer": "pick",
      "options": [
-      "Znam domaćina, on je moj drug.",
       "To je stara tradicija.",
-      "Hajde da upalimo sveću."
+      "Koju slavu slavite?",
+      "Njegova zdravica je bila duga."
      ]
     },
     {
@@ -547,7 +543,7 @@
      ],
      "distractors": [
       "church",
-      "celebrate"
+      "which"
      ]
     },
     {
@@ -645,9 +641,9 @@
      "translation": "Guests come all day long.",
      "answer": "pick",
      "options": [
-      "Znam domaćina, on je moj drug.",
       "Danas je kod nas sve svečano.",
-      "Gosti dolaze ceo dan."
+      "Gosti dolaze ceo dan.",
+      "Žito se jede prvo."
      ]
     },
     {
@@ -670,8 +666,8 @@
       "You don't need an invitation for a slava."
      ],
      "distractors": [
-      "first",
-      "today"
+      "žito",
+      "place"
      ]
     },
     {
@@ -769,9 +765,9 @@
      "translation": "The slava bread's cut at noon.",
      "answer": "pick",
      "options": [
-      "Prvo da upalimo sveću.",
-      "Slavski kolač se seče u podne.",
-      "Slavski kolač pravi Lidija."
+      "Hoćete li da upalimo svetlo?",
+      "U decembru je post.",
+      "Slavski kolač se seče u podne."
      ]
     },
     {
@@ -794,8 +790,8 @@
       "The priest's coming around ten."
      ],
      "distractors": [
-      "do",
-      "waiting"
+      "one",
+      "are"
      ]
     },
     {
@@ -891,8 +887,8 @@
      "answer": "pick",
      "options": [
       "Posna sarma je bez mesa.",
-      "Žito se jede prvo.",
-      "Živeli domaćini!"
+      "Za slavu ne treba poziv.",
+      "Trpeza je puna hrane."
      ]
     },
     {
@@ -915,7 +911,7 @@
       "Fasting food isn't always a diet!"
      ],
      "distractors": [
-      "are",
+      "hosts",
       "spread"
      ]
     },
@@ -1015,8 +1011,8 @@
      "answer": "pick",
      "options": [
       "Njegova zdravica je bila duga.",
-      "Hrana je posna.",
-      "Žito se jede prvo."
+      "Kakva trpeza!",
+      "Živeli domaćini!"
      ]
     },
     {
@@ -1039,7 +1035,7 @@
       "Everything's festive at our place today."
      ],
      "distractors": [
-      "flowers",
+      "and",
       "you've"
      ]
     },
@@ -1138,9 +1134,9 @@
      "translation": "You've looked after us beautifully.",
      "answer": "pick",
      "options": [
-      "To je stara tradicija.",
-      "Naši običaji su stari.",
-      "Lepo ste nas ugostili."
+      "Kod nas je to tradicija.",
+      "Lepo ste nas ugostili.",
+      "Naši običaji su stari."
      ]
     },
     {
@@ -1164,7 +1160,7 @@
      ],
      "distractors": [
       "after",
-      "nicholas"
+      "nenad"
      ]
     },
     {
@@ -1247,9 +1243,9 @@
      "translation": "It was festive and beautiful.",
      "answer": "pick",
      "options": [
+      "Žito se jede prvo.",
       "Bilo je svečano i lepo.",
-      "Srećna slava, domaćine!",
-      "Svaka porodica slavi jednog sveca."
+      "Hvala. Srećna slava!"
      ]
     },
     {
@@ -1268,9 +1264,9 @@
      "translation": "Granny crosses herself before lunch.",
      "answer": "pick",
      "options": [
+      "Žito se jede prvo.",
       "Baba se prekrsti pre ručka.",
-      "Za slavu se dugo kuva.",
-      "Uzmi samo jednu kašiku."
+      "Slavski kolač pravi Lidija."
      ]
     },
     {
@@ -1361,7 +1357,7 @@
      ],
      "distractors": [
       "let's",
-      "festive"
+      "everything's"
      ]
     },
     {
@@ -1387,8 +1383,8 @@
       "She wears a small gold cross."
      ],
      "distractors": [
-      "nenad",
-      "fasting"
+      "own",
+      "december"
      ]
     },
     {
@@ -1415,7 +1411,7 @@
      ],
      "distractors": [
       "know",
-      "meat"
+      "no"
      ]
     },
     {
@@ -1546,8 +1542,8 @@
       "It's a big celebration."
      ],
      "distractors": [
-      "has",
-      "which"
+      "old",
+      "family"
      ]
     },
     {
@@ -1573,8 +1569,8 @@
       "The priest blessed the house."
      ],
      "distractors": [
-      "slava",
-      "which"
+      "celebrates",
+      "family"
      ]
     },
     {
@@ -1601,7 +1597,7 @@
      ],
      "distractors": [
       "with",
-      "has"
+      "old"
      ]
     },
     {
@@ -1788,9 +1784,9 @@
      "translation": "Which saint is it today?",
      "answer": "pick",
      "options": [
-      "Koju slavu slavite?",
-      "Koji svetac je danas?",
-      "Trpeza je puna hrane."
+      "Bilo je divno, hvala vam.",
+      "Posna sarma je bez mesa.",
+      "Koji svetac je danas?"
      ]
     },
     {
@@ -1809,9 +1805,9 @@
      "translation": "Let's light the candle.",
      "answer": "pick",
      "options": [
+      "Živeli domaćini!",
       "Hajde da upalimo sveću.",
-      "Domaćini čekaju ispred kuće.",
-      "Hvala, sve je bilo odlično!"
+      "Domaćini čekaju ispred kuće."
      ]
     },
     {
@@ -1830,9 +1826,9 @@
      "translation": "Shall we turn on the light?",
      "answer": "pick",
      "options": [
+      "Žito se jede prvo.",
       "Hoćete li da upalimo svetlo?",
-      "Mi ne slavimo taj praznik.",
-      "Žito se jede prvo."
+      "Mi ne slavimo taj praznik."
      ]
     },
     {
@@ -1843,8 +1839,8 @@
      "translation": "Our customs are old.",
      "answer": "pick",
      "options": [
-      "Koju slavu slavite?",
-      "Baba se prekrsti pre ručka.",
+      "Šta se danas slavi?",
+      "Hvala što ste nas ugostili.",
       "Naši običaji su stari."
      ]
     },
@@ -1856,8 +1852,8 @@
      "translation": "With us, that's a tradition.",
      "answer": "pick",
      "options": [
+      "Hrana je posna.",
       "Za slavu ne treba poziv.",
-      "Danas je kod nas sve svečano.",
       "Kod nas je to tradicija."
      ]
     },
@@ -1877,9 +1873,9 @@
      "translation": "Lidija makes the slava bread.",
      "answer": "pick",
      "options": [
-      "Kolač se seče u podne.",
       "Slavski kolač pravi Lidija.",
-      "Za zdravlje domaćina!"
+      "Sveštenik dolazi oko deset.",
+      "Slavski kolač je na stolu."
      ]
     }
    ]

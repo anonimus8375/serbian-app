@@ -94,10 +94,10 @@ prodavacica: Imate li sitno? = Do you have change?
 you: Nemam, izvinite. = I don't, sorry.
 prodavacica: Nema problema. Izvolite. = No problem. Here you are.
 
-qe: How much is the water? -> 120 dinars | 250 dinars | 370 dinars
-qe: Why doesn't Alberto buy the juice? -> It's expensive | There's none | He doesn't like juice
-say prodavacica: Koliko košta? Sto dvadeset dinara. = How much? 120 dinars. -> Izvolite. | Skupo je, hvala. | +Može.
-say prodavacica: Imate li sitno? = Do you have change? -> Nemam, izvinite. | Nema problema. | Imam hiljadu.
+qs: Koliko košta voda? -> Sto dvadeset dinara | Dvesta pedeset dinara | Trista sedamdeset dinara @3
+qs: Šta je skupo? -> Sok | Voda | Kafa @6
+s listen: Koliko košta? Sto dvadeset dinara. = How much is it? A hundred and twenty dinars.
+s listen: Nemam, izvinite. = I don't, sorry.
 q: “How much is it?”: -> Koliko košta? | Koliko koštaju? | Kako košta?
 match: skupo = expensive; sitno = change; cena = price; jeftino = cheap; dinara = dinars (after numbers)
 
@@ -199,7 +199,7 @@ roleplay: Your turn: buy something at the kiosk
 + Imam, izvolite sto dvadeset. -> end
 - Nema problema. :: That's what she says. You: *Nemam, izvinite*.
 
-say una: Koliko košta stan? = How much is the flat? -> Petsto evra. | Petsto evro. | Pet evro.
+fill: Petsto ___. = Five hundred euros. -> evra | evro
 s type: Pivo košta dvesta pedeset dinara. = The beer costs two hundred and fifty dinars.
 s tiles: Cena je trista dinara. = The price is three hundred dinars.
 s listen: Imate li sitno? Nemam. = Do you have change? I don't.

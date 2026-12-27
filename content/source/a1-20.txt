@@ -35,6 +35,9 @@ kajmaka = kajmak (after još malo: još malo kajmaka)
 voli = (he, she) loves, likes
 još malo = a little more
 
+## forms
+obožava ~ obožavati = (he, she) loves, adores
+
 ## english
 cheese = sir
 with cheese = sa sirom
@@ -88,10 +91,10 @@ you: Obožavam kajmak! = I adore kajmak!
 una: Može još malo? = A little more?
 you: Može! = Sure!
 
-qe: What kind of burek does Una have? -> With cheese | With meat | With nothing
-qe: What does Alberto adore? -> Kajmak | Ajvar | Yoghurt
-say una: Hoćeš burek? = Do you want burek? -> Može! Sa sirom. | Sa sirom je ljuto. | Zove se Luka.
-say konobar: Izvolite, pljeskavica. = Here you are, pljeskavica. -> Hvala! Je l' ljuto? | Hvala! Ljuto je? Ne. | Ja sam Alberto, novi komšija.
+qs: Šta hoće Una? -> Burek sa sirom | Burek sa mesom | Pljeskavicu @3
+qs: Šta obožava Alberto? -> Kajmak | Ajvar | Jogurt @9
+s listen: Može! Sa sirom. = Sure! With cheese.
+s tiles: Hvala! Je l' ljuto? = Thanks! Is it spicy?
 q: “It's really delicious!”: -> Baš je ukusno! | Baš je ukusan! | Baš ukusno je!
 match: burek = burek; kajmak = kajmak; ajvar = ajvar; jogurt = yoghurt (drunk with burek); baš je ukusno = it's really delicious
 
@@ -188,7 +191,7 @@ roleplay: Your turn: a day of Serbian food
 + Ne, hvala. Previše je. -> end
 - Kajmak je ljut. :: Kajmak isn't spicy! Answer the question: *Može!*
 
-say lidija: Hoćeš sarmu? = Do you want some sarma? -> Može, obožavam sarmu! | Obožavam sarma! | Sarmu je ukusno.
+s tiles: Može, obožavam sarmu! = Sure, I love sarma!
 s type: Ćevapi, pljeskavica i kajmak! = Ćevapi, pljeskavica and kajmak!
 s tiles: Ovo nije slatko. = This isn't sweet.
 s listen: Može još malo? = A little more?

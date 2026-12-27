@@ -114,9 +114,9 @@ tara: Doručak! Nevina sam! Imam alibi, spavala sam. = Breakfast! I'm innocent! 
 una: Biće da je tata. On je na dijeti. = It's probably Dad. He's on a diet.
 nenad: Ja?! Ne može biti, ja sam bio u bašti! = Me?! It can't be, I was in the garden!
 
-qe: What was the first clue? -> Crumbs | A shoe | A knife
-qe: What is Tara's alibi? -> She was asleep | She was in the garden | She was at university
-say duda: Kolač je nestao! = The cake has disappeared! -> Nije valjda! | Nisam valjda! | Nije loša!
+qs: Šta je detektiv prvo našao? -> Mrvice | Nož | Brkove @3
+qs: Koji je Tarin alibi? -> Spavala je | Bila je u bašti | Bila je na fakultetu @6
+fill: ___ valjda! = Don't tell me! -> Nije | Nisam
 s pick: Mora da je bio gladan, taj lopov. = That thief must have been hungry.
 match: mrvice = crumbs; lopov = thief; svedok = witness; detektiv = detective; sumnjiva = suspicious (feminine)
 
@@ -128,8 +128,8 @@ you: Mali su… Izgleda da to nisu cipele. To je šapa! = They're small… It lo
 una: I dlake! Sigurno je mačka! = And hairs! It must be the cat!
 tara: Vidi je, spava ispod stola! A brkovi puni šećera! = Look at her, asleep under the table! And her whiskers full of sugar!
 
-qe: Who was the thief? -> The cat | Nenad | Tara
-say una: Zašto Marko ne odgovara? = Why isn't Marko answering? -> Mora da spava. | Mora spavati je. | Mali i miran, blizu mora.
+qs: Ko je lopov? -> Mačka | Nenad | Tara @5
+s tiles: Mora da spava. = He must be asleep.
 fill: ___ da je zaboravio. = He must have forgotten. -> Mora | Moram | Moraš
 grammar: deduction
 s pick: Pretpostavljam da niko nije video lopova. = I suppose nobody saw the thief.

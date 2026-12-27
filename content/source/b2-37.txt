@@ -111,11 +111,11 @@ you: Jeste! Treba mi vremena da se naviknem. = Yes! I need time to get used to i
 lidija: I ja sam "ti"! A i baba, i Mira, i Zoran. = And I'm "ti" too! And so are Granny, Mira and Zoran.
 you: Hvala Vam… Hvala ti! Omaklo mi se! = Thank you… Thank you! It slipped out!
 
-qe: What does Nenad propose? -> That Alberto call him *ti* | That Alberto find a new job | A football bet
-qe: What is respect, according to Lidija? -> Doing the washing-up | Saying *Vi* to everybody | Wearing a tie at lunch
-qe: How does Alberto manage? -> He keeps slipping back to *Vi* | He refuses and leaves the room | He's perfect at it from the first day
-say stefan: Zašto mi persiraš? Drugari smo! = Why are you saying *Vi* to me? We're mates! -> Izvini, omaklo mi se! | Izvinite, omaklo mi se! | Sa "Poštovani".
-say direktorka: Slobodno me zovite po imenu. = Feel free to call me by my first name. -> Hvala Vam, Marija. | Hvala ti, prezime. | Sa "Poštovani".
+qs: Šta Nenad predlaže? -> Da kažemo "ti" | Da idemo na utakmicu | Da nađemo posao @5
+qs: Šta je poštovanje, po Lidiji? -> Kad opereš sudove | Kad kažeš "Vi" | Kad nosiš odelo @7
+qs: Šta Albertu treba? -> Malo vremena | Još kafe | Nov posao @11
+fill: ___, omaklo mi se! = Sorry, it slipped out! (to a friend) -> Izvini | Izvinite
+s type: Hvala Vam, Marija. = Thank you, Marija. (polite)
 fill: Možemo li da ___ na ti? = Can we switch to *ti*? -> pređemo | pređem | pređi
 grammar: offering-ti
 match: navika = habit; poštovanje = respect; prezime = surname; kravata = tie; drugar = mate; pristojan = polite (m)
@@ -240,6 +240,7 @@ s pick: Biografija je obavezna, slika nije. = A CV is compulsory, a photo isn't.
 s listen: Meni je persiranje normalno. = To me, saying *Vi* is normal.
 s pick: Mira i ja smo još na Vi. = Mira and I are still on formal terms.
 s listen: Starijima treba dati mesto u autobusu. = You should give older people your seat on the bus.
+s tiles-en: Na Vi smo, naravno. = We're on formal terms, of course.
 
 ## extra Titles
 titula = title [n f] | Ne volim titule. = I don't like titles. | titule = titles

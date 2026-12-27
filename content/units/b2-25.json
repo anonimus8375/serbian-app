@@ -419,27 +419,29 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Why does Alberto ask the waiter to slow down?",
-     "optionsLang": "en",
+     "question": "*Zašto konobar treba da priča sporije?*",
+     "optionsLang": "sr",
      "options": [
-      "It's noisy",
-      "He's on the phone",
-      "He doesn't like him"
+      "Bučno je",
+      "Alberto se žuri",
+      "Marko spava"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Izvinite, možete li malo sporije? Buka je.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Alberto order?",
-     "optionsLang": "en",
+     "question": "*Šta Alberto naručuje?*",
+     "optionsLang": "sr",
      "options": [
-      "Pancakes and a cold juice",
-      "Scrambled eggs and coffee",
-      "Only a glass of water"
+      "Burek i sok",
+      "Samo vodu",
+      "Kajganu i dve kafe"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Alberto: *Kajganu, molim. I dve kafe.*"
     },
     {
      "id": "e4",
@@ -465,9 +467,9 @@
      "translation": "Hey there, man! Over here, there's room!",
      "answer": "pick",
      "options": [
-      "Jede ko vuk.",
-      "Nek' dođe i Miloš.",
-      "Đe si, bre! Ajmo vamo, ima mesta!"
+      "Kafa il' čaj?",
+      "Đe si, bre! Ajmo vamo, ima mesta!",
+      "Dolaziš večeras?"
      ]
     },
     {
@@ -547,42 +549,37 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Una tell Marko?",
-     "optionsLang": "en",
+     "question": "*Šta Marko guta kad priča?*",
+     "optionsLang": "sr",
      "options": [
-      "He eats much too fast",
-      "He's always late",
-      "He swallows syllables"
+      "Slogove",
+      "Kafu",
+      "Kajganu"
      ],
-     "correct": 2
+     "correct": 0,
+     "note": "Una: *Marko, gutaš slogove! Pričaj razgovetno.*"
     },
     {
      "id": "e3",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "konobar",
-     "line": "Oćete još nešto?",
-     "translation": "Would you like anything else?",
-     "options": [
-      "Neš, hvala, to je sve.",
-      "Ne, hvala, to je sve.",
-      "Pa, ono, kao, nije loš."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "No, thanks, that's all.",
+     "accepted": [
+      "Ne, hvala, to je sve."
      ],
-     "correct": 1
+     "distractors": [
+      "plaćate",
+      "nervozni"
+     ]
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Štaš da piješ?",
-     "translation": "What do you want to drink?",
-     "options": [
-      "Pivo, kao i ti.",
-      "Od mog ćaleta.",
-      "Pivo, štaš."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Pivo, kao i ti.",
+     "translation": "Beer, same as you.",
+     "answer": "type"
     },
     {
      "id": "e5",
@@ -592,8 +589,8 @@
      "translation": "Marko, you're swallowing syllables! Speak clearly.",
      "answer": "pick",
      "options": [
-      "E, ček, ne čujem te, buka je.",
-      "Prvi kolosek je zatvoren.",
+      "Zašto šapućeš? Niko ne spava!",
+      "Spava ko beba.",
       "Marko, gutaš slogove! Pričaj razgovetno."
      ]
     },
@@ -640,9 +637,9 @@
      "translation": "Do you want some coffee?",
      "answer": "pick",
      "options": [
-      "Oćeš kafu?",
-      "Sporije, molim te.",
-      "Spava ko beba."
+      "Spava ko beba.",
+      "Ne, hvala, to je sve.",
+      "Oćeš kafu?"
      ],
      "grammar": "fast-map"
     },
@@ -654,9 +651,9 @@
      "translation": "I do, but without sugar.",
      "answer": "pick",
      "options": [
-      "Oću, al' bez šećera.",
-      "Daj vamo taj telefon.",
-      "Vozite sporije, sneg je!"
+      "Kajgana je gotova za dva minuta.",
+      "Možeš li to da ponoviš sporije?",
+      "Oću, al' bez šećera."
      ]
     },
     {
@@ -667,8 +664,8 @@
      "translation": "Come here, I'll tell you something.",
      "answer": "pick",
      "options": [
-      "Brže stižemo vozom.",
-      "Čujemo se, ajde, ćao!",
+      "Vuk nije pas!",
+      "Kupio sam novi zvučnik.",
       "Dođi vamo, da ti kažem nešto."
      ]
     },
@@ -692,8 +689,8 @@
       "Let's go home, it's late."
      ],
      "distractors": [
-      "hear",
-      "eggs"
+      "faster",
+      "children"
      ]
     },
     {
@@ -718,9 +715,9 @@
      "translation": "Would you like the bill?",
      "answer": "pick",
      "options": [
-      "Čujemo se!",
       "Oćete račun?",
-      "Una šapuće, a Marko viče."
+      "Čujemo se posle, ajde!",
+      "Nek' dođe i Miloš."
      ]
     },
     {
@@ -735,8 +732,8 @@
       "Do you want a coffee?"
      ],
      "distractors": [
-      "marko",
-      "why"
+      "or",
+      "no"
      ]
     },
     {
@@ -786,9 +783,9 @@
      "translation": "What can you do, that's how it is.",
      "answer": "pick",
      "options": [
-      "Štaš, tako je to.",
-      "Oćeš kafu?",
-      "Jedan omlet, molim."
+      "Al' je lepo!",
+      "Ček malo, sad ću.",
+      "Štaš, tako je to."
      ],
      "grammar": "fast-map"
     },
@@ -800,9 +797,9 @@
      "translation": "You won't believe who called me!",
      "answer": "pick",
      "options": [
-      "Imaš lep naglasak.",
+      "Pričaj tiše, molim te.",
       "Neš verovati ko me je zvao!",
-      "Dolaziš večeras?"
+      "Kajgana je gotova za dva minuta."
      ]
     },
     {
@@ -814,8 +811,8 @@
      "answer": "pick",
      "options": [
       "Moš li malo tiše?",
-      "Vuk je u šumi.",
-      "Neš verovati!"
+      "Nek' bude tako.",
+      "Pričaj tiše, molim te."
      ]
     },
     {
@@ -828,8 +825,8 @@
       "What do you want to eat?"
      ],
      "distractors": [
-      "there's",
-      "waiter"
+      "snowing",
+      "track"
      ]
     },
     {
@@ -842,8 +839,8 @@
       "You won't believe it!"
      ],
      "distractors": [
-      "talk",
-      "up"
+      "an",
+      "ready"
      ]
     },
     {
@@ -868,9 +865,9 @@
      "translation": "You can come whenever you want.",
      "answer": "pick",
      "options": [
-      "Jedan omlet, molim.",
+      "Vuk je u šumi.",
       "Moš da dođeš kad oćeš.",
-      "Kupio sam novi zvučnik."
+      "Koji kolosek?"
      ]
     },
     {
@@ -881,9 +878,9 @@
      "translation": "He eats like a wolf.",
      "answer": "pick",
      "options": [
-      "Jede ko vuk.",
-      "Moš li malo tiše?",
-      "Možeš li da ponoviš pitanje?"
+      "Hoćeš li to da ponoviš?",
+      "Prvi kolosek je zatvoren.",
+      "Jede ko vuk."
      ]
     },
     {
@@ -956,9 +953,9 @@
      "translation": "It's done.",
      "answer": "pick",
      "options": [
-      "Štaš da jedeš?",
       "Gotovo je.",
-      "Tiše, deca spavaju!"
+      "Gazirana ili obična?",
+      "Dolaziš večeras?"
      ]
     },
     {
@@ -981,8 +978,8 @@
       "You did that, right?"
      ],
      "distractors": [
-      "but",
-      "eat"
+      "train",
+      "as"
      ]
     },
     {
@@ -1063,9 +1060,9 @@
      "translation": "Wait a bit, I'm coming.",
      "answer": "pick",
      "options": [
-      "Buka sa ulice me budi.",
-      "Vuk je u šumi.",
-      "Ček malo, sad ću."
+      "Peron je prazan.",
+      "Ček malo, sad ću.",
+      "Dolaziš večeras?"
      ],
      "grammar": "question-tune"
     },
@@ -1086,8 +1083,8 @@
      "answer": "pick",
      "options": [
       "Ajde, brže, voz polazi!",
-      "Nek' dođe i Miloš.",
-      "Pravim kajganu, oćeš?"
+      "Ajmo kući, kasno je.",
+      "Možeš li da ponoviš pitanje?"
      ]
     },
     {
@@ -1110,8 +1107,8 @@
       "When you whisper, I can't hear anything."
      ],
      "distractors": [
-      "coming",
-      "loudspeaker"
+      "thanks",
+      "baby"
      ]
     },
     {
@@ -1209,9 +1206,9 @@
      "translation": "Hey, what are you up to?",
      "answer": "pick",
      "options": [
-      "Omlet ili kajgana?",
       "Đe si, šta radiš?",
-      "Moš li malo tiše?"
+      "Neš verovati ko me je zvao!",
+      "Kakva buka!"
      ],
      "grammar": "question-tune"
     },
@@ -1231,9 +1228,9 @@
      "translation": "Hey, wait, I can't hear you, it's noisy.",
      "answer": "pick",
      "options": [
-      "Kafa il' čaj?",
-      "Gotovo je.",
-      "E, ček, ne čujem te, buka je."
+      "E, ček, ne čujem te, buka je.",
+      "Đe ćeš? Čekaj me!",
+      "Ajmo!"
      ]
     },
     {
@@ -1256,8 +1253,8 @@
       "Do you want me to pick you up or not?"
      ],
      "distractors": [
-      "speak",
-      "did"
+      "sleep",
+      "why"
      ]
     },
     {
@@ -1282,9 +1279,9 @@
      "translation": "Let Miloš come too.",
      "answer": "pick",
      "options": [
+      "Oću, al' bez šećera.",
       "Nek' dođe i Miloš.",
-      "Hoćeš li to da ponoviš?",
-      "Ajmo kući, kasno je."
+      "Vuk nije pas!"
      ]
     },
     {
@@ -1297,8 +1294,8 @@
       "Talk to you later, bye!"
      ],
      "distractors": [
-      "coming",
-      "with"
+      "be",
+      "isn't"
      ]
     },
     {
@@ -1371,9 +1368,9 @@
      "translation": "Do you want scrambled eggs or an omelette?",
      "answer": "pick",
      "options": [
-      "Govorite razgovetno, molim Vas.",
-      "Oćete kajganu il' omlet?",
-      "Ajmo!"
+      "Ti si to uradio, jel' tako?",
+      "Imaš lep naglasak.",
+      "Oćete kajganu il' omlet?"
      ]
     },
     {
@@ -1396,8 +1393,8 @@
       "The waiter swallows syllables."
      ],
      "distractors": [
-      "there",
-      "without"
+      "going",
+      "speaker"
      ]
     },
     {
@@ -1481,9 +1478,9 @@
      "translation": "Track one is closed.",
      "answer": "pick",
      "options": [
-      "Marko, gutaš slogove! Pričaj razgovetno.",
-      "Dolaziš večeras?",
-      "Prvi kolosek je zatvoren."
+      "Prvi kolosek je zatvoren.",
+      "Moj naglasak je italijanski.",
+      "Jede ko vuk."
      ]
     },
     {
@@ -1502,8 +1499,8 @@
      "translation": "I bought a new speaker.",
      "answer": "pick",
      "options": [
-      "Vuk je u šumi.",
-      "Đe si, šta radiš?",
+      "Gazirana ili obična?",
+      "Ček malo, sad ću.",
       "Kupio sam novi zvučnik."
      ]
     },
@@ -1523,9 +1520,9 @@
      "translation": "Scrambled eggs are ready in two minutes.",
      "answer": "pick",
      "options": [
-      "Jedan omlet, molim.",
-      "Pravim kajganu, oćeš?",
-      "Kajgana je gotova za dva minuta."
+      "Oću, al' bez šećera.",
+      "Kajgana je gotova za dva minuta.",
+      "Vuk nije pas!"
      ]
     },
     {
@@ -1544,8 +1541,8 @@
      "translation": "Why are you whispering? Nobody's asleep!",
      "answer": "pick",
      "options": [
-      "Al' je lepo!",
-      "Pravim kajganu, oćeš?",
+      "Nek' dođe i Miloš.",
+      "Koji kolosek?",
       "Zašto šapućeš? Niko ne spava!"
      ]
     },
@@ -1558,8 +1555,8 @@
      "answer": "pick",
      "options": [
       "Ajmo na more!",
-      "Ne čujem te od buke!",
-      "Oćete račun?"
+      "Duda priča polako i razgovetno.",
+      "Koji kolosek?"
      ]
     },
     {
@@ -1570,9 +1567,9 @@
      "translation": "It's so nice!",
      "answer": "pick",
      "options": [
-      "Al' je lepo!",
-      "Moš li malo tiše?",
-      "Oću da spavam!"
+      "Gotovo je.",
+      "Oću da spavam!",
+      "Al' je lepo!"
      ]
     },
     {
@@ -1583,9 +1580,9 @@
      "translation": "Coffee or tea?",
      "answer": "pick",
      "options": [
-      "Kafa il' čaj?",
-      "Od buke te uopšte ne čujem.",
-      "Imaš lep naglasak."
+      "Sporije, molim te.",
+      "Đe ćeš? Čekaj me!",
+      "Kafa il' čaj?"
      ]
     }
    ]
@@ -1604,9 +1601,9 @@
      "translation": "Let it be like that.",
      "answer": "pick",
      "options": [
-      "Nek' bude tako.",
-      "Možeš li da ponoviš pitanje?",
-      "Hoćeš li to da ponoviš?"
+      "Spava ko beba.",
+      "Oćeš kafu?",
+      "Nek' bude tako."
      ]
     },
     {
@@ -1618,8 +1615,8 @@
      "answer": "pick",
      "options": [
       "Oću da spavam!",
-      "Dolaziš večeras?",
-      "Gotovo je?"
+      "Al' je lepo!",
+      "Imaš lep naglasak."
      ]
     },
     {
@@ -1630,9 +1627,9 @@
      "translation": "Give me that phone.",
      "answer": "pick",
      "options": [
+      "Oćeš da dođem po tebe il' neš?",
       "Daj vamo taj telefon.",
-      "Jedan omlet, molim.",
-      "Brže stižemo vozom."
+      "Gotovo je."
      ]
     },
     {
@@ -1644,8 +1641,8 @@
      "answer": "pick",
      "options": [
       "Spava ko beba.",
-      "Dolaziš večeras?",
-      "Duda priča polako i razgovetno."
+      "Ne čujem te od buke!",
+      "Zvučnik ne radi, ništa se ne čuje."
      ]
     },
     {
@@ -1656,9 +1653,9 @@
      "translation": "Where are you going? Wait for me!",
      "answer": "pick",
      "options": [
-      "Duda priča polako i razgovetno.",
-      "Una šapuće, a Marko viče.",
-      "Đe ćeš? Čekaj me!"
+      "Al' je lepo!",
+      "Đe ćeš? Čekaj me!",
+      "Moš li malo tiše?"
      ]
     },
     {
@@ -1677,9 +1674,9 @@
      "translation": "A wolf isn't a dog!",
      "answer": "pick",
      "options": [
-      "Dolaziš večeras?",
-      "Vuk nije pas!",
-      "Buka sa ulice me budi."
+      "Gazirana ili obična?",
+      "Peron je prazan.",
+      "Vuk nije pas!"
      ]
     },
     {
@@ -1698,9 +1695,9 @@
      "translation": "One omelette, please.",
      "answer": "pick",
      "options": [
-      "Jedan omlet, molim.",
-      "Čujemo se posle, ajde!",
-      "Štaš, tako je to."
+      "Una šapuće, a Marko viče.",
+      "Kad šapućeš, ništa ne čujem.",
+      "Jedan omlet, molim."
      ]
     },
     {
@@ -1720,8 +1717,8 @@
      "answer": "pick",
      "options": [
       "Tiše, deca spavaju!",
-      "Čujemo se, ajde, ćao!",
-      "Vuk je u šumi."
+      "Imaš lep naglasak.",
+      "Đe ćeš? Čekaj me!"
      ]
     },
     {
@@ -1773,8 +1770,8 @@
       "Can you speak a bit louder?"
      ],
      "distractors": [
-      "bill",
-      "right"
+      "here",
+      "sugar"
      ]
     },
     {
@@ -1800,8 +1797,8 @@
       "Don't whisper, I can hear you!"
      ],
      "distractors": [
-      "done",
-      "go"
+      "eat",
+      "children"
      ]
     },
     {
@@ -1898,8 +1895,8 @@
       "You have a cute accent."
      ],
      "distractors": [
-      "won't",
-      "here"
+      "are",
+      "two"
      ]
     },
     {
@@ -1925,8 +1922,8 @@
       "How do you pronounce this?"
      ],
      "distractors": [
-      "tonight",
-      "making"
+      "without",
+      "are"
      ]
     },
     {
@@ -2072,9 +2069,9 @@
      "translation": "We get there faster by train.",
      "answer": "pick",
      "options": [
-      "Tiše, deca spavaju!",
+      "Dolaziš večeras?",
       "Brže stižemo vozom.",
-      "Konobar guta slogove."
+      "Daj vamo taj telefon."
      ]
     },
     {
@@ -2093,9 +2090,9 @@
      "translation": "Duda speaks slowly and clearly.",
      "answer": "pick",
      "options": [
-      "Oćete račun?",
+      "Ajmo!",
       "Duda priča polako i razgovetno.",
-      "Oću da spavam!"
+      "Nek' bude tako."
      ]
     },
     {
@@ -2106,8 +2103,8 @@
      "translation": "The first syllable's long.",
      "answer": "pick",
      "options": [
-      "Štaš da jedeš?",
-      "Vuk nije pas!",
+      "Gazirana ili obična?",
+      "Vuk je u šumi.",
       "Prvi slog je dug."
      ]
     },
@@ -2119,9 +2116,9 @@
      "translation": "My accent's Italian.",
      "answer": "pick",
      "options": [
-      "Moj naglasak je italijanski.",
-      "Sporije, molim te.",
-      "Tiše, deca spavaju!"
+      "Konobar guta slogove.",
+      "Kad šapućeš, ništa ne čujem.",
+      "Moj naglasak je italijanski."
      ]
     },
     {
@@ -2140,8 +2137,8 @@
      "translation": "The noise from the street wakes me.",
      "answer": "pick",
      "options": [
-      "Koji kolosek?",
-      "Peron je prazan.",
+      "Vuk nije pas!",
+      "Dođi vamo, da ti kažem nešto.",
       "Buka sa ulice me budi."
      ]
     },

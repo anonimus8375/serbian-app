@@ -113,6 +113,10 @@
   "utakmicu": {
    "en": "match, game (as object)"
   },
+  "šetao": {
+   "en": "walked, went for walks (man)",
+   "vocab": "setati"
+  },
   "provod": {
    "en": "good time, night out",
    "vocab": "provod"
@@ -412,55 +416,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Alberto do on Saturday morning?",
-     "optionsLang": "en",
+     "question": "*Šta je Alberto radio u subotu ujutru?*",
+     "optionsLang": "sr",
      "options": [
-      "He slept until noon",
-      "He worked from home",
-      "He cooked for Una"
+      "Spavao je",
+      "Gledao je utakmicu",
+      "Kuvao je"
      ],
-     "correct": 0
+     "correct": 0,
+     "note": "Alberto: *Odlično! U subotu sam spavao do podne.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Stefan do at the weekend?",
-     "optionsLang": "en",
+     "question": "*Šta je Stefan radio ceo vikend?*",
+     "optionsLang": "sr",
      "options": [
-      "He watched a match",
-      "He slept",
-      "He worked"
+      "Šetao je",
+      "Spavao je",
+      "Radio je"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Stefan: *Ja sam radio ceo vikend.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "Šta si radio u subotu?",
-     "translation": "What did you do on Saturday?",
-     "options": [
-      "Spavala sam do podne.",
-      "Spavao sam do podne.",
-      "Sam spavao do podne."
+     "type": "fill",
+     "text": "___ sam do podne.",
+     "translation": "I slept until noon. (Alberto speaking)",
+     "accepted": [
+      "Spavao"
      ],
-     "correct": 1
+     "options": [
+      "Spavala",
+      "Spavao"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "stefan",
-     "line": "A Una?",
-     "translation": "And Una?",
-     "options": [
-      "Una kuvala je.",
-      "Una je kuvala.",
-      "Una je kuvao."
+     "type": "fill",
+     "text": "Una je ___.",
+     "translation": "Una cooked.",
+     "accepted": [
+      "kuvala"
      ],
-     "correct": 1
+     "options": [
+      "kuvala",
+      "kuvao"
+     ]
     },
     {
      "id": "e6",
@@ -541,9 +547,9 @@
      "translation": "Yesterday I worked.",
      "answer": "pick",
      "options": [
+      "Jutros je Una spavala.",
       "Juče sam radio.",
-      "Žao mi je, ljubavi.",
-      "Jutros je Una spavala."
+      "Šta si radio za vikend?"
      ]
     },
     {
@@ -666,9 +672,9 @@
      "translation": "Marko watched the match.",
      "answer": "pick",
      "options": [
-      "Šta si radila, ljubavi?",
-      "Jutros sam radio od kuće.",
-      "Marko je gledao utakmicu."
+      "Marko je gledao utakmicu.",
+      "Jutros je Una spavala.",
+      "Čitala sam ceo dan."
      ]
     },
     {
@@ -795,9 +801,9 @@
      "translation": "We talked all day.",
      "answer": "pick",
      "options": [
-      "Šta si radila, ljubavi?",
-      "Igrali smo i pričali.",
-      "Pričali smo ceo dan."
+      "Radila sam od kuće.",
+      "Pričali smo ceo dan.",
+      "Šta si radila, ljubavi?"
      ]
     },
     {
@@ -924,9 +930,9 @@
      "translation": "This morning I slept until nine.",
      "answer": "pick",
      "options": [
-      "Una je radila ceo dan.",
+      "Spavao sam ceo dan.",
       "Jutros sam spavao do devet.",
-      "Una je čitala knjigu."
+      "Šta si radio?"
      ]
     },
     {
@@ -1047,9 +1053,9 @@
      "translation": "At the weekend we rested.",
      "answer": "pick",
      "options": [
-      "Šta ste radili za vikend?",
-      "Za vikend smo odmarali.",
-      "Jutros sam spavao do devet."
+      "Gledali smo utakmicu.",
+      "Cela porodica je gledala utakmicu.",
+      "Za vikend smo odmarali."
      ]
     },
     {
@@ -1172,8 +1178,8 @@
      "answer": "pick",
      "options": [
       "Una je gledala seriju celu noć.",
-      "Pričali smo ceo dan.",
-      "Juče sam radio."
+      "Odmarao sam ceo vikend.",
+      "Pričali smo ceo dan."
      ]
     },
     {
@@ -1231,8 +1237,8 @@
      "translation": "The whole house was asleep.",
      "answer": "pick",
      "options": [
+      "Šta ste radili za vikend?",
       "Cela kuća je spavala.",
-      "Šta si radila, ljubavi?",
       "Juče sam radio."
      ]
     },
@@ -1309,8 +1315,8 @@
      "answer": "pick",
      "options": [
       "Jutros je Una spavala.",
-      "Juče sam radio.",
-      "Ceo vikend sam spavao."
+      "Cela kuća je spavala.",
+      "Sinoć sam kuvao."
      ]
     },
     {
@@ -1329,9 +1335,9 @@
      "translation": "I rested all weekend.",
      "answer": "pick",
      "options": [
-      "Ana i Marko su odmarali.",
-      "Odmarao sam ceo vikend.",
-      "Marko i Ana su radili."
+      "Spavao sam ceo dan.",
+      "Marko i Tara su igrali fudbal.",
+      "Odmarao sam ceo vikend."
      ]
     },
     {
@@ -1350,9 +1356,9 @@
      "translation": "Ana and Marko rested.",
      "answer": "pick",
      "options": [
-      "Juče sam radio.",
-      "Šta si radila, ljubavi?",
-      "Ana i Marko su odmarali."
+      "Ana i Marko su odmarali.",
+      "Marko je gledao utakmicu.",
+      "Šta si radila, ljubavi?"
      ]
     },
     {
@@ -1371,9 +1377,9 @@
      "translation": "About work again?",
      "answer": "pick",
      "options": [
-      "Gledala si utakmicu?",
-      "Opet o poslu?",
-      "Juče sam kuvao, a Una je čitala."
+      "Gledali smo celu seriju.",
+      "Una je čitala knjigu.",
+      "Opet o poslu?"
      ]
     },
     {
@@ -1760,16 +1766,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta si radio jutros?",
-     "translation": "What did you do this morning?",
-     "options": [
-      "Spavao sam!",
-      "Spavam sam.",
-      "Spavala sam!"
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Šta si radio jutros?",
+     "accepted": [
+      "What did you do this morning?"
      ],
-     "correct": 0
+     "distractors": [
+      "who",
+      "house"
+     ]
     },
     {
      "id": "e3",
@@ -1822,8 +1828,8 @@
      "answer": "pick",
      "options": [
       "Gledali smo celu seriju.",
-      "Radio sam do sedam.",
-      "Una je spavala, a ja sam čitao."
+      "Gledali smo film.",
+      "Jutros sam radio od kuće."
      ]
     },
     {
@@ -1842,9 +1848,9 @@
      "translation": "We played and talked.",
      "answer": "pick",
      "options": [
+      "Cela kuća je spavala.",
       "Igrali smo i pričali.",
-      "U subotu sam odmarao.",
-      "Gledali smo utakmicu."
+      "Ujutru je spavala, a posle je kuvala."
      ]
     },
     {

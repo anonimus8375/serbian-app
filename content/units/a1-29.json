@@ -81,6 +81,14 @@
   },
   "ok": {
    "en": "OK"
+  },
+  "igraju": {
+   "en": "(they) play",
+   "vocab": "igrati"
+  },
+  "piju": {
+   "en": "(they) drink",
+   "vocab": "piti"
   }
  },
  "glossaryEn": {
@@ -241,55 +249,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What time is the coffee?",
-     "optionsLang": "en",
+     "question": "*U koliko sati je kafa?*",
+     "optionsLang": "sr",
      "options": [
-      "Seven",
-      "Six",
-      "Ten"
+      "U deset",
+      "U sedam",
+      "U šest"
      ],
-     "correct": 1
+     "correct": 2,
+     "note": "Una: *Kafa u šest?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How late is Alberto?",
-     "optionsLang": "en",
+     "question": "*Koliko kasni Alberto?*",
+     "optionsLang": "sr",
      "options": [
-      "Ten minutes",
-      "He's not late",
-      "One hour"
+      "Šest minuta",
+      "Jedan sat",
+      "Deset minuta"
      ],
-     "correct": 0
+     "correct": 2,
+     "note": "Alberto: *Jao, izvini! Kasnim deset minuta. Stižem!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde si?",
+     "type": "listen",
+     "text": "Gde si?",
      "translation": "Where are you?",
-     "options": [
-      "Stižem!",
-      "Gde si!",
-      "Pošalji mi."
-     ],
-     "correct": 0
+     "answer": "type"
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kafa u šest?",
-     "translation": "Coffee at six?",
-     "options": [
-      "Zovi me.",
-      "Kasnim tamo.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Sure! See you there.",
+     "accepted": [
       "Može! Vidimo se tamo."
      ],
-     "correct": 2
+     "distractors": [
+      "osamsto",
+      "kod"
+     ]
     },
     {
      "id": "e6",
@@ -370,9 +374,9 @@
      "translation": "Hi! What's up?",
      "answer": "pick",
      "options": [
-      "Kod tebe je sve u redu?",
+      "Poziv iz Italije!",
       "Ćao! Šta ima?",
-      "Jao, izvini!"
+      "Nema veze, i ja kasnim."
      ]
     },
     {
@@ -409,8 +413,8 @@
       "Everything is OK."
      ],
      "distractors": [
-      "you",
-      "all"
+      "are",
+      "get"
      ]
     },
     {
@@ -495,8 +499,8 @@
      "answer": "pick",
      "options": [
       "Tu sam, u kafiću.",
-      "Gde si, Una?",
-      "Ana stiže u šest."
+      "Bravo, Marko!",
+      "Imaš li moj broj?"
      ]
     },
     {
@@ -533,8 +537,8 @@
       "Where are you all?"
      ],
      "distractors": [
-      "have",
-      "great"
+      "you're",
+      "marko"
      ]
     },
     {
@@ -617,9 +621,9 @@
      "translation": "Are you coming?",
      "answer": "pick",
      "options": [
-      "Stižeš li?",
-      "Jao, izvini, kasnim!",
-      "Gde ste?"
+      "Javi mi.",
+      "Zovem te kasnije.",
+      "Stižeš li?"
      ]
     },
     {
@@ -656,8 +660,8 @@
       "I'm coming, I'm close."
      ],
      "distractors": [
-      "you",
-      "late"
+      "please",
+      "all"
      ]
     },
     {
@@ -741,9 +745,9 @@
      "translation": "Never mind.",
      "answer": "pick",
      "options": [
-      "Zovi me kad možeš.",
-      "Nema veze.",
-      "Super, a ti?"
+      "Stižemo za deset minuta.",
+      "Jao, gde je moj mobilni?",
+      "Nema veze."
      ]
     },
     {
@@ -780,8 +784,8 @@
       "No worries, I'm late too."
      ],
      "distractors": [
-      "on",
-      "sorry"
+      "are",
+      "get"
      ]
     },
     {
@@ -865,9 +869,9 @@
      "translation": "Call me when you can.",
      "answer": "pick",
      "options": [
+      "Ništa posebno. A kod tebe?",
       "Zovi me kad možeš.",
-      "Stižem odmah!",
-      "Kada stiže Marko?"
+      "Jao, izvini!"
      ]
     },
     {
@@ -905,8 +909,8 @@
       "Send me a message."
      ],
      "distractors": [
-      "for",
-      "call"
+      "arriving",
+      "arrives"
      ]
     },
     {
@@ -994,8 +998,8 @@
      "answer": "pick",
      "options": [
       "Šta ima?",
-      "Super, vidimo se!",
-      "Kod tebe je sve u redu?"
+      "Javi mi kad stižeš.",
+      "Super, vidimo se!"
      ]
     },
     {
@@ -1015,16 +1019,10 @@
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Nemam telefon.",
-     "translation": "I don't have my phone.",
-     "options": [
-      "Bravo!",
-      "Super!",
-      "Nema veze."
-     ],
-     "correct": 2
+     "type": "listen",
+     "text": "Nema veze.",
+     "translation": "Never mind.",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -1046,8 +1044,8 @@
       "A call for you!"
      ],
      "distractors": [
-      "send",
-      "oh"
+      "sorry",
+      "too"
      ]
     },
     {
@@ -1125,8 +1123,8 @@
       "See you in the café."
      ],
      "distractors": [
-      "is",
-      "don't"
+      "can",
+      "arriving"
      ]
     },
     {
@@ -1137,9 +1135,9 @@
      "translation": "Una is in the café.",
      "answer": "pick",
      "options": [
-      "Vidimo se u kafiću.",
-      "Gde si sad?",
-      "Una je u kafiću."
+      "Una je u kafiću.",
+      "Kada stiže Marko?",
+      "Jao, izvini!"
      ]
     },
     {
@@ -1158,9 +1156,9 @@
      "translation": "A call from Italy!",
      "answer": "pick",
      "options": [
-      "Javi mi.",
+      "Stižemo za deset minuta.",
       "Poziv iz Italije!",
-      "Zovem te odmah."
+      "Kasnim deset minuta."
      ]
     },
     {
@@ -1281,16 +1279,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Zovi me kad možeš.",
-     "translation": "Call me when you can.",
-     "options": [
-      "Zovi me.",
-      "Zovem me.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "OK, I'll call you right away!",
+     "accepted": [
       "Ok, zovem te odmah."
      ],
-     "correct": 2
+     "distractors": [
+      "sutra",
+      "naše"
+     ]
     },
     {
      "id": "e3",
@@ -1343,8 +1341,8 @@
      "answer": "pick",
      "options": [
       "Stižem za pet minuta!",
-      "Stižeš li?",
-      "Pošalji mi poruku kad stižeš."
+      "Nema veze.",
+      "Na poslu sam, zovem te kasnije."
      ]
     },
     {
@@ -1458,54 +1456,51 @@
     "id": "e2",
     "reviewed": true,
     "type": "choice",
-    "question": "What do they do on Saturday morning?",
-    "optionsLang": "en",
+    "question": "*Šta rade u subotu u deset?*",
+    "optionsLang": "sr",
     "options": [
-     "Play football",
-     "Go to the cinema",
-     "Have coffee"
+     "Igraju fudbal",
+     "Piju kafu",
+     "Idu u bioskop"
     ],
-    "correct": 0
+    "correct": 0,
+    "note": "Alberto: *Hajde da igramo fudbal u deset, a posle bioskop.*"
    },
    {
     "id": "e3",
     "reviewed": true,
     "type": "choice",
-    "question": "What time is the film?",
-    "optionsLang": "en",
+    "question": "*U koliko sati je bioskop?*",
+    "optionsLang": "sr",
     "options": [
-     "8",
-     "10",
-     "6"
+     "U deset",
+     "U osam",
+     "U šest"
     ],
-    "correct": 0
+    "correct": 1,
+    "note": "Alberto: *U osam. I Una i Ana!*"
    },
    {
     "id": "e4",
     "reviewed": true,
     "type": "choice",
-    "question": "What does Una prefer?",
-    "optionsLang": "en",
+    "question": "*Šta Una više voli?*",
+    "optionsLang": "sr",
     "options": [
-     "Concerts",
-     "Films",
-     "Football"
+     "Filmove",
+     "Fudbal",
+     "Koncerte"
     ],
-    "correct": 0
+    "correct": 2,
+    "note": "Alberto: *I ja. Ali Una više voli koncerte.*"
    },
    {
     "id": "e5",
     "reviewed": true,
-    "type": "dialogue",
-    "speaker": "marko",
-    "line": "Fudbal u koliko sati?",
-    "translation": "Football at what time?",
-    "options": [
-     "Sa deset.",
-     "Deset sati je.",
-     "U deset."
-    ],
-    "correct": 2
+    "type": "listen",
+    "text": "U deset.",
+    "translation": "At ten.",
+    "answer": "type"
    }
   ]
  }

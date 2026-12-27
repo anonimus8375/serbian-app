@@ -32,6 +32,11 @@ padati = to fall: padati kiša = to rain
 prognoze = forecast (after od: zavisi od prognoze)
 prognozi = forecast (after prema, verujem)
 
+## forms
+stignu ~ stići = (they) arrive
+urade ~ uraditi = (that they) do
+jave ~ javiti = (that they) let know: da se jave = that they get in touch
+
 ## english
 forecast = prognoza
 what's the forecast = kakva je prognoza
@@ -82,10 +87,10 @@ una: Odlično! Krenućemo rano ujutru. = Great! We'll set off early in the morni
 you: Prema prognozi, ujutru će biti magla na putu. = According to the forecast, there'll be fog on the road in the morning.
 una: Ja ne verujem prognozi. Videćemo! = I don't trust the forecast. We'll see!
 
-qe: How hot will it be in Belgrade? -> Thirty-eight degrees | Thirty degrees exactly | Twenty-eight degrees
-qe: What will the afternoon be like in Belgrade? -> A storm and rain | Fog and cold | Sunny and dry
-say una: Kakva je prognoza? = What's the forecast? -> Biće sunčano. | Bilo je sunčano. | Biti sunčano.
-say una: Hoće li padati kiša? = Will it rain? -> Padaće popodne. | Pada popodne je. | Kiša će.
+qs: Koliko će stepeni biti u Beogradu? -> Trideset osam | Trideset | Dvadeset osam @2
+qs: Kakvo će vreme biti popodne? -> Oluja i kiša | Magla | Sunčano @4
+fill: ___ sunčano. = It'll be sunny. -> Biće | Biti
+s type: Padaće popodne. = It'll rain in the afternoon.
 q: “It'll snow tomorrow”: -> Sutra će padati sneg. | Sutra pada sneg je. | Sutra bio sneg.
 match: prognoza = forecast; vrućina = heat; oluja = storm; magla = fog; kakva je prognoza = what's the forecast?
 
@@ -179,7 +184,7 @@ roleplay: Your turn: tell Una the forecast
 + Ni ja! Videćemo. -> end
 - Verujem prognozi. :: You could, but say *Videćemo!*
 
-say lidija: Kakvo će biti vreme na moru? = What will the weather be like at the seaside? -> Biće sunčano. | Biće sunce je. | Bilo sunčano.
+fill: ___ sunčano. = It'll be sunny. -> Biće | Bilo
 s type: Noću će biti hladno. = At night it'll be cold.
 s tiles: Prognoza kaže da će padati kiša. = The forecast says it'll rain.
 s listen: Magla je na putu. = There's fog on the road.
@@ -197,6 +202,7 @@ s pick: Popodne idem na plažu. = In the afternoon I'm going to the beach.
 s listen: Kakva je temperatura vode? = What's the water temperature?
 s pick: Noću je bilo minus dva. = At night it was minus two.
 s listen: Sutra će biti sparno. = Tomorrow it'll be muggy.
+s listen: Hoće li padati kiša? = Will it rain?
 
 ## extra Rain and storms
 pljusak = downpour [n m] | Kakav pljusak! = What a downpour!
@@ -232,8 +238,8 @@ lidija: Uzmite kremu za sunčanje! I javite se kad stignete. = Take sun cream! A
 you: Hoćemo, obećavam! A posle toga, dolazimo na ručak. = We will, I promise! And after that, we're coming for lunch.
 lidija: Dogovoreno! Srećan put, deco! = Deal! Have a good trip, kids!
 
-qe: How are they going to Greece? -> By car | By plane | By bus
-qe: Who's coming with them? -> Luka | Tara | Marko
-qe: What does Lidija ask them to do? -> Let her know when they arrive | Call her every single evening | Bring her a present from the trip
-say lidija: Koliko ćete ostati? = How long will you stay? -> Nedelju dana. | Nedelja dana. | Sutra ujutru! Idemo autom u Grčku.
-say lidija: Javite se kad stignete! = Let me know when you arrive! -> Hoćemo, obećavam! | Hoćete, obećavam! | Kad stignete.
+qs: Kako idu u Grčku? -> Autom | Vozom | Autobusom @2
+qs: Ko ide na more sa Unom i Albertom? -> Luka | Tara | Marko @4
+qs: Šta treba da urade kad stignu? -> Da se jave Lidiji | Da idu na plažu | Da jedu ribu @9
+s listen: Nedelju dana. = A week.
+fill: ___, obećavam! = We will, I promise! -> Hoćemo | Hoćete

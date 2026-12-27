@@ -541,55 +541,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What does Luka play?",
-     "optionsLang": "en",
+     "question": "*Šta igra Luka?*",
+     "optionsLang": "sr",
      "options": [
-      "The guitar",
-      "Basketball",
-      "Football"
+      "Košarku",
+      "Tenis",
+      "Fudbal"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Luka: *Bavim se sportom, igram košarku. A ti?*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Which team does Nenad support?",
-     "optionsLang": "en",
+     "question": "*Za koga navija Nenad?*",
+     "optionsLang": "sr",
      "options": [
-      "None",
-      "Red Star",
-      "Partizan"
+      "Za Zvezdu",
+      "Za Partizan",
+      "Ni za koga"
      ],
-     "correct": 1
+     "correct": 0,
+     "note": "Nenad: *Ovde se navija za Zvezdu!*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Čime se baviš?",
-     "translation": "What are you into?",
-     "options": [
-      "Bavim se sportom.",
-      "Bavi se sportom.",
-      "Bavim sport."
+     "type": "fill",
+     "text": "___ se sportom.",
+     "translation": "I do sport.",
+     "accepted": [
+      "Bavim"
      ],
-     "correct": 0
+     "options": [
+      "Bavim",
+      "Bavi"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Za koga navijaš?",
-     "translation": "Which team do you support?",
-     "options": [
-      "U decembru, za Božić.",
-      "Ne navijam ni za koga.",
-      "Ne navijam nikoga."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "I don't support anyone.",
+     "accepted": [
+      "Ne navijam ni za koga."
      ],
-     "correct": 1
+     "distractors": [
+      "zgodan",
+      "spava"
+     ]
     },
     {
      "id": "e6",
@@ -670,8 +672,8 @@
      "translation": "Tara is into music.",
      "answer": "pick",
      "options": [
-      "Svako navija za Zvezdu ili Partizan.",
-      "Idemo na planinarenje u nedelju.",
+      "Una se bavi fotografijom.",
+      "Izgubili smo juče.",
       "Tara se bavi muzikom."
      ]
     },
@@ -710,8 +712,8 @@
       "We do photography."
      ],
      "distractors": [
-      "ana",
-      "my"
+      "does",
+      "who"
      ]
     },
     {
@@ -798,9 +800,9 @@
      "translation": "Luka is a good player.",
      "answer": "pick",
      "options": [
-      "Pobedili smo tri jedan!",
-      "Danas nemam trening.",
-      "Luka je dobar igrač."
+      "Partizan je izgubio.",
+      "Luka je dobar igrač.",
+      "Bavimo se planinarenjem."
      ]
     },
     {
@@ -823,8 +825,8 @@
       "Our team is excellent."
      ],
      "distractors": [
-      "in",
-      "supports"
+      "football",
+      "the"
      ]
     },
     {
@@ -929,9 +931,9 @@
      "translation": "Tara plays the guitar.",
      "answer": "pick",
      "options": [
-      "Igram košarku sa Lukom.",
-      "Zanima me istorija.",
-      "Tara svira gitaru."
+      "Tara svira gitaru.",
+      "Trčim svako jutro.",
+      "Imam trening, ali polako."
      ]
     },
     {
@@ -954,8 +956,8 @@
       "You play the guitar? Great!"
      ],
      "distractors": [
-      "go",
-      "tomorrow"
+      "tomorrow",
+      "everything"
      ]
     },
     {
@@ -1053,9 +1055,9 @@
      "translation": "Are you interested in football?",
      "answer": "pick",
      "options": [
-      "Fotografija me ne zanima.",
-      "Da li te zanima fudbal?",
-      "Može, ali nisam dobar igrač."
+      "Ko je pobedio? Zvezda!",
+      "Moj hobi je planinarenje.",
+      "Da li te zanima fudbal?"
      ]
     },
     {
@@ -1078,8 +1080,8 @@
       "What are you interested in?"
      ],
      "distractors": [
-      "lost",
-      "love"
+      "training",
+      "a"
      ]
     },
     {
@@ -1177,9 +1179,9 @@
      "translation": "Nenad supports Red Star, and Tara Partizan!",
      "answer": "pick",
      "options": [
-      "Luka kaže da ga zanima sve.",
       "Nenad navija za Zvezdu, a Tara za Partizan!",
-      "Navija za Zvezdu."
+      "Una se bavi planinarenjem leti.",
+      "Pobedili smo tri jedan!"
      ]
     },
     {
@@ -1202,8 +1204,8 @@
       "We lost yesterday."
      ],
      "distractors": [
-      "what's",
-      "in"
+      "luka",
+      "saturday"
      ]
     },
     {
@@ -1304,9 +1306,9 @@
      "translation": "OK, but I'm not a good player.",
      "answer": "pick",
      "options": [
-      "Sviram gitaru.",
+      "Idemo na planinarenje u nedelju.",
       "Može, ali nisam dobar igrač.",
-      "Zanimaju me filmovi."
+      "Sviram gitaru."
      ]
     },
     {
@@ -1329,8 +1331,8 @@
       "Hiking is my sport."
      ],
      "distractors": [
-      "everyone",
-      "but"
+      "tomorrow",
+      "come"
      ]
     },
     {
@@ -1404,9 +1406,9 @@
      "translation": "We won three-one!",
      "answer": "pick",
      "options": [
-      "Ništa me ne zanima danas.",
+      "Tara je pobedila!",
       "Pobedili smo tri jedan!",
-      "Bavimo se fotografijom."
+      "Igrač je bio odličan."
      ]
     },
     {
@@ -1425,9 +1427,9 @@
      "translation": "Red Star or Partizan?",
      "answer": "pick",
      "options": [
-      "Zvezda ili Partizan?",
-      "Moj hobi je planinarenje.",
-      "Za koga navijaš?"
+      "Imam trening.",
+      "Izgubili smo, ali nema veze.",
+      "Zvezda ili Partizan?"
      ]
     },
     {
@@ -1446,9 +1448,9 @@
      "translation": "Everyone supports Red Star or Partizan.",
      "answer": "pick",
      "options": [
-      "Sviram gitaru.",
-      "Svako navija za Zvezdu ili Partizan.",
-      "Tara se bavi muzikom."
+      "Sviraš li nešto?",
+      "Partizan je pobedio juče.",
+      "Svako navija za Zvezdu ili Partizan."
      ]
     },
     {
@@ -1468,8 +1470,8 @@
      "answer": "pick",
      "options": [
       "Partizan je pobedio juče.",
-      "Zvezda ili Partizan?",
-      "Hoćeš da igraš sa nama?"
+      "Luka kaže da ga zanima sve.",
+      "Naš tim je odličan."
      ]
     },
     {
@@ -1488,9 +1490,9 @@
      "translation": "Photography is my hobby.",
      "answer": "pick",
      "options": [
+      "Igra fudbal i svira gitaru.",
       "Fotografija je moj hobi.",
-      "Tara se bavi muzikom.",
-      "Hoćeš da igraš sa nama?"
+      "Za koga navijaš?"
      ]
     },
     {
@@ -1517,9 +1519,9 @@
      "translation": "My hobby is hiking.",
      "answer": "pick",
      "options": [
-      "Zvezda ili Partizan?",
-      "Naš tim je odličan.",
-      "Moj hobi je planinarenje."
+      "Moj hobi je planinarenje.",
+      "Nenad navija za Zvezdu.",
+      "Hoćeš da igraš sa nama?"
      ]
     },
     {
@@ -1546,9 +1548,9 @@
      "translation": "I go hiking.",
      "answer": "pick",
      "options": [
-      "Bavimo se planinarenjem.",
+      "Danas nemam trening.",
       "Bavim se planinarenjem.",
-      "Imam trening, ali polako."
+      "Šta te zanima?"
      ]
     },
     {
@@ -1567,9 +1569,9 @@
      "translation": "Who plays the guitar? Tara plays!",
      "answer": "pick",
      "options": [
-      "Bavimo se planinarenjem.",
-      "Igrač je bio odličan.",
-      "Ko svira gitaru? Tara svira!"
+      "Hoćeš da igraš sa nama?",
+      "Ko svira gitaru? Tara svira!",
+      "Nenad navija za Zvezdu, a Tara za Partizan!"
      ]
     }
    ]
@@ -1621,8 +1623,8 @@
       "In summer we play volleyball on the beach."
      ],
      "distractors": [
-      "do",
-      "not"
+      "lost",
+      "do"
      ]
     },
     {
@@ -1648,8 +1650,8 @@
       "Serbia is good at water polo."
      ],
      "distractors": [
-      "everyone",
-      "have"
+      "match",
+      "nothing"
      ]
     },
     {
@@ -1675,8 +1677,8 @@
       "I don't like boxing."
      ],
      "distractors": [
-      "is",
-      "yesterday"
+      "going",
+      "my"
      ]
     },
     {
@@ -1808,7 +1810,7 @@
      ],
      "distractors": [
       "morning",
-      "ok"
+      "ana"
      ]
     },
     {
@@ -1834,8 +1836,8 @@
       "Skating isn't easy."
      ],
      "distractors": [
-      "player",
-      "lost"
+      "what",
+      "you"
      ]
     },
     {
@@ -1861,8 +1863,8 @@
       "Yoga is good after work."
      ],
      "distractors": [
-      "interest",
-      "ok"
+      "are",
+      "was"
      ]
     },
     {
@@ -1989,8 +1991,8 @@
       "Can you play the piano?"
      ],
      "distractors": [
-      "every",
-      "have"
+      "good",
+      "three-one"
      ]
     },
     {
@@ -2016,8 +2018,8 @@
       "The neighbour plays the drums."
      ],
      "distractors": [
-      "do",
-      "nothing"
+      "you",
+      "lost"
      ]
     },
     {
@@ -2043,8 +2045,8 @@
       "Mum sings in a choir."
      ],
      "distractors": [
-      "interest",
-      "mind"
+      "what",
+      "says"
      ]
     },
     {
@@ -2148,8 +2150,8 @@
       "Let's play a board game."
      ],
      "distractors": [
-      "says",
-      "three"
+      "we",
+      "have"
      ]
     },
     {
@@ -2175,8 +2177,8 @@
       "On Fridays we play billiards."
      ],
      "distractors": [
-      "but",
-      "come"
+      "and",
+      "mind"
      ]
     },
     {
@@ -2202,8 +2204,8 @@
       "I like coffee and a crossword."
      ],
      "distractors": [
-      "support",
-      "basketball"
+      "i'm",
+      "into"
      ]
     },
     {
@@ -2330,8 +2332,8 @@
       "This is my collection."
      ],
      "distractors": [
-      "three-one",
-      "have"
+      "are",
+      "interested"
      ]
     },
     {
@@ -2357,8 +2359,8 @@
       "My uncle fishes on Sundays."
      ],
      "distractors": [
-      "supports",
-      "tonight"
+      "hiking",
+      "red"
      ]
     },
     {
@@ -2384,8 +2386,8 @@
       "My aunt sews dresses."
      ],
      "distractors": [
-      "anything",
-      "everything"
+      "you",
+      "tonight"
      ]
     },
     {
@@ -2540,16 +2542,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Čime se bavi Marko?",
-     "translation": "What's Marko into?",
-     "options": [
-      "Igra fudbal i svira gitaru.",
-      "Igra fudbal i igra gitaru.",
-      "Bavi Marko."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "He plays football and plays the guitar.",
+     "accepted": [
+      "Igra fudbal i svira gitaru."
      ],
-     "correct": 0
+     "distractors": [
+      "rerna",
+      "žurim"
+     ]
     },
     {
      "id": "e3",
@@ -2602,9 +2604,9 @@
      "translation": "The player was excellent.",
      "answer": "pick",
      "options": [
-      "Za koga navijaš?",
-      "Igrač je bio odličan.",
-      "Imaš li hobi?"
+      "Pobedili smo tri jedan!",
+      "Ana se bavi sportom.",
+      "Igrač je bio odličan."
      ]
     },
     {
@@ -2623,9 +2625,9 @@
      "translation": "We go hiking.",
      "answer": "pick",
      "options": [
+      "Hoćeš da igraš sa nama?",
       "Bavimo se planinarenjem.",
-      "Pobedili smo tri jedan!",
-      "Sviram gitaru."
+      "Tara se bavi muzikom."
      ]
     },
     {

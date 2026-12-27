@@ -143,11 +143,11 @@ vesna: Imate pravo. A je l' istina da na tavanu živi duh? = You're right. And i
 you: To nije duh, to je promaja. = That's not a ghost, that's a draught.
 vesna: Promaja?! To je još gore! = A draught?! That's even worse!
 
-qe: What does Vesna think Alberto bought? -> A villa | A car | The building
-qe: Where did she get the story? -> From her hairdresser, who got it from Miloš | From Una, who was there and saw everything | From a news site, with photos
-qe: What frightens Vesna most at the end? -> The draught | The ghost | The move
-say vesna: Je l' istina da se selite? = Is it true you're moving? -> Koliko ja znam, ne! | Koliko ja znaš, ne! | Izgrađena je pre rata, valjda.
-say marko: Priča se da si novi direktor! = They say you're the new manager! -> Ne veruj svemu što čuješ! | Ne veruj sve što čuješ! | Sa njim, sa starim drugom.
+qs: Šta je Alberto kupio, po Vesni? -> Vilu | Auto | Celu zgradu @3
+qs: Ko je izvor vesti? -> Frizerka | Una | Marko @7
+qs: Čega se Vesna najviše boji? -> Promaje | Duha | Selidbe @13
+fill: Koliko ja ___, ne! = Not as far as I know. -> znam | znaš
+fill: Ne veruj ___ što čuješ! = Don't believe everything you hear! (to a friend) -> svemu | sve
 fill: Priča ___ da se zgrada prodaje. = They say the building's being sold. -> se | si | ga
 grammar: rumours
 match: duh = ghost; tavan = attic; promaja = draught; izvor = source; vila = fairy; veštica = witch
@@ -325,11 +325,11 @@ you: Imam. Zove se "kuhinja". Tamo sam kralj. = I have. It's called "the kitchen
 una: Ja sam ti dozvolila! = I let you!
 komsija: Kralj?! Čekajte da to čuje frizerka! = A king?! Wait till the hairdresser hears that!
 
-qe: What has the downstairs neighbour heard about Alberto? -> That he stole a ship | That he's ill | That he's a chef
-qe: What do they pretend to be talking about? -> The weather | The parcel | The lift
-qe: What is Alberto's "island"? -> The kitchen | The attic | His office
-say komsija: Je l' istina da ste kralj? = Is it true you're a king? -> Samo u kuhinji! | Samo u kuhinja! | O… o vremenu. Očekuje se sneg.
-say vesna: Priča se da imate brod! = They say you've got a ship! -> Ne verujte svemu što čujete! | Ne veruj svemu što čujete! | Dobro veče, komšije. O kome pričate?
+qs: Šta je komšija čuo? -> Da je Alberto ukrao brod | Da je Alberto bolestan | Da je Alberto kuvar @2
+qs: O čemu komšije kažu da pričaju? -> O vremenu | O Milošu | O poslu @6
+qs: Koje je Albertovo "ostrvo"? -> Kuhinja | Tavan | Kancelarija @11
+fill: Samo u ___! = Only in the kitchen! -> kuhinji | kuhinja
+fill: Ne ___ svemu što čujete! = Don't believe everything you hear! (polite) -> verujte | veruj
 s listen: Navodno je kupio ostrvo. = Supposedly he's bought an island.
 s pick: O kome pričate? = Who are you talking about?
 s listen: Mora da je bogat! = He must be rich!

@@ -17,6 +17,8 @@ describe('new words', () => {
   it('come a few at a time, on a card before they are needed', () => {
     const bad: string[] = [];
     const seen: string[] = [];
+    let cards = 0;
+    let inARow = 0;
     const marker = firstSightings(course, emptyProgress('2026-12-22'), (k) => seen.push(k));
     {
       for (const { unit, lesson, plan, steps, fresh: all, progress } of newWordsByLesson(course)) {
@@ -38,22 +40,29 @@ describe('new words', () => {
             continue;
           }
           // Whatever is still unknown now was on no card: at most one, in something to understand.
-          const unknown = new Set(keys(s.ex).filter(isNew).map((k) => course.glossary.get(k)!.vocab ?? k));
+          const unknown = new Set(keys(s.ex).filter((k) => isNew(k)).map((k) => course.glossary.get(k)!.vocab ?? k));
           if (unknown.size > NEW_IN_SENTENCE) bad.push(`${where}: ${[...unknown].join(', ')} without a card`);
           if (unknown.size && (s.ex.type === 'match' || s.ex.type === 'conversation')) bad.push(`${where}: ${[...unknown].join(', ')} not shown first`);
-          if (s.ex.type === 'conversation' && fresh.length > NEW_AT_ONCE + 1) bad.push(`${where}: ${fresh.length} new words in one part`);
           fresh.forEach(learn);
           keys(s.ex).forEach(learn);
         }
         // Nothing of the lesson got lost on the way.
-        const lines = (list: typeof steps) => list.flatMap((s) => (s.ex.type === 'conversation' ? s.ex.lines.map((l) => l.text) : []));
-        if (lines(steps).join() !== lines(plan).join()) bad.push(`${lesson.id}: the conversation changed`);
-        if (steps.filter((s) => !s.meet && s.ex.type !== 'conversation').length !== plan.filter((s) => s.ex.type !== 'conversation').length) bad.push(`${lesson.id}: exercises lost`);
+        const own = steps.filter((s) => !s.meet && !s.key.includes('/try'));
+        if (own.map((s) => s.ex.id).join() !== plan.map((s) => s.ex.id).join()) bad.push(`${lesson.id}: exercises lost or cut in pieces`);
+        const talk = steps.findIndex((s) => s.ex.type === 'conversation');
+        // Before a conversation: its words, and between two cards something to do with them.
+        for (let i = 1; i < talk; i++) {
+          if (steps[i].meet && steps[i - 1].meet) inARow++;
+          if (!steps[i].meet && (steps[i].ex.type !== 'tiles' || !steps[i].key.includes('/try'))) bad.push(`${lesson.id}: ${steps[i].ex.type} before the conversation`);
+        }
+        if (talk > 0) cards += steps.slice(0, talk).filter((s) => s.meet).length - 1;
         const targets = [...new Set(plan.flatMap((s) => s.targets))];
         if ([...new Set(steps.flatMap((s) => s.targets))].sort().join() !== [...targets].sort().join()) bad.push(`${lesson.id}: different words to remember`);
       }
     }
     expect(bad).toEqual([]);
+    // Nearly always there is a line that can be put together with the words just met.
+    expect(inARow / cards).toBeLessThan(0.15);
     expect(new Set(seen).size).toBe(seen.length);
   }, 60_000);
 });

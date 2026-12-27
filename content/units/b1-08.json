@@ -139,6 +139,10 @@
   "svratio": {
    "en": "dropped in (man)"
   },
+  "izađe": {
+   "en": "(that he, she) gets off, goes out",
+   "vocab": "izaci"
+  },
   "istrčati": {
    "en": "to run out",
    "vocab": "istrcati"
@@ -451,55 +455,51 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "Where does Jelena get off?",
-     "optionsLang": "en",
+     "question": "*Gde Jelena treba da izađe?*",
+     "optionsLang": "sr",
      "options": [
-      "At the last stop",
-      "At the bridge",
-      "At the next stop"
+      "Iza ugla",
+      "Na prvoj stanici",
+      "Na sledećoj stanici"
      ],
-     "correct": 2
+     "correct": 2,
+     "note": "Alberto: *Izađi na sledećoj stanici.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "Which floor do Alberto and Una live on?",
-     "optionsLang": "en",
+     "question": "*Na kom spratu žive Alberto i Una?*",
+     "optionsLang": "sr",
      "options": [
-      "The fifth",
-      "The first",
-      "The third"
+      "Na trećem spratu",
+      "Na petom spratu",
+      "Na prvom spratu"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Alberto: *Otvoriću ti. Uđi i popni se liftom na peti sprat.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Gde da izađem?",
-     "translation": "Where shall I get off?",
-     "options": [
-      "Uđi na sledećoj stanici.",
-      "Izađi na sledećoj stanici.",
-      "Visoka je i ima dugu kosu."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Get off at the next stop.",
+     "accepted": [
+      "Izađi na sledećoj stanici."
      ],
-     "correct": 1
+     "distractors": [
+      "nedostaješ",
+      "predivno"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "jelena",
-     "line": "Lift ne radi!",
-     "translation": "The lift isn't working!",
-     "options": [
-      "Tarini ortaci.",
-      "Sačekaj, silazim!",
-      "Sačekaj, popni se liftom!"
-     ],
-     "correct": 1
+     "type": "listen",
+     "text": "Sačekaj, silazim!",
+     "translation": "Wait, I'm coming down!",
+     "answer": "type"
     },
     {
      "id": "e6",
@@ -582,9 +582,9 @@
      "translation": "I went into the building.",
      "answer": "pick",
      "options": [
-      "Popeo sam se peške na peti sprat.",
-      "Autobus je prošao!",
-      "Ušao sam u zgradu."
+      "Ušao sam u zgradu.",
+      "Izađi na sledećoj stanici.",
+      "Ostavio sam jaknu u autobusu."
      ]
     },
     {
@@ -607,8 +607,8 @@
       "Una went out five minutes ago."
      ],
      "distractors": [
-      "on",
-      "stops"
+      "waiting",
+      "cold"
      ]
     },
     {
@@ -706,9 +706,9 @@
      "translation": "I crossed the bridge on foot.",
      "answer": "pick",
      "options": [
-      "Kada da izađem?",
-      "Navrati do nas kad budeš u Beogradu.",
-      "Prešao sam most peške."
+      "Prešao sam most peške.",
+      "Prođi pored kafića.",
+      "Navrati kad god hoćeš."
      ]
     },
     {
@@ -731,8 +731,8 @@
       "We have to go across the bridge."
      ],
      "distractors": [
-      "foot",
-      "jacket"
+      "sat",
+      "there's"
      ]
     },
     {
@@ -830,9 +830,9 @@
      "translation": "Go round the corner.",
      "answer": "pick",
      "options": [
-      "Kad prođe kiša, idemo napolje.",
-      "Navrati kad god hoćeš.",
-      "Zađi iza ugla."
+      "Uđi slobodno!",
+      "Zađi iza ugla.",
+      "Ušao sam i izašao na terasu."
      ]
     },
     {
@@ -855,8 +855,8 @@
       "I walked up to the fifth floor."
      ],
      "distractors": [
-      "here",
-      "café"
+      "didn't",
+      "it's"
      ]
     },
     {
@@ -954,8 +954,8 @@
      "translation": "Can I drop in after work?",
      "answer": "pick",
      "options": [
-      "Kada da izađem?",
-      "Liftom ili peške?",
+      "Ne smeš da izađeš bez jakne.",
+      "Prva ulica levo, iza ugla.",
       "Mogu li da svratim posle posla?"
      ]
     },
@@ -979,8 +979,8 @@
       "I dropped in at Vesna's for five minutes."
      ],
      "distractors": [
-      "worry",
-      "weather's"
+      "half",
+      "vesna"
      ]
     },
     {
@@ -1078,9 +1078,9 @@
      "translation": "It's cold, come inside.",
      "answer": "pick",
      "options": [
-      "Priđi, hoću nešto da ti kažem.",
       "Hladno je, uđi unutra.",
-      "Una je izašla pre pet minuta."
+      "Izašla je iz autobusa, dolazi.",
+      "Ušao sam i izašao na terasu."
      ]
     },
     {
@@ -1103,8 +1103,8 @@
       "The dog's outside, don't worry."
      ],
      "distractors": [
-      "let's",
-      "closer"
+      "drop",
+      "want"
      ]
     },
     {
@@ -1247,8 +1247,8 @@
      "translation": "Come closer!",
      "answer": "pick",
      "options": [
-      "Autobus je prošao!",
-      "Vesna je dole, kod komšija.",
+      "Kad prođe kiša, idemo napolje.",
+      "Svratite do nas za vikend.",
       "Priđi bliže!"
      ]
     },
@@ -1303,7 +1303,7 @@
      "options": [
       "Popni se na peti sprat.",
       "Prešao je ulicu i ušao u kafić.",
-      "Ne mogu da izađem, pada kiša."
+      "Unutra nema nikoga."
      ]
     },
     {
@@ -1322,8 +1322,8 @@
      "translation": "She went out with Ana.",
      "answer": "pick",
      "options": [
-      "Moram da siđem dole.",
-      "Svratite do nas za vikend.",
+      "Otvoriću prozor, toplo je.",
+      "Liftom ili peške?",
       "Izašla je sa Anom."
      ]
     },
@@ -1343,9 +1343,9 @@
      "translation": "You can't go out without a jacket.",
      "answer": "pick",
      "options": [
-      "Igraj se, ali polako!",
-      "Pas je napolju, ne brini.",
-      "Ne smeš da izađeš bez jakne."
+      "Ne smeš da izađeš bez jakne.",
+      "Priđi bliže!",
+      "Ušao sam i izašao na terasu."
      ]
     },
     {
@@ -1364,8 +1364,8 @@
      "translation": "I walked up to the fifth floor.",
      "answer": "pick",
      "options": [
+      "Moram da izađem malo.",
       "Juče je svratio Marko.",
-      "Navrati do nas kad budeš u Beogradu.",
       "Popeo sam se na peti sprat peške."
      ]
     },
@@ -1385,9 +1385,9 @@
      "translation": "Can I drop in at yours?",
      "answer": "pick",
      "options": [
-      "Idemo napolje.",
       "Mogu li da svratim do tebe?",
-      "Uđi!"
+      "Svratite kad god hoćete!",
+      "Pas je napolju, ne brini."
      ]
     },
     {
@@ -1414,9 +1414,9 @@
      "translation": "There's nobody inside.",
      "answer": "pick",
      "options": [
-      "Vesna je dole, kod komšija.",
-      "Svratite do nas za vikend.",
-      "Unutra nema nikoga."
+      "Otvoriću prozor, toplo je.",
+      "Unutra nema nikoga.",
+      "Izađi na sledećoj stanici."
      ]
     },
     {
@@ -1435,9 +1435,9 @@
      "translation": "First street on the left, round the corner.",
      "answer": "pick",
      "options": [
-      "Juče je svratio Marko.",
-      "Pređi ulicu.",
-      "Prva ulica levo, iza ugla."
+      "Prva ulica levo, iza ugla.",
+      "Ne smeš da izađeš bez jakne.",
+      "Autobusa nema već pola sata."
      ]
     },
     {
@@ -1457,8 +1457,8 @@
      "answer": "pick",
      "options": [
       "Bili smo u autobusu sat vremena.",
-      "Pas je napolju, ne brini.",
-      "Uđi!"
+      "Pekara je odmah iza ugla.",
+      "Pas je napolju, ne brini."
      ]
     },
     {
@@ -1477,9 +1477,9 @@
      "translation": "She came in and sat down next to me.",
      "answer": "pick",
      "options": [
-      "Ušla je i sela pored mene.",
-      "Hajde da pređemo ulicu.",
-      "Kako da uđem?"
+      "Idi, igraj se napolju.",
+      "Pas je napolju, ne brini.",
+      "Ušla je i sela pored mene."
      ]
     },
     {
@@ -1498,9 +1498,9 @@
      "translation": "I went up in the lift.",
      "answer": "pick",
      "options": [
-      "Svrati sutra!",
-      "Popeo sam se liftom.",
-      "Mogu li da svratim do tebe?"
+      "Zađi iza ugla.",
+      "Siđi, čekam te dole.",
+      "Popeo sam se liftom."
      ]
     },
     {
@@ -1527,9 +1527,9 @@
      "translation": "I'll open the window, it's warm.",
      "answer": "pick",
      "options": [
-      "Brzo prođe vreme.",
-      "Popeo sam se na peti sprat peške.",
-      "Otvoriću prozor, toplo je."
+      "Kada da izađem?",
+      "Otvoriću prozor, toplo je.",
+      "Svrati do Vesne i daj joj ključ."
      ]
     },
     {
@@ -1548,9 +1548,9 @@
      "translation": "Pop round to ours at the weekend.",
      "answer": "pick",
      "options": [
-      "Idi, igraj se napolju.",
+      "Idi napolje, igraj se!",
       "Svratite do nas za vikend.",
-      "Ti čekaj, ja silazim."
+      "Vrata su prva desno."
      ]
     },
     {
@@ -1569,9 +1569,9 @@
      "translation": "I dropped in at Vesna's.",
      "answer": "pick",
      "options": [
-      "Ti čekaj, ja silazim.",
-      "Kada si ušao u stan?",
-      "Svratio sam do Vesne."
+      "Svrati do mene na kafu.",
+      "Svratio sam do Vesne.",
+      "Pređi ulicu."
      ]
     },
     {
@@ -1591,8 +1591,8 @@
      "answer": "pick",
      "options": [
       "Autobusa nema već pola sata.",
-      "Kako da pređem ulicu ovde?",
-      "Prođi pored kafića."
+      "Uzmi jaknu, ne idi bez jakne.",
+      "Ne smeš da izađeš bez jakne."
      ]
     },
     {
@@ -1611,9 +1611,9 @@
      "translation": "Where are you going without a jacket? It's cold!",
      "answer": "pick",
      "options": [
-      "Gde ćeš bez jakne? Hladno je!",
-      "Ne smeš da izađeš bez jakne.",
-      "Zađi iza ugla."
+      "Moram da pređem ulicu.",
+      "Pređi ulicu.",
+      "Gde ćeš bez jakne? Hladno je!"
      ]
     },
     {
@@ -1640,9 +1640,9 @@
      "translation": "Play, but gently!",
      "answer": "pick",
      "options": [
-      "Hajde da pređemo ulicu.",
+      "Idi napolje, igraj se!",
       "Igraj se, ali polako!",
-      "Prođi pored kafića."
+      "Svratio sam kod Vesne na pet minuta."
      ]
     },
     {
@@ -1669,9 +1669,9 @@
      "translation": "We're going across the bridge.",
      "answer": "pick",
      "options": [
-      "Svratite kad god hoćete!",
       "Idemo preko mosta.",
-      "Deca su napolju."
+      "Prođi pored kafića i idi levo.",
+      "Vesna je dole, kod komšija."
      ]
     },
     {
@@ -1690,8 +1690,8 @@
      "translation": "Let's cross the street.",
      "answer": "pick",
      "options": [
-      "Una je izašla pre pet minuta.",
-      "Navrati kad god hoćeš.",
+      "Moramo da pređemo preko mosta.",
+      "Otvoriću prozor, toplo je.",
       "Hajde da pređemo ulicu."
      ]
     },
@@ -1711,9 +1711,9 @@
      "translation": "I'm not taking the lift, I'm walking.",
      "answer": "pick",
      "options": [
-      "Popni se na peti sprat.",
-      "Bili smo u autobusu sat vremena.",
-      "Ne idem liftom, idem peške."
+      "Ne idem liftom, idem peške.",
+      "Brzo prođe vreme.",
+      "Popeo sam se na peti sprat peške."
      ]
     },
     {
@@ -1725,8 +1725,22 @@
      "answer": "pick",
      "options": [
       "Prošla je pored mene i nije me videla.",
-      "Ne mogu da izađem, pada kiša.",
-      "Izađi napolje!"
+      "Siđi dole!",
+      "Zađi iza ugla."
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Kad je prošao autobus?",
+     "accepted": [
+      "When did the bus go past?"
+     ],
+     "distractors": [
+      "first",
+      "yours"
      ]
     }
    ]
@@ -1778,8 +1792,8 @@
       "The dog ran out into the street."
      ],
      "distractors": [
-      "yours",
-      "let's"
+      "going",
+      "an"
      ]
     },
     {
@@ -1805,8 +1819,8 @@
       "The children came running at once."
      ],
      "distractors": [
-      "a",
-      "whenever"
+      "yesterday",
+      "let's"
      ]
     },
     {
@@ -1832,8 +1846,8 @@
       "The cat jumped out of the box."
      ],
      "distractors": [
-      "window",
-      "on"
+      "inside",
+      "off"
      ]
     },
     {
@@ -1964,8 +1978,8 @@
       "Getting in was hard."
      ],
      "distractors": [
-      "corner",
-      "street"
+      "warm",
+      "onto"
      ]
     },
     {
@@ -1991,8 +2005,8 @@
       "We went round the centre."
      ],
      "distractors": [
-      "weather's",
-      "five"
+      "he",
+      "for"
      ]
     },
     {
@@ -2018,8 +2032,8 @@
       "We missed each other in the street."
      ],
      "distractors": [
-      "i",
-      "work"
+      "and",
+      "worry"
      ]
     },
     {
@@ -2201,16 +2215,10 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde je Jelena?",
-     "translation": "Where's Jelena?",
-     "options": [
-      "Izašla je iz autobusa, dolazi.",
-      "Svi naši prijatelji, oko petnaest.",
-      "Ušla je iz autobusa, dolazi."
-     ],
-     "correct": 0
+     "type": "listen",
+     "text": "Izašla je iz autobusa, dolazi.",
+     "translation": "She got off the bus, she's coming.",
+     "answer": "type"
     },
     {
      "id": "e3",
@@ -2263,9 +2271,9 @@
      "translation": "When did you come into the flat?",
      "answer": "pick",
      "options": [
-      "Svrati sutra!",
-      "Kada si ušao u stan?",
-      "Svratio sam kod Vesne na pet minuta."
+      "Moram da izađem malo.",
+      "Izašao je iz autobusa i pao.",
+      "Kada si ušao u stan?"
      ]
     },
     {
@@ -2284,9 +2292,9 @@
      "translation": "I have to cross the street.",
      "answer": "pick",
      "options": [
+      "Autobusa nema već pola sata.",
       "Moram da pređem ulicu.",
-      "Popni se!",
-      "Uzmi jaknu, ne idi bez jakne."
+      "Prošla je pored mene i nije me videla."
      ]
     },
     {

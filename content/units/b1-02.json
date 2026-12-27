@@ -355,55 +355,57 @@
      "id": "e2",
      "reviewed": true,
      "type": "choice",
-     "question": "What did Alberto fix?",
-     "optionsLang": "en",
+     "question": "*Šta je Alberto popravio?*",
+     "optionsLang": "sr",
      "options": [
-      "His old laptop",
-      "The washing machine",
-      "The neighbour's bike"
+      "Laptop",
+      "Veš mašinu",
+      "Bicikl"
      ],
-     "correct": 1
+     "correct": 1,
+     "note": "Alberto: *Odlično! Popravio sam veš mašinu.*"
     },
     {
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "What happened to Una's laptop?",
-     "optionsLang": "en",
+     "question": "*Šta se desilo? Gde je Unin laptop?*",
+     "optionsLang": "sr",
      "options": [
-      "It fell off the table",
-      "It was stolen on the bus",
-      "Nothing, she just lost it"
+      "Dala ga je Tari",
+      "Pao je sa stola",
+      "Izgubila ga je"
      ],
-     "correct": 0
+     "correct": 1,
+     "note": "Una: *Taman sam počela da radim kad je pao sa stola.*"
     },
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Jesi li uspeo?",
-     "translation": "Did you manage?",
-     "options": [
-      "Jesam, prodavao sam ga!",
-      "Jesam, prodao sam ga!",
-      "Moji prijatelji."
+     "type": "fill",
+     "text": "Jesam, ___ sam ga!",
+     "translation": "I did, I sold it!",
+     "accepted": [
+      "prodao"
      ],
-     "correct": 1
+     "options": [
+      "prodavao",
+      "prodao"
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Pokvarila sam laptop.",
-     "translation": "I broke the laptop.",
-     "options": [
-      "Ne brini, popravio si ga.",
-      "Ne brini, popraviću ga.",
-      "Laptop je."
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Don't worry, I'll fix it.",
+     "accepted": [
+      "Ne brini, popraviću ga."
      ],
-     "correct": 1
+     "distractors": [
+      "nego",
+      "video"
+     ]
     },
     {
      "id": "e6",
@@ -484,9 +486,9 @@
      "translation": "Una fixed the bike.",
      "answer": "pick",
      "options": [
+      "Jesi li predao projekat?",
       "Una je popravila bicikl.",
-      "Taman sam hteo da te zovem.",
-      "Gde je mašina? Pokvarila se."
+      "Uspeli smo da stignemo na vreme."
      ]
     },
     {
@@ -509,8 +511,8 @@
       "I've solved the problem."
      ],
      "distractors": [
-      "fix",
-      "call"
+      "car",
+      "again"
      ]
     },
     {
@@ -608,9 +610,9 @@
      "translation": "Una managed to find a flat.",
      "answer": "pick",
      "options": [
-      "Una je promenila stan.",
+      "Nisam uspeo da prodam auto.",
       "Una je uspela da nađe stan.",
-      "Konačno sam dobio platu!"
+      "Promenila je posao!"
      ]
     },
     {
@@ -633,8 +635,8 @@
       "Did you manage to come?"
      ],
      "distractors": [
-      "got",
-      "arrive"
+      "from",
+      "signed"
      ]
     },
     {
@@ -732,9 +734,9 @@
      "translation": "I've changed flats.",
      "answer": "pick",
      "options": [
-      "Potpisao sam ugovor.",
-      "Una je popravila sto.",
-      "Promenio sam stan."
+      "Kuvao sam kad je Marko stigao.",
+      "Promenio sam stan.",
+      "Pokvario se."
      ]
     },
     {
@@ -757,8 +759,8 @@
       "We sold the old car."
      ],
      "distractors": [
-      "set",
-      "on"
+      "just",
+      "contract"
      ]
     },
     {
@@ -860,9 +862,9 @@
      "translation": "The contract is signed.",
      "answer": "pick",
      "options": [
+      "Dobio sam poklon od Une.",
       "Ugovor je potpisan.",
-      "Telefon je zazvonio dva puta.",
-      "Uspeli smo da stignemo na vreme."
+      "Za Božić sam uvek dobijao poklone."
      ]
     },
     {
@@ -885,8 +887,8 @@
       "Have you handed in the project?"
      ],
      "distractors": [
-      "arrive",
-      "we"
+      "fixing",
+      "two"
      ]
     },
     {
@@ -984,9 +986,9 @@
      "translation": "I'd just started cooking.",
      "answer": "pick",
      "options": [
-      "Hoćeš li da prodaš auto?",
-      "Jesi li uspeo?",
-      "Taman sam počeo da kuvam."
+      "Taman sam počeo da kuvam.",
+      "Kuvao sam kad je Marko stigao.",
+      "Prodali smo stari auto."
      ]
     },
     {
@@ -1023,8 +1025,8 @@
       "I was cooking when Marko arrived."
      ],
      "distractors": [
-      "tomorrow",
-      "again"
+      "managed",
+      "fixing"
      ]
     },
     {
@@ -1106,9 +1108,9 @@
      "translation": "The machine broke down again.",
      "answer": "pick",
      "options": [
-      "Mašina se pokvarila opet.",
-      "Uspeli smo!",
-      "Potpisao sam ugovor."
+      "Popravio sam mašinu.",
+      "Jesi li uspela da dođeš?",
+      "Mašina se pokvarila opet."
      ]
     },
     {
@@ -1131,8 +1133,8 @@
       "I didn't finish anything."
      ],
      "distractors": [
-      "what",
-      "always"
+      "for",
+      "can't"
      ]
     },
     {
@@ -1228,9 +1230,9 @@
      "translation": "I was trying to sell the car for a month.",
      "answer": "pick",
      "options": [
-      "Prodali smo stari auto.",
       "Prodavao sam auto mesec dana.",
-      "Telefon je zazvonio dva puta."
+      "Gledao sam film kad je Una došla.",
+      "Una je čitala kad je pala knjiga."
      ]
     },
     {
@@ -1249,9 +1251,9 @@
      "translation": "At Christmas I always used to get presents.",
      "answer": "pick",
      "options": [
-      "Una je uspela da nađe stan.",
-      "Za Božić sam uvek dobijao poklone.",
-      "Hoćeš li da prodaš auto?"
+      "Da li je ugovor potpisan?",
+      "Una je popravila bicikl.",
+      "Za Božić sam uvek dobijao poklone."
      ]
     },
     {
@@ -1270,9 +1272,9 @@
      "translation": "The phone rang at midnight.",
      "answer": "pick",
      "options": [
-      "Telefon je zazvonio u ponoć.",
-      "Nisam uspeo da prodam auto.",
-      "Taman sam hteo da te zovem."
+      "Mama je promenila sve u kuhinji.",
+      "Gledao sam film kad je Una došla.",
+      "Telefon je zazvonio u ponoć."
      ]
     },
     {
@@ -1291,9 +1293,9 @@
      "translation": "I want to sell the bike.",
      "answer": "pick",
      "options": [
-      "Dobio sam posao!",
-      "Hoću da prodam bicikl.",
-      "Jesi li predao projekat?"
+      "Dobio sam poklon od Une.",
+      "Prodao sam stari telefon.",
+      "Hoću da prodam bicikl."
      ]
     },
     {
@@ -1320,8 +1322,8 @@
      "translation": "You don't have to sell it.",
      "answer": "pick",
      "options": [
-      "Taman sam hteo da te zovem.",
-      "Potpisao sam ugovor.",
+      "Hoću da prodam bicikl.",
+      "Danas sam uradio sve.",
       "Ne moraš da ga prodaš."
      ]
     },
@@ -1341,8 +1343,8 @@
      "translation": "I hope Una finds a job.",
      "answer": "pick",
      "options": [
-      "Spavao sam kad si zvala.",
-      "Prodali smo kola.",
+      "Krenuli smo u šest.",
+      "Ugovor je potpisan.",
       "Nadam se da će Una da nađe posao."
      ]
     },
@@ -1362,9 +1364,9 @@
      "translation": "We need a new machine.",
      "answer": "pick",
      "options": [
-      "Predao sam projekat u petak.",
+      "Dobio sam platu!",
       "Treba nam nova mašina.",
-      "Konačno sam dobio platu!"
+      "Pokvario se."
      ]
     },
     {
@@ -1383,9 +1385,9 @@
      "translation": "The handyman's coming at nine.",
      "answer": "pick",
      "options": [
-      "Una je čitala kad je pala knjiga.",
+      "Dobio sam platu!",
       "Majstor dolazi u devet.",
-      "Taman sam počeo da kuvam."
+      "Konačno sam završio."
      ]
     },
     {
@@ -1404,9 +1406,9 @@
      "translation": "I got paid!",
      "answer": "pick",
      "options": [
+      "Uvek sam dobijao lepe poklone.",
       "Dobio sam platu!",
-      "Danas sam uradio sve.",
-      "Promenila je posao!"
+      "Danas sam majstor!"
      ]
     },
     {
@@ -1441,8 +1443,8 @@
      "translation": "We managed to arrive on time.",
      "answer": "pick",
      "options": [
-      "Prodali smo kola.",
-      "Spavao sam kad si zvala.",
+      "Una ne može da nađe ključeve.",
+      "Una je čitala kad je pala knjiga.",
       "Uspeli smo da stignemo na vreme."
      ]
     },
@@ -1462,9 +1464,9 @@
      "translation": "We sold the car.",
      "answer": "pick",
      "options": [
-      "Taman sam počeo da kuvam.",
-      "Una je promenila stan.",
-      "Prodali smo kola."
+      "Gledao sam film kad je Una došla.",
+      "Prodali smo kola.",
+      "Nadam se da će Una da nađe posao."
      ]
     },
     {
@@ -1483,9 +1485,9 @@
      "translation": "Una changed flats.",
      "answer": "pick",
      "options": [
-      "Prodao sam bicikl.",
-      "Popravio sam mašinu, prodao bicikl i potpisao ugovor.",
-      "Una je promenila stan."
+      "Uspeo sam!",
+      "Una je promenila stan.",
+      "Kuvao sam kad je Marko stigao."
      ]
     },
     {
@@ -1505,8 +1507,44 @@
      "answer": "pick",
      "options": [
       "Jeste li uspeli?",
-      "Jesi li predao projekat?",
+      "Promenio je posao prošle godine.",
       "Ugovor je potpisan."
+     ]
+    },
+    {
+     "id": "e9",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li je ugovor potpisan?",
+     "accepted": [
+      "Is the contract signed?"
+     ],
+     "distractors": [
+      "done",
+      "on"
+     ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Hoću da prodam auto.",
+     "translation": "I want to sell the car.",
+     "answer": "type"
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Dobio sam platu!",
+     "accepted": [
+      "I got my salary!"
+     ],
+     "distractors": [
+      "problem",
+      "keys"
      ]
     }
    ]
@@ -1550,8 +1588,8 @@
       "I have to get it done today."
      ],
      "distractors": [
-      "want",
-      "didn't"
+      "machine",
+      "broke"
      ]
     },
     {
@@ -1577,8 +1615,8 @@
       "I'll finish it off tomorrow."
      ],
      "distractors": [
-      "presents",
-      "book"
+      "always",
+      "two"
      ]
     },
     {
@@ -1675,8 +1713,8 @@
       "I tidied the flat before the guests came."
      ],
      "distractors": [
-      "used",
-      "did"
+      "jobs",
+      "asleep"
      ]
     },
     {
@@ -1702,8 +1740,8 @@
       "Your room is finally tidy!"
      ],
      "distractors": [
-      "it",
-      "i'd"
+      "worry",
+      "flat"
      ]
     },
     {
@@ -1836,16 +1874,16 @@
     {
      "id": "e2",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Šta je bilo sa autom?",
-     "translation": "What happened with the car?",
-     "options": [
-      "Pokvario je, ali sam popravio je.",
-      "Kasno, imam puno posla.",
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "It broke down, but I fixed it.",
+     "accepted": [
       "Pokvario se, ali sam ga popravio."
      ],
-     "correct": 2
+     "distractors": [
+      "kupujem",
+      "gledam"
+     ]
     },
     {
      "id": "e3",
@@ -1898,9 +1936,9 @@
      "translation": "Just as we set off, it started raining.",
      "answer": "pick",
      "options": [
-      "Una ne može da nađe ključeve.",
       "Taman kad smo krenuli, počela je kiša.",
-      "Una je uspela da nađe stan."
+      "Popravljao sam ga dva sata.",
+      "Una je popravila bicikl."
      ]
     },
     {
@@ -1920,8 +1958,8 @@
      "answer": "pick",
      "options": [
       "Ugovor je u torbi.",
-      "Gde je mašina? Pokvarila se.",
-      "Nadam se da će Una da nađe posao."
+      "Krenuli smo u šest.",
+      "Hoćeš li da prodaš auto?"
      ]
     },
     {
