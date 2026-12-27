@@ -327,7 +327,103 @@
        "speaker": "una",
        "text": "Evo ga! Upali svetlo, molim te.",
        "translation": "Here it is! Turn on the light, please."
-      },
+      }
+     ],
+     "instruction": "An evening at home"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "Where is the remote in the end?",
+     "optionsLang": "en",
+     "options": [
+      "In the fridge",
+      "On the table",
+      "On the bed"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "Gde je daljinski?",
+     "translation": "Where's the remote?",
+     "options": [
+      "Sto je.",
+      "Na sto.",
+      "Na stolu."
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "choice",
+     "question": "“Turn off the TV”:",
+     "optionsLang": "sr",
+     "options": [
+      "Ugasi televizor.",
+      "Otvori televizor.",
+      "Upali televizor."
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Evo ga! Upali svetlo, molim te.",
+     "translation": "Here it is! Turn on the light, please.",
+     "answer": "pick",
+     "options": [
+      "Ugasi svetlo i televizor.",
+      "Evo ga! Upali svetlo, molim te.",
+      "Mračno je, upali svetlo."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "krevet",
+       "bed"
+      ],
+      [
+       "daljinski",
+       "remote control"
+      ],
+      [
+       "na krevetu",
+       "on the bed"
+      ],
+      [
+       "evo ga",
+       "here it is"
+      ],
+      [
+       "svetlo",
+       "light"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-35-l1b",
+   "title": "Who's doing the dishes?",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "you",
        "text": "Važi. A ti zatvori prozor, hladno je.",
@@ -354,23 +450,10 @@
        "translation": "In the wardrobe, as always."
       }
      ],
-     "instruction": "An evening at home"
+     "instruction": "Who's doing the dishes?"
     },
     {
      "id": "e2",
-     "reviewed": true,
-     "type": "choice",
-     "question": "Where is the remote in the end?",
-     "optionsLang": "en",
-     "options": [
-      "In the fridge",
-      "On the table",
-      "On the bed"
-     ],
-     "correct": 2
-    },
-    {
-     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "Who's doing the dishes tonight?",
@@ -383,21 +466,7 @@
      "correct": 1
     },
     {
-     "id": "e4",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Gde je daljinski?",
-     "translation": "Where's the remote?",
-     "options": [
-      "Sto je.",
-      "Na sto.",
-      "Na stolu."
-     ],
-     "correct": 2
-    },
-    {
-     "id": "e5",
+     "id": "e3",
      "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
@@ -411,42 +480,56 @@
      "correct": 1
     },
     {
-     "id": "e6",
+     "id": "e4",
      "reviewed": true,
-     "type": "choice",
-     "question": "“Turn off the TV”:",
-     "optionsLang": "sr",
+     "type": "listen",
+     "text": "Važi. A ti zatvori prozor, hladno je.",
+     "translation": "OK. And you close the window, it's cold.",
+     "answer": "pick",
      "options": [
-      "Ugasi televizor.",
-      "Otvori televizor.",
-      "Upali televizor."
-     ],
-     "correct": 0
+      "Važi. A ti zatvori prozor, hladno je.",
+      "Ja perem sudove.",
+      "Mračno je, upali svetlo."
+     ]
     },
     {
-     "id": "e7",
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ko pere sudove večeras?",
+     "accepted": [
+      "Who's doing the dishes tonight?"
+     ],
+     "distractors": [
+      "seriously",
+      "remote"
+     ]
+    },
+    {
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
       [
-       "sto",
-       "table"
-      ],
-      [
-       "krevet",
-       "bed"
-      ],
-      [
        "prozor",
        "window"
+      ],
+      [
+       "ključ",
+       "key"
+      ],
+      [
+       "sto",
+       "table"
       ],
       [
        "vrata",
        "door"
       ],
       [
-       "ključ",
-       "key"
+       "zatvori",
+       "close!"
       ]
      ]
     }
@@ -489,9 +572,9 @@
      "translation": "The chair is in the kitchen.",
      "answer": "pick",
      "options": [
-      "Gde je daljinski?",
-      "Šporet je u kuhinji.",
-      "Stolica je u kuhinji."
+      "Stolica je u kuhinji.",
+      "Evo ga, na stolu!",
+      "Ključevi su na stolu."
      ]
     },
     {
@@ -529,8 +612,8 @@
       "Is the bed big? No, it's small."
      ],
      "distractors": [
-      "wardrobe",
-      "shall"
+      "close",
+      "sleeping"
      ]
     },
     {
@@ -577,6 +660,20 @@
        "on the bed"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Where is the wardrobe?",
+     "accepted": [
+      "Gde je ormar?"
+     ],
+     "distractors": [
+      "Tara",
+      "voliš"
+     ]
     }
    ]
   },
@@ -617,9 +714,9 @@
      "translation": "The beer is in the fridge.",
      "answer": "pick",
      "options": [
-      "Zatvori vrata, molim te.",
-      "Pivo je u frižideru.",
-      "Krevet je veliki? Ne, mali je."
+      "Zatvori i vrata.",
+      "Gde su ključevi? Na stolu?",
+      "Pivo je u frižideru."
      ]
     },
     {
@@ -642,8 +739,8 @@
       "What's in the fridge? Cheese."
      ],
      "distractors": [
-      "i'm",
-      "remote"
+      "balcony",
+      "una"
      ]
     },
     {
@@ -719,7 +816,7 @@
       "Gde su ključevi?"
      ],
      "distractors": [
-      "broj",
+      "sto",
       "plaćaš"
      ]
     },
@@ -739,9 +836,9 @@
      "translation": "The keys are in the wardrobe.",
      "answer": "pick",
      "options": [
-      "Ja ću!",
       "Ključevi su u ormaru.",
-      "Hladno je u stanu."
+      "Gde su ključevi?",
+      "Zatvori prozor, hladno je."
      ]
     },
     {
@@ -778,8 +875,8 @@
       "The remote isn't on the table."
      ],
      "distractors": [
-      "i",
-      "door"
+      "is",
+      "in"
      ]
     },
     {
@@ -863,9 +960,9 @@
      "translation": "Turn off the light, I'm sleeping.",
      "answer": "pick",
      "options": [
-      "Daljinski je u frižideru? Ozbiljno?",
-      "Ugasi svetlo, spavam.",
-      "Otvori prozor!"
+      "Ko pere sudove danas?",
+      "Upali svetlo!",
+      "Ugasi svetlo, spavam."
      ]
     },
     {
@@ -903,8 +1000,8 @@
       "Shall I turn on the TV?"
      ],
      "distractors": [
-      "me",
-      "milk"
+      "in",
+      "there"
      ]
     },
     {
@@ -967,8 +1064,8 @@
       "Otvori prozor, molim te."
      ],
      "distractors": [
-      "nemački",
-      "zemlja"
+      "španski",
+      "stranac"
      ],
      "grammar": "home-commands"
     },
@@ -988,9 +1085,9 @@
      "translation": "Close the window, it's cold.",
      "answer": "pick",
      "options": [
-      "Ključevi su na stolu.",
-      "Ormar je mali.",
-      "Zatvori prozor, hladno je."
+      "Zatvori prozor, hladno je.",
+      "Gde su ključevi? Na stolu?",
+      "Mačka je na krevetu."
      ]
     },
     {
@@ -1028,8 +1125,8 @@
       "Close the door too."
      ],
      "distractors": [
-      "me",
-      "you"
+      "keys",
+      "flat"
      ]
     },
     {
@@ -1092,7 +1189,7 @@
      ],
      "distractors": [
       "autobus",
-      "dva"
+      "Luka"
      ]
     },
     {
@@ -1111,9 +1208,9 @@
      "translation": "You cook, I do the dishes.",
      "answer": "pick",
      "options": [
+      "Hladno je u stanu.",
       "Ti kuvaš, ja perem sudove.",
-      "Evo ga, na stolu!",
-      "Ugasi televizor, molim te."
+      "Kao uvek, ključevi su u ormaru."
      ]
     },
     {
@@ -1150,8 +1247,8 @@
       "Is Una doing the dishes? No, I am."
      ],
      "distractors": [
-      "fridge",
-      "always"
+      "what's",
+      "seriously"
      ]
     },
     {
@@ -1215,9 +1312,9 @@
      "translation": "It's hot today.",
      "answer": "pick",
      "options": [
-      "Mračno je u stanu?",
-      "Vruće je danas.",
-      "Kao uvek, ključevi su u ormaru."
+      "Sudovi su na stolu.",
+      "Vruće je, ugasi šporet.",
+      "Vruće je danas."
      ]
     },
     {
@@ -1256,9 +1353,9 @@
      "translation": "It's hot, switch off the cooker.",
      "answer": "pick",
      "options": [
-      "Daljinski je na stolu.",
-      "Una pere sudove? Ne, ja.",
-      "Vruće je, ugasi šporet."
+      "Vruće je, ugasi šporet.",
+      "Gde je daljinski?",
+      "Nema mleka u frižideru."
      ]
     },
     {
@@ -1277,8 +1374,8 @@
      "translation": "Here it is, the remote!",
      "answer": "pick",
      "options": [
-      "Nema mleka u frižideru.",
-      "Mačka je na krevetu.",
+      "Gde je moj telefon?",
+      "Šporet je u kuhinji.",
       "Evo ga, daljinski!"
      ]
     },
@@ -1292,7 +1389,7 @@
       "Nema mleka u frižideru?"
      ],
      "distractors": [
-      "velika",
+      "veliki",
       "vino"
      ]
     },
@@ -1317,7 +1414,7 @@
      ],
      "distractors": [
       "auto",
-      "mi"
+      "zemlja"
      ]
     },
     {
@@ -1346,9 +1443,9 @@
      "translation": "The chair is on the balcony.",
      "answer": "pick",
      "options": [
-      "Ko pere sudove danas?",
       "Stolica je na terasi.",
-      "Gde je moj ključ?"
+      "Evo ga, na stolu!",
+      "Ugasi televizor!"
      ]
     }
    ]
@@ -1400,8 +1497,8 @@
       "The burek is in the baking tray."
      ],
      "distractors": [
-      "to",
-      "key"
+      "cat",
+      "it's"
      ]
     },
     {
@@ -1428,8 +1525,8 @@
       "The sugar is in the small cupboard."
      ],
      "distractors": [
-      "table",
-      "balcony"
+      "what's",
+      "on"
      ]
     },
     {
@@ -1456,8 +1553,8 @@
       "This woven rug is old."
      ],
      "distractors": [
-      "here",
-      "door"
+      "switch",
+      "dark"
      ]
     },
     {
@@ -1514,7 +1611,7 @@
      ],
      "distractors": [
       "častim",
-      "mali"
+      "velika"
      ]
     },
     {
@@ -1536,7 +1633,7 @@
      ],
      "distractors": [
       "planove",
-      "zauzeta"
+      "zauzet"
      ]
     }
    ]
@@ -1667,8 +1764,8 @@
      "answer": "pick",
      "options": [
       "Mračno je, upali svetlo.",
-      "Vruće je danas.",
-      "Vruće je, otvori prozor."
+      "Ugasi svetlo i televizor.",
+      "Stolica je na terasi."
      ]
     },
     {
@@ -1681,7 +1778,7 @@
       "Kao uvek, ključevi su u ormaru."
      ],
      "distractors": [
-      "kolega",
+      "kancelarija",
       "pored"
      ]
     },
@@ -1711,9 +1808,9 @@
      "translation": "There's no milk!",
      "answer": "pick",
      "options": [
-      "Šporet je u kuhinji.",
+      "Nema mleka!",
       "Zatvori vrata!",
-      "Nema mleka!"
+      "Ključevi su u ormaru."
      ]
     },
     {
@@ -1726,8 +1823,8 @@
       "It's cold in the flat."
      ],
      "distractors": [
-      "beer",
-      "my"
+      "open",
+      "where"
      ]
     },
     {

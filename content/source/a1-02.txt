@@ -89,25 +89,33 @@ Unlike Italian *Lei*, polite *Vi* uses the plural forms, like French *vous*: *Ka
 ! In writing, polite *Vi* has a capital V. With a small v, *vi* means “you all”.
 
 ## lesson At the café [conversation]
-talk: At the café: Ana, then Una's mother
+talk: At the café with Una and Ana
 ana: Zdravo! Kako si? = Hi! How are you?
 you: Dobro sam, hvala. A ti? = I'm fine, thanks. And you?
 ana: Onako. Umorna sam. = So-so. I'm tired.
 una: I ja sam umorna! = I'm tired too!
 ana: Šta ima? = What's up?
 you: Ništa posebno. = Nothing special.
+
+qe: How is Ana? -> So-so, and tired | Great, not tired at all | Very busy
+say ana: Zdravo! Kako si? = Hi! How are you? -> Dobro sam, hvala. A ti? | Laku noć. | Doviđenja.
+qe: Who is tired? -> Ana and Una | You | Una's mother
+s pick: Onako. Umorna sam. = So-so. I'm tired.
+match: kako = how; onako = so-so; umorna = tired (woman); ništa = nothing; dobro sam = I'm fine, I'm good
+
+## more Una's mother arrives
+talk: Una's mother arrives
 lidija: Dobar dan! = Hello!
 you: Dobar dan! Kako ste? = Hello! How are you?
 lidija: Dobro, hvala. A Vi? = Fine, thanks. And you?
 you: Odlično, hvala! = Great, thanks!
 una: Sve je u redu! = Everything's fine!
 
-qe: How is Ana? -> So-so, and tired | Great, not tired at all | Very busy
 q: How do you ask Una's mother how she is? -> Kako ste? | Kako si? | Šta ima?
-say ana: Zdravo! Kako si? = Hi! How are you? -> Dobro sam, hvala. A ti? | Laku noć. | Doviđenja.
 say lidija: Dobro, hvala. A Vi? = Fine, thanks. And you? -> Odlično, hvala! | +Dobro sam, hvala. | Ćao!
-qe: Who is tired? -> Ana and Una | You | Una's mother
-match: kako = how; odlično = great; onako = so-so; umorna = tired (woman); ništa = nothing
+s pick: Dobar dan! Kako ste? = Hello! How are you?
+s tiles-en: Sve je u redu! = Everything's fine!
+match: odlično = great; a vi = and you? (polite); sve = everything, all; je = is (short form); u redu = OK, all right
 
 ## lesson How are you? [parts]
 s pick: Kako si? = How are you?

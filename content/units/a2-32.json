@@ -460,7 +460,104 @@
        "speaker": "you",
        "text": "Sitno?",
        "translation": "Finely?"
-      },
+      }
+     ],
+     "instruction": "Cooking sarma with Lidija"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "What does Alberto chop first?",
+     "optionsLang": "en",
+     "options": [
+      "The meat",
+      "The cabbage",
+      "The onion"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "lidija",
+     "line": "Iseci luk.",
+     "translation": "Chop the onion.",
+     "options": [
+      "Sitno?",
+      "Iseci.",
+      "Polako je."
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Danas ćeš naučiti da praviš sarmu, Alberto!",
+     "translation": "Today you'll learn to make sarma, Alberto!",
+     "answer": "pick",
+     "options": [
+      "Odlično je, ne treba ništa.",
+      "Danas ćeš naučiti da praviš sarmu, Alberto!",
+      "Treba nam kiseli kupus i meso."
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Super! Šta su sastojci?",
+     "accepted": [
+      "Great! What are the ingredients?"
+     ],
+     "distractors": [
+      "sauerkraut",
+      "cake"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "sastojci",
+       "ingredients"
+      ],
+      [
+       "kupus",
+       "cabbage"
+      ],
+      [
+       "praviš",
+       "you make"
+      ],
+      [
+       "kiseli kupus",
+       "sauerkraut, pickled cabbage"
+      ],
+      [
+       "iseci luk",
+       "chop the onion"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-32-l1b",
+   "title": "Into the pan",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "lidija",
        "text": "Sitno. Sipaj malo ulja u tiganj i prži luk.",
@@ -497,23 +594,10 @@
        "translation": "Sarma needs time!"
       }
      ],
-     "instruction": "Cooking sarma with Lidija"
+     "instruction": "Into the pan"
     },
     {
      "id": "e2",
-     "reviewed": true,
-     "type": "choice",
-     "question": "What does Alberto chop first?",
-     "optionsLang": "en",
-     "options": [
-      "The meat",
-      "The cabbage",
-      "The onion"
-     ],
-     "correct": 2
-    },
-    {
-     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "How long does the sarma cook?",
@@ -526,21 +610,7 @@
      "correct": 1
     },
     {
-     "id": "e4",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Iseci luk.",
-     "translation": "Chop the onion.",
-     "options": [
-      "Sitno?",
-      "Iseci.",
-      "Polako je."
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e5",
+     "id": "e3",
      "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
@@ -554,7 +624,7 @@
      "correct": 0
     },
     {
-     "id": "e6",
+     "id": "e4",
      "reviewed": true,
      "type": "choice",
      "question": "“Add a little salt”:",
@@ -567,7 +637,20 @@
      "correct": 2
     },
     {
-     "id": "e7",
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Mama, polako, on piše recept!",
+     "translation": "Mum, slowly, he's writing down the recipe!",
+     "answer": "pick",
+     "options": [
+      "Mama, polako, on piše recept!",
+      "Probaj da li je dobro.",
+      "Dodaj malo soli."
+     ]
+    },
+    {
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
@@ -576,20 +659,20 @@
        "recipe"
       ],
       [
-       "sastojci",
-       "ingredients"
-      ],
-      [
-       "kupus",
-       "cabbage"
-      ],
-      [
        "ulje",
        "oil"
       ],
       [
        "tiganj",
        "frying pan"
+      ],
+      [
+       "prži",
+       "fry (to a friend)"
+      ],
+      [
+       "promešaj",
+       "stir, mix (to a friend)"
       ]
      ]
     }
@@ -631,8 +714,8 @@
      "translation": "We have onions, but we have no oil.",
      "answer": "pick",
      "options": [
-      "Šta su sastojci?",
-      "Stavi tortu u rernu.",
+      "Treba još malo bibera.",
+      "Danas ćeš naučiti da praviš sarmu, Alberto!",
       "Imamo luk, ali nemamo ulja."
      ]
     },
@@ -656,8 +739,8 @@
       "The cabbage is from the village."
      ],
      "distractors": [
-      "potatoes",
-      "need"
+      "oven",
+      "make"
      ]
     },
     {
@@ -755,9 +838,9 @@
      "translation": "Stir slowly.",
      "answer": "pick",
      "options": [
-      "Sipaj malo vode u šerpu.",
-      "Prži luk, pa dodaj meso.",
-      "Promešaj polako."
+      "Promešaj polako.",
+      "Šta praviš za ručak?",
+      "Super! Šta su sastojci?"
      ]
     },
     {
@@ -795,8 +878,8 @@
       "Cut the meat too."
      ],
      "distractors": [
-      "easy",
-      "on"
+      "good",
+      "lunch"
      ]
     },
     {
@@ -859,8 +942,8 @@
       "Prži luk pet minuta."
      ],
      "distractors": [
-      "dugo",
-      "šef"
+      "već",
+      "kolega"
      ],
      "grammar": "recipe"
     },
@@ -880,9 +963,9 @@
      "translation": "Put everything into the pot.",
      "answer": "pick",
      "options": [
+      "Kuvaj supu, ja ću salatu.",
       "Stavi sve u šerpu.",
-      "Lako je naučiti ovaj recept.",
-      "Ko pravi sarmu kod vas? Baba!"
+      "So je pored šporeta."
      ]
     },
     {
@@ -905,8 +988,8 @@
       "Put the cake in the oven."
      ],
      "distractors": [
-      "fine",
-      "some"
+      "coffee",
+      "want"
      ]
     },
     {
@@ -968,6 +1051,14 @@
        "into the pot"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "So je pored šporeta.",
+     "translation": "The salt is next to the cooker.",
+     "answer": "type"
     }
    ]
   },
@@ -1009,8 +1100,8 @@
      "answer": "pick",
      "options": [
       "Kuvaj deset minuta.",
-      "Ko te je naučio?",
-      "Oljušti krompir."
+      "Mama, polako, on piše recept!",
+      "Ko te je naučio? Mama me je naučila."
      ]
     },
     {
@@ -1033,8 +1124,8 @@
       "The cake is in the oven for forty minutes."
      ],
      "distractors": [
-      "what",
-      "yes"
+      "of",
+      "need"
      ]
     },
     {
@@ -1131,9 +1222,9 @@
      "translation": "It needs a bit more pepper.",
      "answer": "pick",
      "options": [
+      "Iseci luk sitno.",
       "Treba još malo bibera.",
-      "Torta je u rerni.",
-      "Promešaj polako."
+      "Kuvaj deset minuta."
      ]
     },
     {
@@ -1156,8 +1247,8 @@
       "It's excellent, it doesn't need anything."
      ],
      "distractors": [
-      "if",
-      "soup"
+      "and",
+      "for"
      ]
     },
     {
@@ -1254,8 +1345,8 @@
      "translation": "Granny taught Mum, and Mum taught me.",
      "answer": "pick",
      "options": [
-      "Stavi meso u listove kupusa.",
-      "Ko te je naučio?",
+      "Iseci luk sitno.",
+      "Pravim kafu. Hoćeš?",
       "Baba je naučila mamu, a mama mene."
      ]
     },
@@ -1279,8 +1370,8 @@
       "This recipe is from the village."
      ],
      "distractors": [
-      "isn't",
-      "i'll"
+      "everything",
+      "sarma"
      ]
     },
     {
@@ -1355,8 +1446,8 @@
      "answer": "pick",
      "options": [
       "Kuvaj polako.",
-      "Dodaj malo soli i bibera.",
-      "Mama me je naučila."
+      "Stavi tortu u rernu.",
+      "Neka se kuva."
      ]
     },
     {
@@ -1375,9 +1466,9 @@
      "translation": "Let Tara come too!",
      "answer": "pick",
      "options": [
-      "Ko te je naučio? Mama me je naučila.",
-      "Iseci luk.",
-      "Neka dođe i Tara!"
+      "Neka dođe i Tara!",
+      "Neka stoji preko noći.",
+      "Imamo luk, ali nemamo ulja."
      ]
     },
     {
@@ -1396,9 +1487,9 @@
      "translation": "I want to learn to make sarma.",
      "answer": "pick",
      "options": [
+      "Dodaj malo soli i bibera.",
       "Hoću da naučim da pravim sarmu.",
-      "Lako je naučiti ovaj recept.",
-      "Neka stoji preko noći."
+      "Hleb je u rerni."
      ]
     },
     {
@@ -1418,8 +1509,8 @@
      "answer": "pick",
      "options": [
       "Pravim kafu. Hoćeš?",
-      "Sipaj ulje.",
-      "Prži luk pet minuta."
+      "Kuvaj deset minuta.",
+      "Iseci luk."
      ]
     },
     {
@@ -1439,8 +1530,8 @@
      "answer": "pick",
      "options": [
       "Torta je u rerni.",
-      "Promešaj polako.",
-      "Imamo luk, ali nemamo ulja."
+      "Neka se kuva pola sata.",
+      "Teško je naučiti srpski? Nije!"
      ]
     },
     {
@@ -1467,9 +1558,9 @@
      "translation": "The soup is on the cooker.",
      "answer": "pick",
      "options": [
-      "Supa je na šporetu.",
-      "Kuvaj supu, ja ću salatu.",
-      "Hoću da naučim da pravim sarmu."
+      "Danas ćeš naučiti da praviš sarmu, Alberto!",
+      "Hleb je u rerni.",
+      "Supa je na šporetu."
      ]
     },
     {
@@ -1488,7 +1579,7 @@
      "translation": "Is it hard to learn Serbian? No!",
      "answer": "pick",
      "options": [
-      "Iseci luk.",
+      "Imamo luk, ali nemamo ulja.",
       "Teško je naučiti srpski? Nije!",
       "Promešaj."
      ]
@@ -1509,9 +1600,9 @@
      "translation": "Let it cool, it's hot.",
      "answer": "pick",
      "options": [
-      "Iseci luk.",
-      "Mama me je naučila.",
-      "Neka se ohladi, vruće je."
+      "Neka se ohladi, vruće je.",
+      "Imamo luk, ali nemamo ulja.",
+      "Iseci i meso."
      ]
     },
     {
@@ -1530,9 +1621,9 @@
      "translation": "The oil is next to the cooker.",
      "answer": "pick",
      "options": [
-      "Lidija me je naučila da pravim sarmu.",
-      "Ulje je u kuhinji? Da, pored šporeta.",
-      "Ulje je pored šporeta."
+      "Mama, polako, on piše recept!",
+      "Ulje je pored šporeta.",
+      "Kuvaj polako."
      ]
     },
     {
@@ -1551,9 +1642,9 @@
      "translation": "Una makes good coffee.",
      "answer": "pick",
      "options": [
-      "Ulje je u kuhinji? Da, pored šporeta.",
       "Una pravi dobru kafu.",
-      "Neka se kuva."
+      "Promešaj polako.",
+      "Kuvaj supu, ja ću salatu."
      ]
     },
     {
@@ -1572,9 +1663,9 @@
      "translation": "Buy a kilo of cabbage.",
      "answer": "pick",
      "options": [
-      "Kupi kilo kupusa.",
-      "Kuvaj supu, ja ću salatu.",
-      "Gde je šerpa?"
+      "Promešaj.",
+      "Iseci luk.",
+      "Kupi kilo kupusa."
      ]
     },
     {
@@ -1642,8 +1733,8 @@
       "Where's the grater?"
      ],
      "distractors": [
-      "stand",
-      "need"
+      "sarma",
+      "on"
      ]
     },
     {
@@ -1669,8 +1760,8 @@
       "Stir the soup with a wooden spoon."
      ],
      "distractors": [
-      "fry",
-      "making"
+      "cooker",
+      "do"
      ]
     },
     {
@@ -1696,8 +1787,8 @@
       "Pass me the strainer."
      ],
      "distractors": [
-      "let",
-      "onions"
+      "are",
+      "alberto"
      ]
     },
     {
@@ -1775,8 +1866,8 @@
       "Luk je na dasci za seckanje."
      ],
      "distractors": [
-      "mali",
-      "ujak"
+      "velika",
+      "deda"
      ]
     }
    ]
@@ -1828,8 +1919,8 @@
       "I need a rolling pin."
      ],
      "distractors": [
-      "see",
-      "next"
+      "down",
+      "on"
      ]
     },
     {
@@ -1855,8 +1946,8 @@
       "Buy fresh yeast."
      ],
      "distractors": [
-      "pot",
-      "stands"
+      "of",
+      "hard"
      ]
     },
     {
@@ -1882,8 +1973,8 @@
       "I made some bread."
      ],
      "distractors": [
-      "more",
-      "hours"
+      "mum",
+      "hour"
      ]
     },
     {
@@ -1918,7 +2009,7 @@
      ],
      "distractors": [
       "dana",
-      "otac"
+      "majka"
      ]
     },
     {
@@ -2014,8 +2105,8 @@
       "Add a little paprika."
      ],
      "distractors": [
-      "five",
-      "coffee"
+      "down",
+      "stands"
      ]
     },
     {
@@ -2041,8 +2132,8 @@
       "We don't need dry seasoning."
      ],
      "distractors": [
-      "making",
-      "half"
+      "some",
+      "overnight"
      ]
     },
     {
@@ -2068,8 +2159,8 @@
       "I love vanilla cake."
      ],
      "distractors": [
-      "do",
-      "needs"
+      "half",
+      "hour"
      ]
     },
     {
@@ -2104,7 +2195,7 @@
      ],
      "distractors": [
       "subotu",
-      "Srbin"
+      "Italijanka"
      ]
     },
     {
@@ -2126,7 +2217,7 @@
      ],
      "distractors": [
       "sastojci",
-      "loše"
+      "odlično"
      ]
     },
     {
@@ -2148,7 +2239,7 @@
      ],
      "distractors": [
       "nama",
-      "godine"
+      "godina"
      ]
     }
    ]
@@ -2200,8 +2291,8 @@
       "Let the water come to the boil."
      ],
      "distractors": [
-      "hour",
-      "taste"
+      "hard",
+      "christmas"
      ]
     },
     {
@@ -2227,8 +2318,8 @@
       "I want a boiled egg."
      ],
      "distractors": [
-      "hours",
-      "isn't"
+      "ours",
+      "hour"
      ]
     },
     {
@@ -2254,8 +2345,8 @@
       "This is smoked cheese."
      ],
      "distractors": [
-      "sauerkraut",
-      "coffee"
+      "into",
+      "please"
      ]
     },
     {
@@ -2334,7 +2425,7 @@
      ],
      "distractors": [
       "putovanje",
-      "koji"
+      "koliko"
      ]
     }
    ]
@@ -2468,8 +2559,8 @@
       "Prži luk, pa dodaj meso."
      ],
      "distractors": [
-      "ponovite",
-      "njegov"
+      "ponovi",
+      "starija"
      ]
     },
     {
@@ -2500,8 +2591,8 @@
      "answer": "pick",
      "options": [
       "Ulje je u kuhinji? Da, pored šporeta.",
-      "Dodaj malo soli.",
-      "Daj mi tiganj, molim te."
+      "Neka se ohladi, vruće je.",
+      "Probaj da li je dobro."
      ]
     },
     {
@@ -2520,8 +2611,8 @@
      "translation": "Let it cool for five minutes.",
      "answer": "pick",
      "options": [
-      "Ovo je babin recept.",
-      "Šta praviš za ručak?",
+      "Stavi sve u šerpu.",
+      "Mama, polako, on piše recept!",
       "Neka se ohladi pet minuta."
      ]
     },

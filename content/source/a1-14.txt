@@ -92,6 +92,15 @@ tara: Danas je moj rođendan! = Today is my birthday!
 you: Srećan rođendan, Tara! = Happy birthday, Tara!
 tara: Hvala! Imam dvadeset dve godine. = Thanks! I'm twenty-two.
 you: Ozbiljno? Ti si mlada! = Seriously? You're young!
+
+qe: How old is Tara today? -> 22 | 12 | 32
+say tara: Danas je moj rođendan! = Today is my birthday! -> Srećan rođendan! | Dobro jutro! | Nema problema.
+q: “Twenty”: -> dvadeset | dvanaest | dva
+s pick: Hvala! Imam dvadeset dve godine. = Thanks! I'm twenty-two.
+match: rođendan = birthday; godina = year; mlad = young; broj = number; srećan rođendan = happy birthday
+
+## more Who's older?
+talk: Who's older?
 una: Alberto, koliko imaš godina? = Alberto, how old are you?
 you: Ti znaš, Una! Imam trideset dve godine. = You know, Una! I'm thirty-two.
 tara: Ti si stariji! A Una? = You're older! And Una?
@@ -99,12 +108,11 @@ una: Ja sam mlađa! = I'm younger!
 tara: A baba? Koliko ima godina? = And grandma? How old is she?
 lidija: Baba ima osamdeset pet godina. = Grandma is eighty-five.
 
-qe: How old is Tara today? -> 22 | 12 | 32
 qe: How old is grandma? -> 85 | 58 | 80
-say tara: Danas je moj rođendan! = Today is my birthday! -> Srećan rođendan! | Dobro jutro! | Nema problema.
 say una: Koliko imaš godina? = How old are you? -> Imam trideset dve godine. | Imam trideset dve godina. | Ja sam trideset.
-q: “Twenty”: -> dvadeset | dvanaest | dva
-match: rođendan = birthday; godina = year; star = old; mlad = young; broj = number
+s pick: Ti znaš, Una! Imam trideset dve godine. = You know, Una! I'm thirty-two.
+s tiles-en: Baba ima osamdeset pet godina. = Grandma is eighty-five.
+match: star = old; trideset = thirty; stariji = older (masculine); mlađa = younger (feminine); osamdeset = eighty
 
 ## lesson 1 to 10 [parts]
 match: jedan = 1; dva = 2; tri = 3; četiri = 4; pet = 5

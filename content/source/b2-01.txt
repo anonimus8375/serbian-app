@@ -133,24 +133,40 @@ you: Na stazi, mislim. Mada… ne vidim stazu. = On the path, I think. Although�
 marko: Rekao sam vam: oblaci su crni, idemo kući. = I told you: the clouds are black, let's go home.
 ana: Rekao si, a ipak si prvi krenuo! = You did, and still you were the first to set off!
 marko: Dobro, sad smo mokri, bez obzira na to ko je kriv. = All right, now we're wet, regardless of whose fault it is.
+
+say ana: Pada kiša, a mi idemo na vrh? = It's raining, and we're going to the summit? -> Idemo, bez obzira na kišu! | Idemo, bez obzira na kiša! | Devojka sa kojom Una radi.
+say una: Jesi li umoran? = Are you tired? -> Jesam, ali ipak idem do vrha. | Jesam, iako ipak idem do vrh. | To je čovek koji živi dole.
+s tiles-en: Na stazi, mislim. = On the path, I think.
+s pick: Rekao si, a ipak si prvi krenuo! = You did, and still you were the first to set off!
+match: staza = path; oblaci = clouds; iako = although, even though; tek = only, not until; mrak = dark, darkness
+
+## more Something in the forest
+talk: Something in the forest
 una: Šta je to? Nešto je u šumi! = What's that? There's something in the forest!
 marko: Medved! Ovde ima medveda! = A bear! There are bears here!
 you: To je ptica, Marko. Mala ptica. = It's a bird, Marko. A little bird.
 ana: Vidim jezero! I naš šator, pod drvetom! = I can see the lake! And our tent, under the tree!
+
+qe: What did Marko think he heard? -> A bear | A bird | A car
+qe: Where is the tent? -> Under a tree by the lake | At the summit, in the wind | In a field near the road
+s pick: Šta je to? Nešto je u šumi! = What's that? There's something in the forest!
+s tiles-en: Vidim jezero! I naš šator, pod drvetom! = I can see the lake! And our tent, under the tree!
+match: šuma = forest; jezero = lake; vrh = summit; medved = bear; ptica = bird
+
+## more By the fire
+talk: By the fire
 you: Hajde da upalimo vatru. Makar jedne čarape da budu suve. = Let's light a fire. So that at least one pair of socks is dry.
 una: Čizme su mi pune blata, a nebo se tek sad otvorilo. = My boots are full of mud, and only now has the sky opened up.
 marko: Znate šta? Uprkos svemu, ovo je najbolji vikend ove godine. = You know what? In spite of everything, this is the best weekend of the year.
 una: Iako ćeš sutra opet da se žališ. = Even though you'll be complaining again tomorrow.
 marko: Naravno. Ali ipak dolazim i sledeći put! = Of course. But I'm still coming next time too!
 
-qe: What did Marko think he heard? -> A bear | A bird | A car
-qe: Where is the tent? -> Under a tree by the lake | At the summit, in the wind | In a field near the road
 qe: What does Marko say about the weekend in the end? -> It's the best this year | It was a mistake | He's never coming back
-say ana: Pada kiša, a mi idemo na vrh? = It's raining, and we're going to the summit? -> Idemo, bez obzira na kišu! | Idemo, bez obzira na kiša! | Devojka sa kojom Una radi.
-say una: Jesi li umoran? = Are you tired? -> Jesam, ali ipak idem do vrha. | Jesam, iako ipak idem do vrh. | To je čovek koji živi dole.
 fill: ___ svemu, bilo je lepo. = In spite of everything, it was lovely. -> Uprkos | Iako | Mada
 grammar: despite
-match: šuma = forest; jezero = lake; vrh = summit; staza = path; nebo = sky; oblaci = clouds
+s pick: Iako ćeš sutra opet da se žališ. = Even though you'll be complaining again tomorrow.
+s tiles-en: Naravno. Ali ipak dolazim i sledeći put! = Of course. But I'm still coming next time too!
+match: nebo = sky; vatru = fire (object); makar = at least; budu = (that) they are; suve = dry (feminine plural)
 
 ## lesson Although: iako [parts]
 s tiles: Iako pada kiša, idemo u šumu. = Although it's raining, we're going to the forest.

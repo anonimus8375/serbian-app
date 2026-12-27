@@ -81,6 +81,19 @@ describe('unit source compiler', () => {
   });
 });
 
+describe('a conversation told in two lessons', () => {
+  const next = '\n## lesson Next [parts]\ns: Dobro sam. = I am fine.\ns: Zdravo! = Hi!\n';
+  const more = '\n## more Later\ntalk: Later\nana: Zdravo! = Hi!\nyou: Dobro sam. = I am fine.\n\ns tiles: Dobro sam. = I am fine.\n';
+  const [before, after] = [src + next, src + more + next].map((s) => compileUnit(s, ctx).unit.lessons);
+
+  it('puts the second one right after the first, and no other lesson changes its id', () => {
+    expect(after.map((l) => l.id)).toEqual([before[0].id, `${before[0].id}b`, ...before.slice(1).map((l) => l.id)]);
+    expect(after[1]).toMatchObject({ title: 'Later', kind: 'conversation' });
+    const shape = (l: Lesson) => [l.title, l.kind, l.exercises.map((x) => `${x.id} ${x.type}`)];
+    expect(after.slice(2).map(shape)).toEqual(before.slice(1).map(shape));
+  });
+});
+
 describe('splitLongLessons', () => {
   const lesson = (n: number, count: number): Lesson =>
     ({ id: `a1-99-l${n}`, title: `L${n}`, kind: 'parts', reviewed: false,

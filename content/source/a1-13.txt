@@ -119,6 +119,15 @@ lidija: Alberto, imaš li brata ili sestru? = Alberto, do you have a brother or 
 you: Imam jednog brata. Nemam sestru. = I have one brother. I don't have a sister.
 nenad: Kako se zove tvoj brat? = What's your brother's name?
 you: Zove se Luka. Vidite, ovo je slika. = His name is Luka. Look, this is a photo.
+
+qe: Does Alberto have a sister? -> No, only a brother | Yes, one sister | Yes, two sisters
+say lidija: Imaš li brata ili sestru? = Do you have a brother or a sister? -> Imam jednog brata. | Imam jedan brat. | Ima brata.
+say nenad: Kako se zove tvoj brat? = What's your brother's name? -> Zove se Luka. | Zovem se Luka. | Ima Luka.
+s pick: Imam jednog brata. Nemam sestru. = I have one brother. I don't have a sister.
+match: brat = brother; sestra = sister; porodica = family; imaš li = do you have…?; imam = I have
+
+## more Parents and cats
+talk: Parents and cats
 lidija: A ko je ovo? = And who is this?
 you: Ovo su moji roditelji, mama i tata. = These are my parents, mum and dad.
 nenad: A ovo? = And this?
@@ -126,12 +135,11 @@ you: To je moja baka. I moja mačka! = That's my grandma. And my cat!
 lidija: Imate mačku? I mi imamo mačku! = You have a cat? We have a cat too!
 una: Mama, i baba ima mačku. = Mum, grandma has a cat too.
 
-qe: Does Alberto have a sister? -> No, only a brother | Yes, one sister | Yes, two sisters
 qe: What pet do Una's parents have? -> A cat | A dog | Nothing
-say lidija: Imaš li brata ili sestru? = Do you have a brother or a sister? -> Imam jednog brata. | Imam jedan brat. | Ima brata.
-say nenad: Kako se zove tvoj brat? = What's your brother's name? -> Zove se Luka. | Zovem se Luka. | Ima Luka.
 q: “These are my parents”: -> Ovo su moji roditelji. | Ovo je moji roditelji. | Ovo su moj roditelji.
-match: porodica = family; roditelji = parents; brat = brother; sestra = sister; baka = grandma
+s pick: Ovo su moji roditelji, mama i tata. = These are my parents, mum and dad.
+s tiles-en: To je moja baka. I moja mačka! = That's my grandma. And my cat!
+match: roditelji = parents; baka = grandma; moji = my (plural); tata = dad; mačka = cat
 
 ## lesson Mum and dad [parts]
 s tiles: Ovo je moja mama. = This is my mum.

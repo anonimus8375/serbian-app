@@ -99,7 +99,7 @@ qe: Why doesn't Alberto buy the juice? -> It's expensive | There's none | He doe
 say prodavacica: Koliko košta? Sto dvadeset dinara. = How much? 120 dinars. -> Izvolite. | Skupo je, hvala. | +Može.
 say prodavacica: Imate li sitno? = Do you have change? -> Nemam, izvinite. | Nema problema. | Imam hiljadu.
 q: “How much is it?”: -> Koliko košta? | Koliko koštaju? | Kako košta?
-match: cena = price; skupo = expensive; jeftino = cheap; sitno = change; pare = money
+match: skupo = expensive; sitno = change; cena = price; jeftino = cheap; dinara = dinars (after numbers)
 
 ## lesson Hundreds [parts]
 match: sto = 100; dvesta = 200; trista = 300; četiristo = 400; petsto = 500

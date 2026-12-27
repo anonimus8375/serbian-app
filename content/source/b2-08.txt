@@ -108,6 +108,16 @@ you: Trebalo je da ti kažem odmah. Razbijena je. = I should have told you strai
 una: Razbijena?! I ti si je sakrio iza zavese! = Broken?! And you hid it behind the curtains!
 tara: Nije trebalo da igramo fudbal u stanu… = We shouldn't have played football in the flat…
 una: U stanu?! Mogli ste da idete u park! = In the flat?! You could have gone to the park!
+
+qe: How did the vase break? -> They were playing football in the flat | Una dropped it while she was cleaning | The cat jumped on it from the shelf
+qe: Where did Alberto hide it? -> Behind the curtains | Under the carpet | In the wardrobe
+say una: Zašto mi nisi rekao? = Why didn't you tell me? -> U pravu si, trebalo je da ti kažem. | U pravu si, trebalo je da ti rekao. | Niko! Samo sam te video u kafiću.
+fill: Trebalo je da ti ___. = I should have told you. -> kažem | rekao | kaže
+grammar: should-have
+match: vaza = vase; tepih = carpet; zavese = curtains; fleka = stain; razbijena = broken, smashed (feminine)
+
+## more Whose fault is it?
+talk: Whose fault is it?
 you: Kriv sam ja. Nespretan sam. = It's my fault. I'm clumsy.
 tara: Nisi ti prosuo vodu, ja sam. = You didn't spill the water, I did.
 una: Ne zanima me čija je krivica. Mama stiže za sat vremena! = I don't care whose fault it is. Mum's arriving in an hour!
@@ -117,14 +127,11 @@ lidija: Deco, stigla sam ranije! Zar opet ta vaza? = Children, I'm early! Not th
 una: Opet? = Again?
 lidija: Nenad je nju razbio pre deset godina. Šta je bilo, bilo je! = Nenad broke it ten years ago. What's done is done!
 
-qe: How did the vase break? -> They were playing football in the flat | Una dropped it while she was cleaning | The cat jumped on it from the shelf
-qe: Where did Alberto hide it? -> Behind the curtains | Under the carpet | In the wardrobe
 qe: What do we learn about the vase at the end? -> Nenad had already broken it once | Duda had got it as a wedding present | It was worth more than the car outside
-say una: Zašto mi nisi rekao? = Why didn't you tell me? -> U pravu si, trebalo je da ti kažem. | U pravu si, trebalo je da ti rekao. | Niko! Samo sam te video u kafiću.
 say una: Čekala sam te dva sata! = I waited two hours for you! -> Mogla si da me pozoveš! | Mogao si da me pozoveš! | Bilo koji, hvala.
-fill: Trebalo je da ti ___. = I should have told you. -> kažem | rekao | kaže
-grammar: should-have
-match: vaza = vase; tepih = carpet; zavese = curtains; fleka = stain; metla = broom; sunđer = sponge
+s pick: Kriv sam ja. Nespretan sam. = It's my fault. I'm clumsy.
+s tiles-en: A ja uzimam sunđer i metlu. = And I'll get the sponge and the broom.
+match: metla = broom; sunđer = sponge; nespretan = clumsy (masculine); prosuo = spilled (man); krivica = fault, guilt
 
 ## lesson Should have [parts]
 s tiles: Trebalo je da ti kažem. = I should have told you.

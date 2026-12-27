@@ -341,7 +341,105 @@
        "speaker": "you",
        "text": "A ko je ovo dete?",
        "translation": "And who is this child?"
-      },
+      }
+     ],
+     "instruction": "Una shows you photos"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "How do you ask “Who is that?”",
+     "optionsLang": "sr",
+     "options": [
+      "Kako se zoveš?",
+      "Ko je to?",
+      "Šta je to?"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "Vidi, slika!",
+     "translation": "Look, a photo!",
+     "options": [
+      "Laku noć.",
+      "Hvala lepo.",
+      "Ko je to?"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "To je Marko.",
+     "translation": "That's Marko.",
+     "options": [
+      "A šta je ovo?",
+      "A ko je ovo?",
+      "Nije."
+     ],
+     "correct": 1,
+     "instruction": "Point to the next person and ask who it is."
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "A ko je ovo dete?",
+     "translation": "And who is this child?",
+     "answer": "pick",
+     "options": [
+      "To je tvoja slika?",
+      "A ko je ovo dete?",
+      "Šta je ovo?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "ko",
+       "who"
+      ],
+      [
+       "slika",
+       "photo"
+      ],
+      [
+       "dete",
+       "child"
+      ],
+      [
+       "vidi",
+       "look! (informal)"
+      ],
+      [
+       "ko je to",
+       "who is that?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-06-l1b",
+   "title": "More photos",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "una",
        "text": "To je Tara.",
@@ -368,7 +466,7 @@
        "translation": "Yes, it is!"
       }
      ],
-     "instruction": "Una shows you photos"
+     "instruction": "More photos"
     },
     {
      "id": "e2",
@@ -387,48 +485,6 @@
      "id": "e3",
      "reviewed": true,
      "type": "choice",
-     "question": "How do you ask “Who is that?”",
-     "optionsLang": "sr",
-     "options": [
-      "Kako se zoveš?",
-      "Ko je to?",
-      "Šta je to?"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "e4",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Vidi, slika!",
-     "translation": "Look, a photo!",
-     "options": [
-      "Laku noć.",
-      "Hvala lepo.",
-      "Ko je to?"
-     ],
-     "correct": 2
-    },
-    {
-     "id": "e5",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "To je Marko.",
-     "translation": "That's Marko.",
-     "options": [
-      "A šta je ovo?",
-      "A ko je ovo?",
-      "Nije."
-     ],
-     "correct": 1,
-     "instruction": "Point to the next person and ask who it is."
-    },
-    {
-     "id": "e6",
-     "reviewed": true,
-     "type": "choice",
      "question": "“Jeste!” means:",
      "optionsLang": "en",
      "options": [
@@ -439,29 +495,56 @@
      "correct": 2
     },
     {
-     "id": "e7",
+     "id": "e4",
+     "reviewed": true,
+     "type": "listen",
+     "text": "To je Tara.",
+     "translation": "That's Tara.",
+     "answer": "pick",
+     "options": [
+      "To je Tara.",
+      "To je slika.",
+      "To je tvoj telefon."
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da li je ovo tvoja slika?",
+     "accepted": [
+      "Is this your photo?"
+     ],
+     "distractors": [
+      "mine",
+      "and"
+     ]
+    },
+    {
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
-      [
-       "ko",
-       "who"
-      ],
       [
        "šta",
        "what"
       ],
       [
-       "slika",
-       "photo"
-      ],
-      [
-       "dete",
-       "child"
-      ],
-      [
        "telefon",
        "phone"
+      ],
+      [
+       "tvoja",
+       "your (feminine)"
+      ],
+      [
+       "da li je",
+       "is it…? is he/she…?"
+      ],
+      [
+       "jeste",
+       "yes, it is (emphatic yes)"
       ]
      ]
     }
@@ -483,8 +566,8 @@
       "Ko je to?"
      ],
      "distractors": [
-      "ste",
-      "žena"
+      "dete",
+      "ovu"
      ]
     },
     {
@@ -503,9 +586,9 @@
      "translation": "Who is this?",
      "answer": "pick",
      "options": [
-      "Da li je ovo tvoja slika?",
       "Ko je ovo?",
-      "Ko je taj čovek?"
+      "Ko je ovaj momak?",
+      "Ko je to?"
      ]
     },
     {
@@ -543,8 +626,8 @@
       "That's my wife."
      ],
      "distractors": [
-      "guy",
-      "it"
+      "tara",
+      "yes"
      ]
     },
     {
@@ -611,8 +694,8 @@
       "Šta je to?"
      ],
      "distractors": [
-      "on",
-      "može"
+      "srpskom",
+      "devojka"
      ]
     },
     {
@@ -645,9 +728,9 @@
      "translation": "What's that over there?",
      "answer": "pick",
      "options": [
+      "Ovo je Una, a to je Ana.",
       "Šta je ono?",
-      "To je tvoj telefon.",
-      "Da li je to tvoj telefon?"
+      "To je tvoj telefon."
      ],
      "grammar": "ovo-to-ono"
     },
@@ -671,7 +754,7 @@
       "I don't know what that is."
      ],
      "distractors": [
-      "una",
+      "this",
       "girl"
      ]
     },
@@ -827,8 +910,8 @@
       "To je tvoj telefon."
      ],
      "distractors": [
-      "ćao",
-      "pica"
+      "moje",
+      "ona"
      ]
     },
     {
@@ -891,8 +974,8 @@
       "Ovo je moje."
      ],
      "distractors": [
-      "izvini",
-      "ovaj"
+      "ono",
+      "razumem"
      ],
      "grammar": "ovo-to-ono"
     },
@@ -912,9 +995,9 @@
      "translation": "What's that over there?",
      "answer": "pick",
      "options": [
+      "Ovo je Una, a to je Ana.",
       "Šta je ono?",
-      "To je tvoj telefon.",
-      "Da li je to tvoj telefon?"
+      "To je tvoj telefon."
      ]
     },
     {
@@ -1032,8 +1115,8 @@
       "Da li je to tvoj telefon?"
      ],
      "distractors": [
-      "italijanski",
-      "čovek"
+      "veče",
+      "dobar"
      ],
      "grammar": "da-li"
     },
@@ -1053,9 +1136,9 @@
      "translation": "No, it isn't.",
      "answer": "pick",
      "options": [
-      "Ko je ona?",
-      "Nije.",
-      "Izvini, ko je to?"
+      "Jeste.",
+      "Šta je to?",
+      "Nije."
      ]
     },
     {
@@ -1122,8 +1205,8 @@
       "Is she your wife?"
      ],
      "distractors": [
-      "that",
-      "a"
+      "who",
+      "guy"
      ]
     },
     {
@@ -1218,14 +1301,14 @@
      "reviewed": true,
      "type": "dialogue",
      "speaker": "vesna",
-     "line": "Dobro jutro!",
-     "translation": "Good morning!",
+     "line": "Dobro jutro! Kako ste?",
+     "translation": "Good morning! How are you?",
      "options": [
-      "Dobro veče!",
-      "Laku noć!",
-      "Dobro jutro!"
+      "Dobro jutro! Dobro, hvala. A Vi?",
+      "Dobro jutro! Dobro, hvala. A ti?",
+      "Laku noć! Dobro, hvala. A Vi?"
      ],
-     "correct": 2
+     "correct": 0
     },
     {
      "id": "e5",
@@ -1243,8 +1326,8 @@
      "translation": "Look, that's Tara!",
      "answer": "pick",
      "options": [
-      "Šta je ono?",
-      "Šta je to?",
+      "To je tvoje.",
+      "Ovo je tvoja stvar.",
       "Vidi, to je Tara!"
      ]
     },
@@ -1255,10 +1338,11 @@
      "direction": "to-sr",
      "prompt": "Sorry, who is that?",
      "accepted": [
-      "Izvini, ko je to?"
+      "Izvini, ko je to?",
+      "Izvinite, ko je to?"
      ],
      "distractors": [
-      "nije",
+      "ste",
       "zdravo"
      ]
     },
@@ -1323,8 +1407,8 @@
       "Look at that smile!"
      ],
      "distractors": [
-      "over",
-      "my"
+      "he",
+      "tara"
      ]
     },
     {
@@ -1351,8 +1435,8 @@
       "Who's this boy?"
      ],
      "distractors": [
-      "yes",
-      "there"
+      "ana",
+      "what"
      ]
     },
     {
@@ -1373,8 +1457,8 @@
       "Šta je ovaj predmet?"
      ],
      "distractors": [
-      "momak",
-      "pica"
+      "ali",
+      "kafa"
      ]
     },
     {
@@ -1516,8 +1600,8 @@
       "Da li je to tvoje dete?"
      ],
      "distractors": [
-      "telefon",
-      "ponovite"
+      "znaš",
+      "a"
      ]
     },
     {
@@ -1536,9 +1620,9 @@
      "translation": "Who is that man?",
      "answer": "pick",
      "options": [
-      "Ko je ova žena?",
-      "Vidi, to je Tara!",
-      "Ko je taj čovek?"
+      "Ko je taj čovek?",
+      "To je Una.",
+      "To je moja stvar."
      ]
     },
     {
@@ -1574,8 +1658,8 @@
       "Taj momak je Marko."
      ],
      "distractors": [
-      "učiš",
-      "ono"
+      "šta",
+      "ste"
      ]
     },
     {

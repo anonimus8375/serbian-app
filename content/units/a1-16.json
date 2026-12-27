@@ -400,7 +400,103 @@
        "speaker": "konobar",
        "text": "A Vi?",
        "translation": "And you?"
-      },
+      }
+     ],
+     "instruction": "At the café with Una and Ana"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "What does Una order?",
+     "optionsLang": "en",
+     "options": [
+      "Tea",
+      "A beer",
+      "Coffee with milk"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "konobar",
+     "line": "Izvolite.",
+     "translation": "What can I get you?",
+     "options": [
+      "Doviđenja.",
+      "Ja ću kapućino.",
+      "Hvala lepo."
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "choice",
+     "question": "“Can I have a coffee?”:",
+     "optionsLang": "sr",
+     "options": [
+      "Može jedan kafa?",
+      "Može jedna kafa?",
+      "Može jedno kafa?"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Može jedna kafa sa mlekom?",
+     "translation": "Can I have a coffee with milk?",
+     "answer": "pick",
+     "options": [
+      "Za mene sok, molim.",
+      "Ja ću vino, a ti?",
+      "Može jedna kafa sa mlekom?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "kafa",
+       "coffee"
+      ],
+      [
+       "čaj",
+       "tea"
+      ],
+      [
+       "sok",
+       "juice"
+      ],
+      [
+       "može jedna kafa",
+       "can I have a coffee?"
+      ],
+      [
+       "sa mlekom",
+       "with milk"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-16-l1b",
+   "title": "Anything else?",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "you",
        "text": "Ja ću kapućino. I kiselu vodu.",
@@ -442,23 +538,10 @@
        "translation": "Why not?"
       }
      ],
-     "instruction": "At the café with Una and Ana"
+     "instruction": "Anything else?"
     },
     {
      "id": "e2",
-     "reviewed": true,
-     "type": "choice",
-     "question": "What does Una order?",
-     "optionsLang": "en",
-     "options": [
-      "Tea",
-      "A beer",
-      "Coffee with milk"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "How does Alberto take his cappuccino?",
@@ -471,21 +554,7 @@
      "correct": 0
     },
     {
-     "id": "e4",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "konobar",
-     "line": "Izvolite.",
-     "translation": "What can I get you?",
-     "options": [
-      "Doviđenja.",
-      "Ja ću kapućino.",
-      "Hvala lepo."
-     ],
-     "correct": 1
-    },
-    {
-     "id": "e5",
+     "id": "e3",
      "reviewed": true,
      "type": "dialogue",
      "speaker": "konobar",
@@ -499,31 +568,37 @@
      "correct": 0
     },
     {
-     "id": "e6",
+     "id": "e4",
      "reviewed": true,
-     "type": "choice",
-     "question": "“Can I have a coffee?”:",
-     "optionsLang": "sr",
+     "type": "listen",
+     "text": "Alberto, hoćeš još nešto?",
+     "translation": "Alberto, do you want anything else?",
+     "answer": "pick",
      "options": [
-      "Može jedan kafa?",
-      "Može jedna kafa?",
-      "Može jedno kafa?"
-     ],
-     "correct": 1
+      "Ja ću domaću kafu, a Una čaj.",
+      "Alberto, hoćeš još nešto?",
+      "Domaća kafa, molim."
+     ]
     },
     {
-     "id": "e7",
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Hoću jedno pivo!",
+     "accepted": [
+      "I want a beer!"
+     ],
+     "distractors": [
+      "wine",
+      "please"
+     ]
+    },
+    {
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
-      [
-       "kafa",
-       "coffee"
-      ],
-      [
-       "čaj",
-       "tea"
-      ],
       [
        "voda",
        "water"
@@ -533,8 +608,16 @@
        "beer"
       ],
       [
-       "sok",
-       "juice"
+       "kiselu vodu",
+       "sparkling water (as object)"
+      ],
+      [
+       "sa šećerom",
+       "with sugar"
+      ],
+      [
+       "bez šećera",
+       "without sugar"
       ]
      ]
     }
@@ -577,9 +660,9 @@
      "translation": "Can I have a beer?",
      "answer": "pick",
      "options": [
-      "Može jedno pivo?",
-      "Volim domaću kafu.",
-      "Kafa je za nju."
+      "Konobarica je mlada.",
+      "Hoću jedno pivo.",
+      "Može jedno pivo?"
      ]
     },
     {
@@ -634,8 +717,8 @@
       "Can I have a lemonade?"
      ],
      "distractors": [
-      "anything",
-      "turkish"
+      "i'll",
+      "you"
      ]
     },
     {
@@ -725,9 +808,9 @@
      "translation": "A tea for me, please.",
      "answer": "pick",
      "options": [
-      "Može domaća kafa?",
+      "Ovo je za tebe.",
       "Za mene čaj, molim.",
-      "Konobarica nije ovde."
+      "Može jedan čaj?"
      ]
     },
     {
@@ -764,8 +847,8 @@
       "What will you have?"
      ],
      "distractors": [
-      "love",
-      "turkish"
+      "anything",
+      "young"
      ]
     },
     {
@@ -853,9 +936,9 @@
      "translation": "An espresso without sugar.",
      "answer": "pick",
      "options": [
+      "Ja ću domaću kafu, a Una čaj.",
       "Espreso bez šećera.",
-      "Još jedno pivo, molim.",
-      "Hoćeš pivo? Zašto ne!"
+      "Šta ćeš ti, Una?"
      ]
     },
     {
@@ -878,8 +961,8 @@
       "Can I have a Turkish coffee?"
      ],
      "distractors": [
-      "waitress",
-      "an"
+      "anything",
+      "ana"
      ]
     },
     {
@@ -1007,9 +1090,9 @@
      "translation": "Juice with ice?",
      "answer": "pick",
      "options": [
-      "Sok sa ledom?",
-      "Još jedna kafa?",
-      "Pivo ili vino?"
+      "Za tebe kafa, za nju čaj.",
+      "Neću, hvala.",
+      "Sok sa ledom?"
      ]
     },
     {
@@ -1032,8 +1115,8 @@
       "Coffee without milk and without sugar."
      ],
      "distractors": [
-      "she'll",
-      "water"
+      "for",
+      "have"
      ]
     },
     {
@@ -1120,9 +1203,9 @@
      "translation": "I don't want any, thanks.",
      "answer": "pick",
      "options": [
-      "Neću pivo, hoću vino.",
+      "Alberto, hoćeš još nešto?",
       "Neću, hvala.",
-      "Una hoće kiselu vodu."
+      "Hoću jedno pivo!"
      ]
     },
     {
@@ -1178,7 +1261,7 @@
      ],
      "distractors": [
       "without",
-      "and"
+      "another"
      ]
     },
     {
@@ -1278,9 +1361,9 @@
      "translation": "Wine for me.",
      "answer": "pick",
      "options": [
-      "Za mene sok, molim.",
-      "Kafa je za nju.",
-      "Za mene vino."
+      "Hoću jedno pivo.",
+      "Za mene vino.",
+      "Limunada sa ledom, molim."
      ]
     },
     {
@@ -1317,8 +1400,8 @@
       "Do you want a beer? Why not!"
      ],
      "distractors": [
-      "an",
-      "milk"
+      "will",
+      "sparkling"
      ]
     },
     {
@@ -1382,9 +1465,9 @@
      "translation": "Lemonade or juice?",
      "answer": "pick",
      "options": [
-      "Može jedan čaj?",
-      "Limunada ili sok?",
-      "Kapućino, molim."
+      "Hoću jedno pivo!",
+      "Voda bez leda.",
+      "Limunada ili sok?"
      ]
     },
     {
@@ -1403,9 +1486,9 @@
      "translation": "Coffee for you, tea for her.",
      "answer": "pick",
      "options": [
-      "Za tebe kafa, za nju čaj.",
       "Još jedno pivo!",
-      "Pivo ili vino?"
+      "Za tebe kafa, za nju čaj.",
+      "Šta ćeš ti, Una?"
      ]
     },
     {
@@ -1482,8 +1565,8 @@
      "answer": "pick",
      "options": [
       "Šta ćete vi?",
-      "Pijem pivo.",
-      "Neću pivo, hoću vino."
+      "Bez mleka, hvala.",
+      "Limunada sa ledom, molim."
      ]
     }
    ]
@@ -1535,8 +1618,8 @@
      "translation": "The waitress is here.",
      "answer": "pick",
      "options": [
-      "Može jedno vino?",
-      "Ja ću domaću kafu.",
+      "Pijem kafu sa mlekom.",
+      "Limunada ili sok?",
       "Konobarica je ovde."
      ]
     },
@@ -1550,8 +1633,8 @@
       "This is for you."
      ],
      "distractors": [
-      "any",
-      "isn't"
+      "all",
+      "her"
      ]
     },
     {
@@ -1607,8 +1690,8 @@
       "I'll have a macchiato."
      ],
      "distractors": [
-      "all",
-      "what"
+      "any",
+      "her"
      ]
     },
     {
@@ -1635,8 +1718,8 @@
       "A hot chocolate, please?"
      ],
      "distractors": [
-      "young",
-      "this"
+      "lemonade",
+      "thanks"
      ]
     },
     {
@@ -1663,8 +1746,8 @@
       "Una's at the bar."
      ],
      "distractors": [
-      "juice",
-      "sparkling"
+      "here",
+      "or"
      ]
     },
     {
@@ -1877,9 +1960,9 @@
      "translation": "Beer or wine?",
      "answer": "pick",
      "options": [
+      "Kisela voda sa ledom.",
       "Pivo ili vino?",
-      "Hoćeš kafu?",
-      "Limunada sa ledom, molim."
+      "Ja ću domaću kafu."
      ]
     },
     {

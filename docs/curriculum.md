@@ -9,11 +9,11 @@ The plan is split into one file per level:
 
 | Level | File | Sections | Units | Lessons | New words (total) |
 | --- | --- | --- | --- | --- | --- |
-| A1 | [curriculum/a1.md](curriculum/a1.md) | 6 | 45 | 423 | ~750 (~750) |
-| A2 | [curriculum/a2.md](curriculum/a2.md) | 8 | 51 | 608 | ~980 (~1,730) |
-| B1 | [curriculum/b1.md](curriculum/b1.md) | 9 | 54 | 721 | ~1,370 (~3,090) |
-| B2 | [curriculum/b2.md](curriculum/b2.md) | 10 | 48 | 625 | ~1,560 (~4,650) |
-| **Total** | | **33** | **198** | **2,377** | **~4,650 words + ~1,500 chunks and idioms** |
+| A1 | [curriculum/a1.md](curriculum/a1.md) | 6 | 45 | 439 | ~750 (~750) |
+| A2 | [curriculum/a2.md](curriculum/a2.md) | 8 | 51 | 612 | ~980 (~1,730) |
+| B1 | [curriculum/b1.md](curriculum/b1.md) | 9 | 54 | 723 | ~1,370 (~3,090) |
+| B2 | [curriculum/b2.md](curriculum/b2.md) | 10 | 48 | 641 | ~1,560 (~4,650) |
+| **Total** | | **33** | **198** | **2,415** | **~4,650 words + ~1,500 chunks and idioms** |
 
 On top of the lessons: 198 unit reviews, 33 section checkpoints (each with a longer
 story), unlimited review sessions, and the optional Cyrillic module at B2.
@@ -49,8 +49,8 @@ Every unit follows these rules:
 
 ### Pace
 
-A lesson takes 3–5 minutes and brings 3–8 new words or chunks. Word lessons are taken twice (see *Rounds*
-in [decisions.md](decisions.md)), so the course is about 4,350 sessions: roughly three years at 15 minutes a
+A lesson takes 3–5 minutes and brings 10 new words and chunks at the very most, usually far fewer. Word lessons are taken twice (see *Rounds*
+in [decisions.md](decisions.md)), so the course is about 4,390 sessions: roughly three years at 15 minutes a
 day, or a year and a half at 30. Honest note: the app can take
 you to confident everyday conversation on its own; real B2 also needs lots of listening and
 talking with people. The missions start that from the first week.
@@ -64,7 +64,7 @@ lessons, and extra word lessons before *Your turn* widen the topic, so a unit ha
 
 | Lesson | What happens |
 | --- | --- |
-| 1. The conversation | A short dialogue in the unit's situation. You listen, read, tap words for hints, answer comprehension questions. New words are highlighted. |
+| 1. The conversation | A short dialogue in the unit's situation. You listen, read, tap words for hints, answer comprehension questions. A long one with many new words is told in two or three short lessons. |
 | 2–7. The parts | Six lessons on the dialogue's words, chunks and grammar, one piece at a time: word tiles, matching, listening, typing, fill-the-ending, aspect choice and dialogue replies. A grammar card opens the first time a new pattern appears. |
 | 8. Your turn | The same conversation again, now with you speaking (dialogue reply and branching roleplay with several valid paths). |
 | Unit review | Everything in the unit, mixed, plus items from earlier units. Passing it unlocks the next unit. You can also test out of a unit from here. |
@@ -98,7 +98,7 @@ The dialogues follow the same people, so the story builds up:
 
 ### New words
 
-A word or chunk met for the first time is highlighted in gold for the whole lesson; any
+A word or chunk is highlighted in gold once: the first time it is ever shown, in any form; any
 underlined word shows its meaning on tap; the lesson's results list the new words, which
 then enter review. (This already works in the design preview.)
 

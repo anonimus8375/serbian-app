@@ -92,18 +92,26 @@ marko: Alberto, odakle si? = Alberto, where are you from?
 you: Ja sam iz Italije. = I'm from Italy.
 marko: Super! Ti si Italijan! = Great! You're Italian!
 you: Da, a Una je Srpkinja. = Yes, and Una is Serbian.
+
+qe: Where is Alberto from? -> Italy | Serbia | Germany
+say marko: Odakle si? = Where are you from? -> Iz Italije sam. | Zovem se Alberto. | Dobro sam.
+say marko: Ti si Italijan? = You're Italian? -> Jeste. | Nisam odavde. | Ona je Srpkinja.
+s pick: Alberto, odakle si? = Alberto, where are you from?
+match: odakle = where from; iz = from; zemlja = country; iz Italije = from Italy; Italijan = Italian (man)
+
+## more Where are the others from?
+talk: Where are the others from?
 marko: Znam! Mi smo odavde. = I know! We're from here.
 ana: Ja nisam odavde. Ja sam iz Nemačke. = I'm not from here. I'm from Germany.
 marko: Ana je iz Nemačke, ali je Srpkinja. = Ana is from Germany, but she's Serbian.
 you: Razumem. A Tara i Una? = I see. And Tara and Una?
 una: Mi smo iz Srbije. = We're from Serbia.
 
-qe: Where is Alberto from? -> Italy | Serbia | Germany
 qe: Where is Ana from? -> Germany | Italy | Spain
-say marko: Odakle si? = Where are you from? -> Iz Italije sam. | Zovem se Alberto. | Dobro sam.
-say marko: Ti si Italijan? = You're Italian? -> Jeste. | Nisam odavde. | Ona je Srpkinja.
 q: Una is from Serbia. She is: -> Srpkinja | Srbin | Italijanka
-match: odakle = where from; iz = from; zemlja = country; odavde = from here; stranac = foreigner
+s pick: Znam! Mi smo odavde. = I know! We're from here.
+s tiles-en: Ja nisam odavde. Ja sam iz Nemačke. = I'm not from here. I'm from Germany.
+match: odavde = from here; stranac = foreigner; mi = we; smo = (we) are; nisam = I am not
 
 ## lesson I'm from Italy [parts]
 s tiles: Ja sam iz Italije. = I'm from Italy.

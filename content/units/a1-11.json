@@ -313,7 +313,104 @@
        "speaker": "you",
        "text": "Da, ali danas radim od kuće.",
        "translation": "Yes, but today I'm working from home."
-      },
+      }
+     ],
+     "instruction": "Ana asks about work"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "Where is Alberto working today?",
+     "optionsLang": "en",
+     "options": [
+      "From home",
+      "At university",
+      "In the office"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "ana",
+     "line": "Čime se baviš?",
+     "translation": "What do you do?",
+     "options": [
+      "Iz Italije sam.",
+      "Radim u jednoj firmi.",
+      "Dobro sam, hvala."
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Alberto, čime se baviš?",
+     "translation": "Alberto, what do you do?",
+     "answer": "pick",
+     "options": [
+      "Alberto, čime se baviš?",
+      "Gde rade Ana i Marko?",
+      "Ona je nastavnica."
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Radim u jednoj firmi, u kancelariji.",
+     "accepted": [
+      "I work in a company, in an office."
+     ],
+     "distractors": [
+      "colleague",
+      "are"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "firma",
+       "company"
+      ],
+      [
+       "kancelarija",
+       "office"
+      ],
+      [
+       "šef",
+       "boss"
+      ],
+      [
+       "kolega",
+       "colleague"
+      ],
+      [
+       "u jednoj firmi",
+       "in a company"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-11-l1b",
+   "title": "What do the others do?",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "ana",
        "text": "Super! Ja sam lekarka. Radim u centru.",
@@ -345,7 +442,7 @@
        "translation": "I like it!"
       }
      ],
-     "instruction": "Ana asks about work"
+     "instruction": "What do the others do?"
     },
     {
      "id": "e2",
@@ -363,33 +460,6 @@
     {
      "id": "e3",
      "reviewed": true,
-     "type": "choice",
-     "question": "Where is Alberto working today?",
-     "optionsLang": "en",
-     "options": [
-      "From home",
-      "At university",
-      "In the office"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e4",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Čime se baviš?",
-     "translation": "What do you do?",
-     "options": [
-      "Iz Italije sam.",
-      "Radim u jednoj firmi.",
-      "Dobro sam, hvala."
-     ],
-     "correct": 1
-    },
-    {
-     "id": "e5",
-     "reviewed": true,
      "type": "dialogue",
      "speaker": "ana",
      "line": "Sviđa ti se posao?",
@@ -402,7 +472,7 @@
      "correct": 0
     },
     {
-     "id": "e6",
+     "id": "e4",
      "reviewed": true,
      "type": "choice",
      "question": "Tara studies at university. She is:",
@@ -415,7 +485,20 @@
      "correct": 2
     },
     {
-     "id": "e7",
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Tara je studentkinja. Studira na fakultetu.",
+     "translation": "Tara is a student. She studies at university.",
+     "answer": "pick",
+     "options": [
+      "Radim u jednoj firmi.",
+      "Radim u kancelariji.",
+      "Tara je studentkinja. Studira na fakultetu."
+     ]
+    },
+    {
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
@@ -424,20 +507,20 @@
        "job"
       ],
       [
-       "firma",
-       "company"
+       "lekarka",
+       "doctor (woman)"
       ],
       [
-       "kancelarija",
-       "office"
+       "programer",
+       "programmer, developer (man)"
       ],
       [
-       "šef",
-       "boss"
+       "studentkinja",
+       "student (woman)"
       ],
       [
-       "kolega",
-       "colleague"
+       "studira",
+       "(he, she) studies"
       ]
      ]
     }
@@ -459,8 +542,8 @@
       "Radim u jednoj firmi."
      ],
      "distractors": [
-      "težak",
-      "momak"
+      "prijatno",
+      "živim"
      ]
     },
     {
@@ -479,9 +562,9 @@
      "translation": "I work from home.",
      "answer": "pick",
      "options": [
-      "Radim od kuće.",
-      "Ko je tvoj šef?",
-      "Marko ne radi u firmi."
+      "Oni rade od kuće.",
+      "Ona je programerka.",
+      "Radim od kuće."
      ]
     },
     {
@@ -519,8 +602,8 @@
       "My boss is Italian."
      ],
      "distractors": [
-      "study",
-      "studies"
+      "colleague",
+      "who"
      ]
     },
     {
@@ -610,8 +693,8 @@
       "Ana je lekarka."
      ],
      "distractors": [
-      "govorimo",
-      "oni"
+      "gledaš",
+      "kolega"
      ]
     },
     {
@@ -630,9 +713,9 @@
      "translation": "Vesna is a teacher.",
      "answer": "pick",
      "options": [
+      "Konobar i prodavačica rade u centru.",
       "Vesna je nastavnica.",
-      "Studiraš ili radiš?",
-      "Ne studiram, radim."
+      "Radim kao programer."
      ]
     },
     {
@@ -655,8 +738,8 @@
       "She's a programmer."
      ],
      "distractors": [
-      "like",
-      "boss"
+      "not",
+      "colleague"
      ]
     },
     {
@@ -714,8 +797,8 @@
       "Gde radiš?"
      ],
      "distractors": [
-      "doviđenja",
-      "nema"
+      "nije",
+      "mali"
      ]
     },
     {
@@ -749,9 +832,9 @@
      "translation": "My office is small.",
      "answer": "pick",
      "options": [
-      "Ona je nastavnica.",
-      "Konobar i prodavačica rade u centru.",
-      "Moja kancelarija je mala."
+      "Moja kancelarija je mala.",
+      "Moj kolega je Stefan.",
+      "Sviđa mi se posao."
      ]
     },
     {
@@ -774,8 +857,8 @@
       "The company is in the centre."
      ],
      "distractors": [
-      "he's",
-      "small"
+      "she",
+      "an"
      ]
     },
     {
@@ -838,8 +921,8 @@
       "Tara je studentkinja."
      ],
      "distractors": [
-      "zdravo",
-      "gde"
+      "selo",
+      "i"
      ]
     },
     {
@@ -859,9 +942,9 @@
      "translation": "Ana isn't a student.",
      "answer": "pick",
      "options": [
-      "Ana nije studentkinja.",
-      "Firma je u centru.",
-      "Gde radiš?"
+      "Šef je na poslu.",
+      "Radim kao inženjer.",
+      "Ana nije studentkinja."
      ]
     },
     {
@@ -899,8 +982,8 @@
       "She's a student."
      ],
      "distractors": [
-      "work",
-      "and"
+      "what",
+      "waiter"
      ]
     },
     {
@@ -967,8 +1050,8 @@
       "Sviđa mi se posao."
      ],
      "distractors": [
-      "govoriš",
-      "priča"
+      "programerka",
+      "znači"
      ]
     },
     {
@@ -1001,8 +1084,8 @@
      "translation": "I like Belgrade!",
      "answer": "pick",
      "options": [
-      "Radiš od kuće ili u kancelariji?",
-      "Danas radim od kuće.",
+      "Studiram na fakultetu.",
+      "Studiraš ili radiš?",
       "Sviđa mi se Beograd!"
      ]
     },
@@ -1026,8 +1109,8 @@
       "I like my company."
      ],
      "distractors": [
-      "university",
-      "are"
+      "shop",
+      "they"
      ]
     },
     {
@@ -1089,8 +1172,8 @@
       "Radiš od kuće ili u kancelariji?"
      ],
      "distractors": [
-      "mi",
-      "zove"
+      "živite",
+      "ste"
      ]
     },
     {
@@ -1109,9 +1192,9 @@
      "translation": "Marko works from home.",
      "answer": "pick",
      "options": [
-      "Marko radi od kuće.",
-      "Radim u jednoj firmi.",
-      "Sviđa ti se?"
+      "Moj kolega je nastavnik.",
+      "Alberto, čime se baviš?",
+      "Marko radi od kuće."
      ]
     },
     {
@@ -1148,8 +1231,8 @@
       "The boss is at work."
      ],
      "distractors": [
-      "studies",
-      "and"
+      "company",
+      "small"
      ]
     },
     {
@@ -1178,9 +1261,9 @@
      "translation": "Who is your boss?",
      "answer": "pick",
      "options": [
-      "Sviđa mi se moja firma.",
       "Ko je tvoj šef?",
-      "Konobar radi u centru."
+      "Gde radiš?",
+      "Sviđa mi se moja firma."
      ]
     }
    ]
@@ -1201,8 +1284,8 @@
       "Ana je lekarka, a Vesna je nastavnica."
      ],
      "distractors": [
-      "razumem",
-      "mala"
+      "srpski",
+      "molim"
      ]
     },
     {
@@ -1231,9 +1314,9 @@
      "translation": "Where do Ana and Marko work?",
      "answer": "pick",
      "options": [
-      "Ana je lekarka u centru.",
-      "Vesna je nastavnica.",
-      "Gde rade Ana i Marko?"
+      "Tara je studentkinja. Studira na fakultetu.",
+      "Gde rade Ana i Marko?",
+      "Vesna je nastavnica."
      ]
     },
     {
@@ -1254,9 +1337,9 @@
      "translation": "Who studies at university?",
      "answer": "pick",
      "options": [
+      "Studiraš ili radiš?",
       "Ko studira na fakultetu?",
-      "Konobar i prodavačica rade u centru.",
-      "Marko ne radi u firmi."
+      "Ko je tvoj šef?"
      ]
     },
     {
@@ -1316,8 +1399,8 @@
       "I work as an architect."
      ],
      "distractors": [
-      "doctor",
-      "and"
+      "doesn't",
+      "in"
      ]
     },
     {
@@ -1344,8 +1427,8 @@
       "He isn't the boss, he's a worker."
      ],
      "distractors": [
-      "stefan",
-      "small"
+      "engineer",
+      "she"
      ]
     },
     {
@@ -1371,8 +1454,8 @@
       "My friend is a policewoman."
      ],
      "distractors": [
-      "who",
-      "teacher"
+      "isn't",
+      "italian"
      ]
     },
     {
@@ -1406,8 +1489,8 @@
       "On je ekonomista, radi u firmi."
      ],
      "distractors": [
-      "nastavnica",
-      "slušaš"
+      "zdravo",
+      "nismo"
      ]
     },
     {
@@ -1428,8 +1511,8 @@
       "Ovaj trgovac je iz Italije."
      ],
      "distractors": [
-      "ona",
-      "naravno"
+      "sad",
+      "on"
      ]
     },
     {
@@ -1450,8 +1533,8 @@
       "Ona je medicinska sestra."
      ],
      "distractors": [
-      "studentkinja",
-      "ono"
+      "policajka",
+      "vidi"
      ]
     }
    ]
@@ -1581,8 +1664,8 @@
       "Konobar i prodavačica rade u centru."
      ],
      "distractors": [
-      "zdravo",
-      "upravo"
+      "vi",
+      "jezik"
      ]
     },
     {
@@ -1611,9 +1694,9 @@
      "translation": "The programmer works from home.",
      "answer": "pick",
      "options": [
-      "Ana je lekarka u centru.",
-      "Programerka radi od kuće.",
-      "Sviđa ti se?"
+      "Ona je programerka.",
+      "Moja kancelarija je mala.",
+      "Programerka radi od kuće."
      ]
     },
     {
@@ -1626,8 +1709,8 @@
       "Una radi u firmi."
      ],
      "distractors": [
-      "nisu",
-      "čovek"
+      "polako",
+      "mi"
      ]
     },
     {

@@ -106,6 +106,15 @@ konobar: Dobar dan! Izvolite. = Hello! What can I get you?
 ana: Može jedna kafa sa mlekom? = Can I have a coffee with milk?
 una: Za mene čaj, molim. = A tea for me, please.
 konobar: A Vi? = And you?
+
+qe: What does Una order? -> Tea | Coffee with milk | A beer
+say konobar: Izvolite. = What can I get you? -> Ja ću kapućino. | Hvala lepo. | Doviđenja.
+q: “Can I have a coffee?”: -> Može jedna kafa? | Može jedan kafa? | Može jedno kafa?
+s pick: Može jedna kafa sa mlekom? = Can I have a coffee with milk?
+match: kafa = coffee; čaj = tea; sok = juice; može jedna kafa = can I have a coffee?; sa mlekom = with milk
+
+## more Anything else?
+talk: Anything else?
 you: Ja ću kapućino. I kiselu vodu. = I'll have a cappuccino. And a sparkling water.
 konobar: Sa šećerom? = With sugar?
 you: Bez šećera, hvala. = Without sugar, thanks.
@@ -115,12 +124,11 @@ you: Hoću jedno pivo! = I want a beer!
 una: Pivo? Sad? = A beer? Now?
 you: Zašto ne? = Why not?
 
-qe: What does Una order? -> Tea | Coffee with milk | A beer
 qe: How does Alberto take his cappuccino? -> Without sugar | With sugar | With milk
-say konobar: Izvolite. = What can I get you? -> Ja ću kapućino. | Hvala lepo. | Doviđenja.
 say konobar: Sa šećerom? = With sugar? -> Bez šećera, hvala. | Sa šećer, hvala. | Za mene čaj.
-q: “Can I have a coffee?”: -> Može jedna kafa? | Može jedan kafa? | Može jedno kafa?
-match: kafa = coffee; čaj = tea; voda = water; pivo = beer; sok = juice
+s pick: Alberto, hoćeš još nešto? = Alberto, do you want anything else?
+s tiles-en: Hoću jedno pivo! = I want a beer!
+match: voda = water; pivo = beer; kiselu vodu = sparkling water (as object); sa šećerom = with sugar; bez šećera = without sugar
 
 ## lesson Može…? [parts]
 s tiles: Može jedna kafa? = Can I have a coffee?

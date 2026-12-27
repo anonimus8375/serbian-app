@@ -111,6 +111,16 @@ una: Tata, a gde je bila stara biblioteka? = Dad, and where was the old library?
 nenad: Tamo gore. Srušena je u ratu, i sve knjige su nestale u požaru. = Up there. It was destroyed in the war, and all the books were lost in the fire.
 you: Sve? Zauvek? = All of them? Forever?
 nenad: Zauvek. Ovaj grad je srušen mnogo puta, ali uvek je obnovljen. = Forever. This city has been destroyed many times, but it's always been rebuilt.
+
+qe: Why can't they go into the building? -> It's being renovated | It's been turned into a bank | It's private, no visitors
+qe: What happened to the old library? -> It was destroyed in the war | It moved | It's closed on Mondays
+say una: Zašto ne idemo u muzej? = Why aren't we going to the museum? -> Zatvoren je zbog renoviranja. | Zatvorena je zbog renoviranja. | Kod nas se ljubi dva puta.
+fill: Crkva je ___ pre sto godina. = The church was built a hundred years ago. -> izgrađena | izgrađen | izgrađeno
+grammar: passive-past
+match: rat = war; biblioteka = library; požar = fire; izgrađena = built (feminine); renoviranja = renovation (genitive)
+
+## more House number seven
+talk: House number seven
 una: A tata je živeo u ovoj ulici kao student. = And Dad lived in this street as a student.
 nenad: Jesam! U kući broj sedam. Sad je tu banka. = I did! In house number seven. Now there's a bank there.
 you: Trebalo je da neko napiše članak o tome. = Somebody should have written an article about it.
@@ -118,14 +128,11 @@ nenad: Pa napiši ga ti! Naslov: "Ovde je živeo kralj". = Well, you write it! H
 una: Kralj roštilja! Hajde, gladna sam. = The king of barbecue! Come on, I'm hungry.
 nenad: Za ručak je sve dogovoreno: sto nas čeka. = Lunch is all arranged: our table's waiting.
 
-qe: Why can't they go into the building? -> It's being renovated | It's been turned into a bank | It's private, no visitors
-qe: What happened to the old library? -> It was destroyed in the war | It moved | It's closed on Mondays
 qe: What's in the house where Nenad lived as a student? -> A bank | A library | A restaurant
 say nenad: Gde si ti rođen? = Where were you born? -> Rođen sam u Italiji. | Rođena sam u Italiji. | Kod nas se ljubi dva puta.
-say una: Zašto ne idemo u muzej? = Why aren't we going to the museum? -> Zatvoren je zbog renoviranja. | Zatvorena je zbog renoviranja. | Kod nas se ljubi dva puta.
-fill: Crkva je ___ pre sto godina. = The church was built a hundred years ago. -> izgrađena | izgrađen | izgrađeno
-grammar: passive-past
-match: vek = century; rat = war; kralj = king; biblioteka = library; naslov = headline; požar = fire
+s tiles-en: Sad je tu banka. = Now there's a bank there.
+s pick: Kralj roštilja! Hajde, gladna sam. = The king of barbecue! Come on, I'm hungry.
+match: kralj = king; naslov = headline; vek = century; članak = article (in a newspaper)
 
 ## lesson Closed, finished [parts]
 s tiles: Muzej je zatvoren zbog renoviranja. = The museum's closed for renovation.

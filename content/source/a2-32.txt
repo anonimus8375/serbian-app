@@ -91,6 +91,15 @@ lidija: Danas ćeš naučiti da praviš sarmu, Alberto! = Today you'll learn to 
 you: Super! Šta su sastojci? = Great! What are the ingredients?
 lidija: Kiseli kupus, meso, pirinač, luk, so i biber. Prvo iseci luk. = Sauerkraut, meat, rice, onion, salt and pepper. First chop the onion.
 you: Sitno? = Finely?
+
+qe: What does Alberto chop first? -> The onion | The cabbage | The meat
+say lidija: Iseci luk. = Chop the onion. -> Sitno? | Polako je. | Iseci.
+s pick: Danas ćeš naučiti da praviš sarmu, Alberto! = Today you'll learn to make sarma, Alberto!
+s tiles-en: Super! Šta su sastojci? = Great! What are the ingredients?
+match: sastojci = ingredients; kupus = cabbage; praviš = you make; kiseli kupus = sauerkraut, pickled cabbage; iseci luk = chop the onion
+
+## more Into the pan
+talk: Into the pan
 lidija: Sitno. Sipaj malo ulja u tiganj i prži luk. = Finely. Pour a little oil into the pan and fry the onion.
 you: A sad? = And now?
 lidija: Dodaj meso i pirinač i promešaj. Dodaj malo soli i bibera. = Add the meat and the rice and stir. Add a little salt and pepper.
@@ -99,12 +108,11 @@ lidija: Onda stavi meso u listove kupusa, pa sve u šerpu. Neka se kuva tri sata
 you: Tri sata?! = Three hours?!
 lidija: Sarma voli vreme! = Sarma needs time!
 
-qe: What does Alberto chop first? -> The onion | The cabbage | The meat
 qe: How long does the sarma cook? -> Three hours | Half an hour | One hour
-say lidija: Iseci luk. = Chop the onion. -> Sitno? | Polako je. | Iseci.
 say una: Ko te je naučio da kuvaš? = Who taught you to cook? -> Lidija! | Lidiju! | Kuvaš.
 q: “Add a little salt”: -> Dodaj malo soli. | Dodaj malo so. | Dodaj malo sira.
-match: recept = recipe; sastojci = ingredients; kupus = cabbage; ulje = oil; tiganj = frying pan
+s pick: Mama, polako, on piše recept! = Mum, slowly, he's writing down the recipe!
+match: recept = recipe; ulje = oil; tiganj = frying pan; prži = fry (to a friend); promešaj = stir, mix (to a friend)
 
 ## lesson Ingredients [parts]
 s tiles: Šta su sastojci? = What are the ingredients?
@@ -141,6 +149,7 @@ say lidija: Gde je tiganj? = Where's the frying pan? -> Na šporetu. | Na špore
 s listen: Prži meso, pa dodaj luk. = Fry the meat, then add the onion.
 s type-en: Sipaj ulje. = Pour the oil / Pour in the oil
 match: prži = fry; sipaj = pour; ulje = oil; šerpa = pot; u šerpu = into the pot
+s listen: So je pored šporeta. = The salt is next to the cooker.
 
 ## lesson How long? [parts]
 s tiles: Neka se kuva tri sata. = Let it cook for three hours.

@@ -122,20 +122,28 @@ una: "Čuvši čudan zvuk, vlasnik je zvao policiju." = "Hearing a strange noise
 you: Čuvši? Zašto ne kaže "kad je čuo"? = "Čuvši"? Why doesn't it say "when he heard"?
 una: Zato što su to vesti! "Pobegavši iz podruma, lopov je izgubio jednu patiku." = Because it's the news! "Having fled the cellar, the thief lost a trainer."
 you: Jadan čovek. = Poor man.
+
+qe: What was stolen? -> Forty jars of ajvar | A lorry full of peppers | Forty silver spoons
+s tiles-en: Vlasnik je zvao policiju. = The owner called the police.
+s tiles: Četrdeset tegli ajvara! = Forty jars of ajvar!
+s pick: Jadan čovek. = Poor man.
+match: podrum = cellar; tegla = jar; vlasnik = owner; nepoznati = unknown (masculine); čuvši = having heard, hearing
+
+## more The spoon
+talk: The spoon
 una: "Zahvaljujući toj patici, policija ga je uhapsila." = "Thanks to that trainer, the police arrested him."
 you: A ajvar? = And the ajvar?
 una: "Osumnjičeni je sedeo u parku, gledajući zvezde. U ruci je imao kašiku." = "The suspect was sitting in the park, watching the stars. In his hand he had a spoon."
 you: Razumem ga potpuno. Dobar je to ajvar. = I understand him completely. It's good ajvar.
 una: Čekaj… kako znaš da je dobar? = Wait… how do you know it's good?
 
-qe: What was stolen? -> Forty jars of ajvar | A lorry full of peppers | Forty silver spoons
 qe: How did the police find the thief? -> He'd lost a trainer | A neighbour saw him | He went back
 qe: What did he have in his hand? -> A spoon | A trainer | A phone
 say una: Gde si sreo Marka? = Where did you run into Marko? -> Idući kući, ispred banke. | Idući kući, ispred banku. | Zahvaljujući Ani, zna sve!
 say jelena: Kako si našao stan tako brzo? = How did you find a flat so quickly? -> Zahvaljujući Ani, zna sve! | Zahvaljujući Ana, zna sve! | Do kraja dana.
 fill: ___ kući, sreo sam Marka. = On my way home, I ran into Marko. -> Idući | Idu | Ide
 grammar: adverb-ci
-match: podrum = cellar; tegla = jar; kašika = spoon; vlasnik = owner; zatvor = prison; osumnjičeni = suspect
+match: kašika = spoon; osumnjičeni = suspect; zatvor = prison; zahvaljujući = thanks to; uhapsila = arrested (she)
 
 ## lesson While doing it [parts]
 s tiles: Idući kući, sreo sam Marka. = On my way home, I ran into Marko.

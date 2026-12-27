@@ -529,20 +529,16 @@
        "screwdriver"
       ],
       [
-       "ekser",
-       "nail"
-      ],
-      [
-       "klešta",
-       "pliers"
-      ],
-      [
        "daska",
        "board"
       ],
       [
        "fioka",
        "drawer"
+      ],
+      [
+       "krivo",
+       "crooked"
       ]
      ]
     }
@@ -585,8 +581,8 @@
      "translation": "All right, all right, don't shout!",
      "answer": "pick",
      "options": [
+      "Imaš li još eksera?",
       "Dobro, bre, ne viči!",
-      "Marko je pravi levak.",
       "Ej, hajde da sklopimo i onaj sto."
      ]
     },
@@ -714,9 +710,9 @@
      "translation": "Not at all, I'm not tired!",
      "answer": "pick",
      "options": [
+      "Ovaj sto ne stoji ravno.",
       "Ma kakvi, nisam umoran!",
-      "Baš me briga!",
-      "E, slušaj!"
+      "Ma daj!"
      ]
     },
     {
@@ -844,9 +840,9 @@
      "translation": "Here are the pliers.",
      "answer": "pick",
      "options": [
-      "Ma pusti ga, ne zna on ništa.",
-      "Evo ti klešta.",
-      "Šrafciger je u drugoj fioci."
+      "Polica stoji ravno.",
+      "Ma daj, to nije istina!",
+      "Evo ti klešta."
      ]
     },
     {
@@ -934,6 +930,20 @@
        "put together (pl.)"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Where are the pliers?",
+     "accepted": [
+      "Gde su klešta?"
+     ],
+     "distractors": [
+      "iako",
+      "zatvori"
+     ]
     }
    ]
   },
@@ -975,8 +985,8 @@
      "answer": "pick",
      "options": [
       "Eto vidiš!",
-      "Eto, sklopili smo ga za tri sata.",
-      "Jao, što je lepo!"
+      "Jao, što je lepo!",
+      "Ma nema veze."
      ]
     },
     {
@@ -1103,8 +1113,8 @@
      "translation": "Sit down for at least five minutes.",
      "answer": "pick",
      "options": [
+      "Jao, udario sam prst!",
       "Daska je teška.",
-      "Joj, nemoj na te merdevine!",
       "Sedi bar pet minuta."
      ]
     },
@@ -1232,9 +1242,9 @@
      "translation": "For heaven's sake, is that possible?!",
      "answer": "pick",
      "options": [
-      "Je l' se ljutiš? Ma kakvi!",
       "Pa dobro, bre, je l' to moguće?!",
-      "Baš me briga!"
+      "Baš me briga!",
+      "Eto vidiš, nije bilo teško."
      ]
     },
     {
@@ -1346,9 +1356,9 @@
      "translation": "Hold the board, please.",
      "answer": "pick",
      "options": [
-      "Nenad majstorski pravi roštilj.",
-      "Drži dasku, molim te.",
-      "Merdevine su u podrumu."
+      "Baš me briga!",
+      "Slika stoji krivo.",
+      "Drži dasku, molim te."
      ]
     },
     {
@@ -1388,9 +1398,9 @@
      "translation": "Your T-shirt's on the wrong way round!",
      "answer": "pick",
      "options": [
-      "Evo me!",
-      "Majica ti je naopako!",
-      "Marko je pravi levak."
+      "Jao, što je lepo!",
+      "Evo me, stižem!",
+      "Majica ti je naopako!"
      ]
     },
     {
@@ -1409,9 +1419,9 @@
      "translation": "Marko's a real bungler.",
      "answer": "pick",
      "options": [
-      "Eto vidiš!",
-      "Marko je pravi levak.",
-      "Baš me briga!"
+      "Baš me briga!",
+      "Eto, uvek ja nosim merdevine.",
+      "Marko je pravi levak."
      ]
     },
     {
@@ -1430,9 +1440,9 @@
      "translation": "This chair's one too many.",
      "answer": "pick",
      "options": [
-      "Sedi bar pet minuta.",
-      "Imaš li još eksera?",
-      "Ova stolica je višak."
+      "Šrafciger je u drugoj fioci.",
+      "Ova stolica je višak.",
+      "Jao, udario sam prst!"
      ]
     }
    ]
@@ -1459,9 +1469,9 @@
      "translation": "The car hit a tree.",
      "answer": "pick",
      "options": [
-      "Ajde, bre, kasnimo!",
       "Auto je udario u drvo.",
-      "Ma daj, to nije istina!"
+      "Sedi bar pet minuta.",
+      "Drži dasku, molim te."
      ]
     },
     {
@@ -1495,8 +1505,8 @@
      "answer": "pick",
      "options": [
       "Ma nemoj, zar i ti?",
-      "Ma nema veze, kupićemo novi.",
-      "Imaš li još eksera?"
+      "Imamo previše šrafova.",
+      "Joj, nemoj na te merdevine!"
      ]
     },
     {
@@ -1508,8 +1518,8 @@
      "answer": "pick",
      "options": [
       "Polica stoji ravno.",
-      "Uradio si to majstorski!",
-      "Ma nema veze."
+      "Zatvori fioku, molim te.",
+      "Baš me briga šta kaže Vesna!"
      ]
     },
     {
@@ -1528,9 +1538,9 @@
      "translation": "Everything at their place is modern.",
      "answer": "pick",
      "options": [
-      "Boli me prst.",
-      "Eto vidiš!",
-      "Kod njih je sve moderno."
+      "Nenad majstorski pravi roštilj.",
+      "Kod njih je sve moderno.",
+      "Jao, udario sam prst!"
      ]
     },
     {
@@ -1783,9 +1793,9 @@
      "translation": "Hey, stop, you've forgotten your cap!",
      "answer": "pick",
      "options": [
-      "Baš me briga!",
       "Ej, stani, zaboravio si kapu!",
-      "Ajde, bre!"
+      "Baš me briga!",
+      "Gde su klešta?"
      ]
     },
     {
@@ -1804,9 +1814,9 @@
      "translation": "The nail's in the wall.",
      "answer": "pick",
      "options": [
-      "Ej, ti! Da, ti!",
       "Ekser je u zidu.",
-      "Je l' se ljutiš? Ma kakvi!"
+      "Gde si, bre, ceo dan te zovem!",
+      "Joj, boli!"
      ]
     },
     {
@@ -1825,9 +1835,9 @@
      "translation": "The screwdriver's in the other drawer.",
      "answer": "pick",
      "options": [
+      "Eto vidiš!",
       "Šrafciger je u drugoj fioci.",
-      "Pa dobro, bre, je l' to moguće?!",
-      "Ma daj!"
+      "Baš me briga!"
      ]
     },
     {
@@ -1846,9 +1856,9 @@
      "translation": "The first drawer's full of papers.",
      "answer": "pick",
      "options": [
-      "Prva fioka je puna papira.",
       "Ajde, bre, kasnimo!",
-      "Krivo si me razumeo."
+      "Prva fioka je puna papira.",
+      "Ej, hajde da sklopimo i onaj sto."
      ]
     },
     {

@@ -106,6 +106,16 @@ una: Marko, nemoj da se uvrediš, ali kapa ne ide uz kravatu. = Marko, don't be 
 marko: A džemper ide? = And the jumper does?
 una: Ni džemper. = Neither does the jumper.
 ana: Rekla sam mu, a on kaže: "To je kritika bez razloga!" = I told him, and he says, "That's criticism for no reason!"
+
+qe: What does Marko need advice about? -> His clothes for a job interview | A birthday party for thirty people | A present for Ana's parents
+qe: What colour is the tie? -> Purple | Yellow | Brown
+say marko: Kako ti se čini moja kapa? = What do you think of my cap? -> Nemoj da se uvrediš, ali malo je previše. | Nemoj da si uvrediš, ali malo je previše. | Vratio sam ti je u subotu.
+fill: Nemoj da se ___, ali kapa je smešna. = Don't be offended, but the cap's funny. -> uvrediš | uvredio | uvređena
+grammar: tactful
+match: žuta = yellow; ljubičasta = purple; kravata = tie; džemper = jumper; kapa = cap, hat
+
+## more What do you advise me?
+talk: What do you advise me?
 you: Da ti kažem iskreno: boja je lepa, samo malo previše… jaka. = To be honest with you: the colour's nice, only a bit too… strong.
 marko: Dobro, šta mi savetuješ? = All right, what do you advise me?
 you: Belu košulju, braon cipele i bez kape. = A white shirt, brown shoes and no cap.
@@ -113,14 +123,11 @@ una: I novu frizuru. Ne zameri! = And a new haircut. No offence!
 marko: Kakvi prijatelji! A je l' bar brada u redu? = What friends! And is the beard OK, at least?
 ana: Brada je savršena. = The beard's perfect.
 
-qe: What does Marko need advice about? -> His clothes for a job interview | A birthday party for thirty people | A present for Ana's parents
-qe: What colour is the tie? -> Purple | Yellow | Brown
 qe: What gets a real compliment? -> His beard | His cap | His jumper
-say marko: Kako ti se čini moja kapa? = What do you think of my cap? -> Nemoj da se uvrediš, ali malo je previše. | Nemoj da si uvrediš, ali malo je previše. | Vratio sam ti je u subotu.
 say lidija: Je l' ti se sviđa moja nova suknja? = Do you like my new skirt? -> Lepa je, i odlično Vam stoji! | Lepa je, i odlično Vas stoji! | Danas je peti jul.
-fill: Nemoj da se ___, ali kapa je smešna. = Don't be offended, but the cap's funny. -> uvrediš | uvredio | uvređena
-grammar: tactful
-match: žuta = yellow; ljubičasta = purple; roze = pink; braon = brown; kravata = tie; džemper = jumper
+s pick: Dobro, šta mi savetuješ? = All right, what do you advise me?
+s tiles-en: I novu frizuru. Ne zameri! = And a new haircut. No offence!
+match: braon = brown; roze = pink; savetuješ = you advise; frizuru = hairstyle (object); zameri = hold it against
 
 ## lesson Honest words [parts]
 s tiles: Da ti kažem iskreno, ne sviđa mi se. = To be honest with you, I don't like it.

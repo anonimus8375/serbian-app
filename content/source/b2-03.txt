@@ -115,6 +115,16 @@ you: A supa? Koliko se kuva? = And the soup? How long does it cook?
 duda: Sve dok ne bude gusta. Ne pre nego što probaš! = Until it's thick. Not before you taste it!
 you: Koliko soli? = How much salt?
 duda: Prstohvat. Uvek prvo prstohvat, pa probaj. = A pinch. Always a pinch first, then taste it.
+
+qe: When should Alberto put the potatoes in? -> As soon as the water boils | After the meat is completely done | When Una comes home from work
+qe: How long does the soup cook? -> Until it's thick | For an hour | For ten minutes
+say duda: Kad da staviš krompir? = When should you put the potatoes in? -> Čim voda proključa. | Čim će voda proključati. | Kroz park, pa prema reci.
+fill: Čekaj ___ ne dođem. = Wait until I come. -> dok | čim | kad
+grammar: until
+match: lonac = pot; brašno = flour; proključa = comes to the boil; seckaj = chop! (to a friend); čen = clove (of garlic)
+
+## more Smoke in the kitchen
+talk: Smoke in the kitchen
 you: Baba… vidim dim. = Granny… I can see smoke.
 duda: Ugasi rernu! Skini poklopac! Otvori prozor! = Turn the oven off! Take the lid off! Open the window!
 you: Meso je malo zagorelo… = The meat's a bit burnt…
@@ -122,14 +132,11 @@ duda: Nema veze. Otkako kuvam, meni je zagorelo sto puta. = Never mind. Ever sin
 una: Stigla sam! Ljubavi, zašto ima dima? = I'm here! Darling, why is there smoke?
 you: To su… začini! Sedi, čim ocedim krompir, jedemo. = It's… the spices! Sit down, as soon as I drain the potatoes, we'll eat.
 
-qe: When should Alberto put the potatoes in? -> As soon as the water boils | After the meat is completely done | When Una comes home from work
-qe: How long does the soup cook? -> Until it's thick | For an hour | For ten minutes
 qe: What went wrong? -> The meat burnt | The soup's too salty | The water didn't boil
-say duda: Kad da staviš krompir? = When should you put the potatoes in? -> Čim voda proključa. | Čim će voda proključati. | Kroz park, pa prema reci.
 say una: Dolaziš? = Are you coming? -> Ne idem dok ne završim. | Ne idem dok završim. | Na kraju je sve bilo u redu.
-fill: Čekaj ___ ne dođem. = Wait until I come. -> dok | čim | kad
-grammar: until
-match: lonac = pot; poklopac = lid; brašno = flour; testo = dough; dim = smoke; začini = spices
+s tiles-en: Ugasi rernu! Skini poklopac! = Turn the oven off! Take the lid off!
+s pick: Stigla sam! Ljubavi, zašto ima dima? = I'm here! Darling, why is there smoke?
+match: poklopac = lid; dim = smoke; začini = spices; testo = dough; zagorelo = burnt (neuter)
 
 ## lesson As soon as: čim [parts]
 s tiles: Čim stignem, javiću ti. = As soon as I arrive, I'll let you know.

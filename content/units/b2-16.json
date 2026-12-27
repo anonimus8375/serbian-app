@@ -472,7 +472,104 @@
        "speaker": "you",
        "text": "Zdravlje?",
        "translation": "My health?"
-      },
+      }
+     ],
+     "instruction": "Marko has a plan"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "What does Alberto need for the rafting?",
+     "optionsLang": "en",
+     "options": [
+      "A parachute, warm gloves and good luck",
+      "Boots, a hat and a map",
+      "A helmet, a life jacket and a paddle"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "marko",
+     "line": "Hajde na rafting!",
+     "translation": "Come rafting!",
+     "options": [
+      "Nema šanse, bojim se!",
+      "Ona koja ide do reke.",
+      "Nema šanse, bojiš se!"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Nema šanse. Voda je hladna!",
+     "translation": "No way. The water's cold!",
+     "answer": "pick",
+     "options": [
+      "To je čist adrenalin!",
+      "Detalji su važni.",
+      "Nema šanse. Voda je hladna!"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Nikad nisam jahao konja!",
+     "accepted": [
+      "I've never ridden a horse!"
+     ],
+     "distractors": [
+      "to",
+      "euros"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "konj",
+       "horse"
+      ],
+      [
+       "kaciga",
+       "helmet"
+      ],
+      [
+       "veslo",
+       "paddle"
+      ],
+      [
+       "prsluk",
+       "vest"
+      ],
+      [
+       "rafting",
+       "rafting"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-16-l1b",
+   "title": "Una has already said yes",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "marko",
        "text": "Zamisli: ti, konj, reka, planina…",
@@ -504,23 +601,10 @@
        "translation": "All right, you've convinced me! But I want a small horse."
       }
      ],
-     "instruction": "Marko has a plan"
+     "instruction": "Una has already said yes"
     },
     {
      "id": "e2",
-     "reviewed": true,
-     "type": "choice",
-     "question": "What does Alberto need for the rafting?",
-     "optionsLang": "en",
-     "options": [
-      "A parachute, warm gloves and good luck",
-      "Boots, a hat and a map",
-      "A helmet, a life jacket and a paddle"
-     ],
-     "correct": 2
-    },
-    {
-     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "What is Una going to do?",
@@ -533,7 +617,7 @@
      "correct": 1
     },
     {
-     "id": "e4",
+     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "How does Marko finally convince Alberto?",
@@ -546,21 +630,7 @@
      "correct": 2
     },
     {
-     "id": "e5",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "marko",
-     "line": "Hajde na rafting!",
-     "translation": "Come rafting!",
-     "options": [
-      "Nema šanse, bojim se!",
-      "Ona koja ide do reke.",
-      "Nema šanse, bojiš se!"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e6",
+     "id": "e4",
      "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
@@ -574,7 +644,7 @@
      "correct": 2
     },
     {
-     "id": "e7",
+     "id": "e5",
      "reviewed": true,
      "type": "fill",
      "text": "Una će skočiti ___.",
@@ -590,33 +660,25 @@
      "grammar": "instrumental-means"
     },
     {
-     "id": "e8",
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
       [
-       "konj",
-       "horse"
-      ],
-      [
        "magarac",
        "donkey"
-      ],
-      [
-       "kaciga",
-       "helmet"
-      ],
-      [
-       "veslo",
-       "paddle"
       ],
       [
        "padobran",
        "parachute"
       ],
       [
-       "prsluk",
-       "vest"
+       "skočiti",
+       "jump"
+      ],
+      [
+       "hrabra",
+       "brave (feminine)"
       ]
      ]
     }
@@ -659,9 +721,9 @@
      "translation": "What have you got to lose?",
      "answer": "pick",
      "options": [
-      "Šta imaš da izgubiš?",
-      "Lakat me boli od jutros.",
-      "Dobro, ubedio si me."
+      "Duda je nekad imala konja.",
+      "Una je hrabra kao lav.",
+      "Šta imaš da izgubiš?"
      ]
     },
     {
@@ -684,8 +746,8 @@
       "Rafting's the best experience on Zlatar."
      ],
      "distractors": [
-      "but",
-      "advice"
+      "i'm",
+      "later"
      ]
     },
     {
@@ -766,8 +828,8 @@
       "Daj, probaj bar jednom."
      ],
      "distractors": [
-      "puno",
-      "koje"
+      "lepo",
+      "koja"
      ],
      "grammar": "persuading"
     },
@@ -788,7 +850,7 @@
      "answer": "pick",
      "options": [
       "Ulaz je besplatan.",
-      "Una je hrabra kao lav.",
+      "Važni ljudi uvek kasne.",
       "Probaj bar jednom, pa onda pričaj."
      ]
     },
@@ -812,8 +874,8 @@
       "Imagine what an experience it'll be!"
      ],
      "distractors": [
-      "parachute",
-      "won't"
+      "no",
+      "city"
      ]
     },
     {
@@ -916,9 +978,9 @@
      "translation": "Are we going by bus or by train?",
      "answer": "pick",
      "options": [
+      "S ove visine se vidi ceo grad.",
       "Idemo autobusom ili vozom?",
-      "Hrabar je onaj ko se boji, a ipak ide.",
-      "Dobro, ubedio si me."
+      "Nema šanse, imam strah od visine."
      ]
     },
     {
@@ -942,7 +1004,7 @@
      ],
      "distractors": [
       "morning",
-      "any"
+      "was"
      ]
     },
     {
@@ -1045,9 +1107,9 @@
      "translation": "I'm not a coward, I'm just clever.",
      "answer": "pick",
      "options": [
-      "Bojiš li se visine?",
-      "Jahao sam samo jednom.",
-      "Nisam kukavica, samo sam pametan."
+      "Marko je skočio prvi.",
+      "Nisam kukavica, samo sam pametan.",
+      "Una je skočila padobranom!"
      ]
     },
     {
@@ -1070,8 +1132,8 @@
       "My shoulder hurts, I can't go rafting."
      ],
      "distractors": [
-      "goes",
-      "hold"
+      "million",
+      "isn't"
      ]
     },
     {
@@ -1174,9 +1236,9 @@
      "translation": "The first jump's always hard.",
      "answer": "pick",
      "options": [
-      "Budi hrabar!",
-      "Prvi skok je uvek težak.",
-      "Dođi kod nas bar jednom!"
+      "Ovaj konj je miran.",
+      "Dobro, ubedio si me.",
+      "Prvi skok je uvek težak."
      ]
     },
     {
@@ -1199,8 +1261,8 @@
       "It's pure adrenaline!"
      ],
      "distractors": [
-      "is",
-      "saturday"
+      "sport",
+      "jump"
      ]
     },
     {
@@ -1302,9 +1364,9 @@
      "translation": "I convinced Nenad to go to the doctor.",
      "answer": "pick",
      "options": [
-      "Veruj mi!",
       "Ubedio sam Nenada da ide kod lekara.",
-      "Kurs je besplatan i nije obavezan."
+      "Budi hrabar!",
+      "Šta imaš da izgubiš?"
      ]
     },
     {
@@ -1327,8 +1389,8 @@
       "I won't jump, not even for a million euros!"
      ],
      "distractors": [
-      "grandad",
-      "was"
+      "what",
+      "tired"
      ]
     },
     {
@@ -1409,9 +1471,9 @@
      "translation": "The helmet's too big for me.",
      "answer": "pick",
      "options": [
-      "Jahao sam samo jednom.",
-      "Kaciga mi je velika.",
-      "Prvi skok je uvek težak."
+      "Bojiš li se visine?",
+      "Dođi kod nas bar jednom!",
+      "Kaciga mi je velika."
      ]
     },
     {
@@ -1430,9 +1492,9 @@
      "translation": "Where's my parachute?!",
      "answer": "pick",
      "options": [
-      "Ne mogu dalje, umoran sam.",
+      "Možeš ti to!",
       "Gde je moj padobran?!",
-      "Duda je nekad imala konja."
+      "Ne mogu dalje, umoran sam."
      ]
     },
     {
@@ -1451,8 +1513,8 @@
      "translation": "An elbow on the table? You don't do that!",
      "answer": "pick",
      "options": [
-      "Zamisli da dobijemo milion evra!",
       "Lakat na stolu? To se ne radi!",
+      "Možeš ti to!",
       "Una je hrabra kao lav."
      ]
     },
@@ -1472,9 +1534,9 @@
      "translation": "What a jump!",
      "answer": "pick",
      "options": [
+      "Kakav skok!",
       "Ubedio si me!",
-      "Una je skočila padobranom!",
-      "Kakav skok!"
+      "Nije lako ubediti Unu."
      ]
     },
     {
@@ -1493,9 +1555,9 @@
      "translation": "I like adrenaline, but not before breakfast.",
      "answer": "pick",
      "options": [
-      "Šta imaš da izgubiš?",
-      "Sastanak je obavezan za sve.",
-      "Volim adrenalin, ali ne pre doručka."
+      "Nema šanse!",
+      "Volim adrenalin, ali ne pre doručka.",
+      "Zamisli da živimo na moru!"
      ]
     },
     {
@@ -1522,9 +1584,9 @@
      "translation": "Be brave!",
      "answer": "pick",
      "options": [
-      "Budi hrabar!",
-      "Nema šanse, imam strah od visine.",
-      "Naš instruktor je mlad, ali dobar."
+      "Idemo dalje!",
+      "Probaj bar jednom, pa onda pričaj.",
+      "Budi hrabar!"
      ]
     },
     {
@@ -1546,7 +1608,7 @@
      ],
      "distractors": [
       "pravim",
-      "zgrada"
+      "komšinica"
      ]
     },
     {
@@ -1557,8 +1619,8 @@
      "translation": "To be honest, it was great.",
      "answer": "pick",
      "options": [
-      "Detalji su važni.",
-      "Kakav skok!",
+      "Instruktor kaže: stavite kacigu!",
+      "Budi hrabar!",
       "Ruku na srce, bilo je odlično."
      ]
     },
@@ -1571,8 +1633,8 @@
      "answer": "pick",
      "options": [
       "Bojiš li se visine?",
-      "Idemo tvojim kolima.",
-      "Dobro, ubedio si me."
+      "Zamisli da dobijemo milion evra!",
+      "Nema šanse!"
      ]
     },
     {
@@ -1591,9 +1653,9 @@
      "translation": "Let's move on!",
      "answer": "pick",
      "options": [
+      "Idemo dalje!",
       "Deda je išao u školu na konju.",
-      "Pričao sam s tvojim bratom.",
-      "Idemo dalje!"
+      "Ovaj savet je besplatan!"
      ]
     },
     {
@@ -1612,8 +1674,8 @@
      "translation": "Details are important.",
      "answer": "pick",
      "options": [
-      "Zamisli da živimo na moru!",
-      "Daj, probaj bar jednom.",
+      "Una je skočila padobranom!",
+      "To je čist adrenalin!",
       "Detalji su važni."
      ]
     },
@@ -1641,9 +1703,9 @@
      "translation": "The course is free and not compulsory.",
      "answer": "pick",
      "options": [
+      "Ubedio si me!",
       "Kurs je besplatan i nije obavezan.",
-      "Zamisli da živimo na moru!",
-      "Lakat na stolu? To se ne radi!"
+      "S ove visine se vidi ceo grad."
      ]
     },
     {
@@ -1662,9 +1724,9 @@
      "translation": "Friends are important.",
      "answer": "pick",
      "options": [
-      "Prijatelji su važni.",
-      "To su samo detalji.",
-      "Veruj mi, uživaćeš!"
+      "Nema šanse. Voda je hladna!",
+      "Idemo autobusom ili vozom?",
+      "Prijatelji su važni."
      ]
     },
     {
@@ -1683,9 +1745,9 @@
      "translation": "This advice is free!",
      "answer": "pick",
      "options": [
-      "Ulaz je besplatan.",
       "Ovaj savet je besplatan!",
-      "Idemo dalje!"
+      "Bojiš li se visine?",
+      "Detalji su važni."
      ]
     },
     {
@@ -1704,9 +1766,9 @@
      "translation": "On Saturday we're going to Zlatar.",
      "answer": "pick",
      "options": [
-      "Daj, probaj bar jednom.",
+      "Ulaz je besplatan.",
       "U subotu idemo na Zlatar.",
-      "Ti si hrabra, možeš ti to!"
+      "Zamisli da dobijemo milion evra!"
      ]
     },
     {
@@ -1733,8 +1795,8 @@
      "translation": "I talked to your brother.",
      "answer": "pick",
      "options": [
-      "Možeš ti to!",
-      "Dođi kod nas bar jednom!",
+      "Jahanje nije za mene.",
+      "Bojiš li se visine?",
       "Pričao sam s tvojim bratom."
      ]
     }
@@ -1783,8 +1845,8 @@
       "She talked me into going."
      ],
      "distractors": [
-      "take",
-      "all"
+      "let's",
+      "free"
      ]
     },
     {
@@ -1810,8 +1872,8 @@
       "I've been persuading him for an hour."
      ],
      "distractors": [
-      "down",
-      "but"
+      "move",
+      "says"
      ]
     },
     {
@@ -1837,8 +1899,8 @@
       "I need a little encouragement."
      ],
      "distractors": [
-      "school",
-      "jump's"
+      "where's",
+      "can't"
      ]
     },
     {
@@ -1882,7 +1944,7 @@
      ],
      "distractors": [
       "bakšiš",
-      "tata"
+      "otac"
      ]
     },
     {
@@ -1942,8 +2004,8 @@
       "That takes courage."
      ],
      "distractors": [
-      "horseback",
-      "word"
+      "since",
+      "try"
      ]
     },
     {
@@ -1969,8 +2031,8 @@
       "My cousin is a skydiver."
      ],
      "distractors": [
-      "grandad",
-      "i"
+      "the",
+      "water's"
      ]
     },
     {
@@ -1996,8 +2058,8 @@
       "A bonus is a good incentive."
      ],
      "distractors": [
-      "hurting",
-      "already"
+      "let's",
+      "do"
      ]
     },
     {
@@ -2075,7 +2137,7 @@
       "Una me podstiče da pričam srpski."
      ],
      "distractors": [
-      "mačka",
+      "pas",
       "temperatura"
      ]
     }
@@ -2192,9 +2254,9 @@
      "translation": "Duda once had a horse.",
      "answer": "pick",
      "options": [
-      "Veruj mi, uživaćeš!",
-      "Duda je nekad imala konja.",
-      "Ubedio sam Nenada da ide kod lekara."
+      "Nema šanse. Voda je hladna!",
+      "Magarac neće da ide dalje.",
+      "Duda je nekad imala konja."
      ]
     },
     {
@@ -2213,9 +2275,9 @@
      "translation": "Horse riding isn't for me.",
      "answer": "pick",
      "options": [
-      "Veruj mi!",
-      "Jahanje nije za mene.",
-      "Ne mogu dalje, umoran sam."
+      "Rafting je bio u subotu.",
+      "Idemo dalje!",
+      "Jahanje nije za mene."
      ]
     },
     {
@@ -2234,9 +2296,9 @@
      "translation": "I've only ridden once.",
      "answer": "pick",
      "options": [
-      "Idemo autobusom ili vozom?",
-      "Instruktor kaže: stavite kacigu!",
-      "Jahao sam samo jednom."
+      "Jahao sam samo jednom.",
+      "Kakav skok!",
+      "Idemo dalje!"
      ]
     },
     {
@@ -2255,9 +2317,9 @@
      "translation": "The life jacket's compulsory.",
      "answer": "pick",
      "options": [
+      "Zamisli da dobijemo milion evra!",
       "Prsluk je obavezan.",
-      "Daj, probaj bar jednom.",
-      "Zamisli da dobijemo milion evra!"
+      "Uživaćeš, obećavam ti."
      ]
     },
     {

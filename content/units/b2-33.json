@@ -518,7 +518,104 @@
        "speaker": "you",
        "text": "Jadan čovek.",
        "translation": "Poor man."
-      },
+      }
+     ],
+     "instruction": "Breakfast with the local news"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "What was stolen?",
+     "optionsLang": "en",
+     "options": [
+      "A lorry full of peppers",
+      "Forty silver spoons",
+      "Forty jars of ajvar"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Vlasnik je zvao policiju.",
+     "accepted": [
+      "The owner called the police."
+     ],
+     "distractors": [
+      "empty",
+      "whole"
+     ]
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "Forty jars of ajvar!",
+     "accepted": [
+      "Četrdeset tegli ajvara!"
+     ],
+     "distractors": [
+      "kupio",
+      "stignemo"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Jadan čovek.",
+     "translation": "Poor man.",
+     "answer": "pick",
+     "options": [
+      "Jadan čovek.",
+      "Zaspao je gledajući film.",
+      "Ne znajući put, pitali smo policajca."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "podrum",
+       "cellar"
+      ],
+      [
+       "tegla",
+       "jar"
+      ],
+      [
+       "vlasnik",
+       "owner"
+      ],
+      [
+       "nepoznati",
+       "unknown (masculine)"
+      ],
+      [
+       "čuvši",
+       "having heard, hearing"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-33-l1b",
+   "title": "The spoon",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "una",
        "text": "\"Zahvaljujući toj patici, policija ga je uhapsila.\"",
@@ -545,23 +642,10 @@
        "translation": "Wait… how do you know it's good?"
       }
      ],
-     "instruction": "Breakfast with the local news"
+     "instruction": "The spoon"
     },
     {
      "id": "e2",
-     "reviewed": true,
-     "type": "choice",
-     "question": "What was stolen?",
-     "optionsLang": "en",
-     "options": [
-      "A lorry full of peppers",
-      "Forty silver spoons",
-      "Forty jars of ajvar"
-     ],
-     "correct": 2
-    },
-    {
-     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "How did the police find the thief?",
@@ -574,7 +658,7 @@
      "correct": 2
     },
     {
-     "id": "e4",
+     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "What did he have in his hand?",
@@ -587,7 +671,7 @@
      "correct": 0
     },
     {
-     "id": "e5",
+     "id": "e4",
      "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
@@ -601,7 +685,7 @@
      "correct": 1
     },
     {
-     "id": "e6",
+     "id": "e5",
      "reviewed": true,
      "type": "dialogue",
      "speaker": "jelena",
@@ -615,7 +699,7 @@
      "correct": 2
     },
     {
-     "id": "e7",
+     "id": "e6",
      "reviewed": true,
      "type": "fill",
      "text": "___ kući, sreo sam Marka.",
@@ -631,33 +715,29 @@
      "grammar": "adverb-ci"
     },
     {
-     "id": "e8",
+     "id": "e7",
      "reviewed": true,
      "type": "match",
      "pairs": [
-      [
-       "podrum",
-       "cellar"
-      ],
-      [
-       "tegla",
-       "jar"
-      ],
       [
        "kašika",
        "spoon"
       ],
       [
-       "vlasnik",
-       "owner"
+       "osumnjičeni",
+       "suspect"
       ],
       [
        "zatvor",
        "prison"
       ],
       [
-       "osumnjičeni",
-       "suspect"
+       "zahvaljujući",
+       "thanks to"
+      ],
+      [
+       "uhapsila",
+       "arrested (she)"
       ]
      ]
     }
@@ -701,8 +781,8 @@
      "answer": "pick",
      "options": [
       "Čekajući autobus, pročitala sam celu knjigu.",
-      "Ušavši u stan, videla je haos.",
-      "Lopov je u zatvoru, a ajvar kod vlasnika."
+      "Završivši školu, otišla je u Italiju.",
+      "Završivši posao, otišli su na pivo."
      ]
     },
     {
@@ -725,8 +805,8 @@
       "Singing in the shower, he woke the whole building."
      ],
      "distractors": [
-      "didn't",
-      "fallen"
+      "you",
+      "eat"
      ]
     },
     {
@@ -834,8 +914,8 @@
      "answer": "pick",
      "options": [
       "Dolaze svi, uključujući Vesnu.",
-      "Završivši školu, otišla je u Italiju.",
-      "Ova tegla je puna meda."
+      "Pas je pobegao kroz vrata.",
+      "Lopov ide u zatvor."
      ]
     },
     {
@@ -858,8 +938,8 @@
       "Since I don't have a car, I'm going by train."
      ],
      "distractors": [
-      "watching",
-      "it"
+      "kept",
+      "they"
      ]
     },
     {
@@ -940,9 +1020,9 @@
      "translation": "Seeing the police, he ran away.",
      "answer": "pick",
      "options": [
-      "Vozeći kući, slušali smo radio.",
-      "Pevajući, žena je radila u bašti.",
-      "Videvši policiju, pobegao je."
+      "Nepoznati broj me zove svaki dan.",
+      "Videvši policiju, pobegao je.",
+      "Ušavši u sobu, videla je tortu."
      ],
      "grammar": "adverb-vsi"
     },
@@ -962,9 +1042,9 @@
      "translation": "Having said that, she went out.",
      "answer": "pick",
      "options": [
-      "Dok sam čekao autobus, zvala me je Una.",
-      "Završivši školu, otišla je u Italiju.",
-      "Rekavši to, izašla je."
+      "Rekavši to, izašla je.",
+      "Bicikl je u podrumu.",
+      "Čudan zvuk dolazi iz podruma."
      ]
     },
     {
@@ -977,8 +1057,8 @@
       "Having finished work, they went for a beer."
      ],
      "distractors": [
-      "beautiful",
-      "off"
+      "driving",
+      "dog"
      ]
     },
     {
@@ -997,9 +1077,9 @@
      "translation": "Having got home, he fell asleep at once.",
      "answer": "pick",
      "options": [
-      "Kašika je pala pod sto.",
+      "Deset tegli je dosta za zimu.",
       "Došavši kući, odmah je zaspao.",
-      "Ne znajući šta da kaže, ćutao je."
+      "U podrumu je mrak."
      ]
     },
     {
@@ -1071,8 +1151,8 @@
       "The police have arrested the owner of the restaurant."
      ],
      "distractors": [
-      "into",
-      "ran"
+      "please",
+      "on"
      ],
      "grammar": "adverb-vsi"
     },
@@ -1085,8 +1165,8 @@
      "answer": "pick",
      "options": [
       "Osumnjičeni je uhapšen u podrumu.",
-      "Budući da nemam auto, idem vozom.",
-      "Nepoznati čovek je ostavio torbu i otišao."
+      "Dolaze svi, uključujući Vesnu.",
+      "Noću gledamo zvezde."
      ]
     },
     {
@@ -1107,8 +1187,8 @@
       "Driving fast, the suspect fled the city."
      ],
      "distractors": [
-      "policeman",
-      "house"
+      "lorry's",
+      "flat"
      ]
     },
     {
@@ -1120,8 +1200,8 @@
      "answer": "pick",
      "options": [
       "Lopov je u zatvoru, a ajvar kod vlasnika.",
-      "Čudan zvuk dolazi iz podruma.",
-      "Vozeći kući, slušali smo radio."
+      "Otvori teglu, ne mogu ja.",
+      "Budući da pada kiša, ostajemo kod kuće."
      ]
     },
     {
@@ -1222,9 +1302,9 @@
      "translation": "When she'd said that, she went out.",
      "answer": "pick",
      "options": [
-      "Ko je vlasnik ovog psa?",
-      "Kad sam išao kući, sreo sam Marka.",
-      "Kad je to rekla, izašla je."
+      "Kad je to rekla, izašla je.",
+      "Budući da nemam auto, idem vozom.",
+      "Naš podrum je pun starih stvari."
      ]
     },
     {
@@ -1327,9 +1407,9 @@
      "translation": "Running for the train, she lost her hat.",
      "answer": "pick",
      "options": [
-      "Čuvši vesti, odmah je zvala.",
       "Trčeći na voz, izgubila je kapu.",
-      "Vraćajući se iz sela, stali smo na ručak."
+      "Zaspao je gledajući film.",
+      "Jadan pas, ceo dan je na kiši."
      ],
      "grammar": "adverb-ci"
     },
@@ -1351,8 +1431,8 @@
       "On the way back from the village, we stopped for lunch."
      ],
      "distractors": [
-      "his",
-      "he"
+      "front",
+      "not"
      ]
     },
     {
@@ -1371,9 +1451,9 @@
      "translation": "Arriving in Belgrade, Nenad didn't know anybody.",
      "answer": "pick",
      "options": [
-      "Budući da pada kiša, ostajemo kod kuće.",
-      "Došavši u Beograd, Nenad nije znao nikoga.",
-      "Jadan pas, ceo dan je na kiši."
+      "Kamion stoji ispred zgrade.",
+      "Nepoznati broj me zove svaki dan.",
+      "Došavši u Beograd, Nenad nije znao nikoga."
      ]
     },
     {
@@ -1451,9 +1531,9 @@
      "translation": "You eat soup with a spoon.",
      "answer": "pick",
      "options": [
-      "Nepoznati čovek je ostavio torbu i otišao.",
+      "Kad je završio posao, otišao je.",
       "Supa se jede kašikom.",
-      "Jede med kašikom!"
+      "Jadan pas, ceo dan je na kiši."
      ]
     },
     {
@@ -1472,9 +1552,9 @@
      "translation": "The spoon's fallen under the table.",
      "answer": "pick",
      "options": [
-      "Čudan zvuk dolazi iz podruma.",
-      "Bicikl je u podrumu.",
-      "Kašika je pala pod sto."
+      "Idući kući, sreo sam Marka.",
+      "Kašika je pala pod sto.",
+      "Završivši školu, otišla je u Italiju."
      ]
     },
     {
@@ -1493,9 +1573,9 @@
      "translation": "The owner of the flat's kind.",
      "answer": "pick",
      "options": [
+      "Ušavši u stan, videla je haos.",
       "Vlasnik stana je ljubazan.",
-      "Rekavši to, izašla je.",
-      "Budući da nemam auto, idem vozom."
+      "Čuvši vesti, odmah je zvala."
      ]
     },
     {
@@ -1514,9 +1594,9 @@
      "translation": "An unknown number calls me every day.",
      "answer": "pick",
      "options": [
-      "Zaspao je gledajući film.",
-      "Nepoznati broj me zove svaki dan.",
-      "Jadan pas, ceo dan je na kiši."
+      "Lopov ide u zatvor.",
+      "Tražimo vlasnika auta.",
+      "Nepoznati broj me zove svaki dan."
      ]
     },
     {
@@ -1535,9 +1615,9 @@
      "translation": "The police arrested him at the airport.",
      "answer": "pick",
      "options": [
-      "Policija ga je uhapsila na aerodromu.",
-      "Jadna Tara, opet uči.",
-      "Ova tegla je puna meda."
+      "Dok sam čekao autobus, zvala me je Una.",
+      "Nepoznati broj me zove svaki dan.",
+      "Policija ga je uhapsila na aerodromu."
      ]
     },
     {
@@ -1564,9 +1644,9 @@
      "translation": "The suspect says it wasn't him.",
      "answer": "pick",
      "options": [
-      "Kad sam išao kući, sreo sam Marka.",
       "Osumnjičeni kaže da nije on.",
-      "Dolaze svi, uključujući Vesnu."
+      "Kad je video policiju, pobegao je.",
+      "Videvši policiju, pobegao je."
      ]
     },
     {
@@ -1585,9 +1665,9 @@
      "translation": "Poor you, everybody loves you!",
      "answer": "pick",
      "options": [
+      "Tegle su prazne!",
       "Jadan si ti, svi te vole!",
-      "Kad je video policiju, pobegao je.",
-      "Ne znajući šta da kaže, ćutao je."
+      "Budući da nemam auto, idem vozom."
      ]
     },
     {
@@ -1606,9 +1686,9 @@
      "translation": "Entering the room, she saw the cake.",
      "answer": "pick",
      "options": [
+      "Vraćajući se iz sela, stali smo na ručak.",
       "Ušavši u sobu, videla je tortu.",
-      "Kašika je pala pod sto.",
-      "Gde mi je druga patika?"
+      "Kad je završio posao, otišao je."
      ]
     },
     {
@@ -1627,9 +1707,9 @@
      "translation": "This lorry's bigger than a house!",
      "answer": "pick",
      "options": [
-      "Ušavši u stan, videla je haos.",
-      "Pas je pobegao kroz vrata.",
-      "Ovaj kamion je veći od kuće!"
+      "Ovaj kamion je veći od kuće!",
+      "Naš podrum je pun starih stvari.",
+      "Došavši u Beograd, Nenad nije znao nikoga."
      ]
     },
     {
@@ -1656,9 +1736,9 @@
      "translation": "I found a trainer under the bed.",
      "answer": "pick",
      "options": [
-      "Vlasnik stana je ljubazan.",
-      "Završivši posao, otišli su na pivo.",
-      "Našla sam patiku ispod kreveta."
+      "Našla sam patiku ispod kreveta.",
+      "Noću gledamo zvezde.",
+      "Dok sam čekao autobus, zvala me je Una."
      ]
     },
     {
@@ -1677,9 +1757,9 @@
      "translation": "The stars are more beautiful in the village.",
      "answer": "pick",
      "options": [
-      "Dolaze svi, uključujući Vesnu.",
-      "Jadan si ti, svi te vole!",
-      "Zvezde su lepše u selu."
+      "Zvezde su lepše u selu.",
+      "Nepoznati broj me zove svaki dan.",
+      "Završivši školu, otišla je u Italiju."
      ]
     },
     {
@@ -1690,9 +1770,9 @@
      "translation": "The dog ran off through the door.",
      "answer": "pick",
      "options": [
-      "Zaspao je gledajući film.",
-      "Pas je pobegao kroz vrata.",
-      "Našla sam patiku ispod kreveta."
+      "Ko je vlasnik ovog psa?",
+      "Rekavši to, izašla je.",
+      "Pas je pobegao kroz vrata."
      ]
     },
     {
@@ -1752,8 +1832,8 @@
       "The robbery was at noon."
      ],
      "distractors": [
-      "woke",
-      "empty"
+      "than",
+      "driving"
      ]
     },
     {
@@ -1779,8 +1859,8 @@
       "There was a break-in in the building."
      ],
      "distractors": [
-      "sugar",
-      "fast"
+      "she",
+      "into"
      ]
     },
     {
@@ -1806,8 +1886,8 @@
       "This price is daylight robbery!"
      ],
      "distractors": [
-      "put",
-      "lorry"
+      "shower",
+      "things"
      ]
     },
     {
@@ -1934,8 +2014,8 @@
       "I heard a siren."
      ],
      "distractors": [
-      "airport",
-      "wasn't"
+      "called",
+      "lunch"
      ]
     },
     {
@@ -1961,8 +2041,8 @@
       "The search went on all night."
      ],
      "distractors": [
-      "police",
-      "kind"
+      "know",
+      "under"
      ]
     },
     {
@@ -1988,8 +2068,8 @@
       "The prison escape didn't succeed."
      ],
      "distractors": [
-      "and",
-      "on"
+      "we",
+      "kept"
      ]
     },
     {
@@ -2093,8 +2173,8 @@
       "They put handcuffs on him."
      ],
      "distractors": [
-      "this",
-      "belgrade"
+      "again",
+      "policeman"
      ]
     },
     {
@@ -2120,8 +2200,8 @@
       "The prisoner is writing a letter."
      ],
      "distractors": [
-      "owner",
-      "poor"
+      "room",
+      "news"
      ]
     },
     {
@@ -2147,8 +2227,8 @@
       "Crime doesn't pay."
      ],
      "distractors": [
-      "knowing",
-      "price"
+      "price",
+      "hat"
      ]
     },
     {
@@ -2343,8 +2423,8 @@
      "translation": "The bike's in the cellar.",
      "answer": "pick",
      "options": [
-      "Idući kući, sreo sam Marka.",
-      "Kad je video policiju, pobegao je.",
+      "Trčeći na voz, izgubila je kapu.",
+      "Pas je pobegao kroz vrata.",
       "Bicikl je u podrumu."
      ]
     },
@@ -2364,9 +2444,9 @@
      "translation": "Our cellar's full of old things.",
      "answer": "pick",
      "options": [
-      "Nepoznati čovek je ostavio torbu i otišao.",
-      "Došavši kući, odmah je zaspao.",
-      "Naš podrum je pun starih stvari."
+      "Zahvaljujući tebi, položio sam.",
+      "Naš podrum je pun starih stvari.",
+      "Čuvši vesti, odmah je zvala."
      ]
     },
     {
@@ -2385,9 +2465,9 @@
      "translation": "The jars are empty!",
      "answer": "pick",
      "options": [
-      "Tegle su prazne!",
-      "Nepoznati čovek je ostavio torbu i otišao.",
-      "Bicikl je u podrumu."
+      "Ko je vlasnik ovog psa?",
+      "Deset tegli je dosta za zimu.",
+      "Tegle su prazne!"
      ]
     },
     {
@@ -2406,9 +2486,9 @@
      "translation": "This jar's full of honey.",
      "answer": "pick",
      "options": [
+      "Budući da pada kiša, ostajemo kod kuće.",
       "Ova tegla je puna meda.",
-      "Kad je video policiju, pobegao je.",
-      "Čuvši vesti, odmah je zvala."
+      "Ušavši u sobu, videla je tortu."
      ]
     },
     {

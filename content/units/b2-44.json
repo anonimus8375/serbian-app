@@ -603,7 +603,106 @@
        "speaker": "you",
        "text": "Nenade…",
        "translation": "Nenad…"
-      },
+      }
+     ],
+     "instruction": "The waiting room in casualty"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "How long did they wait?",
+     "optionsLang": "en",
+     "options": [
+      "Three hours",
+      "Three weeks",
+      "Half an hour"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "sluzbenica",
+     "line": "Imate li uput?",
+     "translation": "Do you have a referral?",
+     "options": [
+      "Imam, izvoli. I knjižica.",
+      "Dirljiva je! Ostao sam bez reči.",
+      "Imam, izvolite. I knjižica."
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "fill",
+     "text": "Treba mi uput za ___.",
+     "translation": "I need a referral to a specialist.",
+     "accepted": [
+      "specijalistu"
+     ],
+     "options": [
+      "specijalistu",
+      "specijaliste",
+      "specijalista"
+     ],
+     "grammar": "health-system"
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Imam, i osiguranje plaćam svaki mesec!",
+     "translation": "I have, and I pay my insurance every month!",
+     "answer": "pick",
+     "options": [
+      "Zub mi je slomljen!",
+      "Imam osiguranje.",
+      "Imam, i osiguranje plaćam svaki mesec!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "hitna",
+       "casualty"
+      ],
+      [
+       "uput",
+       "referral"
+      ],
+      [
+       "kost",
+       "bone"
+      ],
+      [
+       "nokat",
+       "nail"
+      ],
+      [
+       "pluća",
+       "lungs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-44-l1b",
+   "title": "The X-ray",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "lekar",
        "text": "Rendgen kaže: prst je slomljen. Treba gips, tri nedelje.",
@@ -630,23 +729,10 @@
        "translation": "You'll recover quickly. And what records were they?"
       }
      ],
-     "instruction": "The waiting room in casualty"
+     "instruction": "The X-ray"
     },
     {
      "id": "e2",
-     "reviewed": true,
-     "type": "choice",
-     "question": "How long did they wait?",
-     "optionsLang": "en",
-     "options": [
-      "Three hours",
-      "Three weeks",
-      "Half an hour"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "What's the diagnosis?",
@@ -659,7 +745,7 @@
      "correct": 0
     },
     {
-     "id": "e4",
+     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "What is Nenad relieved about?",
@@ -672,7 +758,7 @@
      "correct": 0
     },
     {
-     "id": "e5",
+     "id": "e4",
      "reviewed": true,
      "type": "dialogue",
      "speaker": "lidija",
@@ -686,63 +772,42 @@
      "correct": 0
     },
     {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Je l' treba operacija?",
+     "translation": "Do I need an operation?",
+     "answer": "pick",
+     "options": [
+      "Čim se oporaviš, idemo na planinu.",
+      "Je l' treba operacija?",
+      "Lekar još nema dijagnozu, čeka nalaze."
+     ]
+    },
+    {
      "id": "e6",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "sluzbenica",
-     "line": "Imate li uput?",
-     "translation": "Do you have a referral?",
-     "options": [
-      "Imam, izvoli. I knjižica.",
-      "Dirljiva je! Ostao sam bez reči.",
-      "Imam, izvolite. I knjižica."
-     ],
-     "correct": 2
-    },
-    {
-     "id": "e7",
-     "reviewed": true,
-     "type": "fill",
-     "text": "Treba mi uput za ___.",
-     "translation": "I need a referral to a specialist.",
-     "accepted": [
-      "specijalistu"
-     ],
-     "options": [
-      "specijalistu",
-      "specijaliste",
-      "specijalista"
-     ],
-     "grammar": "health-system"
-    },
-    {
-     "id": "e8",
      "reviewed": true,
      "type": "match",
      "pairs": [
-      [
-       "uput",
-       "referral"
-      ],
-      [
-       "hitna",
-       "casualty"
-      ],
-      [
-       "kost",
-       "bone"
-      ],
-      [
-       "nokat",
-       "nail"
-      ],
       [
        "kičma",
        "spine"
       ],
       [
-       "pluća",
-       "lungs"
+       "rendgen",
+       "X-ray"
+      ],
+      [
+       "slomljen",
+       "broken (masculine)"
+      ],
+      [
+       "gips",
+       "plaster cast"
+      ],
+      [
+       "operacija",
+       "operation, surgery"
       ]
      ]
     }
@@ -786,8 +851,8 @@
      "answer": "pick",
      "options": [
       "Bez osiguranja se plaća sve.",
-      "Marko je u hitnoj, pao je sa bicikla!",
-      "Sestra mi je dala injekciju."
+      "Radi privatno, zato je tako skup.",
+      "Pas je pojeo kost."
      ]
     },
     {
@@ -810,8 +875,8 @@
       "She went private, so as not to wait."
      ],
      "distractors": [
-      "been",
-      "says"
+      "room",
+      "sore"
      ]
     },
     {
@@ -914,9 +979,9 @@
      "translation": "The back specialist only works on Wednesdays.",
      "answer": "pick",
      "options": [
-      "Nalazi su dobri, sve je u redu.",
-      "Diši, imaš zdrava pluća.",
-      "Specijalista za kičmu radi samo sredom."
+      "Operisali su ga juče.",
+      "Specijalista za kičmu radi samo sredom.",
+      "Sara ima plavi nokat."
      ]
     },
     {
@@ -939,8 +1004,8 @@
       "I've been waiting for a specialist for two months."
      ],
      "distractors": [
-      "an",
-      "bandage"
+      "sore",
+      "plaster"
      ]
     },
     {
@@ -1043,9 +1108,9 @@
      "translation": "How long have you been in hospital?",
      "answer": "pick",
      "options": [
-      "Koliko dugo ležiš u bolnici?",
-      "Imaš jaka pluća kao pevač!",
-      "Imate li zdravstveno osiguranje?"
+      "Bez osiguranja se plaća sve.",
+      "Imam, i osiguranje plaćam svaki mesec!",
+      "Koliko dugo ležiš u bolnici?"
      ]
     },
     {
@@ -1068,8 +1133,8 @@
       "You don't eat before an operation."
      ],
      "distractors": [
-      "if",
-      "doesn't"
+      "hurts",
+      "where"
      ]
     },
     {
@@ -1176,9 +1241,9 @@
      "translation": "The ambulance will be here in five minutes.",
      "answer": "pick",
      "options": [
-      "Specijalista za kičmu radi samo sredom.",
-      "Operisali su ga juče, dobro je.",
-      "Hitna stiže za pet minuta."
+      "Hitna stiže za pet minuta.",
+      "Zub mi je slomljen!",
+      "Čim se oporaviš, idemo na planinu."
      ]
     },
     {
@@ -1201,8 +1266,8 @@
       "The waiting room was full, and there was only one doctor."
      ],
      "distractors": [
-      "take",
-      "any"
+      "healthy",
+      "is"
      ]
     },
     {
@@ -1305,9 +1370,9 @@
      "translation": "The lungs are clear, says the X-ray.",
      "answer": "pick",
      "options": [
-      "Imate li zdravstveno osiguranje?",
-      "Idi privatno ako nećeš da čekaš.",
-      "Pluća su čista, kaže rendgen."
+      "Imam osiguranje.",
+      "Pluća su čista, kaže rendgen.",
+      "Oporavak traje mesec dana."
      ]
     },
     {
@@ -1330,8 +1395,8 @@
       "The doctor hasn't got a diagnosis yet, he's waiting for the results."
      ],
      "distractors": [
-      "knee",
-      "take"
+      "clear",
+      "bandage"
      ]
     },
     {
@@ -1438,9 +1503,9 @@
      "translation": "Until you recover, no work.",
      "answer": "pick",
      "options": [
+      "Imaš li zdravstveno osiguranje za put?",
       "Dok se ne oporaviš, nema posla.",
-      "Diši, imaš zdrava pluća.",
-      "Boli me kičma od te stolice."
+      "Mogu li da skinem jaknu?"
      ]
     },
     {
@@ -1463,8 +1528,8 @@
       "My bones aren't young any more!"
      ],
      "distractors": [
-      "results",
-      "back"
+      "take",
+      "test"
      ]
     },
     {
@@ -1549,9 +1614,9 @@
      "translation": "Put a bandage on your knee.",
      "answer": "pick",
      "options": [
-      "Mogu li da skinem jaknu?",
-      "Treba mi uput za specijalistu.",
-      "Stavi zavoj na koleno."
+      "Zdravstveno osiguranje je skupo.",
+      "Stavi zavoj na koleno.",
+      "Oporavak traje mesec dana."
      ]
     },
     {
@@ -1570,9 +1635,9 @@
      "translation": "On the cast it says: \"I love you. Una.\"",
      "answer": "pick",
      "options": [
-      "Gde te boli kad ležiš?",
+      "Oporavak ide polako, ali dobro.",
       "Na gipsu piše: \"Volim te. Una.\"",
-      "Sara ima plavi nokat."
+      "Imam, i osiguranje plaćam svaki mesec!"
      ]
     },
     {
@@ -1591,9 +1656,9 @@
      "translation": "The X-ray will be ready in five minutes.",
      "answer": "pick",
      "options": [
-      "Imaš li zdravstveno osiguranje za put?",
-      "Dijagnoza: umoran, treba mu more!",
-      "Rendgen je gotov za pet minuta."
+      "Rendgen je gotov za pet minuta.",
+      "Gde te boli kad ležiš?",
+      "Ta injekcija ne boli."
      ]
     },
     {
@@ -1612,9 +1677,9 @@
      "translation": "Where does it hurt when you're lying down?",
      "answer": "pick",
      "options": [
+      "Stavi zavoj na koleno.",
       "Gde te boli kad ležiš?",
-      "Boli me kičma od te stolice.",
-      "Zovi hitnu!"
+      "Zovi hitnu, brzo!"
      ]
     },
     {
@@ -1633,9 +1698,9 @@
      "translation": "The recovery's going slowly but well.",
      "answer": "pick",
      "options": [
-      "Ležiš ceo dan!",
-      "Sara ima plavi nokat.",
-      "Oporavak ide polako, ali dobro."
+      "Zub mi je slomljen!",
+      "Oporavak ide polako, ali dobro.",
+      "Koliko dugo ležiš u bolnici?"
      ]
     },
     {
@@ -1646,9 +1711,9 @@
      "translation": "Bring your passport, you don't need your health card.",
      "answer": "pick",
      "options": [
-      "Gde te boli kad ležiš?",
-      "Ponesi pasoš, zdravstvena knjižica ti ne treba.",
-      "Otišla je privatno, da ne čeka."
+      "Gips je težak, a leto je!",
+      "Operacija traje dva sata.",
+      "Ponesi pasoš, zdravstvena knjižica ti ne treba."
      ]
     }
    ]
@@ -1683,9 +1748,9 @@
      "translation": "Health insurance is expensive.",
      "answer": "pick",
      "options": [
-      "Operisali su ga juče.",
-      "Treba mi uput.",
-      "Zdravstveno osiguranje je skupo."
+      "Bez uputa ne možete kod specijaliste.",
+      "Zdravstveno osiguranje je skupo.",
+      "Operisali su ga juče."
      ]
     },
     {
@@ -1704,9 +1769,9 @@
      "translation": "May I take my jacket off?",
      "answer": "pick",
      "options": [
-      "Sestra mi je dala injekciju.",
-      "Mogu li da skinem jaknu?",
-      "Treba mi uput za specijalistu."
+      "Idi privatno ako nećeš da čekaš.",
+      "Oporavak traje mesec dana.",
+      "Mogu li da skinem jaknu?"
      ]
     },
     {
@@ -1758,7 +1823,7 @@
       "The clinic is open until eight."
      ],
      "distractors": [
-      "cast's",
+      "and",
       "singer"
      ]
     },
@@ -1785,8 +1850,8 @@
       "I'm seeing an orthopaedist about my knee."
      ],
      "distractors": [
-      "bring",
-      "you're"
+      "coffees",
+      "x-ray"
      ]
     },
     {
@@ -1895,8 +1960,8 @@
       "The anaesthetic has worn off."
      ],
      "distractors": [
-      "waited",
-      "any"
+      "chair's",
+      "nurse"
      ]
     },
     {
@@ -1922,8 +1987,8 @@
       "I'm afraid of syringes."
      ],
      "distractors": [
-      "you",
-      "new"
+      "is",
+      "see"
      ]
     },
     {
@@ -1949,8 +2014,8 @@
       "Where's the wheelchair?"
      ],
      "distractors": [
-      "see",
-      "tooth's"
+      "marko's",
+      "cast's"
      ]
     },
     {
@@ -1984,7 +2049,7 @@
       "Dobio je infuziju."
      ],
      "distractors": [
-      "gleda",
+      "gledaš",
       "epidemija"
      ]
     },
@@ -2081,8 +2146,8 @@
       "It's not a fracture, luckily."
      ],
      "distractors": [
-      "granny's",
-      "x-ray"
+      "lying",
+      "privately"
      ]
     },
     {
@@ -2108,8 +2173,8 @@
       "I sprained my ankle."
      ],
      "distractors": [
-      "cast's",
-      "granny's"
+      "hurt",
+      "all"
      ]
     },
     {
@@ -2135,8 +2200,8 @@
       "The wound is small."
      ],
      "distractors": [
-      "be",
-      "to"
+      "quick",
+      "casualty"
      ]
     },
     {
@@ -2263,8 +2328,8 @@
       "The wound will heal quickly."
      ],
      "distractors": [
-      "takes",
-      "an"
+      "wet",
+      "got"
      ]
     },
     {
@@ -2290,8 +2355,8 @@
       "Is it contagious?"
      ],
      "distractors": [
-      "singer",
-      "rain"
+      "dog",
+      "bones"
      ]
     },
     {
@@ -2317,8 +2382,8 @@
       "There's always some epidemic in winter."
      ],
      "distractors": [
-      "tired",
-      "has"
+      "only",
+      "why"
      ]
     },
     {
@@ -2414,8 +2479,8 @@
       "My uncle had a heart attack."
      ],
      "distractors": [
-      "got",
-      "you've"
+      "when",
+      "ready"
      ]
     },
     {
@@ -2441,8 +2506,8 @@
       "Grandma has diabetes."
      ],
      "distractors": [
-      "home",
-      "we"
+      "how",
+      "does"
      ]
     },
     {
@@ -2543,7 +2608,7 @@
       "Which doctor is treating you?"
      ],
      "distractors": [
-      "hours",
+      "marko's",
       "day"
      ]
     },
@@ -2570,8 +2635,8 @@
       "That can be cured."
      ],
      "distractors": [
-      "my",
-      "bike"
+      "eat",
+      "like"
      ]
     },
     {
@@ -2668,7 +2733,7 @@
       "How's the pregnancy going?"
      ],
      "distractors": [
-      "mountains",
+      "lungs",
       "it"
      ]
     },
@@ -2695,8 +2760,8 @@
       "She gave birth this morning!"
      ],
      "distractors": [
-      "given",
-      "lying"
+      "lying",
+      "marko's"
      ]
     },
     {
@@ -2842,8 +2907,8 @@
      "translation": "My toenail hurts.",
      "answer": "pick",
      "options": [
-      "Čim se oporaviš, idemo na planinu.",
-      "Bez uputa ne možete kod specijaliste.",
+      "Treba mi uput za specijalistu.",
+      "Čekaonica je bila puna, a lekar jedan.",
       "Boli me nokat na nozi."
      ]
     },
@@ -2864,8 +2929,8 @@
      "answer": "pick",
      "options": [
       "Babina kičma ne voli kišu.",
-      "Oporavak traje mesec dana.",
-      "Imate li zdravstveno osiguranje?"
+      "Imam, i osiguranje plaćam svaki mesec!",
+      "Operisali su ga juče."
      ]
     },
     {
@@ -2884,8 +2949,8 @@
      "translation": "Breathe, you have healthy lungs.",
      "answer": "pick",
      "options": [
-      "Čekaj da skinem cipele.",
-      "Čekam specijalistu već dva meseca.",
+      "Da li moje osiguranje plaća zubara?",
+      "Koliko dugo ležiš u bolnici?",
       "Diši, imaš zdrava pluća."
      ]
     },
@@ -2906,8 +2971,8 @@
      "answer": "pick",
      "options": [
       "Pred operaciju se ne jede.",
-      "Ponesi pasoš, zdravstvena knjižica ti ne treba.",
-      "Pas je pojeo kost."
+      "Pas je pojeo kost.",
+      "Ruka mi je u gipsu."
      ]
     },
     {

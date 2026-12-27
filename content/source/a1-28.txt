@@ -80,6 +80,15 @@ tara: Šta radiš u slobodno vreme? = What do you do in your free time?
 you: Volim sport. Igram fudbal subotom. = I like sport. I play football on Saturdays.
 tara: I ja! A košarka? = Me too! And basketball?
 you: Ne igram košarku. Ali plivam često. = I don't play basketball. But I swim often.
+
+qe: When does Alberto play football? -> On Saturdays | Every day | Never
+say tara: Šta radiš u slobodno vreme? = What do you do in your free time? -> Igram fudbal i plivam. | Slobodno vreme. | Igraš fudbal.
+s pick: Volim sport. Igram fudbal subotom. = I like sport. I play football on Saturdays.
+s tiles-en: Ne igram košarku. Ali plivam često. = I don't play basketball. But I swim often.
+match: sport = sport; fudbal = football; često = often; tenis = tennis; u slobodno vreme = in your free time
+
+## more Do you go out?
+talk: Do you go out?
 tara: Ja nikad ne plivam. Ponekad trčim. = I never swim. Sometimes I run.
 you: A ti? Izlaziš li? = And you? Do you go out?
 tara: Obično izlazim petkom. A ti? = I usually go out on Fridays. And you?
@@ -87,12 +96,11 @@ you: Una i ja retko izlazimo. Volim da šetam sa Unom. = Una and I rarely go out
 tara: I putujete, je l' tako? = And you travel, right?
 you: Tačno, putujemo često. = Right, we travel often.
 
-qe: When does Alberto play football? -> On Saturdays | Every day | Never
 qe: What does Tara never do? -> Swim | Run | Go out
-say tara: Šta radiš u slobodno vreme? = What do you do in your free time? -> Igram fudbal i plivam. | Slobodno vreme. | Igraš fudbal.
 say tara: Izlaziš li često? = Do you go out often? -> Ne, retko izlazim. | Ne, nikad izlazim. | Ja sam Unin dečko.
 q: “I never swim”: -> Nikad ne plivam. | Nikad plivam. | Ne nikad plivam.
-match: sport = sport; fudbal = football; tenis = tennis; često = often; nikad = never
+s pick: Ja nikad ne plivam. Ponekad trčim. = I never swim. Sometimes I run.
+match: nikad = never; ponekad = sometimes; trčim = I run; izlaziš = you go out; obično = usually
 
 ## lesson Sports [parts]
 s tiles: Igram fudbal subotom. = I play football on Saturdays.

@@ -104,6 +104,16 @@ you: Kajganu, molim. I dve kafe. = Scrambled eggs, please. And two coffees.
 marko: Đe si, bre! Ajmo vamo, ima mesta! = Hey there, man! Over here, there's room!
 you: Ček, ček. Šta si rekao? = Wait, wait. What did you say?
 marko: Kažem: oćeš vamo? = I'm saying: do you want to come over here?
+
+qe: Why does Alberto ask the waiter to slow down? -> It's noisy | He doesn't like him | He's on the phone
+qe: What does Alberto order? -> Scrambled eggs and coffee | Pancakes and a cold juice | Only a glass of water
+fill: Ajde, dođi ___! = Come on, come here! -> vamo | tu ne | neš
+grammar: fast-map
+s pick: Đe si, bre! Ajmo vamo, ima mesta! = Hey there, man! Over here, there's room!
+match: oćeš = do you want?; ajmo = let's go!; vamo = here; il = or; kajganu = scrambled eggs (object)
+
+## more Swallowing syllables
+talk: Swallowing syllables
 una: Marko, gutaš slogove! Pričaj razgovetno. = Marko, you're swallowing syllables! Speak clearly.
 marko: Štaš, tako se priča. = What can you do, that's how people talk.
 you: Ne, ne, odlično je! Brže! = No, no, it's great! Faster!
@@ -111,14 +121,11 @@ marko: Jel'? Dobro: moš da mi daš so? = Really? OK: can you give me the salt?
 you: Moš da kažeš "molim te"? = Can you say "please"?
 una: Eto, naučio je! = There, he's learned!
 
-qe: Why does Alberto ask the waiter to slow down? -> It's noisy | He doesn't like him | He's on the phone
 qe: What does Una tell Marko? -> He swallows syllables | He's always late | He eats much too fast
-qe: What does Alberto order? -> Scrambled eggs and coffee | Pancakes and a cold juice | Only a glass of water
 say konobar: Oćete još nešto? = Would you like anything else? -> Ne, hvala, to je sve. | Neš, hvala, to je sve. | Pa, ono, kao, nije loš.
 say marko: Štaš da piješ? = What do you want to drink? -> Pivo, kao i ti. | Pivo, štaš. | Od mog ćaleta.
-fill: Ajde, dođi ___! = Come on, come here! -> vamo | tu ne | neš
-grammar: fast-map
-match: štaš = what do you want?; neš = you won't; oćeš = do you want?; moš = you can; ajmo = let's go!; vamo = here
+s pick: Marko, gutaš slogove! Pričaj razgovetno. = Marko, you're swallowing syllables! Speak clearly.
+match: štaš = what do you want?; moš = you can; neš = you won't; gutaš = you swallow; slogove = syllables (object)
 
 ## lesson Dropped sounds [parts]
 s pick: Oćeš kafu? = Do you want some coffee?
@@ -167,6 +174,7 @@ say sluzbenica: Peron tri, za pet minuta. = Platform three, in five minutes. -> 
 s listen: Zvučnik ne radi, ništa se ne čuje. = The loudspeaker isn't working, you can't hear a thing.
 s type-en: Sporije, molim te. = More slowly, please / Slower, please / Slow down, please
 match: sporije = more slowly; brže = faster; razgovetno = clearly; šapuće = whispers; peron = platform; kolosek = track
+s tiles: Možeš li da ponoviš pitanje? = Can you repeat the question?
 
 ## lesson Phone at full speed [parts]
 s pick: Đe si, šta radiš? = Hey, what are you up to?

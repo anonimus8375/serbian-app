@@ -97,18 +97,26 @@ lidija: Gde živiš, Alberto? = Where do you live, Alberto?
 you: Živim u Beogradu, u centru. = I live in Belgrade, in the centre.
 lidija: U stanu? = In a flat?
 you: Da, stan je mali, ali je u centru. = Yes, the flat is small, but it's in the centre.
+
+qe: Where does Alberto live? -> In a flat in the centre | In a village near Belgrade | In a house with his brother
+say lidija: Gde živiš? = Where do you live? -> Živim u Beogradu. | Iz Italije sam. | Zovem se Alberto.
+s pick: Gde živiš, Alberto? = Where do you live, Alberto?
+s tiles-en: Živim u Beogradu, u centru. = I live in Belgrade, in the centre.
+match: gde = where; stan = flat; gde živiš = where do you live?; živim = I live; u Beogradu = in Belgrade
+
+## more Una's parents' house
+talk: Una's parents' house
 una: Mama, mi živimo zajedno! = Mum, we live together!
 lidija: Znam, znam. A gde je stan? = I know, I know. And where's the flat?
 you: Tu, blizu. Nije daleko. = Here, close by. It's not far.
 lidija: Mi živimo u kući, daleko. = We live in a house, far away.
 una: Kuća je velika, ali je daleko. = The house is big, but it's far.
 
-qe: Where does Alberto live? -> In a flat in the centre | In a village near Belgrade | In a house with his brother
 qe: Where do Una's parents live? -> In a big house, far away | In a small flat in the centre | In Italy, by the sea
-say lidija: Gde živiš? = Where do you live? -> Živim u Beogradu. | Iz Italije sam. | Zovem se Alberto.
 say lidija: Da li je stan daleko? = Is the flat far? -> Nije, blizu je. | Jeste, blizu je. | Mali je.
 q: “We live together” is: -> Mi živimo zajedno. | Oni žive zajedno. | Mi smo zajedno.
-match: gde = where; stan = flat; kuća = house; blizu = near; daleko = far
+s pick: Tu, blizu. Nije daleko. = Here, close by. It's not far.
+match: kuća = house; blizu = near; daleko = far; mama = mum, mom; zajedno = together
 
 ## lesson I live in… [parts]
 s tiles: Živim u Beogradu. = I live in Belgrade.

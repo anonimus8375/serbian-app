@@ -124,6 +124,16 @@ nenad: Pravili smo i sneška belića. Da bar opet padne sneg! = We made a snowma
 lidija: Una je bila mirna, a Tara nevaljala. = Una was calm, and Tara was naughty.
 tara: Ja?! Ona je sakrila moj sladoled! = Me?! She hid my ice cream!
 una: A ti si bacila moju lutku sa terase! = And you threw my doll off the terrace!
+
+qe: Who was the naughty one, according to Lidija? -> Tara | Una | Alberto
+qe: What did Tara do to Una's doll? -> She threw it off the terrace | She hid it | She lost it at the playground
+say marko: Nisam mogao da dođem na žurku. = I couldn't come to the party. -> Šteta što nisi došao! | Šteta da nisam došao! | Biće da je Vesna.
+fill: Šteta ___ nisi došao. = It's a pity you didn't come. -> što | da | ako
+grammar: pity-that
+match: sanke = sledge; lutka = doll; igralište = playground; album = album; nevaljala = naughty (feminine)
+
+## more If only…
+talk: If only…
 you: Kao mali, igrao sam žmurke do mraka. = When I was little, I played hide-and-seek till dark.
 una: Da bar imamo vremeplov, da te vidim! = If only we had a time machine, so I could see you!
 lidija: Kako je sve to proletelo… = How it's all flown by…
@@ -131,14 +141,11 @@ nenad: Vreme prolazi, ali nema veze. Imamo uspomene. = Time goes by, but never m
 una: Tata, plačeš li ti? = Dad, are you crying?
 nenad: Kamo sreće! To je od luka. = I wish! It's the onions.
 
-qe: Who was the naughty one, according to Lidija? -> Tara | Una | Alberto
-qe: What did Tara do to Una's doll? -> She threw it off the terrace | She hid it | She lost it at the playground
 qe: What does Una wish they had? -> A time machine | More snow | A new album
 say lidija: Jesi li na odmoru? = Are you on holiday? -> Kamo sreće! Radim do petka. | Kamo sreće! Radiš do petka. | Biće da je Vesna.
-say marko: Nisam mogao da dođem na žurku. = I couldn't come to the party. -> Šteta što nisi došao! | Šteta da nisam došao! | Biće da je Vesna.
-fill: Šteta ___ nisi došao. = It's a pity you didn't come. -> što | da | ako
-grammar: pity-that
-match: detinjstvo = childhood; sanke = sledge; lutka = doll; igralište = playground; klupa = bench; vremeplov = time machine
+s pick: Kao mali, igrao sam žmurke do mraka. = When I was little, I played hide-and-seek till dark.
+s tiles-en: Vreme prolazi, ali nema veze. Imamo uspomene. = Time goes by, but never mind. We've got the memories.
+match: vremeplov = time machine; detinjstvo = childhood; klupa = bench; žmurke = hide-and-seek; proletelo = flew by (neuter)
 
 ## lesson If only [parts]
 s tiles: Da bar imam više vremena! = If only I had more time!
@@ -199,6 +206,7 @@ say nenad: Kakvo je bilo tvoje detinjstvo? = What was your childhood like? -> Le
 s listen: Najbolji sladoled je bio kod škole. = The best ice cream was near the school.
 s type-en: To su lepe uspomene. = Those are lovely memories / Those are nice memories / Those are beautiful memories
 match: detinjstvo = childhood; igralištu = playground (location); žmurke = hide-and-seek; sankama = sledge (location); sneška belića = snowman (object)
+s tiles: Tad sam živeo u Italiji. = Back then I lived in Italy.
 
 ## lesson Letting go [parts]
 s tiles: Pusti prošlost, živi sad. = Let go of the past, live now.

@@ -89,6 +89,16 @@ una: Vidi, slika! = Look, a photo!
 you: Ko je to? = Who is that?
 una: To je Marko, a ovo je Ana. = That's Marko, and this is Ana.
 you: A ko je ovo dete? = And who is this child?
+
+q: How do you ask “Who is that?” -> Ko je to? | Šta je to? | Kako se zoveš?
+say una: Vidi, slika! = Look, a photo! -> Ko je to? | Hvala lepo. | Laku noć.
+say una: To je Marko. = That's Marko. -> A ko je ovo? | A šta je ovo? | Nije.
+do: Point to the next person and ask who it is.
+s pick: A ko je ovo dete? = And who is this child?
+match: ko = who; slika = photo; dete = child; vidi = look! (informal); ko je to = who is that?
+
+## more More photos
+talk: More photos
 una: To je Tara. = That's Tara.
 you: A šta je ovo? = And what's this?
 una: To je moj telefon! = That's my phone!
@@ -96,12 +106,10 @@ you: Da li je ovo tvoja slika? = Is this your photo?
 una: Jeste! = Yes, it is!
 
 qe: Who is the child in the photo? -> Tara | Marko | Alberto
-q: How do you ask “Who is that?” -> Ko je to? | Šta je to? | Kako se zoveš?
-say una: Vidi, slika! = Look, a photo! -> Ko je to? | Hvala lepo. | Laku noć.
-say una: To je Marko. = That's Marko. -> A ko je ovo? | A šta je ovo? | Nije.
-do: Point to the next person and ask who it is.
 qe: “Jeste!” means: -> Yes, it is! | No, it isn't! | Look!
-match: ko = who; šta = what; slika = photo; dete = child; telefon = phone
+s pick: To je Tara. = That's Tara.
+s tiles-en: Da li je ovo tvoja slika? = Is this your photo?
+match: šta = what; telefon = phone; tvoja = your (feminine); da li je = is it…? is he/she…?; jeste = yes, it is (emphatic yes)
 
 ## lesson Who is it? [parts]
 s tiles: Ko je to? = Who is that?
@@ -175,10 +183,10 @@ match: da li je = is it…?; jeste = yes, it is; nije = no, it isn't; da = yes; 
 say ana: Zdravo! Kako si? = Hi! How are you? -> Dobro sam, hvala. A ti? | Laku noć. | Zovem se Ana.
 say marko: Kako se zoveš? = What's your name? -> Zovem se Alberto. | Jeste. | Polako.
 say nenad: Ti učiš srpski? = You're learning Serbian? -> Da, malo. | Nije. | Vidimo se.
-say vesna: Dobro jutro! = Good morning! -> Dobro jutro! | Dobro veče! | Laku noć!
+say vesna: Dobro jutro! Kako ste? = Good morning! How are you? -> Dobro jutro! Dobro, hvala. A Vi? | Dobro jutro! Dobro, hvala. A ti? | Laku noć! Dobro, hvala. A Vi?
 s listen: Ko je ovaj čovek? || Ko je taj čovek? = Who is this man?
 s pick: Vidi, to je Tara! = Look, that's Tara!
-s tiles: Izvini, ko je to? = Sorry, who is that?
+s tiles: Izvini, ko je to? || Izvinite, ko je to? = Sorry, who is that?
 s type-en: Ne znam ko je to. = I don't know who that is / I don't know who it is
 qe: You didn't hear the name. You say: -> Molim? Ponovite, molim. | Jeste, to je to. | Nije loše, hvala.
 

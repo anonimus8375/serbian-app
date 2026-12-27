@@ -97,6 +97,15 @@ you: Kakvo je vreme napolju? = What's the weather like outside?
 una: Pada kiša i hladno je. = It's raining and it's cold.
 you: Opet kiša! = Rain again!
 una: Uzmi kišobran i jaknu. = Take an umbrella and a jacket.
+
+qe: What's the weather like? -> Rainy and cold | Sunny and warm | Snowy
+say una: Kakvo je vreme? = What's the weather like? -> Pada kiša. | Kiša pada je. | Vreme je.
+say una: Uzmi kišobran! = Take an umbrella! -> Hvala, ljubavi! | Uzmi ti. | Kišobran je.
+s pick: Kakvo je vreme napolju? = What's the weather like outside?
+match: kiša = rain; kišobran = umbrella; sunce = sun; vetar = wind; kakvo je vreme = what's the weather like?
+
+## more Not like in Italy
+talk: Not like in Italy
 you: Koliko je stepeni? = How many degrees is it?
 una: Samo pet. A sutra pada sneg! = Only five. And tomorrow it's snowing!
 you: Hladno mi je već sad. U Italiji je sad toplo i sunčano. = I'm already cold. In Italy it's warm and sunny now.
@@ -104,12 +113,11 @@ una: Nije tačno! Zimi je i u Italiji hladno. = Not true! In winter it's cold in
 you: Važi, važi. Ali leti je ovde jako vruće! = OK, OK. But in summer it's really hot here!
 una: Tačno. Leti je Beograd kao rerna! = True. In summer Belgrade is like an oven!
 
-qe: What's the weather like? -> Rainy and cold | Sunny and warm | Snowy
 qe: What will the weather be tomorrow? -> Snow | Sun | Rain
-say una: Kakvo je vreme? = What's the weather like? -> Pada kiša. | Kiša pada je. | Vreme je.
-say una: Uzmi kišobran! = Take an umbrella! -> Hvala, ljubavi! | Uzmi ti. | Kišobran je.
 q: “I'm cold”: -> Hladno mi je. | Ja sam hladan. | Hladno sam.
-match: kiša = rain; sneg = snow; sunce = sun; vetar = wind; kišobran = umbrella
+s pick: Koliko je stepeni? = How many degrees is it?
+s tiles-en: Tačno. Leti je Beograd kao rerna! = True. In summer Belgrade is like an oven!
+match: stepeni = degrees; pada sneg = it's snowing; hladno mi je = I'm cold; toplo = warm; vruće = hot
 
 ## lesson Sun or rain [parts]
 s tiles: Pada kiša. = It's raining.

@@ -201,6 +201,8 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
 
   const extras: { title: string; line: number; words: ExtraWord[] }[] = [];
   const extraKeys = new Set<string>();
+  /** Later sittings of a conversation, by the lesson they follow. */
+  const more = new Map<Lesson, Lesson[]>();
 
   let card: GrammarCard | null = null;
   let story: Lesson | null = null;
@@ -210,9 +212,10 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
   const reviewed = () => meta.reviewed === 'yes';
 
   const unitWords = () => Object.keys(glossary).filter((k) => !k.includes(' '));
-  const pickDistractors = (answerWords: string[], n: number, lang: 'sr' | 'en'): string[] => {
+  /** `others`: the other right answers, whose words would make a wrong tile right. */
+  const pickDistractors = (answerWords: string[], n: number, lang: 'sr' | 'en', others: string[] = []): string[] => {
     const rng = seeded(id + answerWords.join(' ') + lang);
-    const avoid = new Set(answerWords.map(glossKey));
+    const avoid = new Set([...answerWords, ...others.flatMap(tileWords)].map(glossKey));
     const pool =
       lang === 'sr'
         ? [...unitWords(), ...ctx.earlierWords]
@@ -234,7 +237,7 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
     const rng = seeded(id + s.sr[0] + mode);
     switch (mode) {
       case 'tiles':
-        return { ...base(), type: 'tiles', direction: 'to-sr', prompt: s.en[0], accepted: s.sr, distractors: pickDistractors(tileWords(s.sr[0]), 2, 'sr') };
+        return { ...base(), type: 'tiles', direction: 'to-sr', prompt: s.en[0], accepted: s.sr, distractors: pickDistractors(tileWords(s.sr[0]), 2, 'sr', s.sr) };
       case 'tiles-en':
         return { ...base(), type: 'tiles', direction: 'to-en', prompt: s.sr[0], accepted: s.en, distractors: pickDistractors(tileWords(s.en[0]), 2, 'en') };
       case 'type':
@@ -300,6 +303,14 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
         if (!m) throw new SourceError(`line ${n}: "## lesson Title [conversation|parts|your-turn]"`);
         lesson = { id: `${id}-l${lessons.length + 1}`, title: m[1], kind: m[2] as Lesson['kind'], reviewed: reviewed(), exercises: [] };
         lessons.push(lesson);
+      } else if (head.startsWith('more ')) {
+        // A long conversation goes on in a lesson of its own: l1, then l1b, l1c. No other id changes.
+        section = 'lesson';
+        const first = lessons.at(-1);
+        if (first?.kind !== 'conversation') throw new SourceError(`line ${n}: "## more" follows a conversation lesson`);
+        const later = more.get(first) ?? [];
+        lesson = { ...first, id: `${first.id}${'bcd'[later.length]}`, title: head.slice(5).trim(), exercises: [] };
+        more.set(first, [...later, lesson]);
       } else {
         throw new SourceError(`line ${n}: unknown section "${head}"`);
       }
@@ -516,6 +527,8 @@ export function compileUnit(source: string, ctx: CompileContext): Compiled {
     words.forEach((w, i) => add(sentenceExercise(w.sentence, i % 2 ? 'tiles' : 'listen', pool)));
     lessons.splice(lessons.length - 1, 0, extra);
   }
+  // Last, so that they take no number from the others.
+  for (const [first, later] of more) lessons.splice(lessons.indexOf(first) + 1, 0, ...later);
 
   const unit: Unit = {
     id: id as Unit['id'],

@@ -88,18 +88,26 @@ you: Na stolu. = On the table.
 una: Nije na stolu! = It's not on the table!
 you: Onda na krevetu? = On the bed then?
 una: Evo ga! Upali svetlo, molim te. = Here it is! Turn on the light, please.
+
+qe: Where is the remote in the end? -> On the bed | On the table | In the fridge
+say una: Gde je daljinski? = Where's the remote? -> Na stolu. | Na sto. | Sto je.
+q: “Turn off the TV”: -> Ugasi televizor. | Upali televizor. | Otvori televizor.
+s pick: Evo ga! Upali svetlo, molim te. = Here it is! Turn on the light, please.
+match: krevet = bed; daljinski = remote control; na krevetu = on the bed; evo ga = here it is; svetlo = light
+
+## more Who's doing the dishes?
+talk: Who's doing the dishes?
 you: Važi. A ti zatvori prozor, hladno je. = OK. And you close the window, it's cold.
 una: Ko pere sudove večeras? = Who's doing the dishes tonight?
 you: Ja ću! A ti kuvaš sutra. = I will! And you're cooking tomorrow.
 una: Dogovoreno. Gde su ključevi? = Deal. Where are the keys?
 you: U ormaru, kao uvek. = In the wardrobe, as always.
 
-qe: Where is the remote in the end? -> On the bed | On the table | In the fridge
 qe: Who's doing the dishes tonight? -> Alberto | Una | Nobody
-say una: Gde je daljinski? = Where's the remote? -> Na stolu. | Na sto. | Sto je.
 say una: Ko pere sudove? = Who's doing the dishes? -> Ja ću! | Ja pere. | Pere ja.
-q: “Turn off the TV”: -> Ugasi televizor. | Upali televizor. | Otvori televizor.
-match: sto = table; krevet = bed; prozor = window; vrata = door; ključ = key
+s pick: Važi. A ti zatvori prozor, hladno je. = OK. And you close the window, it's cold.
+s tiles-en: Ko pere sudove večeras? = Who's doing the dishes tonight?
+match: prozor = window; ključ = key; sto = table; vrata = door; zatvori = close!
 
 ## lesson Furniture [parts]
 s tiles: Daljinski je na stolu. = The remote is on the table.
@@ -113,6 +121,7 @@ s tiles-en: Krevet je veliki? Ne, mali je. = Is the bed big? No, it's small.
 s listen: Ormar je mali. = The wardrobe is small.
 s type-en: Knjiga je na krevetu. = The book is on the bed
 match: stolica = chair; krevet = bed; ormar = wardrobe; na stolu = on the table; na krevetu = on the bed
+s tiles: Gde je ormar? = Where is the wardrobe?
 
 ## lesson The kitchen [parts]
 s tiles: Mleko je u frižideru. = The milk is in the fridge.

@@ -294,7 +294,103 @@
        "speaker": "you",
        "text": "Moji roditelji su u Italiji.",
        "translation": "My parents are in Italy."
-      },
+      }
+     ],
+     "instruction": "Una's grandmother Duda wants to know everything"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "Where are Alberto's parents?",
+     "optionsLang": "en",
+     "options": [
+      "In Italy",
+      "In Belgrade",
+      "In the village"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "duda",
+     "line": "Ti si Unin dečko?",
+     "translation": "Are you Una's boyfriend?",
+     "options": [
+      "Da, ja sam njen dečko.",
+      "Da, ja sam njegov dečko.",
+      "Da, ja sam njena devojka."
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "choice",
+     "question": "“Our flat”:",
+     "optionsLang": "sr",
+     "options": [
+      "njihov stan",
+      "vaš stan",
+      "naš stan"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "A gde je vaš stan?",
+     "translation": "And where is your flat?",
+     "answer": "pick",
+     "options": [
+      "A gde je vaš stan?",
+      "Vi ste lep par!",
+      "Ljubav je lepa."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "njen",
+       "her"
+      ],
+      [
+       "naš",
+       "our"
+      ],
+      [
+       "vaš",
+       "your (polite)"
+      ],
+      [
+       "njegov",
+       "his"
+      ],
+      [
+       "njihov",
+       "their"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-15-l1b",
+   "title": "A lovely couple",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "duda",
        "text": "Vi ste lep par!",
@@ -326,23 +422,10 @@
        "translation": "I love you too!"
       }
      ],
-     "instruction": "Una's grandmother Duda wants to know everything"
+     "instruction": "A lovely couple"
     },
     {
      "id": "e2",
-     "reviewed": true,
-     "type": "choice",
-     "question": "Where are Alberto's parents?",
-     "optionsLang": "en",
-     "options": [
-      "In Italy",
-      "In Belgrade",
-      "In the village"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "What does grandma say about Una and Alberto?",
@@ -355,21 +438,7 @@
      "correct": 0
     },
     {
-     "id": "e4",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "duda",
-     "line": "Ti si Unin dečko?",
-     "translation": "Are you Una's boyfriend?",
-     "options": [
-      "Da, ja sam njen dečko.",
-      "Da, ja sam njegov dečko.",
-      "Da, ja sam njena devojka."
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e5",
+     "id": "e3",
      "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
@@ -383,42 +452,56 @@
      "correct": 0
     },
     {
-     "id": "e6",
+     "id": "e4",
      "reviewed": true,
-     "type": "choice",
-     "question": "“Our flat”:",
-     "optionsLang": "sr",
+     "type": "listen",
+     "text": "Vi ste lep par!",
+     "translation": "You're a lovely couple!",
+     "answer": "pick",
      "options": [
-      "njihov stan",
-      "vaš stan",
-      "naš stan"
-     ],
-     "correct": 2
+      "Una živi u Srbiji.",
+      "Vi ste lep par!",
+      "Ljubav je lepa."
+     ]
     },
     {
-     "id": "e7",
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Da, već dugo. Volim je!",
+     "accepted": [
+      "Yes, for a long time now. I love her!"
+     ],
+     "distractors": [
+      "live",
+      "our"
+     ]
+    },
+    {
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
       [
-       "njegov",
-       "his"
+       "lep",
+       "beautiful, nice (masculine)"
       ],
       [
-       "njen",
-       "her"
+       "par",
+       "couple"
       ],
       [
-       "naš",
-       "our"
+       "dugo",
+       "(for) a long time"
       ],
       [
-       "vaš",
-       "your (polite)"
+       "već",
+       "already"
       ],
       [
-       "njihov",
-       "their"
+       "volim je",
+       "I love her"
       ]
      ]
     }
@@ -440,8 +523,8 @@
       "Ovo je moja porodica."
      ],
      "distractors": [
-      "stariji",
-      "govoriš"
+      "rade",
+      "zašto"
      ],
      "grammar": "possessives"
     },
@@ -461,9 +544,9 @@
      "translation": "Your parents are great!",
      "answer": "pick",
      "options": [
-      "Volim te.",
-      "Zajedno smo dugo.",
-      "Tvoji roditelji su super!"
+      "Moji roditelji ne žive u Srbiji.",
+      "Tvoji roditelji su super!",
+      "Njihov pas je star."
      ]
     },
     {
@@ -516,8 +599,8 @@
       "Your brother is young."
      ],
      "distractors": [
-      "time",
-      "una"
+      "his",
+      "darling"
      ]
     },
     {
@@ -575,8 +658,8 @@
       "Njena sestra je Tara."
      ],
      "distractors": [
-      "petnaest",
-      "njeni"
+      "grad",
+      "imaš"
      ],
      "grammar": "possessives"
     },
@@ -627,8 +710,8 @@
      "answer": "pick",
      "options": [
       "Njena mama je Lidija.",
-      "Njegovo ime je Luka.",
-      "Njeno dete je ovde?"
+      "Vaša ćerka je lepa.",
+      "Njeno ime je Una."
      ]
     },
     {
@@ -651,8 +734,8 @@
       "Her parents are here."
      ],
      "distractors": [
-      "together",
-      "darling"
+      "is",
+      "husband"
      ]
     },
     {
@@ -718,8 +801,8 @@
       "Naš stan je u centru."
      ],
      "distractors": [
-      "čovek",
-      "zauzeta"
+      "čekaš",
+      "telefon"
      ],
      "grammar": "possessives"
     },
@@ -739,9 +822,9 @@
      "translation": "Their dog is old.",
      "answer": "pick",
      "options": [
-      "Njegov muž? Ne, njen muž!",
-      "Laku noć, ljubavi!",
-      "Njihov pas je star."
+      "Vaša ćerka je lepa.",
+      "Njihov pas je star.",
+      "Njegova sestra živi u Italiji."
      ]
     },
     {
@@ -779,8 +862,8 @@
       "Their daughter is a student."
      ],
      "distractors": [
-      "belgrade",
-      "great"
+      "serbia",
+      "good"
      ]
     },
     {
@@ -892,8 +975,8 @@
       "Njihov sin i njihova ćerka."
      ],
      "distractors": [
-      "devedeset",
-      "par"
+      "nije",
+      "sedamdeset"
      ]
     },
     {
@@ -912,9 +995,9 @@
      "translation": "Her husband is Nenad.",
      "answer": "pick",
      "options": [
-      "Naša porodica je u Italiji i u Srbiji.",
+      "Lidijin muž je Nenad.",
       "Njen muž je Nenad.",
-      "Moja ljubav je u Beogradu."
+      "Zajedno smo dugo."
      ]
     },
     {
@@ -937,8 +1020,8 @@
       "This is a beautiful city."
      ],
      "distractors": [
-      "the",
-      "in"
+      "centre",
+      "you"
      ]
     },
     {
@@ -996,8 +1079,8 @@
       "Una je moja devojka."
      ],
      "distractors": [
-      "dečko",
-      "tamo"
+      "psa",
+      "stan"
      ]
     },
     {
@@ -1016,9 +1099,9 @@
      "translation": "You're a lovely couple!",
      "answer": "pick",
      "options": [
+      "Una živi u Srbiji.",
       "Vi ste lep par!",
-      "Vaš muž je ovde?",
-      "Volim je."
+      "Ljubav je lepa."
      ]
     },
     {
@@ -1055,8 +1138,8 @@
       "Una and I have been together for a long time."
      ],
      "distractors": [
-      "belgrade",
-      "nenad"
+      "marko",
+      "yes"
      ]
     },
     {
@@ -1119,8 +1202,8 @@
       "Volim te."
      ],
      "distractors": [
-      "roditelji",
-      "dvadeset"
+      "spavam",
+      "puno"
      ],
      "grammar": "volim-te"
     },
@@ -1140,9 +1223,9 @@
      "translation": "I love her.",
      "answer": "pick",
      "options": [
-      "Volim je.",
+      "Njeno ime je Una.",
       "Mi smo par.",
-      "Naša porodica je u Italiji i u Srbiji."
+      "Volim je."
      ]
     },
     {
@@ -1180,8 +1263,8 @@
       "Do you love Una? I love her!"
      ],
      "distractors": [
-      "luka",
-      "eighty-five"
+      "a",
+      "don't"
      ]
     },
     {
@@ -1275,9 +1358,9 @@
      "translation": "Bye, darling!",
      "answer": "pick",
      "options": [
-      "Vaša ćerka je lepa.",
+      "Ljubav je lepa.",
       "Ćao, ljubavi!",
-      "Volim naš stan."
+      "Njen muž je Nenad."
      ]
     },
     {
@@ -1298,8 +1381,8 @@
       "Moji roditelji ne žive u Srbiji."
      ],
      "distractors": [
-      "nisam",
-      "kako"
+      "ništa",
+      "Italije"
      ]
     },
     {
@@ -1322,8 +1405,8 @@
      "answer": "pick",
      "options": [
       "Njegovo dete i naše dete.",
-      "Njeni roditelji su ovde.",
-      "Njeno dete je ovde?"
+      "Njihov stan je mali, a naš je veliki.",
+      "Gde je tvoja kuća?"
      ]
     }
    ]
@@ -1469,8 +1552,8 @@
       "Naša porodica je u Italiji i u Srbiji."
      ],
      "distractors": [
-      "lepo",
-      "njegov"
+      "star",
+      "puno"
      ]
     },
     {
@@ -1499,9 +1582,9 @@
      "translation": "His husband? No, her husband!",
      "answer": "pick",
      "options": [
-      "Njegov muž? Ne, njen muž!",
-      "Ana i Marko su lep par.",
-      "Volim Beograd."
+      "Ana i njen dečko.",
+      "Njeno ime je Una.",
+      "Njegov muž? Ne, njen muž!"
      ]
     },
     {
@@ -1520,9 +1603,9 @@
      "translation": "His name is Luka.",
      "answer": "pick",
      "options": [
+      "Naša mačka je mala.",
       "Njegovo ime je Luka.",
-      "Lidijin muž je Nenad.",
-      "Ovo je moja porodica."
+      "A gde je vaš stan?"
      ]
     },
     {
@@ -1535,8 +1618,8 @@
       "Njeno ime je Una."
      ],
      "distractors": [
-      "brzo",
-      "firma"
+      "danas",
+      "godina"
      ]
     }
    ]

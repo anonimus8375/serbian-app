@@ -310,6 +310,14 @@
      "type": "match",
      "pairs": [
       [
+       "odmah",
+       "right away"
+      ],
+      [
+       "nema veze",
+       "never mind"
+      ],
+      [
        "poruka",
        "message"
       ],
@@ -318,16 +326,8 @@
        "call"
       ],
       [
-       "mobilni",
-       "mobile phone"
-      ],
-      [
-       "odmah",
-       "right away"
-      ],
-      [
-       "nema veze",
-       "never mind"
+       "vidimo se tamo",
+       "see you there"
       ]
      ]
     }
@@ -350,7 +350,7 @@
      ],
      "distractors": [
       "plan",
-      "trideset"
+      "dvadeset"
      ],
      "grammar": "texting"
     },
@@ -370,9 +370,9 @@
      "translation": "Hi! What's up?",
      "answer": "pick",
      "options": [
-      "Una stiže odmah.",
+      "Kod tebe je sve u redu?",
       "Ćao! Šta ima?",
-      "Poziv iz Italije!"
+      "Jao, izvini!"
      ]
     },
     {
@@ -473,7 +473,7 @@
       "Gde si?"
      ],
      "distractors": [
-      "blizu",
+      "centar",
       "vam"
      ],
      "grammar": "texting"
@@ -494,9 +494,9 @@
      "translation": "I'm here, in the café.",
      "answer": "pick",
      "options": [
+      "Tu sam, u kafiću.",
       "Gde si, Una?",
-      "Jao, izvini, kasnim!",
-      "Tu sam, u kafiću."
+      "Ana stiže u šest."
      ]
     },
     {
@@ -596,7 +596,7 @@
       "Stižem!"
      ],
      "distractors": [
-      "stranci",
+      "Italije",
       "piletinu"
      ],
      "grammar": "texting"
@@ -618,8 +618,8 @@
      "answer": "pick",
      "options": [
       "Stižeš li?",
-      "Stižem za deset minuta.",
-      "Super, a ti?"
+      "Jao, izvini, kasnim!",
+      "Gde ste?"
      ]
     },
     {
@@ -720,8 +720,8 @@
       "Kasnim deset minuta."
      ],
      "distractors": [
-      "znaš",
-      "razumem"
+      "znam",
+      "možda"
      ],
      "grammar": "texting"
     },
@@ -741,9 +741,9 @@
      "translation": "Never mind.",
      "answer": "pick",
      "options": [
-      "Zovem te kasnije.",
-      "Super, a ti?",
-      "Nema veze."
+      "Zovi me kad možeš.",
+      "Nema veze.",
+      "Super, a ti?"
      ]
     },
     {
@@ -844,7 +844,7 @@
       "Zovi me."
      ],
      "distractors": [
-      "novi",
+      "težak",
       "izlaziš"
      ],
      "grammar": "zovi"
@@ -865,9 +865,9 @@
      "translation": "Call me when you can.",
      "answer": "pick",
      "options": [
-      "Kad stižeš?",
-      "Poziv za tebe!",
-      "Zovi me kad možeš."
+      "Zovi me kad možeš.",
+      "Stižem odmah!",
+      "Kada stiže Marko?"
      ]
     },
     {
@@ -974,7 +974,7 @@
      ],
      "distractors": [
       "hiljada",
-      "ovu"
+      "vas"
      ]
     },
     {
@@ -993,9 +993,9 @@
      "translation": "Great, see you!",
      "answer": "pick",
      "options": [
+      "Šta ima?",
       "Super, vidimo se!",
-      "Stižemo!",
-      "Jao, izvini, kasnim!"
+      "Kod tebe je sve u redu?"
      ]
     },
     {
@@ -1090,6 +1090,14 @@
        "number"
       ]
      ]
+    },
+    {
+     "id": "e11",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Moj mobilni je tu.",
+     "translation": "My mobile is here.",
+     "answer": "type"
     }
    ]
   },
@@ -1129,9 +1137,9 @@
      "translation": "Una is in the café.",
      "answer": "pick",
      "options": [
-      "Nemam tvoj broj.",
-      "Una je u kafiću.",
-      "Jao, izvini!"
+      "Vidimo se u kafiću.",
+      "Gde si sad?",
+      "Una je u kafiću."
      ]
     },
     {
@@ -1150,9 +1158,9 @@
      "translation": "A call from Italy!",
      "answer": "pick",
      "options": [
-      "Jao, izvini!",
+      "Javi mi.",
       "Poziv iz Italije!",
-      "Una stiže odmah."
+      "Zovem te odmah."
      ]
     },
     {
@@ -1334,9 +1342,9 @@
      "translation": "I'll be there in five minutes!",
      "answer": "pick",
      "options": [
-      "Bravo, Marko!",
       "Stižem za pet minuta!",
-      "Stižemo!"
+      "Stižeš li?",
+      "Pošalji mi poruku kad stižeš."
      ]
     },
     {
@@ -1357,7 +1365,7 @@
       "Ana stiže u šest."
      ],
      "distractors": [
-      "imaš",
+      "imam",
       "sok"
      ]
     },

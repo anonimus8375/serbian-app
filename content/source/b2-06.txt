@@ -120,6 +120,15 @@ una: Bilo šta, samo ne to! = Anything but that!
 you: Ali rekla si: šta god hoću! = But you said: whatever I want!
 una: To se samo kaže. Gde ti je odelo? = It's just something you say. Where's your suit?
 you: U ormaru. Sako je dobar, ali fali jedno dugme. = In the wardrobe. The jacket's fine, but there's a button missing.
+
+qe: What did Alberto want to wear? -> A checked shirt and trainers | Pyjamas and slippers, as a joke | A black suit and a tie
+qe: What's missing from the jacket? -> A button | A pocket | A sleeve
+say una: Šta hoćeš da jedeš? = What do you want to eat? -> Bilo šta, gladan sam. | Bilo ko, gladan sam. | Kad god hoćeš.
+s pick: Super! Onda kockasta košulja i patike. = Great! Then the checked shirt and trainers.
+match: odelo = suit; dugme = button; džep = pocket; šešir = hat; kockasta = checked (feminine)
+
+## more Behind the mirror
+talk: Behind the mirror
 una: A rukavi su ti kratki. Zar rasteš? = And the sleeves are short on you. Are you still growing?
 you: Sve je zbog babine hrane. Je l' iko video moj kaiš? = It's all because of Granny's food. Has anyone seen my belt?
 una: "Iko"? Ovde smo samo ti i ja. Pogledaj iza ogledala. = "Anyone"? There's only you and me here. Look behind the mirror.
@@ -128,14 +137,12 @@ una: Savršeno. Ko god te vidi, misliće da si direktor. = Perfect. Whoever sees
 you: A pertle? = And the laces?
 una: Kako god! Kasnimo! = Whatever! We're late!
 
-qe: What did Alberto want to wear? -> A checked shirt and trainers | Pyjamas and slippers, as a joke | A black suit and a tie
-qe: What's missing from the jacket? -> A button | A pocket | A sleeve
 qe: Where is the belt? -> Behind the mirror | In the wardrobe | Under the bed
-say una: Šta hoćeš da jedeš? = What do you want to eat? -> Bilo šta, gladan sam. | Bilo ko, gladan sam. | Kad god hoćeš.
 say una: Kad da dođem? = When should I come? -> Kad god hoćeš. | Kad god hoću. | Gde god hoćeš.
 fill: Da li je ___ video moje ključeve? = Has anyone seen my keys? -> iko | niko | ko god
 grammar: iko-ista
-match: odelo = suit; dugme = button; džep = pocket; kaiš = belt; ogledalo = mirror; šešir = hat
+s pick: A rukavi su ti kratki. Zar rasteš? = And the sleeves are short on you. Are you still growing?
+match: kaiš = belt; ogledalo = mirror; rukavi = sleeves; iko = anyone (in questions); savršeno = perfectly, perfect
 
 ## lesson Anyone, anything [parts]
 s tiles: Bilo ko može to da nauči. = Anyone can learn that.

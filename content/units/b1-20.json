@@ -449,7 +449,106 @@
        "speaker": "prodavacica",
        "text": "Čekić. Šta još?",
        "translation": "A hammer. What else?"
-      },
+      }
+     ],
+     "instruction": "You can't remember the word"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "prodavacica",
+     "line": "Izvolite?",
+     "translation": "Can I help you?",
+     "options": [
+      "Treba mi ona stvar koji služi za šrafove.",
+      "Treba mi ona stvar koja služi za šrafove.",
+      "Izgubio sam se, ali Marko me je vodio."
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "prodavacica",
+     "line": "Šta još?",
+     "translation": "What else?",
+     "options": [
+      "Ona stvar koja koristiš za eksere.",
+      "Ona stvar koju koristiš za eksere.",
+      "Da bih stigao na posao."
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "fill",
+     "text": "Treba mi ona stvar ___ otvara flaše.",
+     "translation": "I need that thing that opens bottles.",
+     "accepted": [
+      "koja"
+     ],
+     "options": [
+      "koji",
+      "koju",
+      "koja"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Čekić. Šta još?",
+     "translation": "A hammer. What else?",
+     "answer": "pick",
+     "options": [
+      "Čekić. Šta još?",
+      "Kafić je blizu reke.",
+      "Grad koji mi se najviše sviđa je Novi Sad."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "šrafciger",
+       "screwdriver"
+      ],
+      [
+       "čekić",
+       "hammer"
+      ],
+      [
+       "služi",
+       "(it) is for"
+      ],
+      [
+       "šrafove",
+       "screws (as object)"
+      ],
+      [
+       "koristiš",
+       "you use"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-20-l1b",
+   "title": "Something like glue",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "you",
        "text": "Treba mi nešto kao lepak, ali jače. Polica je pala sa zida.",
@@ -476,7 +575,7 @@
        "translation": "Thanks! You're very kind."
       }
      ],
-     "instruction": "You can't remember the word"
+     "instruction": "Something like glue"
     },
     {
      "id": "e2",
@@ -507,59 +606,35 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Izvolite?",
-     "translation": "Can I help you?",
+     "type": "listen",
+     "text": "Onda Vam treba bušilica, ne lepak.",
+     "translation": "Then you need a drill, not glue.",
+     "answer": "pick",
      "options": [
-      "Treba mi ona stvar koji služi za šrafove.",
-      "Treba mi ona stvar koja služi za šrafove.",
-      "Izgubio sam se, ali Marko me je vodio."
-     ],
-     "correct": 1
+      "Gvožđara je zatvorena nedeljom.",
+      "Uzmi traku.",
+      "Onda Vam treba bušilica, ne lepak."
+     ]
     },
     {
      "id": "e5",
      "reviewed": true,
-     "type": "dialogue",
-     "speaker": "prodavacica",
-     "line": "Šta još?",
-     "translation": "What else?",
-     "options": [
-      "Ona stvar koja koristiš za eksere.",
-      "Ona stvar koju koristiš za eksere.",
-      "Da bih stigao na posao."
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Evo, sve što Vam treba.",
+     "accepted": [
+      "Here's everything you need."
      ],
-     "correct": 1
+     "distractors": [
+      "here",
+      "any"
+     ]
     },
     {
      "id": "e6",
      "reviewed": true,
-     "type": "fill",
-     "text": "Treba mi ona stvar ___ otvara flaše.",
-     "translation": "I need that thing that opens bottles.",
-     "accepted": [
-      "koja"
-     ],
-     "options": [
-      "koji",
-      "koju",
-      "koja"
-     ]
-    },
-    {
-     "id": "e7",
-     "reviewed": true,
      "type": "match",
      "pairs": [
-      [
-       "šrafciger",
-       "screwdriver"
-      ],
-      [
-       "čekić",
-       "hammer"
-      ],
       [
        "lepak",
        "glue"
@@ -571,6 +646,14 @@
       [
        "alat",
        "tools"
+      ],
+      [
+       "jače",
+       "stronger"
+      ],
+      [
+       "bušilica",
+       "drill"
       ]
      ]
     }
@@ -593,7 +676,7 @@
      ],
      "distractors": [
       "zamenim",
-      "dečko"
+      "devojka"
      ],
      "grammar": "koji-relative"
     },
@@ -613,9 +696,9 @@
      "translation": "The place I love is near the river.",
      "answer": "pick",
      "options": [
-      "Ovaj uređaj ne radi.",
-      "To je kraj koji volim.",
-      "Mesto koje volim je blizu reke."
+      "To je stvar koja seče.",
+      "Mesto koje volim je blizu reke.",
+      "Ovo služi za flaše."
      ]
     },
     {
@@ -654,8 +737,8 @@
       "The people who work here are kind."
      ],
      "distractors": [
-      "walls",
-      "everything"
+      "what's",
+      "shelf"
      ]
     },
     {
@@ -719,7 +802,7 @@
      ],
      "distractors": [
       "trčiš",
-      "komšinica"
+      "komšija"
      ],
      "grammar": "talking-around"
     },
@@ -739,9 +822,9 @@
      "translation": "The opener's in the kitchen.",
      "answer": "pick",
      "options": [
-      "Kako se zove ona stvar koja seče papir?",
-      "Čekić je težak.",
-      "Otvarač je u kuhinji."
+      "Otvarač je u kuhinji.",
+      "Bušilica je kod Marka.",
+      "Čovek koji radi u gvožđari."
      ]
     },
     {
@@ -764,8 +847,8 @@
       "The scissors are on the table."
      ],
      "distractors": [
-      "for",
-      "at"
+      "near",
+      "marko's"
      ]
     },
     {
@@ -863,9 +946,9 @@
      "translation": "A hammer's for nails.",
      "answer": "pick",
      "options": [
-      "Treba mi nešto jače.",
-      "Ovaj nož dobro seče.",
-      "Čekić služi za eksere."
+      "Makaze su na stolu.",
+      "Čekić služi za eksere.",
+      "Devojka koju sam video juče je Jelena."
      ]
     },
     {
@@ -904,8 +987,8 @@
       "This is for bottles."
      ],
      "distractors": [
-      "late",
-      "car"
+      "not",
+      "knife"
      ]
     },
     {
@@ -982,7 +1065,7 @@
       "Čovek koji popravlja kola."
      ],
      "distractors": [
-      "u",
+      "žive",
       "tanjir"
      ],
      "grammar": "koji-relative"
@@ -1003,8 +1086,8 @@
      "translation": "The girl I saw yesterday is Jelena.",
      "answer": "pick",
      "options": [
-      "Gde je alat?",
-      "Ko popravlja tvoj auto?",
+      "Ovo služi za vino.",
+      "Mesto koje volim je blizu reke.",
       "Devojka koju sam video juče je Jelena."
      ]
     },
@@ -1028,8 +1111,8 @@
       "The people who live here are nice."
      ],
      "distractors": [
-      "opener",
-      "to"
+      "fell",
+      "late"
      ]
     },
     {
@@ -1126,9 +1209,9 @@
      "translation": "The city I like best is Novi Sad.",
      "answer": "pick",
      "options": [
-      "Sto je od drveta.",
-      "Stvar koja seče papir.",
-      "Grad koji mi se najviše sviđa je Novi Sad."
+      "Ovaj uređaj ne radi.",
+      "Grad koji mi se najviše sviđa je Novi Sad.",
+      "Kako se zove onaj koji uvek kasni?"
      ]
     },
     {
@@ -1151,8 +1234,8 @@
       "The restaurant Ana loves is good."
      ],
      "distractors": [
-      "in",
-      "knows"
+      "book",
+      "best"
      ]
     },
     {
@@ -1249,9 +1332,9 @@
      "translation": "This chair is made of wood.",
      "answer": "pick",
      "options": [
-      "Koristiš li makaze?",
-      "Kako se zove ona stvar koja seče papir?",
-      "Ova stolica je od drveta."
+      "Ova stolica je od drveta.",
+      "Daj mi onu crvenu jaknu.",
+      "Kupio sam šrafove i eksere."
      ]
     },
     {
@@ -1274,8 +1357,8 @@
       "It's used in the kitchen and cuts bread."
      ],
      "distractors": [
-      "reading",
-      "at"
+      "to",
+      "cars"
      ]
     },
     {
@@ -1349,9 +1432,9 @@
      "translation": "What does she use for her hair?",
      "answer": "pick",
      "options": [
-      "Uzmi traku.",
-      "To je kraj koji volim.",
-      "Šta koristi za kosu?"
+      "Služi za papir.",
+      "Šta koristi za kosu?",
+      "Gvožđara je blizu."
      ]
     },
     {
@@ -1370,9 +1453,9 @@
      "translation": "The corkscrew's in the drawer.",
      "answer": "pick",
      "options": [
-      "Kako se zove ona stvar koja seče papir?",
-      "Ljudi koji žive ovde su dobri.",
-      "Otvarač za vino je u fioci."
+      "Otvarač za vino je u fioci.",
+      "Kafić koji je na uglu je odličan.",
+      "Ovaj lepak nije dobar."
      ]
     },
     {
@@ -1391,9 +1474,9 @@
      "translation": "I need tape for the boxes.",
      "answer": "pick",
      "options": [
-      "Devojka koju sam video juče je Jelena.",
-      "Treba mi alat da popravim policu.",
-      "Treba mi traka za kutije."
+      "Gde su makaze?",
+      "Treba mi traka za kutije.",
+      "Čitam knjigu koju mi je dala Una."
      ]
     },
     {
@@ -1412,9 +1495,9 @@
      "translation": "I bought screws and nails.",
      "answer": "pick",
      "options": [
+      "Apoteka je zatvorena.",
       "Kupio sam šrafove i eksere.",
-      "Kafić koji je na uglu je odličan.",
-      "Otvori flašu, molim te."
+      "Ovaj nož dobro seče."
      ]
     },
     {
@@ -1433,9 +1516,9 @@
      "translation": "I can't fix this.",
      "answer": "pick",
      "options": [
-      "Sto je od drveta.",
+      "Koristim lepak za papir.",
       "Ne mogu da popravim ovo.",
-      "Koristiš li makaze?"
+      "Kako se koristi ovaj uređaj?"
      ]
     },
     {
@@ -1462,9 +1545,9 @@
      "translation": "Open the bottle, please.",
      "answer": "pick",
      "options": [
-      "Treba mi stvar koju koristiš za eksere.",
-      "To je kraj koji volim.",
-      "Otvori flašu, molim te."
+      "Ovaj nož dobro seče.",
+      "Otvori flašu, molim te.",
+      "Šta koristi za kosu?"
      ]
     },
     {
@@ -1483,9 +1566,9 @@
      "translation": "The table's made of wood.",
      "answer": "pick",
      "options": [
-      "Imaš li bušilicu?",
-      "Daj mi papir i olovku.",
-      "Sto je od drveta."
+      "Sto je od drveta.",
+      "Čitam knjigu koju mi je dala Una.",
+      "Treba mi traka za kutije."
      ]
     },
     {
@@ -1504,9 +1587,9 @@
      "translation": "The drill's at Marko's.",
      "answer": "pick",
      "options": [
-      "Bušilica je kod Marka.",
-      "Ova stolica je od drveta.",
-      "Gvožđara je zatvorena nedeljom."
+      "Kako se zove ona stvar koja seče papir?",
+      "Sto je od drveta.",
+      "Bušilica je kod Marka."
      ]
     },
     {
@@ -1526,8 +1609,8 @@
      "answer": "pick",
      "options": [
       "Apoteka je zatvorena.",
-      "Mesto koje volim.",
-      "Otvori flašu, molim te."
+      "To je stvar koja seče.",
+      "Kako se zove onaj koji uvek kasni?"
      ]
     },
     {
@@ -1546,9 +1629,9 @@
      "translation": "I want that big bag.",
      "answer": "pick",
      "options": [
-      "Idem u gvožđaru.",
+      "Uzmi flašu vode.",
       "Hoću onu veliku torbu.",
-      "Daj mi papir i olovku."
+      "Treba mi alat da popravim policu."
      ]
     },
     {
@@ -1575,9 +1658,9 @@
      "translation": "The keys are in the drawer.",
      "answer": "pick",
      "options": [
-      "Ključevi su u fioci.",
-      "Čovek koji popravlja kola.",
-      "To je nešto kao lepak."
+      "Imaš li bušilicu?",
+      "Treba mi stvar koju koristiš za eksere.",
+      "Ključevi su u fioci."
      ]
     },
     {
@@ -1596,9 +1679,9 @@
      "translation": "Are you looking for something?",
      "answer": "pick",
      "options": [
-      "Čovek koji radi u gvožđari.",
-      "Ovaj lepak nije dobar.",
-      "Tražiš li nešto?"
+      "Tražiš li nešto?",
+      "Koristi se u kuhinji, a seče hleb.",
+      "Čovek koji popravlja kola."
      ]
     },
     {
@@ -1617,9 +1700,9 @@
      "translation": "The tape's in the drawer.",
      "answer": "pick",
      "options": [
-      "Otvarač je u kuhinji.",
-      "Traka je u fioci.",
-      "Služi za zid i šrafove. Šta je to? Bušilica!"
+      "Treba mi ona stvar koja otvara flaše.",
+      "Stvar koja seče papir.",
+      "Traka je u fioci."
      ]
     },
     {
@@ -1638,9 +1721,9 @@
      "translation": "The café is near the river.",
      "answer": "pick",
      "options": [
-      "Mesto koje volim.",
       "Kafić je blizu reke.",
-      "Treba mi nešto jače."
+      "Mesto koje volim.",
+      "Ova stolica je od drveta."
      ]
     },
     {
@@ -1659,9 +1742,9 @@
      "translation": "Take the tape.",
      "answer": "pick",
      "options": [
-      "Čekić služi za eksere.",
-      "Apoteka je zatvorena.",
-      "Uzmi traku."
+      "Otvori flašu, molim te.",
+      "Uzmi traku.",
+      "Čovek koji radi u gvožđari zna sve."
      ]
     }
    ]
@@ -1713,8 +1796,8 @@
       "What's this device for?"
      ],
      "distractors": [
-      "but",
-      "car"
+      "drawer",
+      "novi"
      ]
     },
     {
@@ -1740,8 +1823,8 @@
       "I can't find the adapter."
      ],
      "distractors": [
-      "café",
-      "corkscrew's"
+      "i'm",
+      "kind"
      ]
     },
     {
@@ -1767,8 +1850,8 @@
       "Careful, a wire!"
      ],
      "distractors": [
-      "chair",
-      "who's"
+      "in",
+      "then"
      ]
     },
     {
@@ -1802,7 +1885,7 @@
       "Gde je kabl za punjač?"
      ],
      "distractors": [
-      "ovo",
+      "ona",
       "terasa"
      ]
     },
@@ -1847,7 +1930,7 @@
      ],
      "distractors": [
       "radimo",
-      "priča"
+      "pričaš"
      ]
     }
    ]
@@ -1899,8 +1982,8 @@
       "What shape is it?"
      ],
      "distractors": [
-      "dad's",
-      "fell"
+      "café",
+      "my"
      ]
     },
     {
@@ -1926,8 +2009,8 @@
       "The bag is square."
      ],
      "distractors": [
-      "doesn't",
-      "bread"
+      "hammer's",
+      "hardware"
      ]
     },
     {
@@ -1953,8 +2036,8 @@
       "Careful, a glass door!"
      ],
      "distractors": [
-      "knows",
-      "stronger"
+      "pen",
+      "going"
      ]
     },
     {
@@ -2085,8 +2168,8 @@
       "What material is it made of?"
      ],
      "distractors": [
-      "shelf",
-      "excellent"
+      "i",
+      "people"
      ]
     },
     {
@@ -2112,8 +2195,8 @@
       "I like cotton T-shirts."
      ],
      "distractors": [
-      "have",
-      "gave"
+      "does",
+      "in"
      ]
     },
     {
@@ -2139,8 +2222,8 @@
       "The dress is made of silk."
      ],
      "distractors": [
-      "ana",
-      "kind"
+      "drill's",
+      "going"
      ]
     },
     {
@@ -2271,8 +2354,8 @@
       "I need a needle."
      ],
      "distractors": [
-      "live",
-      "an"
+      "girl",
+      "picture"
      ]
     },
     {
@@ -2298,8 +2381,8 @@
       "Who took the stapler?"
      ],
      "distractors": [
-      "is",
-      "nice"
+      "keys",
+      "tools"
      ]
     },
     {
@@ -2325,8 +2408,8 @@
       "How do you say “corkscrew”? Vadičep."
      ],
      "distractors": [
-      "corner",
-      "my"
+      "call",
+      "stronger"
      ]
     },
     {
@@ -2405,7 +2488,7 @@
      ],
      "distractors": [
       "besan",
-      "njihov"
+      "vaša"
      ]
     }
    ]
@@ -2569,8 +2652,8 @@
      "translation": "This device doesn't work.",
      "answer": "pick",
      "options": [
-      "Traka je u fioci.",
-      "Treba mi stvar koju koristiš za eksere.",
+      "Koristim lepak za papir.",
+      "Kafić je blizu reke.",
       "Ovaj uređaj ne radi."
      ]
     },
@@ -2590,9 +2673,9 @@
      "translation": "I use my phone for everything.",
      "answer": "pick",
      "options": [
-      "Gde su makaze?",
+      "Uzmi traku.",
       "Koristim telefon za sve.",
-      "Treba mi nešto jače."
+      "Ko popravlja tvoj auto?"
      ]
     },
     {

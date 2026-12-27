@@ -600,3 +600,22 @@ Every sentence to write (5,540) was graded again with right and wrong versions o
 - **Repository:** 966 MB on GitHub, of which about 300 MB are recordings no longer used. Rewriting the history would save that third once and break
   every existing copy and link, so it stays. `git clone --depth 1` gives the same saving without a risk (README). The site itself is about 670 MB of the
   1,000 MB GitHub Pages allows: room for some 20,000 more sentences.
+
+## First lessons: real exchanges, fewer new words, yellow only once (27 December 2026)
+
+Asked for by the owner after taking Lesson 1.
+
+- **No echoes.** Unit 1 was mostly *Zdravo / Zdravo*. It is now one day in Belgrade in which every greeting leads somewhere: *Dobro jutro! Kako si? /
+  Dobro, hvala. A ti?* For that, *kako si*, *a ti* and *kafa* come one unit earlier, as whole phrases; A1-02 still explains them. A reply or line that only
+  repeats the one before is refused by the validator (`scripts/echoes.ts`). Kept on purpose: corrections (*Ovo je moj telefon? / Nije, to je moj telefon*) and
+  the plain answer where there is another one to choose (*Drago mi je!*).
+- **At most 10 new words and phrases in a lesson** (`MAX_NEW`), enforced by the validator. 71 opening conversations had more, up to 24. In 34 of them the
+  extra words stood only in the matching exercise and are now left to the later lessons that teach them. 37 are told in two sittings, one of them in three
+  (`## more`, lessons `…-l1b` and `…-l1c`): 38 more short lessons, 2,415 in all. Nothing taught was dropped.
+- **Saved progress:** whoever finished one of those conversations has both halves marked as done (upgrade 3). Points, streak and cards do not change.
+- **Yellow marks a word once, ever:** where it is first shown, usually its *Meet the new words* card, and nowhere after that. Other forms (*kafu* after *kafa*, *tvoji*
+  after *tvoj*) and the words of a phrase already seen (*jutro* after *dobro jutro*) stay plain; such a word is marked once more only if it gets a card to itself. The mark is remembered at once, so a lesson left halfway does not
+  light up again (`src/engine/firstseen.ts`, `seen` in the saved progress). The safe rule for doubtful pairs: same beginning, short endings, same English and not a
+  noun beside a verb count as one word; *Italijan* and *Italijanka* stay two.
+- **Wrong answers use words already met** when there are enough: listening options and extra tiles no longer bring words from later lessons.
+  What is left are wrong replies written on purpose, mostly a wrong form.

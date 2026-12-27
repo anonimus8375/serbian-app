@@ -425,7 +425,106 @@
        "speaker": "una",
        "text": "U stanu?! Mogli ste da idete u park!",
        "translation": "In the flat?! You could have gone to the park!"
-      },
+      }
+     ],
+     "instruction": "Who broke the vase?"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "How did the vase break?",
+     "optionsLang": "en",
+     "options": [
+      "Una dropped it while she was cleaning",
+      "They were playing football in the flat",
+      "The cat jumped on it from the shelf"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "choice",
+     "question": "Where did Alberto hide it?",
+     "optionsLang": "en",
+     "options": [
+      "Behind the curtains",
+      "Under the carpet",
+      "In the wardrobe"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "Zašto mi nisi rekao?",
+     "translation": "Why didn't you tell me?",
+     "options": [
+      "U pravu si, trebalo je da ti kažem.",
+      "U pravu si, trebalo je da ti rekao.",
+      "Niko! Samo sam te video u kafiću."
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "fill",
+     "text": "Trebalo je da ti ___.",
+     "translation": "I should have told you.",
+     "accepted": [
+      "kažem"
+     ],
+     "options": [
+      "kažem",
+      "kaže",
+      "rekao"
+     ],
+     "grammar": "should-have"
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "vaza",
+       "vase"
+      ],
+      [
+       "tepih",
+       "carpet"
+      ],
+      [
+       "zavese",
+       "curtains"
+      ],
+      [
+       "fleka",
+       "stain"
+      ],
+      [
+       "razbijena",
+       "broken, smashed (feminine)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-08-l1b",
+   "title": "Whose fault is it?",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "you",
        "text": "Kriv sam ja. Nespretan sam.",
@@ -467,36 +566,10 @@
        "translation": "Nenad broke it ten years ago. What's done is done!"
       }
      ],
-     "instruction": "Who broke the vase?"
+     "instruction": "Whose fault is it?"
     },
     {
      "id": "e2",
-     "reviewed": true,
-     "type": "choice",
-     "question": "How did the vase break?",
-     "optionsLang": "en",
-     "options": [
-      "Una dropped it while she was cleaning",
-      "They were playing football in the flat",
-      "The cat jumped on it from the shelf"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "e3",
-     "reviewed": true,
-     "type": "choice",
-     "question": "Where did Alberto hide it?",
-     "optionsLang": "en",
-     "options": [
-      "Behind the curtains",
-      "Under the carpet",
-      "In the wardrobe"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e4",
      "reviewed": true,
      "type": "choice",
      "question": "What do we learn about the vase at the end?",
@@ -509,21 +582,7 @@
      "correct": 2
     },
     {
-     "id": "e5",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Zašto mi nisi rekao?",
-     "translation": "Why didn't you tell me?",
-     "options": [
-      "U pravu si, trebalo je da ti kažem.",
-      "U pravu si, trebalo je da ti rekao.",
-      "Niko! Samo sam te video u kafiću."
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e6",
+     "id": "e3",
      "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
@@ -537,42 +596,37 @@
      "correct": 0
     },
     {
-     "id": "e7",
+     "id": "e4",
      "reviewed": true,
-     "type": "fill",
-     "text": "Trebalo je da ti ___.",
-     "translation": "I should have told you.",
-     "accepted": [
-      "kažem"
-     ],
+     "type": "listen",
+     "text": "Kriv sam ja. Nespretan sam.",
+     "translation": "It's my fault. I'm clumsy.",
+     "answer": "pick",
      "options": [
-      "kažem",
-      "kaže",
-      "rekao"
-     ],
-     "grammar": "should-have"
+      "Kriv sam ja. Nespretan sam.",
+      "Prosuo sam vino na tepih.",
+      "Trebalo je da ti kažem."
+     ]
     },
     {
-     "id": "e8",
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "A ja uzimam sunđer i metlu.",
+     "accepted": [
+      "And I'll get the sponge and the broom."
+     ],
+     "distractors": [
+      "glued",
+      "sleeping"
+     ]
+    },
+    {
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
-      [
-       "vaza",
-       "vase"
-      ],
-      [
-       "tepih",
-       "carpet"
-      ],
-      [
-       "zavese",
-       "curtains"
-      ],
-      [
-       "fleka",
-       "stain"
-      ],
       [
        "metla",
        "broom"
@@ -580,6 +634,18 @@
       [
        "sunđer",
        "sponge"
+      ],
+      [
+       "nespretan",
+       "clumsy (masculine)"
+      ],
+      [
+       "prosuo",
+       "spilled (man)"
+      ],
+      [
+       "krivica",
+       "fault, guilt"
       ]
      ]
     }
@@ -622,9 +688,9 @@
      "translation": "You should have been more careful.",
      "answer": "pick",
      "options": [
-      "Marko je pažljiv vozač.",
+      "Ubuduće me pozovi.",
       "Trebalo je da budeš pažljiviji.",
-      "Čaša je razbijena, pazi!"
+      "Imamo mali nesporazum."
      ]
     },
     {
@@ -647,8 +713,8 @@
       "We should have bought a new carpet."
      ],
      "distractors": [
-      "blame",
-      "been"
+      "marko's",
+      "too"
      ]
     },
     {
@@ -750,9 +816,9 @@
      "translation": "You shouldn't have blamed him.",
      "answer": "pick",
      "options": [
+      "Nije trebalo da ga kriviš.",
       "To je bila skupa lekcija.",
-      "Nije trebalo da vičem na tebe.",
-      "Nije trebalo da ga kriviš."
+      "Naučio sam lekciju."
      ]
     },
     {
@@ -775,8 +841,8 @@
       "We hid the bill, and we shouldn't have."
      ],
      "distractors": [
-      "take",
-      "spilled"
+      "he's",
+      "to"
      ]
     },
     {
@@ -858,7 +924,7 @@
      ],
      "distractors": [
       "roditelja",
-      "vidi"
+      "taj"
      ],
      "grammar": "could-have"
     },
@@ -878,7 +944,7 @@
      "translation": "We could have avoided this misunderstanding.",
      "answer": "pick",
      "options": [
-      "Čija je krivica? Niko ne zna.",
+      "Nove zavese su stigle.",
       "Mogao si da me pozoveš!",
       "Mogli smo da izbegnemo ovaj nesporazum."
      ]
@@ -903,8 +969,8 @@
       "I spilled the coffee, and I could have been careful."
      ],
      "distractors": [
-      "cake",
-      "everybody"
+      "brought",
+      "are"
      ]
     },
     {
@@ -1008,8 +1074,8 @@
      "answer": "pick",
      "options": [
       "To je samo nesporazum.",
-      "Naučio sam lekciju.",
-      "Nije trebalo da vičem na tebe."
+      "Treba nam novi sunđer za sudove.",
+      "Nove zavese su stigle."
      ]
     },
     {
@@ -1032,8 +1098,8 @@
       "It isn't my fault that you're clumsy."
      ],
      "distractors": [
-      "this",
-      "falls"
+      "blamed",
+      "me"
      ]
     },
     {
@@ -1135,9 +1201,9 @@
      "translation": "In future, ask before you take.",
      "answer": "pick",
      "options": [
-      "Imamo mali nesporazum.",
-      "Uteši je, reci joj nešto lepo.",
-      "Ubuduće pitaj pre nego što uzmeš."
+      "Ubuduće me pozovi.",
+      "Ubuduće pitaj pre nego što uzmeš.",
+      "Trebalo je da ti kažem."
      ]
     },
     {
@@ -1160,8 +1226,8 @@
       "That was an expensive lesson."
      ],
      "distractors": [
-      "whose",
-      "behind"
+      "glass",
+      "where"
      ]
     },
     {
@@ -1263,9 +1329,9 @@
      "translation": "Comfort her, say something nice to her.",
      "answer": "pick",
      "options": [
-      "Imaš fleku, evo ovde.",
       "Uteši je, reci joj nešto lepo.",
-      "Naučio sam lekciju."
+      "Naučio sam lekciju.",
+      "Čija je krivica? Niko ne zna."
      ]
     },
     {
@@ -1288,8 +1354,8 @@
       "Dad comforted me: everybody makes mistakes."
      ],
      "distractors": [
-      "second",
-      "we've"
+      "purpose",
+      "shouted"
      ]
     },
     {
@@ -1377,9 +1443,9 @@
      "translation": "The broom's behind the door.",
      "answer": "pick",
      "options": [
-      "Trebalo je da ti kažem.",
-      "Prosuo sam vino na tepih.",
-      "Metla je iza vrata."
+      "Metla je iza vrata.",
+      "To je bila skupa lekcija.",
+      "Naučio sam lekciju."
      ]
     },
     {
@@ -1398,9 +1464,9 @@
      "translation": "We need a new sponge for the dishes.",
      "answer": "pick",
      "options": [
-      "Nisam to uradio namerno.",
-      "Čija je krivica? Niko ne zna.",
-      "Treba nam novi sunđer za sudove."
+      "Treba nam novi sunđer za sudove.",
+      "Mogla si bar da uzmeš sunđer!",
+      "A ja uzimam sunđer i metlu."
      ]
     },
     {
@@ -1419,9 +1485,9 @@
      "translation": "We hid the present under the bed.",
      "answer": "pick",
      "options": [
-      "Ubuduće ću biti pažljiviji.",
-      "Sakrili smo poklon ispod kreveta.",
-      "Mogao si da me pozoveš!"
+      "Zavese su prljave, operi ih.",
+      "Šta je bilo, bilo je.",
+      "Sakrili smo poklon ispod kreveta."
      ]
     },
     {
@@ -1440,9 +1506,9 @@
      "translation": "Today's the second lesson.",
      "answer": "pick",
      "options": [
-      "Čija je krivica? Niko ne zna.",
-      "Nije trebalo da vičem na tebe.",
-      "Danas je druga lekcija."
+      "Danas je druga lekcija.",
+      "Nove zavese su stigle.",
+      "Treba nam novi sunđer za sudove."
      ]
     },
     {
@@ -1461,9 +1527,9 @@
      "translation": "We've got a little misunderstanding.",
      "answer": "pick",
      "options": [
-      "Marko je pažljiv vozač.",
       "Imamo mali nesporazum.",
-      "Naučio sam lekciju."
+      "Prosuo sam vino na tepih.",
+      "Ubuduće me pozovi."
      ]
     },
     {
@@ -1529,8 +1595,8 @@
       "Everybody blamed me."
      ],
      "distractors": [
-      "behind",
-      "call"
+      "little",
+      "stain's"
      ]
     },
     {
@@ -1556,8 +1622,8 @@
       "That's pure negligence."
      ],
      "distractors": [
-      "call",
-      "ask"
+      "expensive",
+      "glass"
      ]
     },
     {
@@ -1592,7 +1658,7 @@
      ],
      "distractors": [
       "pasoša",
-      "danas"
+      "spavaš"
      ]
     },
     {
@@ -1654,8 +1720,8 @@
       "Don't interfere!"
      ],
      "distractors": [
-      "marko's",
-      "before"
+      "not",
+      "little"
      ]
     },
     {
@@ -1681,8 +1747,8 @@
       "Stir the sauce slowly."
      ],
      "distractors": [
-      "my",
-      "you"
+      "and",
+      "hide"
      ]
     },
     {
@@ -1828,9 +1894,9 @@
      "translation": "The new curtains have arrived.",
      "answer": "pick",
      "options": [
-      "Čaša je razbijena, pazi!",
-      "Nove zavese su stigle.",
-      "Nisam namerno!"
+      "Nisi ti kriv.",
+      "Nisam to uradio namerno.",
+      "Nove zavese su stigle."
      ]
     },
     {
@@ -1841,9 +1907,9 @@
      "translation": "The stain's from wine.",
      "answer": "pick",
      "options": [
-      "Ubuduće ću biti pažljiviji.",
-      "Fleka je od vina.",
-      "Treba nam novi sunđer za sudove."
+      "Mogao si da me pozoveš!",
+      "To je samo nesporazum.",
+      "Fleka je od vina."
      ]
     },
     {
@@ -1862,9 +1928,9 @@
      "translation": "The dog's sleeping on the carpet.",
      "answer": "pick",
      "options": [
+      "Mogao si da me pozoveš!",
       "Pas spava na tepihu.",
-      "Daj mi metlu, molim te.",
-      "Trebalo je da ti kažem."
+      "Nije trebalo da vičem na tebe."
      ]
     },
     {
@@ -1883,9 +1949,9 @@
      "translation": "Marko's a careful driver.",
      "answer": "pick",
      "options": [
-      "Marko je pažljiv vozač.",
-      "Zalepio sam vazu, ništa se ne vidi.",
-      "Imamo mali nesporazum."
+      "Sakrili smo poklon ispod kreveta.",
+      "Šta je bilo, bilo je.",
+      "Marko je pažljiv vozač."
      ]
     },
     {
@@ -1904,9 +1970,9 @@
      "translation": "He did it on purpose!",
      "answer": "pick",
      "options": [
-      "Sakrili smo račun, a nije trebalo.",
+      "Naučio sam lekciju.",
       "Uradio je to namerno!",
-      "Mogao si da me pozoveš!"
+      "Sakrili smo račun, a nije trebalo."
      ]
     }
    ]

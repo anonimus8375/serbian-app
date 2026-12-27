@@ -308,7 +308,104 @@
        "speaker": "marko",
        "text": "I meni! A ovo je moja devojka.",
        "translation": "Me too! And this is my girlfriend."
-      },
+      }
+     ],
+     "instruction": "At a party: Una introduces you"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "What do you say when you meet someone?",
+     "optionsLang": "sr",
+     "options": [
+      "Drago mi je!",
+      "Laku noć!",
+      "Šta ima?"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "ana",
+     "line": "Drago mi je, Alberto.",
+     "translation": "Nice to meet you, Alberto.",
+     "options": [
+      "Doviđenja, Ana.",
+      "I meni, Ana.",
+      "Dobro sam."
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Marko, ovo je Alberto.",
+     "translation": "Marko, this is Alberto.",
+     "answer": "pick",
+     "options": [
+      "On je Marko.",
+      "Marko, ovo je Alberto.",
+      "Ime i prezime, molim."
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "I meni! A ovo je moja devojka.",
+     "accepted": [
+      "Me too! And this is my girlfriend."
+     ],
+     "distractors": [
+      "surname",
+      "(a"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "devojka",
+       "girlfriend"
+      ],
+      [
+       "ovo",
+       "this"
+      ],
+      [
+       "ovo je",
+       "this is"
+      ],
+      [
+       "ja",
+       "I"
+      ],
+      [
+       "drago mi je",
+       "nice to meet you"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-03-l1b",
+   "title": "Ana joins you",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "ana",
        "text": "Zdravo! Zovem se Ana. A kako se ti zoveš?",
@@ -335,7 +432,7 @@
        "translation": "Marko is my friend, and Ana is my friend."
       }
      ],
-     "instruction": "At a party: Una introduces you"
+     "instruction": "Ana joins you"
     },
     {
      "id": "e2",
@@ -353,33 +450,6 @@
     {
      "id": "e3",
      "reviewed": true,
-     "type": "choice",
-     "question": "What do you say when you meet someone?",
-     "optionsLang": "sr",
-     "options": [
-      "Drago mi je!",
-      "Laku noć!",
-      "Šta ima?"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e4",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "ana",
-     "line": "Drago mi je, Alberto.",
-     "translation": "Nice to meet you, Alberto.",
-     "options": [
-      "Doviđenja, Ana.",
-      "I meni, Ana.",
-      "Dobro sam."
-     ],
-     "correct": 1
-    },
-    {
-     "id": "e5",
-     "reviewed": true,
      "type": "dialogue",
      "speaker": "marko",
      "line": "Kako se zoveš?",
@@ -392,7 +462,7 @@
      "correct": 0
     },
     {
-     "id": "e6",
+     "id": "e4",
      "reviewed": true,
      "type": "choice",
      "question": "“Zovem se Ana” means:",
@@ -405,29 +475,42 @@
      "correct": 0
     },
     {
-     "id": "e7",
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Drago mi je, Alberto.",
+     "translation": "Nice to meet you, Alberto.",
+     "answer": "pick",
+     "options": [
+      "Drago mi je, Alberto.",
+      "Ana je Markova devojka.",
+      "Zdravo! Ja sam Alberto."
+     ]
+    },
+    {
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
-      [
-       "ime",
-       "name"
-      ],
       [
        "drug",
        "friend (male)"
       ],
       [
-       "devojka",
-       "girlfriend"
-      ],
-      [
-       "ovo",
-       "this"
+       "ime",
+       "name"
       ],
       [
        "on",
        "he"
+      ],
+      [
+       "zovem se",
+       "my name is"
+      ],
+      [
+       "zoveš",
+       "(you) call"
       ]
      ]
     }
@@ -449,8 +532,8 @@
       "Zovem se Alberto."
      ],
      "distractors": [
-      "zauzet",
-      "sutra"
+      "sam",
+      "prijatno"
      ],
      "grammar": "zvati-se"
     },
@@ -487,8 +570,8 @@
       "I'm Marko."
      ],
      "distractors": [
-      "me",
-      "alberto"
+      "(a",
+      "me"
      ]
     },
     {
@@ -509,8 +592,8 @@
      "translation": "Her name is Una.",
      "answer": "pick",
      "options": [
-      "Moje ime je Una.",
-      "Drago mi je.",
+      "Kako se ona zove?",
+      "Kako se zoveš?",
       "Zove se Una."
      ]
     },
@@ -579,8 +662,8 @@
       "Kako se zoveš?"
      ],
      "distractors": [
-      "ime",
-      "jutro"
+      "prijateljica",
+      "si"
      ],
      "grammar": "zvati-se"
     },
@@ -627,9 +710,9 @@
      "translation": "What's his name?",
      "answer": "pick",
      "options": [
-      "Drago mi je, Marko.",
+      "Ja sam Ana.",
       "Kako se on zove?",
-      "Moje ime je Una."
+      "Kako se zovete?"
      ]
     },
     {
@@ -667,8 +750,8 @@
       "Ime i prezime, molim."
      ],
      "distractors": [
-      "drugarica",
-      "dobro"
+      "prijatelj",
+      "si"
      ]
     },
     {
@@ -711,8 +794,8 @@
       "Ovo je Una."
      ],
      "distractors": [
-      "kasnije",
-      "onako"
+      "pozdrav",
+      "sve"
      ]
     },
     {
@@ -723,9 +806,9 @@
      "translation": "This is my friend Marko.",
      "answer": "pick",
      "options": [
-      "Kako se zoveš?",
+      "Ja sam Ana.",
       "Ovo je moj drug Marko.",
-      "Molim?"
+      "Marko je moj prijatelj."
      ]
     },
     {
@@ -778,8 +861,8 @@
       "This is my boyfriend."
      ],
      "distractors": [
-      "woman)",
-      "his"
+      "(polite)",
+      "name"
      ]
     },
     {
@@ -861,7 +944,7 @@
      ],
      "distractors": [
       "se",
-      "noć"
+      "dan"
      ]
     },
     {
@@ -895,9 +978,9 @@
      "translation": "Nice to meet you, Marko.",
      "answer": "pick",
      "options": [
-      "Drago mi je, Marko.",
-      "Ovo je Una.",
-      "Kako se zovete?"
+      "On je moj drug, a ona je moja drugarica.",
+      "On je moj drug, Marko.",
+      "Drago mi je, Marko."
      ]
     },
     {
@@ -935,8 +1018,8 @@
       "Nice to meet you, I'm Ana."
      ],
      "distractors": [
-      "(a",
-      "my"
+      "please",
+      "marko"
      ]
     },
     {
@@ -1001,8 +1084,8 @@
       "On je Marko."
      ],
      "distractors": [
-      "loše",
-      "dobro"
+      "vi",
+      "a"
      ]
     },
     {
@@ -1013,9 +1096,9 @@
      "translation": "She is Ana.",
      "answer": "pick",
      "options": [
-      "Ona je Ana.",
-      "Moje ime je Alberto.",
-      "Ovo je moj dečko."
+      "Ćao, ja sam Una.",
+      "Kako se on zove?",
+      "Ona je Ana."
      ]
     },
     {
@@ -1038,7 +1121,7 @@
       "Ana is Marko's girlfriend."
      ],
      "distractors": [
-      "woman)",
+      "his",
       "he's"
      ]
     },
@@ -1184,9 +1267,9 @@
      "translation": "Nice to meet you.",
      "answer": "pick",
      "options": [
-      "Ime i prezime, molim.",
       "Drago mi je.",
-      "Ovo je moja prijateljica."
+      "On je Marko.",
+      "Ja sam Marko."
      ]
     },
     {
@@ -1220,8 +1303,8 @@
       "Ćao, ja sam Una."
      ],
      "distractors": [
-      "on",
-      "dan"
+      "ona",
+      "on"
      ]
     },
     {
@@ -1382,8 +1465,8 @@
       "On je moj drug, Marko."
      ],
      "distractors": [
-      "prijateljica",
-      "pozdrav"
+      "dobar",
+      "onako"
      ]
     },
     {

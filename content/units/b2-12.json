@@ -471,36 +471,6 @@
        "speaker": "nenad",
        "text": "Zauvek. Ovaj grad je srušen mnogo puta, ali uvek je obnovljen.",
        "translation": "Forever. This city has been destroyed many times, but it's always been rebuilt."
-      },
-      {
-       "speaker": "una",
-       "text": "A tata je živeo u ovoj ulici kao student.",
-       "translation": "And Dad lived in this street as a student."
-      },
-      {
-       "speaker": "nenad",
-       "text": "Jesam! U kući broj sedam. Sad je tu banka.",
-       "translation": "I did! In house number seven. Now there's a bank there."
-      },
-      {
-       "speaker": "you",
-       "text": "Trebalo je da neko napiše članak o tome.",
-       "translation": "Somebody should have written an article about it."
-      },
-      {
-       "speaker": "nenad",
-       "text": "Pa napiši ga ti! Naslov: \"Ovde je živeo kralj\".",
-       "translation": "Well, you write it! Headline: \"A king lived here\"."
-      },
-      {
-       "speaker": "una",
-       "text": "Kralj roštilja! Hajde, gladna sam.",
-       "translation": "The king of barbecue! Come on, I'm hungry."
-      },
-      {
-       "speaker": "nenad",
-       "text": "Za ručak je sve dogovoreno: sto nas čeka.",
-       "translation": "Lunch is all arranged: our table's waiting."
       }
      ],
      "instruction": "Old Belgrade with Nenad"
@@ -534,33 +504,6 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "choice",
-     "question": "What's in the house where Nenad lived as a student?",
-     "optionsLang": "en",
-     "options": [
-      "A restaurant",
-      "A library",
-      "A bank"
-     ],
-     "correct": 2
-    },
-    {
-     "id": "e5",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "nenad",
-     "line": "Gde si ti rođen?",
-     "translation": "Where were you born?",
-     "options": [
-      "Kod nas se ljubi dva puta.",
-      "Rođen sam u Italiji.",
-      "Rođena sam u Italiji."
-     ],
-     "correct": 1
-    },
-    {
-     "id": "e6",
-     "reviewed": true,
      "type": "dialogue",
      "speaker": "una",
      "line": "Zašto ne idemo u muzej?",
@@ -573,7 +516,7 @@
      "correct": 1
     },
     {
-     "id": "e7",
+     "id": "e5",
      "reviewed": true,
      "type": "fill",
      "text": "Crkva je ___ pre sto godina.",
@@ -589,33 +532,152 @@
      "grammar": "passive-past"
     },
     {
-     "id": "e8",
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
       [
-       "vek",
-       "century"
-      ],
-      [
        "rat",
        "war"
-      ],
-      [
-       "kralj",
-       "king"
       ],
       [
        "biblioteka",
        "library"
       ],
       [
+       "požar",
+       "fire"
+      ],
+      [
+       "izgrađena",
+       "built (feminine)"
+      ],
+      [
+       "renoviranja",
+       "renovation (genitive)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-12-l1b",
+   "title": "House number seven",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
+      {
+       "speaker": "una",
+       "text": "A tata je živeo u ovoj ulici kao student.",
+       "translation": "And Dad lived in this street as a student."
+      },
+      {
+       "speaker": "nenad",
+       "text": "Jesam! U kući broj sedam. Sad je tu banka.",
+       "translation": "I did! In house number seven. Now there's a bank there."
+      },
+      {
+       "speaker": "you",
+       "text": "Trebalo je da neko napiše članak o tome.",
+       "translation": "Somebody should have written an article about it."
+      },
+      {
+       "speaker": "nenad",
+       "text": "Pa napiši ga ti! Naslov: \"Ovde je živeo kralj\".",
+       "translation": "Well, you write it! Headline: \"A king lived here\"."
+      },
+      {
+       "speaker": "una",
+       "text": "Kralj roštilja! Hajde, gladna sam.",
+       "translation": "The king of barbecue! Come on, I'm hungry."
+      },
+      {
+       "speaker": "nenad",
+       "text": "Za ručak je sve dogovoreno: sto nas čeka.",
+       "translation": "Lunch is all arranged: our table's waiting."
+      }
+     ],
+     "instruction": "House number seven"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "What's in the house where Nenad lived as a student?",
+     "optionsLang": "en",
+     "options": [
+      "A restaurant",
+      "A library",
+      "A bank"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "nenad",
+     "line": "Gde si ti rođen?",
+     "translation": "Where were you born?",
+     "options": [
+      "Kod nas se ljubi dva puta.",
+      "Rođen sam u Italiji.",
+      "Rođena sam u Italiji."
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Sad je tu banka.",
+     "accepted": [
+      "Now there's a bank there."
+     ],
+     "distractors": [
+      "barbecue",
+      "thief"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Kralj roštilja! Hajde, gladna sam.",
+     "translation": "The king of barbecue! Come on, I'm hungry.",
+     "answer": "pick",
+     "options": [
+      "Ova torta je napravljena za tebe.",
+      "Kralj roštilja! Hajde, gladna sam.",
+      "Požar je počeo u kuhinji."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "kralj",
+       "king"
+      ],
+      [
        "naslov",
        "headline"
       ],
       [
-       "požar",
-       "fire"
+       "vek",
+       "century"
+      ],
+      [
+       "članak",
+       "article (in a newspaper)"
       ]
      ]
     }
@@ -658,9 +720,9 @@
      "translation": "Closed on Mondays.",
      "answer": "pick",
      "options": [
-      "Sve je završeno na vreme.",
-      "Zatvoreno ponedeljkom.",
-      "Novinar je pitao previše."
+      "Pas je pronađen živ i zdrav.",
+      "Moj drug je novinar.",
+      "Zatvoreno ponedeljkom."
      ]
     },
     {
@@ -683,8 +745,8 @@
       "The library's closed until Wednesday."
      ],
      "distractors": [
-      "street's",
-      "famous"
+      "good",
+      "tomorrow"
      ]
     },
     {
@@ -788,9 +850,9 @@
      "translation": "This cheese was made in the country.",
      "answer": "pick",
      "options": [
-      "Nema povređenih.",
       "Ovaj sir je napravljen na selu.",
-      "Sve je izgrađeno posle rata."
+      "Naslov je velik, a članak mali.",
+      "Kakav naslov!"
      ]
     },
     {
@@ -813,8 +875,8 @@
       "The book was written in the last century."
      ],
      "distractors": [
-      "renovated",
-      "no"
+      "been",
+      "cheese"
      ]
     },
     {
@@ -895,7 +957,7 @@
      ],
      "distractors": [
       "niko",
-      "Italija"
+      "iz"
      ],
      "grammar": "participles"
     },
@@ -915,9 +977,9 @@
      "translation": "The match has been postponed because of rain.",
      "answer": "pick",
      "options": [
-      "U prošlom životu si bio mačka.",
+      "Nema više karata, rasprodato je.",
       "Utakmica je odložena zbog kiše.",
-      "Sutra je zatvoreno."
+      "Muzej je zatvoren zbog renoviranja."
      ]
     },
     {
@@ -940,8 +1002,8 @@
       "There are no tickets left, it's sold out."
      ],
      "distractors": [
-      "misfortune",
-      "sound"
+      "staying",
+      "asked"
      ]
     },
     {
@@ -1046,8 +1108,8 @@
      "answer": "pick",
      "options": [
       "Zabranjeno je hraniti životinje.",
-      "Ti si kralj! Hvala!",
-      "To je bilo u prošlom veku."
+      "Žurka je otkazana.",
+      "Sutra je zatvoreno."
      ]
     },
     {
@@ -1070,8 +1132,8 @@
       "A black cat has been found."
      ],
      "distractors": [
-      "forever",
-      "big"
+      "call",
+      "renovation"
      ]
     },
     {
@@ -1170,9 +1232,9 @@
      "translation": "Fire in the city centre.",
      "answer": "pick",
      "options": [
-      "Muzej je zatvoren zbog renoviranja.",
-      "Požar u centru grada.",
-      "Jesi li živ?"
+      "Sad je tu banka.",
+      "Naša biblioteka ima mnogo knjiga.",
+      "Požar u centru grada."
      ]
     },
     {
@@ -1195,8 +1257,8 @@
       "The headline's big, and the article's small."
      ],
      "distractors": [
-      "study",
-      "library's"
+      "are",
+      "call"
      ]
     },
     {
@@ -1300,9 +1362,9 @@
      "translation": "The old house was demolished last year.",
      "answer": "pick",
      "options": [
-      "Sve je završeno.",
-      "Grad je srušen za jednu noć.",
-      "Stara kuća je srušena prošle godine."
+      "Rođen sam u malom gradu.",
+      "Stara kuća je srušena prošle godine.",
+      "Nema povređenih."
      ]
     },
     {
@@ -1325,8 +1387,8 @@
       "The hotel was built in a year."
      ],
      "distractors": [
-      "well-known",
-      "old"
+      "everything's",
+      "cheese"
      ]
     },
     {
@@ -1409,9 +1471,9 @@
      "translation": "Nothing lasts forever.",
      "answer": "pick",
      "options": [
-      "Obnovljena je cela ulica.",
-      "Nema povređenih.",
-      "Ništa ne traje zauvek."
+      "Rođen sam u malom gradu.",
+      "Ništa ne traje zauvek.",
+      "Zabranjeno je hraniti životinje."
      ]
     },
     {
@@ -1430,9 +1492,9 @@
      "translation": "I read a good article.",
      "answer": "pick",
      "options": [
-      "Naša biblioteka ima mnogo knjiga.",
-      "Pročitao sam dobar članak.",
-      "Nema povređenih."
+      "Utakmica je odložena zbog kiše.",
+      "Deda je rođen pre rata.",
+      "Pročitao sam dobar članak."
      ]
     },
     {
@@ -1452,8 +1514,8 @@
      "answer": "pick",
      "options": [
       "Moj drug je novinar.",
-      "Biblioteka je zatvorena do srede.",
-      "Lopov je uhapšen."
+      "Lopov je uhapšen.",
+      "Grad je srušen za jednu noć."
      ]
     },
     {
@@ -1472,9 +1534,9 @@
      "translation": "The exam's been postponed!",
      "answer": "pick",
      "options": [
-      "Moj drug je novinar.",
-      "Sutra je zatvoreno.",
-      "Ispit je odložen!"
+      "Ispit je odložen!",
+      "Kakav naslov!",
+      "To je bilo u prošlom veku."
      ]
     },
     {
@@ -1540,8 +1602,8 @@
      "answer": "pick",
      "options": [
       "To je poznati lekar.",
-      "Hotel je izgrađen za godinu dana.",
-      "Sve je završeno."
+      "Jesi li živ?",
+      "Naslov je velik, a članak mali."
      ]
     },
     {
@@ -1560,8 +1622,8 @@
      "translation": "Are you alive?",
      "answer": "pick",
      "options": [
-      "Let je otkazan.",
-      "Sutra je zatvoreno.",
+      "Poznati glumac živi u našoj zgradi.",
+      "Most je srušen u ratu.",
       "Jesi li živ?"
      ]
     },
@@ -1581,9 +1643,9 @@
      "translation": "My friend's a journalist.",
      "answer": "pick",
      "options": [
-      "Hotel je izgrađen za godinu dana.",
-      "Most je srušen u ratu, a posle obnovljen.",
-      "Moj drug je novinar."
+      "Rođen sam u malom gradu.",
+      "Moj drug je novinar.",
+      "Rasprodato!"
      ]
     },
     {
@@ -1635,8 +1697,8 @@
       "Students founded the club."
      ],
      "distractors": [
-      "read",
-      "dog's"
+      "barbecue",
+      "what"
      ]
     },
     {
@@ -1662,8 +1724,8 @@
       "The bridge was built a hundred years ago."
      ],
      "distractors": [
-      "doctor",
-      "are"
+      "tomorrow",
+      "whole"
      ]
     },
     {
@@ -1772,8 +1834,8 @@
       "The flood destroyed the road."
      ],
      "distractors": [
-      "war",
-      "going"
+      "hungry",
+      "books"
      ]
     },
     {
@@ -1799,8 +1861,8 @@
       "The cellar is flooded again."
      ],
      "distractors": [
-      "of",
-      "belgrade"
+      "thief",
+      "renovated"
      ]
     },
     {
@@ -1826,8 +1888,8 @@
       "The reconstruction took three years."
      ],
      "distractors": [
-      "dog",
-      "saturday"
+      "city",
+      "sound"
      ]
     },
     {
@@ -1884,7 +1946,7 @@
      ],
      "distractors": [
       "slikali",
-      "Srpkinja"
+      "Srbin"
      ]
     },
     {
@@ -2022,9 +2084,9 @@
      "translation": "You're a legend! Thanks!",
      "answer": "pick",
      "options": [
-      "Ti si kralj! Hvala!",
-      "Stan je obnovljen i lep.",
-      "Nema povređenih."
+      "Hotel je izgrađen za godinu dana.",
+      "Rasprodato!",
+      "Ti si kralj! Hvala!"
      ]
     },
     {
@@ -2043,9 +2105,9 @@
      "translation": "A century has a hundred years.",
      "answer": "pick",
      "options": [
-      "Sve je završeno na vreme.",
-      "Jedan vek ima sto godina.",
-      "Pronađen je mali pas, zovite ovaj broj."
+      "Koncert je odložen za subotu.",
+      "Rođen sam u Italiji.",
+      "Jedan vek ima sto godina."
      ]
     },
     {
@@ -2064,9 +2126,9 @@
      "translation": "War is the worst thing.",
      "answer": "pick",
      "options": [
-      "Rat je najgora stvar.",
-      "Pas je pronađen živ i zdrav.",
-      "Most je srušen u ratu."
+      "Volim te zauvek.",
+      "Ovaj sir je napravljen na selu.",
+      "Rat je najgora stvar."
      ]
     },
     {
@@ -2085,9 +2147,9 @@
      "translation": "Our library has a lot of books.",
      "answer": "pick",
      "options": [
-      "Poznati glumac živi u našoj zgradi.",
-      "Knjiga je napisana u prošlom veku.",
-      "Naša biblioteka ima mnogo knjiga."
+      "Stan je obnovljen i lep.",
+      "Naša biblioteka ima mnogo knjiga.",
+      "Poznati glumac živi u našoj zgradi."
      ]
     },
     {

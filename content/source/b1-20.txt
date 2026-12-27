@@ -86,6 +86,15 @@ you: Dobar dan. Treba mi… kako se zove ona stvar koja služi za šrafove? = Go
 prodavacica: Šrafciger? = A screwdriver?
 you: Da, šrafciger! I treba mi ona stvar koju koristiš za eksere. = Yes, a screwdriver! And I need that thing you use for nails.
 prodavacica: Čekić. Šta još? = A hammer. What else?
+
+say prodavacica: Izvolite? = Can I help you? -> Treba mi ona stvar koja služi za šrafove. | Treba mi ona stvar koji služi za šrafove. | Izgubio sam se, ali Marko me je vodio.
+say prodavacica: Šta još? = What else? -> Ona stvar koju koristiš za eksere. | Ona stvar koja koristiš za eksere. | Da bih stigao na posao.
+fill: Treba mi ona stvar ___ otvara flaše. = I need that thing that opens bottles. -> koja | koji | koju
+s pick: Čekić. Šta još? = A hammer. What else?
+match: šrafciger = screwdriver; čekić = hammer; služi = (it) is for; šrafove = screws (as object); koristiš = you use
+
+## more Something like glue
+talk: Something like glue
 you: Treba mi nešto kao lepak, ali jače. Polica je pala sa zida. = I need something like glue, but stronger. A shelf has fallen off the wall.
 prodavacica: Onda Vam treba bušilica, ne lepak. = Then you need a drill, not glue.
 you: Bušilicu imam. Ili bolje: Marko ima. = I've got a drill. Or rather: Marko has.
@@ -94,10 +103,9 @@ you: Hvala! Mnogo ste ljubazni. = Thanks! You're very kind.
 
 qe: What's Alberto fixing? -> A shelf that fell off the wall | A door that doesn't close any more | A bike with a broken wheel
 qe: What does the shop assistant suggest instead of glue? -> A drill and screws | A hammer and nails | A roll of strong tape
-say prodavacica: Izvolite? = Can I help you? -> Treba mi ona stvar koja služi za šrafove. | Treba mi ona stvar koji služi za šrafove. | Izgubio sam se, ali Marko me je vodio.
-say prodavacica: Šta još? = What else? -> Ona stvar koju koristiš za eksere. | Ona stvar koja koristiš za eksere. | Da bih stigao na posao.
-fill: Treba mi ona stvar ___ otvara flaše. = I need that thing that opens bottles. -> koja | koji | koju
-match: šrafciger = screwdriver; čekić = hammer; lepak = glue; makaze = scissors; alat = tools
+s pick: Onda Vam treba bušilica, ne lepak. = Then you need a drill, not glue.
+s tiles-en: Evo, sve što Vam treba. = Here's everything you need.
+match: lepak = glue; makaze = scissors; alat = tools; jače = stronger; bušilica = drill
 
 ## lesson Koji, koja, koje [parts]
 s tiles: Čovek koji radi u gvožđari zna sve. = The man who works at the hardware shop knows everything.

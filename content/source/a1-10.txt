@@ -84,17 +84,25 @@ you: Radim. A ti? = I'm working. And you?
 una: Ja čekam Anu. = I'm waiting for Ana.
 you: Ja sad pišem nešto. Pišem ti kasnije! = I'm writing something now. I'll write to you later!
 una: Važi! = OK!
+
+qe: What is Alberto doing the first time Una asks? -> Working | Sleeping | Cooking
+say una: Šta radiš? = What are you doing? -> Radim. A ti? | Dobro sam. | Zovem se Alberto.
+q: “I'll write to you later”: -> Pišem ti kasnije. | Pišeš kasnije. | Čitam kasnije.
+s pick: Ja sad pišem nešto. Pišem ti kasnije! = I'm writing something now. I'll write to you later!
+match: radim = I work; čekam = I wait; sad = now; pišem = I write; nešto = something
+
+## more The second message
+talk: The second message
 una: Šta radiš sad? = What are you doing now?
 you: Ništa, odmaram. Gledam seriju. = Nothing, I'm resting. I'm watching a series.
 una: A ja kuvam! = And I'm cooking!
 you: Super! Vidimo se! = Great! See you!
 
-qe: What is Alberto doing the first time Una asks? -> Working | Sleeping | Cooking
 qe: What is Una doing at the end? -> Cooking | Reading | Watching a series
-say una: Šta radiš? = What are you doing? -> Radim. A ti? | Dobro sam. | Zovem se Alberto.
 say una: Šta radiš sad? = What are you doing now? -> Ništa, odmaram. | Ne razumem. | Iz Italije.
-q: “I'll write to you later”: -> Pišem ti kasnije. | Pišeš kasnije. | Čitam kasnije.
-match: radim = I work; gledam = I watch; kuvam = I cook; čekam = I wait; odmaram = I rest
+s pick: Ništa, odmaram. Gledam seriju. = Nothing, I'm resting. I'm watching a series.
+s tiles-en: A ja kuvam! = And I'm cooking!
+match: gledam = I watch; kuvam = I cook; odmaram = I rest; seriju = a series (as object)
 
 ## lesson -am verbs [parts]
 s tiles: Gledam seriju. = I'm watching a series.

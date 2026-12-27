@@ -92,6 +92,15 @@ jelena: Dobro došli u Novi Sad! Šta hoćete da vidite? = Welcome to Novi Sad! 
 you: Šta vredi videti? = What's worth seeing?
 jelena: Obavezno tvrđava! Petrovaradin, na obali Dunava. = Definitely the fortress! Petrovaradin, on the bank of the Danube.
 una: Prvo kafa na trgu, pa tvrđava. = First coffee in the square, then the fortress.
+
+qe: What does Jelena say they must see? -> The fortress | The museum | The church
+say you: Šta vredi videti? = What's worth seeing? -> Obavezno tvrđava! | Obavezno tvrđavu je! | U devet.
+s pick: Obavezno tvrđava! Petrovaradin, na obali Dunava. = Definitely the fortress! Petrovaradin, on the bank of the Danube.
+s tiles-en: Prvo kafa na trgu, pa tvrđava. = First coffee in the square, then the fortress.
+match: tvrđava = fortress; crkva = church; spomenik = monument; reka = river; šta vredi videti = what's worth seeing?
+
+## more The museum and the river
+talk: The museum and the river
 you: Ima li i muzej? Do kada radi? = Is there a museum too? Until when is it open?
 jelena: Do pet. Ulaznica je jeftina. = Until five. The ticket is cheap.
 una: Izvinite, možete li da nas slikate? = Excuse me, could you take a photo of us?
@@ -100,12 +109,11 @@ you: Hvala! Pogled na Dunav je predivan. = Thanks! The view of the Danube is gor
 jelena: Uveče idemo na obalu, ima puno kafića. = In the evening we're going to the riverbank, there are lots of cafés.
 una: Bilo je predivno! Hvala, Jelena! = It was wonderful! Thanks, Jelena!
 
-qe: What does Jelena say they must see? -> The fortress | The museum | The church
 qe: Until when is the museum open? -> Until five | Until ten | All night
-say you: Šta vredi videti? = What's worth seeing? -> Obavezno tvrđava! | Obavezno tvrđavu je! | U devet.
 say una: Možete li da nas slikate? = Could you take a photo of us? -> Naravno! | Naravno je! | Slikate.
 q: “Until when is the museum open?”: -> Do kada radi muzej? | Do kada muzej je? | Kada radi do muzej?
-match: muzej = museum; tvrđava = fortress; crkva = church; spomenik = monument; reka = river
+s pick: Hvala! Pogled na Dunav je predivan. = Thanks! The view of the Danube is gorgeous.
+match: muzej = museum; ulaznica = (entrance) ticket; pogled = view; predivan = gorgeous (masculine); na obalu = to the riverbank
 
 ## lesson What's worth seeing? [parts]
 s tiles: Šta vredi videti? = What's worth seeing?

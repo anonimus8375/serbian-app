@@ -83,6 +83,15 @@ una: Marko, ovo je Alberto. = Marko, this is Alberto.
 marko: Zdravo! Ja sam Marko. = Hi! I'm Marko.
 you: Drago mi je! = Nice to meet you!
 marko: I meni! A ovo je moja devojka. = Me too! And this is my girlfriend.
+
+q: What do you say when you meet someone? -> Drago mi je! | Laku noć! | Šta ima?
+say ana: Drago mi je, Alberto. = Nice to meet you, Alberto. -> I meni, Ana. | Doviđenja, Ana. | Dobro sam.
+s pick: Marko, ovo je Alberto. = Marko, this is Alberto.
+s tiles-en: I meni! A ovo je moja devojka. = Me too! And this is my girlfriend.
+match: devojka = girlfriend; ovo = this; ovo je = this is; ja = I; drago mi je = nice to meet you
+
+## more Ana joins you
+talk: Ana joins you
 ana: Zdravo! Zovem se Ana. A kako se ti zoveš? = Hi! My name is Ana. And what's your name?
 you: Zovem se Alberto. = My name is Alberto.
 ana: Drago mi je, Alberto. = Nice to meet you, Alberto.
@@ -90,11 +99,10 @@ you: I meni, Ana. = Nice to meet you too, Ana.
 una: Marko je moj drug, a Ana je moja drugarica. = Marko is my friend, and Ana is my friend.
 
 qe: Who is Ana? -> Marko's girlfriend | A waitress in the café | Una's sister
-q: What do you say when you meet someone? -> Drago mi je! | Laku noć! | Šta ima?
-say ana: Drago mi je, Alberto. = Nice to meet you, Alberto. -> I meni, Ana. | Doviđenja, Ana. | Dobro sam.
 say marko: Kako se zoveš? = What's your name? -> Zovem se Alberto. | Kako se zoveš? | Drago mi je.
 qe: “Zovem se Ana” means: -> My name is Ana | This is Ana | Ana is my friend
-match: ime = name; drug = friend (male); devojka = girlfriend; ovo = this; on = he
+s pick: Drago mi je, Alberto. = Nice to meet you, Alberto.
+match: drug = friend (male); ime = name; on = he; zovem se = my name is; zoveš = (you) call
 
 ## lesson My name is… [parts]
 s tiles: Zovem se Alberto. = My name is Alberto.

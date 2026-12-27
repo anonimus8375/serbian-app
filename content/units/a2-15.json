@@ -328,7 +328,104 @@
        "speaker": "you",
        "text": "U sredu neću moći, imam sastanak.",
        "translation": "On Wednesday I won't be able to, I have a meeting."
-      },
+      }
+     ],
+     "instruction": "Sunday evening: plans for the week"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "Why can't Alberto go to dinner on Wednesday?",
+     "optionsLang": "en",
+     "options": [
+      "He's ill",
+      "He has a meeting",
+      "He's working late"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "Šta ćeš raditi sutra?",
+     "translation": "What will you do tomorrow?",
+     "options": [
+      "Sutra ću raditi do pet.",
+      "Raditi ću.",
+      "Sutra sam radim do pet."
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "Hoćeš li doći u sredu?",
+     "translation": "Will you come on Wednesday?",
+     "options": [
+      "Hoću li.",
+      "Neću mogu, izvini.",
+      "Neću moći, izvini."
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Šta ćeš raditi ove nedelje?",
+     "translation": "What will you do this week?",
+     "answer": "pick",
+     "options": [
+      "Ići ćemo u grad posle večere.",
+      "Nećeš verovati!",
+      "Šta ćeš raditi ove nedelje?"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "ću",
+       "(I) will"
+      ],
+      [
+       "nećeš",
+       "you won't"
+      ],
+      [
+       "neću moći",
+       "I won't be able to"
+      ],
+      [
+       "ćete",
+       "(you) will"
+      ],
+      [
+       "šta ćeš raditi",
+       "what will you do?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-15-l1b",
+   "title": "And Luka?",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "una",
        "text": "Dobro. A u petak?",
@@ -355,23 +452,10 @@
        "translation": "Excellent! I'll tell you tomorrow if I can."
       }
      ],
-     "instruction": "Sunday evening: plans for the week"
+     "instruction": "And Luka?"
     },
     {
      "id": "e2",
-     "reviewed": true,
-     "type": "choice",
-     "question": "Why can't Alberto go to dinner on Wednesday?",
-     "optionsLang": "en",
-     "options": [
-      "He's ill",
-      "He has a meeting",
-      "He's working late"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "Who will cook on Friday?",
@@ -384,35 +468,7 @@
      "correct": 1
     },
     {
-     "id": "e4",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Šta ćeš raditi sutra?",
-     "translation": "What will you do tomorrow?",
-     "options": [
-      "Sutra ću raditi do pet.",
-      "Raditi ću.",
-      "Sutra sam radim do pet."
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e5",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Hoćeš li doći u sredu?",
-     "translation": "Will you come on Wednesday?",
-     "options": [
-      "Hoću li.",
-      "Neću mogu, izvini.",
-      "Neću moći, izvini."
-     ],
-     "correct": 2
-    },
-    {
-     "id": "e6",
+     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "“We'll go to the seaside”:",
@@ -425,29 +481,56 @@
      "correct": 1
     },
     {
-     "id": "e7",
+     "id": "e4",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Dobro. A u petak?",
+     "translation": "OK. And on Friday?",
+     "answer": "pick",
+     "options": [
+      "Dobro. A u petak?",
+      "Mi ćemo da idemo peške.",
+      "Ja ću da kuvam, a ti ćeš da pereš sudove."
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Super. I šta ćemo sa Lukom?",
+     "accepted": [
+      "Great. And what are we doing about Luka?"
+     ],
+     "distractors": [
+      "i've",
+      "nice"
+     ]
+    },
+    {
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
-      [
-       "ću",
-       "(I) will"
-      ],
       [
        "ćemo",
        "(we) will"
       ],
       [
-       "ćete",
+       "ćeš",
        "(you) will"
       ],
       [
-       "nećeš",
-       "you won't"
+       "sledećeg meseca",
+       "next month"
       ],
       [
-       "neću moći",
-       "I won't be able to"
+       "planiram",
+       "I'm planning"
+      ],
+      [
+       "ići",
+       "to go"
       ]
      ]
     }
@@ -470,7 +553,7 @@
      ],
      "distractors": [
       "karte",
-      "imate"
+      "imamo"
      ],
      "grammar": "future"
     },
@@ -490,9 +573,9 @@
      "translation": "On Saturday I'll sleep until noon.",
      "answer": "pick",
      "options": [
+      "Hoće li Una doći?",
       "U subotu ću spavati do podne.",
-      "Hoće li biti hladno?",
-      "Šta ćeš raditi?"
+      "Sledećeg meseca ćemo ići na more."
      ]
     },
     {
@@ -530,8 +613,8 @@
       "Tomorrow I'll go to granny's."
      ],
      "distractors": [
-      "i'm",
-      "it"
+      "at",
+      "next"
      ]
     },
     {
@@ -615,9 +698,9 @@
      "translation": "We'll go into town.",
      "answer": "pick",
      "options": [
-      "Mi ćemo ići u grad.",
-      "Šta ćete raditi preko vikenda?",
-      "Hoćete li doći u subotu?"
+      "Hoćete li doći u subotu?",
+      "Ja ću pokušati da kuvam.",
+      "Mi ćemo ići u grad."
      ]
     },
     {
@@ -655,8 +738,8 @@
       "Marko will come at eight."
      ],
      "distractors": [
-      "planning",
-      "watch"
+      "cold",
+      "and"
      ]
     },
     {
@@ -719,8 +802,8 @@
       "Ja ću da kuvam."
      ],
      "distractors": [
-      "fakultet",
-      "moj"
+      "studira",
+      "ovo"
      ],
      "grammar": "future-da"
     },
@@ -740,9 +823,9 @@
      "translation": "We'll walk.",
      "answer": "pick",
      "options": [
-      "Ja ću da spavam ceo dan!",
-      "Una će doći kasno.",
-      "Mi ćemo da idemo peške."
+      "Hoćeš li doći?",
+      "Mi ćemo da idemo peške.",
+      "Ja ću da kuvam."
      ]
     },
     {
@@ -765,8 +848,8 @@
       "Una will come tomorrow."
      ],
      "distractors": [
-      "dishes",
-      "coming"
+      "is",
+      "next"
      ]
     },
     {
@@ -844,7 +927,7 @@
       "Neću moći."
      ],
      "distractors": [
-      "programerka",
+      "programer",
       "zbog"
      ],
      "grammar": "wont"
@@ -865,9 +948,9 @@
      "translation": "Marko won't come.",
      "answer": "pick",
      "options": [
-      "Mi ćemo da idemo peške.",
-      "Marko će doći u osam.",
-      "Marko neće doći."
+      "Marko neće doći.",
+      "Šta ćeš da radiš?",
+      "Nećeš verovati!"
      ]
     },
     {
@@ -890,8 +973,8 @@
       "You won't cook tonight!"
      ],
      "distractors": [
-      "at",
-      "noon"
+      "friday",
+      "who's"
      ]
     },
     {
@@ -989,9 +1072,9 @@
      "translation": "Will Una come?",
      "answer": "pick",
      "options": [
-      "Planiram da idem na more.",
-      "Sve će biti u redu.",
-      "Hoće li Una doći?"
+      "Marko neće doći.",
+      "Hoće li Una doći?",
+      "Mogu li da spavam? Hoću da spavam!"
      ]
     },
     {
@@ -1028,8 +1111,8 @@
       "I'll tell you tomorrow."
      ],
      "distractors": [
-      "asking",
-      "now"
+      "what",
+      "after"
      ]
     },
     {
@@ -1112,9 +1195,9 @@
      "translation": "I'm planning to go to the seaside.",
      "answer": "pick",
      "options": [
-      "Šta ćeš raditi leti?",
-      "U subotu ću spavati do podne.",
-      "Planiram da idem na more."
+      "Idemo na večeru kod mame.",
+      "Planiram da idem na more.",
+      "Šta ćeš da radiš?"
      ]
     },
     {
@@ -1137,8 +1220,8 @@
       "I'll try to come."
      ],
      "distractors": [
-      "seaside",
-      "una"
+      "next",
+      "tired"
      ]
     },
     {
@@ -1219,9 +1302,9 @@
      "translation": "Will it be cold?",
      "answer": "pick",
      "options": [
-      "Una će da dođe u šest.",
-      "Neću moći.",
-      "Hoće li biti hladno?"
+      "Hoće li biti hladno?",
+      "Luka će doći sledećeg meseca.",
+      "Planiram da idem na more."
      ]
     },
     {
@@ -1240,9 +1323,9 @@
      "translation": "Will you see the film?",
      "answer": "pick",
      "options": [
-      "Planiram da idem na more.",
+      "Ići ćemo u grad posle večere.",
       "Hoćeš li videti film?",
-      "Ja ću reći Uni."
+      "Nećeš verovati!"
      ]
     },
     {
@@ -1261,9 +1344,9 @@
      "translation": "I'll tell Una.",
      "answer": "pick",
      "options": [
-      "Ko pita?",
-      "Ja ću pokušati da dođem.",
-      "Ja ću reći Uni."
+      "Ja ću reći Uni.",
+      "Hoćeš li doći na večeru?",
+      "Hoćeš li kuvati večeras?"
      ]
     },
     {
@@ -1282,9 +1365,9 @@
      "translation": "Mum's asking if you're coming.",
      "answer": "pick",
      "options": [
-      "Ne mogu verovati!",
+      "Luka dolazi sledećeg meseca.",
       "Mama pita da li dolaziš.",
-      "Teško je verovati!"
+      "Ja ću gledati utakmicu."
      ]
     },
     {
@@ -1303,9 +1386,9 @@
      "translation": "Will Marko come later? No, now!",
      "answer": "pick",
      "options": [
-      "Marko će da dođe kasnije? Ne, sad!",
-      "Ja ću pokušati da dođem.",
-      "Ja ću gledati utakmicu."
+      "Dobro. A u petak?",
+      "Ja ću da spavam ceo dan!",
+      "Marko će da dođe kasnije? Ne, sad!"
      ]
     }
    ]
@@ -1332,9 +1415,9 @@
      "translation": "We're going to Mum's for dinner.",
      "answer": "pick",
      "options": [
+      "Hoćeš li videti Marka?",
       "Idemo na večeru kod mame.",
-      "Ja ću reći Uni.",
-      "Hoćeš li kuvati večeras?"
+      "Teško je verovati!"
      ]
     },
     {
@@ -1353,9 +1436,9 @@
      "translation": "Tomorrow we'll sleep until noon.",
      "answer": "pick",
      "options": [
-      "Marko neće doći.",
-      "Sutra ćemo spavati do podne.",
-      "Šta ćete raditi preko vikenda?"
+      "Šta ćete raditi za vikend?",
+      "Una će da dođe sutra.",
+      "Sutra ćemo spavati do podne."
      ]
     },
     {
@@ -1374,9 +1457,9 @@
      "translation": "Una will come at six.",
      "answer": "pick",
      "options": [
+      "Hoćeš li videti film?",
       "Una će da dođe u šest.",
-      "Neću raditi u petak.",
-      "Luka dolazi sledećeg meseca."
+      "Šta ćeš raditi ove nedelje?"
      ]
     },
     {
@@ -1387,9 +1470,9 @@
      "translation": "You won't believe it!",
      "answer": "pick",
      "options": [
-      "Luka će doći sledećeg meseca.",
-      "Šta ćete raditi preko vikenda?",
-      "Nećeš verovati!"
+      "Nećeš verovati!",
+      "Šta ćeš raditi leti?",
+      "Hoćeš li doći na večeru?"
      ]
     }
    ]
@@ -1433,8 +1516,8 @@
       "That's a promise."
      ],
      "distractors": [
-      "day",
-      "won't"
+      "able",
+      "everything"
      ]
     },
     {
@@ -1460,8 +1543,8 @@
       "What do you intend to do?"
      ],
      "distractors": [
-      "cook",
-      "i'm"
+      "i've",
+      "we're"
      ]
     },
     {
@@ -1496,7 +1579,7 @@
      ],
      "distractors": [
       "jabuka",
-      "tako"
+      "zna"
      ]
     },
     {
@@ -1518,7 +1601,7 @@
      ],
      "distractors": [
       "kasnimo",
-      "radiš"
+      "radim"
      ]
     }
    ]
@@ -1558,8 +1641,8 @@
       "I'll come as soon as possible."
      ],
      "distractors": [
-      "you're",
-      "we're"
+      "is",
+      "cook"
      ]
     },
     {
@@ -1585,8 +1668,8 @@
       "Next weekend we'll sleep!"
      ],
      "distractors": [
-      "dishes",
-      "fine"
+      "cook",
+      "i'll"
      ]
     },
     {
@@ -1608,7 +1691,7 @@
       "Ubrzo će doći autobus."
      ],
      "distractors": [
-      "moje",
+      "moja",
       "reći"
      ]
     },
@@ -1782,8 +1865,8 @@
      "answer": "pick",
      "options": [
       "Neću ići, umoran sam.",
-      "Ja ću da kuvam, a ti ćeš da pereš sudove.",
-      "Teško je verovati!"
+      "Luka dolazi sledećeg meseca.",
+      "Mama pita da li dolaziš."
      ]
     },
     {
@@ -1802,9 +1885,9 @@
      "translation": "Will you see Marko?",
      "answer": "pick",
      "options": [
-      "Teško je verovati!",
-      "Sledećeg meseca ćemo ići na more.",
-      "Hoćeš li videti Marka?"
+      "Ja ću da spavam ceo dan!",
+      "Hoćeš li videti Marka?",
+      "Neću moći."
      ]
     },
     {

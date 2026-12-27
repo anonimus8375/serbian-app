@@ -128,18 +128,26 @@ you: Dvadesetog marta. A tebi? = On the twentieth of March. And yours?
 una: Dvanaestog oktobra. Nemoj da zaboraviš! = On the twelfth of October. Don't forget!
 you: Neću! A naša godišnjica? = I won't! And our anniversary?
 una: U julu, kad smo se upoznali na moru. = In July, when we met at the seaside.
+
+qe: When is Alberto's birthday? -> On the twentieth of March | In July | On the twelfth of October
+say una: Kad ti je rođendan? = When's your birthday? -> Dvadesetog marta. | Dvadeseti mart je. | U martu je dvadeseti.
+q: “In August”: -> u avgustu | u avgust | na avgustu
+s pick: Dvanaestog oktobra. Nemoj da zaboraviš! = On the twelfth of October. Don't forget!
+match: godišnjica = anniversary; praznik = public holiday; datum = date; kalendar = calendar; dvadesetog = (on the) twentieth
+
+## more The family holidays
+talk: The family holidays
 you: Tačno. A kada je vaša slava? = Right. And when is your family's slava?
 una: Naša slava je Sveti Nikola, devetnaestog decembra. Dolazi cela porodica! = Our slava is Saint Nicholas, on the nineteenth of December. The whole family comes!
 you: A za Novu godinu? = And for New Year?
 una: Prvog januara smo kod kuće, a sedmog januara, za Božić, kod mame. = On the first of January we're at home, and on the seventh, for Christmas, at Mum's.
 you: Super, sad znam sve! = Great, now I know everything!
 
-qe: When is Alberto's birthday? -> On the twentieth of March | In July | On the twelfth of October
 qe: When is the family's slava? -> On the nineteenth of December | On the seventh of January | In July
-say una: Kad ti je rođendan? = When's your birthday? -> Dvadesetog marta. | Dvadeseti mart je. | U martu je dvadeseti.
 say una: Koji je danas datum? = What's the date today? -> Danas je peti jul. | Danas je petog jula je. | Peti je.
-q: “In August”: -> u avgustu | u avgust | na avgustu
-match: godišnjica = anniversary; praznik = public holiday; Božić = Christmas; slava = slava; datum = date
+s pick: Tačno. A kada je vaša slava? = Right. And when is your family's slava?
+s tiles-en: A za Novu godinu? = And for New Year?
+match: Božić = Christmas; slava = slava; Sveti Nikola = Saint Nicholas (19 December); devetnaestog = (on the) nineteenth; decembra = December (in dates)
 
 ## lesson Months [parts]
 s tiles: U avgustu idemo kod babe. = In August we're going to granny's.

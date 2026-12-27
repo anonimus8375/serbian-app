@@ -433,36 +433,6 @@
        "speaker": "duda",
        "text": "Prstohvat. Uvek prvo prstohvat, pa probaj.",
        "translation": "A pinch. Always a pinch first, then taste it."
-      },
-      {
-       "speaker": "you",
-       "text": "Baba… vidim dim.",
-       "translation": "Granny… I can see smoke."
-      },
-      {
-       "speaker": "duda",
-       "text": "Ugasi rernu! Skini poklopac! Otvori prozor!",
-       "translation": "Turn the oven off! Take the lid off! Open the window!"
-      },
-      {
-       "speaker": "you",
-       "text": "Meso je malo zagorelo…",
-       "translation": "The meat's a bit burnt…"
-      },
-      {
-       "speaker": "duda",
-       "text": "Nema veze. Otkako kuvam, meni je zagorelo sto puta.",
-       "translation": "Never mind. Ever since I've been cooking, I've burnt things a hundred times."
-      },
-      {
-       "speaker": "una",
-       "text": "Stigla sam! Ljubavi, zašto ima dima?",
-       "translation": "I'm here! Darling, why is there smoke?"
-      },
-      {
-       "speaker": "you",
-       "text": "To su… začini! Sedi, čim ocedim krompir, jedemo.",
-       "translation": "It's… the spices! Sit down, as soon as I drain the potatoes, we'll eat."
       }
      ],
      "instruction": "Cooking with Duda on the phone"
@@ -496,19 +466,6 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "choice",
-     "question": "What went wrong?",
-     "optionsLang": "en",
-     "options": [
-      "The soup's too salty",
-      "The meat burnt",
-      "The water didn't boil"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "e5",
-     "reviewed": true,
      "type": "dialogue",
      "speaker": "duda",
      "line": "Kad da staviš krompir?",
@@ -521,21 +478,7 @@
      "correct": 2
     },
     {
-     "id": "e6",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Dolaziš?",
-     "translation": "Are you coming?",
-     "options": [
-      "Ne idem dok ne završim.",
-      "Na kraju je sve bilo u redu.",
-      "Ne idem dok završim."
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e7",
+     "id": "e5",
      "reviewed": true,
      "type": "fill",
      "text": "Čekaj ___ ne dođem.",
@@ -551,7 +494,7 @@
      "grammar": "until"
     },
     {
-     "id": "e8",
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
@@ -560,16 +503,131 @@
        "pot"
       ],
       [
-       "poklopac",
-       "lid"
-      ],
-      [
        "brašno",
        "flour"
       ],
       [
-       "testo",
-       "dough"
+       "proključa",
+       "comes to the boil"
+      ],
+      [
+       "seckaj",
+       "chop! (to a friend)"
+      ],
+      [
+       "čen",
+       "clove (of garlic)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-03-l1b",
+   "title": "Smoke in the kitchen",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
+      {
+       "speaker": "you",
+       "text": "Baba… vidim dim.",
+       "translation": "Granny… I can see smoke."
+      },
+      {
+       "speaker": "duda",
+       "text": "Ugasi rernu! Skini poklopac! Otvori prozor!",
+       "translation": "Turn the oven off! Take the lid off! Open the window!"
+      },
+      {
+       "speaker": "you",
+       "text": "Meso je malo zagorelo…",
+       "translation": "The meat's a bit burnt…"
+      },
+      {
+       "speaker": "duda",
+       "text": "Nema veze. Otkako kuvam, meni je zagorelo sto puta.",
+       "translation": "Never mind. Ever since I've been cooking, I've burnt things a hundred times."
+      },
+      {
+       "speaker": "una",
+       "text": "Stigla sam! Ljubavi, zašto ima dima?",
+       "translation": "I'm here! Darling, why is there smoke?"
+      },
+      {
+       "speaker": "you",
+       "text": "To su… začini! Sedi, čim ocedim krompir, jedemo.",
+       "translation": "It's… the spices! Sit down, as soon as I drain the potatoes, we'll eat."
+      }
+     ],
+     "instruction": "Smoke in the kitchen"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "What went wrong?",
+     "optionsLang": "en",
+     "options": [
+      "The soup's too salty",
+      "The meat burnt",
+      "The water didn't boil"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "Dolaziš?",
+     "translation": "Are you coming?",
+     "options": [
+      "Ne idem dok ne završim.",
+      "Na kraju je sve bilo u redu.",
+      "Ne idem dok završim."
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Ugasi rernu! Skini poklopac!",
+     "accepted": [
+      "Turn the oven off! Take the lid off!"
+     ],
+     "distractors": [
+      "salt",
+      "after"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Stigla sam! Ljubavi, zašto ima dima?",
+     "translation": "I'm here! Darling, why is there smoke?",
+     "answer": "pick",
+     "options": [
+      "Dok si ti spavao, meso je zagorelo.",
+      "Stigla sam! Ljubavi, zašto ima dima?",
+      "Dodaj prstohvat bibera."
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "poklopac",
+       "lid"
       ],
       [
        "dim",
@@ -578,6 +636,14 @@
       [
        "začini",
        "spices"
+      ],
+      [
+       "testo",
+       "dough"
+      ],
+      [
+       "zagorelo",
+       "burnt (neuter)"
       ]
      ]
     }
@@ -600,7 +666,7 @@
      ],
      "distractors": [
       "nedostatak",
-      "njegova"
+      "njegov"
      ],
      "grammar": "time-clauses"
     },
@@ -621,8 +687,8 @@
      "answer": "pick",
      "options": [
       "Čim je voda proključala, stavio sam poklopac.",
-      "Ne idem dok ne završim.",
-      "Dodaj prstohvat bibera."
+      "Otkako te znam, srećan sam.",
+      "Sve dok ima dima, prozor je otvoren."
      ]
     },
     {
@@ -645,8 +711,8 @@
       "As soon as she tasted it, she said: it needs salt!"
      ],
      "distractors": [
-      "now",
-      "until"
+      "everything's",
+      "pie's"
      ]
     },
     {
@@ -749,9 +815,9 @@
      "translation": "While I chop, you beat the eggs.",
      "answer": "pick",
      "options": [
-      "Vidiš li onaj dim?",
-      "Zovi me kad god hoćeš.",
-      "Dok ja seckam, ti umuti jaja."
+      "Dok ja seckam, ti umuti jaja.",
+      "Čim stignem, javiću ti.",
+      "Otkako živim u Srbiji, jedem beli luk."
      ]
     },
     {
@@ -774,8 +840,8 @@
       "While you were asleep, the meat burnt."
      ],
      "distractors": [
-      "it",
-      "sarma"
+      "fine",
+      "till"
      ]
     },
     {
@@ -857,7 +923,7 @@
       "Ne idem dok ne završim."
      ],
      "distractors": [
-      "učim",
+      "znaš",
       "ručam"
      ],
      "grammar": "until"
@@ -879,8 +945,8 @@
      "answer": "pick",
      "options": [
       "Ostani dok ne prestane kiša.",
-      "Šećer? Samo jedna kašičica.",
-      "Zovi me kad god hoćeš."
+      "Ocedi testeninu čim je gotova.",
+      "Gde je poklopac za ovaj lonac?"
      ]
     },
     {
@@ -903,8 +969,8 @@
       "As long as there's smoke, the window's open."
      ],
      "distractors": [
-      "it",
-      "half"
+      "pinch",
+      "he"
      ]
     },
     {
@@ -1007,9 +1073,9 @@
      "translation": "Since she's been working from home, Una cooks more.",
      "answer": "pick",
      "options": [
-      "Umuti jaja sa šećerom.",
-      "Shvatio sam da nemam strpljenja.",
-      "Otkako radi od kuće, Una više kuva."
+      "Čorba je gusta, dodaj malo vode.",
+      "Otkako radi od kuće, Una više kuva.",
+      "Čim je voda proključala, stavio sam poklopac."
      ]
     },
     {
@@ -1032,8 +1098,8 @@
       "It's been seventy years since Granny baked her first pie."
      ],
      "distractors": [
-      "call",
-      "while"
+      "healthy",
+      "tell"
      ]
     },
     {
@@ -1132,9 +1198,9 @@
      "translation": "After we'd eaten, we talked till midnight.",
      "answer": "pick",
      "options": [
-      "Kad god ima strpljenja, Alberto odlično kuva.",
-      "Nakon što smo jeli, pričali smo do ponoći.",
-      "Začini su na polici."
+      "Za dobru sarmu treba strpljenje.",
+      "Ajvar je ljut, treba mi voda!",
+      "Nakon što smo jeli, pričali smo do ponoći."
      ]
     },
     {
@@ -1157,8 +1223,8 @@
       "Not until the pizza burnt did I remember."
      ],
      "distractors": [
-      "long",
-      "and"
+      "don't",
+      "we're"
      ]
     },
     {
@@ -1261,9 +1327,9 @@
      "translation": "Whenever I go to Granny's, I eat for three.",
      "answer": "pick",
      "options": [
-      "Pre nego što odeš, ugasi svetlo.",
-      "Dok si ti spavao, meso je zagorelo.",
-      "Kad god dođem kod babe, jedem za troje."
+      "Kad god dođem kod babe, jedem za troje.",
+      "Kad god ima strpljenja, Alberto odlično kuva.",
+      "Ocedi testeninu čim je gotova."
      ]
     },
     {
@@ -1286,8 +1352,8 @@
       "The ajvar's hot, I need water!"
      ],
      "distractors": [
-      "pasta",
-      "before"
+      "see",
+      "we're"
      ]
     },
     {
@@ -1375,9 +1441,9 @@
      "translation": "Which spices go into sarma?",
      "answer": "pick",
      "options": [
-      "Dok čekam, čitam.",
-      "Šećer? Samo jedna kašičica.",
-      "Koji začini idu u sarmu?"
+      "Koji začini idu u sarmu?",
+      "Stigla sam! Ljubavi, zašto ima dima?",
+      "Testo je gotovo, sad u rernu!"
      ]
     },
     {
@@ -1396,9 +1462,9 @@
      "translation": "The fire's small, but there's a lot of smoke.",
      "answer": "pick",
      "options": [
-      "Dođi kad god hoćeš.",
-      "Za dobru sarmu treba strpljenje.",
-      "Vatra je mala, ali ima puno dima."
+      "Koji začini idu u sarmu?",
+      "Vatra je mala, ali ima puno dima.",
+      "Zovi me kad god hoćeš."
      ]
     },
     {
@@ -1417,9 +1483,9 @@
      "translation": "Now I've got it!",
      "answer": "pick",
      "options": [
-      "Sad sam shvatio!",
-      "Ocedi testeninu čim je gotova.",
-      "Dok ja seckam, ti umuti jaja."
+      "Čim završim, idem kući.",
+      "Čim je probala, rekla je: treba soli!",
+      "Sad sam shvatio!"
      ]
     },
     {
@@ -1438,9 +1504,9 @@
      "translation": "For good sarma you need patience.",
      "answer": "pick",
      "options": [
-      "Gde je poklopac za ovaj lonac?",
-      "Ostani dok ne prestane kiša.",
-      "Za dobru sarmu treba strpljenje."
+      "Tek kad je pica zagorela, setio sam se.",
+      "Za dobru sarmu treba strpljenje.",
+      "Dok ja seckam, ti umuti jaja."
      ]
     },
     {
@@ -1451,9 +1517,9 @@
      "translation": "The milk's burnt!",
      "answer": "pick",
      "options": [
+      "Pre nego što umutiš jaja, operi ruke.",
       "Mleko je zagorelo!",
-      "Sve dok smo zajedno, sve je u redu.",
-      "Otkako živim u Srbiji, jedem beli luk."
+      "Otkako je baba ispekla prvu pitu, prošlo je sedamdeset godina."
      ]
     },
     {
@@ -1464,9 +1530,9 @@
      "translation": "Patience, dear, patience!",
      "answer": "pick",
      "options": [
+      "Dođi kad god hoćeš.",
       "Strpljenje, sine, strpljenje!",
-      "Testo je gotovo, sad u rernu!",
-      "Kad god ima strpljenja, Alberto odlično kuva."
+      "Čim voda proključa, stavi testeninu."
      ]
     }
    ]
@@ -1493,9 +1559,9 @@
      "translation": "Granny bakes a pie in half an hour.",
      "answer": "pick",
      "options": [
-      "Otkako te znam, srećan sam.",
-      "Čim je probala, rekla je: treba soli!",
-      "Baba ispeče pitu za pola sata."
+      "Baba ispeče pitu za pola sata.",
+      "Otkako te znam, bolje kuvam.",
+      "Čim je probala, rekla je: treba soli!"
      ]
     },
     {
@@ -1528,8 +1594,8 @@
      "translation": "Call me after you finish.",
      "answer": "pick",
      "options": [
-      "Beli luk je zdrav.",
-      "Otkako te znam, bolje kuvam.",
+      "Volim gust jogurt.",
+      "Razmisli pre nego što kažeš.",
       "Nakon što završiš, pozovi me."
      ]
     },
@@ -1549,9 +1615,9 @@
      "translation": "I'm chopping the onion, and you're crying.",
      "answer": "pick",
      "options": [
-      "Otkako radi od kuće, Una više kuva.",
-      "Luk seckam ja, a ti plačeš.",
-      "Volim gust jogurt."
+      "Čim stignem, javiću ti.",
+      "Mleko je zagorelo!",
+      "Luk seckam ja, a ti plačeš."
      ]
     }
    ]
@@ -1595,8 +1661,8 @@
       "Just a moment, please."
      ],
      "distractors": [
-      "yogurt",
-      "lid"
+      "on",
+      "window's"
      ]
     },
     {
@@ -1622,8 +1688,8 @@
       "The previous flat was smaller."
      ],
      "distractors": [
-      "for",
-      "realised"
+      "chopping",
+      "ajvar's"
      ]
     },
     {
@@ -1720,8 +1786,8 @@
       "It rains constantly."
      ],
      "distractors": [
-      "long",
-      "flour"
+      "cook",
+      "dishes"
      ]
     },
     {
@@ -1747,8 +1813,8 @@
       "This meeting is endless."
      ],
      "distractors": [
-      "chopping",
-      "going"
+      "take",
+      "talked"
      ]
     },
     {
@@ -1910,9 +1976,9 @@
      "translation": "Add a pinch of pepper.",
      "answer": "pick",
      "options": [
-      "Dodaj prstohvat bibera.",
-      "Sad sam shvatio!",
-      "Otkako radi od kuće, Una više kuva."
+      "Baba ispeče pitu za pola sata.",
+      "Čorba je gusta, dodaj malo vode.",
+      "Dodaj prstohvat bibera."
      ]
     },
     {
@@ -1924,8 +1990,8 @@
      "answer": "pick",
      "options": [
       "Šećer? Samo jedna kašičica.",
-      "Kad god dođem kod babe, jedem za troje.",
-      "Pre nego što odeš, ugasi svetlo."
+      "Tek kad je pica zagorela, setio sam se.",
+      "Kad god kuvam, svuda je brašno."
      ]
     },
     {
@@ -1944,9 +2010,9 @@
      "translation": "Where's the lid for this pot?",
      "answer": "pick",
      "options": [
-      "Otkako te znam, bolje kuvam.",
-      "Volim gust jogurt.",
-      "Gde je poklopac za ovaj lonac?"
+      "Čim stignem, javiću ti.",
+      "Gde je poklopac za ovaj lonac?",
+      "Dok čekam, čitam."
      ]
     },
     {
@@ -1965,9 +2031,9 @@
      "translation": "One clove of garlic is enough.",
      "answer": "pick",
      "options": [
-      "Dok čekam, čitam.",
       "Jedan čen belog luka je dovoljno.",
-      "Dok ti kuvaš, ja perem sudove."
+      "Kad god dođem kod babe, jedem za troje.",
+      "Čekaj dok ne dođem."
      ]
     }
    ]

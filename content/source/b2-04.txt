@@ -122,6 +122,16 @@ stefan: Koliko tačno? = By how much exactly?
 you: Deset procenata, što znači da su i prihodi porasli. = Ten per cent, which means that revenues have gone up too.
 direktorka: A troškovi? = And costs?
 you: Kao drugo, troškovi. Smanjili smo ih, tako da je ovo naš najbolji kvartal. = Secondly, costs. We've reduced them, so this is our best quarter.
+
+qe: What do the results show? -> Sales have grown | Sales have fallen | Nothing's changed
+say stefan: Zašto idemo peške? = Why are we walking? -> Nema autobusa, tako da nemamo izbora. | Nema autobusa, tako što nemamo izbora. | Visok, ćelav, sa bradom.
+fill: Radi do pet, ___ stiže u šest. = He works till five, which means that he arrives at six. -> što znači da | zato što | iako
+grammar: result-links
+s pick: Izvolite, Alberto. Publika čeka! = Go ahead, Alberto. The audience is waiting!
+match: prodaja = sales; prihod = revenue; rast = growth; publika = audience; rezultati = results
+
+## more The conclusion
+talk: The conclusion
 stefan: A konkurencija? = And the competition?
 you: Na italijanskom tržištu ima pad. Stoga je ovo naša prilika. = In the Italian market there's a drop. This is therefore our opportunity.
 direktorka: Dakle, koji je Vaš zaključak? = So what's your conclusion?
@@ -130,14 +140,11 @@ direktorka: Zanimljivo. Pričaćemo o uslovima u petak. = Interesting. We'll tal
 you: Hvala na pažnji. = Thank you for your attention.
 stefan: Svaka čast, brate! Na kraju krajeva, tremu niko nije video. = Well done, bro! After all, nobody saw you were nervous.
 
-qe: What do the results show? -> Sales have grown | Sales have fallen | Nothing's changed
 qe: What's happening with the competition in Italy? -> It's down | It's growing fast | There isn't any
 qe: What is Alberto's conclusion? -> Somebody's needed in Milan, but not every day | They should leave Italy and open an office in Niš | He must move to Milan before the end of the year
 say direktorka: Dakle, koji je Vaš zaključak? = So what's your conclusion? -> Ukratko: prodaja raste. | Ukratko: prodaja rastem. | Kad god hoćete, baba!
-say stefan: Zašto idemo peške? = Why are we walking? -> Nema autobusa, tako da nemamo izbora. | Nema autobusa, tako što nemamo izbora. | Visok, ćelav, sa bradom.
-fill: Radi do pet, ___ stiže u šest. = He works till five, which means that he arrives at six. -> što znači da | zato što | iako
-grammar: result-links
-match: prodaja = sales; rast = growth; pad = drop; tržište = market; konkurencija = competition; prihod = revenue
+s pick: A konkurencija? = And the competition?
+match: pad = drop; tržište = market; konkurencija = competition; stoga = therefore (formal); dakle = so, therefore
 
 ## lesson So: tako da [parts]
 s tiles: Nemam auto, tako da idem peške. = I don't have a car, so I'm walking.
@@ -174,6 +181,7 @@ say stefan: Rezultat je dva jedan za Zvezdu! = The score's two-one to Red Star! 
 s listen: Smanjili su mi platu! = They've cut my salary!
 s type-en: Šta to znači? = What does that mean? / What does it mean?
 match: što znači da = which means that; tabela = table; povećali = increased; smanjili = reduced; rezultat = result
+s tiles: Ova tabela je važna. = This table is important.
 
 ## lesson First, second, finally [parts]
 s tiles: Kao prvo, hvala svima. = First of all, thank you all.

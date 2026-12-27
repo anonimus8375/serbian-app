@@ -113,20 +113,27 @@ sluzbenica: Gospodine, sledeći ste. Šta se desilo? = Sir, you're next. What ha
 you: Kutija sa pločama mi je pala na ruku. = A box of records fell on my hand.
 nenad: A moje ploče? Jesu li dobro? = And my records? Are they all right?
 you: Nenade… = Nenad…
+
+qe: How long did they wait? -> Three hours | Three weeks | Half an hour
+say sluzbenica: Imate li uput? = Do you have a referral? -> Imam, izvolite. I knjižica. | Imam, izvoli. I knjižica. | Dirljiva je! Ostao sam bez reči.
+fill: Treba mi uput za ___. = I need a referral to a specialist. -> specijalistu | specijalista | specijaliste
+grammar: health-system
+s pick: Imam, i osiguranje plaćam svaki mesec! = I have, and I pay my insurance every month!
+match: hitna = casualty; uput = referral; kost = bone; nokat = nail; pluća = lungs
+
+## more The X-ray
+talk: The X-ray
 lekar: Rendgen kaže: prst je slomljen. Treba gips, tri nedelje. = The X-ray says the finger's broken. You need a cast for three weeks.
 you: Je l' treba operacija? = Do I need an operation?
 lekar: Ne. Samo jedna injekcija. = No. Just an injection.
 you: Injekcija? Nenade, drži me za drugu ruku! = An injection? Nenad, hold my other hand!
 lekar: Brzo ćete se oporaviti. A kakve su to ploče bile? = You'll recover quickly. And what records were they?
 
-qe: How long did they wait? -> Three hours | Three weeks | Half an hour
 qe: What's the diagnosis? -> A broken finger | A broken arm | Only a bruise
 qe: What is Nenad relieved about? -> His records aren't broken | The examination is completely free | The hospital is close to home
 say lidija: Šta je rekao lekar? = What did the doctor say? -> Prst mi je slomljen. Tri nedelje gipsa. | Prst me je slomljen. Tri nedelje gipsa. | Zato što imate dobar tim i zanimljiv posao.
-say sluzbenica: Imate li uput? = Do you have a referral? -> Imam, izvolite. I knjižica. | Imam, izvoli. I knjižica. | Dirljiva je! Ostao sam bez reči.
-fill: Treba mi uput za ___. = I need a referral to a specialist. -> specijalistu | specijalista | specijaliste
-grammar: health-system
-match: uput = referral; hitna = casualty; kost = bone; nokat = nail; kičma = spine; pluća = lungs
+s pick: Je l' treba operacija? = Do I need an operation?
+match: kičma = spine; rendgen = X-ray; slomljen = broken (masculine); gips = plaster cast; operacija = operation, surgery
 
 ## lesson Insurance [parts]
 s tiles: Imate li zdravstveno osiguranje? = Do you have health insurance?

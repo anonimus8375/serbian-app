@@ -502,7 +502,102 @@
        "speaker": "tara",
        "text": "Vidi ti njega! Naučio si! Ne, dala mi je dva soma, i to je to.",
        "translation": "Look at you! You've learned! No, she gave me two thousand, and that's it."
-      },
+      }
+     ],
+     "instruction": "Lunch with Tara"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "Why can't Tara pay for lunch?",
+     "optionsLang": "en",
+     "options": [
+      "She forgot her wallet",
+      "She's broke",
+      "She's paying next time"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "tara",
+     "line": "Idemo na klopu?",
+     "translation": "Shall we go for some food?",
+     "options": [
+      "Može, ali nemam love!",
+      "Može, ali nemam lova!",
+      "Baš je dobar lik."
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "fill",
+     "text": "Nemam ___, plati ti!",
+     "translation": "I'm broke, you pay!",
+     "accepted": [
+      "love"
+     ],
+     "options": [
+      "love",
+      "lova",
+      "lovu"
+     ],
+     "grammar": "slang-map"
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "E, brate, idemo na klopu?",
+     "translation": "Hey, bro, shall we go for some food?",
+     "answer": "pick",
+     "options": [
+      "Keva me zove.",
+      "E, brate, idemo na klopu?",
+      "Samo kuliraj!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "lova",
+       "money (slang)"
+      ],
+      [
+       "klopa",
+       "food (slang)"
+      ],
+      [
+       "keva",
+       "mum (slang)"
+      ],
+      [
+       "ćale",
+       "dad (slang)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-23-l1b",
+   "title": "The new flatmate",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "you",
        "text": "Dobro, ja častim. A Miloš?",
@@ -544,23 +639,10 @@
        "translation": "You know what? You're right. Invite him for a drink!"
       }
      ],
-     "instruction": "Lunch with Tara"
+     "instruction": "The new flatmate"
     },
     {
      "id": "e2",
-     "reviewed": true,
-     "type": "choice",
-     "question": "Why can't Tara pay for lunch?",
-     "optionsLang": "en",
-     "options": [
-      "She forgot her wallet",
-      "She's broke",
-      "She's paying next time"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "What does Tara think of Miloš?",
@@ -573,7 +655,7 @@
      "correct": 2
     },
     {
-     "id": "e4",
+     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "What's the new flatmate really doing?",
@@ -586,21 +668,7 @@
      "correct": 2
     },
     {
-     "id": "e5",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "tara",
-     "line": "Idemo na klopu?",
-     "translation": "Shall we go for some food?",
-     "options": [
-      "Može, ali nemam love!",
-      "Može, ali nemam lova!",
-      "Baš je dobar lik."
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e6",
+     "id": "e4",
      "reviewed": true,
      "type": "dialogue",
      "speaker": "sara",
@@ -614,49 +682,42 @@
      "correct": 0
     },
     {
-     "id": "e7",
+     "id": "e5",
      "reviewed": true,
-     "type": "fill",
-     "text": "Nemam ___, plati ti!",
-     "translation": "I'm broke, you pay!",
-     "accepted": [
-      "love"
-     ],
+     "type": "listen",
+     "text": "Dobro, ja častim. A Miloš?",
+     "translation": "All right, it's on me. And Miloš?",
+     "answer": "pick",
      "options": [
-      "love",
-      "lova",
-      "lovu"
-     ],
-     "grammar": "slang-map"
+      "Samo kuliraj!",
+      "Dobro, ja častim. A Miloš?",
+      "Donesi neku cugu, klopu imamo."
+     ]
     },
     {
-     "id": "e8",
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
-      [
-       "lova",
-       "money (slang)"
-      ],
-      [
-       "klopa",
-       "food (slang)"
-      ],
       [
        "cuga",
        "drink (slang)"
       ],
       [
-       "keva",
-       "mum (slang)"
-      ],
-      [
-       "ćale",
-       "dad (slang)"
-      ],
-      [
        "cimer",
        "flatmate"
+      ],
+      [
+       "kul",
+       "cool (slang)"
+      ],
+      [
+       "gotivim",
+       "I like, I'm fond of (slang)"
+      ],
+      [
+       "smor",
+       "a bore, a drag (slang)"
       ]
      ]
     }
@@ -678,7 +739,7 @@
       "Baš je dobar lik."
      ],
      "distractors": [
-      "mačku",
+      "psa",
       "bolnica"
      ],
      "grammar": "slang-map"
@@ -699,9 +760,9 @@
      "translation": "What's up, mate?",
      "answer": "pick",
      "options": [
-      "Smaraš me, pusti me da radim.",
-      "Idemo na klopu?",
-      "Gde si, matori?"
+      "Gde si, matori?",
+      "Moj burazer živi u Italiji.",
+      "Idemo na klopu?"
      ]
     },
     {
@@ -724,8 +785,8 @@
       "Who are these guys?"
      ],
      "distractors": [
-      "got",
-      "figured"
+      "there's",
+      "to"
      ]
     },
     {
@@ -832,8 +893,8 @@
      "translation": "Call Mum, she's waiting for you.",
      "answer": "pick",
      "options": [
+      "Baš je dobar lik.",
       "Čekao sam sat vremena, ispalio me je.",
-      "Cuga je u frižideru.",
       "Zovi kevu, čeka te."
      ]
     },
@@ -857,8 +918,8 @@
       "My brother lives in Italy."
      ],
      "distractors": [
-      "food's",
-      "is"
+      "brilliantly",
+      "made"
      ]
     },
     {
@@ -962,9 +1023,9 @@
      "translation": "The job's boring, but the money's good.",
      "answer": "pick",
      "options": [
-      "Baš je dobar lik.",
-      "Gotivim ga.",
-      "Posao je dosadan, ali lova je dobra."
+      "Posao je dosadan, ali lova je dobra.",
+      "Dugujem cimeru pet soma.",
+      "Kakav smor!"
      ]
     },
     {
@@ -987,8 +1048,8 @@
       "I owe my flatmate five thousand."
      ],
      "distractors": [
-      "over",
-      "out"
+      "again",
+      "an"
      ]
     },
     {
@@ -1090,9 +1151,9 @@
      "translation": "The food was great!",
      "answer": "pick",
      "options": [
-      "Kul ti je majica!",
-      "Klopa je bila odlična!",
-      "Burazer, idemo!"
+      "Burazer, idemo!",
+      "Ćale kaže da nema lovu.",
+      "Klopa je bila odlična!"
      ]
     },
     {
@@ -1115,8 +1176,8 @@
       "We're hanging out at home, watching a film."
      ],
      "distractors": [
-      "he",
-      "isn't"
+      "fine",
+      "lives"
      ]
     },
     {
@@ -1224,9 +1285,9 @@
      "translation": "The film's rubbish.",
      "answer": "pick",
      "options": [
-      "Miloš kaže Marku \"matori\".",
+      "Idem kod ćaleta na ručak.",
       "Film je bez veze.",
-      "Daj cimeru ključ."
+      "Zašto si me ispalio?"
      ]
     },
     {
@@ -1249,8 +1310,8 @@
       "Your T-shirt's cool!"
      ],
      "distractors": [
-      "are",
-      "did"
+      "who",
+      "kid's"
      ]
     },
     {
@@ -1354,8 +1415,8 @@
      "answer": "pick",
      "options": [
       "Kuliraj, biće sve u redu.",
-      "Moj cimer kuva odlično.",
-      "Daj cimeru ključ."
+      "Dobri su to likovi!",
+      "Sara te gotivi!"
      ]
     },
     {
@@ -1378,8 +1439,8 @@
       "I waited an hour, he stood me up."
      ],
      "distractors": [
-      "thousand",
-      "that"
+      "like",
+      "in"
      ]
     },
     {
@@ -1471,9 +1532,9 @@
      "translation": "Your sister's really nice!",
      "answer": "pick",
      "options": [
-      "Tvoja sestra je gotivna!",
-      "Čekao sam sat vremena, ispalio me je.",
-      "Gotivim ga."
+      "Posao je dosadan, ali lova je dobra.",
+      "Moj cimer kuva odlično.",
+      "Tvoja sestra je gotivna!"
      ]
     },
     {
@@ -1492,9 +1553,9 @@
      "translation": "I know I'm bugging you, but it's important.",
      "answer": "pick",
      "options": [
-      "Taj klinac je pametan.",
-      "Tvoja sestra je gotivna!",
-      "Znam da smaram, ali važno je."
+      "Znam da smaram, ali važno je.",
+      "Cuga je u frižideru.",
+      "Samo kuliraj!"
      ]
     },
     {
@@ -1513,9 +1574,9 @@
      "translation": "We're hanging out in the park, come!",
      "answer": "pick",
      "options": [
-      "Miloš opet smara, tri sata svira!",
-      "Keva me zove.",
-      "Blejimo u parku, dođi!"
+      "Blejimo u parku, dođi!",
+      "Donesi neku cugu, klopu imamo.",
+      "Tvoja sestra je gotivna!"
      ]
     },
     {
@@ -1535,8 +1596,8 @@
      "answer": "pick",
      "options": [
       "Zašto si me ispalio?",
-      "Kakav smor!",
-      "Vrati mi lovu kad možeš."
+      "Brzo sam ga provalio.",
+      "To košta dva soma."
      ]
     },
     {
@@ -1555,9 +1616,9 @@
      "translation": "We waited for nothing.",
      "answer": "pick",
      "options": [
-      "Tvoja sestra je gotivna!",
-      "Moj cimer kuva odlično.",
-      "Bez veze smo čekali."
+      "Kakav smor!",
+      "Bez veze smo čekali.",
+      "Večeras samo blejim."
      ]
     }
    ]
@@ -1607,8 +1668,8 @@
      "answer": "pick",
      "options": [
       "Cuga je u frižideru.",
-      "Burazer, idemo!",
-      "Gotivim ga."
+      "Čekao sam sat vremena, ispalio me je.",
+      "Baš je dobar lik."
      ]
     },
     {
@@ -1627,8 +1688,8 @@
      "translation": "Miloš is getting on our nerves again, he's been playing for three hours!",
      "answer": "pick",
      "options": [
-      "Film je bez veze.",
-      "Nemam love.",
+      "Kuliraj, biće sve u redu.",
+      "Kakav smor!",
       "Miloš opet smara, tri sata svira!"
      ]
     }
@@ -1681,8 +1742,8 @@
       "The party was great!"
      ],
      "distractors": [
-      "some",
-      "let"
+      "clever",
+      "football"
      ]
     },
     {
@@ -1708,8 +1769,8 @@
       "He thinks he's a cool guy."
      ],
      "distractors": [
-      "kids",
-      "i"
+      "film",
+      "thousand"
      ]
     },
     {
@@ -1735,8 +1796,8 @@
       "What a fancy restaurant!"
      ],
      "distractors": [
-      "money",
-      "important"
+      "rubbish",
+      "mate"
      ]
     },
     {
@@ -1792,7 +1853,7 @@
       "Tvoja baba je prava faca!"
      ],
      "distractors": [
-      "sestru",
+      "brata",
       "razumeli"
      ]
     },
@@ -1867,8 +1928,8 @@
       "No worries!"
      ],
      "distractors": [
-      "football",
-      "we"
+      "that",
+      "you"
      ]
     },
     {
@@ -1894,8 +1955,8 @@
       "You're a bit nuts."
      ],
      "distractors": [
-      "rubbish",
-      "she's"
+      "some",
+      "that"
      ]
     },
     {
@@ -1921,8 +1982,8 @@
       "I'm off to work."
      ],
      "distractors": [
-      "can",
-      "nothing"
+      "let",
+      "drink"
      ]
     },
     {
@@ -2000,7 +2061,7 @@
       "Šljakam ceo vikend."
      ],
      "distractors": [
-      "mala",
+      "mali",
       "zatvoriš"
      ]
     }
@@ -2041,8 +2102,8 @@
       "We had a few drinks last night."
      ],
      "distractors": [
-      "concert",
-      "over"
+      "waited",
+      "angry"
      ]
     },
     {
@@ -2068,8 +2129,8 @@
       "I'm hungover today."
      ],
      "distractors": [
-      "in",
-      "rubbish"
+      "job's",
+      "this"
      ]
     },
     {
@@ -2151,8 +2212,8 @@
       "At school I was a nerd."
      ],
      "distractors": [
-      "marko",
-      "stand"
+      "right",
+      "sent"
      ]
     },
     {
@@ -2178,8 +2239,8 @@
       "I'm cramming for the exam."
      ],
      "distractors": [
-      "tonight",
-      "message"
+      "me",
+      "drink"
      ]
     },
     {
@@ -2205,8 +2266,8 @@
       "Watch out, a cop!"
      ],
      "distractors": [
-      "park",
-      "nothing"
+      "chilling",
+      "that"
      ]
     },
     {
@@ -2410,7 +2471,7 @@
      "answer": "pick",
      "options": [
       "Burazer, idemo!",
-      "Nemam love.",
+      "Moj cimer kuva odlično.",
       "Miloš kaže Marku \"matori\"."
      ]
     },
@@ -2430,9 +2491,9 @@
      "translation": "What a kid! He's five and he can read!",
      "answer": "pick",
      "options": [
-      "Kakav klinac! Ima pet godina i čita!",
+      "Cuga je u frižideru.",
       "Idemo na klopu?",
-      "Blejimo na gajbi i gledamo film."
+      "Kakav klinac! Ima pet godina i čita!"
      ]
     },
     {
@@ -2451,9 +2512,9 @@
      "translation": "Money isn't everything.",
      "answer": "pick",
      "options": [
-      "Čekao sam sat vremena, ispalio me je.",
-      "Kakav klinac! Ima pet godina i čita!",
-      "Lova nije sve."
+      "Donesi neku cugu, klopu imamo.",
+      "Lova nije sve.",
+      "Ovo je ludilo, ima i bazen!"
      ]
     },
     {
@@ -2473,8 +2534,8 @@
      "answer": "pick",
      "options": [
       "Sara te gotivi!",
-      "Posao je dosadan, ali lova je dobra.",
-      "Brzo sam ga provalio."
+      "Gotivan ti je drug.",
+      "Idem kod ćaleta na ručak."
      ]
     }
    ]

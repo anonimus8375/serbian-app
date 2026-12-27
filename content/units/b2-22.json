@@ -459,36 +459,6 @@
        "speaker": "you",
        "text": "Romantično!",
        "translation": "Romantic!"
-      },
-      {
-       "speaker": "tara",
-       "text": "Čekaj, čekaj. U tri ujutru: munja, grom, kiša!",
-       "translation": "Wait, wait. At three in the morning: lightning, thunder, rain!"
-      },
-      {
-       "speaker": "tara",
-       "text": "I onda je Miloš vrisnuo, bukvalno kao dete!",
-       "translation": "And then Miloš screamed, literally like a child!"
-      },
-      {
-       "speaker": "you",
-       "text": "Zbog groma?",
-       "translation": "Because of the thunder?"
-      },
-      {
-       "speaker": "tara",
-       "text": "Ma ne! Pauk! U njegovoj vreći za spavanje!",
-       "translation": "No! A spider! In his sleeping bag!"
-      },
-      {
-       "speaker": "you",
-       "text": "Umro bih od smeha!",
-       "translation": "I'd have died laughing!"
-      },
-      {
-       "speaker": "tara",
-       "text": "Da skratim: nikad više. Do sledećeg vikenda.",
-       "translation": "To cut it short: never again. Until next weekend."
       }
      ],
      "instruction": "Tara's weekend"
@@ -522,19 +492,6 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "choice",
-     "question": "Why did Miloš scream?",
-     "optionsLang": "en",
-     "options": [
-      "Lightning hit the car next to his tent",
-      "Sara scared him with a torch in the dark",
-      "There was a spider in his sleeping bag"
-     ],
-     "correct": 2
-    },
-    {
-     "id": "e5",
-     "reviewed": true,
      "type": "dialogue",
      "speaker": "tara",
      "line": "Nema signala, nema šatora, kapiraš?",
@@ -547,7 +504,106 @@
      "correct": 1
     },
     {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Bukvalno katastrofa. Komarci kao helikopteri!",
+     "translation": "Literally a disaster. Mosquitoes like helicopters!",
+     "answer": "pick",
+     "options": [
+      "U tome je problem.",
+      "Bukvalno katastrofa. Komarci kao helikopteri!",
+      "Znači, opet ništa od kampovanja!"
+     ]
+    },
+    {
      "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "komarac",
+       "mosquito"
+      ],
+      [
+       "žaba",
+       "frog"
+      ],
+      [
+       "muva",
+       "fly"
+      ],
+      [
+       "kampovanje",
+       "camping"
+      ],
+      [
+       "bukvalno",
+       "literally"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-22-l1b",
+   "title": "Three in the morning",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
+      {
+       "speaker": "tara",
+       "text": "Čekaj, čekaj. U tri ujutru: munja, grom, kiša!",
+       "translation": "Wait, wait. At three in the morning: lightning, thunder, rain!"
+      },
+      {
+       "speaker": "tara",
+       "text": "I onda je Miloš vrisnuo, bukvalno kao dete!",
+       "translation": "And then Miloš screamed, literally like a child!"
+      },
+      {
+       "speaker": "you",
+       "text": "Zbog groma?",
+       "translation": "Because of the thunder?"
+      },
+      {
+       "speaker": "tara",
+       "text": "Ma ne! Pauk! U njegovoj vreći za spavanje!",
+       "translation": "No! A spider! In his sleeping bag!"
+      },
+      {
+       "speaker": "you",
+       "text": "Umro bih od smeha!",
+       "translation": "I'd have died laughing!"
+      },
+      {
+       "speaker": "tara",
+       "text": "Da skratim: nikad više. Do sledećeg vikenda.",
+       "translation": "To cut it short: never again. Until next weekend."
+      }
+     ],
+     "instruction": "Three in the morning"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "Why did Miloš scream?",
+     "optionsLang": "en",
+     "options": [
+      "Lightning hit the car next to his tent",
+      "Sara scared him with a torch in the dark",
+      "There was a spider in his sleeping bag"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e3",
      "reviewed": true,
      "type": "dialogue",
      "speaker": "sara",
@@ -561,7 +617,7 @@
      "correct": 1
     },
     {
-     "id": "e7",
+     "id": "e4",
      "reviewed": true,
      "type": "fill",
      "text": "Umro sam od ___!",
@@ -577,33 +633,42 @@
      "grammar": "fillers"
     },
     {
-     "id": "e8",
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Zbog groma?",
+     "translation": "Because of the thunder?",
+     "answer": "pick",
+     "options": [
+      "Zbog groma?",
+      "U stvari, nisam ni bio tamo.",
+      "Koja je fora s tim kampovanjem?"
+     ]
+    },
+    {
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
       [
-       "komarac",
-       "mosquito"
-      ],
-      [
-       "muva",
-       "fly"
-      ],
-      [
        "pauk",
        "spider"
+      ],
+      [
+       "munja",
+       "lightning"
       ],
       [
        "pčela",
        "bee"
       ],
       [
-       "žaba",
-       "frog"
+       "grom",
+       "thunder(bolt)"
       ],
       [
-       "munja",
-       "lightning"
+       "vrisnuo",
+       "screamed (man)"
       ]
      ]
     }
@@ -646,9 +711,9 @@
      "translation": "So that's that.",
      "answer": "pick",
      "options": [
-      "Hoću da kažem, nije on loš čovek.",
-      "Znači, to je to.",
-      "I tako to."
+      "Helikopteri su skupi.",
+      "Umro sam od smeha!",
+      "Znači, to je to."
      ]
     },
     {
@@ -671,8 +736,8 @@
       "So, no camping again!"
      ],
      "distractors": [
-      "laughing",
-      "was"
+      "my",
+      "laughter"
      ]
     },
     {
@@ -755,7 +820,7 @@
      ],
      "distractors": [
       "prtljaga",
-      "jedan"
+      "nemamo"
      ],
      "grammar": "fillers"
     },
@@ -776,8 +841,8 @@
      "answer": "pick",
      "options": [
       "Treba mi nešto tipa kutija.",
-      "To je bio samo fazon, bre!",
-      "Kakva munja!"
+      "Kampovanje nije za mene.",
+      "Znači, to je to."
      ]
     },
     {
@@ -800,8 +865,8 @@
       "Buy something like juice, water and stuff."
      ],
      "distractors": [
-      "next",
-      "explain"
+      "let's",
+      "late"
      ]
     },
     {
@@ -904,9 +969,9 @@
      "translation": "There were literally a hundred mosquitoes!",
      "answer": "pick",
      "options": [
-      "Bilo je bukvalno sto komaraca!",
-      "Hoću da kažem, nije on loš čovek.",
-      "A ona u fazonu: \"Molim?!\""
+      "Vrisnula sam kad sam videla pauka.",
+      "Helikopteri su iznad grada.",
+      "Bilo je bukvalno sto komaraca!"
      ]
     },
     {
@@ -929,8 +994,8 @@
       "The spider was literally on the pillow."
      ],
      "distractors": [
-      "let's",
-      "joke"
+      "person",
+      "sleeping"
      ]
     },
     {
@@ -1032,9 +1097,9 @@
      "translation": "What I mean is, he isn't a bad person.",
      "answer": "pick",
      "options": [
-      "Da skratim: volim te.",
       "Hoću da kažem, nije on loš čovek.",
-      "Spavanje je moj hobi."
+      "Bilo je, ono, super.",
+      "Vrisnula sam kad sam videla pauka."
      ]
     },
     {
@@ -1057,8 +1122,8 @@
       "Actually, bees are good, mosquitoes are bad."
      ],
      "distractors": [
-      "by",
-      "minute"
+      "you're",
+      "were"
      ]
     },
     {
@@ -1160,9 +1225,9 @@
      "translation": "That's the trick!",
      "answer": "pick",
      "options": [
-      "Telefon je u mojoj jakni.",
-      "U tome je fora!",
-      "Znači, ovako…"
+      "To je bio samo fazon, bre!",
+      "Znači, to je to.",
+      "U tome je fora!"
      ]
     },
     {
@@ -1185,8 +1250,8 @@
       "It was only a joke, man!"
      ],
      "distractors": [
-      "room",
-      "room's"
+      "bothers",
+      "jacket"
      ]
     },
     {
@@ -1268,7 +1333,7 @@
      ],
      "distractors": [
       "dolazili",
-      "rođendan"
+      "sestre"
      ],
      "grammar": "quoting"
     },
@@ -1289,7 +1354,7 @@
      "answer": "pick",
      "options": [
       "Jedan komarac, a ne mogu da spavam!",
-      "U stvari, nisam ni bio tamo.",
+      "Kapiraš li ti šta on priča?",
       "On u fazonu: \"Nema šanse!\""
      ]
     },
@@ -1313,8 +1378,8 @@
       "And Miloš is like: \"That isn't my spider!\""
      ],
      "distractors": [
-      "something",
-      "mosquitoes"
+      "lot",
+      "bag"
      ]
     },
     {
@@ -1406,9 +1471,9 @@
      "translation": "What a flash of lightning!",
      "answer": "pick",
      "options": [
-      "Nisu svi ljudi loši.",
+      "Idemo na bazen!",
       "Kakva munja!",
-      "Grom je udario u drvo."
+      "Hoću da kažem…"
      ]
     },
     {
@@ -1427,9 +1492,9 @@
      "translation": "What thunder!",
      "answer": "pick",
      "options": [
+      "Znači, to je to.",
       "Komarci su loši, ali pauk je gori.",
-      "Kakav grom!",
-      "Bilo je bukvalno sto komaraca!"
+      "Kakav grom!"
      ]
     },
     {
@@ -1456,9 +1521,9 @@
      "translation": "That's a good one!",
      "answer": "pick",
      "options": [
-      "Vrisnula sam kad sam videla pauka.",
       "Dobar ti je taj fazon!",
-      "Čuješ li žabe?"
+      "Čekam do sledećeg meseca.",
+      "To je bio samo fazon, bre!"
      ]
     },
     {
@@ -1477,9 +1542,9 @@
      "translation": "Come at six, or like at seven.",
      "answer": "pick",
      "options": [
-      "Muva je u mojoj supi.",
-      "Bilo je, ono, super.",
-      "Dođi u šest, ili tipa u sedam."
+      "Dođi u šest, ili tipa u sedam.",
+      "U njegovoj porodici svi pevaju.",
+      "To je bio samo fazon, bre!"
      ]
     },
     {
@@ -1521,8 +1586,8 @@
      "answer": "pick",
      "options": [
       "Hoću da kažem da si u pravu.",
-      "Grom je udario u drvo.",
-      "Bukvalno sam umro od smeha."
+      "Bukvalno nisam spavao ni minut.",
+      "On kao uči."
      ]
     },
     {
@@ -1541,9 +1606,9 @@
      "translation": "I like camping, but not the rain.",
      "answer": "pick",
      "options": [
+      "Umro sam od smeha!",
       "Volim kampovanje, ali ne kišu.",
-      "A Miloš u fazonu: \"To nije moj pauk!\"",
-      "Znači, ovako…"
+      "U mojoj ulici nema mesta."
      ]
     },
     {
@@ -1562,9 +1627,9 @@
      "translation": "Let's go to the pool!",
      "answer": "pick",
      "options": [
-      "Znači, opet ništa od kampovanja!",
-      "Idemo na bazen!",
-      "Ko je pojeo moj čips?"
+      "Tara je vrisnula od sreće.",
+      "A Miloš u fazonu: \"To nije moj pauk!\"",
+      "Idemo na bazen!"
      ]
     },
     {
@@ -1583,9 +1648,9 @@
      "translation": "There are helicopters over the city.",
      "answer": "pick",
      "options": [
-      "Zatvori prozor, ulaze muve.",
+      "Znači, on je kriv, a ja plaćam?",
       "Helikopteri su iznad grada.",
-      "U njegovoj sobi je haos."
+      "Kupi nešto tipa sok, voda i tako to."
      ]
     },
     {
@@ -1604,7 +1669,7 @@
      "translation": "The phone's in my jacket.",
      "answer": "pick",
      "options": [
-      "Bilo je, ono, super.",
+      "Kupi nešto tipa sok, voda i tako to.",
       "Kapiraš li ti šta on priča?",
       "Telefon je u mojoj jakni."
      ]
@@ -1633,9 +1698,9 @@
      "translation": "His room's a mess.",
      "answer": "pick",
      "options": [
-      "Zatvori prozor, ulaze muve.",
-      "Telefon je u mojoj jakni.",
-      "U njegovoj sobi je haos."
+      "Dođi u šest, ili tipa u sedam.",
+      "U njegovoj sobi je haos.",
+      "U stvari, pčele su dobre, komarci su loši."
      ]
     },
     {
@@ -1654,9 +1719,9 @@
      "translation": "I'm waiting till next month.",
      "answer": "pick",
      "options": [
-      "Ne kapiram, objasni mi ponovo.",
+      "Znači, to je to.",
       "Čekam do sledećeg meseca.",
-      "Vreća za spavanje je mokra."
+      "Grom je udario u drvo."
      ]
     },
     {
@@ -1675,9 +1740,9 @@
      "translation": "Not all people are bad.",
      "answer": "pick",
      "options": [
-      "Kupili smo pivo, čips i tako to.",
-      "On u fazonu: \"Nema šanse!\"",
-      "Nisu svi ljudi loši."
+      "Nisu svi ljudi loši.",
+      "Kakav grom!",
+      "A ja kažem: \"Je l' ti to ozbiljno?\""
      ]
     },
     {
@@ -1705,8 +1770,8 @@
      "answer": "pick",
      "options": [
       "Spavanje je moj hobi.",
-      "Znači, opet ništa od kampovanja!",
-      "Telefon je u mojoj jakni."
+      "U njegovoj porodici svi pevaju.",
+      "Bilo je mnogo smeha."
      ]
     },
     {
@@ -1762,8 +1827,8 @@
       "I know a good anecdote."
      ],
      "distractors": [
-      "me",
-      "bought"
+      "pool",
+      "problem"
      ]
     },
     {
@@ -1789,8 +1854,8 @@
       "Don't be so dramatic."
      ],
      "distractors": [
-      "i",
-      "thunder"
+      "room",
+      "paying"
      ]
     },
     {
@@ -1816,8 +1881,8 @@
       "Instead of perfume he took the mosquito spray!"
      ],
      "distractors": [
-      "mosquitoes",
-      "need"
+      "blame",
+      "not"
      ]
     },
     {
@@ -1977,9 +2042,9 @@
      "translation": "One mosquito, and I can't sleep!",
      "answer": "pick",
      "options": [
-      "A ja kažem: \"Je l' ti to ozbiljno?\"",
-      "Vraćam se sledećeg meseca.",
-      "Jedan komarac, a ne mogu da spavam!"
+      "Čuješ li žabe?",
+      "Jedan komarac, a ne mogu da spavam!",
+      "U mojoj ulici nema mesta."
      ]
     },
     {
@@ -1998,8 +2063,8 @@
      "translation": "Close the window, flies are coming in.",
      "answer": "pick",
      "options": [
-      "Ko je pojeo moj čips?",
-      "Znači, opet ništa od kampovanja!",
+      "A ona u fazonu: \"Molim?!\"",
+      "Dobar ti je taj fazon!",
       "Zatvori prozor, ulaze muve."
      ]
     },
@@ -2019,9 +2084,9 @@
      "translation": "This bread's full of ants!",
      "answer": "pick",
      "options": [
-      "U tome je fora!",
       "Pun je mrava ovaj hleb!",
-      "Grom je udario u drvo."
+      "On kao uči.",
+      "Marko uvek ima neki fazon."
      ]
     },
     {
@@ -2040,9 +2105,9 @@
      "translation": "The frog lives by the river.",
      "answer": "pick",
      "options": [
+      "A ja kažem: \"Je l' ti to ozbiljno?\"",
       "Žaba živi pored reke.",
-      "Mravi su u kuhinji!",
-      "Grom je udario u drvo."
+      "Ne jedi čips pre ručka!"
      ]
     },
     {
@@ -2061,9 +2126,9 @@
      "translation": "The sleeping bag's wet.",
      "answer": "pick",
      "options": [
+      "Mislim, nije da mi smeta…",
       "Vreća za spavanje je mokra.",
-      "Volim kampovanje, ali ne kišu.",
-      "Telefon je u mojoj jakni."
+      "Znači, on je kriv, a ja plaćam?"
      ]
     }
    ]

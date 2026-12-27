@@ -437,20 +437,20 @@
        "shopping centre"
       ],
       [
-       "radnja",
-       "shop"
+       "šal",
+       "scarf"
       ],
       [
-       "kasa",
-       "till"
+       "parfem",
+       "perfume"
       ],
       [
-       "popust",
-       "discount"
+       "zar ne",
+       "isn't it? right?"
       ],
       [
-       "nakit",
-       "jewellery"
+       "u drugoj boji",
+       "in another colour"
       ]
      ]
     }
@@ -473,7 +473,7 @@
      ],
      "distractors": [
       "izašli",
-      "muž"
+      "njihova"
      ],
      "grammar": "shop-talk"
     },
@@ -493,9 +493,9 @@
      "translation": "I'm looking for a bag.",
      "answer": "pick",
      "options": [
-      "Bio sam u tržnom centru ceo dan.",
-      "Nakit je skup.",
-      "Tražim torbu."
+      "Tražim torbu.",
+      "Tražim šal.",
+      "Kupio sam poklon za Lidiju."
      ]
     },
     {
@@ -533,8 +533,8 @@
       "I'm going to the shopping centre."
      ],
      "distractors": [
-      "loves",
-      "twenty"
+      "who's",
+      "do"
      ]
     },
     {
@@ -582,6 +582,20 @@
        "bag (object)"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-sr",
+     "prompt": "This shop is small.",
+     "accepted": [
+      "Ova radnja je mala."
+     ],
+     "distractors": [
+      "teču",
+      "programer"
+     ]
     }
    ]
   },
@@ -622,9 +636,9 @@
      "translation": "I'm looking for something for a birthday.",
      "answer": "pick",
      "options": [
-      "Tražim nešto za rođendan.",
-      "Šta ako joj se ne sviđa?",
-      "Pedeset odsto popusta!"
+      "Kupio sam poklon za Lidiju.",
+      "Sa računom, nema problema.",
+      "Tražim nešto za rođendan."
      ]
     },
     {
@@ -661,8 +675,8 @@
       "Who's this perfume for?"
      ],
      "distractors": [
-      "don't",
-      "also"
+      "today",
+      "queue"
      ]
     },
     {
@@ -746,9 +760,9 @@
      "translation": "Do you have a bigger size?",
      "answer": "pick",
      "options": [
-      "Imate li veći broj?",
-      "Sve je na sniženju!",
-      "Sa računom, može."
+      "Samo gledam.",
+      "Hteo bih da vratim ovo.",
+      "Imate li veći broj?"
      ]
     },
     {
@@ -771,8 +785,8 @@
       "This scarf is nice, but expensive."
      ],
      "distractors": [
-      "me",
-      "red"
+      "winter",
+      "gift-wrap"
      ]
     },
     {
@@ -871,8 +885,8 @@
      "answer": "pick",
      "options": [
       "Izvolite račun.",
-      "Imate li u drugoj boji?",
-      "Šta tražite?"
+      "Tražim torbu.",
+      "Možete li da zapakujete?"
      ]
     },
     {
@@ -895,8 +909,8 @@
       "There's a big queue at the till."
      ],
      "distractors": [
-      "have",
-      "here"
+      "by",
+      "day"
      ]
     },
     {
@@ -954,6 +968,14 @@
        "shopping centre"
       ]
      ]
+    },
+    {
+     "id": "e10",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Danas imamo popust.",
+     "translation": "We have a discount today.",
+     "answer": "type"
     }
    ]
   },
@@ -995,8 +1017,8 @@
      "answer": "pick",
      "options": [
       "Hteo bih da vratim ovo.",
-      "Nemate veći broj?",
-      "Nakit za mamu, parfem za Unu."
+      "Nemate račun? Žao mi je.",
+      "Ovo je za moju buduću taštu."
      ]
     },
     {
@@ -1019,8 +1041,8 @@
       "With the receipt, no problem."
      ],
      "distractors": [
-      "or",
-      "in"
+      "i'd",
+      "me"
      ]
     },
     {
@@ -1098,7 +1120,7 @@
      ],
      "distractors": [
       "glava",
-      "francuski"
+      "nemački"
      ],
      "grammar": "returns"
     },
@@ -1118,9 +1140,9 @@
      "translation": "Of course, here you are.",
      "answer": "pick",
      "options": [
+      "Mama voli nakit.",
       "Naravno, izvolite.",
-      "Dvadeset odsto popusta!",
-      "Hteo bih ovaj šal, molim Vas."
+      "Danas imamo popust."
      ]
     },
     {
@@ -1143,8 +1165,8 @@
       "Mum loves jewellery."
      ],
      "distractors": [
-      "this",
-      "if"
+      "something",
+      "return"
      ]
     },
     {
@@ -1205,9 +1227,9 @@
      "translation": "I bought a present for Lidija.",
      "answer": "pick",
      "options": [
-      "Tražim nešto za taštu.",
-      "Gde je kasa?",
-      "Kupio sam poklon za Lidiju."
+      "Ovo je tvoje, zar ne?",
+      "Kupio sam poklon za Lidiju.",
+      "Tražim nešto za taštu."
      ]
     },
     {
@@ -1227,8 +1249,8 @@
      "answer": "pick",
      "options": [
       "Pedeset odsto popusta!",
-      "Volim tržni centar zimi.",
-      "Za koga je ovaj parfem?"
+      "Platite na kasi.",
+      "Za koga?"
      ]
     },
     {
@@ -1247,9 +1269,9 @@
      "translation": "Lidija, my future mother-in-law? Maybe!",
      "answer": "pick",
      "options": [
-      "Izvolite račun.",
-      "Lidija, moja buduća tašta? Možda!",
-      "U drugoj boji."
+      "Ovo je tvoje, zar ne?",
+      "Mogu li da platim karticom?",
+      "Lidija, moja buduća tašta? Možda!"
      ]
     },
     {
@@ -1268,8 +1290,8 @@
      "translation": "It's nice, isn't it?",
      "answer": "pick",
      "options": [
-      "Mogu li da zamenim?",
-      "Naravno, izvolite.",
+      "Parfem ili nakit? Teško je!",
+      "Gde je kasa?",
       "Lepo je, zar ne?"
      ]
     },
@@ -1289,8 +1311,8 @@
      "translation": "I was in the shopping centre all day.",
      "answer": "pick",
      "options": [
-      "Mogu li da vratim?",
-      "Ova torba u drugoj boji?",
+      "Sa računom, nema problema.",
+      "Možete li da zapakujete?",
       "Bio sam u tržnom centru ceo dan."
      ]
     },
@@ -1318,9 +1340,9 @@
      "translation": "You can also pay by card.",
      "answer": "pick",
      "options": [
-      "Nemate veći broj?",
       "Možete da platite i karticom.",
-      "Imate li u drugoj boji?"
+      "Imate li veći broj?",
+      "Ovaj šal je lep, ali skup."
      ]
     },
     {
@@ -1339,9 +1361,9 @@
      "translation": "What if she doesn't like it?",
      "answer": "pick",
      "options": [
+      "Nakit za mamu, parfem za Unu.",
       "Šta ako joj se ne sviđa?",
-      "Sa računom, može.",
-      "Tražim šal."
+      "Izvinite, gde je kasa?"
      ]
     },
     {
@@ -1360,9 +1382,9 @@
      "translation": "Is there a discount?",
      "answer": "pick",
      "options": [
-      "U radnji nema ništa.",
-      "Nakit za mamu, parfem za Unu.",
-      "Ima li popust?"
+      "Ima li popust?",
+      "Šta ako joj se ne sviđa?",
+      "Nakit za mamu, parfem za Unu."
      ]
     },
     {
@@ -1381,9 +1403,9 @@
      "translation": "This shop is expensive.",
      "answer": "pick",
      "options": [
-      "Sa računom, nema problema.",
+      "Šta tražite? Samo gledam.",
       "Ova radnja je skupa.",
-      "Izvolite račun."
+      "Parfem ili nakit? Teško je!"
      ]
     },
     {
@@ -1402,9 +1424,9 @@
      "translation": "I saw Marko in the shopping centre.",
      "answer": "pick",
      "options": [
-      "Video sam Marka u tržnom centru.",
-      "Na kasi.",
-      "Za koga je ovaj parfem?"
+      "Mama voli nakit.",
+      "Ovo je poklon za Unu.",
+      "Video sam Marka u tržnom centru."
      ]
     },
     {
@@ -1415,9 +1437,9 @@
      "translation": "You don't have a bigger size?",
      "answer": "pick",
      "options": [
-      "Možete li da zapakujete parfem?",
-      "Nemate veći broj?",
-      "Mogu li da vratim?"
+      "Sve je na sniženju!",
+      "Mogu li da vratim?",
+      "Nemate veći broj?"
      ]
     },
     {
@@ -1473,8 +1495,8 @@
       "I'm looking at the trainers in the window."
      ],
      "distractors": [
-      "of",
-      "doesn't"
+      "excuse",
+      "big"
      ]
     },
     {
@@ -1500,8 +1522,8 @@
       "I'd like this wristwatch."
      ],
      "distractors": [
-      "card",
-      "it's"
+      "here",
+      "there"
      ]
     },
     {
@@ -1527,8 +1549,8 @@
       "It's just a little thing."
      ],
      "distractors": [
-      "exchange",
-      "birthday"
+      "present",
+      "una"
      ]
     },
     {
@@ -1624,8 +1646,8 @@
       "Can you wrap it?"
      ],
      "distractors": [
-      "shopping",
-      "present"
+      "jewellery",
+      "was"
      ]
     },
     {
@@ -1651,8 +1673,8 @@
       "I need wrapping paper."
      ],
      "distractors": [
-      "don't",
-      "by"
+      "shopping",
+      "where's"
      ]
     },
     {
@@ -1708,7 +1730,7 @@
       "Crvena mašna je lepa."
      ],
      "distractors": [
-      "ništa",
+      "šta",
       "neće"
      ]
     }
@@ -1844,7 +1866,7 @@
      ],
      "distractors": [
       "slano",
-      "naš"
+      "ljubavi"
      ]
     },
     {
@@ -1874,8 +1896,8 @@
      "translation": "Jewellery is expensive.",
      "answer": "pick",
      "options": [
+      "Lepo je, zar ne?",
       "Nakit je skup.",
-      "U tržnom centru je gužva.",
       "Izvolite račun."
      ]
     },
@@ -1895,8 +1917,8 @@
      "translation": "The scarf is in the shop next to the bank.",
      "answer": "pick",
      "options": [
-      "Ovo je za moju buduću taštu.",
-      "Izvinite, gde je kasa?",
+      "Šal je na sniženju, deset odsto popusta.",
+      "Naravno, izvolite.",
       "Šal je u radnji pored banke."
      ]
     },

@@ -77,6 +77,15 @@ una: Stan je u neredu! = The flat is a mess!
 you: Tačno. Ko će da usisa? = True. Who's going to vacuum?
 una: Ti! A ja perem sudove. = You! And I'll do the dishes.
 you: Važi. Ja ću da usisam. I iznosim smeće. = OK. I'll vacuum. And I'll take out the rubbish.
+
+qe: What does Alberto do first? -> Vacuums | Does the dishes | Irons
+say una: Ko će da usisa? = Who's going to vacuum? -> Ja ću! | Ja će. | Ko će.
+say una: Iznesi smeće, molim te. = Take out the rubbish, please. -> Važi! | Smeće je. | Kuvam.
+s pick: Tačno. Ko će da usisa? = True. Who's going to vacuum?
+match: smeće = rubbish; nered = mess; ko će da = who's going to…?; usisa = (that he, she) vacuums; iznosim = I take out
+
+## more The shopping list
+talk: The shopping list
 una: I treba da operemo veš. = And we need to do the laundry.
 you: Veš mašina ne radi! = The washing machine isn't working!
 una: Jao! Onda kupovina. Gde je spisak? = Oh no! Shopping then. Where's the list?
@@ -84,12 +93,11 @@ you: Spisak za kupovinu je u kuhinji. Hleb, mleko, jaja… = The shopping list i
 una: Ti kuvaš večeras, je l' tako? = You're cooking tonight, right?
 you: Može. Pošteno je! = OK. It's fair!
 
-qe: What does Alberto do first? -> Vacuums | Does the dishes | Irons
 qe: Why can't they do the laundry? -> The washing machine doesn't work | There's no water in the building | Una doesn't want to do it
-say una: Ko će da usisa? = Who's going to vacuum? -> Ja ću! | Ja će. | Ko će.
-say una: Iznesi smeće, molim te. = Take out the rubbish, please. -> Važi! | Smeće je. | Kuvam.
 q: “The flat is a mess”: -> Stan je u neredu. | Stan je nered. | Stan je čist.
-match: smeće = rubbish; veš = laundry; spisak = list; nered = mess; kupovina = shopping
+s pick: I treba da operemo veš. = And we need to do the laundry.
+s tiles-en: Veš mašina ne radi! = The washing machine isn't working!
+match: veš = laundry; spisak = list; kupovina = shopping; operemo = (that) we wash; veš mašina = washing machine
 
 ## lesson Cleaning [parts]
 s tiles: Ja ću da usisam. = I'll vacuum.
@@ -135,6 +143,7 @@ s tiles-en: Mrzim da peglam. = I hate ironing.
 s listen: Veš je čist. = The laundry is clean.
 s type-en: Ne peglam nikad. = I never iron
 match: perem veš = I do the laundry; veš mašina = washing machine; peglam = I iron; veš = laundry
+s tiles: Perem veš subotom. = I do the laundry on Saturdays.
 
 ## lesson Who does what? [parts]
 s tiles: Iznesi smeće, molim te. = Take out the rubbish, please.

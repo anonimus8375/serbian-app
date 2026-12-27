@@ -425,36 +425,6 @@
        "speaker": "ana",
        "text": "Rekla sam mu, a on kaže: \"To je kritika bez razloga!\"",
        "translation": "I told him, and he says, \"That's criticism for no reason!\""
-      },
-      {
-       "speaker": "you",
-       "text": "Da ti kažem iskreno: boja je lepa, samo malo previše… jaka.",
-       "translation": "To be honest with you: the colour's nice, only a bit too… strong."
-      },
-      {
-       "speaker": "marko",
-       "text": "Dobro, šta mi savetuješ?",
-       "translation": "All right, what do you advise me?"
-      },
-      {
-       "speaker": "you",
-       "text": "Belu košulju, braon cipele i bez kape.",
-       "translation": "A white shirt, brown shoes and no cap."
-      },
-      {
-       "speaker": "una",
-       "text": "I novu frizuru. Ne zameri!",
-       "translation": "And a new haircut. No offence!"
-      },
-      {
-       "speaker": "marko",
-       "text": "Kakvi prijatelji! A je l' bar brada u redu?",
-       "translation": "What friends! And is the beard OK, at least?"
-      },
-      {
-       "speaker": "ana",
-       "text": "Brada je savršena.",
-       "translation": "The beard's perfect."
       }
      ],
      "instruction": "Marko needs an honest opinion"
@@ -488,19 +458,6 @@
     {
      "id": "e4",
      "reviewed": true,
-     "type": "choice",
-     "question": "What gets a real compliment?",
-     "optionsLang": "en",
-     "options": [
-      "His cap",
-      "His jumper",
-      "His beard"
-     ],
-     "correct": 2
-    },
-    {
-     "id": "e5",
-     "reviewed": true,
      "type": "dialogue",
      "speaker": "marko",
      "line": "Kako ti se čini moja kapa?",
@@ -513,21 +470,7 @@
      "correct": 2
     },
     {
-     "id": "e6",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "lidija",
-     "line": "Je l' ti se sviđa moja nova suknja?",
-     "translation": "Do you like my new skirt?",
-     "options": [
-      "Lepa je, i odlično Vam stoji!",
-      "Lepa je, i odlično Vas stoji!",
-      "Danas je peti jul."
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e7",
+     "id": "e5",
      "reviewed": true,
      "type": "fill",
      "text": "Nemoj da se ___, ali kapa je smešna.",
@@ -543,7 +486,7 @@
      "grammar": "tactful"
     },
     {
-     "id": "e8",
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
@@ -556,20 +499,143 @@
        "purple"
       ],
       [
-       "roze",
-       "pink"
-      ],
-      [
-       "braon",
-       "brown"
-      ],
-      [
        "kravata",
        "tie"
       ],
       [
        "džemper",
        "jumper"
+      ],
+      [
+       "kapa",
+       "cap, hat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-19-l1b",
+   "title": "What do you advise me?",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
+      {
+       "speaker": "you",
+       "text": "Da ti kažem iskreno: boja je lepa, samo malo previše… jaka.",
+       "translation": "To be honest with you: the colour's nice, only a bit too… strong."
+      },
+      {
+       "speaker": "marko",
+       "text": "Dobro, šta mi savetuješ?",
+       "translation": "All right, what do you advise me?"
+      },
+      {
+       "speaker": "you",
+       "text": "Belu košulju, braon cipele i bez kape.",
+       "translation": "A white shirt, brown shoes and no cap."
+      },
+      {
+       "speaker": "una",
+       "text": "I novu frizuru. Ne zameri!",
+       "translation": "And a new haircut. No offence!"
+      },
+      {
+       "speaker": "marko",
+       "text": "Kakvi prijatelji! A je l' bar brada u redu?",
+       "translation": "What friends! And is the beard OK, at least?"
+      },
+      {
+       "speaker": "ana",
+       "text": "Brada je savršena.",
+       "translation": "The beard's perfect."
+      }
+     ],
+     "instruction": "What do you advise me?"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "What gets a real compliment?",
+     "optionsLang": "en",
+     "options": [
+      "His cap",
+      "His jumper",
+      "His beard"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "lidija",
+     "line": "Je l' ti se sviđa moja nova suknja?",
+     "translation": "Do you like my new skirt?",
+     "options": [
+      "Lepa je, i odlično Vam stoji!",
+      "Lepa je, i odlično Vas stoji!",
+      "Danas je peti jul."
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Dobro, šta mi savetuješ?",
+     "translation": "All right, what do you advise me?",
+     "answer": "pick",
+     "options": [
+      "Dobro, šta mi savetuješ?",
+      "Stavi kapu, hladno je!",
+      "Tri čokolade? To je malo previše."
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "I novu frizuru. Ne zameri!",
+     "accepted": [
+      "And a new haircut. No offence!"
+     ],
+     "distractors": [
+      "travelling",
+      "chocolate"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "braon",
+       "brown"
+      ],
+      [
+       "roze",
+       "pink"
+      ],
+      [
+       "savetuješ",
+       "you advise"
+      ],
+      [
+       "frizuru",
+       "hairstyle (object)"
+      ],
+      [
+       "zameri",
+       "hold it against"
       ]
      ]
     }
@@ -591,7 +657,7 @@
       "Da ti kažem iskreno, ne sviđa mi se."
      ],
      "distractors": [
-      "komšija",
+      "ozbiljno",
       "možete"
      ],
      "grammar": "tactful"
@@ -612,9 +678,9 @@
      "translation": "No offence, but this yellow is awful.",
      "answer": "pick",
      "options": [
-      "Ova torba je laka.",
+      "Dobra kritika pomaže.",
       "Bez uvrede, ali ova žuta je strašna.",
-      "Moja nova torba je narandžasta."
+      "Ne zameri, ali kasniš svaki put."
      ]
     },
     {
@@ -637,8 +703,8 @@
       "No offence, but you're late every time."
      ],
      "distractors": [
-      "it's",
-      "this"
+      "put",
+      "be"
      ]
     },
     {
@@ -739,9 +805,9 @@
      "translation": "To be honest with you, the plan's bad.",
      "answer": "pick",
      "options": [
+      "Poklonio sam joj minđuše.",
       "Da Vam kažem iskreno, plan je loš.",
-      "Baba mi je dala braon džemper, i nosim ga!",
-      "Iskrenost pre svega!"
+      "Hvala što si iskren."
      ]
     },
     {
@@ -765,7 +831,7 @@
      ],
      "distractors": [
       "head",
-      "there's"
+      "travelling"
      ]
     },
     {
@@ -871,8 +937,8 @@
      "translation": "A pink tie? Brave!",
      "answer": "pick",
      "options": [
-      "Hvala, ali stvarno ne mogu.",
-      "Kravata ne ide uz ovu košulju.",
+      "Una ima ljubičastu haljinu.",
+      "Šta mogu da popravim?",
       "Roze kravata? Hrabro!"
      ]
     },
@@ -896,8 +962,8 @@
       "The earrings are lovely, but a bit too big."
      ],
      "distractors": [
-      "can't",
-      "this"
+      "purple's",
+      "honest"
      ]
     },
     {
@@ -1003,9 +1069,9 @@
      "translation": "What can I improve?",
      "answer": "pick",
      "options": [
-      "Kakav lep kompliment!",
-      "Žuti džemper i narandžasta kapa? Ne!",
-      "Šta mogu da popravim?"
+      "Šta mogu da popravim?",
+      "Nemojte da se uvredite, ali nema mesta za još jedan tepih.",
+      "Tri čokolade? To je malo previše."
      ]
     },
     {
@@ -1028,8 +1094,8 @@
       "I don't like criticism, but I need it."
      ],
      "distractors": [
-      "could",
-      "shoes"
+      "late",
+      "doesn't"
      ]
     },
     {
@@ -1132,9 +1198,9 @@
      "translation": "These earrings go with your eyes.",
      "answer": "pick",
      "options": [
+      "Moglo bi bolje.",
       "Ove minđuše idu uz tvoje oči.",
-      "Kravata ne ide uz ovu košulju.",
-      "Hvala, ali stvarno ne mogu."
+      "Hvala što si iskren."
      ]
     },
     {
@@ -1157,8 +1223,8 @@
       "Purple's your colour!"
      ],
      "distractors": [
-      "too",
-      "nice"
+      "suit",
+      "flat's"
      ]
     },
     {
@@ -1262,9 +1328,9 @@
      "translation": "Don't be offended, but there's no room for another rug.",
      "answer": "pick",
      "options": [
+      "Roze kravata? Hrabro!",
       "Nemojte da se uvredite, ali nema mesta za još jedan tepih.",
-      "Moja nova torba je narandžasta.",
-      "Roze kravata? Hrabro!"
+      "Kakva strašna priča!"
      ]
     },
     {
@@ -1287,8 +1353,8 @@
       "Granny gave me a brown jumper, and I wear it!"
      ],
      "distractors": [
-      "lidija",
-      "eyes"
+      "her",
+      "compliment"
      ]
     },
     {
@@ -1367,9 +1433,9 @@
      "translation": "I like your earrings.",
      "answer": "pick",
      "options": [
+      "Tri čokolade? To je malo previše.",
       "Sviđaju mi se tvoje minđuše.",
-      "Zima je bila strašna.",
-      "Iskrenost pre svega!"
+      "Da Vam kažem iskreno, ne znam."
      ]
     },
     {
@@ -1389,8 +1455,8 @@
      "answer": "pick",
      "options": [
       "Kompliment od Lidije mnogo vredi.",
-      "Boli, ali imaš pravo.",
-      "Hvala što si iskren."
+      "Kakav lep kompliment!",
+      "To je najlepši kompliment!"
      ]
     },
     {
@@ -1409,9 +1475,9 @@
      "translation": "I advise you to get some sleep.",
      "answer": "pick",
      "options": [
+      "Moglo bi bolje.",
       "Savetujem ti da malo spavaš.",
-      "Zima je bila strašna.",
-      "Kupio sam braon kaput."
+      "Dobro, šta mi savetuješ?"
      ]
     },
     {
@@ -1430,9 +1496,9 @@
      "translation": "The flat's nice, but it could be better.",
      "answer": "pick",
      "options": [
-      "Volim tvoju novu frizuru.",
+      "Una je uvek iskrena, i to je dobro.",
       "Stan je lep, ali moglo bi bolje.",
-      "Ovu kravatu mi je dao Nenad."
+      "Una ima ljubičastu haljinu."
      ]
     },
     {
@@ -1466,8 +1532,8 @@
      "answer": "pick",
      "options": [
       "Budi iskren, je l' ti se sviđa?",
-      "Minđuše su lepe, ali malo previše velike.",
-      "Kakva strašna priča!"
+      "Prva lekcija je bila laka.",
+      "Bez uvrede, ali ova žuta je strašna."
      ]
     }
    ]
@@ -1494,9 +1560,9 @@
      "translation": "You're perfect for that job.",
      "answer": "pick",
      "options": [
-      "Da Vam kažem iskreno, plan je loš.",
       "Ti si savršena za taj posao.",
-      "Ovu kravatu mi je dao Nenad."
+      "Baba mi je dala braon džemper, i nosim ga!",
+      "Da Vam kažem iskreno, plan je loš."
      ]
     },
     {
@@ -1515,9 +1581,9 @@
      "translation": "What a terrible story!",
      "answer": "pick",
      "options": [
+      "Da ti kažem iskreno…",
       "Kakva strašna priča!",
-      "Prva lekcija je bila laka.",
-      "Slab sam na čokoladu."
+      "Ljubičasta je tvoja boja!"
      ]
     },
     {
@@ -1536,8 +1602,8 @@
      "translation": "The first lesson was easy.",
      "answer": "pick",
      "options": [
-      "Bez uvrede, ali ova žuta je strašna.",
-      "Kravata ne ide uz ovu košulju.",
+      "Nemojte da se uvredite, ali nema mesta za još jedan tepih.",
+      "Dobra kritika pomaže.",
       "Prva lekcija je bila laka."
      ]
     },
@@ -1557,9 +1623,9 @@
      "translation": "We missed the beginning of the film.",
      "answer": "pick",
      "options": [
-      "Da Vam kažem iskreno, plan je loš.",
-      "Gde je moja žuta kapa?",
-      "Zakasnili smo na početak filma."
+      "Zakasnili smo na početak filma.",
+      "Ne ide uz cipele.",
+      "Nemoj da se uvrediš, ali pevaš loše."
      ]
     },
     {
@@ -1578,9 +1644,9 @@
      "translation": "I have a weakness for chocolate.",
      "answer": "pick",
      "options": [
-      "Ljubičasta je tvoja boja!",
-      "Slab sam na čokoladu.",
-      "Hvala, ali stvarno ne mogu."
+      "I novu frizuru. Ne zameri!",
+      "Kravata ne ide uz ovu košulju.",
+      "Slab sam na čokoladu."
      ]
     },
     {
@@ -1599,9 +1665,9 @@
      "translation": "To be honest with you, I don't know.",
      "answer": "pick",
      "options": [
-      "Moja nova torba je narandžasta.",
-      "Da Vam kažem iskreno, ne znam.",
-      "Suknja mi je mala."
+      "Dobro, šta mi savetuješ?",
+      "Ti si savršena za taj posao.",
+      "Da Vam kažem iskreno, ne znam."
      ]
     }
    ]
@@ -1654,7 +1720,7 @@
      ],
      "distractors": [
       "film",
-      "time"
+      "even"
      ]
     },
     {
@@ -1680,8 +1746,8 @@
       "He's attentive and considerate."
      ],
      "distractors": [
-      "above",
-      "bag's"
+      "badly",
+      "of"
      ]
     },
     {
@@ -1708,7 +1774,7 @@
      ],
      "distractors": [
       "know",
-      "eyes"
+      "compliment"
      ]
     },
     {
@@ -1765,7 +1831,7 @@
      ],
      "distractors": [
       "visoki",
-      "težak"
+      "ma"
      ]
     },
     {
@@ -1827,8 +1893,8 @@
       "The coat has a nice cut."
      ],
      "distractors": [
-      "haircut",
-      "don't"
+      "hurts",
+      "me"
      ]
     },
     {
@@ -1854,8 +1920,8 @@
       "I need to shorten the dress."
      ],
      "distractors": [
-      "really",
-      "thanks"
+      "hurts",
+      "lovely"
      ]
     },
     {
@@ -2001,9 +2067,9 @@
      "translation": "She's wearing pink shoes.",
      "answer": "pick",
      "options": [
-      "Ljubičasta je tvoja boja!",
-      "Ne zameri, ali kasniš svaki put.",
-      "Ona nosi roze cipele."
+      "Ona nosi roze cipele.",
+      "Ove minđuše idu uz tvoje oči.",
+      "Hvala, ali stvarno ne mogu."
      ]
     },
     {
@@ -2022,9 +2088,9 @@
      "translation": "Orange is the colour of autumn.",
      "answer": "pick",
      "options": [
-      "Narandžasta je boja jeseni.",
-      "Nemoj da se uvrediš, ali pevaš loše.",
-      "To je najlepši kompliment!"
+      "Una ima ljubičastu haljinu.",
+      "Ljubičasta je tvoja boja!",
+      "Narandžasta je boja jeseni."
      ]
     },
     {
@@ -2043,9 +2109,9 @@
      "translation": "The skirt's too small for me.",
      "answer": "pick",
      "options": [
-      "Ne zamerite, ali ne mogu više da jedem.",
+      "Hvala što si iskren.",
       "Suknja mi je mala.",
-      "Minđuše su lepe, ali malo previše velike."
+      "Večera je bila savršena."
      ]
     },
     {
@@ -2064,9 +2130,9 @@
      "translation": "Put your cap on, it's cold!",
      "answer": "pick",
      "options": [
-      "Kakav lep kompliment!",
+      "Poklonio sam joj minđuše.",
       "Stavi kapu, hladno je!",
-      "Poklonio sam joj minđuše."
+      "Kupio sam braon kaput."
      ]
     },
     {

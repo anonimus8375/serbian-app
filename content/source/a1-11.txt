@@ -87,6 +87,15 @@ ana: Alberto, čime se baviš? = Alberto, what do you do?
 you: Radim u jednoj firmi, u kancelariji. = I work in a company, in an office.
 ana: Gde je firma? U centru? = Where's the company? In the centre?
 you: Da, ali danas radim od kuće. = Yes, but today I'm working from home.
+
+qe: Where is Alberto working today? -> From home | In the office | At university
+say ana: Čime se baviš? = What do you do? -> Radim u jednoj firmi. | Dobro sam, hvala. | Iz Italije sam.
+s pick: Alberto, čime se baviš? = Alberto, what do you do?
+s tiles-en: Radim u jednoj firmi, u kancelariji. = I work in a company, in an office.
+match: firma = company; kancelarija = office; šef = boss; kolega = colleague; u jednoj firmi = in a company
+
+## more What do the others do?
+talk: What do the others do?
 ana: Super! Ja sam lekarka. Radim u centru. = Great! I'm a doctor. I work in the centre.
 marko: A ja sam programer. Radim od kuće. = And I'm a programmer. I work from home.
 you: A Tara? = And Tara?
@@ -95,11 +104,10 @@ ana: Sviđa ti se posao, Alberto? = Do you like your job, Alberto?
 you: Sviđa mi se! = I like it!
 
 qe: What does Ana do? -> She's a doctor | She's a programmer | She's a student
-qe: Where is Alberto working today? -> From home | In the office | At university
-say ana: Čime se baviš? = What do you do? -> Radim u jednoj firmi. | Dobro sam, hvala. | Iz Italije sam.
 say ana: Sviđa ti se posao? = Do you like your job? -> Sviđa mi se! | Sviđa ti se! | Ne razumem.
 q: Tara studies at university. She is: -> studentkinja | student | lekar
-match: posao = job; firma = company; kancelarija = office; šef = boss; kolega = colleague
+s pick: Tara je studentkinja. Studira na fakultetu. = Tara is a student. She studies at university.
+match: posao = job; lekarka = doctor (woman); programer = programmer, developer (man); studentkinja = student (woman); studira = (he, she) studies
 
 ## lesson My job [parts]
 s tiles: Radim u jednoj firmi. = I work in a company.

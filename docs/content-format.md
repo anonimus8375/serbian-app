@@ -66,6 +66,16 @@ Lines starting with `|` make a table (first one is the header), `- ` spoken exam
 ```
 
 Kinds: `[conversation]` (lesson 1), `[parts]`, `[your-turn]` (last lesson).
+
+**At most 10 new words and phrases in a lesson** (`MAX_NEW` in `src/engine/pacing.ts`), counted for somebody who takes the
+course in order; forms of a word count once. `npm run validate` refuses more. Two ways out: leave a word that the
+conversation does not use to a later lesson (often it stands only in `match:`), or tell the conversation in two
+sittings. `## more Title`, right after the conversation's exercises, starts the second one, with its own `talk:` and at least five
+exercises. It becomes lesson `…-l1b` (then `…-l1c`), so no other lesson changes its number.
+
+**Nobody only repeats what they were told.** A reply equal to the line before it (*Dobar dan! / Dobar dan!*) is refused by
+`npm run validate`. Give the greeting back with something to go on with: *Dobar dan! Kako ste?*
+
 A lesson longer than 12 exercises is split by the compiler: it keeps 10, and the rest
 become *Extra practice* lessons of about 10 (before *Your turn*). Write as many practice
 lines as you like at the end of a unit; they are spread into short lessons automatically.

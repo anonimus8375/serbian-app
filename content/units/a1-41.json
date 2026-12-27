@@ -356,7 +356,104 @@
        "speaker": "una",
        "text": "Uzmi kišobran i jaknu.",
        "translation": "Take an umbrella and a jacket."
-      },
+      }
+     ],
+     "instruction": "A rainy morning in Belgrade"
+    },
+    {
+     "id": "e2",
+     "reviewed": true,
+     "type": "choice",
+     "question": "What's the weather like?",
+     "optionsLang": "en",
+     "options": [
+      "Sunny and warm",
+      "Rainy and cold",
+      "Snowy"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e3",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "Kakvo je vreme?",
+     "translation": "What's the weather like?",
+     "options": [
+      "Pada kiša.",
+      "Vreme je.",
+      "Kiša pada je."
+     ],
+     "correct": 0
+    },
+    {
+     "id": "e4",
+     "reviewed": true,
+     "type": "dialogue",
+     "speaker": "una",
+     "line": "Uzmi kišobran!",
+     "translation": "Take an umbrella!",
+     "options": [
+      "Kišobran je.",
+      "Hvala, ljubavi!",
+      "Uzmi ti."
+     ],
+     "correct": 1
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Kakvo je vreme napolju?",
+     "translation": "What's the weather like outside?",
+     "answer": "pick",
+     "options": [
+      "Zimi nosim kaput.",
+      "Kakvo je vreme napolju?",
+      "Trideset stepeni!"
+     ]
+    },
+    {
+     "id": "e6",
+     "reviewed": true,
+     "type": "match",
+     "pairs": [
+      [
+       "kiša",
+       "rain"
+      ],
+      [
+       "kišobran",
+       "umbrella"
+      ],
+      [
+       "sunce",
+       "sun"
+      ],
+      [
+       "vetar",
+       "wind"
+      ],
+      [
+       "kakvo je vreme",
+       "what's the weather like?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-41-l1b",
+   "title": "Not like in Italy",
+   "kind": "conversation",
+   "reviewed": true,
+   "exercises": [
+    {
+     "id": "e1",
+     "reviewed": true,
+     "type": "conversation",
+     "lines": [
       {
        "speaker": "you",
        "text": "Koliko je stepeni?",
@@ -388,23 +485,10 @@
        "translation": "True. In summer Belgrade is like an oven!"
       }
      ],
-     "instruction": "A rainy morning in Belgrade"
+     "instruction": "Not like in Italy"
     },
     {
      "id": "e2",
-     "reviewed": true,
-     "type": "choice",
-     "question": "What's the weather like?",
-     "optionsLang": "en",
-     "options": [
-      "Sunny and warm",
-      "Rainy and cold",
-      "Snowy"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "What will the weather be tomorrow?",
@@ -417,35 +501,7 @@
      "correct": 2
     },
     {
-     "id": "e4",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Kakvo je vreme?",
-     "translation": "What's the weather like?",
-     "options": [
-      "Pada kiša.",
-      "Vreme je.",
-      "Kiša pada je."
-     ],
-     "correct": 0
-    },
-    {
-     "id": "e5",
-     "reviewed": true,
-     "type": "dialogue",
-     "speaker": "una",
-     "line": "Uzmi kišobran!",
-     "translation": "Take an umbrella!",
-     "options": [
-      "Kišobran je.",
-      "Hvala, ljubavi!",
-      "Uzmi ti."
-     ],
-     "correct": 1
-    },
-    {
-     "id": "e6",
+     "id": "e3",
      "reviewed": true,
      "type": "choice",
      "question": "“I'm cold”:",
@@ -458,29 +514,56 @@
      "correct": 0
     },
     {
-     "id": "e7",
+     "id": "e4",
+     "reviewed": true,
+     "type": "listen",
+     "text": "Koliko je stepeni?",
+     "translation": "How many degrees is it?",
+     "answer": "pick",
+     "options": [
+      "Hladno mi je, zatvori prozor.",
+      "Danas je oblačno i hladno.",
+      "Koliko je stepeni?"
+     ]
+    },
+    {
+     "id": "e5",
+     "reviewed": true,
+     "type": "tiles",
+     "direction": "to-en",
+     "prompt": "Tačno. Leti je Beograd kao rerna!",
+     "accepted": [
+      "True. In summer Belgrade is like an oven!"
+     ],
+     "distractors": [
+      "but",
+      "close"
+     ]
+    },
+    {
+     "id": "e6",
      "reviewed": true,
      "type": "match",
      "pairs": [
       [
-       "kiša",
-       "rain"
+       "stepeni",
+       "degrees"
       ],
       [
-       "sneg",
-       "snow"
+       "pada sneg",
+       "it's snowing"
       ],
       [
-       "sunce",
-       "sun"
+       "hladno mi je",
+       "I'm cold"
       ],
       [
-       "vetar",
-       "wind"
+       "toplo",
+       "warm"
       ],
       [
-       "kišobran",
-       "umbrella"
+       "vruće",
+       "hot"
       ]
      ]
     }
@@ -502,7 +585,7 @@
       "Pada kiša."
      ],
      "distractors": [
-      "sin",
+      "sestra",
       "dajte"
      ],
      "grammar": "weather"
@@ -523,9 +606,9 @@
      "translation": "It's snowing!",
      "answer": "pick",
      "options": [
-      "Oblačno je, ali je toplo.",
-      "Pada kiša, uzmi kišobran.",
-      "Pada sneg!"
+      "Pada sneg!",
+      "Volim proleće.",
+      "Volim leto i more."
      ]
     },
     {
@@ -548,8 +631,8 @@
       "Tomorrow it's raining."
      ],
      "distractors": [
-      "hot",
-      "but"
+      "oven",
+      "snowing"
      ]
     },
     {
@@ -652,8 +735,8 @@
      "answer": "pick",
      "options": [
       "Toplo je, idemo u park.",
-      "Zima je tu!",
-      "Opet sneg?"
+      "Vruće mi je, otvori prozor.",
+      "Leti je ovde kao rerna."
      ]
     },
     {
@@ -676,8 +759,8 @@
       "Thirty degrees!"
      ],
      "distractors": [
-      "wind",
-      "spring"
+      "snow",
+      "my"
      ]
     },
     {
@@ -744,7 +827,7 @@
      ],
      "distractors": [
       "prekosutra",
-      "knjigu"
+      "knjiga"
      ],
      "grammar": "feel-cold"
     },
@@ -765,8 +848,8 @@
      "answer": "pick",
      "options": [
       "Toplo mi je, hvala.",
-      "Danas je oblačno i hladno.",
-      "U proleće je toplo."
+      "Zima? Volim sneg!",
+      "Pada sneg, a nemam kaput."
      ]
     },
     {
@@ -817,8 +900,8 @@
       "I'm hot, open the window."
      ],
      "distractors": [
-      "flat",
-      "rains"
+      "go",
+      "is"
      ]
     },
     {
@@ -873,7 +956,7 @@
      ],
      "distractors": [
       "oblačno",
-      "ono"
+      "to"
      ],
      "grammar": "seasons"
     },
@@ -893,9 +976,9 @@
      "translation": "I love spring.",
      "answer": "pick",
      "options": [
-      "Kakvo je vreme sutra?",
+      "Gde je kišobran?",
       "Volim proleće.",
-      "Vruće mi je, otvori prozor."
+      "Pada kiša, uzmi kišobran."
      ]
     },
     {
@@ -918,8 +1001,8 @@
       "Winter? I love snow!"
      ],
      "distractors": [
-      "let's",
-      "rains"
+      "trainers",
+      "snows"
      ]
     },
     {
@@ -991,7 +1074,7 @@
      ],
      "distractors": [
       "vrlo",
-      "ćerka"
+      "sin"
      ]
     },
     {
@@ -1010,9 +1093,9 @@
      "translation": "It's raining again.",
      "answer": "pick",
      "options": [
+      "Leto u Beogradu je jako vruće.",
       "Baš je lep dan!",
-      "Opet pada kiša.",
-      "Vetar je jako hladan."
+      "Opet pada kiša."
      ]
     },
     {
@@ -1049,8 +1132,8 @@
       "Tomorrow it's sunny."
      ],
      "distractors": [
-      "snow",
-      "thanks"
+      "let's",
+      "hot"
      ]
     },
     {
@@ -1133,9 +1216,9 @@
      "translation": "It's hot, I'm wearing a T-shirt.",
      "answer": "pick",
      "options": [
-      "Leti nosim patike.",
-      "Kakvo je vreme u Italiji?",
-      "Vruće je, nosim majicu."
+      "Napolju je toplo.",
+      "Vruće je, nosim majicu.",
+      "Pada kiša, uzmi kišobran."
      ]
     },
     {
@@ -1158,8 +1241,8 @@
       "In winter I wear a coat."
      ],
      "distractors": [
-      "nice",
-      "but"
+      "raining",
+      "it's"
      ]
     },
     {
@@ -1228,9 +1311,9 @@
      "translation": "The wind is cold.",
      "answer": "pick",
      "options": [
-      "Jesen je moja omiljena.",
+      "Vetar je jako hladan.",
       "Vetar je hladan.",
-      "Opet sneg?"
+      "Kakvo je vreme napolju?"
      ]
     },
     {
@@ -1251,7 +1334,7 @@
       "Ovaj stan je kao rerna!"
      ],
      "distractors": [
-      "baku",
+      "babu",
       "kafić"
      ]
     },
@@ -1263,9 +1346,9 @@
      "translation": "Snow again?",
      "answer": "pick",
      "options": [
-      "Koliko je stepeni?",
-      "Danas je jako vruće.",
-      "Opet sneg?"
+      "Vreme je lepo danas.",
+      "Opet sneg?",
+      "Vruće je, nosim majicu."
      ]
     },
     {
@@ -1319,7 +1402,7 @@
      ],
      "distractors": [
       "t-shirt",
-      "day"
+      "nice"
      ]
     },
     {
@@ -1345,8 +1428,8 @@
       "It's snowing! Look at the snowflakes!"
      ],
      "distractors": [
-      "close",
-      "wearing"
+      "warm",
+      "this"
      ]
     },
     {
@@ -1402,8 +1485,8 @@
       "Leti je vruće i vlažno."
      ],
      "distractors": [
-      "posebno",
-      "priča"
+      "ništa",
+      "pričaš"
      ]
     }
    ]
@@ -1567,9 +1650,9 @@
      "translation": "In spring it's warm.",
      "answer": "pick",
      "options": [
-      "Trideset stepeni!",
+      "Koliko je stepeni?",
       "U proleće je toplo.",
-      "Pada sneg, a nemam kaput."
+      "Zima? Volim sneg!"
      ]
     },
     {
@@ -1588,9 +1671,9 @@
      "translation": "Today it's cloudy and cold.",
      "answer": "pick",
      "options": [
-      "Kakvo je vreme danas?",
-      "Koliko je stepeni?",
-      "Danas je oblačno i hladno."
+      "Leti je vruće.",
+      "Danas je oblačno i hladno.",
+      "Danas je sunčano."
      ]
     },
     {
@@ -1603,8 +1686,8 @@
       "Spring is lovely."
      ],
      "distractors": [
-      "but",
-      "italy"
+      "in",
+      "summer"
      ]
     }
    ]
