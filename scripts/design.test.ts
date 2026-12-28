@@ -2,6 +2,7 @@
 // the other style sheets use the rules instead of inventing colours and corners.
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { PATH } from '../src/ui/pathLayout.ts';
 
 const css = (name: string) => readFileSync(new URL(`../src/styles/${name}`, import.meta.url), 'utf8');
 const tokens = css('tokens.css');
@@ -51,15 +52,22 @@ describe('design rules', () => {
     expect([...new Set(missing)]).toEqual([]);
   });
 
-  it('the path heights in LearnScreen match the style sheet', () => {
-    const screen = readFileSync(new URL('../src/screens/LearnScreen.tsx', import.meta.url), 'utf8');
+  it('the path sizes in pathLayout match the style sheet', () => {
     const px = (selector: string, prop: string) => {
       const rule = css('screens.css').split(`\n${selector} {`)[1].split('}')[0];
       return [...rule.split(`\n  ${prop}:`)[1].split(';')[0].matchAll(/(\d+)(?:px| |$)/g)].map((m) => Number(m[1]));
     };
-    const sum = (list: number[]) => list.reduce((a, b) => a + b, 0);
-    const want = `padding: ${sum(px('.path', 'padding'))}, node: ${px('.node', 'height')[0]}, checkpoint: ${px('.node.checkpoint', 'height')[0]}, gap: ${px('.path', 'gap')[0]}, start: ${sum(px('.node-row.has-start', 'margin'))}`;
-    expect(screen).toContain(`{ ${want} }`);
+    const [top, , bottom] = px('.path', 'padding');
+    const [startAbove, , startBelow] = px('.node-row.has-start', 'margin');
+    expect(PATH).toEqual({
+      top,
+      bottom,
+      node: px('.node', 'height')[0],
+      checkpoint: px('.node.checkpoint', 'height')[0],
+      gap: px('.path', 'gap')[0],
+      startAbove,
+      startBelow,
+    });
   });
 
   it('text sizes come from the scale, apart from the big Serbian sentences', () => {

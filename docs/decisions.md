@@ -641,3 +641,16 @@ Asked for by the owner, who met *What do you order in the café? Pizza / Coffee 
 - **Left as they are:** questions about the longer texts. They are in English until B1-36, but stand under a Serbian text to read and hear, and each
   answer is tied to its sentence.
 - **Saved progress** is by lesson and by word, and neither changed: nothing to convert.
+
+## The card of a circle stays on its own unit (28 December 2026)
+
+Reported by the owner from the iPhone: the card of the last circle of a unit opened behind the banner of the next one, which hid its *Start* button.
+
+- **Cause.** The card always opened downwards, 34 px under its circle, but only 56 px of path follow the last one. The banners must stay above the path
+  (they stick to the top while it scrolls), so the next unit's banner was drawn over the card. It touched the last two or three circles of every unit.
+- **Rule.** A card opens downwards if it fits before the end of its unit's path, and upwards if not (`cardSide` in `src/ui/pathLayout.ts`). The layers did not
+  change: a higher card would have covered the banner that sticks to the top.
+- **Banner height.** A card scrolls clear of its own unit's banner by that banner's real height, which reaches 172 px on a 320 px screen, instead of a fixed one.
+- **Closing.** *Jump here?* and the unit guide close the open card, like a tap anywhere else.
+- **Test.** `scripts/path-layout.test.ts` tries every circle of every unit in every state with cards up to 300 px tall, and checks that the card and the layers in
+  the stylesheets are the ones it counts with; `scripts/design.test.ts` does so for the sizes of the path.

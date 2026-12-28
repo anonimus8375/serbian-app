@@ -175,7 +175,7 @@
 }
 
 /* ---------- Learn: path ---------- */
-/* Its heights, gaps and padding are repeated in PATH in LearnScreen.tsx: change both. */
+/* Its heights, gaps and padding are repeated in src/ui/pathLayout.ts: change both. */
 .path {
   display: flex;
   flex-direction: column;
@@ -308,8 +308,9 @@
 
 .node-pop {
   position: absolute;
-  /* Clear of the banner and the tab bar when scrolled into view. */
-  scroll-margin: calc(env(safe-area-inset-top) + 170px) 0 calc(var(--tabbar-h) + env(safe-area-inset-bottom) + var(--s-4));
+  /* Clear of the unit's banner (its height is set in LearnScreen.tsx) and the tab bar when scrolled into view. */
+  scroll-margin: calc(env(safe-area-inset-top) + var(--statsbar-h) + var(--banner-h, 110px) + var(--s-3)) 0 calc(var(--tabbar-h) + env(safe-area-inset-bottom) + var(--s-4));
+  /* Under the banners, which stay on top while the path scrolls: cardSide() keeps it off the next unit's. */
   z-index: 5;
   top: calc(100% + 34px);
   left: 50%;
@@ -336,6 +337,29 @@
   border-radius: 4px;
   background: inherit;
   transform: translateX(-50%) rotate(45deg);
+}
+
+/* Near the end of a unit it opens upwards, so that it never reaches the next unit. */
+.node-pop.above {
+  top: auto;
+  bottom: calc(100% + 34px);
+  transform-origin: calc(50% + var(--x)) bottom;
+}
+
+.node-pop.above::before {
+  top: calc(100% + var(--d-m));
+  width: 0;
+  height: 0;
+  border: solid transparent;
+  border-width: 10px 11px 0;
+  border-top-color: var(--u-edge);
+  border-radius: 0;
+  background: none;
+  transform: translateX(-50%);
+}
+
+.node-pop.above.locked::before {
+  border-top-color: var(--edge);
 }
 
 .node-pop h3 {

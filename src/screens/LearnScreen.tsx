@@ -3,21 +3,12 @@ import type { Unit } from '../content/schema.ts';
 import type { PathNode, Rounds } from '../engine/path.ts';
 import { Button } from '../ui/Button.tsx';
 import { Icon } from '../ui/Icon.tsx';
+import { cardSide, pathRows } from '../ui/pathLayout.ts';
 import { StatsBar } from './StatsBar.tsx';
 
 // Horizontal offsets (px) that make the path wind left and right.
 const WAVE = [0, 46, 70, 46, 0, -46, -70, -46];
 const COLORS = ['blue', 'purple', 'green', 'orange', 'teal', 'pink'];
-
-// Sizes of the path in screens.css, in px: they give each unit its height before it is drawn.
-const PATH = { padding: 98, node: 72, checkpoint: 86, gap: 26, start: 94 };
-
-function pathHeight(nodes: { node: PathNode }[]): number {
-  return nodes.reduce(
-    (sum, { node }) => sum + (node.kind === 'checkpoint' ? PATH.checkpoint : PATH.node) + (node.state === 'current' ? PATH.start : 0),
-    PATH.padding + PATH.gap * (nodes.length - 1),
-  );
-}
 
 /**
  * The circles of one unit, drawn only while they are near the screen (the current unit always): the whole course is
@@ -34,6 +25,38 @@ function UnitPath({ height, current, children }: { height: number; current: bool
   return (
     <div className="path" style={{ height }} ref={box}>
       {(near || current) && children()}
+    </div>
+  );
+}
+
+/**
+ * The card of a tapped circle. It always stays on its own unit's path: the banner of the next unit is drawn over the
+ * path, so a card that reached it would lose its button behind it.
+ */
+function NodeCard({ circles, index, children }: { circles: PathNode[]; index: number; children: ReactNode }) {
+  const box = useRef<HTMLDivElement>(null);
+  const [side, setSide] = useState<'below' | 'above'>('below');
+  // Before the first paint, and again if its text wraps differently (another width).
+  useLayoutEffect(() => {
+    const card = box.current!;
+    const place = () => {
+      setSide(cardSide(circles, index, card.offsetHeight));
+      card.style.setProperty('--banner-h', `${card.closest('.unit')!.querySelector<HTMLElement>('.unit-banner')!.offsetHeight}px`);
+    };
+    place();
+    const observer = new ResizeObserver(place);
+    observer.observe(card);
+    return () => observer.disconnect();
+  }, [circles, index]);
+  return (
+    <div
+      ref={box}
+      className={`node-pop ${circles[index].state} ${side}`}
+      onClick={(e) => e.stopPropagation()}
+      // At its full size now: if part of it is behind the unit's banner or the tab bar, bring it into view.
+      onAnimationEnd={(e) => e.currentTarget.scrollIntoView({ block: 'nearest', behavior: 'smooth' })}
+    >
+      {children}
     </div>
   );
 }
@@ -112,6 +135,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
       {units.map(({ unit, nodes: unitNodes }, u) => {
         const unitLocked = unitNodes.every(({ node }) => node.state === 'locked');
         const number = Number(unit.id.slice(3));
+        const circles = unitNodes.map(({ node }) => node);
         return (
           <Fragment key={unit.id}>
             {unit.id === 'b2-01' && extra}
@@ -129,6 +153,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                     className="unit-jump"
                     onClick={(e) => {
                       e.stopPropagation();
+                      setOpen(null);
                       onTestOut(unit);
                     }}
                   >
@@ -140,6 +165,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                     aria-label="Unit guide: grammar and key phrases"
                     onClick={(e) => {
                       e.stopPropagation();
+                      setOpen(null);
                       onGuide(unit);
                     }}
                   >
@@ -148,8 +174,8 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                 )}
               </header>
 
-              <UnitPath height={pathHeight(unitNodes)} current={unitNodes.some(({ node }) => node.state === 'current')}>
-                {() => unitNodes.map(({ node, i }) => {
+              <UnitPath height={pathRows(circles).height} current={unitNodes.some(({ node }) => node.state === 'current')}>
+                {() => unitNodes.map(({ node, i }, at) => {
                   const { state } = node;
                   const isTrophy = node.kind === 'review';
                   const isCheckpoint = node.kind === 'checkpoint';
@@ -180,12 +206,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                         />
                       </button>
                       {open === i && (
-                        <div
-                          className={`node-pop ${state}`}
-                          onClick={(e) => e.stopPropagation()}
-                          // At its full size now: if part of it is behind the tab bar, bring it into view.
-                          onAnimationEnd={(e) => e.currentTarget.scrollIntoView({ block: 'nearest', behavior: 'smooth' })}
-                        >
+                        <NodeCard circles={circles} index={at}>
                           <h3>
                             {node.kind === 'lesson'
                               ? node.lesson.title
@@ -214,7 +235,7 @@ export function LearnScreen({ nodes, level, streak, xp, practisedToday, onStart,
                               {state !== 'done' ? 'Start' : rounds && !isGold ? 'Go for gold' : 'Practise again'} +{isCheckpoint ? 20 : isTrophy ? 15 : isGold ? 5 : 10} XP
                             </Button>
                           )}
-                        </div>
+                        </NodeCard>
                       )}
                     </div>
                   );
